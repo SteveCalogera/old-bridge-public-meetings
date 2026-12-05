@@ -16,7 +16,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 - Township Planner (Veena) (1,426 words)
 - Lawrence Sachs, applicant's attorney (1,326 words)
 - Board Traffic Engineer Paul Desi (1,188 words)
-- Mr. Granata, applicant's attorney (1,143 words)
+- Louis Granata, applicant's attorney (1,143 words)
 - Justin Taylor, applicant's traffic engineer (1,143 words)
 - Board Planner (Mr. Van Buren) (1,059 words)
 - Board Attorney Pat Varga (980 words)
@@ -92,7 +92,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:08:22](https://youtu.be/bdDizfKsZ_Q?t=502) Zoning Board Chairman James Sullivan:** Thank you, Walt. We did do that rather quickly. I was going to assign 35 minutes, because we were going to have a little over two hours. We're going to go 40 minutes per application. We have the rules read that we stop at 10 to open a public portion, hard stop at 10:30. I try to be flexible with that, but in order to give everybody equal time, I'm going to set it at 40 minutes for now. We are going to start with a continuance, and then we will go in the order that you see them. The continuance is 63-2023Z, that's Juan Figueroa, that's the ED01 Zone, that's Block 26020, Block 511, physical location 1123 English Down Road. proposes to legitimize the site as a mixed-use residential and commercial business for a flooring business. Mr. Granada. Good evening, sir. Mr. Granada, would you push that button up until it turns green? Yeah. There you go,
 
-**[00:09:31](https://youtu.be/bdDizfKsZ_Q?t=571) Mr. Granata, applicant's attorney:** sir. You can be seated by all means. Okay, thank you. If the board will recall, Mr. Figueroa was here last meeting and testified concerning the application. He resides in Colombia and is available to me by phone. The board did excuse Mr. Figueroa last time from attending tonight. We got to the point where the planner asked for testimony from the engineer and at that time we did not have a report from the submission that we made with a revised plan. The engineer is here tonight to testify. Mr. Bob Keefe.
+**[00:09:31](https://youtu.be/bdDizfKsZ_Q?t=571) Louis Granata, applicant's attorney:** sir. You can be seated by all means. Okay, thank you. If the board will recall, Mr. Figueroa was here last meeting and testified concerning the application. He resides in Colombia and is available to me by phone. The board did excuse Mr. Figueroa last time from attending tonight. We got to the point where the planner asked for testimony from the engineer and at that time we did not have a report from the submission that we made with a revised plan. The engineer is here tonight to testify. Mr. Bob Keefe.
 
 **[00:10:18](https://youtu.be/bdDizfKsZ_Q?t=618) Board Attorney Pat Varga:** All right, sir, just before you begin, would you raise your right hand? You swear, affirm, tell the truth, nothing but the truth, so I hope you got it. Please state your name and spell your last for the record. You got to go to that one.
 
@@ -100,13 +100,13 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:10:31](https://youtu.be/bdDizfKsZ_Q?t=631) Board Attorney Pat Varga:** stenographer is usually there thank you just state your name inspector last for the record Robert all right back to you counsel I'm sure the board has
 
-**[00:10:55](https://youtu.be/bdDizfKsZ_Q?t=655) Mr. Granata, applicant's attorney:** recognizes mr. K as an engineer is qualified unless the court and board wants qualifications. He holds a current license in the state of New Jersey. Yes he does. Will you accept his credentials? Thank you. There were questions from your planner last meeting concerning engineering issues and we did not know what those engineering issues were. Mr. Kee provided responses to the engineer's report and there's a current report that we received and I believe we addressed all the issues that were raised. Please hear if there's any further questions that the board may, that the planner may have with regards to the application.
+**[00:10:55](https://youtu.be/bdDizfKsZ_Q?t=655) Louis Granata, applicant's attorney:** recognizes mr. K as an engineer is qualified unless the court and board wants qualifications. He holds a current license in the state of New Jersey. Yes he does. Will you accept his credentials? Thank you. There were questions from your planner last meeting concerning engineering issues and we did not know what those engineering issues were. Mr. Kee provided responses to the engineer's report and there's a current report that we received and I believe we addressed all the issues that were raised. Please hear if there's any further questions that the board may, that the planner may have with regards to the application.
 
 **[00:11:31](https://youtu.be/bdDizfKsZ_Q?t=691) Zoning Board Chairman James Sullivan:** Just so I can remind the board, this was an application, if you recall, the location of the property is on English Town Road on the other side of 18. There's a flooring company that stores their trucks in there. If you probably check back in your notes, you would see. They obviously have an issue there seeking D1 use variants for the addition of the business the residential lot so if you had any questions if you look at your notes but
 
 **[00:12:04](https://youtu.be/bdDizfKsZ_Q?t=724) Township Planner (Veena):** I know that we're going to go over to so mr. key we haven't received any written response from you we have the revised plans but we didn't did you submit any written response yeah yeah I thought that you said there was a written response because we didn't receive anything we did review the revised plans but and be updated our memo after that some of which requires you to just testify so can we just quickly go through the memo and wherever it says that the professional should testify just give us more information I believe we've
 
-**[00:12:46](https://youtu.be/bdDizfKsZ_Q?t=766) Mr. Granata, applicant's attorney:** addressed all the issues that you had revised plans and your reference in your revised or your submittal later address those and it appears as though we we
+**[00:12:46](https://youtu.be/bdDizfKsZ_Q?t=766) Louis Granata, applicant's attorney:** addressed all the issues that you had revised plans and your reference in your revised or your submittal later address those and it appears as though we we
 
 **[00:12:58](https://youtu.be/bdDizfKsZ_Q?t=778) Township Planner (Veena):** addressed each one. No, Mr. Granada, there are certain comments where I say testimony must be provided by the applicants professionals. Yes.
 
@@ -116,23 +116,23 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:13:43](https://youtu.be/bdDizfKsZ_Q?t=823) Board Traffic Engineer Paul Desi:** yeah yeah general comments for C do you provide an overview of the business and what's expected operation typical number of employees operating hours that kind
 
-**[00:13:58](https://youtu.be/bdDizfKsZ_Q?t=838) Mr. Granata, applicant's attorney:** of information the applicant testified to that he said that there are three employees that arrive there in the morning in one vehicle they get out they take the work vehicle and leave there's no operation there there's no activity there other than the employees coming getting the service truck and leaving there are no deliveries there all deliveries for products or for services or to the work site all of that has been testified to is there any storing of
+**[00:13:58](https://youtu.be/bdDizfKsZ_Q?t=838) Louis Granata, applicant's attorney:** of information the applicant testified to that he said that there are three employees that arrive there in the morning in one vehicle they get out they take the work vehicle and leave there's no operation there there's no activity there other than the employees coming getting the service truck and leaving there are no deliveries there all deliveries for products or for services or to the work site all of that has been testified to is there any storing of
 
 **[00:14:27](https://youtu.be/bdDizfKsZ_Q?t=867) Board Traffic Engineer Paul Desi:** equipment or supplies on site at any point the applicant also testified that
 
-**[00:14:33](https://youtu.be/bdDizfKsZ_Q?t=873) Mr. Granata, applicant's attorney:** the in the building the other structure they keep their tools and equipment that's the only thing that's there they take the tools and equipment put it in these service trucks the vehicles that they have there and they leave the site they come back in the evening and that's the only activity there during the day there are no deliveries there's no sales there's no customers that come to the to the site under D the applicant must address the concerns related to loading
+**[00:14:33](https://youtu.be/bdDizfKsZ_Q?t=873) Louis Granata, applicant's attorney:** the in the building the other structure they keep their tools and equipment that's the only thing that's there they take the tools and equipment put it in these service trucks the vehicles that they have there and they leave the site they come back in the evening and that's the only activity there during the day there are no deliveries there's no sales there's no customers that come to the to the site under D the applicant must address the concerns related to loading
 
 **[00:15:03](https://youtu.be/bdDizfKsZ_Q?t=903) Township Planner (Veena):** and unloading that's also there's no loading or unloading other than you have to understand that there have been numerous court violations and the zoning permit pending um and uh those are on hold until you get an approval from the board so the board should have a fair amount of idea as to are there any noise concerns because there were numerous complaints so that is that is precisely the reason why lighting was also an issue because the neighbor was constantly complaining about the over spill of light that that was one of the reasons why we
 
-**[00:15:49](https://youtu.be/bdDizfKsZ_Q?t=949) Mr. Granata, applicant's attorney:** Wanted the engineer to be here and again the the applicant testified there was no lighting on the site except we're on the home The site isn't lit as far as dust there's no dust all of that was testified to and Related to the board during his testimony There's no cutting in your subparagraphy. There's no cutting. There's no staining. There's no assembly. There's no equipment maintenance
+**[00:15:49](https://youtu.be/bdDizfKsZ_Q?t=949) Louis Granata, applicant's attorney:** Wanted the engineer to be here and again the the applicant testified there was no lighting on the site except we're on the home The site isn't lit as far as dust there's no dust all of that was testified to and Related to the board during his testimony There's no cutting in your subparagraphy. There's no cutting. There's no staining. There's no assembly. There's no equipment maintenance
 
 **[00:16:15](https://youtu.be/bdDizfKsZ_Q?t=975) Board Traffic Engineer Paul Desi:** Or the blue business activities according to that he testified according to the site plan that you provided there is lighting on site There is a key that says existing residential floodlight, and there's multiple on the site
 
-**[00:16:27](https://youtu.be/bdDizfKsZ_Q?t=987) Mr. Granata, applicant's attorney:** That's the lighting and he testified to that That's all the syrup That's when his trees moved he said there were no trees removed There's nothing to be replaced
+**[00:16:27](https://youtu.be/bdDizfKsZ_Q?t=987) Louis Granata, applicant's attorney:** That's the lighting and he testified to that That's all the syrup That's when his trees moved he said there were no trees removed There's nothing to be replaced
 
 **[00:16:51](https://youtu.be/bdDizfKsZ_Q?t=1011) Township Planner (Veena):** Under I the bedroom count he testified in in in response to the trees and the landscaping I remember having a discussion last time that since you're asking for a use variance would you be willing to work and provide some landscape buffer on the rear side where you have The commercial use because now you're in a residential zone, and that's where the maximum complaints came from
 
-**[00:17:20](https://youtu.be/bdDizfKsZ_Q?t=1040) Mr. Granata, applicant's attorney:** And the applicant testified he would be willing to do it whatever the board or the Your office requested he would put landscape And he gave you the bedroom count he gave you all those issues that you're underline he testified We were ready to prepare to proceed with the planner to address the planning issues But you said no you wanted the engineer here, so I have the engineer. So are there any engineering questions that we haven't addressed?
+**[00:17:20](https://youtu.be/bdDizfKsZ_Q?t=1040) Louis Granata, applicant's attorney:** And the applicant testified he would be willing to do it whatever the board or the Your office requested he would put landscape And he gave you the bedroom count he gave you all those issues that you're underline he testified We were ready to prepare to proceed with the planner to address the planning issues But you said no you wanted the engineer here, so I have the engineer. So are there any engineering questions that we haven't addressed?
 
 **[00:17:58](https://youtu.be/bdDizfKsZ_Q?t=1078) Unidentified:** Well, do you have any?
 
@@ -152,11 +152,11 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:19:16](https://youtu.be/bdDizfKsZ_Q?t=1156) Board Attorney Pat Varga:** Do you know if they're full cut off? Do you know if the lights are full cut off? What the temperature of the lights are? What the foot candles off the lights are? What the spillage is at the boundary line? No, sir. do you have any testimony that you can provide to explain to the board what the extent of this light is on the existing property to the extent it may or may not impact the neighboring property and what is the basis for that testimony that's what they're trying to get out of you so if you can explain the extent that there's you can explain to the extent that there's any lights on the property how many lights they are what the temperature of those lights are how it complies with the township's ordinances and how those lights may or may not affect the neighboring properties that is what the board needs to hear and the applicant testified there are two lights
 
-**[00:20:00](https://youtu.be/bdDizfKsZ_Q?t=1200) Mr. Granata, applicant's attorney:** one on each building for the residents it's it's there's more than two lights shown on this plan
+**[00:20:00](https://youtu.be/bdDizfKsZ_Q?t=1200) Louis Granata, applicant's attorney:** one on each building for the residents it's it's there's more than two lights shown on this plan
 
 **[00:20:07](https://youtu.be/bdDizfKsZ_Q?t=1207) Board Traffic Engineer Paul Desi:** there's one in the back you know there's four in the front two on the sides two on the back three on the two on the back and then one on the commercial building right and one on the residential shed, which I, yeah.
 
-**[00:20:27](https://youtu.be/bdDizfKsZ_Q?t=1227) Mr. Granata, applicant's attorney:** Well, there was no study done, and if the board requires a study as to the lights, the engineer will provide that. And as he testified, it was all residential lighting. It's nothing there to light up commercial activity at all.
+**[00:20:27](https://youtu.be/bdDizfKsZ_Q?t=1227) Louis Granata, applicant's attorney:** Well, there was no study done, and if the board requires a study as to the lights, the engineer will provide that. And as he testified, it was all residential lighting. It's nothing there to light up commercial activity at all.
 
 **[00:20:48](https://youtu.be/bdDizfKsZ_Q?t=1248) Board Traffic Engineer Paul Desi:** Okay, we just want to confirm if the residential lighting also casts lighting on to adjoining properties.
 
@@ -164,7 +164,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:21:06](https://youtu.be/bdDizfKsZ_Q?t=1266) Board Traffic Engineer Paul Desi:** I'd also like to get into talking a little bit about the parking set up here. There was no circulation plan provided. I just wanted to get some testimony regarding the parking spaces and the full gravel lot that is there.
 
-**[00:21:21](https://youtu.be/bdDizfKsZ_Q?t=1281) Mr. Granata, applicant's attorney:** The applicant indicated that there are four parking spaces on the plan.
+**[00:21:21](https://youtu.be/bdDizfKsZ_Q?t=1281) Louis Granata, applicant's attorney:** The applicant indicated that there are four parking spaces on the plan.
 
 **[00:21:30](https://youtu.be/bdDizfKsZ_Q?t=1290) Board Attorney Pat Varga:** Mr. Klee, I can't. I'm sorry, but I can't hear you.
 
@@ -182,7 +182,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:22:35](https://youtu.be/bdDizfKsZ_Q?t=1355) Robert Key, applicant's engineer:** No, that gate, from my understanding, is used operational to just put the garbage out once a week.
 
-**[00:22:42](https://youtu.be/bdDizfKsZ_Q?t=1362) Mr. Granata, applicant's attorney:** And the applicant testified for that. That's the only use for that gate is when we push out the garbage.
+**[00:22:42](https://youtu.be/bdDizfKsZ_Q?t=1362) Louis Granata, applicant's attorney:** And the applicant testified for that. That's the only use for that gate is when we push out the garbage.
 
 **[00:22:47](https://youtu.be/bdDizfKsZ_Q?t=1367) Robert Key, applicant's engineer:** And we've maintained a five-foot setback to the parking spots to be designated, so that there was no problem with the use of the gate for putting the garbage out. That's where the garbage pickup is on Park Avenue.
 
@@ -196,33 +196,33 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:23:49](https://youtu.be/bdDizfKsZ_Q?t=1429) Township Planner (Veena):** right? So once in that five-foot buffer you have added landscaping, how are you going to open and close the gate? There can be either one of the two, right?
 
-**[00:23:58](https://youtu.be/bdDizfKsZ_Q?t=1438) Mr. Granata, applicant's attorney:** Well, that's the gate that runs along the property line.
+**[00:23:58](https://youtu.be/bdDizfKsZ_Q?t=1438) Louis Granata, applicant's attorney:** Well, that's the gate that runs along the property line.
 
 **[00:24:02](https://youtu.be/bdDizfKsZ_Q?t=1442) Board Traffic Engineer Paul Desi:** We're saying that you agreed to put landscaping in that five-foot buffer, and then if you put landscaping in the five-foot buffer, that five-foot buffer is now in between the gate and the designated parking area. only where the gate is yes but then if you put landscaping there how would you
 
-**[00:24:23](https://youtu.be/bdDizfKsZ_Q?t=1463) Mr. Granata, applicant's attorney:** access that gate okay certainly wouldn't be planting trees in front of the gate
+**[00:24:23](https://youtu.be/bdDizfKsZ_Q?t=1463) Louis Granata, applicant's attorney:** access that gate okay certainly wouldn't be planting trees in front of the gate
 
 **[00:24:35](https://youtu.be/bdDizfKsZ_Q?t=1475) Township Planner (Veena):** you wouldn't be able to use the gate I mean in all fairness you're asking for a use variance right so when when you're asking for a use variance you you have to show the positive and the negative criterias that was one of the reason why we asked for let me finish that's the reason why we asked for the landscaping so I think it's a legit question to ask that you committed to adding landscaping but there is a gate there you're saying the gate is going to be used to put the trash out so how limited or how much is the landscaping I would want to see that or what type of shrubbies proposed again you are asking for a use variance on a use that has existed 20 years true but there have been there have been numerous complaints
 
-**[00:25:29](https://youtu.be/bdDizfKsZ_Q?t=1529) Mr. Granata, applicant's attorney:** and that is why you're here so you have to we're unaware of any numerous
+**[00:25:29](https://youtu.be/bdDizfKsZ_Q?t=1529) Louis Granata, applicant's attorney:** and that is why you're here so you have to we're unaware of any numerous
 
 **[00:25:35](https://youtu.be/bdDizfKsZ_Q?t=1535) Township Planner (Veena):** complaints. We are aware of one complaint. I have emails where the resident has been complaining to us. I recently received a court enforcement officer asking me what's the status. So I just want the professional. I know the applicant testified but the applicant is not a professional. I would rather want the professional to testify if there is lighting. What's the spillage? If you have deliveries coming there and there is no loading area you're asking for a variance how does the truck circulate within the site if you're proposing landscaping and there is a hurdle there's a gate there then how is it going to be without seeing all that and without hearing the professional testimony how do you expect the board to take a new informed decision we agreed to provide you with a
 
-**[00:26:25](https://youtu.be/bdDizfKsZ_Q?t=1585) Mr. Granata, applicant's attorney:** landscape plan. Okay. We agreed to give you the information with regard to the lighting. We don't have an answer until we have the plans prepared. Sure. So it's subject to those items that you're asking about. So should the board act
+**[00:26:25](https://youtu.be/bdDizfKsZ_Q?t=1585) Louis Granata, applicant's attorney:** landscape plan. Okay. We agreed to give you the information with regard to the lighting. We don't have an answer until we have the plans prepared. Sure. So it's subject to those items that you're asking about. So should the board act
 
 **[00:26:44](https://youtu.be/bdDizfKsZ_Q?t=1604) Township Planner (Veena):** favorably, I would say that the applicant should provide a landscape plan. We do want to see the lighting because there were a lot of complaints on the lighting.
 
 **[00:26:55](https://youtu.be/bdDizfKsZ_Q?t=1615) Board Traffic Engineer Paul Desi:** Are we going to deal with the traffic at all? Yes. I'm sorry? Are we going to deal with the traffic issue? Yes, the traffic expert. Very good. Any other questions about it? Well, we're going to find out. Also, another thing I wanted to ask about is the dumpster on site. What is the purpose of the dumpster? Will there be pickups with the dumpster? Is it used for refuse, recycling?
 
-**[00:27:16](https://youtu.be/bdDizfKsZ_Q?t=1636) Mr. Granata, applicant's attorney:** the applicant also testified to that the dumpster is there it's a pickup once a month
+**[00:27:16](https://youtu.be/bdDizfKsZ_Q?t=1636) Louis Granata, applicant's attorney:** the applicant also testified to that the dumpster is there it's a pickup once a month
 
 **[00:27:22](https://youtu.be/bdDizfKsZ_Q?t=1642) Board Traffic Engineer Paul Desi:** and how does the truck access the site what's the circulation for that do they do it during
 
-**[00:27:27](https://youtu.be/bdDizfKsZ_Q?t=1647) Mr. Granata, applicant's attorney:** business hours the traffic engineer will give you that okay any other engineering questions
+**[00:27:27](https://youtu.be/bdDizfKsZ_Q?t=1647) Louis Granata, applicant's attorney:** business hours the traffic engineer will give you that okay any other engineering questions
 
 **[00:27:46](https://youtu.be/bdDizfKsZ_Q?t=1666) Zoning Board Chairman James Sullivan:** I have nothing further for this we go to the board for now sure I'll start down on
 
-**[00:27:52](https://youtu.be/bdDizfKsZ_Q?t=1672) Mr. Granata, applicant's attorney:** my left what would go into the dumpster the applicant testified that when they come back from job sites that they have sawdust or pieces of wood that goes into
+**[00:27:52](https://youtu.be/bdDizfKsZ_Q?t=1672) Louis Granata, applicant's attorney:** my left what would go into the dumpster the applicant testified that when they come back from job sites that they have sawdust or pieces of wood that goes into
 
 **[00:28:06](https://youtu.be/bdDizfKsZ_Q?t=1686) Zoning Board Member Catherine Furnbach:** would there be carpeting or anything like that said no
 
@@ -230,31 +230,31 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:28:27](https://youtu.be/bdDizfKsZ_Q?t=1707) Zoning Board Member Dolores Gomez:** I questioned the applicant the last time regarding the dumpster, and he did indicate that there was carpet that was going in there, and I then said to him, "How do you handle wet carpet when it stinks? Do you have a cover for it?" He said, "No." Will it be covered?
 
-**[00:28:42](https://youtu.be/bdDizfKsZ_Q?t=1722) Mr. Granata, applicant's attorney:** I don't recall that.
+**[00:28:42](https://youtu.be/bdDizfKsZ_Q?t=1722) Louis Granata, applicant's attorney:** I don't recall that.
 
 **[00:28:45](https://youtu.be/bdDizfKsZ_Q?t=1725) Zoning Board Member Dolores Gomez:** That was what I asked him, and that's his statement back to me.
 
-**[00:28:49](https://youtu.be/bdDizfKsZ_Q?t=1729) Mr. Granata, applicant's attorney:** Whatever dumpster he orders will be covered.
+**[00:28:49](https://youtu.be/bdDizfKsZ_Q?t=1729) Louis Granata, applicant's attorney:** Whatever dumpster he orders will be covered.
 
 **[00:28:52](https://youtu.be/bdDizfKsZ_Q?t=1732) Zoning Board Member Dolores Gomez:** Okay, thank you.
 
 **[00:28:55](https://youtu.be/bdDizfKsZ_Q?t=1735) Zoning Board Member Carmela Spinelli:** I just have a question regarding the dumpster. You indicate here that it's picked up one time per month. Is he willing, like, why one time per month? Can that go semi-monthly? Can it go weekly? I just, I think, depending upon what's there and how long it sits there, And really, that's an unknown, because you could put it there, it could pour. We've had nothing but rain. So you could put it there, it could be sunny for two weeks, you could put it there, and then it could rain for two weeks. And we all know what happens to carpet and things like that when it gets wet. Is there some provision that he could either get rid of that somewhere else so there's not a dumpster on a residential property, or can he have that particular dumpster, maybe a smaller one, picked up more regularly?
 
-**[00:29:43](https://youtu.be/bdDizfKsZ_Q?t=1783) Mr. Granata, applicant's attorney:** If you'll recall, the applicant testified that over the years that he's been there, that's all he can use. The dumpster doesn't fill up that quickly. It's small enough to handle the excess that he picks up from the jobs, and he puts it there. And once a month, the dumpster gets filled or is removed.
+**[00:29:43](https://youtu.be/bdDizfKsZ_Q?t=1783) Louis Granata, applicant's attorney:** If you'll recall, the applicant testified that over the years that he's been there, that's all he can use. The dumpster doesn't fill up that quickly. It's small enough to handle the excess that he picks up from the jobs, and he puts it there. And once a month, the dumpster gets filled or is removed.
 
 **[00:30:07](https://youtu.be/bdDizfKsZ_Q?t=1807) Zoning Board Member Carmela Spinelli:** And he can't get a smaller one or have it picked up more than once because...
 
-**[00:30:11](https://youtu.be/bdDizfKsZ_Q?t=1811) Mr. Granata, applicant's attorney:** Certainly, but to have it picked up four times a month and there's nothing in it is, you know, it's a business decision. He will remove the dumpster when it's necessary to be removed.
+**[00:30:11](https://youtu.be/bdDizfKsZ_Q?t=1811) Louis Granata, applicant's attorney:** Certainly, but to have it picked up four times a month and there's nothing in it is, you know, it's a business decision. He will remove the dumpster when it's necessary to be removed.
 
 **[00:30:25](https://youtu.be/bdDizfKsZ_Q?t=1825) Zoning Board Member Carmela Spinelli:** Except for the homeowner that's smelling the moldy carpet. That's my concern is that we don't, it's an unknown. So I understand his point. You're not going to just tip a dumpster for that. Is there another option where he could get, say, rid of carpet where it's not?
 
-**[00:30:42](https://youtu.be/bdDizfKsZ_Q?t=1842) Mr. Granata, applicant's attorney:** Well, he's going to provide a covered dumpster. And if there's anything that has to be removed, he will remove it. He testified to that.
+**[00:30:42](https://youtu.be/bdDizfKsZ_Q?t=1842) Louis Granata, applicant's attorney:** Well, he's going to provide a covered dumpster. And if there's anything that has to be removed, he will remove it. He testified to that.
 
 **[00:30:51](https://youtu.be/bdDizfKsZ_Q?t=1851) Unidentified:** Okay. Mr. Scott. No, thank you. Ms. Andrews. Yeah.
 
 **[00:30:58](https://youtu.be/bdDizfKsZ_Q?t=1858) Zoning Board Member Rosanne Andrews:** Go ahead. Going back to the dumpster, he said specifically that when they cut up carpets when they're doing the flooring they bring the carpeting back and put it in the dumpster i had asked because the um the doors on the park avenue are eight feet which is enough for a car to come through how is the dumpster removed he said that is not used by a driveway that no traffic goes through there so how does the dumpster the contents of the dumpster get into the vehicle that is going to take it away.
 
-**[00:31:38](https://youtu.be/bdDizfKsZ_Q?t=1898) Mr. Granata, applicant's attorney:** The traffic engineer will testify if a dumpster is left there
+**[00:31:38](https://youtu.be/bdDizfKsZ_Q?t=1898) Louis Granata, applicant's attorney:** The traffic engineer will testify if a dumpster is left there
 
 **[00:31:42](https://youtu.be/bdDizfKsZ_Q?t=1902) Zoning Board Member Rosanne Andrews:** by a truck, it's picked up by the truck. Yes, but how does the dumpster get to the truck?
 
@@ -262,11 +262,11 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:31:50](https://youtu.be/bdDizfKsZ_Q?t=1910) Zoning Board Member Rosanne Andrews:** circulation plan. Into the driveway.
 
-**[00:31:53](https://youtu.be/bdDizfKsZ_Q?t=1913) Mr. Granata, applicant's attorney:** The traffic engineer will testify for that issue.
+**[00:31:53](https://youtu.be/bdDizfKsZ_Q?t=1913) Louis Granata, applicant's attorney:** The traffic engineer will testify for that issue.
 
 **[00:31:58](https://youtu.be/bdDizfKsZ_Q?t=1918) Zoning Board Member Rosanne Andrews:** Okay, but Definitely, a carpet was definitely mentioned that it goes into the dumpster, and the dumpster was not covered.
 
-**[00:32:06](https://youtu.be/bdDizfKsZ_Q?t=1926) Mr. Granata, applicant's attorney:** Thank you. Well, as, nothing.
+**[00:32:06](https://youtu.be/bdDizfKsZ_Q?t=1926) Louis Granata, applicant's attorney:** Thank you. Well, as, nothing.
 
 **[00:32:14](https://youtu.be/bdDizfKsZ_Q?t=1934) Zoning Board Chairman James Sullivan:** What he did say on the record was that it's a 15-yard dumpster, provided by Sedano, who's a local carter, and it's changed once a month. I've rarely seen them covered. I'm sorry? I've rarely seen a 15-yarder covered when they're on property because they're useless when they're covered. The only way they get covered is they come and take them off on a roll-off. So we'd like to know how the roll-off gets in there and handles that. I have nothing else. Anybody on the dais from the professionals have anything? You bring your next witness up, Mr. Granada.
 
@@ -338,11 +338,11 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:42:50](https://youtu.be/bdDizfKsZ_Q?t=2570) Zoning Board Member Leon Scogno:** I think that's what's testified. Yeah, they come from New York, they get in the car, and then they go. So why do you even come for the car? Why don't you take the car with you? Why do you have to have it there? And then coming back, you have to unload the carpet and all that? What time is that?
 
-**[00:43:08](https://youtu.be/bdDizfKsZ_Q?t=2588) Mr. Granata, applicant's attorney:** Usually it's not something that the applicant testified, that's not something that happens every day. It depends on the job. And if there's carpet on occasion, that's what they do with the carpet. It's not that they're removing carpet every day and coming back and every day that they've got garbage that they're going to put in a dumpster. He testified that when they need it, they put it in the dumpster.
+**[00:43:08](https://youtu.be/bdDizfKsZ_Q?t=2588) Louis Granata, applicant's attorney:** Usually it's not something that the applicant testified, that's not something that happens every day. It depends on the job. And if there's carpet on occasion, that's what they do with the carpet. It's not that they're removing carpet every day and coming back and every day that they've got garbage that they're going to put in a dumpster. He testified that when they need it, they put it in the dumpster.
 
 **[00:43:32](https://youtu.be/bdDizfKsZ_Q?t=2612) Zoning Board Member Leon Scogno:** Whether it's flooring or carpet, there's going to be some type of noise there for the residents to hear. And that's what the lights are there for when you get back late.
 
-**[00:43:45](https://youtu.be/bdDizfKsZ_Q?t=2625) Mr. Granata, applicant's attorney:** Well, it depends on the time of year, I guess, with the lights. And he said that they're done by 5 o'clock, which is normal for any business, I assume, in the bridge. Okay, well. There's one or two trucks that came back, and they get into their vehicle, and they leave. That's what he testified to. There's no other activity.
+**[00:43:45](https://youtu.be/bdDizfKsZ_Q?t=2625) Louis Granata, applicant's attorney:** Well, it depends on the time of year, I guess, with the lights. And he said that they're done by 5 o'clock, which is normal for any business, I assume, in the bridge. Okay, well. There's one or two trucks that came back, and they get into their vehicle, and they leave. That's what he testified to. There's no other activity.
 
 **[00:44:09](https://youtu.be/bdDizfKsZ_Q?t=2649) Zoning Board Chairman James Sullivan:** Mr. Taylor, just for the record, there is no traffic whatsoever that goes back out onto the Park Avenue on the rear side.
 
@@ -352,11 +352,11 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:44:31](https://youtu.be/bdDizfKsZ_Q?t=2671) Zoning Board Member Rosanne Andrews:** Yes, I was just wondering, were all the neighbors notified within the area with regards to the application for a variant? Absolutely.
 
-**[00:44:40](https://youtu.be/bdDizfKsZ_Q?t=2680) Mr. Granata, applicant's attorney:** You could not take jurisdiction unless they were.
+**[00:44:40](https://youtu.be/bdDizfKsZ_Q?t=2680) Louis Granata, applicant's attorney:** You could not take jurisdiction unless they were.
 
 **[00:44:42](https://youtu.be/bdDizfKsZ_Q?t=2682) Zoning Board Member Rosanne Andrews:** They were all notified ahead of time.
 
-**[00:44:44](https://youtu.be/bdDizfKsZ_Q?t=2684) Mr. Granata, applicant's attorney:** And we've advertised it in the newspaper.
+**[00:44:44](https://youtu.be/bdDizfKsZ_Q?t=2684) Louis Granata, applicant's attorney:** And we've advertised it in the newspaper.
 
 **[00:44:46](https://youtu.be/bdDizfKsZ_Q?t=2686) Zoning Board Member Rosanne Andrews:** Okay, then may I ask a question? Sure. Go right ahead. You said that there were more than one neighbor complaint? I remember at the first time that they showed here, it was supposed to be one of the neighbors.
 
@@ -372,11 +372,11 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:45:40](https://youtu.be/bdDizfKsZ_Q?t=2740) Township Planner (Veena):** Noise, light, and dust.
 
-**[00:45:45](https://youtu.be/bdDizfKsZ_Q?t=2745) Mr. Granata, applicant's attorney:** I'm sorry, but there were never any noise complaints that were filed against the applicant. Maybe not a fish
+**[00:45:45](https://youtu.be/bdDizfKsZ_Q?t=2745) Louis Granata, applicant's attorney:** I'm sorry, but there were never any noise complaints that were filed against the applicant. Maybe not a fish
 
 **[00:45:54](https://youtu.be/bdDizfKsZ_Q?t=2754) Township Planner (Veena):** We did get phone calls, but I think it was one neighbor probably who who is set with the use itself But I'm I did receive myself. I have received complaint
 
-**[00:46:06](https://youtu.be/bdDizfKsZ_Q?t=2766) Mr. Granata, applicant's attorney:** I believe the applicant testified that this all came about because one neighbor. It's no longer there
+**[00:46:06](https://youtu.be/bdDizfKsZ_Q?t=2766) Louis Granata, applicant's attorney:** I believe the applicant testified that this all came about because one neighbor. It's no longer there
 
 **[00:46:14](https://youtu.be/bdDizfKsZ_Q?t=2774) Zoning Board Chairman James Sullivan:** Anybody else have a question for this witness? Mr. Taylor.
 
@@ -390,7 +390,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:47:36](https://youtu.be/bdDizfKsZ_Q?t=2856) Board Attorney Pat Varga:** Thank you very much. So just for those members of the public, the application can be carried on November 5th without any further notice there. notice there, you do need a motion. Thank you, Mr. Grinata and your professionals.
 
-**[00:47:51](https://youtu.be/bdDizfKsZ_Q?t=2871) Mr. Granata, applicant's attorney:** Have a good holiday weekend. You as well.
+**[00:47:51](https://youtu.be/bdDizfKsZ_Q?t=2871) Louis Granata, applicant's attorney:** Have a good holiday weekend. You as well.
 
 **[00:47:56](https://youtu.be/bdDizfKsZ_Q?t=2876) Zoning Board Chairman James Sullivan:** All right. You don't have to set up. Oh, you're already doing it. Which one are you on? DeRocca and Home and Dream, okay. Very good. All right, we go to 17-Dish 2023Z, that's Northwood Manor at Old Bridge LLC. This is the R120 Zone Low Dense Severe Environmental Constraints Residential Zone. This is Block 8005, Lot 4.11, Physical Location. Here's Jake Brown Road. is multi-family residential the applicants proposing construct two three-story multi-family residential apartment buildings one building will contain eight units the other building will contain 22 units seeking a major preliminary and final site plan brian chukaski esquire
 

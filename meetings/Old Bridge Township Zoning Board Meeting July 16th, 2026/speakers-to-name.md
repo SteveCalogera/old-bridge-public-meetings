@@ -105,7 +105,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 42: "… If you could just briefly to go over your professional qualifications and confirm that your planning license is active?"
   - **[01:30:49]** "- Yes, I am a member of AICP and my planner's license is current. My company is SWIC, Stahl & McGurk, which was started in 2019. I have since appeared before multiple boards throughout New Jersey, including this board."
 
-## Speaker 8: Zoning Board Attorney (Mr. Buckley)
+## Speaker 8: Zoning Board Attorney Martin Buckley
 4.8 min of speech, 19 paragraphs, first at 00:10:14. Name source: names.json.
 
 - just before, Speaker 1: "… buckley oh by the way martin buckley esquire uh council to the board this evening uh this is a resolution of the zoning"
@@ -125,7 +125,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 1: "…And it was a break room, I guess? Yeah. All right, thank you. That's all I have."
   - **[01:09:35]** "So, Mr. Suwan, what you're saying is that if we approve this, it's a rental property, Regardless if it's a professional person or not, we're just approving a rental property. Now, we talked about, is children involved? So it's a rental property you'll have to allow children."
 
-## Speaker 21: Mr. Granada, applicant's attorney
+## Speaker 21: Louis Granata, applicant's attorney
 4.3 min of speech, 29 paragraphs, first at 00:25:19. Name source: names.json.
 
 - just before, Speaker 1: "…That is the board rule, so you can waive that rule and you can take on your own for the, I guess, through the media."

@@ -83,7 +83,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 13: "…equirements is 50 feet. It's the rear, not the side. Rear, not the side. Correct, yeah. I see. What is the side setback?"
   - **[01:44:42]** "The side setback that we're proposing? Yeah. Bear with me a second. I'll pull it up here. uh side setback is i think 27 feet whereas we need 25 feet so we're compliant"
 
-## Speaker 20: Dante Alferi, applicant's attorney
+## Speaker 20: Dante Alfieri, applicant's attorney
 3.3 min of speech, 20 paragraphs, first at 00:24:32. Name source: names.json.
 
 - just before, Speaker 4: "…iminary and final site plan with a c variance uh represented by salvatore alferri esq good evening good evening chairman"

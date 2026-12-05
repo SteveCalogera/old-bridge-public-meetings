@@ -13,7 +13,7 @@
 - Township Planner (Veena) (1,066 words)
 - John DuPont, applicant's engineer (990 words)
 - Araiz Spall (applicant) (750 words)
-- Zoning Board Attorney Joe McKeown (512 words)
+- Zoning Board Attorney Joseph Mackolin (512 words)
 - Zoning Board Member Leon Scogno (419 words)
 - Zoning Officer Daniel Holihan (323 words)
 - Zoning Board Member Rosanne Andrews (229 words)
@@ -45,7 +45,7 @@
 
 **[00:08:55](https://youtu.be/dQ-w5DgMnbk?t=535) Zoning Board Chairman James Sullivan:** This meeting is being televised on OBTV Channel 15 here within the township. Simultaneously, it's also being sent out over YouTube Live. You can always refer back to those meetings on YouTube. This evening of counsel is Mr. Joe McKeown. He's seated to my right and your left from the Dasty firm. Dan Hollihan filling in for our normal secretary this evening. Would you please swear in our professionals for the evening, Mr. McIlwain. Please rise. Please state your names. Thank you both. Mr. Howland is the Zoning Officer for the Tenantship, and for those that may not know, Ms. Sawan is the planning profession for the Tenantship. Okay. We've gone to that. to that, we have a couple C variances, and then we're going to have one major application. If anyone is here on any of the last three on the agenda, they're not going to be heard, and I'll read them into the record quickly. 23-2025Z, that's BJ's Wholesale Club, located on US 9. They're seeking major preliminary and final site plan with C and D variances. They're looking to put in, I believe, additional gas dispensers on the property. Not going to be heard this evening. That matter has been postponed. It will be on the agenda July 16, 2026. Once again, will not be heard this evening. 32-2025Z, Hazel Bell NE, I'm assuming that stands for Northeast, LLC, Zone EDO3, physical locations 1300, U.S. Highway 9. They're seeking major preliminary and final site plan with C&E variants, applicants proposing a drive-thru fast food restaurant. That application has been adjourned to the public for a hearing on August 6th, 2026, without further notice. If you're here on that matter, it will not be heard this evening. Finally, 63-2025Z, Sophie's Taqueria. That's Block 15506, Lot 7.1 on US 9. They're seeking C variants for painted signage. Applicants seeking the approval for existing painted signs located on the restaurant. That application has been adjourned to the public hearing on August 20th, 2026, without further notice, once again, not to be heard this evening. That would move us on to we have two C variants and there will be one other application beyond that. I'll call them in order. 03-2026Z Joseph Sabatino, Josephine Sabatino, I'm sorry. That's Block 5003, Lot 9, 19 Brewster Circle on all bridges for concrete patio, or there's some multiple C variances. This is a continuation of the matter. Applicants seeking to legitimize the concrete patio in the rear of the yard. Sabatino. Board Attorney, I'll sway you in.
 
-**[00:11:59](https://youtu.be/dQ-w5DgMnbk?t=719) Zoning Board Attorney Joe McKeown:** Thank you. Do you swear or affirm to tell the whole truth to help again? And state your full name and spell your last, please. Spell your last, please.
+**[00:11:59](https://youtu.be/dQ-w5DgMnbk?t=719) Zoning Board Attorney Joseph Mackolin:** Thank you. Do you swear or affirm to tell the whole truth to help again? And state your full name and spell your last, please. Spell your last, please.
 
 **[00:12:13](https://youtu.be/dQ-w5DgMnbk?t=733) Josephine Sabatino (applicant):** Thank you. Green, it's on. Okay, good now.
 
@@ -119,7 +119,7 @@
 
 **[00:18:56](https://youtu.be/dQ-w5DgMnbk?t=1136) Zoning Board Chairman James Sullivan:** All right, the next matter is 05-2026-Z, John Rodriguez. This is Block 18044, Lot 14, 21 Stony Brook Drive is a physical location. This is for proposing to expand the current driveway to the property line. Mr. Rodriguez, counsel will put you under both again.
 
-**[00:19:24](https://youtu.be/dQ-w5DgMnbk?t=1164) Zoning Board Attorney Joe McKeown:** Do you swear or affirm to tell the whole truth and nothing but the truth of the gun? I do. And state your full name and spell your last name.
+**[00:19:24](https://youtu.be/dQ-w5DgMnbk?t=1164) Zoning Board Attorney Joseph Mackolin:** Do you swear or affirm to tell the whole truth and nothing but the truth of the gun? I do. And state your full name and spell your last name.
 
 **[00:19:33](https://youtu.be/dQ-w5DgMnbk?t=1173) John Rodriguez (applicant):** John Rodriguez, R-O-D-R-I-G-U-E-S.
 
@@ -167,7 +167,7 @@
 
 **[00:27:13](https://youtu.be/dQ-w5DgMnbk?t=1633) Zoning Board Chairman James Sullivan:** Mr. DuPont, board attorney, will swear you in.
 
-**[00:27:21](https://youtu.be/dQ-w5DgMnbk?t=1641) Zoning Board Attorney Joe McKeown:** You raise your hand. Do you swear or affirm to tell the whole truth through open gun? I do. Thank you. And state your full name and spell your last, please. John DuPont, D-U capital P-O-N-T.
+**[00:27:21](https://youtu.be/dQ-w5DgMnbk?t=1641) Zoning Board Attorney Joseph Mackolin:** You raise your hand. Do you swear or affirm to tell the whole truth through open gun? I do. Thank you. And state your full name and spell your last, please. John DuPont, D-U capital P-O-N-T.
 
 **[00:27:31](https://youtu.be/dQ-w5DgMnbk?t=1651) Zoning Board Chairman James Sullivan:** All yours, Mr. .
 
@@ -269,7 +269,7 @@
 
 **[00:42:30](https://youtu.be/dQ-w5DgMnbk?t=2550) Zoning Board Chairman James Sullivan:** All right, thank you. I have nothing else. Counselor, did you have something? I did. I thought so.
 
-**[00:42:37](https://youtu.be/dQ-w5DgMnbk?t=2557) Zoning Board Attorney Joe McKeown:** Thank you, Chairman. Well, you were kicking me. That's fine. Um, so you testified that if, um, the board required you to remove some of the asphalt to meet the minimum landscape area ratio, you could do that, correct? Correct. And what is your current, uh, landscape ratio?
+**[00:42:37](https://youtu.be/dQ-w5DgMnbk?t=2557) Zoning Board Attorney Joseph Mackolin:** Thank you, Chairman. Well, you were kicking me. That's fine. Um, so you testified that if, um, the board required you to remove some of the asphalt to meet the minimum landscape area ratio, you could do that, correct? Correct. And what is your current, uh, landscape ratio?
 
 **[00:42:58](https://youtu.be/dQ-w5DgMnbk?t=2578) John DuPont, applicant's engineer:** It's 0.34.
 
@@ -277,7 +277,7 @@
 
 **[00:43:17](https://youtu.be/dQ-w5DgMnbk?t=2597) Jared Pape, applicant's attorney:** but perhaps just to answer just for those that would be helpful yeah sure
 
-**[00:43:30](https://youtu.be/dQ-w5DgMnbk?t=2610) Zoning Board Attorney Joe McKeown:** Thank you Chairman, would you raise your right hand? Can you state your full name and spell your last name?
+**[00:43:30](https://youtu.be/dQ-w5DgMnbk?t=2610) Zoning Board Attorney Joseph Mackolin:** Thank you Chairman, would you raise your right hand? Can you state your full name and spell your last name?
 
 **[00:43:42](https://youtu.be/dQ-w5DgMnbk?t=2622) Christopher Malloy, applicant's architect:** Christopher Malloy, M-A-L-L-O-Y.
 
@@ -303,11 +303,11 @@
 
 **[00:45:37](https://youtu.be/dQ-w5DgMnbk?t=2737) Christopher Malloy, applicant's architect:** There's a crawl space. Spinelli?
 
-**[00:45:50](https://youtu.be/dQ-w5DgMnbk?t=2750) Zoning Board Attorney Joe McKeown:** The proposed square footage, what is it?
+**[00:45:50](https://youtu.be/dQ-w5DgMnbk?t=2750) Zoning Board Attorney Joseph Mackolin:** The proposed square footage, what is it?
 
 **[00:45:57](https://youtu.be/dQ-w5DgMnbk?t=2757) Christopher Malloy, applicant's architect:** Give me one second.
 
-**[00:46:03](https://youtu.be/dQ-w5DgMnbk?t=2763) Zoning Board Attorney Joe McKeown:** Would it be 1,598? Yes. That's it.
+**[00:46:03](https://youtu.be/dQ-w5DgMnbk?t=2763) Zoning Board Attorney Joseph Mackolin:** Would it be 1,598? Yes. That's it.
 
 **[00:46:12](https://youtu.be/dQ-w5DgMnbk?t=2772) Zoning Board Chairman James Sullivan:** Mr. Wan, did you have any questions of the architect? Mr. Holley, any? No? Thank you.
 
@@ -315,11 +315,11 @@
 
 **[00:46:30](https://youtu.be/dQ-w5DgMnbk?t=2790) Jared Pape, applicant's attorney:** We'll have Allison Coffin as our next and final witness.
 
-**[00:46:42](https://youtu.be/dQ-w5DgMnbk?t=2802) Zoning Board Attorney Joe McKeown:** Do you swear or affirm to tell the whole truth to help you come? Yes, I do. Thank you very much. State your full name and spell your last name.
+**[00:46:42](https://youtu.be/dQ-w5DgMnbk?t=2802) Zoning Board Attorney Joseph Mackolin:** Do you swear or affirm to tell the whole truth to help you come? Yes, I do. Thank you very much. State your full name and spell your last name.
 
 **[00:46:49](https://youtu.be/dQ-w5DgMnbk?t=2809) Allison Coffin, applicant's planner:** Allison Coffin, C-O-F-F-I-N.
 
-**[00:46:51](https://youtu.be/dQ-w5DgMnbk?t=2811) Zoning Board Attorney Joe McKeown:** What do you share with the board your congratulations?
+**[00:46:51](https://youtu.be/dQ-w5DgMnbk?t=2811) Zoning Board Attorney Joseph Mackolin:** What do you share with the board your congratulations?
 
 **[00:46:53](https://youtu.be/dQ-w5DgMnbk?t=2813) Allison Coffin, applicant's planner:** I'm a licensed professional planner in the state of New Jersey. I'm certified by the American Institute of Certified Planners. I'm employed by James W. Higgins Associates. We're out of Ocean Township. I have appeared here a few times over the last 20 years.
 
@@ -385,7 +385,7 @@
 
 **[01:00:20](https://youtu.be/dQ-w5DgMnbk?t=3620) Unidentified:** Mrs. Andrews?
 
-**[01:00:24](https://youtu.be/dQ-w5DgMnbk?t=3624) Zoning Board Attorney Joe McKeown:** Counselor? Your engineer testified that the applicant would be amenable to removing one of the spaces to meet the LAR. Could the site handle the reduction in parking spaces? And would it be your testimony that it would still meet the parking requirement if that parking space was removed?
+**[01:00:24](https://youtu.be/dQ-w5DgMnbk?t=3624) Zoning Board Attorney Joseph Mackolin:** Counselor? Your engineer testified that the applicant would be amenable to removing one of the spaces to meet the LAR. Could the site handle the reduction in parking spaces? And would it be your testimony that it would still meet the parking requirement if that parking space was removed?
 
 **[01:00:52](https://youtu.be/dQ-w5DgMnbk?t=3652) Allison Coffin, applicant's planner:** I think, I don't want to step on our engineer's toes, but I think it may be possible to remove some of the asphalt without reducing the number of parking spaces. Looking at the site plan, there is an area that is striped for a handicapped stall. That would not be necessary for a single-family home. So that area of striping could be eliminated. We could still have three parking spaces.
 
@@ -405,7 +405,7 @@
 
 **[01:02:34](https://youtu.be/dQ-w5DgMnbk?t=3754) Jared Pape, applicant's attorney:** Thank you. So perhaps you could introduce yourself and your title or be sworn first.
 
-**[01:02:41](https://youtu.be/dQ-w5DgMnbk?t=3761) Zoning Board Attorney Joe McKeown:** Raise your hand. Thank you. Do you swear or affirm to tell the whole truth? So hope you can. I do. And would you state your full name and spell your last?
+**[01:02:41](https://youtu.be/dQ-w5DgMnbk?t=3761) Zoning Board Attorney Joseph Mackolin:** Raise your hand. Thank you. Do you swear or affirm to tell the whole truth? So hope you can. I do. And would you state your full name and spell your last?
 
 **[01:02:47](https://youtu.be/dQ-w5DgMnbk?t=3767) Araiz Spall (applicant):** Aray Spall, S-P-A-L-L. A-R-A-I-Z.
 
@@ -459,11 +459,11 @@
 
 **[01:10:20](https://youtu.be/dQ-w5DgMnbk?t=4220) Zoning Board Chairman James Sullivan:** Okay, thank you.
 
-**[01:10:22](https://youtu.be/dQ-w5DgMnbk?t=4222) Zoning Board Attorney Joe McKeown:** Thank you chairman no questions for me. I don't have anything mr.
+**[01:10:22](https://youtu.be/dQ-w5DgMnbk?t=4222) Zoning Board Attorney Joseph Mackolin:** Thank you chairman no questions for me. I don't have anything mr.
 
 **[01:10:34](https://youtu.be/dQ-w5DgMnbk?t=4234) Zoning Board Chairman James Sullivan:** Correct when I get the public question sure that's okay with you this is a 15 15-2025 is either physical location here, it's 34-35, changing a PD-01 zone into residential usage. Anyone here in the courtroom wish to be heard on this matter? Come on up, ma'am. Yes, you can come on up. Mr. Pape, is that -- that's on, right? This one's on, yeah. Hold on. You can come through. before you testify to anything the board attorney is going to swear you in okay
 
-**[01:11:17](https://youtu.be/dQ-w5DgMnbk?t=4277) Zoning Board Attorney Joe McKeown:** because this is a quasi-judicial body yes and would you state your full name And spell your last.
+**[01:11:17](https://youtu.be/dQ-w5DgMnbk?t=4277) Zoning Board Attorney Joseph Mackolin:** because this is a quasi-judicial body yes and would you state your full name And spell your last.
 
 **[01:11:29](https://youtu.be/dQ-w5DgMnbk?t=4289) Inshira Oseghale (public comment):** And Shira Osegale. And spell your last. O-S-E-G-H-A-L-E. I-N-S-H-I-R-A.
 
@@ -511,11 +511,11 @@
 
 **[01:23:07](https://youtu.be/dQ-w5DgMnbk?t=4987) Zoning Board Chairman James Sullivan:** Fernbach? Here. And Chairman Sullivan? I am here. We have just a couple of resolutions to get through board and then we'll refer to adjournment uh first resolution is oh three 2026 z josephine
 
-**[01:23:21](https://youtu.be/dQ-w5DgMnbk?t=5001) Zoning Board Attorney Joe McKeown:** sabatino c variants mr mackerel thank you chairman this is granting application for bulk variance um for property 19 um rooster circle uh block 5003 lot nine this is for a three foot yard setback three foot yard setback is required sorry i am mistaken um she the applicant will comply with the setback of three feet for the side yard the applicant is required uh requiring a zero foot rear yard setback where three is required um which the board has granted in addition to a landscape area ratio of 17.38 where 50 is
+**[01:23:21](https://youtu.be/dQ-w5DgMnbk?t=5001) Zoning Board Attorney Joseph Mackolin:** sabatino c variants mr mackerel thank you chairman this is granting application for bulk variance um for property 19 um rooster circle uh block 5003 lot nine this is for a three foot yard setback three foot yard setback is required sorry i am mistaken um she the applicant will comply with the setback of three feet for the side yard the applicant is required uh requiring a zero foot rear yard setback where three is required um which the board has granted in addition to a landscape area ratio of 17.38 where 50 is
 
 **[01:24:09](https://youtu.be/dQ-w5DgMnbk?t=5049) Township Planner (Veena):** the side yard setback on the other side would still be zero so the variance is still there but the condition would be that the north side has a three feet
 
-**[01:24:28](https://youtu.be/dQ-w5DgMnbk?t=5068) Zoning Board Attorney Joe McKeown:** setback okay so the correction is the north side will have the setback and the south side will have a zero-foot setback which required a variance with the board
+**[01:24:28](https://youtu.be/dQ-w5DgMnbk?t=5068) Zoning Board Attorney Joseph Mackolin:** setback okay so the correction is the north side will have the setback and the south side will have a zero-foot setback which required a variance with the board
 
 **[01:24:41](https://youtu.be/dQ-w5DgMnbk?t=5081) Zoning Board Chairman James Sullivan:** approved. Board members, you heard the resolution, someone want to move it? Gomez. Is there a second? Ms. Andrews. Ms. Andrews. Ms. Andrews, roll call please. Ms. Andrews? Yes. Ms. Gomez? Yes. Mr. Izzo? Yes. Mr. Skogno?
 
@@ -523,7 +523,7 @@
 
 **[01:25:04](https://youtu.be/dQ-w5DgMnbk?t=5104) Zoning Board Chairman James Sullivan:** I will attempt to get this one correct the first time.
 
-**[01:25:12](https://youtu.be/dQ-w5DgMnbk?t=5112) Zoning Board Attorney Joe McKeown:** This is granting a design waiver for a side yard setback, two feet where five is required. This is 21 Stony Brook Drive, block 18044, lot 14. The applicant has also agreed to the following conditions. installment of a Belgian block curb relocating the roof leader and extending the curb apron and depressed curb it's not a side yard setback it's
+**[01:25:12](https://youtu.be/dQ-w5DgMnbk?t=5112) Zoning Board Attorney Joseph Mackolin:** This is granting a design waiver for a side yard setback, two feet where five is required. This is 21 Stony Brook Drive, block 18044, lot 14. The applicant has also agreed to the following conditions. installment of a Belgian block curb relocating the roof leader and extending the curb apron and depressed curb it's not a side yard setback it's
 
 **[01:25:44](https://youtu.be/dQ-w5DgMnbk?t=5144) Township Planner (Veena):** a design waiver from a five feet requirement to a fee two feet with that
 

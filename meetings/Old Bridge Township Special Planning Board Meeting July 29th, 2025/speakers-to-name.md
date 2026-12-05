@@ -35,7 +35,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Plannin
 - just before, Speaker 18: "…are in the text also I see a a discrepancy in the fascia sign area can you confirm what's the number um for the car wash"
   - **[01:13:25]** "yes the car wash which does are you talking about discrepancy in terms of the 5.57 is it 5.57 or is it 5.7 let me double check that i will i will see if someone one of my colleagues can get that i have the overall uh signage area for the facade facade signage as 22 to 6.4"
 
-## Speaker 9: Matthew Sekler, applicant's traffic engineer
+## Speaker 9: Matthew Seckler, applicant's traffic engineer
 6.3 min of speech, 7 paragraphs, first at 00:48:33. Name source: names.json.
 
 - just before, Speaker 7: "…Accepted this board previously."

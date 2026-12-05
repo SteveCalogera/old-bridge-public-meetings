@@ -75,7 +75,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 43: "…that leader to touch the proposed steps in the rear of the dwelling. So they are shown on the plan. We will modify that."
   - **[02:04:43]** "And we're not proposing a chimney, as you said, so we're not seeking any variance relief for that. There was a comment regarding lighting. Obviously, the engineer wants to ensure that there'll be no glare or adverse impact onto neighboring lots as a result of any new site lighting. Mr. Chairman and "
 
-## Speaker 11: Mr. Granata, applicant's attorney
+## Speaker 11: Louis Granata, applicant's attorney
 6.9 min of speech, 34 paragraphs, first at 00:09:31. Name source: names.json.
 
 - just before, Speaker 6: "…thank you just state your name inspector last for the record Robert all right back to you counsel I'm sure the board has"

@@ -1,0 +1,699 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.024 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.067 sec (max single = 0.067 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Zoning Board Meeting December 18th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Zoning Board Meeting December 18th, 2025/work/audio.wav' (40682104 samples, 2542.6 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:21.740]   I'd like to start the meeting.
+[00:05:22.240 --> 00:05:23.320]   Can we all rise, please?
+[00:05:25.320 --> 00:05:29.420]   I pledge allegiance to the flag of the United States of America.
+[00:05:29.880 --> 00:05:42.600]   Please be seated.
+[00:05:42.600 --> 00:05:43.600]   Welcome everyone.
+[00:05:43.600 --> 00:05:48.700]   Township of Old Bridge Zoning Board of Adjustment meeting, December 18, 2025.
+[00:05:48.700 --> 00:05:52.120]   Adequate notice of this meeting of the Old Bridge Township Zoning Board of Adjustment
+[00:05:52.120 --> 00:05:56.480]   has been provided in accordance with the Open Public Meetings Act at least 48 hours prior
+[00:05:56.480 --> 00:06:01.000]   of the commencement of this meeting by prominently posting in the municipal complex an announcement
+[00:06:01.000 --> 00:06:05.460]   giving the time, the date, the location, the agenda of this meeting, mailing such announcement
+[00:06:05.460 --> 00:06:09.920]   to the Home News and Tribune for publication, filing a copy of such announcement with the
+[00:06:09.920 --> 00:06:13.940]   municipal clerk, and posting the agenda on the municipal website.
+[00:06:14.840 --> 00:06:15.720]   Do we have a roll call?
+[00:06:16.460 --> 00:06:16.940]   Absolutely.
+[00:06:17.520 --> 00:06:18.460]   Mrs. Andrews?
+[00:06:19.860 --> 00:06:20.380]   Absent.
+[00:06:20.780 --> 00:06:21.420]   Mr. Izzo?
+[00:06:23.200 --> 00:06:23.720]   Absent.
+[00:06:24.020 --> 00:06:24.740]   Mr. Scogno?
+[00:06:25.100 --> 00:06:25.380]   Yeah.
+[00:06:25.700 --> 00:06:26.260]   Ms. Spinelli?
+[00:06:26.480 --> 00:06:26.860]   Here.
+[00:06:27.100 --> 00:06:27.840]   Ms. Testaverde?
+[00:06:28.320 --> 00:06:28.620]   Present.
+[00:06:29.200 --> 00:06:29.880]   Mr. Singh?
+[00:06:30.300 --> 00:06:30.620]   Here.
+[00:06:31.180 --> 00:06:31.660]   Ms. Gomez?
+[00:06:33.280 --> 00:06:33.840]   Absent.
+[00:06:34.060 --> 00:06:34.620]   Chairman Sullivan?
+[00:06:35.000 --> 00:06:35.200]   Here.
+[00:06:35.920 --> 00:06:36.540]   Mr. McAlin?
+[00:06:36.880 --> 00:06:37.200]   Here.
+[00:06:37.360 --> 00:06:38.080]   Mr. Hollihan?
+[00:06:38.260 --> 00:06:38.440]   Here.
+[00:06:39.380 --> 00:06:43.180]   Board members, Joseph McAlin is of counsel tonight from the firm.
+[00:06:43.980 --> 00:06:44.660]   You welcome, Joe.
+[00:06:45.400 --> 00:06:49.500]   We also, once again, pass on our sincere sympathies on the test.
+[00:06:53.060 --> 00:06:57.700]   This meeting is being televised on cable TV here in the Township, Channel 15.
+[00:06:59.000 --> 00:07:01.800]   Simultaneously, this is sent out on YouTube Live.
+[00:07:02.680 --> 00:07:08.340]   If you ever want to watch one of the meetings again, or the Planning Board, or any of the other meetings that are televised,
+[00:07:08.700 --> 00:07:15.580]   you can go on YouTube and search them out, I guess, under Older Township.
+[00:07:17.200 --> 00:07:21.380]   I just wanted to take a minute before we start, and we only have some homeowner applications,
+[00:07:21.380 --> 00:07:25.800]   So I'll make an announcement for the public concerning some cancellations this evening.
+[00:07:26.240 --> 00:07:27.620]   But I wanted to thank everyone.
+[00:07:28.520 --> 00:07:30.260]   This is our final meeting of the year.
+[00:07:30.700 --> 00:07:32.380]   We won't reconvene until 26.
+[00:07:33.320 --> 00:07:37.440]   The board took on a lot of applications this evening.
+[00:07:37.560 --> 00:07:38.560]   We were happy about that.
+[00:07:39.240 --> 00:07:44.320]   And I want to thank, certainly, we don't have any of the professionals here this evening,
+[00:07:44.780 --> 00:07:49.120]   but I would certainly like to put on the record that I'd like to thank them all for the attorneys,
+[00:07:49.120 --> 00:07:53.920]   the engineers, the architects, the traffic engineers,
+[00:07:54.280 --> 00:07:57.120]   all the professionals that came in before the board
+[00:07:57.120 --> 00:08:00.420]   and helped us understand how to sit
+[00:08:00.420 --> 00:08:02.840]   and think about their application
+[00:08:02.840 --> 00:08:05.940]   and make a concerned and informed decision.
+[00:08:06.940 --> 00:08:09.720]   Also, I certainly want to thank the board itself
+[00:08:09.720 --> 00:08:12.120]   for being here all year long.
+[00:08:12.740 --> 00:08:14.220]   We are volunteers.
+[00:08:15.500 --> 00:08:18.540]   By law, we have to be a resident of the community, obviously,
+[00:08:18.540 --> 00:08:20.580]   and we are citizen volunteers.
+[00:08:21.060 --> 00:08:23.160]   Many of the people here have sat here for a number of years.
+[00:08:23.580 --> 00:08:27.100]   So I thank them and myself for performing our civic duties
+[00:08:27.100 --> 00:08:28.500]   and our commitment to this.
+[00:08:29.040 --> 00:08:31.420]   Maureen Porcelli is an employee of the township,
+[00:08:31.520 --> 00:08:33.560]   but she's vice secretary of the board as well.
+[00:08:34.140 --> 00:08:37.220]   She has a full plate normally at all times,
+[00:08:37.660 --> 00:08:39.060]   and it never goes away.
+[00:08:39.060 --> 00:08:41.280]   We'd like to thank you for keeping us organized
+[00:08:41.280 --> 00:08:43.920]   and keeping this board fluid
+[00:08:43.920 --> 00:08:48.500]   and all the information that we get from you prior to our meetings.
+[00:08:48.540 --> 00:08:49.620]   So thank you very much.
+[00:08:50.040 --> 00:08:51.680]   Jake's over there doing the TV.
+[00:08:51.840 --> 00:08:53.700]   He is always behind the scenes.
+[00:08:54.220 --> 00:08:56.380]   We thank him for his efforts during the year.
+[00:08:56.480 --> 00:09:02.460]   So once again, as we come to a close, we wish everybody a healthy and happy new year
+[00:09:02.460 --> 00:09:05.220]   and certainly to enjoy your holidays safely.
+[00:09:06.180 --> 00:09:07.520]   Having said that, we'll move on.
+[00:09:07.600 --> 00:09:10.500]   We have minutes of December 4th, 2025.
+[00:09:12.200 --> 00:09:14.500]   Hopefully everyone has had a chance to review them.
+[00:09:14.820 --> 00:09:17.600]   Absent any commentary, I'd ask some of them move for adoption.
+[00:09:17.840 --> 00:09:19.840]   Move it Scogno. Is there a second?
+[00:09:21.500 --> 00:09:23.080]   Second
+[00:09:23.080 --> 00:09:27.940]   Is it miss Manella? It's been Ellie I should say local
+[00:09:28.760 --> 00:09:36.600]   Mr. Scogno. Yes, miss Spinelli. Yes. Miss Testaverde. Yes, mr. Singh. Yes chairman Sullivan
+[00:09:36.880 --> 00:09:41.280]   Yes, we have swearing and professionals. We have mr. Holly and your counselor
+[00:09:47.840 --> 00:09:56.820]   Sorry, name is Daniel Hollihan, zoning officer.
+[00:09:56.820 --> 00:09:57.820]   Thank you.
+[00:09:57.820 --> 00:10:01.140]   I'm just looking for another pen.
+[00:10:01.140 --> 00:10:03.240]   Do you need it?
+[00:10:03.240 --> 00:10:04.240]   No, I got it.
+[00:10:04.240 --> 00:10:05.240]   Yep.
+[00:10:05.240 --> 00:10:08.240]   Got another one right there.
+[00:10:08.240 --> 00:10:16.180]   All right, with reference to the applications this evening for public record, number 27-2023
+[00:10:16.180 --> 00:10:24.340]   Vision, Old Bridge, LLC. Its physical location is 1963 County Route 516 in
+[00:10:24.340 --> 00:10:27.860]   Old Bridge. It's for multifamily residents. They're seeking bifurcated
+[00:10:27.860 --> 00:10:32.500]   devariance. The applicant proposes to demolish the existing garden center and
+[00:10:32.500 --> 00:10:37.700]   construct a single multifamily building consisting of 68 apartments, including
+[00:10:37.700 --> 00:10:43.100]   11 affordable housing units. This application has been adjourned for the
+[00:10:43.100 --> 00:10:50.640]   evening. It's going to be put on the agenda for a public hearing on February 19th. There will be
+[00:10:50.640 --> 00:10:55.840]   further notice. Once again, that matter is not on this evening. Scheduled for February 19,
+[00:10:56.120 --> 00:11:04.180]   2026 with further notice. Secondly, 33-2024Z, Community Bible Fellowship Church. Physical
+[00:11:04.180 --> 00:11:11.300]   location on that is 442 Cottrell Road here in the township. House of Worship's seeking major
+[00:11:11.300 --> 00:11:15.920]   preliminary and final site plan with C and D variances. Applicant proposes to demolish the
+[00:11:15.920 --> 00:11:21.720]   existing structures on the property, construct a house of worship. The application has been adjourned
+[00:11:21.720 --> 00:11:30.460]   to the public hearing on February 19th, 2026 with further notice. Once again, those matters will not
+[00:11:30.460 --> 00:11:35.160]   be heard this evening. That brings us to our final three applications this evening, and I'm going to
+[00:11:35.160 --> 00:11:40.300]   take them as they are written on the agenda. These are homeowner issues, and when I introduce the
+[00:11:40.300 --> 00:11:44.860]   first one. I would ask the other two to kind of listen to my instructions. You'll
+[00:11:44.860 --> 00:11:51.100]   get the hang of it. This is 33-dish 2025 Z. Brad Nichols. This is R6 zone. It's
+[00:11:51.100 --> 00:11:59.180]   block 15562, lot 25, physical locations 43, Creighton Circle in Ulbridge. This is for
+[00:11:59.180 --> 00:12:03.760]   ground-mounted solar array seeking C variants. Applicant proposes a ground
+[00:12:03.760 --> 00:12:09.880]   mounted solar array. The array is proposed zero foot from the rear property
+[00:12:09.880 --> 00:12:17.400]   line where 10 is required. Come forward, sir. This is in continuance. Mr. Nichols, although we put
+[00:12:17.400 --> 00:12:22.960]   you under oath, I'm going to have the attorney we swear. Do you swear or affirm to tell the whole
+[00:12:22.960 --> 00:12:29.320]   truth enough about the truth? Can you state your first name? Would you just move that over in front
+[00:12:29.320 --> 00:12:33.720]   of you, right, and push the button, and it'll go green. Once it goes green, it's live. You can sit
+[00:12:33.720 --> 00:12:38.780]   down, sir. And the attorney's asked you to put your name on the record and spell it. My name is Brad
+[00:12:38.780 --> 00:12:44.780]   Nichols spell the last name for the record and I c-k-l-e-s all right mr.
+[00:12:44.780 --> 00:12:49.400]   Nichols last time you were here you introduced the application of the board
+[00:12:49.400 --> 00:12:55.820]   where there was an array that you've put in the backyard it was supposed to it
+[00:12:55.820 --> 00:13:01.640]   was about zero inches on the on the lot line and as we explained then the board
+[00:13:01.640 --> 00:13:06.140]   doesn't have the power to prove something that's on a lot line and the
+[00:13:06.140 --> 00:13:12.380]   council would would informed you the same thing and uh i'm sure the board remembers the application
+[00:13:12.380 --> 00:13:16.700]   but why don't you just refresh us and tell us what you're gonna what what you're doing uh i
+[00:13:16.700 --> 00:13:23.740]   got a survey it said that it's i want to say a couple inches off the property line it's on the
+[00:13:23.740 --> 00:13:33.180]   screen so uh hopefully okay you didn't have to move anything no okay i remember we talked about
+[00:13:33.180 --> 00:13:39.680]   that correct moment okay so nothing else was changed nope other than a survey
+[00:13:39.680 --> 00:13:44.940]   correct we talked to mr. Hollihan yes so mr. Nichols was kind of to provide our
+[00:13:44.940 --> 00:13:50.680]   office with a survey shortly after the last meeting so there's three separate
+[00:13:50.680 --> 00:13:55.420]   arrays here you have the one on top of the shed that's no issue you have this
+[00:13:55.420 --> 00:14:01.200]   array here and then this array here Maureen can you zoom into this section
+[00:14:01.200 --> 00:14:07.160]   here at the bottom left of the ground-mounted one?
+[00:14:07.160 --> 00:14:12.300]   One more.
+[00:14:12.300 --> 00:14:15.360]   One more.
+[00:14:15.360 --> 00:14:19.600]   So this is kind of the area of concern now.
+[00:14:19.600 --> 00:14:25.600]   I would say it's -- there's definitely some dimension of space between the property line
+[00:14:25.600 --> 00:14:29.540]   and the corner of the array here.
+[00:14:29.540 --> 00:14:38.300]   would kind of maybe defer to counsel on the distance you know is mine I was just
+[00:14:38.300 --> 00:14:42.200]   gonna ask about the fence there is a fence there correct yes there is a fence
+[00:14:42.200 --> 00:14:46.720]   here this fence at least along the rear our property line appears to be on the
+[00:14:46.720 --> 00:14:51.920]   applicants property along this right side same thing appears to be on his
+[00:14:51.920 --> 00:14:59.440]   property there's a section of fence here it kind of scatters off the property
+[00:14:59.440 --> 00:15:06.000]   to page left but as far as the fence along the rear yeah it's either on or on
+[00:15:06.000 --> 00:15:19.660]   the property line okay mr. Macklin I assume it can't be on the property line
+[00:15:19.660 --> 00:15:23.740]   there can't be no space between the structure and the property it do you
+[00:15:23.740 --> 00:15:33.340]   know if the fence is yours yes the fence is your you said there is some yeah I
+[00:15:33.340 --> 00:15:44.080]   mean there is I mean maybe an inch to it most yes the issue we're here is because
+[00:15:44.080 --> 00:15:52.220]   of a setback and I believe you're an engineer yourself correct and you're
+[00:15:52.220 --> 00:15:56.780]   supposed to be a 10-foot setback and I understand that you built this array
+[00:15:56.780 --> 00:16:02.420]   already but obviously it could touch another property like so you're not
+[00:16:02.420 --> 00:16:06.240]   planning on doing anything there was talk about moving the back panel to the
+[00:16:06.240 --> 00:16:11.720]   front yeah because it would give you would you say three foot or four foot or
+[00:16:11.720 --> 00:16:17.520]   something? I don't know how big they are. I want to say they're like three feet long, but yeah, as
+[00:16:17.520 --> 00:16:25.080]   the survey showed, from what I was told, it's in front of the fence, even if it's a little bit,
+[00:16:25.200 --> 00:16:30.560]   but the fence is on my property. I believe last time you said it had to be at least one inch off
+[00:16:30.560 --> 00:16:36.120]   of the line. Well, it has to be noticeably somehow off of the lot line, but that doesn't
+[00:16:36.120 --> 00:16:40.300]   relieve the setback. It just relieves something you're not encroaching on somebody else's property.
+[00:16:40.300 --> 00:16:48.760]   I thought the purpose of the variance was to get permission so that you, I guess, didn't have to have the setback.
+[00:16:49.320 --> 00:16:51.760]   No, there's always, the setback doesn't go away.
+[00:16:52.300 --> 00:16:55.280]   That's the reason you're here, because you're seeking a variance for the setback.
+[00:16:56.120 --> 00:17:01.140]   Now, whether the board votes in favor of that, we won't know until we take a vote.
+[00:17:01.260 --> 00:17:01.480]   Correct.
+[00:17:01.560 --> 00:17:02.840]   If you're going to ask for a vote.
+[00:17:04.300 --> 00:17:09.480]   The downside of that, obviously, is if it fails, you're going to have to move it anyway.
+[00:17:10.300 --> 00:17:14.620]   Chairman, I do want to add one more thing.
+[00:17:14.620 --> 00:17:20.560]   So after this survey was done, when I had reviewed the permit application, this section
+[00:17:20.560 --> 00:17:24.800]   of array here I measured roughly about 96 square feet.
+[00:17:24.800 --> 00:17:28.660]   When it was proposed during the application stage, it was at least three feet off of the
+[00:17:28.660 --> 00:17:30.060]   property line.
+[00:17:30.060 --> 00:17:33.580]   This survey, I measured this distance here.
+[00:17:33.580 --> 00:17:37.900]   It's about two and a half feet, so it's about six inches deficient.
+[00:17:37.900 --> 00:17:44.700]   So he will also require that setback variance for this right here.
+[00:17:44.700 --> 00:17:49.580]   I just do want to point out that I think the concern of the board last time that this was
+[00:17:49.580 --> 00:17:56.840]   either on or encroaching, I can confirm there are no encroachments, and I can make an argument
+[00:17:56.840 --> 00:18:01.540]   that it's not on the property line, but there's definitely a small distance between the property
+[00:18:01.540 --> 00:18:03.100]   line and that panel there.
+[00:18:03.100 --> 00:18:06.700]   Is this a -- you said vinyl fence?
+[00:18:06.700 --> 00:18:17.360]   was it four foot six foot whatever you can't see through no there's home there's a home behind you
+[00:18:17.360 --> 00:18:21.780]   right let me see if the board has any questions we'll go on my left
+[00:18:21.780 --> 00:18:39.780]   I guess the structure to hold the panels is yes.
+[00:18:39.780 --> 00:18:41.780]   Is there any room that you can give us, two feet?
+[00:18:41.780 --> 00:18:44.780]   I think it would be very difficult.
+[00:18:44.780 --> 00:18:49.780]   Honestly, it would be difficult.
+[00:18:49.780 --> 00:19:06.740]   I mean I hired a fence company I gave them the survey so I would assume that
+[00:19:06.740 --> 00:19:13.840]   they would have put it correctly but application for the fence I hired Carl's
+[00:19:13.840 --> 00:19:19.020]   I don't know no I mean through the township me personally no I hired a
+[00:19:19.020 --> 00:19:23.840]   company i'm not sure i mean i know they had the utilities come and flag the utilities but i don't
+[00:19:23.840 --> 00:19:28.460]   know yeah i don't know is there an application i don't know off the top of my head
+[00:19:28.460 --> 00:19:35.280]   no i commend you for doing things on your own but their fence was not yeah i couldn't do that
+[00:19:35.280 --> 00:19:41.900]   that's why you're here though yeah hopefully everybody's in a holiday spirit mood i i also
+[00:19:41.900 --> 00:19:49.280]   use calls fence I had to get a permit not the company all right well we'll see
+[00:19:49.280 --> 00:19:54.320]   we'll see if anybody in the audience is in the Christmas spirit holiday spirit
+[00:19:54.320 --> 00:20:00.580]   as you put it although I'm gonna go to the public this is a 33-2025 physical
+[00:20:00.580 --> 00:20:04.400]   locations a 43 Creighton Circle anyone here wants to be heard in this matter
+[00:20:04.400 --> 00:20:07.500]   please stand or raise your hand
+[00:20:08.780 --> 00:20:14.420]   no okay I'll close the public portion final comments I'm assuming you're going
+[00:20:14.420 --> 00:20:19.400]   to ask for a vote right yes sir it's a plurality so there's five members seated
+[00:20:19.400 --> 00:20:26.540]   you have to have three of five any comments before we call for the vote
+[00:20:26.540 --> 00:20:35.180]   this is gonna be hardship C 1 C 2 C 2 Karen just to confirm the vote would
+[00:20:35.180 --> 00:20:45.620]   include the setback for the second array as well no the sheds not in question it
+[00:20:45.620 --> 00:20:49.400]   is you call it over to that what is that those are solar panels yeah these are
+[00:20:49.400 --> 00:20:53.000]   additional panels these panels are two and a half feet where three is required
+[00:20:53.000 --> 00:20:59.160]   everybody understand that okay so it's for the array on the other panel okay
+[00:20:59.160 --> 00:21:03.700]   absent any questions someone want to move this for approval
+[00:21:03.700 --> 00:21:06.520]   All right. I'll move it for approval. We'll see if there's a second.
+[00:21:06.860 --> 00:21:07.460]   Testaverde.
+[00:21:08.040 --> 00:21:08.660]   Roll call, please.
+[00:21:10.500 --> 00:21:11.420]   Mr. Scogno?
+[00:21:12.160 --> 00:21:12.600]   No.
+[00:21:13.760 --> 00:21:14.620]   Ms. Spinelli?
+[00:21:14.940 --> 00:21:15.260]   No.
+[00:21:16.880 --> 00:21:17.800]   Ms. Testaverde?
+[00:21:19.200 --> 00:21:19.640]   Yes.
+[00:21:20.560 --> 00:21:21.340]   Mr. Singh?
+[00:21:22.360 --> 00:21:22.760]   No.
+[00:21:24.380 --> 00:21:25.180]   Chairman Sullivan.
+[00:21:25.340 --> 00:21:27.380]   The vote is meaningless, but I was going to vote yes.
+[00:21:29.080 --> 00:21:32.440]   You've been denied, sir, so you're going to have to wind up moving that.
+[00:21:32.440 --> 00:21:39.520]   so it's 10 foot off as well as the array on the other side okay sorry about that
+[00:21:39.520 --> 00:21:43.800]   thanks for coming for the board thank you
+[00:21:46.560 --> 00:21:55.000]   all right the next application is 43-2025 Z it's Danielle Femina I hope I
+[00:21:55.000 --> 00:22:02.500]   pronounce that right. Zone is R12, this is Block 16003, Lot 19.
+[00:22:02.500 --> 00:22:09.840]   Physical location is 13 Mariposa Place, Old Bridge. Driveway and pool house seeking
+[00:22:09.840 --> 00:22:13.900]   design waiver in a C variance. Applicant proposes to legitimize the
+[00:22:13.900 --> 00:22:19.180]   construction of a 12 by 15 pool house and a 25 by 25 driveway that were
+[00:22:19.180 --> 00:22:36.220]   constructed by the previous owner without permits. You are Danielle Lafamina, last name is L-A-F-E-M-I-N-A.
+[00:22:36.220 --> 00:22:42.420]   Thank you, be seated. What I didn't, because the first one was a continuance, I didn't give the
+[00:22:42.420 --> 00:22:46.480]   instructions that I said I was going to. What the board wants to hear is the who, what, why, where
+[00:22:46.480 --> 00:22:52.100]   aspects of your application you may have some questions for us we'll have questions for you
+[00:22:52.100 --> 00:22:58.420]   we get our information from the zoning officer who's going to tell us why you're here for variance
+[00:22:58.420 --> 00:23:04.900]   we've already been handed your survey and we know there's some issues so we're going to turn it over
+[00:23:04.900 --> 00:23:10.340]   to you and let you explain to the board what's going on there on your property sure um so i'm
+[00:23:10.340 --> 00:23:15.420]   here today to seek approval for the pool house that's highlighted in yellow off to the right
+[00:23:15.420 --> 00:23:21.180]   hand side and also the driveway widening as I mentioned both were done by the
+[00:23:21.180 --> 00:23:28.140]   previous owner so I bought this house last June of 2024 my first home this was
+[00:23:28.140 --> 00:23:31.680]   the survey that we had done when we bought the house and there was work done
+[00:23:31.680 --> 00:23:36.120]   by them that unfortunately did not have permits so we are now seeking to get
+[00:23:36.120 --> 00:23:39.640]   those permits so that we can legitimize all of the work and these are the two
+[00:23:39.640 --> 00:23:44.660]   things that we're asking for today okay both of those items you said were
+[00:23:44.660 --> 00:23:56.780]   previously done mr. Hollyo thank you chairman yeah so the two improvements
+[00:23:56.780 --> 00:24:01.880]   that the applicant is seeking variances for are the pool house here and then the
+[00:24:01.880 --> 00:24:05.780]   driveway here this driveway the requirement is five feet off of this
+[00:24:05.780 --> 00:24:11.960]   property line the driveway is set onto the property line the pool house itself
+[00:24:11.960 --> 00:24:22.540]   itself at a 12-by-15 requires a 10-foot minimum side yard setback, and the setback to this
+[00:24:22.540 --> 00:24:28.260]   point is 3 feet, so one is a design way for the driveway setback, and then one is a C
+[00:24:28.260 --> 00:24:30.260]   variance for the pool house setback.
+[00:24:30.260 --> 00:24:32.260]   I have a question.
+[00:24:32.260 --> 00:24:35.900]   At the top of the lot line, there's another pool house up there.
+[00:24:35.900 --> 00:24:36.900]   Yes.
+[00:24:36.900 --> 00:24:37.900]   Is that your neighbors?
+[00:24:37.900 --> 00:24:38.900]   No.
+[00:24:38.900 --> 00:24:39.900]   I wish it was.
+[00:24:39.900 --> 00:24:40.900]   If you want, I can fill the board in.
+[00:24:40.900 --> 00:24:49.000]   please do because i i would like to know it's a rather um long story so i'll try and make it as
+[00:24:49.000 --> 00:24:55.000]   sure as i can um obviously mrs lafameha purchased the property as it sits on this survey i don't
+[00:24:55.000 --> 00:25:01.160]   believe anything has been changed since then um on a code enforcement side we were going after the
+[00:25:01.160 --> 00:25:09.100]   previous homeowner for years and years to get these things um removed legitimized you know what
+[00:25:09.100 --> 00:25:15.160]   have you. He wound up moving to a different country, went off the grid, and in comes Danielle
+[00:25:15.160 --> 00:25:20.700]   who purchases a property. Tickets were then kind of transferred into her name, and kind of now here
+[00:25:20.700 --> 00:25:25.800]   we are where she's trying to legitimize at least some stuff that she can, right? The stuff that's on
+[00:25:25.800 --> 00:25:31.260]   her property. Obviously, the board can't grant waivers or exceptions or variances for improvements
+[00:25:31.260 --> 00:25:37.040]   off of her property, so she's been working with our office for probably about a year at this point.
+[00:25:37.960 --> 00:25:40.100]   The property is owned by the HOA.
+[00:25:41.260 --> 00:25:45.120]   It's actually the property behind us we thought was owned by the HOA
+[00:25:45.120 --> 00:25:48.140]   because that's where we started when we were discussing the things off our property.
+[00:25:48.500 --> 00:25:50.300]   We learned it is not owned by the HOA.
+[00:25:50.400 --> 00:25:52.940]   It is owned by a man named Stephen Katz.
+[00:25:54.460 --> 00:25:56.700]   Remember, he came to that meeting that we had here.
+[00:25:57.160 --> 00:25:58.760]   It's privately owned.
+[00:25:58.940 --> 00:26:02.000]   If the board recalls, I believe they saw the RD management application.
+[00:26:02.240 --> 00:26:04.920]   It's on the other side of the street there.
+[00:26:05.380 --> 00:26:07.620]   Nonetheless, it's open space.
+[00:26:07.960 --> 00:26:14.600]   kind of wetland area right um so miss lafamina right now is working with that property owner to
+[00:26:15.640 --> 00:26:22.440]   either get some sort of a encroachment easement or to have that piece of property sold to her lot
+[00:26:24.120 --> 00:26:29.160]   so right now the only pieces of this property survey that are in front of the board are the
+[00:26:29.160 --> 00:26:35.000]   driveway itself and the pool house because that is only really what she can ask for at this point
+[00:26:35.000 --> 00:26:38.880]   because all the other improvements are on another person's property.
+[00:26:40.160 --> 00:26:40.680]   Question.
+[00:26:41.100 --> 00:26:41.380]   Yes.
+[00:26:41.660 --> 00:26:44.800]   Did the previous owner construct that?
+[00:26:45.000 --> 00:26:45.260]   Yes.
+[00:26:45.640 --> 00:26:50.380]   The previous owner did the fire pit, did the pool house in the back,
+[00:26:50.500 --> 00:26:53.960]   did the pavers in the back, did the pavers around the pool house,
+[00:26:54.520 --> 00:26:58.940]   did the pool house on the right, did the driveway, none without permits.
+[00:26:59.880 --> 00:27:00.820]   Not on this property?
+[00:27:00.960 --> 00:27:01.360]   Correct.
+[00:27:01.980 --> 00:27:04.020]   Just out of curiosity, is there a home?
+[00:27:04.220 --> 00:27:04.440]   No.
+[00:27:04.440 --> 00:27:04.620]   No.
+[00:27:05.000 --> 00:27:05.360]   It's all woods.
+[00:27:05.360 --> 00:27:06.060]   Nothing behind us.
+[00:27:06.080 --> 00:27:06.420]   Nothing.
+[00:27:06.620 --> 00:27:06.840]   Nothing.
+[00:27:07.040 --> 00:27:07.380]   I see.
+[00:27:07.380 --> 00:27:09.680]   It's a bunch of woods and then eventually leads to a...
+[00:27:09.680 --> 00:27:09.900]   Gotcha.
+[00:27:10.560 --> 00:27:10.800]   Gotcha.
+[00:27:11.620 --> 00:27:14.220]   It's just basically extended its own use.
+[00:27:15.120 --> 00:27:16.820]   It's not a conservation easement either.
+[00:27:17.060 --> 00:27:17.720]   No, no.
+[00:27:17.880 --> 00:27:21.480]   It was open space for basically what was Mariposa Place.
+[00:27:21.960 --> 00:27:22.360]   Yep.
+[00:27:24.360 --> 00:27:30.020]   So we're just talking about the pool house that needs to be 10 foot off.
+[00:27:30.120 --> 00:27:30.800]   And what did you say it is?
+[00:27:30.820 --> 00:27:31.500]   About 5 foot off?
+[00:27:31.720 --> 00:27:33.640]   It's 3 feet off where it has to be 5 feet.
+[00:27:33.780 --> 00:27:34.000]   3?
+[00:27:34.440 --> 00:27:34.640]   Yep.
+[00:27:35.000 --> 00:27:42.260]   And the other one, is the fence there encroaching too, or am I reading that one?
+[00:27:42.360 --> 00:27:42.940]   There's a fence here?
+[00:27:43.140 --> 00:27:44.960]   No, all the way down to the bottom, that one.
+[00:27:45.660 --> 00:27:47.560]   There's a fence here that's encroaching, yes.
+[00:27:47.980 --> 00:27:50.660]   That's also part of everything else.
+[00:27:50.740 --> 00:27:51.540]   How about under her lot?
+[00:27:52.020 --> 00:27:52.380]   Say again?
+[00:27:53.100 --> 00:27:54.720]   On the applicant's lot.
+[00:27:55.480 --> 00:27:56.240]   This section here?
+[00:27:56.520 --> 00:27:57.460]   Yeah, coming all the way down.
+[00:27:59.180 --> 00:28:00.180]   So the fence starts...
+[00:28:00.180 --> 00:28:01.420]   The fence runs on the inside, right?
+[00:28:01.580 --> 00:28:03.620]   Yeah, the fence starts about right here.
+[00:28:03.620 --> 00:28:04.960]   So it comes off the back of the house.
+[00:28:05.000 --> 00:28:11.440]   here and then goes about here. It's on, maybe shaded a little bit to the left, and then kind
+[00:28:11.440 --> 00:28:18.260]   of encroaches here. I do want to note that the driveway itself was constructed within this 20-foot
+[00:28:18.260 --> 00:28:27.720]   utility easement. The applicant had provided a letter from JCP&L approving that encroachment
+[00:28:27.720 --> 00:28:34.560]   into the easement. So you can actually testify to the fact that that was not her doing? None of
+[00:28:34.560 --> 00:28:37.480]   this, what's her doing? Yeah. Yeah.
+[00:28:37.800 --> 00:28:43.040]   None of it was, and I understand this is not ideal. I would just add that this is my first home.
+[00:28:43.560 --> 00:28:48.340]   I was nine months pregnant when I bought the house, and, you know, I grew up in Old Bridge.
+[00:28:48.540 --> 00:28:52.340]   I've lived here my whole life. I really just, we were in the middle of so many crises,
+[00:28:52.700 --> 00:28:56.900]   losing houses after house, just wanting to find our first home and stay within a town close to
+[00:28:56.900 --> 00:29:02.300]   our family, so we jumped on it, and we're paying for it now, but we're here because we want to do
+[00:29:02.300 --> 00:29:04.900]   the right thing. I wish my husband was here, but he couldn't make it because he's home
+[00:29:04.900 --> 00:29:08.600]   with my daughter. But we really want to work with the board and the township to just do
+[00:29:08.600 --> 00:29:13.700]   everything right. And we understand that, and you're a great resident, obviously, for doing
+[00:29:13.700 --> 00:29:17.680]   so. And it's a beautiful piece of property over there in that whole area. I wish you
+[00:29:17.680 --> 00:29:20.120]   the best of luck in there. I don't know if the board's going to vote in your favor, but
+[00:29:20.120 --> 00:29:25.380]   we'll find out if you want tonight. Let me see if they have any questions. We're going
+[00:29:25.380 --> 00:29:27.020]   I'm sorry, to my left, Mr. Singh.
+[00:29:29.840 --> 00:29:30.940]   - I just have a quick question.
+[00:29:30.940 --> 00:29:33.660]   Is the pool house up to code
+[00:29:33.660 --> 00:29:35.920]   as far as construction and building?
+[00:29:35.920 --> 00:29:37.720]   - To be determined yet, because she needs
+[00:29:37.720 --> 00:29:40.780]   zoning board approval before construction will review.
+[00:29:40.780 --> 00:29:45.780]   - But if approved, any repairs or changes
+[00:29:46.120 --> 00:29:47.680]   that need to be made to bring it to code,
+[00:29:47.680 --> 00:29:49.260]   if it's not, would be done?
+[00:29:49.260 --> 00:29:50.480]   - Of course. - Okay.
+[00:29:50.480 --> 00:29:52.460]   - And we already started talking with Kevin Staffa
+[00:29:52.460 --> 00:29:53.580]   on the construction piece of it.
+[00:29:53.580 --> 00:29:57.800]   We had some construction plans drawn up, so we're fully aware that we need to ensure that
+[00:29:57.800 --> 00:29:58.560]   everything is up to code.
+[00:29:58.580 --> 00:30:01.220]   And I think you would want it up to code anyway, so, okay.
+[00:30:01.780 --> 00:30:02.400]   Mr. Scott now?
+[00:30:02.560 --> 00:30:07.080]   Yes, can you confirm that it's not an HOA, the property?
+[00:30:08.260 --> 00:30:08.860]   I mean, I have-
+[00:30:08.860 --> 00:30:09.460]   On the record.
+[00:30:10.000 --> 00:30:11.580]   Yeah, I could, I have letters-
+[00:30:11.580 --> 00:30:12.740]   There's, did you-
+[00:30:12.740 --> 00:30:14.500]   It says it's an HOA.
+[00:30:14.780 --> 00:30:18.820]   I know, but I don't think that, I mean, I, like, don't have the physical documentation
+[00:30:18.820 --> 00:30:20.460]   to give to you that says it's not,
+[00:30:20.580 --> 00:30:23.660]   but we have had multiple meetings with the HOA
+[00:30:23.660 --> 00:30:26.200]   and Steven Katz, who has come to a township meeting.
+[00:30:26.540 --> 00:30:29.540]   Is your, I think the question he's asking is your property,
+[00:30:29.760 --> 00:30:31.340]   do you pay an HOA?
+[00:30:31.340 --> 00:30:32.240]   Oh, I pay an HOA, yes, I do.
+[00:30:32.680 --> 00:30:33.420]   I'm sorry, yes.
+[00:30:33.420 --> 00:30:34.700]   So do we have an HOA letter?
+[00:30:35.060 --> 00:30:35.400]   I do.
+[00:30:35.860 --> 00:30:38.480]   They gave a letter of no interest.
+[00:30:38.920 --> 00:30:39.820]   I submitted it.
+[00:30:39.880 --> 00:30:40.440]   I have a copy.
+[00:30:40.560 --> 00:30:42.720]   That came in the package.
+[00:30:43.440 --> 00:30:45.520]   And they've been very willing to work with us.
+[00:30:45.600 --> 00:30:47.620]   Like I said, we went there first before doing anything,
+[00:30:47.820 --> 00:30:50.420]   thinking they would be helped, and they've been-
+[00:30:50.420 --> 00:30:52.660]   - Do you have that, you have that?
+[00:30:52.660 --> 00:30:54.500]   - Yeah, if you look it up online.
+[00:30:54.500 --> 00:30:55.840]   - Oh, you didn't get a comment.
+[00:30:55.840 --> 00:31:00.100]   - I read it online, on the package that you get.
+[00:31:00.100 --> 00:31:02.180]   So yeah, for the record, I know there's a letter
+[00:31:02.180 --> 00:31:03.180]   of no interest from the community.
+[00:31:03.180 --> 00:31:05.300]   - Yes, correct.
+[00:31:05.300 --> 00:31:07.860]   - Anything else, Ms. Tesfordi, did I get to you?
+[00:31:07.860 --> 00:31:09.340]   Counselor?
+[00:31:09.340 --> 00:31:11.940]   - When did you purchase the home?
+[00:31:11.940 --> 00:31:13.900]   - We closed in June of 2024.
+[00:31:13.900 --> 00:31:14.740]   - Of 2024.
+[00:31:17.820 --> 00:31:20.200]   I have the original letter if you'd like to see it.
+[00:31:20.660 --> 00:31:22.060]   I just don't have a copy, but I can
+[00:31:22.060 --> 00:31:23.100]   personally read the original.
+[00:31:28.060 --> 00:31:29.180]   Sometimes the wording,
+[00:31:29.900 --> 00:31:31.200]   the way they word things.
+[00:31:39.520 --> 00:31:40.760]   And I have no further ado.
+[00:31:45.960 --> 00:31:59.020]   Is there anything else you want to comment?
+[00:32:01.320 --> 00:32:02.760]   I'm going to go to a public portion.
+[00:32:02.860 --> 00:32:04.420]   We'll get back to you in case you haven't come in.
+[00:32:04.640 --> 00:32:06.800]   We'll see if anybody else has any comments.
+[00:32:07.620 --> 00:32:08.420]   We'll come back.
+[00:32:09.160 --> 00:32:15.260]   This is 43-2025Z, 38 Mariposa Place in Elbridge.
+[00:32:15.620 --> 00:32:18.180]   Seeking Design Weaver and C Variants.
+[00:32:18.180 --> 00:32:21.280]   Anyone here on this matter wishes to speak on this matter,
+[00:32:21.280 --> 00:32:23.120]   please raise your hand or stand.
+[00:32:24.800 --> 00:32:26.440]   This will be the only opportunity.
+[00:32:27.540 --> 00:32:28.860]   Closing the public portion.
+[00:32:31.320 --> 00:32:33.680]   Mr. Scott, I'll finish the letter.
+[00:32:33.680 --> 00:32:38.140]   - It just says that the owner must conform
+[00:32:38.140 --> 00:32:41.040]   with any setback, okay?
+[00:32:42.200 --> 00:32:43.540]   Okay, thank you very much.
+[00:32:45.620 --> 00:32:52.580]   All right, any other questions from the board, anything from Mr. Hollihan, are you done?
+[00:32:52.580 --> 00:32:54.080]   I have nothing further, Chairman.
+[00:32:54.080 --> 00:33:00.780]   Okay, so this would be a design waiver for the driveway, because it's on the lot line
+[00:33:00.780 --> 00:33:08.440]   or I guess abuts the lot line, as well as three foot where 10 is required on the pool
+[00:33:08.440 --> 00:33:11.020]   house on the opposite side of the property, correct?
+[00:33:11.020 --> 00:33:12.020]   Correct.
+[00:33:12.020 --> 00:33:16.360]   Board members, is anyone interested in moving that for adoption?
+[00:33:16.360 --> 00:33:17.360]   Testaverde.
+[00:33:17.360 --> 00:33:18.360]   Second.
+[00:33:18.360 --> 00:33:21.560]   I'm sorry, Ms. Testaverde in?
+[00:33:21.560 --> 00:33:22.560]   Second.
+[00:33:22.560 --> 00:33:23.560]   Ms. Spinelli.
+[00:33:23.560 --> 00:33:24.560]   Ms. Spinelli.
+[00:33:24.560 --> 00:33:25.560]   Mr. Scogno?
+[00:33:25.560 --> 00:33:26.560]   Yes.
+[00:33:26.560 --> 00:33:27.560]   Ms. Spinelli?
+[00:33:27.560 --> 00:33:28.560]   Yes.
+[00:33:28.560 --> 00:33:29.560]   Ms. Testaverde?
+[00:33:29.560 --> 00:33:30.560]   Yes.
+[00:33:30.560 --> 00:33:31.560]   Mr. Singh?
+[00:33:31.560 --> 00:33:32.560]   Yes.
+[00:33:32.560 --> 00:33:33.560]   Chairman Sullivan?
+[00:33:33.560 --> 00:33:34.560]   Yes.
+[00:33:34.560 --> 00:33:36.560]   I wish you best of luck in your endeavors.
+[00:33:36.560 --> 00:33:41.880]   I know it's probably disheartening, but it'll work out.
+[00:33:42.240 --> 00:33:44.000]   Thanks for being a good resident of the community.
+[00:33:44.080 --> 00:33:44.840]   Thank you all very much.
+[00:33:44.840 --> 00:33:45.780]   Thank you so much.
+[00:33:51.720 --> 00:33:55.420]   All right, 44-ish, 2025Z, Melissa Martin.
+[00:33:56.120 --> 00:34:00.780]   This is our five zone, block 1080, lot 107.11.
+[00:34:01.940 --> 00:34:05.020]   107 Pacific Boulevard, Cliffwood Beach Porch Extension.
+[00:34:05.500 --> 00:34:13.920]   Applicant proposes the removal of an existing front porch and the installation of a new front uncovered porch, seeking C-variance.
+[00:34:14.300 --> 00:34:16.240]   Ms. Martin, Board Attorney, I swear you in.
+[00:34:21.800 --> 00:34:24.520]   Melissa, M-A-R-C-I-N.
+[00:34:25.560 --> 00:34:26.580]   Please be seated.
+[00:34:28.120 --> 00:34:30.160]   Once again, the same thing applies.
+[00:34:30.800 --> 00:34:34.020]   Just tell us in your own words what you want to do, why, how.
+[00:34:34.660 --> 00:34:35.920]   We'll go to Mr. Hollihan.
+[00:34:36.060 --> 00:34:37.860]   He's going to tell us why it needs a variance.
+[00:34:38.940 --> 00:34:39.740]   We might have questions.
+[00:34:40.580 --> 00:34:41.740]   Same procedure.
+[00:34:42.080 --> 00:34:42.860]   Take your time.
+[00:34:43.720 --> 00:34:45.500]   So my porch is falling apart,
+[00:34:45.840 --> 00:34:51.040]   and my neighbor's been helping me put Band-Aids on it for about two years now.
+[00:34:51.460 --> 00:34:57.720]   I finally, after living in the house for 11 years, have enough equity to improve things.
+[00:34:58.740 --> 00:35:02.620]   The reason why I need a variance is because I want to expand it.
+[00:35:03.360 --> 00:35:10.480]   Well, and because my property lines are so close together in the Cliffwood Beach section of Old Bridge.
+[00:35:11.900 --> 00:35:17.960]   So I basically want to expand it so that I can sit out front on a rocking chair.
+[00:35:18.060 --> 00:35:20.360]   I know it's silly, and be a part of the community.
+[00:35:20.660 --> 00:35:25.000]   I'm pretty close with my neighbors, but I want to sit out front.
+[00:35:25.700 --> 00:35:26.700]   It's silly.
+[00:35:27.560 --> 00:35:28.920]   It's not silly whatsoever.
+[00:35:29.100 --> 00:35:33.340]   As a homeowner, you should be entitled to do what you want on your property, right, and enjoy your property.
+[00:35:33.360 --> 00:35:42.000]   do you have any exhibits that you want to show us in the way of pictures or
+[00:35:42.000 --> 00:35:51.240]   anything other than what we've already received okay we already have that so
+[00:35:51.240 --> 00:35:54.440]   that's fine you don't need to present anything else I'm gonna go to mr.
+[00:35:54.440 --> 00:36:01.880]   hollahan he's gonna explain why mr. hollahan morning can you just maybe zoom
+[00:36:01.880 --> 00:36:04.700]   in a little bit to where the yellow section's highlighted.
+[00:36:06.700 --> 00:36:07.140]   Good.
+[00:36:07.540 --> 00:36:07.940]   Yes.
+[00:36:09.520 --> 00:36:13.640]   And Ms. Martin, just to confirm, this is the existing wood porch and steps.
+[00:36:13.860 --> 00:36:13.960]   Okay.
+[00:36:14.720 --> 00:36:16.820]   And then, Maureen, if you can switch to the other plan.
+[00:36:20.180 --> 00:36:23.100]   And then if you can just maybe zoom into this section here.
+[00:36:24.180 --> 00:36:24.720]   Thank you.
+[00:36:25.680 --> 00:36:31.060]   So, yeah, so the applicant is here tonight seeking a C-variance for side yard setback
+[00:36:31.060 --> 00:36:33.180]   to this deck slash porch.
+[00:36:33.800 --> 00:36:39.580]   The setback is three feet, three inches from the side yard property line, where nine foot
+[00:36:39.580 --> 00:36:40.700]   minimum is required.
+[00:36:41.340 --> 00:36:46.580]   As you saw in the survey, the existing porch is in line with the house itself.
+[00:36:47.360 --> 00:36:54.260]   She proposes to bump it out by about one foot, nine inches here, and I'm not sure the dimension
+[00:36:54.260 --> 00:36:58.860]   on the right side, but really, it doesn't really matter at this point.
+[00:36:58.860 --> 00:37:04.940]   So, the reason for the variance is the bump out towards the property line here.
+[00:37:04.940 --> 00:37:10.900]   I believe the front yard setback is remaining unchanged, so the depth of the porch is remaining
+[00:37:10.900 --> 00:37:11.900]   the same.
+[00:37:11.900 --> 00:37:15.980]   So, there's no relief required there as it's an existing nonconformity.
+[00:37:15.980 --> 00:37:20.360]   So, just that one C variance for the side yard.
+[00:37:20.360 --> 00:37:28.520]   Board members on my left.
+[00:37:28.860 --> 00:37:35.680]   I don't have anything, you said this is going to remain uncovered, it's just a...
+[00:37:35.680 --> 00:37:39.780]   Yes, I don't have anything that would, I can't afford it.
+[00:37:39.780 --> 00:37:42.900]   You can't, you're not going to do that right now, so, okay.
+[00:37:43.240 --> 00:37:47.320]   But you don't have any plans, you're not going to enclose that and make it another part of
+[00:37:47.320 --> 00:37:47.640]   the house.
+[00:37:47.820 --> 00:37:48.920]   You want to use it as a porch.
+[00:37:49.100 --> 00:37:49.400]   I do.
+[00:37:49.500 --> 00:37:51.320]   That's what you're presenting to us this evening, huh?
+[00:37:51.660 --> 00:37:52.100]   Okay.
+[00:37:52.600 --> 00:37:53.660]   Thank you very much.
+[00:37:54.280 --> 00:37:54.820]   Councilor Ernie?
+[00:37:56.780 --> 00:38:02.100]   Your lot, is it irregularly shaped for the neighborhood, or is it particularly narrow?
+[00:38:02.520 --> 00:38:02.920]   It is.
+[00:38:03.600 --> 00:38:11.360]   I'm a single lot, and my driveway is on the left-hand side, so is my neighbor.
+[00:38:11.600 --> 00:38:15.460]   Some people have single lots where they kind of have the driveways on the same side.
+[00:38:15.540 --> 00:38:16.860]   I don't know why they're different.
+[00:38:18.760 --> 00:38:22.060]   Each person on the block has different lot sizes.
+[00:38:22.320 --> 00:38:24.300]   Some people have double lots, triple lots.
+[00:38:25.220 --> 00:38:26.380]   Jealous of those people.
+[00:38:26.780 --> 00:38:32.300]   but we are a close neighborhood for that reason.
+[00:38:33.200 --> 00:38:35.340]   I practically live in my neighbor's marriage.
+[00:38:35.560 --> 00:38:36.260]   It's pretty funny.
+[00:38:38.020 --> 00:38:42.280]   They were all undersized down there in that section, yeah,
+[00:38:42.420 --> 00:38:45.220]   so while there are five, I don't think that they meet.
+[00:38:45.480 --> 00:38:46.740]   What are they at, Dan?
+[00:38:46.880 --> 00:38:50.320]   The requirement for lots in this zone are 5,000 square feet,
+[00:38:50.320 --> 00:38:51.860]   so you typically see 50 by 100.
+[00:38:52.040 --> 00:38:55.980]   This one's 25 feet wide, so it's half of what is required, yeah.
+[00:38:56.780 --> 00:39:02.780]   they're undersized by C1, they're undersized by configuration, so she can't comply.
+[00:39:04.780 --> 00:39:09.060]   We're familiar, we're familiar, obviously, with different sections of town, and obviously,
+[00:39:09.180 --> 00:39:11.760]   they would build a very nice community as well.
+[00:39:12.300 --> 00:39:17.900]   Oh, it's great people. It really is. But it was what I could afford. It was my first house.
+[00:39:18.360 --> 00:39:22.140]   There's no need to explain to this board. Everyone here has probably been through your
+[00:39:22.140 --> 00:39:28.380]   same similar situations so we understand the narrowness down there and it's admirable that you
+[00:39:28.380 --> 00:39:34.680]   are reinvesting in your home rather than leaving the community so it's kudos to you uh someone in
+[00:39:34.680 --> 00:39:40.980]   favor of moving uh this is the uh single uh it's the single side yard separate public portion first
+[00:39:40.980 --> 00:39:49.160]   oh i'm sorry public portion on this 107 pacific this is 44 dish 2025 z anyone want to be heard
+[00:39:49.160 --> 00:39:50.820]   please raise your hand or stand.
+[00:39:53.940 --> 00:39:55.820]   If no one has, I'll close the public portion.
+[00:39:57.200 --> 00:39:57.800]   Final comments?
+[00:39:58.600 --> 00:39:59.800]   You do want me to take a vote, right?
+[00:40:00.980 --> 00:40:02.440]   Someone want to move this for approval?
+[00:40:02.820 --> 00:40:03.780]   I'll move it, Scogno.
+[00:40:03.860 --> 00:40:05.020]   Single side yard setback.
+[00:40:05.120 --> 00:40:06.620]   Three foot nine, we're ten?
+[00:40:08.480 --> 00:40:09.300]   Yes, that's correct.
+[00:40:09.620 --> 00:40:10.460]   I'm sorry, nine.
+[00:40:10.540 --> 00:40:11.160]   Nine is required.
+[00:40:11.300 --> 00:40:11.920]   Nine is required.
+[00:40:13.440 --> 00:40:14.140]   Devinder, you second?
+[00:40:14.320 --> 00:40:14.960]   Moved and second.
+[00:40:15.120 --> 00:40:15.420]   Roll call.
+[00:40:16.740 --> 00:40:17.380]   Mr. Scogno?
+[00:40:18.040 --> 00:40:18.380]   Yes.
+[00:40:18.380 --> 00:40:25.440]   Ms. Spinelli. Yes. Ms. Testaverde. Yes. Mr. Singh. Yes. Chairman Sullivan. Yes. Again,
+[00:40:25.840 --> 00:40:30.300]   congratulations, and I hope you enjoy your home for years to come. Thank you so much,
+[00:40:30.360 --> 00:40:37.020]   and I'd like to thank Maureen. She's been, and Daniel, have both been godsense. They are
+[00:40:37.020 --> 00:40:42.380]   wonderful people. You sat here at the beginning of your meeting. I did praise Maureen, not so much
+[00:40:42.380 --> 00:40:47.040]   Dan. Without them, I wouldn't even have made it to the staff. He's excellent at his job, believe me.
+[00:40:47.040 --> 00:40:50.540]   It's not an easy job, so thank you very much for that price. Happy holidays.
+[00:40:50.760 --> 00:40:51.920]   You too. Thank you so much.
+[00:40:51.980 --> 00:40:53.580]   You're very welcome, Melissa. Merry Christmas.
+[00:40:53.980 --> 00:40:54.380]   Thank you.
+[00:40:54.540 --> 00:40:55.260]   Happy New Year.
+[00:40:55.400 --> 00:40:55.640]   Yep.
+[00:40:57.980 --> 00:41:08.400]   That closes the agenda, other than general public comments, and at this point, if there's someone here in the room who wishes to make comments to the board concerning an application, please feel free to raise your hand or come forward.
+[00:41:12.440 --> 00:41:14.700]   No one has, so I'll close the public portion.
+[00:41:15.320 --> 00:41:16.860]   Board members, that's it.
+[00:41:17.040 --> 00:41:18.540]   It closes another year.
+[00:41:19.740 --> 00:41:20.400]   Thank everybody.
+[00:41:20.760 --> 00:41:22.080]   Hope to see everybody next year.
+[00:41:22.660 --> 00:41:25.680]   Please enjoy healthy, happy holidays with your family.
+[00:41:26.320 --> 00:41:28.000]   Someone move for adjournment, please.
+[00:41:28.600 --> 00:41:29.240]   Testaverde.
+[00:41:29.720 --> 00:41:30.300]   All in favor?
+[00:41:30.680 --> 00:41:31.000]   Aye.
+[00:41:31.140 --> 00:41:31.720]   Any opposed?
+[00:41:32.000 --> 00:41:32.240]   No.
+[00:41:32.460 --> 00:41:33.320]   We stand adjourned.
+[00:41:33.460 --> 00:41:34.040]   Merry Christmas.
+[00:41:47.040 --> 00:42:17.020]   Thank you.
+[00:42:17.040 --> 00:42:22.630]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting December 18th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting December 18th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   715.78 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =   771.24 ms
+whisper_print_timings:   sample time =  9562.07 ms / 41038 runs (     0.23 ms per run)
+whisper_print_timings:   encode time = 60380.97 ms /    91 runs (   663.53 ms per run)
+whisper_print_timings:   decode time =   294.75 ms /    82 runs (     3.59 ms per run)
+whisper_print_timings:   batchd time = 33068.23 ms / 40774 runs (     0.81 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 105085.09 ms
+ggml_metal_free: deallocating

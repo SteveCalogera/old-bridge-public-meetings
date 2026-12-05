@@ -1,0 +1,374 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.058 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.021 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.070 sec (max single = 0.070 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Zoning Board Meeting January 16th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Zoning Board Meeting January 16th, 2025/work/audio.wav' (31751152 samples, 1984.4 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:29.980]   Thank you.
+[00:07:30.000 --> 00:07:59.980]   Thank you.
+[00:08:00.000 --> 00:08:29.980]   Thank you.
+[00:08:30.000 --> 00:08:59.980]   Thank you.
+[00:09:00.000 --> 00:09:29.980]   Thank you.
+[00:09:30.000 --> 00:09:59.980]   Thank you.
+[00:10:00.000 --> 00:10:29.980]   Thank you.
+[00:10:30.000 --> 00:10:59.980]   Thank you.
+[00:11:00.000 --> 00:11:29.980]   Thank you.
+[00:11:30.000 --> 00:11:59.980]   Thank you.
+[00:12:00.000 --> 00:12:29.980]   Thank you.
+[00:12:30.000 --> 00:12:59.980]   Thank you.
+[00:13:00.000 --> 00:13:29.980]   Thank you.
+[00:13:30.000 --> 00:13:59.980]   Thank you.
+[00:14:00.000 --> 00:14:29.980]   Thank you.
+[00:14:30.000 --> 00:14:59.980]   Thank you.
+[00:15:00.000 --> 00:15:29.980]   Thank you.
+[00:15:30.000 --> 00:15:59.980]   Thank you.
+[00:16:00.000 --> 00:16:29.980]   Thank you.
+[00:16:30.000 --> 00:16:59.980]   Thank you.
+[00:17:00.000 --> 00:17:29.940]   I pledge allegiance to the flag of the United States of America,
+[00:17:29.940 --> 00:17:36.660]   to the republic for which it stands one nation under god indivisible with liberty and justice
+[00:17:36.660 --> 00:17:42.700]   for all please be seated welcome to the zoning board of adjustment reorganization
+[00:17:42.700 --> 00:17:46.700]   meeting january 16th 2025
+[00:17:46.700 --> 00:17:56.800]   dan could we have a roll call please yes ms andrews present ms chevalier here mr rizzo
+[00:17:56.800 --> 00:18:15.940]   Mr. Scognaugh? Here. Ms. Gomez is absent. Ms. Testaverde is absent. Mr. Victoria is absent. Mr. Singh? Here. And Mr. Sullivan? Here. We don't have any official, we have official businesses this evening, but we're not going to have any applications that come before the board.
+[00:18:15.940 --> 00:18:20.280]   We are going to have a special presentation by the mayor this evening.
+[00:18:20.480 --> 00:18:34.080]   The only thing I would do first is we're going to seat the four persons for appointment and nominations and appointments for the chairperson, the vice chair, the secretary, and the vice secretary.
+[00:18:34.620 --> 00:18:39.280]   So I'll open up at this point a nomination for chairperson for the year 2025.
+[00:18:40.020 --> 00:18:41.280]   I'll nominate Jim Sullivan.
+[00:18:42.040 --> 00:18:43.480]   I second the nomination.
+[00:18:44.020 --> 00:18:45.280]   Nominate and second.
+[00:18:45.280 --> 00:18:51.040]   is there any other nominations for chairperson are there any other nominations for chairperson
+[00:18:51.040 --> 00:18:59.120]   i will close the nomination roll call on uh mr sullivan ms andrews yes ms chevalier yes
+[00:18:59.120 --> 00:19:07.220]   mr rizzo yes mr scogna yes mr singh yes and chairman sullivan yes thank you board for your
+[00:19:07.220 --> 00:19:13.440]   confidence in me and allowing me to sit again for another year we'll move on to the vice chair i'd
+[00:19:13.440 --> 00:19:29.520]   like to nominate Ms. Chevalier. Is there a second? Second, Andrews. Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Scogno? Yes. Mr. Singh? Yes. And
+[00:19:29.520 --> 00:19:35.360]   Chairman Sullivan? Yes. For secretary to the board, I'll accept the nomination. I'll nominate
+[00:19:35.360 --> 00:19:42.720]   Louis Izzo. Mr. Izzo, do you accept that? Yes. A second. Is there a second? Ms. Andrews, second.
+[00:19:43.480 --> 00:19:51.040]   Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Scogna? Yes. Mr. Singh? Yes. And Chairman
+[00:19:51.040 --> 00:19:56.640]   Sullivan? Yes. And Vice Secretary of the Board, I'll nominate Maureen Percelli.
+[00:19:57.680 --> 00:20:04.240]   Seconded. Roll call, please. Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes.
+[00:20:04.880 --> 00:20:05.700]   Mr. Scogno?
+[00:20:05.920 --> 00:20:06.200]   Yes.
+[00:20:06.680 --> 00:20:07.180]   Mr. Singh?
+[00:20:07.540 --> 00:20:07.900]   Yes.
+[00:20:08.080 --> 00:20:08.760]   And Chairman Sullivan?
+[00:20:09.000 --> 00:20:09.280]   Yes.
+[00:20:10.020 --> 00:20:15.020]   Okay, at this time, I'm going to ask Mayor Walker, who's present here this evening,
+[00:20:15.460 --> 00:20:18.760]   and she has a small presentation before we move forward with any other appointments.
+[00:20:19.400 --> 00:20:19.960]   Good evening.
+[00:20:20.260 --> 00:20:26.580]   I just wanted to come tonight to tell all the volunteers on the board how appreciative we are for all that you do,
+[00:20:26.580 --> 00:20:30.260]   for all the hours that you dedicate to the town for free of charge.
+[00:20:30.680 --> 00:20:35.040]   And I just want to say that we're very pleased with all that you do for our town.
+[00:20:35.260 --> 00:20:40.420]   I want to thank you on behalf of the residents, my administration, the town council, and, of course, myself.
+[00:20:40.820 --> 00:20:45.560]   So I have prepared some certificates of appreciation for each one of you individually.
+[00:20:45.960 --> 00:20:47.380]   I'm just going to read the certificate.
+[00:20:48.380 --> 00:20:52.700]   For your voluntary dedication and valuable service as a zoning board member,
+[00:20:52.700 --> 00:20:56.500]   your time and commitment contribute to the betterment of our community,
+[00:20:56.940 --> 00:20:59.440]   and your efforts exemplify the spirit of service.
+[00:20:59.920 --> 00:21:05.760]   This certificate is presented to you on behalf of the mayor and business administrator of
+[00:21:05.760 --> 00:21:06.560]   Old Bridge Township.
+[00:21:07.200 --> 00:21:07.680]   Thank you, Mayor.
+[00:21:08.940 --> 00:21:12.960]   And you will be getting nameplates, too, to replace the paper ones.
+[00:21:13.100 --> 00:21:15.760]   We're ordering, and we just had to wait for the new board to be seated.
+[00:21:15.900 --> 00:21:20.280]   If I could quickly speak for the board, knowing each and every one of them, we're very proud
+[00:21:20.280 --> 00:21:20.940]   to sit here.
+[00:21:21.420 --> 00:21:25.620]   We take it as a civic duty, and we take it with responsibility.
+[00:21:26.400 --> 00:21:31.580]   And we know what we're getting into, and we enjoy doing it for the better of the community
+[00:21:31.580 --> 00:21:33.640]   and certainly for the residents of this community.
+[00:21:33.720 --> 00:21:36.580]   So we thank the administration for that acknowledgment.
+[00:21:36.980 --> 00:21:40.580]   We appreciate all you do because a lot of people don't realize that you're volunteers,
+[00:21:40.580 --> 00:21:43.860]   and you give so many more hours than just the hours you sit up here
+[00:21:43.860 --> 00:21:46.880]   because you have to read all the paperwork, and it's very extensive.
+[00:21:46.880 --> 00:21:48.900]   And we really do appreciate it.
+[00:21:48.900 --> 00:21:51.760]   We wish we could do more, but we have nice little certificates for you.
+[00:21:51.880 --> 00:21:55.240]   Thank you for taking time out of your day to say hello to us.
+[00:21:55.500 --> 00:21:55.880]   Thank you.
+[00:21:55.980 --> 00:21:59.760]   And I'll leave them down here, and then if I forgot anyone, let me know.
+[00:22:00.080 --> 00:22:00.580]   Thank you.
+[00:22:00.680 --> 00:22:01.360]   Thank you very much.
+[00:22:01.560 --> 00:22:02.740]   Best of luck in the new year.
+[00:22:03.160 --> 00:22:03.660]   Thank you, ma'am.
+[00:22:03.760 --> 00:22:04.260]   Thank you, ma'am.
+[00:22:04.480 --> 00:22:04.940]   Thank you.
+[00:22:09.940 --> 00:22:10.340]   Okay.
+[00:22:11.780 --> 00:22:14.420]   We're going to have a board attorney nomination.
+[00:22:14.420 --> 00:22:20.940]   I'm going to offer one from the firm of Dasty, McGluckin, McNichols, Connors, Anthony, and Buckley.
+[00:22:22.260 --> 00:22:24.680]   Tonight, Gregory McGuckin is here.
+[00:22:25.360 --> 00:22:27.760]   Would someone second the nomination for that firm?
+[00:22:28.020 --> 00:22:28.840]   Chevalier will second.
+[00:22:29.840 --> 00:22:30.000]   Good.
+[00:22:30.380 --> 00:22:30.680]   Okay.
+[00:22:30.900 --> 00:22:32.580]   Roll call, please, for that firm.
+[00:22:33.040 --> 00:22:33.640]   Ms. Andrews?
+[00:22:34.080 --> 00:22:34.360]   Yes.
+[00:22:34.600 --> 00:22:35.140]   Ms. Chevalier?
+[00:22:35.320 --> 00:22:35.600]   Yes.
+[00:22:35.860 --> 00:22:36.300]   Mr. Izzo?
+[00:22:36.620 --> 00:22:36.900]   Yes.
+[00:22:37.060 --> 00:22:37.640]   Mr. Scogno?
+[00:22:37.880 --> 00:22:38.160]   Yes.
+[00:22:38.320 --> 00:22:38.840]   Mr. Singh?
+[00:22:39.140 --> 00:22:39.500]   Yes.
+[00:22:39.640 --> 00:22:40.320]   And Chairman Sullivan?
+[00:22:40.700 --> 00:22:41.120]   Absolutely.
+[00:22:41.940 --> 00:22:46.320]   I'm going to welcome Gregory McGuckin to please come up and take his seat on the dais.
+[00:22:55.360 --> 00:23:06.240]   we certainly welcome your counsel and advice sir okay we'll move on to the planning consultant
+[00:23:06.240 --> 00:23:11.960]   nominations uh i'm going to make the first one environmental resolutions incorporated
+[00:23:11.960 --> 00:23:22.420]   second miss andrews sanders yes miss chevalier yes mr rizzo yes mr scogno yes mr singh yes
+[00:23:22.420 --> 00:23:29.360]   And Chairman Sullivan. Yes. We have one more. I'll nominate Harbor Consultants. Is there a second?
+[00:23:29.880 --> 00:23:49.540]   Andrews second. Go call, please. Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Rizzo? Yes. Mr. Scogno? Yes. Mr. Singh? Yes. And Chairman Sullivan? Yes. Engineering Consultant nomination. Environmental Resolutions, Inc. I'll second. Go call, please.
+[00:23:51.540 --> 00:23:52.640]   You beat me to it.
+[00:23:53.900 --> 00:23:54.760]   Ms. Chevalier?
+[00:23:55.080 --> 00:23:55.440]   Yes.
+[00:23:55.680 --> 00:23:56.180]   Mr. Rizzo?
+[00:23:56.400 --> 00:23:56.720]   Yes.
+[00:23:56.960 --> 00:23:57.540]   Mr. Scogno?
+[00:23:57.860 --> 00:23:58.220]   Yes.
+[00:23:58.560 --> 00:23:59.060]   Mr. Singh?
+[00:23:59.500 --> 00:23:59.860]   Yes.
+[00:24:00.020 --> 00:24:00.580]   And Chairman Sullivan?
+[00:24:00.960 --> 00:24:01.240]   Yes.
+[00:24:02.900 --> 00:24:05.220]   Next nomination is Harbor Consultants.
+[00:24:07.420 --> 00:24:08.980]   That's for Engineering Consultant.
+[00:24:09.160 --> 00:24:10.320]   Anyone want a second?
+[00:24:10.740 --> 00:24:11.700]   Second to Andrews.
+[00:24:12.160 --> 00:24:12.820]   Go call, please.
+[00:24:13.780 --> 00:24:14.740]   Ms. Andrews?
+[00:24:14.960 --> 00:24:15.240]   Yes.
+[00:24:15.420 --> 00:24:15.960]   Ms. Chevalier?
+[00:24:16.240 --> 00:24:16.520]   Yes.
+[00:24:16.640 --> 00:24:17.140]   Mr. Rizzo?
+[00:24:17.400 --> 00:24:17.680]   Yes.
+[00:24:17.820 --> 00:24:18.420]   Mr. Scogno?
+[00:24:18.640 --> 00:24:18.960]   Yes.
+[00:24:19.220 --> 00:24:19.700]   Mr. Singh?
+[00:24:20.040 --> 00:24:20.400]   Yes.
+[00:24:20.540 --> 00:24:21.200]   And Chairman Sullivan?
+[00:24:21.540 --> 00:24:26.820]   yes how about for a traffic consultant nomination environmental resolutions Inc
+[00:24:26.820 --> 00:24:33.000]   is there a second Andrew second miss Andrews yes Chevalier yes mr. Izzo yes
+[00:24:33.000 --> 00:24:39.120]   mr. Scogno yes mr. Singh yes chairman Sullivan yes and finally we have for the
+[00:24:39.120 --> 00:24:42.240]   evening we have forestry consultant nomination and there is one that's
+[00:24:42.240 --> 00:24:49.620]   chestnut AFS Arbor cultural forestry services that's mr. Gary Lovallo is there
+[00:24:49.620 --> 00:25:00.340]   second to that nomination? I think Ms. Andrews beat you again. Ms. Andrews, Ms. Chevalier,
+[00:25:00.340 --> 00:25:08.580]   yes, Mr. Izzo, yes, Mr. Scogno, yes, Mr. Singh, yes, and Chairman Sullivan, yes. Before we go on to
+[00:25:08.580 --> 00:25:14.260]   the adoptions, I'd like to make one comment. I'd like to thank Mr. Scogno, who has served faithfully
+[00:25:14.260 --> 00:25:20.480]   for the as the secretary of the board and if you if you think doing the reading
+[00:25:20.480 --> 00:25:25.500]   is a lot he's got to run into the building several times probably a week to
+[00:25:25.500 --> 00:25:30.460]   do what he does and every paper that you see is signed by him along with every
+[00:25:30.460 --> 00:25:38.120]   plan that I countersign but he does twice the work I do as far as signatures so I
+[00:25:38.120 --> 00:25:42.100]   don't know if your hand got tired or but thank you very much for all you've done
+[00:25:42.100 --> 00:25:50.540]   and that was his choice to step down this this year all right we have the rules and regulations
+[00:25:50.540 --> 00:25:59.200]   for 2025 there has been no change since before 23 but for the sake of the board there has been
+[00:25:59.200 --> 00:26:03.780]   zero change since last year so would someone move them for adoption one discussion please
+[00:26:03.780 --> 00:26:12.980]   yes by all means i i read through the um rules of regulations and under one colon one dash five
+[00:26:12.980 --> 00:26:21.940]   secretary you have assistant secretary listed and here on we have vice secretary why do you have
+[00:26:21.940 --> 00:26:28.420]   assistant and then you have vice it has been like this yeah i know it has been but the vice secretary
+[00:26:28.420 --> 00:26:32.760]   is a higher position than assistant secretary.
+[00:26:33.320 --> 00:26:34.440]   One should be changed.
+[00:26:34.540 --> 00:26:36.000]   I believe this should be changed.
+[00:26:36.700 --> 00:26:36.980]   Okay.
+[00:26:36.980 --> 00:26:41.640]   The secretary is a nominated position and a civilian.
+[00:26:43.380 --> 00:26:47.440]   The vice secretary is normally a person
+[00:26:47.440 --> 00:26:49.340]   that works for the township as an employee.
+[00:26:49.720 --> 00:26:49.860]   Right.
+[00:26:50.480 --> 00:26:51.920]   But the same title.
+[00:26:53.120 --> 00:26:54.160]   Vice secretary.
+[00:26:54.660 --> 00:26:54.880]   No.
+[00:26:56.300 --> 00:27:04.020]   there's a different word in there you're saying yes this one says instead of vice it should say
+[00:27:04.020 --> 00:27:09.300]   vice secretary that's what we do in here if we want to make a change to that let's do it when
+[00:27:09.300 --> 00:27:15.860]   we go into a regular meeting next time around or we could we could adopt it with that change
+[00:27:15.860 --> 00:27:22.160]   yeah that's what I'm saying the next meeting why don't we do we could adopt it tonight with the
+[00:27:22.160 --> 00:27:24.220]   change. Okay. That would be
+[00:27:24.220 --> 00:27:25.920]   what you're offering? Yes.
+[00:27:26.480 --> 00:27:28.040]   Does everybody understand it? Yes.
+[00:27:28.560 --> 00:27:29.760]   Counsel, you would
+[00:27:29.760 --> 00:27:31.580]   be no problem doing that, right?
+[00:27:32.600 --> 00:27:34.060]   I just want to be clear, you're going to change
+[00:27:34.060 --> 00:27:36.060]   vice to... No.
+[00:27:36.200 --> 00:27:37.480]   Out of the rules and regs.
+[00:27:37.620 --> 00:27:39.800]   We're going to get rid of the system and make it vice section.
+[00:27:39.800 --> 00:27:40.420]   No problem.
+[00:27:42.300 --> 00:27:44.020]   Certainly, on the advice
+[00:27:44.020 --> 00:27:45.320]   of counsel, we can do this.
+[00:27:45.960 --> 00:27:48.260]   I guess that was your motion?
+[00:27:48.740 --> 00:27:50.040]   Yes, of course. Is there a second
+[00:27:50.040 --> 00:27:52.040]   to that motion? Chevalier will second it.
+[00:27:52.160 --> 00:28:22.040]   roll call please. Ms. Andrews? Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Scogno? Yes. Mr. Singh? Yes. Chairman Sullivan? Yes. Okay. Having said that, now can we go on to the adoption for the 2025 with that change? Someone want to move that? I'll move it. Is there a second? Is there a second? Roll call please. Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Scogno? Yes.
+[00:28:22.160 --> 00:28:29.280]   mr singh yes chairman sullivan yes uh item uh five is minutes boards that was uh december 19th
+[00:28:29.840 --> 00:28:36.160]   2024 that was our last meeting of the 2024 year hopefully everyone had a chance to review them
+[00:28:36.800 --> 00:28:40.720]   absent any comments or uh suggestions for additions or deletions i'd ask someone to
+[00:28:40.720 --> 00:28:45.920]   move them for adoption chevalier i'll move it is there a second iso roll call please
+[00:28:45.920 --> 00:29:13.280]   Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Scogno? Yes. Mr. Singh? Yes. Chairman Sullivan? Yes. And Mr. Izzo, get ready with that pen because you'll be using it a lot this year. That is the sum of the business this evening. We have no one here to open a general public comment portion to, so I'll open it and I'll close it as there is no one here to make comments.
+[00:29:13.840 --> 00:29:16.460]   Counselor, any comments to the board?
+[00:29:17.480 --> 00:29:25.920]   On behalf of myself and my firm, we really do appreciate the appointments this evening,
+[00:29:25.920 --> 00:29:31.800]   and I think you'll find that our firm is very well-versed in municipal land use law and municipal law.
+[00:29:32.020 --> 00:29:35.700]   And we think you made the right choice, and we look forward to working with you all year.
+[00:29:36.200 --> 00:29:36.480]   Thank you.
+[00:29:36.800 --> 00:29:37.320]   Thank you, sir.
+[00:29:37.660 --> 00:29:38.300]   Thank you.
+[00:29:38.420 --> 00:29:43.240]   We do appreciate all the counsels, any of the counsel and the guidance that has been here,
+[00:29:43.260 --> 00:29:44.920]   and we look forward to working with you as well.
+[00:29:45.080 --> 00:29:48.940]   So thank you and your firm for being here with us.
+[00:29:50.360 --> 00:29:52.240]   Ms. Sawant from the township, anything?
+[00:29:52.940 --> 00:29:54.480]   So, yeah, sure.
+[00:29:56.020 --> 00:29:56.800]   Happy New Year.
+[00:29:56.840 --> 00:29:57.400]   Welcome back.
+[00:29:57.660 --> 00:29:58.480]   Thank you so much.
+[00:29:58.500 --> 00:29:59.660]   We know you were ill for a while.
+[00:30:00.040 --> 00:30:00.560]   You look great.
+[00:30:00.620 --> 00:30:01.400]   I'm glad to see you back.
+[00:30:01.580 --> 00:30:02.040]   Thank you.
+[00:30:02.180 --> 00:30:03.600]   Thank you, and Happy New Year, board.
+[00:30:04.200 --> 00:30:09.220]   I just wanted to let you know that the zoning board is going to be super busy.
+[00:30:09.360 --> 00:30:11.560]   We are already booked until July.
+[00:30:12.080 --> 00:30:14.940]   We are booking into July, and all the meetings are full.
+[00:30:15.500 --> 00:30:18.540]   None of the meetings are just one application,
+[00:30:18.760 --> 00:30:21.060]   so we have multiple applications each night,
+[00:30:21.140 --> 00:30:23.600]   so there will be some applications
+[00:30:23.600 --> 00:30:27.700]   that will bleed into the next meeting, so it's tough.
+[00:30:27.700 --> 00:30:30.680]   I have already started getting requests for special meeting,
+[00:30:30.820 --> 00:30:34.300]   and I keep saying that the board already meets twice a month.
+[00:30:34.420 --> 00:30:36.520]   It's going to be very hard to get a special meeting,
+[00:30:36.980 --> 00:30:40.940]   but I just want you to know that there are some very interesting projects
+[00:30:40.940 --> 00:30:47.180]   that are in the pipeline and you're going to be busy we welcome the challenge we always look for
+[00:30:47.180 --> 00:30:52.700]   it's in new new applications uh before we leave why don't i uh before we go off tv why don't you
+[00:30:52.700 --> 00:31:07.020]   just hand each one of you those certificates
+[00:31:10.940 --> 00:31:14.140]   So if you get off the seaside, it's going to be dry.
+[00:31:14.320 --> 00:31:15.040]   Thank you very much.
+[00:31:15.040 --> 00:31:16.460]   Can you get home safely?
+[00:31:16.800 --> 00:31:17.280]   Thank you.
+[00:31:18.340 --> 00:31:18.920]   No problem.
+[00:31:20.080 --> 00:31:21.280]   It takes about 45 minutes.
+[00:31:22.020 --> 00:31:22.880]   40 minutes, mate.
+[00:31:40.940 --> 00:31:59.900]   all right that is the sum of the businesses the this evening mr. Hollihan the next meeting is
+[00:31:59.900 --> 00:32:10.520]   anyway 30th right yes you are correct okay board will reconvene on January 30th we've
+[00:32:10.520 --> 00:32:15.160]   done for our business for this evening. Happy New Year to those who watch us. Happy New Year to
+[00:32:15.160 --> 00:32:20.440]   everybody here on the dais. I'll call for an adjournment. All in favor? Aye. Any opposed?
+[00:32:21.160 --> 00:32:30.440]   We stand adjourned. Thank you everyone for being here. Be safe getting home.
+[00:32:40.520 --> 00:33:04.440]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting January 16th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting January 16th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   870.53 ms
+whisper_print_timings:     fallbacks =   0 p /   1 h
+whisper_print_timings:      mel time =   674.29 ms
+whisper_print_timings:   sample time =  4562.68 ms / 17966 runs (     0.25 ms per run)
+whisper_print_timings:   encode time = 49524.63 ms /    69 runs (   717.75 ms per run)
+whisper_print_timings:   decode time =   922.38 ms /   245 runs (     3.76 ms per run)
+whisper_print_timings:   batchd time = 15109.74 ms / 17583 runs (     0.86 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 71870.53 ms
+ggml_metal_free: deallocating

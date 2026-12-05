@@ -1,0 +1,1413 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.100 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.099 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.088 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.085 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.097 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.087 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.096 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.078 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.083 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.095 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.083 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.078 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.008 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.100 sec (max single = 0.100 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Zoning Board Meeting September 4th, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Zoning Board Meeting September 4th, 2025/work/audio.wav' (97215820 samples, 6076.0 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:29.980]   Thank you.
+[00:07:30.000 --> 00:07:43.260]   Please rise, I'd like to start the meeting.
+[00:07:44.500 --> 00:07:50.280]   Pledge allegiance to the flag, to the United States of America, to the republic, to the
+[00:07:50.280 --> 00:08:00.060]   Good evening, everyone.
+[00:08:00.220 --> 00:08:05.320]   Welcome to Township of Old Bridge Zoning Board of Adjustment, September 4, 2025.
+[00:08:05.980 --> 00:08:08.940]   Adequate notice of this meeting of the Old Bridge Township Zoning Board of Adjustment
+[00:08:08.940 --> 00:08:13.640]   has been provided in accordance with the Open Public Meetings Act, at least 48 hours prior
+[00:08:13.640 --> 00:08:14.760]   to the commencement of this meeting.
+[00:08:15.580 --> 00:08:20.220]   I'm primarily posting in the municipal complex an announcement giving the time to date the
+[00:08:20.220 --> 00:08:24.980]   location of the agenda of this meeting, also by mailing such announcement to the Home News
+[00:08:24.980 --> 00:08:31.120]   and Tribune, filing a copy of the announcement with the Municipal Clerk, and posting the agenda
+[00:08:31.120 --> 00:08:37.580]   on the Municipal website. Ms. Porcelli, could we have a roll call, please? Certainly. Mrs. Andrews?
+[00:08:39.080 --> 00:08:49.760]   Absent. Ms. Chevalier? Here. Mr. Izzo? Here. Mr. Scogno? Absent. Mr. Stoner? Here. Ms. Testaverde?
+[00:08:50.220 --> 00:09:09.940]   Absent. Mr. Singh? Absent. Ms. Gomez? Here. Chairman Sullivan? Here. A couple announcements. One, this meeting is being televised here in the township on our cable station, which I found out is no longer around 15. It's another number. What's the number?
+[00:09:09.940 --> 00:09:21.420]   1300 if you're at home I don't know if my old TV goes up that high okay all right if you want
+[00:09:21.420 --> 00:09:28.200]   it's also being simultaneously sent out over YouTube live so if you want to refer back to
+[00:09:28.200 --> 00:09:33.280]   a meeting you can find them on YouTube I'd ask everyone here in the courtroom if you have your
+[00:09:33.280 --> 00:09:38.540]   cell phone please silence it so it doesn't interrupt the testimony tonight we would appreciate
+[00:09:38.540 --> 00:09:40.560]   that. I'll say
+[00:09:40.560 --> 00:09:42.500]   for the record, there's only one application
+[00:09:42.500 --> 00:09:44.440]   on tonight. While the agenda, if you
+[00:09:44.440 --> 00:09:46.500]   read online,
+[00:09:47.180 --> 00:09:48.220]   there were
+[00:09:48.220 --> 00:09:49.940]   a total of four
+[00:09:49.940 --> 00:09:51.480]   and three
+[00:09:51.480 --> 00:09:54.380]   adjourned. I'll read them into the record
+[00:09:54.380 --> 00:09:56.040]   a little later when we start with that.
+[00:09:56.440 --> 00:09:58.280]   So there's only going to be one. Prime Space
+[00:09:58.280 --> 00:10:00.520]   Capital will be the only matter heard this evening.
+[00:10:01.540 --> 00:10:02.420]   All right, having said that,
+[00:10:02.440 --> 00:10:04.460]   I'm going to ask, this is
+[00:10:04.460 --> 00:10:06.240]   Mr. Varga. Did I say that right?
+[00:10:06.340 --> 00:10:08.200]   Yes, you did, Mr. Chairman. Pat Varga
+[00:10:08.200 --> 00:10:11.680]   Esquire from the firm of Dasty and McGlucket.
+[00:10:11.920 --> 00:10:12.560]   That's correct, sir.
+[00:10:12.720 --> 00:10:15.860]   He'll be sitting in for Mr. Dasty, Jerry Dasty,
+[00:10:15.960 --> 00:10:17.820]   this evening, who I understand is under the weather,
+[00:10:18.180 --> 00:10:19.900]   and we wish him well and a speedy recovery.
+[00:10:20.880 --> 00:10:22.180]   Having said that, Mr. Varga,
+[00:10:22.240 --> 00:10:26.020]   would you swear in our professional, Mr. Bernie Tetral?
+[00:10:26.320 --> 00:10:27.320]   Absolutely, sir. Raise your right hand.
+[00:10:27.700 --> 00:10:28.840]   We swear our firm to the chief,
+[00:10:28.900 --> 00:10:29.940]   nothing but the chief to help you down.
+[00:10:30.260 --> 00:10:30.440]   Thank you.
+[00:10:30.640 --> 00:10:31.020]   Thank you, sir.
+[00:10:32.240 --> 00:10:32.560]   All right.
+[00:10:32.580 --> 00:10:34.660]   Having said that, I'm going to call the applications
+[00:10:34.660 --> 00:10:36.000]   that aren't going to be heard,
+[00:10:36.000 --> 00:10:38.120]   and then we'll go to the one that is going to be heard.
+[00:10:38.200 --> 00:10:45.120]   63-2024-Z, that's 1103 Route 35, LLC, that matter has been adjourned.
+[00:10:45.180 --> 00:10:52.520]   That's the applicant seeking to appeal the zoning officer's denial dated 10-7-24 of a zoning permit to establish a gentleman's club.
+[00:10:53.040 --> 00:10:57.880]   This application has been adjourned to the public hearing on November 20, 2025.
+[00:10:58.840 --> 00:10:59.880]   There will be further notice.
+[00:11:01.020 --> 00:11:08.900]   41-2024Z Zaheer Hussain, that's the R20 zone, that was seeking C and D variance for a home
+[00:11:08.900 --> 00:11:15.320]   addition. That's the physical location, and that's 12 Yosemite Court. Applicant proposes
+[00:11:15.320 --> 00:11:21.660]   two-story addition to the rear of the existing home and deck over an existing patio. This
+[00:11:21.660 --> 00:11:26.440]   application has been adjourned to the public hearing on September 18, 2025. That'll be the
+[00:11:26.440 --> 00:11:29.260]   next time we meet without further notice.
+[00:11:29.420 --> 00:11:30.600]   So if you're here on that matter,
+[00:11:30.740 --> 00:11:31.800]   it's not going to be heard this evening.
+[00:11:32.480 --> 00:11:35.900]   47-2024Z, that's Bergen Concepts LLC,
+[00:11:36.320 --> 00:11:37.620]   also on the agenda this evening.
+[00:11:38.060 --> 00:11:40.720]   Physical location there is 3699 Route 9.
+[00:11:41.360 --> 00:11:43.320]   That's for an LED billboard
+[00:11:43.320 --> 00:11:47.160]   seeking major preliminary and final site plan devariance.
+[00:11:47.800 --> 00:11:52.740]   Applicant proposes to erect an LED billboard on the property.
+[00:11:52.740 --> 00:11:54.380]   Application has been adjourned.
+[00:11:55.100 --> 00:12:02.920]   public hearing on December 4th, 2025, with further notice. That does bring us to our only
+[00:12:02.920 --> 00:12:09.020]   application that we'll be hearing this evening. I'll call it in. It's 03-2025Z. It's Prime Space
+[00:12:09.020 --> 00:12:16.700]   Capital LLC. This is the R40 zone, residential. This is block 18091, lots 1, 2, 3, and 8. Physical
+[00:12:16.700 --> 00:12:24.220]   location is 12 Pine Street, Old Bridge self-storage facility. Applicants seeking a bifurcated use
+[00:12:24.220 --> 00:12:30.540]   variance to develop a proposed three-story self-storage facility this matter has been
+[00:12:30.540 --> 00:12:36.940]   was carried from june 5th of this year uh representing the applicant salvatore alfiri
+[00:12:36.940 --> 00:13:01.060]   Esquire sir go green how about that one I'm not I don't have technical abilities good evening
+[00:13:01.060 --> 00:13:05.500]   chairman members of the board Dante Alfieri on behalf of the applicant as the chairman stated
+[00:13:05.500 --> 00:13:11.740]   we were here back in june uh we presented the application i do have our um same professionals
+[00:13:11.740 --> 00:13:16.940]   from the previous meeting uh we're going to present uh some modifications we did take the
+[00:13:16.940 --> 00:13:22.380]   board's comments and we heard the public as well so we did make um some significant modifications
+[00:13:22.380 --> 00:13:27.660]   to the application to hopefully address a lot of these concerns um so without further ado i'm going
+[00:13:27.660 --> 00:13:36.540]   have our first witness come up sir please raise your right hand do you swear or affirm to tell
+[00:13:36.540 --> 00:13:39.740]   the truth nothing but the truth to help you god i do please state your name and spell your last
+[00:13:39.740 --> 00:13:46.860]   for the record josh seawald s-e-w-a-l-d and you're qualified at the last meeting yes sir
+[00:13:46.860 --> 00:13:51.740]   mr chairman do you want to hear his credentials again we've we've met him many times here on the
+[00:13:51.740 --> 00:13:55.820]   board and he's obviously still under oath but thank you for putting him under oath again just
+[00:13:55.820 --> 00:14:02.860]   in case he forgot. I'm kidding, you know. Good evening, everybody. Again, Josh Seewald from
+[00:14:02.860 --> 00:14:08.860]   Dynamic Engineering Consultants. We were previously here in June, and we took a lot of the comments,
+[00:14:08.860 --> 00:14:14.620]   feedback, both positive and negative from your board, and equally as important from the public.
+[00:14:14.620 --> 00:14:19.100]   You had a lot of good feedback that came from the public residents, and what we have done since that
+[00:14:19.100 --> 00:14:23.020]   June meeting is we went back to the drawing board. We talked with the applicant as well as with the
+[00:14:23.020 --> 00:14:28.860]   the architect. And we're here tonight for a revised plan set. So property condition stays the same. We
+[00:14:28.860 --> 00:14:32.400]   don't need to go through all those existing conditions history that we discussed back in June.
+[00:14:33.020 --> 00:14:37.880]   Overall, it is still a class A three-story self-storage facility. And let me go through some
+[00:14:37.880 --> 00:14:43.220]   of the modifications, which I think is paramount to the application that's before you. The exhibit
+[00:14:43.220 --> 00:14:48.020]   that you have on the screen right now is actually the same rendering that we have from June. What
+[00:14:48.020 --> 00:14:53.420]   we're about to ask your team member to put on is our new exhibit. If you wouldn't mind flipping
+[00:14:53.420 --> 00:15:01.260]   over to that one. So this is a zoomed in version. This is the site plan overlaid onto the landscape
+[00:15:01.260 --> 00:15:07.000]   plan. Just for the record, Mark, this is exhibit A3. Perfect. It's today's date, September 4th,
+[00:15:07.000 --> 00:15:17.220]   prepared by my firm. Same orientation as the prior exhibit. Zoomed in. The building is the orange box.
+[00:15:17.600 --> 00:15:20.900]   The dark gray area is the drive aisles and parking around it.
+[00:15:21.600 --> 00:15:26.040]   Same orientation, you have Route 18 running in that north-south direction on the right side of the plan and Pine Street.
+[00:15:26.840 --> 00:15:33.560]   First major thing, which was a lot of feedback from your residents, is we would not like, essentially, a commercial driveway on Pine Street.
+[00:15:33.980 --> 00:15:40.740]   We went back to the drawing board, looked at the wetlands as well as the DOT clearance, and we have now eliminated completely the driveway from Pine Street.
+[00:15:41.180 --> 00:15:45.000]   We are now proposing a right-in, right-out driveway on Route 18 only.
+[00:15:45.500 --> 00:15:48.300]   So there will be no impacts to the Pine Street driveway
+[00:15:48.300 --> 00:15:49.940]   that goes back to the residential neighborhood.
+[00:15:50.840 --> 00:15:54.100]   A DOT permit has also been filed to the DOT.
+[00:15:55.240 --> 00:15:57.100]   Next, we took a look at the overall footprint.
+[00:15:57.260 --> 00:15:58.900]   There was some questions, comments,
+[00:15:59.000 --> 00:16:01.580]   maybe some concerns on the scaling over the overall project.
+[00:16:01.580 --> 00:16:06.320]   We decided to reduce the footprint from 41,250 square feet
+[00:16:06.320 --> 00:16:08.880]   to 38,050 square feet,
+[00:16:09.180 --> 00:16:11.820]   which then further reduces the total FAR
+[00:16:11.820 --> 00:16:15.380]   from 123,750,000 square feet
+[00:16:15.380 --> 00:16:19.200]   to 114,000 on 152 square feet.
+[00:16:19.880 --> 00:16:21.260]   Overall, what we were able to do
+[00:16:21.260 --> 00:16:23.000]   was take that building footprint, shrink it,
+[00:16:23.520 --> 00:16:26.560]   which then shrunk the overall total development area.
+[00:16:27.220 --> 00:16:29.680]   The access aisle around the building is the same.
+[00:16:29.960 --> 00:16:31.560]   It's able to accommodate our customers,
+[00:16:31.960 --> 00:16:34.080]   fire trucks, trash trucks, box trucks.
+[00:16:34.680 --> 00:16:37.820]   The overall parking count went from 13 to 11 spaces
+[00:16:37.820 --> 00:16:40.220]   due to the reduction of total floor area.
+[00:16:41.040 --> 00:16:42.900]   We also prepared full civil drones.
+[00:16:43.020 --> 00:16:44.720]   We won't be testifying to some of that today,
+[00:16:44.720 --> 00:16:48.200]   but what is important to note was that we heard a lot of comments in the June hearing about
+[00:16:48.200 --> 00:16:52.680]   drainage, concerns about the local area, the residents to the north of us as well,
+[00:16:53.060 --> 00:16:57.280]   and we're here to testify not on the new plans that got filed, but that we have done
+[00:16:57.280 --> 00:17:01.700]   full testing of the soil, and we have designed a full drainage report, and we are confident
+[00:17:01.700 --> 00:17:07.620]   to say and testify that the drainage system that's on this plan before you has been fully designed.
+[00:17:08.000 --> 00:17:12.520]   The one that was in front of you in June was conceptual in nature because it was just a
+[00:17:12.520 --> 00:17:17.660]   bifurcated use variance aspect we're still here just for the bifurcated we're not seeking the
+[00:17:17.660 --> 00:17:21.620]   preliminary and final but we wanted the public and the board to know that in the past 90 days
+[00:17:21.620 --> 00:17:27.140]   we have substantially dug in to ensure that the drainage depicted on the exhibit that's before you
+[00:17:27.140 --> 00:17:31.500]   is going to function and make sure there's no negative impacts to this property or any of our
+[00:17:31.500 --> 00:17:37.700]   surrounding residential neighborhoods lastly we didn't present architecturals at the june hearing
+[00:17:37.700 --> 00:17:42.340]   we were kind of wrapping up and everyone said, we'll see you in a few months. The original
+[00:17:42.340 --> 00:17:47.520]   architecturals was a traditional climate controlled self-storage facility, a little bit more
+[00:17:47.520 --> 00:17:51.380]   commercial industrial look. There was a comment from the residents that said,
+[00:17:51.500 --> 00:17:55.340]   if this is going to be here, can you make it look a little bit more residential character?
+[00:17:55.780 --> 00:18:00.000]   And we did that. We understand it is still a commercial self-storage facility, but the
+[00:18:00.000 --> 00:18:04.660]   architect completely redesigned the facade treatments to have those residential features.
+[00:18:04.780 --> 00:18:11.340]   They have some peak roofs a lot more windows different materials that you would see associated with a new home
+[00:18:11.740 --> 00:18:14.220]   You have a lot of horizontal and vertical elements
+[00:18:14.220 --> 00:18:18.500]   And then there's even some peaks that you would see like a gable of a roof line that goes over the front door
+[00:18:20.740 --> 00:18:22.740]   Yes, sir
+[00:18:22.900 --> 00:18:27.820]   Overall we wanted to come back to the board let you and the public who I know is listening behind me know that
+[00:18:27.880 --> 00:18:33.380]   We heard all of your comments and we went back to the drawing board to try to satisfy as many as those concerns as possible
+[00:18:33.740 --> 00:18:39.440]   We think now that we've been able to improve upon the overall development scheme
+[00:18:39.440 --> 00:18:44.200]   and be able to improve upon the buffer now to Pine Street
+[00:18:44.200 --> 00:18:48.040]   so that when you do come down Pine Street, you're not going to see in a driveway.
+[00:18:48.200 --> 00:18:49.620]   You're not going to see a commercial driveway.
+[00:18:49.720 --> 00:18:51.520]   You won't even see towards the building
+[00:18:51.520 --> 00:18:56.860]   because there's over a 65-foot landscape heavy buffer along the Pine Street area.
+[00:18:57.040 --> 00:19:00.740]   So as they continue to drive down Route 18 through your community like they already do,
+[00:19:00.820 --> 00:19:03.060]   they'll see a driveway to a commercial facility,
+[00:19:03.220 --> 00:19:06.400]   But it won't just be a regular Strip Center or the local Dunkin' Donuts.
+[00:19:06.520 --> 00:19:10.900]   It's going to be a modern Class A facility that now has that residential character,
+[00:19:11.160 --> 00:19:14.940]   a little bit more of a buffer between Route 18 to when their residential neighborhood starts.
+[00:19:15.620 --> 00:19:18.140]   There's a lot more detail on the plans if you guys have any questions,
+[00:19:18.440 --> 00:19:21.880]   but that's my high-level introduction and summary from where we were in June
+[00:19:21.880 --> 00:19:24.940]   to what we'd like to present before you this evening now that we're here in September.
+[00:19:27.820 --> 00:19:28.580]   Any questions?
+[00:19:30.260 --> 00:19:31.780]   Mr. Tetreault, do you have any comments?
+[00:19:33.220 --> 00:19:41.160]   Yeah, as I understand it, environmental resolutions firm I work for had prepared a review letter
+[00:19:41.160 --> 00:19:48.680]   back, I think June 3rd, and I don't know that there was a response letter necessarily.
+[00:19:48.680 --> 00:19:56.880]   I do know that there was some revised traffic report dated July 2nd, and some revised plans
+[00:19:56.880 --> 00:20:01.280]   dated July 3rd. I just got them recently,
+[00:20:01.280 --> 00:20:05.120]   looked at them in line with what my previous comments
+[00:20:05.120 --> 00:20:08.900]   have been now. Of course, you now have a significant change
+[00:20:08.900 --> 00:20:11.160]   here because you moved the access from Pine Street to
+[00:20:11.160 --> 00:20:13.340]   Route 18. I think you've already answered one of the
+[00:20:13.340 --> 00:20:17.840]   questions that I had right off the bat. And these are
+[00:20:17.840 --> 00:20:21.540]   based -- I had indexed my comments based on the pages of
+[00:20:21.540 --> 00:20:24.000]   the traffic impacts study.
+[00:20:26.160 --> 00:20:28.540]   You said that a DOT permit has been filed.
+[00:20:28.540 --> 00:20:31.880]   Did you have any discussions with DOT?
+[00:20:31.880 --> 00:20:35.660]   I mean, I'm a little concerned that, you know,
+[00:20:35.660 --> 00:20:38.680]   you have access right now on Pine Street for that property.
+[00:20:39.820 --> 00:20:42.580]   No access on Route 18 and under the proposed,
+[00:20:42.580 --> 00:20:43.780]   putting it on Route 18.
+[00:20:43.780 --> 00:20:46.480]   I know in the past, I've been involved with a lot
+[00:20:46.480 --> 00:20:49.280]   of DOT access permits, both as an applicant
+[00:20:49.280 --> 00:20:51.440]   and also when I worked on DOT projects.
+[00:20:52.580 --> 00:20:56.340]   The term I think DOT used was reasonable alternative access.
+[00:20:56.340 --> 00:21:00.520]   And you know, if the one thing you wanna check here,
+[00:21:01.840 --> 00:21:04.020]   you know, in conversation with DOT
+[00:21:04.020 --> 00:21:05.780]   is that they're not gonna consider Pine Street
+[00:21:05.780 --> 00:21:07.020]   reasonable alternative access
+[00:21:07.020 --> 00:21:09.400]   and deny your access on Route 18 based on that.
+[00:21:09.400 --> 00:21:12.880]   So have there been conversations with DOT or?
+[00:21:12.880 --> 00:21:15.180]   - So right behind me, sir, is my partner and colleague,
+[00:21:15.180 --> 00:21:16.940]   Corey Chase, who's the traffic engineer.
+[00:21:16.940 --> 00:21:17.720]   - Okay. - We'll be able
+[00:21:17.720 --> 00:21:18.560]   to address some of those questions.
+[00:21:18.560 --> 00:21:23.240]   All right, so maybe some of these comments are going to be -- should I -- I can wait on
+[00:21:23.240 --> 00:21:24.240]   the traffic comments.
+[00:21:24.240 --> 00:21:28.680]   If it's on-site parking circulation, I'm happy to dabble with the civil.
+[00:21:28.680 --> 00:21:32.840]   But if it's DOT and their requirements and regulations, I would defer to Mr. Chase.
+[00:21:32.840 --> 00:21:33.840]   Okay.
+[00:21:33.840 --> 00:21:38.020]   I'll hold on the traffic part then, because, you know, then your partner can go through
+[00:21:38.020 --> 00:21:42.680]   these, you know, portions of the traffic impact statement.
+[00:21:42.680 --> 00:21:43.680]   I'll go to the plans.
+[00:21:43.680 --> 00:21:49.860]   have some plan comments in my original comments and then I look to see if they
+[00:21:49.860 --> 00:21:55.080]   had been addressed now I understand this is not a final plan submission this is
+[00:21:55.080 --> 00:21:58.980]   only for use variants as I understand so that's correct I I did go into some
+[00:21:58.980 --> 00:22:03.840]   detail basically it's you know then consider it as information that you know
+[00:22:03.840 --> 00:22:07.120]   you should be looking into incorporating when you know if and when you get
+[00:22:07.120 --> 00:22:13.680]   approval and go forward for a final you know preliminary and final site plan so
+[00:22:13.680 --> 00:22:22.180]   additional stop signs okay parking signs if the township grants the waiver for
+[00:22:22.180 --> 00:22:27.660]   providing from providing any loading spaces I understand that's a requested
+[00:22:27.660 --> 00:22:36.240]   waiver plans didn't depict any truck circulation and so that's a concern here
+[00:22:36.240 --> 00:22:40.000]   you know how trucks maneuver I know the fire department will want to see how a
+[00:22:40.000 --> 00:22:44.020]   a fire truck maneuvers through the site I believe you have a trash receptacle we
+[00:22:44.020 --> 00:22:47.080]   want to see the trash you know and if that's the largest truck that's trucks
+[00:22:47.080 --> 00:22:50.920]   that are anticipated that's fine then it'd be some kind of sign posted that
+[00:22:50.920 --> 00:22:56.620]   you know no trucks over whatever okay the one concern I still have is site
+[00:22:56.620 --> 00:23:03.940]   distances you've got its drive aisles are right adjacent to the building and
+[00:23:03.940 --> 00:23:09.880]   besides the maneuvering aspect which you know with a two-way pattern the traffic
+[00:23:09.880 --> 00:23:16.840]   on the inside is got a you know there's no radius there they got a 90 degree corner to go around so
+[00:23:16.840 --> 00:23:20.840]   they're gonna have to swing into opposing traffic maybe to make that turn especially anything larger
+[00:23:20.840 --> 00:23:27.800]   than a car there's also the sight sight sight distance issue you know the traffic is approaching
+[00:23:27.800 --> 00:23:33.400]   at some speed which i mean i they can't they can't really pick up a lot of speed going through here
+[00:23:33.400 --> 00:23:41.580]   But, you know, if they're not totally stopped at that corner and two vehicles come, you know, you might have a problem.
+[00:23:42.140 --> 00:23:46.480]   I think I had originally suggested, I don't know if this thing's working or not.
+[00:23:46.740 --> 00:23:53.080]   I think I had originally suggested a one-way traffic pattern in lieu of, in other words, come in the site from Route 18.
+[00:23:53.600 --> 00:23:56.160]   All the traffic goes to the right and goes around and comes back out.
+[00:23:57.460 --> 00:23:59.760]   That would eliminate any conflicts.
+[00:24:00.560 --> 00:24:07.440]   Plus, then you would only have the traffic, you know, wouldn't be hugging the building as they would if you have two-way traffic.
+[00:24:07.680 --> 00:24:10.240]   So, that's a concern.
+[00:24:13.680 --> 00:24:15.320]   Some signs on Route 18.
+[00:24:15.500 --> 00:24:17.980]   I mentioned that, you know, now you have Route 18 access.
+[00:24:20.560 --> 00:24:24.320]   There's a bus stop located on Route 18 just before the right turn into Pine Street.
+[00:24:27.820 --> 00:24:32.240]   You know, there might be maybe, you know, maybe this is a decision by the township,
+[00:24:32.400 --> 00:24:36.220]   but consideration should begin for providing a sidewalk from this bus stop around the corner
+[00:24:36.220 --> 00:24:42.080]   and extending maybe across the site's frontage along Pine Street.
+[00:24:43.220 --> 00:24:45.220]   DOT may ask for a sidewalk on Route 18.
+[00:24:45.500 --> 00:24:48.200]   I'm guessing not, given the character of Route 18 in that area,
+[00:24:48.300 --> 00:24:50.300]   but that's, you know, something they may ask for.
+[00:24:53.080 --> 00:24:57.560]   Confirmation on the number of, it looks like you've got 13 parking spaces,
+[00:24:57.700 --> 00:24:59.820]   Two are for EVs and one for ADA.
+[00:24:59.820 --> 00:25:07.520]   Just confirmed that they comply with all New Jersey and requirements for EVs and US requirements
+[00:25:07.520 --> 00:25:09.700]   for ADA.
+[00:25:09.700 --> 00:25:15.020]   Double yellow line between the building from Route 18 up to the building.
+[00:25:15.020 --> 00:25:21.420]   Existing right-of-way width is not shown on the plans of Route 18.
+[00:25:21.420 --> 00:25:27.420]   In theory, DOT, Route 18, in this area, is a desirable, typical section of a 114-foot
+[00:25:27.420 --> 00:25:30.180]   right-of-way.
+[00:25:30.180 --> 00:25:31.940]   They could ask for right-of-way dedication.
+[00:25:31.940 --> 00:25:37.660]   I know they usually don't, but I guess that'll be something DOT would bring up.
+[00:25:37.660 --> 00:25:42.340]   That's basically it on my comments, so I'll leave it at that.
+[00:25:42.340 --> 00:25:44.380]   Mr. Chairman, if you wouldn't mind.
+[00:25:44.380 --> 00:25:48.700]   So a lot of the recommendations you just mentioned, I think we can easily accommodate.
+[00:25:48.700 --> 00:25:54.620]   signage we will comply with obviously any fire department comments with with no parking fire zone
+[00:25:54.620 --> 00:26:01.300]   to refresh the board and the public's memory we are asking for a modification waiver for loading
+[00:26:01.300 --> 00:26:08.380]   and what we testified in june and just to rehash for tonight self-storage the way this place is
+[00:26:08.380 --> 00:26:13.540]   going to function and operate we don't have any any external roll-up doors it's very common if
+[00:26:13.540 --> 00:26:17.300]   you've been to other self-storage facilities there's an exterior roll-up door so you would
+[00:26:17.300 --> 00:26:21.860]   essentially load in front of it all of our activities inside the building so there are
+[00:26:21.860 --> 00:26:27.140]   three entrances one by the front office and then two on the long sides of the building where you
+[00:26:27.140 --> 00:26:32.020]   would park bring everything in and use the elevator to go inside yeah that's a great thank
+[00:26:32.020 --> 00:26:37.280]   you so much for bringing that back up so that 30-foot aisle that goes around the building
+[00:26:37.280 --> 00:26:42.700]   acts as essentially your temporary loading it's not a delineated area like you would see at a
+[00:26:42.700 --> 00:26:48.100]   commercial shopping center, a Wawa or ShopRite, but that is going to act as a loading. So although
+[00:26:48.100 --> 00:26:53.820]   we still are seeking that waiver slash modification, it will absolutely function as that temporary
+[00:26:53.820 --> 00:26:58.780]   loading facility. In regards to your board engineer's recommendation for one-way traffic,
+[00:26:58.900 --> 00:27:03.300]   we think that's a great idea and we can certainly incorporate that through the full site plan design.
+[00:27:03.840 --> 00:27:08.120]   It is very common in self-storage to have pavement right up against the building based
+[00:27:08.120 --> 00:27:12.640]   off the operational use that I just mentioned a few moments ago. You pull your car up close to
+[00:27:12.640 --> 00:27:16.280]   the building, you unload your trunk or the back of your box truck, and you need to get into the
+[00:27:16.280 --> 00:27:22.260]   building in the loading area. So it is common, usually at a, say, a strip center, you have front
+[00:27:22.260 --> 00:27:27.380]   sidewalk, maybe a landscape island before the larger parking area. At a self-storage facility,
+[00:27:27.560 --> 00:27:32.680]   when you have the drive aisles, you have it against the building. So it's a good recommendation
+[00:27:32.680 --> 00:27:37.380]   that instead of having two-way traffic to avoid some of the concerns your engineer has, sight lines
+[00:27:37.380 --> 00:27:41.460]   and things like that, we'll make it one way around the entire building so there's just only one flow
+[00:27:41.460 --> 00:27:46.480]   of traffic. And then essentially you have a 30-foot wide drive aisle for one lane. And just
+[00:27:46.480 --> 00:27:52.540]   to give the boards a refresher, usually a one-lane driveway is about 10 to 12 feet. We're providing
+[00:27:52.540 --> 00:27:57.920]   30. And the reason it's 30 is so that you can have the fire truck or the box truck or the trash
+[00:27:57.920 --> 00:28:02.440]   truck be able to maneuver around the facility. Just a point in reference, Pine Street, for example,
+[00:28:02.440 --> 00:28:07.460]   is maybe even 20 feet wide. So our on-site driveway, which is going to have very limited
+[00:28:07.460 --> 00:28:12.740]   traffic mr chase will talk about that shortly will easily accommodate the handful of customers we have
+[00:28:12.740 --> 00:28:16.820]   let alone the fire apparatus and the other vehicles that are maneuver through the site
+[00:28:16.820 --> 00:28:20.820]   so all the other recommendations your board engineer mentioned happy to incorporate
+[00:28:20.820 --> 00:28:23.940]   should we get past and hopefully approved the use variance aspect
+[00:28:27.300 --> 00:28:32.180]   sounds good okay i'm going to ask the board members if they have any questions certainly
+[00:28:32.180 --> 00:28:37.540]   i'll start on my left mr stoner no okay mr rizzo
+[00:28:40.580 --> 00:28:46.420]   for the people that are coming in and out yes sir it's going to be the one entrance yes sir
+[00:28:46.420 --> 00:28:51.380]   so you're going to come in with hand trucks or whatever to bring in their belongings to store
+[00:28:52.820 --> 00:28:57.940]   yes so usually the this facility operator will have a hand truck that you can load your material
+[00:28:57.940 --> 00:29:01.140]   onto you'll bring it through the doors and then if you're on the first floor you just bring it
+[00:29:01.140 --> 00:29:04.440]   it down the aisle or if you're on the second or third you go to the elevator
+[00:29:04.440 --> 00:29:09.880]   bring you upstairs and that's the only entrance accessible for the people to
+[00:29:09.880 --> 00:29:14.100]   bring this stuff in that's correct all units are interior you cannot access any
+[00:29:14.100 --> 00:29:18.960]   of the units from the exterior there are two loading entrances you see one on
+[00:29:18.960 --> 00:29:22.740]   the exhibit a4 before you there's the same thing on the north side there is
+[00:29:22.740 --> 00:29:25.940]   also an entrance at the front door but that's for the office that's not where
+[00:29:25.940 --> 00:29:34.580]   be doing any of your loading facility yeah i'm i'm kind of curious you say that they can park
+[00:29:34.580 --> 00:29:40.180]   their cars along the side of the building take out all their stuff with their doors open unload
+[00:29:40.180 --> 00:29:45.860]   load it onto a hand car and then go through the front door it's only 30 feet now if you have cars
+[00:29:45.860 --> 00:29:50.820]   coming in even if it's one way it seems pretty tight to me especially like you said with the 90
+[00:29:50.820 --> 00:29:58.760]   degree angles where your corners are so a typical two-way drive aisle in any commercial shopping
+[00:29:58.760 --> 00:30:04.480]   center that you've been in your community is 24 feet so if you have 90 degree parking on each side
+[00:30:04.480 --> 00:30:11.620]   in between those two parking spaces is 24 feet the applicants proposing 30 feet and now with
+[00:30:11.620 --> 00:30:16.300]   modifying it to potentially one-way circulation what you're only going to have is a is a car
+[00:30:16.300 --> 00:30:23.260]   yes you're right with with the door open or the the back open and then you have another 20 feet
+[00:30:23.260 --> 00:30:30.040]   left over for a car or another truck to be able to go pass it i understand but it still seems like
+[00:30:30.040 --> 00:30:35.880]   it'd be very tight going around the corners even with one way if you have a bigger day and people
+[00:30:35.880 --> 00:30:39.840]   parked close because everybody's going to park close to the front door let's face it we're all
+[00:30:39.840 --> 00:30:45.160]   lazy. What you'll hear from Mr. Chase shortly, and not to sound like a traffic engineer,
+[00:30:45.980 --> 00:30:49.040]   self-storage, although it's a bigger building, and we absolutely understand that,
+[00:30:49.420 --> 00:30:54.120]   it really doesn't generate a lot of traffic. And that's not just my opinion or Mr. Chase's
+[00:30:54.120 --> 00:30:59.200]   opinion. He has to rely on what the DOT is going to agree that this traffic is going to go through
+[00:30:59.200 --> 00:31:03.500]   through this driveway. And we bring that back then for operations discussion in front of zoning,
+[00:31:03.720 --> 00:31:07.720]   and then it also comes into play of how many parking spaces that we need. If this was a much
+[00:31:07.720 --> 00:31:13.440]   higher generated use, we would need to have a substantial amount of parking. Again, for example,
+[00:31:13.560 --> 00:31:17.980]   just to keep referencing like a commercial development, a much more active and smaller
+[00:31:17.980 --> 00:31:23.680]   building may not even have a 30-foot drive aisle. It is very common for my office to do a 24-foot
+[00:31:23.680 --> 00:31:29.540]   drive aisle, which meets standards of IT and other engineering. So we are certainly confident that
+[00:31:29.540 --> 00:31:36.180]   30 feet is plenty. What we can also do is we can add some striping around the building, like a hatch,
+[00:31:36.560 --> 00:31:38.980]   to keep people away from the edge of the building.
+[00:31:39.680 --> 00:31:41.580]   And it'll look like nice yellow or nice white,
+[00:31:41.660 --> 00:31:43.600]   whatever your recommendation of your engineer is.
+[00:31:43.660 --> 00:31:46.020]   That way it's a more delineated access aisle.
+[00:31:46.180 --> 00:31:47.900]   We can bring that down to 24 feet.
+[00:31:48.180 --> 00:31:52.040]   So then you'll have a nice six-foot striped area
+[00:31:52.040 --> 00:31:53.320]   along all sides of the building
+[00:31:53.320 --> 00:31:55.060]   so that you never know that you're getting too close.
+[00:31:55.720 --> 00:31:59.100]   Okay, my next question is, I guess it's for traffic, though.
+[00:31:59.100 --> 00:32:03.260]   I'd like to know when you filed for the DOT letter.
+[00:32:03.260 --> 00:32:03.620]   Say that again.
+[00:32:04.020 --> 00:32:09.480]   I'd like to know when you filed with the DOT for the letter of no interest or everything.
+[00:32:09.480 --> 00:32:11.280]   So we're not going for a letter of no interest.
+[00:32:11.420 --> 00:32:14.040]   It will be a brand-new access permit.
+[00:32:14.600 --> 00:32:17.900]   And between June and tonight, we didn't just file for the DOT.
+[00:32:18.080 --> 00:32:19.280]   We submitted to everybody.
+[00:32:20.800 --> 00:32:24.520]   And you DEP, letter of interpretation for the wetlands.
+[00:32:24.700 --> 00:32:26.340]   But you have no answers on it yet.
+[00:32:26.620 --> 00:32:28.440]   No, so we have an LOI on the property already.
+[00:32:28.480 --> 00:32:28.740]   You do?
+[00:32:28.960 --> 00:32:29.360]   Yes, ma'am.
+[00:32:30.860 --> 00:32:33.260]   When we were here in June, we submitted use variant strong.
+[00:32:33.360 --> 00:32:39.880]   So to really just include the conceptual site plan that was presented before you on Exhibit A2 and then a conceptual landscape plan.
+[00:32:40.340 --> 00:32:46.140]   Since June, we did full drawings so that we could testify to lighting, landscaping, utilities.
+[00:32:46.140 --> 00:32:52.520]   Even though we're not here for preliminary and final major site plan, we wanted to have more data because of the questions from you guys in the public.
+[00:32:52.980 --> 00:32:59.180]   In addition to that, we then submitted to all outside agencies who are going to be a part of the site plan process, including the DOT.
+[00:32:59.920 --> 00:33:03.420]   So, it won't be an LOI, L-O-N-I for the DOT.
+[00:33:03.660 --> 00:33:05.020]   It'll be a minor access permit.
+[00:33:05.040 --> 00:33:05.480]   Okay, good.
+[00:33:05.720 --> 00:33:10.040]   So, what is the date for the LOI from the Department of Environmental Protection?
+[00:33:24.100 --> 00:33:25.060]   You gave me time.
+[00:33:25.140 --> 00:33:25.500]   It's fine.
+[00:33:29.380 --> 00:33:34.080]   I'll have to get back to you on that date, but it is delineated on our plans as well.
+[00:33:34.180 --> 00:33:38.920]   So the wetlands line and the associated 50-foot buffer around them are locked in.
+[00:33:39.300 --> 00:33:42.360]   That was done well prior to when we made the June application.
+[00:33:43.420 --> 00:33:48.880]   And in June, wasn't there an issue with the buffer from Route 18 to where your building was too?
+[00:33:49.660 --> 00:33:53.800]   One of the modifications, there's a couple that are outlined in the ERI letter,
+[00:33:54.140 --> 00:33:58.680]   talks about having a 75-foot, pretty much no development buffer from Route 18.
+[00:33:59.100 --> 00:34:03.520]   Our testimony in June was that we wanted to maximize the rear portion of the buffer.
+[00:34:03.520 --> 00:34:08.660]   And not to sound like a planner right now, but we talk about C2 variances and alternative planning.
+[00:34:09.400 --> 00:34:11.460]   We can shift this layout.
+[00:34:12.140 --> 00:34:16.780]   So should you approve the use variance but then not approve those buffers,
+[00:34:17.000 --> 00:34:20.360]   this layout would just simply shift to the west.
+[00:34:20.860 --> 00:34:26.380]   And we would not encroach upon any buffer or bulk standard to the western residential property line.
+[00:34:26.460 --> 00:34:28.220]   We are seeking those modifications
+[00:34:28.220 --> 00:34:30.180]   because we'd like to keep the development
+[00:34:30.180 --> 00:34:34.000]   up towards Route 18 to maximize the buffer to the back.
+[00:34:34.320 --> 00:34:36.680]   So that was a little bit of our testimony in June,
+[00:34:36.860 --> 00:34:38.620]   and we've continued to do that here.
+[00:34:39.480 --> 00:34:40.180]   Okay, thank you.
+[00:34:40.500 --> 00:34:40.900]   Absolutely.
+[00:34:41.440 --> 00:34:44.640]   So the orientation of the building stays the same, correct?
+[00:34:44.780 --> 00:34:46.020]   It hasn't changed.
+[00:34:46.100 --> 00:34:47.740]   I know there was someone asked, I think,
+[00:34:47.820 --> 00:34:49.440]   to change it 90 degrees.
+[00:34:49.700 --> 00:34:49.920]   Yes.
+[00:34:49.920 --> 00:34:51.220]   But it's going to remain the same.
+[00:34:52.860 --> 00:34:56.360]   Is the buffer from Pine, has anything changed?
+[00:34:56.460 --> 00:34:59.960]   on the location of the building, or it remains the same?
+[00:34:59.960 --> 00:35:01.920]   I know there's not going to be any entrance,
+[00:35:01.920 --> 00:35:04.560]   but it's still 95 foot back.
+[00:35:04.560 --> 00:35:07.300]   I think that's what you testified to.
+[00:35:07.300 --> 00:35:08.580]   - I'll give you the two separate dimensions.
+[00:35:08.580 --> 00:35:10.840]   So because the footprint got smaller,
+[00:35:10.840 --> 00:35:14.300]   the buffer to Pine Street actually improved.
+[00:35:14.300 --> 00:35:18.740]   So back in June, the setback was,
+[00:35:22.940 --> 00:35:24.320]   my apologies.
+[00:35:24.320 --> 00:35:31.120]   the buffers to pine street and to the rear western property line the building's in the same location
+[00:35:31.120 --> 00:35:36.160]   the buffer gets better because we eliminated the driveway that was on pine street now it's more
+[00:35:36.160 --> 00:35:40.400]   uniform there's not a cut through that you can see through so you're correct mr chairman the
+[00:35:40.400 --> 00:35:46.160]   distance from the legal right away of pine street to the edge of the building the same okay and it
+[00:35:46.160 --> 00:35:53.840]   hasn't moved to the west any correct uh it has moved closer to the west so so it's close we held
+[00:35:53.840 --> 00:35:58.400]   it's closer to the residence closer to route eight i'm sorry my directions are off okay west
+[00:35:58.400 --> 00:36:03.680]   114 feet is locked in to the residence we testified in june same tonight in september
+[00:36:03.680 --> 00:36:07.920]   what we did was we shrunk the building and made it longer so it got closer to route 18.
+[00:36:11.520 --> 00:36:19.280]   what i see on there on this picture it looks like there's added uh buffering to the west as we look
+[00:36:19.280 --> 00:36:25.280]   west would be to our left as we look at the picture that's correct and there has been it looks like
+[00:36:25.280 --> 00:36:31.120]   more landscape landscaping that you've done there substantially there was a lot of comments at the
+[00:36:31.120 --> 00:36:36.480]   prior meeting and just to read into the record a little bit sure we have 53 shade trees now 32
+[00:36:36.480 --> 00:36:43.920]   ornamental trees uh trees 48 evergreen trees 21 evergreen shrubs and another 145 deciduous shrubs
+[00:36:43.920 --> 00:36:49.640]   So basically, every little circle that's different green shades on that is a proposed planting.
+[00:36:50.200 --> 00:36:55.020]   Anything that you see is in light green is existing trees that we will not be modifying.
+[00:36:55.440 --> 00:36:58.360]   So you see, Mr. Chairman, on the west side, there's a lot of that light green.
+[00:36:58.500 --> 00:37:00.200]   Well, that's out there today, and we don't want to touch it.
+[00:37:00.460 --> 00:37:04.920]   Well, then we further added some additional circles to enhance and add to that buffer.
+[00:37:05.560 --> 00:37:12.540]   And in the bottom left-hand corner of that picture, there's a kind of a tannish, is that the lot, the home?
+[00:37:12.540 --> 00:37:18.860]   that is an existing dwelling correct what would the resident see now that you've changed uh
+[00:37:18.860 --> 00:37:24.800]   i guess the positioning well i don't think you've changed the positioning but you've added
+[00:37:24.800 --> 00:37:30.880]   landscaping are they going to be able to see your building obviously at the height they may
+[00:37:30.880 --> 00:37:35.880]   but i'm talking about from a sight line standpoint sir they won't be able to see it will not correct
+[00:37:35.880 --> 00:37:41.280]   i have not done an inventory of every single tree should some of those trees maybe be deciduous
+[00:37:41.280 --> 00:37:44.840]   than you may be able to see through the branches during a certain time of year.
+[00:37:45.360 --> 00:37:50.820]   But we are 114 feet from building structure to the property line,
+[00:37:50.820 --> 00:37:58.140]   which means there is a 84.7-foot buffer of existing trees and new landscaping.
+[00:37:58.780 --> 00:38:03.780]   And what we've done is we've packed in as many trees as we can in that new area.
+[00:38:04.460 --> 00:38:08.560]   And if ERI has any additional species recommendations or the board has species,
+[00:38:08.740 --> 00:38:10.020]   we can certainly look into it.
+[00:38:10.060 --> 00:38:13.240]   But the goal here was give them the biggest buffer that we can.
+[00:38:13.380 --> 00:38:17.960]   I'd also like to point out that the standard of the residential zone,
+[00:38:18.060 --> 00:38:20.660]   which is a little odd, only allows a 50-foot setback.
+[00:38:21.000 --> 00:38:24.040]   We're over double that because we understand the sensitivity of commercial
+[00:38:24.040 --> 00:38:25.500]   next to the residential.
+[00:38:26.220 --> 00:38:27.900]   So if you are standing in their backyard,
+[00:38:28.520 --> 00:38:32.380]   you have 84 feet of existing woods, some wetlands,
+[00:38:32.380 --> 00:38:36.200]   and then new trees before you get to the first curb and pavement,
+[00:38:36.740 --> 00:38:40.000]   and then another 30 feet before you get to the back of the building.
+[00:38:40.060 --> 00:38:50.220]   in this depiction you uh drive in from route 18 would that be the face of the building where
+[00:38:50.220 --> 00:38:55.340]   entrance to the office would be that's correct and i see that there's parking stalls yeah all
+[00:38:55.340 --> 00:39:01.020]   the parking is on the eastern front facade in the bottom southern eastern corner is where the office
+[00:39:01.020 --> 00:39:30.620]   And you're going to talk about drainage yes overall the again I know it's not we're not talking about preliminary final major site plan but we did the work so we you brought it up that's why I'm asking of absolutely because we knew there was some concerns at the prior meeting so we did testing we identified where the seasonal high was we did the permeability testing of the soil and we've designed a system to comply with the four prongs of stormwater management.
+[00:39:31.020 --> 00:39:37.100]   quantity quality groundwater recharge and green infrastructure how are we going to do that we
+[00:39:37.100 --> 00:39:43.180]   have a large above ground infiltration basin that's the gray polygon shape that's to the north of the
+[00:39:43.180 --> 00:39:49.340]   building in addition to that there will be a porous pavement section and we really need that in order
+[00:39:49.340 --> 00:39:54.380]   to satisfy the green infrastructure regulations finally back in 2023 the state of new jersey
+[00:39:54.380 --> 00:40:00.140]   updated their stormwater regs not just for the 210 and 100 year storm the projected runoff that's
+[00:40:00.140 --> 00:40:05.740]   going to be here in the year 2100 and our storm water system complies with all those four prongs
+[00:40:05.740 --> 00:40:11.980]   and the future projected runoff weight what does all this mean in normal language basically what
+[00:40:11.980 --> 00:40:16.780]   is out there today is generating some type of runoff because there's a bunch of structures out
+[00:40:16.780 --> 00:40:20.700]   there and there's no stormwater management facilities the state of new jersey says not
+[00:40:20.700 --> 00:40:26.380]   only do you have to maintain that existing runoff you have to reduce it in the post development
+[00:40:26.380 --> 00:40:32.080]   condition. So if the site is generating very little runoff, the new project, regardless of use,
+[00:40:32.820 --> 00:40:38.800]   has to be way less in the 210 and 100-year storm. So this system will guarantee that there will be
+[00:40:38.800 --> 00:40:43.860]   less runoff going off the property than what is happening today. That's an improvement to the
+[00:40:43.860 --> 00:40:48.260]   parcel, complies with state standards, your ordinance as well, and then further help some
+[00:40:48.260 --> 00:40:55.060]   of the residents in the area in the sub-watershed. Mr. Sewell, there's a picture of
+[00:40:55.060 --> 00:40:58.640]   I don't know, is that going to be detention basin?
+[00:40:59.880 --> 00:41:02.200]   If it were approved, is that what that picture?
+[00:41:02.200 --> 00:41:03.500]   It'll be an infiltration basin.
+[00:41:03.740 --> 00:41:04.360]   Infiltration basin.
+[00:41:05.440 --> 00:41:09.200]   Would you know the distance that maybe you could put on the record?
+[00:41:09.280 --> 00:41:11.360]   Some of the people here tonight that I recognized from the last meeting,
+[00:41:11.480 --> 00:41:13.340]   so they're probably going to ask you the same questions.
+[00:41:13.580 --> 00:41:13.740]   Yep.
+[00:41:14.860 --> 00:41:17.540]   What's the distance from the end of the road, in other words,
+[00:41:17.620 --> 00:41:20.580]   the back of the building as a, what is it, 25 foot?
+[00:41:20.840 --> 00:41:21.540]   Did you say the road?
+[00:41:21.880 --> 00:41:22.320]   30.
+[00:41:22.580 --> 00:41:27.940]   So from that 30 foot, how far back can you touch?
+[00:41:29.580 --> 00:41:32.140]   Only that infiltration basis, right?
+[00:41:33.040 --> 00:41:36.600]   And you're not going to do anything to those woods that are already there, correct?
+[00:41:36.820 --> 00:41:38.200]   No, they're protected by wetlands.
+[00:41:38.320 --> 00:41:38.480]   Right.
+[00:41:39.120 --> 00:41:41.480]   So there's a street back there.
+[00:41:41.540 --> 00:41:42.440]   It's called Darwin Road.
+[00:41:42.580 --> 00:41:45.340]   It would be on the other end of the wooded area.
+[00:41:45.480 --> 00:41:45.800]   Yes, sir.
+[00:41:46.060 --> 00:41:47.540]   You're not getting anywhere near that?
+[00:41:47.760 --> 00:41:48.180]   No, sir.
+[00:41:48.500 --> 00:41:48.680]   Okay.
+[00:41:48.940 --> 00:41:56.300]   Would you guess that, or if you have the plan, could you tell a guesstimate or a pretty factual amount of the distance?
+[00:41:56.800 --> 00:41:57.440]   I certainly can.
+[00:41:57.580 --> 00:42:09.040]   The edge of the corner of the building, so the northwest corner, is 389 feet to the closest corner of a property next to Darwin Road.
+[00:42:09.160 --> 00:42:11.320]   Obviously, Darwin Road is angled.
+[00:42:11.460 --> 00:42:14.420]   It's not a rectangle, so that distance keeps getting larger and larger.
+[00:42:14.420 --> 00:42:19.680]   So from the edge of the northwestern-most corner of our self-storage facility
+[00:42:19.680 --> 00:42:24.720]   to the closest corner of Darwin in our western property line is 389 feet.
+[00:42:25.100 --> 00:42:29.140]   So you drop that down to 359 feet after the 30-foot dry vial.
+[00:42:29.840 --> 00:42:34.900]   From a – to the edge of the basin, which is a hole in the ground,
+[00:42:35.720 --> 00:42:41.060]   it would be approximately – it's down another 150 feet.
+[00:42:41.060 --> 00:42:47.580]   So you're looking at 200 feet from the edge of our stormwater basin to the property line.
+[00:42:47.720 --> 00:42:53.420]   And all that area in the 200 feet is already protected by the DEP with wetlands, buffers, and existing trees.
+[00:42:53.740 --> 00:42:54.860]   None of that will be modified.
+[00:42:55.480 --> 00:42:57.320]   And that's fairly heavily forested, right?
+[00:42:57.660 --> 00:42:59.080]   I would say it is very forested.
+[00:42:59.140 --> 00:43:00.440]   It's never been developed before.
+[00:43:00.600 --> 00:43:02.200]   The trees are over 50 feet tall.
+[00:43:02.520 --> 00:43:04.620]   If I were at a house on Darwin, would I see the building?
+[00:43:06.720 --> 00:43:07.320]   I substantially—
+[00:43:07.320 --> 00:43:10.360]   Well, I guess maybe in the dead of winter, perhaps.
+[00:43:10.360 --> 00:43:17.560]   but remember when you have a large forest you have tall canopies so could you through an angle
+[00:43:17.560 --> 00:43:22.140]   in the wintertime through the trees maybe see a development certainly but I believe then you
+[00:43:22.140 --> 00:43:26.680]   would be seeing the existing building today and maybe even route 18 currently but it is in my
+[00:43:26.680 --> 00:43:31.180]   opinion that through the majority of the year with the existing full growth of the forested area
+[00:43:31.180 --> 00:43:36.000]   there's going to be very limited amounts that you will see of this site all right thank you
+[00:43:36.000 --> 00:43:40.080]   council do you have anything for the witness no mr chairman i have no questions anybody else
+[00:43:41.040 --> 00:43:45.040]   are you going to put anybody else on yes we have traffic testimony and we do have our planner
+[00:43:45.040 --> 00:43:50.800]   available if there's any questioning sure you can continue we'll have our traffic expert come up
+[00:43:54.080 --> 00:43:54.880]   thank you mr sewell
+[00:44:01.360 --> 00:44:03.160]   And you were put under oath at the June meeting?
+[00:44:03.780 --> 00:44:04.140]   Correct.
+[00:44:04.420 --> 00:44:06.480]   So you can consider yourself still under oath.
+[00:44:06.740 --> 00:44:10.200]   Would you just tell the public what you do and who you are?
+[00:44:10.560 --> 00:44:11.080]   Yes, certainly.
+[00:44:11.200 --> 00:44:11.880]   Good evening, everyone.
+[00:44:12.080 --> 00:44:13.560]   Corey Chase with Dynamic Traffic.
+[00:44:13.640 --> 00:44:14.540]   It's good to be back again.
+[00:44:14.620 --> 00:44:16.840]   I provided the traffic testimony at the prior hearing.
+[00:44:18.440 --> 00:44:22.600]   Just, you know, as Mr. Seawald mentioned, the primary change from a traffic perspective
+[00:44:22.600 --> 00:44:25.060]   is the fact that we eliminated the driveway on Pine Street.
+[00:44:25.560 --> 00:44:29.340]   And as he mentioned, we submitted the NJDOT for a minor access permit
+[00:44:29.340 --> 00:44:33.060]   for the proposed right and right out driveway on Route 18 southbound.
+[00:44:33.780 --> 00:44:38.440]   The application was deemed complete on August 29th, 2025.
+[00:44:38.860 --> 00:44:44.100]   So we do have a letter of completeness as well as the application number
+[00:44:44.100 --> 00:44:45.720]   from the New Jersey Department of Transportation.
+[00:44:46.200 --> 00:44:48.040]   So it's currently under review.
+[00:44:48.480 --> 00:44:50.540]   They're supposed to get us comments within 30 days.
+[00:44:50.540 --> 00:44:52.140]   So approximately at the end of September,
+[00:44:52.140 --> 00:44:54.940]   we would have comments from the Department of Transportation.
+[00:44:56.220 --> 00:44:58.080]   I heard some of the comments that Mr. Tetrell made
+[00:44:58.080 --> 00:45:03.540]   and regarding traffic so just to touch on a few of those points we haven't had any direct
+[00:45:03.540 --> 00:45:08.720]   conversations with dot yet other than submitting the application the lot is conforming with the
+[00:45:08.720 --> 00:45:14.160]   access code so we are permitted a driveway along the route 18 frontage certainly if they express
+[00:45:14.160 --> 00:45:18.620]   any concerns we would provide them with the feedback that we received as part of the application
+[00:45:18.620 --> 00:45:22.880]   of the township letting them know that we had originally contemplated along pine street but
+[00:45:22.880 --> 00:45:28.040]   based on some concerns that were expressed we're choosing to now relocate that access to
+[00:45:28.040 --> 00:45:32.420]   route 18 southbound. We did, as Mr. Tetrell mentioned, we did update the traffic impact
+[00:45:32.420 --> 00:45:38.200]   study. It was last revised July 2nd, 2025. Just to reflect, again, the revised access
+[00:45:38.200 --> 00:45:43.000]   configuration. Now all the traffic will directly access route 18 southbound rather than the
+[00:45:43.000 --> 00:45:48.620]   intersection with Pine Street to get to route 18. No significant changes in the operational
+[00:45:48.620 --> 00:45:53.600]   conditions. The site driveway would operate at acceptable levels of service. We reviewed the site
+[00:45:53.600 --> 00:45:58.680]   access in the circulation with Mr. Seewald and certainly with consideration of Mr. Tetchel's
+[00:45:58.680 --> 00:46:03.580]   recommendations to go to a one-way circulation counterclockwise around the building. It'll
+[00:46:03.580 --> 00:46:08.180]   certainly open, as Mr. Seewald mentioned, it's already an oversized drive aisle to account for
+[00:46:08.180 --> 00:46:13.120]   vehicles potentially parking adjacent to the northern and southern building facades. Certainly
+[00:46:13.120 --> 00:46:17.900]   going to a one-way circulation pattern will make that even more free-flowing and open it up to
+[00:46:17.900 --> 00:46:24.140]   accommodate u-haul delivery trucks as well as the garbage truck and emergency vehicles from the
+[00:46:24.140 --> 00:46:29.200]   township so as you heard me testify at the prior meeting self-storage facilities are one of the
+[00:46:29.200 --> 00:46:35.140]   lowest traffic generators in the it land use code so it's not a significant traffic generator it's
+[00:46:35.140 --> 00:46:39.320]   why it only requires a minor access permit from the new jersey department of transportation and
+[00:46:39.320 --> 00:46:45.720]   not a major access permit so we're confident that we will get that from the state in due time and
+[00:46:45.720 --> 00:46:51.280]   And again, the revised access circulation patterns certainly will provide safe and efficient
+[00:46:51.280 --> 00:46:52.280]   access to the site.
+[00:46:52.280 --> 00:46:55.960]   So, yeah, happy to answer any questions that the board has or any questions that Mr. Tetral
+[00:46:55.960 --> 00:46:58.620]   had that I didn't identify in my direct testimony.
+[00:46:58.620 --> 00:46:59.620]   Sure.
+[00:46:59.620 --> 00:47:01.340]   We'll throw it back to Mr. Tetral.
+[00:47:01.340 --> 00:47:02.340]   Yeah.
+[00:47:02.340 --> 00:47:03.340]   Thanks, Cory.
+[00:47:03.340 --> 00:47:08.080]   I think that the DOT permit question's kind of been resolved.
+[00:47:08.080 --> 00:47:14.320]   The one thing, I guess that when these permits go into DOT, a copy is sent to the municipality,
+[00:47:14.320 --> 00:47:18.600]   So there should have been a copy provided to the township, I guess, at that time and all that.
+[00:47:18.700 --> 00:47:19.860]   I guess somebody has it.
+[00:47:20.120 --> 00:47:21.280]   I haven't seen it.
+[00:47:21.440 --> 00:47:22.340]   Yeah, that's correct.
+[00:47:22.600 --> 00:47:23.360]   That was submitted.
+[00:47:23.820 --> 00:47:24.380]   It's all done.
+[00:47:24.540 --> 00:47:26.660]   The minor access permits are being done electronically now.
+[00:47:26.720 --> 00:47:28.640]   So it's actually through their new e-permitting system.
+[00:47:28.880 --> 00:47:28.960]   Okay.
+[00:47:29.320 --> 00:47:33.020]   But we still do have to provide copies of the township and county submissions.
+[00:47:33.340 --> 00:47:33.600]   Okay.
+[00:47:33.780 --> 00:47:34.040]   All right.
+[00:47:34.040 --> 00:47:36.600]   So that was, okay, that was copied to the township.
+[00:47:37.340 --> 00:47:43.200]   The other comments that I had, not too significant, I don't think.
+[00:47:43.480 --> 00:47:49.840]   I had had a comment and the revised didn't answer about when the data, when the review of existing condition was conducted.
+[00:47:50.700 --> 00:47:51.940]   Not that big of a deal.
+[00:47:53.200 --> 00:47:54.400]   I'm sure it was recent.
+[00:47:55.240 --> 00:48:03.860]   On page 7, under the site access and circulation, it says review of site plan design indicates the site can sufficiently accommodate a large wheelbase vehicle, such as a single unit truck.
+[00:48:05.340 --> 00:48:11.200]   As I mentioned when Josh testified, there's no circulation plans on the site plans.
+[00:48:11.200 --> 00:48:17.360]   I understand it's not preliminary or final, and I'm assuming that will all be included preliminary and final.
+[00:48:19.860 --> 00:48:21.420]   You'll need to contact.
+[00:48:21.860 --> 00:48:22.080]   I'm sorry.
+[00:48:22.140 --> 00:48:22.620]   That is correct.
+[00:48:22.740 --> 00:48:23.360]   I didn't want to interrupt you.
+[00:48:23.420 --> 00:48:23.780]   Sorry, sir.
+[00:48:23.860 --> 00:48:24.140]   That's okay.
+[00:48:24.400 --> 00:48:31.280]   We did do the emergency vehicle, refuse truck, and a single unit truck, so those will all be included as part of the site plan submission.
+[00:48:31.480 --> 00:48:41.180]   The one thing with the fire apparatus, you need to contact the fire department to determine what their largest vehicle is or will be in the future if they're buying an even larger vehicle.
+[00:48:41.200 --> 00:48:46.260]   fire truck, so they would need to coordinate with the fire department on that and get their
+[00:48:46.260 --> 00:48:53.100]   blessing on the circulation plan, along with, I'm sure, other fire-related items that are
+[00:48:53.100 --> 00:48:54.000]   not traffic-related.
+[00:48:55.940 --> 00:48:56.980]   Let me see.
+[00:48:57.640 --> 00:49:08.800]   On the parking, I kind of checked it based on ITE parking generation, and I think it
+[00:49:08.800 --> 00:49:10.700]   was less than what was proposed.
+[00:49:10.940 --> 00:49:17.820]   looks like you're good based on that. The traffic state did note that 17 spaces would be provided.
+[00:49:17.960 --> 00:49:23.100]   I think township ordinances for 25, so I guess that would be some kind of a waiver variance there
+[00:49:23.100 --> 00:49:33.000]   for that. Let's see if there's anything else. I think that's basically it on my comments on the
+[00:49:33.000 --> 00:49:38.980]   traffic study. Thank you. Didn't you say something like going to 13? We had originally previously
+[00:49:38.980 --> 00:49:45.880]   proposed 13 based on the reduction in building area and the reduction in the impervious we did
+[00:49:45.880 --> 00:49:51.240]   drop down to 11 parking spaces so those are the dedicated stripe spaces adjacent to the eastern
+[00:49:51.240 --> 00:49:56.940]   building facade as mr seawall mentioned if it was in the township's preference we could certainly
+[00:49:56.940 --> 00:50:01.180]   stripe areas adjacent to the building which would effectively serve as additional loading
+[00:50:01.180 --> 00:50:08.580]   slash parking areas didn't just to confirm you know just for my notes i apologize you still have
+[00:50:08.580 --> 00:50:13.420]   the two ev parking spaces right that's correct and one ada space as well so we do you are correct
+[00:50:13.420 --> 00:50:19.080]   we do get a credit for those ev spaces so it's maxed out at five so you're 16 total when 25 is
+[00:50:19.080 --> 00:50:25.760]   proposed correct got it yeah you mentioned about the you know striping and this is all stuff that
+[00:50:25.760 --> 00:50:30.580]   can be worked out when when we get into preliminary and final probably some kind of striping and you
+[00:50:30.580 --> 00:50:37.240]   know to identify where the loading area would be I guess and also to allow as you
+[00:50:37.240 --> 00:50:41.860]   get near the corners basically that you know nobody's gonna encroach you know
+[00:50:41.860 --> 00:50:46.780]   on that corner area and and and you know and the signage will probably reflect
+[00:50:46.780 --> 00:50:51.100]   that too you know that identify that was a comment I had about identifying where
+[00:50:51.100 --> 00:50:55.280]   they you know the loading areas were in the signage and all that but these are
+[00:50:55.280 --> 00:51:06.260]   details that can be resolved later short that's it sir word members on my left
+[00:51:06.260 --> 00:51:10.660]   with the traffic engineer mr. chase
+[00:51:11.020 --> 00:51:16.520]   coming down the line vice-chair I have nothing thank you thank you very much
+[00:51:16.520 --> 00:51:20.560]   I think you asked the question you needed to ask.
+[00:51:20.740 --> 00:51:21.660]   No, Mr. Chairman, I'm good.
+[00:51:21.720 --> 00:51:22.620]   I just needed that clarification.
+[00:51:22.840 --> 00:51:23.640]   Okay, very good.
+[00:51:25.560 --> 00:51:30.660]   Chairman, we have nothing further, so we would like to open it up to the public if it's your purview.
+[00:51:32.940 --> 00:51:34.700]   You said you have your planner here.
+[00:51:35.620 --> 00:51:36.160]   I do.
+[00:51:37.260 --> 00:51:39.140]   I don't think anything's going to change, right?
+[00:51:39.380 --> 00:51:42.000]   Her testimony would, I guess, be the same?
+[00:51:42.660 --> 00:51:44.720]   Yeah, it's essentially going to be the same.
+[00:51:45.020 --> 00:51:47.420]   The layout changed a little bit coming off of 18.
+[00:51:47.600 --> 00:51:49.320]   If the board would like to hear something.
+[00:51:49.320 --> 00:51:57.000]   Let me ask them because I want to give you every opportunity to clear up any problems that people may have in their minds.
+[00:51:57.020 --> 00:51:57.220]   Certainly.
+[00:51:58.280 --> 00:52:01.600]   Would you like to hear anything from the planner as to the new setup?
+[00:52:02.400 --> 00:52:04.480]   I don't think it changes anything, but if you want to hear.
+[00:52:04.580 --> 00:52:05.180]   Actually, yeah, I do.
+[00:52:05.240 --> 00:52:07.200]   I want it on the record for positive criteria.
+[00:52:07.520 --> 00:52:07.760]   Okay.
+[00:52:07.900 --> 00:52:08.200]   Certainly.
+[00:52:09.160 --> 00:52:10.980]   So we're going to call up our planner, Mr. Tychina.
+[00:52:11.400 --> 00:52:11.680]   Perfect.
+[00:52:15.020 --> 00:52:21.880]   all right sir please raise your right hand do you swear or if i'm telling you nothing but the truth
+[00:52:21.880 --> 00:52:26.280]   to help you god i do please state your name and spell your last for the record john tykina t as
+[00:52:26.280 --> 00:52:33.080]   in thomas a i k as in kelly i n as in nicholas a over to you counselor uh mr tykina could you
+[00:52:33.080 --> 00:52:37.240]   please provide your qualifications for the board certainly i'm a licensed planner in jersey have
+[00:52:37.240 --> 00:52:42.400]   business i completed my studies at rutgers university in 1992 i spent the last 32 years
+[00:52:42.400 --> 00:52:47.060]   doing this, testifying before planning and zoning boards and commissions across the state
+[00:52:47.060 --> 00:52:47.780]   and around the country.
+[00:52:48.320 --> 00:52:49.440]   Testified before this board.
+[00:52:49.620 --> 00:52:50.960]   I have, several times.
+[00:52:51.220 --> 00:52:52.900]   We'll accept your credentials and your expertise.
+[00:52:53.020 --> 00:52:53.360]   Thank you.
+[00:52:53.600 --> 00:52:57.880]   Mr. Taikina, you've reviewed the transcript from the previous meeting.
+[00:52:58.180 --> 00:52:58.420]   Correct.
+[00:52:58.820 --> 00:53:00.700]   Ms. Cofone was here at the previous meeting.
+[00:53:01.240 --> 00:53:03.960]   You've heard the testimony from the previous meeting and tonight.
+[00:53:05.440 --> 00:53:06.160]   Take it away.
+[00:53:06.600 --> 00:53:06.880]   Certainly.
+[00:53:07.200 --> 00:53:11.140]   So the site, again, for the use variance, there's really four things we need to show.
+[00:53:11.140 --> 00:53:23.100]   One is particularly suited, two is we meet some purposes, we advance some purposes of zoning, three, that we reconcile why wasn't it zoned this way, the Medici criteria, and that is always our negative criteria.
+[00:53:24.420 --> 00:53:40.920]   So, like Ms. Caffone testified, again, we are particularly suited by the virtue of a large size of the property, eight and a half acres, its presence on Route 18, which is only further established by having it now a driveway on Route 18, which is really going to go to our negative criteria.
+[00:53:41.140 --> 00:53:45.700]   in terms of really limiting further impact on Pine Street.
+[00:53:47.020 --> 00:53:50.020]   And, you know, so again, those things,
+[00:53:50.160 --> 00:53:53.960]   the location on 18 and being able to get off Pine
+[00:53:53.960 --> 00:53:56.300]   really goes to our particular suitability for this site.
+[00:53:56.760 --> 00:53:58.740]   In terms of advancing the purposes of zoning,
+[00:53:58.880 --> 00:54:00.360]   I'd submit to you, we'd have purpose E,
+[00:54:01.060 --> 00:54:03.740]   providing sufficient space and appropriate locations
+[00:54:03.740 --> 00:54:05.460]   for a variety of uses in accordance
+[00:54:05.460 --> 00:54:06.840]   with their environmental requirements.
+[00:54:07.700 --> 00:54:10.620]   And purpose I, promoting desirable visual environment.
+[00:54:11.140 --> 00:54:16.420]   through good civic design arrangement and purpose m uh encouraging the coordination of the various
+[00:54:16.420 --> 00:54:21.460]   procedures affecting land development with a view towards uh lessening the cost of that development
+[00:54:22.020 --> 00:54:26.980]   and to the more efficient use of the land so here we have sufficient space we have a large site
+[00:54:27.540 --> 00:54:34.100]   that uh can accommodate the use that's in question we have um even though it is zoned
+[00:54:34.100 --> 00:54:41.620]   RESIDENTIALLY WE STILL MEET THE RESIDENTIAL STANDARDS PARTICULARLY IN TERMS OF LOT COVERAGE
+[00:54:41.620 --> 00:54:48.500]   AND IMPERVIOUS COVERAGE SO WE ARE WELL BELOW EVEN WHAT WOULD BE LOW STANDARDS AS IT RELATES TO
+[00:54:49.380 --> 00:54:55.220]   COVERAGE FOR THE FOR THE USE AND WE OF COURSE MEET ALL OUR SETBACKS WE HAVE SUBSTANTIAL SETBACKS
+[00:54:55.220 --> 00:55:02.740]   114 FEET TO OUR RESIDENCES OUR RESIDENCE TO THE WEST AND OVER 380 FEET TO OUR RESIDENCE TO THE NORTH
+[00:55:02.740 --> 00:55:08.260]   so again we we are well situated on the site again we think it's an attractive building
+[00:55:08.980 --> 00:55:13.300]   the changes that we made to enhance the residential look at the building with the
+[00:55:13.300 --> 00:55:19.220]   additional peaks with the improvements in residential type materials and most importantly
+[00:55:19.220 --> 00:55:25.620]   the reorientation of route 18 are critical things that really enhance the environment there and then
+[00:55:25.620 --> 00:55:30.800]   And finally, providing for coordination of all the various procedures.
+[00:55:30.800 --> 00:55:35.300]   For us, you know, the DOT procedure is the first and foremost, then our DEP procedures,
+[00:55:35.300 --> 00:55:38.020]   and then our county, and obviously the township.
+[00:55:38.020 --> 00:55:40.040]   So all those things are important.
+[00:55:40.040 --> 00:55:41.540]   We are using the land efficiently.
+[00:55:41.540 --> 00:55:46.380]   We're redeveloping a previously developed commercial site, so we're not at a perfect
+[00:55:46.380 --> 00:55:47.460]   greenfield.
+[00:55:47.460 --> 00:55:52.460]   But we still are able to, as Mr. Sewell testified, preserve almost 80 percent of the site in its
+[00:55:52.460 --> 00:55:58.540]   existing an original condition with that substantial landscape buffer to our north and then finally
+[00:55:58.540 --> 00:56:03.740]   in terms of our negative criteria um again by relocating off of pine street that's having less
+[00:56:03.740 --> 00:56:10.140]   of a traffic impact on our pine street neighbors um that allows us to also additionally buffer that
+[00:56:10.140 --> 00:56:14.860]   pine street uh frontage so that we don't have the driveway that cuts through that you're going to be
+[00:56:14.860 --> 00:56:19.260]   able to see the building now we're going to be able to have that full 65 feet that can be well
+[00:56:19.260 --> 00:56:22.860]   LANDSCAPED AS MR. SEAWELL TESTIFIED.
+[00:56:22.860 --> 00:56:24.440]   AND IN TERMS OF YOUR MASTER PLANNING, YOUR ZONING
+[00:56:24.440 --> 00:56:28.080]   ORDINCE, EVEN THOUGH IT IS RESIDENTIALLY ZONED, YOUR
+[00:56:28.080 --> 00:56:32.180]   MASTER PLANNING RE-EXAMINATION AT 22 DID TALK ABOUT EXTENSIVELY
+[00:56:32.180 --> 00:56:36.460]   LOOKING CLOSELY AT THE ROOT 18 AND ROOT 9 FRONTAGES FOR
+[00:56:36.460 --> 00:56:41.940]   AREAS THAT SHOULD BE ZONED BETTER FOR ECONOMIC DEVELOPMENT AND
+[00:56:41.940 --> 00:56:44.740]   FOR BETTER UTILIZATION AS OPPOSED TO THEIR EXISTING
+[00:56:44.740 --> 00:56:47.620]   RESIDENTIAL DESIGNATION.
+[00:56:47.620 --> 00:56:54.000]   So again, your master plan acknowledges that there are areas along the township roads, along
+[00:56:54.000 --> 00:57:00.440]   particularly Route 18, where we do have residential where, again, some of your SED districts and
+[00:57:00.440 --> 00:57:03.100]   your economic development districts are more appropriate.
+[00:57:03.100 --> 00:57:07.160]   And I think this is one of those cases where we do have a, you know, we have the ability
+[00:57:07.160 --> 00:57:13.760]   to, you know, provide for commercial use that is the lowest impact commercial use that we
+[00:57:13.760 --> 00:57:14.760]   could possibly do.
+[00:57:14.760 --> 00:57:19.840]   I MEAN, MR. CHASE'S TESTIMONY WAS VERY CLEAR IN THAT REGARD.
+[00:57:19.840 --> 00:57:23.540]   IF WE PUT A DUNKIN DONUTS ON HERE THAT WOULD BE 2,000 SQUARE FEET, IT WOULD HAVE, YOU
+[00:57:23.540 --> 00:57:27.140]   KNOW, 10 OR 20 TIMES THE TRAFFIC THAT THIS DOES.
+[00:57:27.140 --> 00:57:31.360]   AND THIS -- IT WILL BE A MUCH -- IT'S A GREAT QUIET NEIGHBOR.
+[00:57:31.360 --> 00:57:36.420]   AND AS FAR AS RESIDENTS NEXT DOOR, IT'S ABOUT THE QUIETEST NEIGHBOR THAT YOU CAN GET.
+[00:57:36.420 --> 00:57:39.160]   AND THAT'S A GOOD THING FROM A NEGATIVE CRITERIA STANDPOINT.
+[00:57:39.160 --> 00:57:43.540]   SO FOR THOSE REASONS, I THINK THE BOARD HAS THE ABILITY TO GRANT THE APPROVAL.
+[00:57:43.540 --> 00:57:45.380]   requested and i'm available for your questions
+[00:57:45.380 --> 00:57:57.160]   central you have any comments no i do not let me ask you this do you know of any
+[00:57:57.160 --> 00:58:04.360]   recommendations which you mentioned that the township has made to change this r40 zone no
+[00:58:04.360 --> 00:58:13.480]   and the comments you're making we have to bear in mind that it is still r40 yes so whatever
+[00:58:13.480 --> 00:58:18.040]   commercial entity wouldn't fit in there there's a few I know daycare centers
+[00:58:18.040 --> 00:58:24.700]   etc by right but there would be very limited correct I was merely looking for
+[00:58:24.700 --> 00:58:30.220]   the littlest building I can think of but the daycare example that you cite is
+[00:58:30.220 --> 00:58:34.480]   actually a very good one to say that that would be a use that would be permitted
+[00:58:34.480 --> 00:58:40.840]   in the r40 zone that would be much much higher traffic impact even a modest
+[00:58:40.840 --> 00:58:46.480]   daycare facility than this use. It's actually a great example. That's why we listen to our boards.
+[00:58:47.040 --> 00:58:55.320]   Okay. I'm going to go down to my left. Ms. Gomez, anything? Mr. Stoner. Mr. Rizzo? Vice Chair.
+[00:58:55.560 --> 00:59:00.080]   Yeah, I'd like you to comment on how it's going to impact the value of the residents around this
+[00:59:00.080 --> 00:59:05.040]   building. Is it going to increase or decrease their home values? I believe it will have no
+[00:59:05.040 --> 00:59:10.340]   impact whatsoever. I'm sorry? I believe it will have no impact whatsoever. If they're going to
+[00:59:10.340 --> 00:59:16.420]   go up or down they'll go up and down on their own not that there's a self-storage facility on the end
+[00:59:16.420 --> 00:59:23.380]   it would not be considered a noxious or detrimental use from a value standpoint okay thank you
+[00:59:27.300 --> 00:59:30.340]   and counselor do you have anything no mr chairman thank you
+[00:59:34.820 --> 00:59:39.540]   thank you mr tankian for putting that on the record uh you have no other witnesses that you're
+[00:59:39.540 --> 00:59:44.260]   going to have tonight no we do not all right then i'm going to go to a public portion yes all right
+[00:59:44.260 --> 00:59:54.260]   thank you again sir if you want to step down all right this is uh 032025z this is a prime capital
+[00:59:54.260 --> 00:59:58.820]   space we're going to open up the public portion physical location here's 12 pine street old bridge
+[00:59:58.820 --> 01:00:04.580]   for self-story facility i see there are some familiar faces i will still welcome you to uh
+[01:00:04.580 --> 01:00:10.020]   to speak before the board should you have any questions they have changed the plan uh somewhat
+[01:00:10.580 --> 01:00:16.260]   anybody interested in that now is the time to raise your hand please come up sir we'll get
+[01:00:16.260 --> 01:00:22.100]   we'll get to everyone uh do we have is this microphone working jake just push the button
+[01:00:22.980 --> 01:00:26.980]   oh you have it up sorry sir please raise your right hand do you swear or affirm tell the truth
+[01:00:26.980 --> 01:00:30.900]   nothing but the truth to help you god i do please state your name and spare your last for the record
+[01:00:30.900 --> 01:00:39.540]   James McNally. M-C, capital N-A-L-L-Y. Just provide your address, please. 14 Darwin Road.
+[01:00:41.300 --> 01:00:46.740]   Thank you, sir. And I know you spoke at the last time we were together, Mr. McNally.
+[01:00:47.140 --> 01:00:53.820]   I did. Please feel free. My concern at that time was the drainage. As I stated, we have a high
+[01:00:53.820 --> 01:01:01.540]   water table there, heavy rains, I get flooded. So my concern was that this would exacerbate that
+[01:01:01.540 --> 01:01:09.680]   problem. They're telling me it won't. I have to take them at their word. My concern right now
+[01:01:09.680 --> 01:01:15.720]   is the size of the structure. Does it have to be three stories? You know, in that neighborhood,
+[01:01:15.720 --> 01:01:22.640]   it's going to stick out like a sore thumb. I don't think it fits the landscape of the
+[01:01:22.640 --> 01:01:32.860]   neighborhood, but that's my, you know, opinion. My other concern was it was stated at the last
+[01:01:32.860 --> 01:01:41.220]   meeting that I was at that Suburban Caps is not being forced out of that space. Suburban Caps has
+[01:01:41.220 --> 01:01:48.320]   been there for 30, 40 years. They've been a fantastic neighbor. You don't hear anything
+[01:01:48.320 --> 01:01:58.160]   coming out of that lot and it was stated at that meeting last month that they're not being forced
+[01:01:58.160 --> 01:02:05.100]   out. I have subsequently found out that they are being forced out. They are heartbroken that they
+[01:02:05.100 --> 01:02:10.040]   have to lose their business. It's a family business that they were leaving to their children
+[01:02:10.040 --> 01:02:16.180]   and now they're at wit's end. They don't know where to go, what to do. Again, they've been there
+[01:02:16.180 --> 01:02:21.360]   for so long, and they've been such good neighbors, and now they're being forced out, as opposed
+[01:02:21.360 --> 01:02:23.500]   to what was said, you know, last month.
+[01:02:25.680 --> 01:02:31.180]   I thought, my recollection was that they bought, or you have a contingency buy?
+[01:02:32.140 --> 01:02:33.400]   It's a contingency buy.
+[01:02:35.180 --> 01:02:36.000]   So, I don't know.
+[01:02:36.000 --> 01:02:37.760]   We're not aware of that comment.
+[01:02:37.780 --> 01:02:40.220]   Counselor, to comment, this is a real estate issue.
+[01:02:40.320 --> 01:02:40.880]   I don't know.
+[01:02:41.660 --> 01:02:43.080]   You're saying that he's being forced out.
+[01:02:44.120 --> 01:02:48.680]   Ultimately, Mr. Chairman, it would be a real estate contractual issue, but it has no bearing
+[01:02:48.680 --> 01:02:53.800]   on the board's decision whether or not there was any force or there's any contractual issues.
+[01:02:54.060 --> 01:02:59.940]   This certainly is a good concern, but it's outside the board's jurisdiction to consider
+[01:02:59.940 --> 01:03:01.340]   and evaluate in the application.
+[01:03:01.600 --> 01:03:02.100]   Why is that?
+[01:03:02.520 --> 01:03:02.760]   Why?
+[01:03:02.860 --> 01:03:06.700]   Because the application is governed by the municipal land use law, specifically two sections
+[01:03:06.700 --> 01:03:11.120]   of the statute under 4055 D70, D1, and D4.
+[01:03:11.120 --> 01:03:16.360]   and under that section there's essentially two cases one is the medici case which sets worse
+[01:03:16.360 --> 01:03:21.260]   positive and negative criteria which the applicants professionals testified to and the other one is
+[01:03:21.260 --> 01:03:25.580]   the coventry case which deals with the d4 and whether or not the property can adequately satisfy
+[01:03:25.580 --> 01:03:33.180]   the essentially the intensity of the use subject to an increased far so those are the proofs that
+[01:03:33.180 --> 01:03:36.900]   they have to show and that's what the board considers no idea what you're talking i know but
+[01:03:36.900 --> 01:03:40.220]   that's what you asked why because this is what the board evaluates so the
+[01:03:40.220 --> 01:03:44.660]   testimony and the questions and the focal of your comments that's what the
+[01:03:44.660 --> 01:03:50.620]   board gauges so this outside information is certainly worth discussing but it's
+[01:03:50.620 --> 01:03:55.900]   out unfortunately sport doesn't have a arm in the fight for that
+[01:03:55.900 --> 01:04:02.040]   sure it has that has no bearing on the board's decision whether there is some
+[01:04:02.040 --> 01:04:06.840]   coercion if that's what you're alleging I don't know no no I'm assuming that the
+[01:04:06.840 --> 01:04:16.560]   This Prime Capital LLC is in the business of buying properties and putting up structures.
+[01:04:16.900 --> 01:04:21.820]   And I don't know, it's just limited to this type of structures, but other structures.
+[01:04:22.380 --> 01:04:26.980]   So if they engage in a sale of an owner who wants to sell his property,
+[01:04:28.360 --> 01:04:32.780]   once the property is sold, it's not really the owner's decision on what goes there.
+[01:04:33.260 --> 01:04:34.980]   It would be like you selling your home.
+[01:04:35.440 --> 01:04:37.680]   The new person comes in and puts a pool in.
+[01:04:38.100 --> 01:04:40.320]   You didn't want a pool in that, but you don't own it anymore.
+[01:04:41.020 --> 01:04:43.580]   I'm trying to just make it in common sense.
+[01:04:43.960 --> 01:04:46.900]   So we don't decide on who's buying what.
+[01:04:47.380 --> 01:04:52.000]   We decide on whether or not we should approve or not approve an application based on its merits.
+[01:04:52.000 --> 01:04:58.600]   I'm just pointing it out because it was asked specifically, are they being forced out?
+[01:04:59.340 --> 01:05:02.560]   And it was absolutely not they're not being forced out.
+[01:05:03.720 --> 01:05:08.700]   Well, the business, if they buy the property, obviously the business isn't going to be there anymore.
+[01:05:10.620 --> 01:05:13.700]   And I guess the person has the right not to sell the business.
+[01:05:14.080 --> 01:05:17.240]   Is the person, is Suburban Caps the owner of the property?
+[01:05:17.480 --> 01:05:17.840]   I don't know.
+[01:05:18.060 --> 01:05:18.680]   I don't know who they are.
+[01:05:18.680 --> 01:05:19.380]   I have no idea.
+[01:05:19.840 --> 01:05:20.460]   I don't know.
+[01:05:21.020 --> 01:05:24.900]   So it's really irrelevant to the board's actual decision.
+[01:05:25.060 --> 01:05:25.780]   Okay, fair enough.
+[01:05:25.900 --> 01:05:28.020]   But he may be a tenant there.
+[01:05:28.060 --> 01:05:28.620]   I don't know.
+[01:05:29.060 --> 01:05:29.680]   I don't know either.
+[01:05:29.800 --> 01:05:30.980]   Yeah, I know it's been there forever.
+[01:05:33.120 --> 01:05:39.800]   Figuratively speaking, and he may just be leasing land or renting land, whoever the owner of that person is.
+[01:05:40.200 --> 01:05:43.360]   They haven't come before us, so I haven't heard that.
+[01:05:43.360 --> 01:05:52.340]   But that's up to the landlord, whoever actually owns that land, to engage in a real estate decision.
+[01:05:52.780 --> 01:05:55.300]   It certainly has nothing to do with this board.
+[01:05:55.660 --> 01:05:56.360]   Okay, fair enough.
+[01:05:56.420 --> 01:05:57.700]   But thank you for the information, sir.
+[01:05:57.880 --> 01:05:58.100]   Okay.
+[01:05:58.620 --> 01:06:02.840]   Again, so my main concern is the height of the structure.
+[01:06:03.100 --> 01:06:12.920]   who else yes ma'am please raise your right i know you testified again we'll put you under oath
+[01:06:12.920 --> 01:06:17.620]   as well that's right you swear our friend tell you nothing but the truth to help you god yes
+[01:06:17.620 --> 01:06:23.520]   please just state your name and spare your last for the record again amory alexander a-l-e-x-a-n-d-e-r
+[01:06:23.520 --> 01:06:32.420]   go ahead ma'am um so yeah i live on darwin road and i'm i've lived there for over 25 years and i
+[01:06:32.420 --> 01:06:39.080]   could see this area from my home. I mean, water has to go somewhere. It has to go somewhere.
+[01:06:40.140 --> 01:06:46.040]   But this is a residential street. You know, you gave us all these reasons as to why it'll be okay.
+[01:06:47.260 --> 01:06:54.920]   We don't need a 114,000 square foot storage facility there. What benefit does it do for
+[01:06:54.920 --> 01:07:00.660]   Old Bridge? There are six storage facilities within five miles of this space. I called them
+[01:07:00.660 --> 01:07:08.320]   all. I could rent space in any one of them today. So you could put a bow on this. You can make it
+[01:07:08.320 --> 01:07:18.440]   all pretty. It's still three stories, 114,000 square feet on Pine Street. There's not even a
+[01:07:18.440 --> 01:07:23.740]   sidewalk on Pine Street. There's a reason that they need 16 million variances for this, because
+[01:07:23.740 --> 01:07:30.420]   it's not supposed to be there. I mean, I'm not a lawyer. I'm not an engineer. I have common sense
+[01:07:30.420 --> 01:07:37.080]   i just have common sense there's no need for this here i've lived there forever i love my
+[01:07:37.080 --> 01:07:44.440]   woods behind the house i love my my owls i love my my birds i you're gonna screw it all up
+[01:07:44.440 --> 01:07:50.680]   so you could say you're gonna do this you're gonna make it pretty it's still three three stories
+[01:07:50.680 --> 01:07:57.740]   a storage facility we don't need i kind of would think it would be cute to have a little daycare
+[01:07:57.740 --> 01:08:04.860]   one floor so this isn't even a traffic thing for me i i don't think this is going to cause that much
+[01:08:04.860 --> 01:08:10.520]   traffic i think that i don't know the two years it takes to build it that's going to be fun going
+[01:08:10.520 --> 01:08:15.400]   up and down pine street for two years right when you're when you're getting ready for all this
+[01:08:15.400 --> 01:08:21.880]   drainage i'm that that to me i i think of pipes i think of a lot going on for two years when i try
+[01:08:21.880 --> 01:08:24.840]   and go home for two years up Pine Street.
+[01:08:24.840 --> 01:08:28.420]   So this definitely is not the best thing for this area.
+[01:08:28.420 --> 01:08:31.540]   But the best thing for that area is another house.
+[01:08:32.600 --> 01:08:34.580]   It's a residential street.
+[01:08:34.580 --> 01:08:37.080]   Leave all caps alone.
+[01:08:37.080 --> 01:08:39.380]   Again, they've been there, whatever.
+[01:08:39.380 --> 01:08:41.060]   Put a house there.
+[01:08:41.060 --> 01:08:43.760]   I don't know, again, I'm not a Harvard grad.
+[01:08:43.760 --> 01:08:45.320]   That's just common sense.
+[01:08:45.320 --> 01:08:47.280]   I had asked you all to drive by there.
+[01:08:47.280 --> 01:08:50.620]   I hope you did, because it just doesn't make any sense.
+[01:08:51.880 --> 01:08:53.000]   Thank you, Ms. Alexander.
+[01:08:54.000 --> 01:08:55.280]   Anyone else want to be heard?
+[01:08:58.380 --> 01:08:59.160]   Come up, ma'am.
+[01:09:04.940 --> 01:09:06.600]   Good evening, Chairman Sullivan.
+[01:09:06.960 --> 01:09:09.560]   Nina Joknowitz, 203 West Greystone Road,
+[01:09:09.640 --> 01:09:10.480]   Old Bridge, New Jersey.
+[01:09:15.360 --> 01:09:16.480]   Yes, I do.
+[01:09:18.120 --> 01:09:19.760]   I do have a question about that.
+[01:09:19.860 --> 01:09:20.880]   I did already do that.
+[01:09:21.200 --> 01:09:31.020]   it's okay I do wonder why we have to state our name and address here just the
+[01:09:31.020 --> 01:09:35.240]   question council meetings actually just the opposite they don't want us to state
+[01:09:35.240 --> 01:09:43.340]   our name and address there's two reasons one because during this hearing it's
+[01:09:43.340 --> 01:09:47.020]   actually sworn testimony and comments that the board is taking so your name
+[01:09:47.020 --> 01:09:50.600]   does have to be built into the record for say example somebody sues we know
+[01:09:50.600 --> 01:09:57.080]   who's talking secondly on the municipal land you saw there's they have to prove there's a question
+[01:09:57.080 --> 01:09:59.720]   of whether or not there's a detrimental impact to the neighborhood and one of the board's
+[01:09:59.720 --> 01:10:03.880]   consideration is what are the what are the people's comments as they live in the neighborhood so when
+[01:10:03.880 --> 01:10:07.960]   you provide their address on the tax map that's on all the board's applications they can see oh
+[01:10:07.960 --> 01:10:13.720]   wow you actually live right next door so then they can gauge your testimony gauge its credibility and
+[01:10:13.720 --> 01:10:18.200]   that's how they get to evaluate it so it is very important and that's why okay i mean you didn't
+[01:10:18.200 --> 01:10:25.360]   didn't take any of that into consideration for the 26 residents who lived on old old Madawan Road
+[01:10:25.360 --> 01:10:32.760]   for the giant ridiculous memory unit that's not a memory unit anymore but that said I don't
+[01:10:32.760 --> 01:10:37.360]   understand why you're going to build a three-story commercial building I'm just really sorry I just
+[01:10:37.360 --> 01:10:42.860]   do need your name again just for the court order sorry ma'am Nina Joknowitz do you need my address
+[01:10:42.860 --> 01:10:54.400]   again j-o-c-h-n-o-w-i-t-z 203 west greystone road thank you very much ma'am i'm surprised that
+[01:10:54.400 --> 01:11:01.340]   there's actually a core reporter typing away that's cool um but thank you um i do have a few
+[01:11:01.340 --> 01:11:05.700]   questions why is there that we are is this going to be pilot money by the way not that the zoning
+[01:11:05.700 --> 01:11:12.540]   department the zoning um committee actually looks at it but i'm just wondering are you guys going to
+[01:11:12.540 --> 01:11:17.460]   be pilot money or are you going to be taxed taxed so it's going to actually
+[01:11:17.460 --> 01:11:22.860]   have some something potentially positive for Ward 6 how much is the tax money
+[01:11:22.860 --> 01:11:29.340]   based on something like this estimated of course sir we don't have that
+[01:11:29.340 --> 01:11:33.940]   calculation that that would be determined by in the past you have three
+[01:11:33.940 --> 01:11:38.280]   storey storage units like this built
+[01:11:53.180 --> 01:11:58.980]   Josh see welcome a dynamic for the record just to further add on to that we
+[01:11:58.980 --> 01:12:02.880]   want the public to know that finances can't come into any discussion of it I
+[01:12:02.880 --> 01:12:03.680]   I understand that.
+[01:12:03.760 --> 01:12:03.900]   I know.
+[01:12:04.000 --> 01:12:10.640]   I just wanted to put that on the record that whether it's $1 or $100,000 or $200,000, it can't be a part of our application.
+[01:12:10.760 --> 01:12:18.160]   But to answer your question, ma'am, it will range between $100,000 and $200,000 based on my experience doing other three-story within Middlesex County.
+[01:12:19.020 --> 01:12:19.240]   Okay.
+[01:12:19.340 --> 01:12:23.820]   So between $100,000 and $200,000 for a...
+[01:12:23.820 --> 01:12:25.120]   I'm going to have to estimate.
+[01:12:25.700 --> 01:12:26.100]   Estimate.
+[01:12:26.220 --> 01:12:26.740]   I apologize.
+[01:12:26.740 --> 01:12:27.140]   No, no.
+[01:12:27.200 --> 01:12:27.680]   I just got to...
+[01:12:27.680 --> 01:12:29.020]   Because this is a legal issue.
+[01:12:29.080 --> 01:12:29.300]   Okay.
+[01:12:29.420 --> 01:12:30.220]   I understand.
+[01:12:30.420 --> 01:12:31.320]   I won't ask it again.
+[01:12:31.420 --> 01:12:31.620]   Okay.
+[01:12:31.620 --> 01:12:31.940]   Thank you.
+[01:12:31.940 --> 01:12:37.660]   how much is square footage 114,000 square feet approximately and what is the average square
+[01:12:37.660 --> 01:12:42.920]   footage of a home in that area I have not analyzed the existing homes on pine street if they're
+[01:12:42.920 --> 01:12:49.100]   existing between a thousand and two thousand square feet and they pay about we can't talk about taxes
+[01:12:49.100 --> 01:12:54.460]   you got to stay away because it's something that could it would be reversible if it's ever
+[01:12:54.460 --> 01:12:57.980]   considered as a part of the application let's assume the board denied it and they denied it
+[01:12:57.980 --> 01:13:03.880]   because of taxes it's an automatic reversible error can't consider taxes understood so right
+[01:13:03.880 --> 01:13:10.040]   now it's it's zoned residential or a portion of it is correct all of it all of it is zoned
+[01:13:10.040 --> 01:13:16.880]   residential and you can't build something over on bordentown road in the residential in the in
+[01:13:16.880 --> 01:13:22.280]   the industrial area i mean where there's better access for buses trucks and residents you know
+[01:13:22.280 --> 01:13:27.960]   off of bordentown road where all that commercial land is contaminated land instead you're going to
+[01:13:27.960 --> 01:13:33.180]   like cut down trees and forests as the young lady over here said you know affect
+[01:13:33.180 --> 01:13:38.360]   the the owl population and we know that there's a lot of amphibians and turtles
+[01:13:38.360 --> 01:13:43.380]   and other things in that area because it is wetlands there's nowhere else you
+[01:13:43.380 --> 01:13:49.440]   know in the entire town of old you've seen many of these over the years you've
+[01:13:49.440 --> 01:13:53.580]   been here to comment on many applications and you know that they have
+[01:13:53.580 --> 01:13:59.340]   the the applicant has the right to be heard and the board judges it on the
+[01:13:59.340 --> 01:14:23.560]   merits of the case only. Of course I do. I guess what I'm asking I guess I'm asking the board. It's none of my business what why if they look somewhere else or they didn't. I'm asking the board. We're just looking about this one property. Okay. And that's all we're going to make a decision on. So you're making a decision to go from residential to commercial. That's what they're asking for. I know that's the decision that you were going to make. Whether you're going to switch it from. This board will have to decide whether
+[01:14:23.560 --> 01:14:31.160]   the d1 use variants will be approved for them or not okay would you make that decision prior to
+[01:14:31.800 --> 01:14:40.440]   the the state making a decision on route 18 access would you it could be because it's conditional
+[01:14:40.440 --> 01:14:49.240]   okay so would you consider for now to shelf this until no disrespect until this now let me explain
+[01:14:49.240 --> 01:14:54.340]   something else to you if that's not my decision the attorney has a right to
+[01:14:54.340 --> 01:14:59.740]   prosecute his case here he has he's presented witnesses he also has a right
+[01:14:59.740 --> 01:15:03.740]   to ask for a continuance and not take a vote tonight because we're lacking
+[01:15:03.740 --> 01:15:08.620]   members or he could force a vote that's not my decision to make I can't tell him
+[01:15:08.620 --> 01:15:14.140]   that's it go home and tonight's decision is to vote whether or not to bring a
+[01:15:14.140 --> 01:15:18.580]   commercial mr. chairman's comments were correct but the if the applicant does
+[01:15:18.580 --> 01:15:22.580]   request the vote the request would be for the use variants to permit the
+[01:15:22.580 --> 01:15:26.620]   commercial use that is accurate but the board is not making the decision yes or
+[01:15:26.620 --> 01:15:31.120]   no until the motion is made at the applicants request which as a chairman
+[01:15:31.120 --> 01:15:34.520]   just indicated the applicant may very well request this to be carried because
+[01:15:34.520 --> 01:15:37.900]   there are five members and he does require if there are five members a yes
+[01:15:37.900 --> 01:15:40.980]   vote from every single individual because it does require the super
+[01:15:40.980 --> 01:15:44.900]   majority and I would like to point out that this is a bifurcated application we
+[01:15:44.900 --> 01:15:50.180]   here seeking the use variants only so if the board does act favorably we would be back before this
+[01:15:50.180 --> 01:15:56.900]   board with a full site plan application preliminary and final major site plan so this is not this is
+[01:15:56.900 --> 01:16:02.980]   just the first step in the event it does get approved there are additional steps and i understand
+[01:16:02.980 --> 01:16:09.540]   your question about the dot and the dep but those are would and would be conditions of any approval
+[01:16:10.100 --> 01:16:15.280]   So if there was an approval granted, it would be conditioned upon those also being granted.
+[01:16:15.600 --> 01:16:18.940]   If we didn't get those approvals, this approval would go away.
+[01:16:19.680 --> 01:16:20.160]   It would be useful.
+[01:16:20.160 --> 01:16:26.240]   Wait, the approval, wait, if these folks decided tonight to vote, or you asked them to vote,
+[01:16:26.640 --> 01:16:33.000]   to go from a residential to commercial, and all of a sudden the state said no, or the DEP said no,
+[01:16:33.060 --> 01:16:40.080]   or everybody else said no, we would still have the plan approved for a commercial build on that side.
+[01:16:40.100 --> 01:16:46.320]   site even if it wasn't this item no so we are here for this particular application we're not
+[01:16:46.320 --> 01:16:51.360]   changing the zone we're not proposing a zone change what is being proposed tonight is a use
+[01:16:51.360 --> 01:16:58.780]   on a zone in a zone that is not permitted not so technically it's the same zone it would remain the
+[01:16:58.780 --> 01:17:03.940]   same zone the board would grant if they decided to act favorably would grant the application so
+[01:17:03.940 --> 01:17:11.300]   that this use could be utilized on this site only if for whatever reason the DOT or the DEP
+[01:17:11.300 --> 01:17:18.060]   reject our proposal and we and any subsequent amendments then unfortunately we wouldn't be
+[01:17:18.060 --> 01:17:23.460]   able to develop the site and whether or not this use variance is granted or not it would be useless
+[01:17:23.460 --> 01:17:31.680]   okay so let me get this straight you want to build a hundred thousand square foot building
+[01:17:31.680 --> 01:17:39.500]   on a residential property with the use variance only right that's basically it and if the state
+[01:17:39.500 --> 01:17:45.560]   dp or any other institution decides that you're not going to do that all of this goes away so
+[01:17:45.560 --> 01:17:50.180]   so this is all just a financial waste of money to the organization that you're representing
+[01:17:50.180 --> 01:17:57.520]   unfortunately uh that is the the procedures that are required for any application whether it is a
+[01:17:57.520 --> 01:17:59.620]   use variance application. If this was a permitted
+[01:17:59.620 --> 01:18:01.560]   use in the zone, and
+[01:18:01.560 --> 01:18:03.660]   we were asking for access
+[01:18:03.660 --> 01:18:05.600]   off of Route 18, we would still have
+[01:18:05.600 --> 01:18:07.700]   to file an application with the DOT
+[01:18:07.700 --> 01:18:09.600]   to get an approval, and if the
+[01:18:09.600 --> 01:18:11.220]   DOT rejected that approval,
+[01:18:11.460 --> 01:18:13.460]   we would not be able to utilize the site
+[01:18:13.460 --> 01:18:15.760]   as proposed. So then you would go back
+[01:18:15.760 --> 01:18:17.540]   to us again, and when I say us,
+[01:18:17.640 --> 01:18:19.560]   of course the town, you would go back
+[01:18:19.560 --> 01:18:21.580]   to this group again and then
+[01:18:21.580 --> 01:18:23.700]   ask for access from Pine Street, right?
+[01:18:24.260 --> 01:18:25.500]   I'm just asking, say
+[01:18:25.500 --> 01:18:27.480]   theoretically the state says no, no way,
+[01:18:27.520 --> 01:18:33.680]   heck, heck no, we're not doing this, but you've already got this application in.
+[01:18:33.920 --> 01:18:36.300]   The committee's already approved this build.
+[01:18:36.680 --> 01:18:42.460]   Would you go back and say, hey, look, we couldn't get it on Route 18, right?
+[01:18:42.820 --> 01:18:45.160]   But would you reconsider Pine Street?
+[01:18:45.840 --> 01:18:47.060]   We would have to come before the board.
+[01:18:47.060 --> 01:18:47.380]   Wait, wait, wait.
+[01:18:47.520 --> 01:18:52.200]   Before we answer this, is it appropriate that the questions are being directed?
+[01:18:52.980 --> 01:18:53.640]   Well, you know.
+[01:18:54.620 --> 01:18:55.420]   I'm not sure.
+[01:18:55.500 --> 01:18:55.940]   I don't know.
+[01:18:55.940 --> 01:18:56.780]   They are answering them.
+[01:18:56.920 --> 01:19:10.260]   I apologize, Mr. Chairman, so the answer is yes, because the questions are directed, so during this period of time, any public, person from the witness, from the public, is allowed to cross-examine the applicant and the applicant's professionals as to their proofs.
+[01:19:10.260 --> 01:19:26.380]   Now, if they are providing purely comments, the comments are made directly to the chair, but during the questioning and the cross-examination, they are directed towards the applicant's professionals, so it's one of those things that they are required and permitted to do, and we can't stop it.
+[01:19:26.420 --> 01:19:30.340]   We can limit the timing, we can limit the redundancy of the comments, and we can limit
+[01:19:30.340 --> 01:19:31.800]   the scope once we get off track.
+[01:19:31.860 --> 01:19:35.680]   Like right now, we're getting off track because the testimony is not focused on what is being
+[01:19:35.680 --> 01:19:39.640]   proposed, and the cross-examination is not being what's unproposed.
+[01:19:40.080 --> 01:19:45.780]   So I could ask the witness to go back to where the proofs that have been presented or for
+[01:19:45.780 --> 01:19:50.380]   use variants onto Route 18, and if there's any comments or testimony or cross-examination
+[01:19:50.380 --> 01:19:52.900]   that you have as to whether or not that is adequate, please focus that.
+[01:19:52.900 --> 01:19:54.760]   I do, because I missed the last meeting.
+[01:19:55.400 --> 01:19:56.320]   So how's this?
+[01:19:56.420 --> 01:20:02.560]   Can you show the map delineating all the wetlands before this building is put up has been filed?
+[01:20:02.560 --> 01:20:08.700]   I know it has but could you provide it right now for the audience? Would that be possible sir chairman?
+[01:20:09.440 --> 01:20:11.560]   You could probably put it up, okay
+[01:20:16.280 --> 01:20:21.160]   And it's gonna show with the map of what this is right there on top of it right now
+[01:20:21.160 --> 01:20:22.600]   It's all overlaid on to each other
+[01:20:22.600 --> 01:20:28.680]   So this exhibit, exhibit A4, is the site plan, landscape plan, overlaid onto what is called a survey.
+[01:20:29.020 --> 01:20:30.140]   Just for the record, it's A3.
+[01:20:30.640 --> 01:20:31.600]   Thank you so much.
+[01:20:31.960 --> 01:20:35.320]   A4 is the renter, you're correct, of the building.
+[01:20:35.340 --> 01:20:35.560]   Thank you.
+[01:20:36.460 --> 01:20:39.920]   A3 has on it survey conditions.
+[01:20:40.300 --> 01:20:43.600]   Survey is a map of existing documentation of the property.
+[01:20:44.220 --> 01:20:50.600]   Also on here, and you can see following my laser pointer, a wetlands consultant,
+[01:20:50.600 --> 01:20:55.140]   and then the DEP verified the delineation of the freshwater wetlands.
+[01:20:55.540 --> 01:21:02.560]   On top of that, they also imposed a 50-foot transition area buffer to protect the wetlands.
+[01:21:03.140 --> 01:21:09.320]   Our development is completely outside of both the wetlands and the associated buffer with them.
+[01:21:09.700 --> 01:21:14.460]   Not just the building, but the parking, driveway, and all of the stormwater and site improvements.
+[01:21:15.060 --> 01:21:20.580]   So none of the environmental features that are existing on site are going to be modified or disturbed.
+[01:21:20.600 --> 01:21:27.040]   as part of the redevelopment project and that beige looking thing is your retention pond of
+[01:21:27.040 --> 01:21:31.880]   whatever you want to call it these days it'll be an infiltration basin so you're going to you're
+[01:21:31.880 --> 01:21:39.120]   going to have an infiltration basin next to the wetlands which is going to dry it up it it won't
+[01:21:39.120 --> 01:21:45.200]   dry it up ma'am it actually will a wetland is actually a natural drainage feature i understand
+[01:21:45.200 --> 01:21:45.980]   It's low-lying.
+[01:21:46.580 --> 01:21:50.780]   It actually acts as a water quality feature in a natural environment.
+[01:21:50.920 --> 01:21:54.480]   So putting a stormwater basin next to wetlands, they are one and the same.
+[01:21:55.400 --> 01:21:56.720]   They do the same function.
+[01:21:57.700 --> 01:22:00.820]   Ours is more controlled and modeled for our development, of course.
+[01:22:00.900 --> 01:22:02.000]   It's custom and specific.
+[01:22:02.760 --> 01:22:06.200]   But Stormwater New Jersey is heavily regulated in the year 2025.
+[01:22:06.640 --> 01:22:09.640]   We don't just have to comply with Old Bridge and their ordinance.
+[01:22:09.640 --> 01:22:14.400]   We have to comply with Freehold Soil Conservation District, in this case NGDOT.
+[01:22:15.200 --> 01:22:20.360]   and there was also state regulations under 7 colon 8 so there's about four prongs of different
+[01:22:20.360 --> 01:22:24.780]   jurisdictional agencies each with their own engineers that will be reviewing our plans and
+[01:22:24.780 --> 01:22:29.520]   drainage report to ensure that basin that's to the northern side comply with all standards and
+[01:22:29.520 --> 01:22:35.080]   recommendations thank you do we have any hooker and ladder trucks in the neighborhood that can
+[01:22:35.080 --> 01:22:40.460]   actually handle a fire this is to the board chairman so at this point we are really getting
+[01:22:40.460 --> 01:22:45.020]   into i know we're getting no no but we're getting into not even the weeds but site plan as well like
+[01:22:45.020 --> 01:22:50.620]   this is specifically for bifurcated use variants okay and whether or not the this town can adequately
+[01:22:50.620 --> 01:22:55.340]   service the property for fire safety or if the property has adequate fire and safety that is a
+[01:22:55.340 --> 01:23:00.220]   question that for a site plan that's a site plan question not that we're here for use variants
+[01:23:00.220 --> 01:23:05.500]   so i need you to again focus your testimony and focus your across on the use that is proposed
+[01:23:05.500 --> 01:23:09.420]   which is a self-storage, which is purely indoors.
+[01:23:09.540 --> 01:23:10.740]   A three-story self-storage.
+[01:23:10.760 --> 01:23:12.220]   Correct, so focus the cross on that.
+[01:23:12.220 --> 01:23:13.440]   It has glass windows, right?
+[01:23:13.640 --> 01:23:14.920]   Glass windows up three stories?
+[01:23:15.020 --> 01:23:15.920]   Is that what I saw, sir?
+[01:23:16.820 --> 01:23:17.160]   Yes.
+[01:23:17.160 --> 01:23:22.340]   So you realize, folks, on the dais,
+[01:23:22.620 --> 01:23:26.060]   that we already have enough bird strikes,
+[01:23:26.140 --> 01:23:29.380]   although it is a much nicer thing to have a feature like that.
+[01:23:29.840 --> 01:23:30.800]   It bird strikes.
+[01:23:31.420 --> 01:23:33.440]   And to this woman's comments over here,
+[01:23:34.000 --> 01:23:36.060]   We are, there were, excuse me, I just stepped on this.
+[01:23:36.520 --> 01:23:42.380]   There, you'll have, I've already picked up at least three owls in, one on 34, one on nine,
+[01:23:42.740 --> 01:23:47.140]   that were bird strikes to buildings, glass building windows like that.
+[01:23:47.500 --> 01:23:50.700]   And if there is a colonies of birds, they are like owls.
+[01:23:52.060 --> 01:23:53.400]   Well, again, just another thing.
+[01:23:53.400 --> 01:23:55.660]   Did you do an environmental impact study yet or no?
+[01:23:57.820 --> 01:23:58.380]   Did you?
+[01:23:58.660 --> 01:23:59.540]   Yeah, I'm so sorry.
+[01:24:00.480 --> 01:24:04.380]   Was it, there was no endangered or critically endangered species found on the property?
+[01:24:04.460 --> 01:24:05.020]   I'll answer that.
+[01:24:05.060 --> 01:24:06.000]   That's correct, Mr. Solicitor.
+[01:24:06.220 --> 01:24:06.880]   If there were.
+[01:24:07.180 --> 01:24:10.160]   There were no box turtles, eastern box turtles.
+[01:24:10.640 --> 01:24:11.040]   No, ma'am.
+[01:24:11.160 --> 01:24:14.700]   And real quick, I want to answer every question that you have so that you feel comfortable.
+[01:24:15.480 --> 01:24:19.100]   If there were threatened endangered species on this property, that buffer would go from
+[01:24:19.100 --> 01:24:20.760]   50 to 150 feet.
+[01:24:20.760 --> 01:24:25.780]   The reason the DEP put a 50-foot buffer is because they do not have certain things like
+[01:24:25.780 --> 01:24:26.340]   box turtles.
+[01:24:26.820 --> 01:24:29.260]   There are certainly wildlife and animals out there.
+[01:24:29.280 --> 01:24:31.040]   and that's why they give you the 50-foot buffer.
+[01:24:31.460 --> 01:24:33.500]   If there was something that was more T&E-related,
+[01:24:33.840 --> 01:24:35.220]   there would be a larger buffer on it.
+[01:24:35.520 --> 01:24:37.380]   So the reason why I asked the applicant to provide that
+[01:24:37.380 --> 01:24:39.100]   is because while it is understandable
+[01:24:39.100 --> 01:24:41.140]   that any development is going to disturb wildlife,
+[01:24:41.660 --> 01:24:43.800]   unfortunately, that is the problem with development.
+[01:24:44.280 --> 01:24:45.520]   So while it is a good concern,
+[01:24:46.200 --> 01:24:47.460]   they comply with their obligations,
+[01:24:47.680 --> 01:24:49.840]   so there's nothing more that we can ask or they can do.
+[01:24:50.140 --> 01:24:53.540]   They can volunteer, but we're limited.
+[01:24:53.880 --> 01:24:55.260]   Okay, I do understand that.
+[01:24:55.480 --> 01:24:57.360]   Who does your surveys for wildlife?
+[01:24:58.600 --> 01:24:59.100]   Who did it?
+[01:24:59.280 --> 01:25:06.200]   the DEP the DEP the DEP actually came out and and walked through the property and looked for
+[01:25:06.200 --> 01:25:13.800]   turtles the DEP whenever we file a wetlands application they will receive a report a study
+[01:25:13.800 --> 01:25:20.200]   and a plan they will then walk the property to find two of the three prongs that trigger wetlands
+[01:25:20.200 --> 01:25:27.960]   and then depending on the classifications of vegetation and wildlife triggers 0 50 or 150
+[01:25:27.960 --> 01:25:33.220]   for buffer. We do not get to make, we make a recommendation based off of our experience and
+[01:25:33.220 --> 01:25:39.360]   expertise, but the DEP is the one who issues the permit and determines the buffer. So the state of
+[01:25:39.360 --> 01:25:44.500]   New Jersey determined it is a 50. So the state actually did it, and I'm just, this is learning
+[01:25:44.500 --> 01:25:49.000]   for me too, so I apologize. No, no, it's okay. So the state comes in and looks at the vegetation,
+[01:25:49.320 --> 01:25:55.600]   the flooding, or, you know, the water in there, and then makes a determination. They don't actually
+[01:25:55.600 --> 01:26:02.820]   do a excuse expression a body count I familiar with the phrase body I know well the body count
+[01:26:02.820 --> 01:26:07.580]   is usually not used as a phrase but I'm tortoise shell count tortoises they don't look for it what
+[01:26:07.580 --> 01:26:12.980]   time of year do they do the inspections I don't even know if this man is qualified to say what
+[01:26:12.980 --> 01:26:17.520]   the DEP does no no I just was wondering I that's why I said it's a learning thing for me he he may
+[01:26:17.520 --> 01:26:23.380]   not he may not be qualified but he may know it's you're being difficult in the sense I'm not trying
+[01:26:23.380 --> 01:26:29.400]   to be difficult but i but this is the thing as i've sat here tonight i've received nine texts
+[01:26:29.400 --> 01:26:35.780]   for wildlife in this area so no so let me explain to you part of what the reason why i ask these
+[01:26:35.780 --> 01:26:41.800]   questions is because i know what's going to come next it's just like texas road which was flooded
+[01:26:41.800 --> 01:26:48.660]   with dead tortoises it has nothing to do with this application this application is for this
+[01:26:48.660 --> 01:26:54.700]   particular block and lot I totally understand what happens somewhere else has nothing to do with it
+[01:26:54.700 --> 01:27:00.800]   I'm trying to be cooperative I'm trying to let you ask the right questions but you're just searching
+[01:27:00.800 --> 01:27:06.100]   okay so no no I said so he answered the DEP controls that that's why I was asking because
+[01:27:06.100 --> 01:27:10.960]   I said it's learning for me for explaining it to me that's so they come and they just look at the
+[01:27:10.960 --> 01:27:16.400]   the water table that's basically what they did I don't think he said that well no no beyond that
+[01:27:16.400 --> 01:27:18.940]   The trees, the vegetation.
+[01:27:20.240 --> 01:27:22.860]   There are three prongs of what determine is a wetland.
+[01:27:23.340 --> 01:27:25.480]   I understand what those are because I have wetlands.
+[01:27:26.120 --> 01:27:28.860]   I'm going to ask the Alpkin, can we just candidly, can we get back to the use?
+[01:27:29.100 --> 01:27:29.340]   Okay.
+[01:27:29.360 --> 01:27:30.740]   You're really going so far off.
+[01:27:30.740 --> 01:27:31.660]   Okay, so we're going off.
+[01:27:31.760 --> 01:27:32.920]   Yeah, so we're going off topic.
+[01:27:32.920 --> 01:27:38.080]   So the topic is whether or not you should create, allow for a commercial variance for a building.
+[01:27:38.680 --> 01:27:43.320]   And, you know, I can guarantee that everybody on the streets doesn't want that.
+[01:27:44.140 --> 01:27:49.780]   I don't know what you guys are going to do, but I can tell you that, you know, the talk on the chat is not that.
+[01:27:49.860 --> 01:27:53.120]   It's a shame that they're not all here, but I can't control humanity.
+[01:27:53.120 --> 01:27:59.980]   I can only say that I know what's coming next because you could answer my phones for me if you want.
+[01:28:00.240 --> 01:28:00.780]   Thank you.
+[01:28:01.140 --> 01:28:01.540]   I know.
+[01:28:01.660 --> 01:28:02.000]   I know.
+[01:28:02.040 --> 01:28:03.100]   I don't want to answer it either.
+[01:28:03.980 --> 01:28:04.160]   Thank you, ma'am.
+[01:28:05.660 --> 01:28:06.860]   We thank you for your concern.
+[01:28:06.860 --> 01:28:07.200]   Thank you.
+[01:28:07.200 --> 01:28:07.980]   Thank you, Chairman.
+[01:28:08.220 --> 01:28:09.900]   The board has heard your commentary.
+[01:28:10.360 --> 01:28:12.920]   I hope you will vote no.
+[01:28:13.500 --> 01:28:13.940]   Thank you.
+[01:28:14.140 --> 01:28:20.800]   anyone else here in the room okay ma'am what attorney will swear you in please raise your
+[01:28:20.800 --> 01:28:24.380]   right hand swear or affirm tell the truth nothing but the truth to help you god yes please state
+[01:28:24.380 --> 01:28:29.620]   your name it's by your last for the record caitlin massaro m-a-s-s-a-r-o and your address please 24
+[01:28:29.620 --> 01:28:37.140]   darwin road take it away okay um i'll be brief i thank you everybody for their time um my husband
+[01:28:37.140 --> 01:28:41.660]   and i are from union county i don't know if anybody's familiar with that area completely
+[01:28:41.660 --> 01:28:46.600]   completely overdeveloped so when we were looking for a house 12 years ago we drove into old bridge
+[01:28:46.600 --> 01:28:53.460]   particularly in this area and we loved all the trees on route 18 we're thinking oh my god it's
+[01:28:53.460 --> 01:29:00.020]   going to be beautiful during the fall during the summer um and you know i appreciate you guys are
+[01:29:00.020 --> 01:29:04.920]   doing your job for your client but i'm afraid we're kind of going down a little bit of a slippery
+[01:29:04.920 --> 01:29:11.520]   slope if we're starting to have to give all these variances to make a residential street have a
+[01:29:11.520 --> 01:29:17.080]   self-storage unit i just kind of feel like are we going to become the next union county where
+[01:29:17.080 --> 01:29:23.720]   you know you barely see a tree anymore so i just kind of wanted to put that out there um i have
+[01:29:23.720 --> 01:29:28.780]   everybody's concerns which we already went over with um especially the water and all of that and
+[01:29:28.780 --> 01:29:34.640]   that was addressed but i just you know as an old bridge resident i don't want to lose its charm
+[01:29:34.640 --> 01:29:39.980]   like suburban caps being a mom and pop kind of shop that they want to leave to their children
+[01:29:39.980 --> 01:29:45.740]   and I'm just afraid we're going to start to lose what Old Bridge, you know, really drew me to.
+[01:29:45.900 --> 01:29:47.120]   So I just wanted to say that.
+[01:29:47.320 --> 01:29:48.140]   So thank you for your time.
+[01:29:48.540 --> 01:29:49.200]   Thank you very much.
+[01:29:52.200 --> 01:29:53.480]   Just writing one thing down.
+[01:29:53.560 --> 01:29:54.160]   Anyone else?
+[01:29:54.860 --> 01:29:55.280]   Come on up, sir.
+[01:30:09.980 --> 01:30:12.880]   Mr. Agarama, he's going to put you under oath again, okay?
+[01:30:13.020 --> 01:30:13.960]   You swear me in again?
+[01:30:14.040 --> 01:30:14.420]   Absolutely.
+[01:30:14.620 --> 01:30:16.960]   You swear or affirm and tell the truth, nothing but the truth, so help you God.
+[01:30:17.200 --> 01:30:17.640]   I do.
+[01:30:17.840 --> 01:30:19.400]   Please state your name as very last for the record.
+[01:30:20.040 --> 01:30:24.580]   Frank Aragona, A-R-A-G-O-N-A.
+[01:30:24.880 --> 01:30:25.600]   And your address, sir?
+[01:30:25.880 --> 01:30:27.640]   I live at 11 Pine Street.
+[01:30:28.040 --> 01:30:28.380]   Thank you, sir.
+[01:30:30.100 --> 01:30:34.960]   Maybe I misunderstood, but I thought they're adding trees.
+[01:30:35.060 --> 01:30:36.420]   They're not taking trees.
+[01:30:37.040 --> 01:30:37.900]   Am I wrong?
+[01:30:39.040 --> 01:30:45.440]   Because the only thing I want to say is the trees they add, are they going to be trees like that's there?
+[01:30:45.800 --> 01:30:47.640]   Actually, you won't even see this building.
+[01:30:48.520 --> 01:30:52.480]   The trees are 40, 50 foot tall right now, the ones that are there.
+[01:30:52.820 --> 01:30:58.780]   The buffer from the next house on that property is so thick and tall.
+[01:30:58.780 --> 01:31:09.000]   If they're going to do that on Pine Street, the only place you could see this building is on 18, where you enter and leave.
+[01:31:09.040 --> 01:31:19.580]   can't speak from the audience please thank you frank frank i'm not trying to be disrespectful
+[01:31:19.580 --> 01:31:25.180]   to you but sir but we can't have a separate conversation okay you can address counsel or
+[01:31:25.180 --> 01:31:30.420]   you can address me okay i think or the witnesses that have testified all right thank you sir i
+[01:31:30.420 --> 01:31:36.760]   thought there was trees everywhere there all uh that whole back section of that property you know
+[01:31:36.760 --> 01:31:44.780]   what's that that's uh that's north north there's tremendous trees you look at the picture here sir
+[01:31:44.780 --> 01:31:52.160]   north is north is to the top yeah okay yeah i guess mine street is to the bottom pine street
+[01:31:52.160 --> 01:31:56.800]   is where's the least amount of trees and they say they're gonna fill in where there isn't
+[01:31:56.800 --> 01:32:03.900]   so from my house i'm not gonna see this building at all if the next door across the street i'm
+[01:32:03.900 --> 01:32:08.260]   right across the street if they're 30 foot tall you can ask mr seawald about the trees
+[01:32:08.260 --> 01:32:15.160]   so so yes there's about a 65 foot buffer that we are adding along pine street as you know out there
+[01:32:15.160 --> 01:32:20.220]   today there's existing structures pavement and things like that there will now be a 65 foot
+[01:32:20.220 --> 01:32:25.640]   multiple landscape wide buffer area they will not be 30 feet when they are planted
+[01:32:25.640 --> 01:32:32.020]   that's why though in the 65 feet there are multiple tiers so if it was a smaller area you
+[01:32:32.020 --> 01:32:36.640]   would have a single row or maybe a double row and you'd be able to see through it the point and the
+[01:32:36.640 --> 01:32:42.100]   benefit of a 65 foot buffer so that you have at least five or six rows of trees that are all
+[01:32:42.100 --> 01:32:47.080]   meandering and interlocking so that you don't see across through it but correct they're not going to
+[01:32:47.080 --> 01:32:54.060]   be tall i could see over them so i know um mr solicitor if you would let me go so that this is
+[01:32:54.060 --> 01:32:59.080]   a use variance as part of site plan the board could take into consideration why don't you put
+[01:32:59.080 --> 01:33:04.480]   a 10-foot berm and then these six to eight-foot trees on top of it to block your line of sight,
+[01:33:04.760 --> 01:33:09.780]   which would be a very reasonable and understanding condition that the applicant would say yes to.
+[01:33:10.320 --> 01:33:14.380]   Tonight, because we're not talking about those details, all I can say to you is that should the
+[01:33:14.380 --> 01:33:20.680]   board vote favorably, they could add any condition they wish, including adding a buffer of berm and
+[01:33:20.680 --> 01:33:25.820]   details that would be later than reviewed back at this board. So we don't have those kind of details
+[01:33:25.820 --> 01:33:31.580]   yet but the trees generally done in landscaping are between six and eight feet at initial planting
+[01:33:31.580 --> 01:33:37.500]   certain species grow one to two feet a year others a little bit slower it would be our intent to make
+[01:33:37.500 --> 01:33:42.780]   sure that this would be on top of a burn so that as you drive down pine street or being across the
+[01:33:42.780 --> 01:33:48.300]   street which sounds like your property you would not see it but those details are not on this
+[01:33:48.300 --> 01:33:52.860]   exhibit but that would be any type of potential condition the board would consider so you're not
+[01:33:52.860 --> 01:33:57.460]   Not take, like, they're concerned that you're taken away from the trees.
+[01:33:57.620 --> 01:33:58.880]   Those trees are not staying, right?
+[01:33:58.880 --> 01:34:01.820]   So those large trees to the west are remaining.
+[01:34:02.080 --> 01:34:05.420]   Anything to the north between us and Darwin is protected,
+[01:34:05.780 --> 01:34:07.680]   not just by Old Bridge, but by the wetlands.
+[01:34:07.880 --> 01:34:09.080]   And I did testify earlier.
+[01:34:09.160 --> 01:34:09.920]   I appreciate you bringing it up.
+[01:34:10.660 --> 01:34:12.920]   The development has never been redeveloped back there.
+[01:34:12.980 --> 01:34:14.840]   So those trees are between 40 and 50 feet,
+[01:34:14.880 --> 01:34:16.320]   and there are a lot of pines out there.
+[01:34:16.320 --> 01:34:17.980]   All of those are to remain the same.
+[01:34:18.440 --> 01:34:19.320]   Okay. All right.
+[01:34:19.840 --> 01:34:22.580]   And even on my street, there's some that are still tall.
+[01:34:22.600 --> 01:34:23.440]   - There's some very nice--
+[01:34:23.440 --> 01:34:24.260]   - They'll stay?
+[01:34:24.260 --> 01:34:26.160]   - Those are all staying, the evergreen.
+[01:34:26.160 --> 01:34:28.540]   Actually, the original application in June,
+[01:34:28.540 --> 01:34:31.560]   we had to take out some of them for our driveway
+[01:34:31.560 --> 01:34:33.260]   and putting the driveway in 18,
+[01:34:33.260 --> 01:34:35.920]   all the existing trees that are on pine are to remain.
+[01:34:35.920 --> 01:34:37.620]   And that would again be,
+[01:34:37.620 --> 01:34:40.200]   this kind of goes back to someone else's question.
+[01:34:40.200 --> 01:34:41.440]   Although we're here for the use,
+[01:34:41.440 --> 01:34:44.220]   the board is voting on the use for this one.
+[01:34:44.220 --> 01:34:45.800]   Should we substantially change it,
+[01:34:45.800 --> 01:34:48.700]   we would have to come back for an amended use.
+[01:34:48.700 --> 01:34:51.280]   So they're locking in this to the use.
+[01:34:51.280 --> 01:34:57.180]   Okay. All right. Thank you, sir. Thank you. Thank you, Mr. Aragon. Anyone else?
+[01:35:00.260 --> 01:35:04.980]   Last chance. Anybody else? Okay. I'm going to close the public portion on this matter.
+[01:35:06.840 --> 01:35:12.060]   We come to an end. What is it you want to do, Mr. Alfieri?
+[01:35:12.060 --> 01:35:16.000]   I do appreciate the time tonight and hearing all of the testimony, but unfortunately,
+[01:35:16.160 --> 01:35:19.560]   based upon the lack of members, we would like to carry the application
+[01:35:19.560 --> 01:35:21.500]   to the next available date.
+[01:35:22.000 --> 01:35:24.880]   I fully understand, and I want to thank you for
+[01:35:24.880 --> 01:35:30.320]   altering and informing the board and the public as well
+[01:35:30.320 --> 01:35:31.860]   of what your changes have been.
+[01:35:32.380 --> 01:35:36.320]   It probably might serve you better being off of Route 18
+[01:35:36.320 --> 01:35:37.560]   than on that street.
+[01:35:37.640 --> 01:35:39.760]   And there's no exit whatsoever onto.
+[01:35:40.260 --> 01:35:40.840]   That's correct.
+[01:35:41.600 --> 01:35:44.520]   Just the other thing, too, is if you can please have the dates
+[01:35:44.520 --> 01:35:48.920]   for the DEP and NJDOT, that'd be fantastic.
+[01:35:48.920 --> 01:35:52.680]   so we can have it on record. Thank you. I apologize, Mr. Chairman. Just housekeeping.
+[01:35:53.000 --> 01:35:59.600]   I assume you continue to leave time? Yes. Thank you. You need that. That was important. Okay.
+[01:35:59.800 --> 01:36:08.800]   I'll get you a date. This isn't going to be easy. October 16th. That was pretty easy. Okay.
+[01:36:09.460 --> 01:36:14.020]   October 16th. Okay. For people in the courtroom, before you leave, I'm just going to tell you one
+[01:36:14.020 --> 01:36:18.160]   thing, this matter is not going to be voted on tonight. They have asked
+[01:36:18.160 --> 01:36:22.100]   for a continuance. The reason being, as
+[01:36:22.100 --> 01:36:26.140]   explained, this requires a super majority, so not just
+[01:36:26.140 --> 01:36:30.020]   four of seven, it's five of seven. So they need five
+[01:36:30.020 --> 01:36:34.100]   positive votes. There's only five board members here. I'm
+[01:36:34.100 --> 01:36:38.020]   assuming he doesn't want to roll the dice and have one not or
+[01:36:38.020 --> 01:36:42.140]   everyone go in his favor or not go in his favor. So that's the reason
+[01:36:42.140 --> 01:36:48.700]   it's being carried. You're not resting your case, I assume, either. There may be supplemental when
+[01:36:48.700 --> 01:36:54.000]   we come back that the applicant has the right to put on the record. The matter is going to be
+[01:36:54.000 --> 01:37:03.120]   scheduled for October 16th. Please check the website and the agenda prior to coming. Make
+[01:37:03.120 --> 01:37:08.980]   sure that it hasn't been canceled. Tonight, for whatever reasons, three of the applications
+[01:37:08.980 --> 01:37:16.820]   canceled so i strongly suggest go on the old bridge uh township board of adjustment the agenda is
+[01:37:16.820 --> 01:37:22.100]   there for each and upcoming meeting you can read just what i have here a full agenda and there's
+[01:37:22.100 --> 01:37:28.880]   copies i'm sure available uh so check on that but right now it's scheduled for october 16th
+[01:37:28.880 --> 01:37:33.400]   there'll be no further notice i'm assuming correct okay you're not gonna if you're in the 200 foot
+[01:37:33.400 --> 01:37:38.720]   zone you're not going to get another notice put it on your calendars october 16th check that day
+[01:37:38.720 --> 01:37:44.280]   make sure that it's on the schedule because that's right now that's when it's planned to be
+[01:37:44.280 --> 01:37:51.960]   reheard there always is a public portion at every meeting so when i ended the public portion tonight
+[01:37:51.960 --> 01:37:58.100]   i have to open it up again when they come back so anyone that wishes to speak
+[01:37:58.100 --> 01:38:01.260]   will be entertained as well at that next meeting
+[01:38:01.260 --> 01:38:07.980]   well they're not adjourning it they're carrying it man
+[01:38:07.980 --> 01:38:15.800]   Well, I don't want I'm just gonna yeah public comment is closed but what I am
+[01:38:15.800 --> 01:38:20.280]   gonna say just it's a under the municipal land use law it's a discretionary
+[01:38:20.280 --> 01:38:24.060]   function now they've presented all their proofs it's not the applicants fault
+[01:38:24.060 --> 01:38:29.340]   that full quorum is not here if this was this case where the applicant kept
+[01:38:29.340 --> 01:38:32.340]   adjourning the application because they didn't want to appear because their
+[01:38:32.340 --> 01:38:35.660]   professional wasn't available the board could dismiss the application with
+[01:38:35.660 --> 01:38:40.540]   prejudice, but they're here, their full team is in tow, and it's just unfortunate that there's
+[01:38:40.540 --> 01:38:44.660]   not a full quorum. Now, they would need every single board member here to vote yes. If one
+[01:38:44.660 --> 01:38:49.100]   board member voted no, the application is denied. So the applicant is well within its right,
+[01:38:49.200 --> 01:38:54.220]   and if the board did deny the request, we would probably be sued and lose on appeal.
+[01:39:05.660 --> 01:39:11.060]   no they could make that request and the chair could always say no we're going to have a vote
+[01:39:11.060 --> 01:39:16.800]   today because the board makes the motion but candidly I have never seen somebody request a
+[01:39:16.800 --> 01:39:20.920]   another carrying when there are seven members because then they're risking not having a quorum
+[01:39:20.920 --> 01:39:28.060]   at the next meeting you're welcome okay so that's all I have to say on this matter please mark it
+[01:39:28.060 --> 01:39:34.940]   down there will be another public portion as I explained to everybody October 16th Mr. Rufferi
+[01:39:34.940 --> 01:39:44.120]   thank you and your team for the I didn't mean any harm I just it's a good question yeah that's okay
+[01:39:44.120 --> 01:39:51.220]   thank you for your time tonight guys all right thank you Mr. Alfieri board members I don't think
+[01:39:51.220 --> 01:39:55.780]   there's any general public comments other than what we heard so I'm going to close that public
+[01:39:55.780 --> 01:40:04.560]   portion Maureen 18th of September two weeks from today is our next meeting yes sir okay and that's
+[01:40:04.560 --> 01:40:06.000]   That's about all I have.
+[01:40:06.000 --> 01:40:07.900]   Anybody else have anything?
+[01:40:07.900 --> 01:40:08.900]   Anything else you want to tell us?
+[01:40:08.900 --> 01:40:09.900]   No.
+[01:40:09.900 --> 01:40:14.800]   Councilor, thank you very much for being here tonight and for your counsel.
+[01:40:14.800 --> 01:40:16.400]   Someone want to move for an adjournment?
+[01:40:16.400 --> 01:40:17.400]   Definitely.
+[01:40:17.400 --> 01:40:18.400]   I'll move it.
+[01:40:18.400 --> 01:40:19.400]   All in favor?
+[01:40:19.400 --> 01:40:20.400]   Aye.
+[01:40:20.400 --> 01:40:21.400]   Any opposed?
+[01:40:21.400 --> 01:40:22.400]   We stand adjourned.
+[01:40:22.400 --> 01:40:23.400]   Thank you.
+[01:40:34.560 --> 01:41:04.540]   Thank you.
+[01:41:04.560 --> 01:41:15.980]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting September 4th, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting September 4th, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1494.85 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =  2089.19 ms
+whisper_print_timings:   sample time = 34733.96 ms / 111538 runs (     0.31 ms per run)
+whisper_print_timings:   encode time = 152375.52 ms /   220 runs (   692.62 ms per run)
+whisper_print_timings:   decode time =  1127.86 ms /   291 runs (     3.88 ms per run)
+whisper_print_timings:   batchd time = 98667.27 ms / 110807 runs (     0.89 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 291272.78 ms
+ggml_metal_free: deallocating

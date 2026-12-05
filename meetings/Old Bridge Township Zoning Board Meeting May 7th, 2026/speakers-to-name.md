@@ -64,7 +64,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 18: "…intain that extra parking space. So the testimony tonight was that it would be compliant from a parking perspective as a"
   - **[01:07:22]** "five-bedroom house. Also, so I said when me and my dad show up there in different cars and we have two more employees with different cars, if there's four cars and one has to park in the back, that's when it becomes an issue. So if there are four cars, it becomes sort of a problem. And in a business"
 
-## Speaker 3: Zoning Board Attorney Joe McKeown
+## Speaker 3: Zoning Board Attorney Joseph Mackolin
 3.0 min of speech, 16 paragraphs, first at 00:11:59. Name source: names.json.
 
 - just before, Speaker 1: "…of resolutions to get through board and then we'll refer to adjournment uh first resolution is oh three 2026 z josephine"

@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Minutes, Zoning Board Meeting of 2026-01-08
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e55a9e3f-3d9a-4011-979d-37ee08e0797c/2026-01-08-Zoning-Board-Meeting-Minutes.pdf?disposition=inline) (7 pages)
+- **Video transcript of this meeting:** [2026-01-08 Zoning Board Reorganization Meeting - Transcript](2026-01-08%20Zoning%20Board%20Reorganization%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

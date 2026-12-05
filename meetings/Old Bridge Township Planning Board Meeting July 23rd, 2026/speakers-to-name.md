@@ -35,7 +35,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 7: "… it in half and it's really going to mirror those two houses that are right behind them okay that's a lot okay thank you"
   - **[00:13:55]** "any questions to my left okay uh I do have one question that I know it's out of our jurisdiction but I I noticed on the plan that you have two services tied into one. I didn't think that was correct. I mean, I know it's under the OBMUAs, but..."
 
-## Speaker 14: Dante Alferi, applicant's attorney
+## Speaker 14: Dante Alfieri, applicant's attorney
 2.6 min of speech, 8 paragraphs, first at 00:16:21. Name source: names.json.
 
 - just before, Speaker 1: "…next on the agenda is 60-2025P, 135 Michelle Avenue, a minor subdivision with a C variance, represented by Dante Alferi."

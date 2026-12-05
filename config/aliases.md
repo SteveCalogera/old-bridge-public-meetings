@@ -50,3 +50,16 @@ Speech recognition mishears names and places. When researching, search for every
 | Van Buren (board planner) | Van Burnham, Van Bergen |
 | Bertin (Calisto, engineer) | Burton |
 | Granata (attorney) | Granada, Grinata |
+| Mackolin (Joseph, Zoning Board attorney) | McKeown, Macklin, McAlin, Mackoline |
+| Dasti (Jerry, Zoning Board attorney 2025) | Dasty |
+| Chevalier (Doreen, Zoning Board 2025) | Shevalier |
+| Tuvel (Jason, attorney) | Suvell, Duvall |
+| Seckler (Matthew, traffic engineer) | Sekler |
+| Brodsky (Rick, attorney) | Broadsky |
+| Spalliero (Anthony) | Spillaro, Spolaro |
+| Thibaut (David, Kristine Wagner-) | Thiebaud |
+| Pecora (Matthew, architect) | Pekora |
+| Liparulo (Richard) | Lipperulo |
+| Franconero (Anthony) | Frankenero |
+| Schuck (Patricia) | Shook |
+| W. Lane Miller (attorney) | Elaine Miller |

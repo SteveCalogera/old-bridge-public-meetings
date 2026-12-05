@@ -62,11 +62,15 @@ Planning Board Chairman Edward Lauer · Planning Board Vice Chair Barbara Cannon
 
 ### Zoning Board strings (learned December 2026)
 
-Zoning Board Chairman James Sullivan · Zoning Board Vice Chairman Louis Izzo · Zoning Board Member Rosanne Andrews / Dolores Gomez / Carmela Spinelli / Leon Scogno / Charles Mannino / Devinder Singh / Catherine Furnbach · Zoning Board Attorney Joe McKeown, Zoning Board Attorney (Mr. Buckley) (Dasti firm stand-ins) · Recording Secretary Maureen Porcelli · Zoning Officer Daniel Holihan · Township Planner (Veena)
+Zoning Board Chairman James Sullivan · Zoning Board Vice Chairman Louis Izzo · Zoning Board Member Rosanne Andrews / Dolores Gomez / Carmela Spinelli / Leon Scogno / Charles Mannino / Devinder Singh / Catherine Furnbach · Zoning Board Attorney Jerry Dasti (2025), Zoning Board Attorney Joseph Mackolin (heard as "McKeown", "Macklin"; minutes: "Mackoline"), Zoning Board Attorney Martin Buckley, Zoning Board Attorney Gregory McGuckin (Dasti firm) · Recording Secretary Maureen Porcelli · Planning Aide Emily Van Driel (calls the roll when Maureen is away) · Zoning Officer Daniel Holihan · Township Planner (Veena)
+
+2025 members also included Zoning Board Member Doreen Chevalier, Zoning Board Member Benjamin Stoner and Zoning Board Member Patricia Testaverde. Doreen Chevalier also speaks at Council as a resident: `Doreen Chevalier (public comment)` there and after she left the board.
 
 - **Consultants who serve both boards get a board-neutral name**, so one voice keeps one label: Board Attorney Pat Varga (the regular Zoning attorney), Board Engineer Rakesh Darji, Board Engineer Ryan McCarthy, Board Traffic Engineer Paul Desi, Board Traffic Engineer (Mr. Tetreault), Board Planner (Mr. Van Buren) (swore in as "Pat Van Burnham"; spelling unsure).
+- The township's minutes in `boards/zoning-board/<year>/` list who attended, who moved and seconded each motion, the board attorney and each applicant's attorney. Use them to confirm names.
+- Chevalier and Andrews are easy to swap in 2025 (and Chevalier was once labelled Izzo). A member who says "Chevalier will move it" is usually Chevalier; check with the voice check.
 - Gomez and Spinelli are easy to swap. Check each against the voice library (centroid similarity), not only seating order.
-- Voice memory mislabels Izzo as "Planning Board Member Gary Agopian", and board members as "Christine Nazzaro-Cofone, applicant's planner" or "Township Clerk (Kate)". Check every pre-fill.
+- Voice memory mislabels Izzo as "Planning Board Member Gary Agopian", and board members as "Christine Nazzaro-Cofone, applicant's planner" or "Township Clerk (Kate)". Check every pre-fill. In 2025 it also wrongly pre-filled the board attorney (Jerry Dasti) as "Brian Chukaski, applicant's attorney" or "Calisto Bertin, applicant's engineer", and applicants as Council members ("Councilman David Merwin" for applicant David Merwin, "Councilman Anthony Paskitti", "Councilwoman Jill DeCaro").
 
 ## Council
 

@@ -35,7 +35,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Plannin
 - just before, Speaker 9: "…ultifamilies. Okay, thank you. No, there's no 100%, you know, set-aside building over here or something like that. Okay."
   - **[00:46:55]** "Barbara, just to chime in, there are a couple of variances that are required, and those variances are triggered only because of the integration of affordable units. So, for example, I don't remember the ordinance word to word, but, for example, if the ordinance said that the townhouse building can h"
 
-## Speaker 17: Matthew Sekler, applicant's traffic engineer
+## Speaker 17: Matthew Seckler, applicant's traffic engineer
 7.6 min of speech, 10 paragraphs, first at 00:52:23. Name source: names.json.
 
 - just before, Speaker 5: "…could advise the board what we're proposing with this new site plan and the circulation that has already been installed."

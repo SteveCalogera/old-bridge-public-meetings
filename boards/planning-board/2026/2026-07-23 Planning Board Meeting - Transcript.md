@@ -9,7 +9,7 @@
 **Officials and others**, ordered by how much they spoke:
 - Lawrence Sachs, applicant's attorney (761 words)
 - Township Planner (Veena) (682 words)
-- Dante Alferi, applicant's attorney (435 words)
+- Dante Alfieri, applicant's attorney (435 words)
 - Planning Board Chairman Edward Lauer (420 words)
 - Planning Board Attorney Joseph Sordillo (336 words)
 - Zoning Officer Daniel Holihan (198 words)
@@ -106,25 +106,25 @@
 
 **[00:16:03](https://youtu.be/pbeuf8zb81g?t=963) Planning Board Chairman Edward Lauer:** Okay, next on the agenda is 60-2025P, 135 Michelle Avenue, a minor subdivision with a C variance, represented by Dante Alferi.
 
-**[00:16:21](https://youtu.be/pbeuf8zb81g?t=981) Dante Alferi, applicant's attorney:** Good evening, Chairman, members of the board, Dante Alferi on behalf of the applicant. We are here with regards to 1, 3, and 5, Michelle. It's block 4185, lots 31, 32, 33, and lot 20.12. Just a little background as it relates to this application. My clients, they purchased the rear property many years ago together. These are existing single-family home lots, and there's this vacant lot in the back that my clients purchased. One of my clients last year sold their lot, and through the process they said, well, we have to chop up this back lot so we can connect it with our existing lots. So that's what brings us here tonight. What we're looking to do is simply adjust the lot lines from the three existing lots and then that back lot to now just be three existing lots with that back lot removed i do have one individual to provide testimony tonight mr heiser who is a licensed surveyor and planner we did receive this swan's review letter dated july 22nd 20 26 and we have no issue with complying with any of her comments or recommendations without further ado i'll have mr heiser sworn in
+**[00:16:21](https://youtu.be/pbeuf8zb81g?t=981) Dante Alfieri, applicant's attorney:** Good evening, Chairman, members of the board, Dante Alferi on behalf of the applicant. We are here with regards to 1, 3, and 5, Michelle. It's block 4185, lots 31, 32, 33, and lot 20.12. Just a little background as it relates to this application. My clients, they purchased the rear property many years ago together. These are existing single-family home lots, and there's this vacant lot in the back that my clients purchased. One of my clients last year sold their lot, and through the process they said, well, we have to chop up this back lot so we can connect it with our existing lots. So that's what brings us here tonight. What we're looking to do is simply adjust the lot lines from the three existing lots and then that back lot to now just be three existing lots with that back lot removed i do have one individual to provide testimony tonight mr heiser who is a licensed surveyor and planner we did receive this swan's review letter dated july 22nd 20 26 and we have no issue with complying with any of her comments or recommendations without further ado i'll have mr heiser sworn in
 
 **[00:17:45](https://youtu.be/pbeuf8zb81g?t=1065) Planning Board Attorney Joseph Sordillo:** and just testify. Thank you. Raise your right hand. Do you swear or affirm the testimony you're going to give this evening is the truth, the whole truth, and nothing but the truth? Yes, I do. Could you please just state your name and spell it for the record?
 
 **[00:17:55](https://youtu.be/pbeuf8zb81g?t=1075) Bruce Heuser, applicant's land surveyor:** Mr. Bruce Heiser, D-R-U-C-E-H-E-U-S-E-R. Thank you. Mr. Heiser, can you please provide your credentials for the board? Sure. I've been a licensed land surveyor in New Jersey since 1991, a licensed professional planner since 1992, bachelor of science degree in civil engineering from New Jersey Institute of Technology. Your licenses are current? Yes, they are.
 
-**[00:18:17](https://youtu.be/pbeuf8zb81g?t=1097) Dante Alferi, applicant's attorney:** You've presented in front of planning and zoning boards? Yes. They're accepted. Thank you. Thank you. So, Mr. Heiser, you heard my introduction. If you could just orient the board to the site itself and to describe what the existing lot lines are and what we're proposing today. Okay. Well, there's three houses,
+**[00:18:17](https://youtu.be/pbeuf8zb81g?t=1097) Dante Alfieri, applicant's attorney:** You've presented in front of planning and zoning boards? Yes. They're accepted. Thank you. Thank you. So, Mr. Heiser, you heard my introduction. If you could just orient the board to the site itself and to describe what the existing lot lines are and what we're proposing today. Okay. Well, there's three houses,
 
 **[00:18:34](https://youtu.be/pbeuf8zb81g?t=1114) Bruce Heuser, applicant's land surveyor:** house number one, number three, and number five, and they're all fronting on Michelle Avenue. Basically, we're going to extend the property lines back towards Steamboat Landing Road, but not quite to it. And the current backyards are all fenced in so that each lot will get the property behind it.
 
-**[00:18:54](https://youtu.be/pbeuf8zb81g?t=1134) Dante Alferi, applicant's attorney:** And the roadway that you noted, Steamboat, is that a paper road or is that an existing road?
+**[00:18:54](https://youtu.be/pbeuf8zb81g?t=1134) Dante Alfieri, applicant's attorney:** And the roadway that you noted, Steamboat, is that a paper road or is that an existing road?
 
 **[00:19:00](https://youtu.be/pbeuf8zb81g?t=1140) Bruce Heuser, applicant's land surveyor:** The portion back there is a paper street. It's unopened and unimproved, basically. And what's behind that? Cheesequake State Park. Okay.
 
-**[00:19:08](https://youtu.be/pbeuf8zb81g?t=1148) Dante Alferi, applicant's attorney:** And I already noted, but you've reviewed Ms. Swann's letter. Were there any conditions or comments in there that you had any issue with?
+**[00:19:08](https://youtu.be/pbeuf8zb81g?t=1148) Dante Alfieri, applicant's attorney:** And I already noted, but you've reviewed Ms. Swann's letter. Were there any conditions or comments in there that you had any issue with?
 
 **[00:19:15](https://youtu.be/pbeuf8zb81g?t=1155) Bruce Heuser, applicant's land surveyor:** No, we can make all the required changes as indicated in the report.
 
-**[00:19:21](https://youtu.be/pbeuf8zb81g?t=1161) Dante Alferi, applicant's attorney:** And we're going to propose to perfect the subdivision via deed. Nothing further at this time.
+**[00:19:21](https://youtu.be/pbeuf8zb81g?t=1161) Dante Alfieri, applicant's attorney:** And we're going to propose to perfect the subdivision via deed. Nothing further at this time.
 
 **[00:19:35](https://youtu.be/pbeuf8zb81g?t=1175) Planning Board Chairman Edward Lauer:** Okay. Vina?
 
@@ -138,11 +138,11 @@
 
 **[00:24:19](https://youtu.be/pbeuf8zb81g?t=1459) Unidentified:** you no the only question i have it appears the center lot the there's a structure that's beyond
 
-**[00:24:28](https://youtu.be/pbeuf8zb81g?t=1468) Dante Alferi, applicant's attorney:** the line already so am I looking at this accurately yes so so the third there's the three existing single-family lives and then there's the common ownership lot in the back so they were using it as their own space anyway we're just removing that imaginary line now it's essentially what it is so they put up a structure in that lot which is they they've owned that lot I guess that goes
+**[00:24:28](https://youtu.be/pbeuf8zb81g?t=1468) Dante Alfieri, applicant's attorney:** the line already so am I looking at this accurately yes so so the third there's the three existing single-family lives and then there's the common ownership lot in the back so they were using it as their own space anyway we're just removing that imaginary line now it's essentially what it is so they put up a structure in that lot which is they they've owned that lot I guess that goes
 
 **[00:24:53](https://youtu.be/pbeuf8zb81g?t=1493) Unidentified:** the same for the lot on the right side yeah and they all owned it and cut the
 
-**[00:24:57](https://youtu.be/pbeuf8zb81g?t=1497) Dante Alferi, applicant's attorney:** back lot was owned in common ownership and what triggered this whole application was one of the end that one of the property owners were selling so this was their opportunity to clean it up all right thank you for that okay
+**[00:24:57](https://youtu.be/pbeuf8zb81g?t=1497) Dante Alfieri, applicant's attorney:** back lot was owned in common ownership and what triggered this whole application was one of the end that one of the property owners were selling so this was their opportunity to clean it up all right thank you for that okay
 
 **[00:25:09](https://youtu.be/pbeuf8zb81g?t=1509) Planning Board Chairman Edward Lauer:** thank you any questions from my left go ahead I just like to say that the that
 
@@ -158,7 +158,7 @@
 
 **[00:27:14](https://youtu.be/pbeuf8zb81g?t=1634) Zoning Officer Daniel Holihan:** mr balmer yes mr talamo yes mr renner yes mr petty yes miss macella yes mr mcisaac yes mr brennan yes mr ferrara yes and chairman lauer yes thank you chairman thank you appreciate your
 
-**[00:27:29](https://youtu.be/pbeuf8zb81g?t=1649) Dante Alferi, applicant's attorney:** your time tonight. - Good evening. - Good evening.
+**[00:27:29](https://youtu.be/pbeuf8zb81g?t=1649) Dante Alfieri, applicant's attorney:** your time tonight. - Good evening. - Good evening.
 
 **[00:27:35](https://youtu.be/pbeuf8zb81g?t=1655) Planning Board Chairman Edward Lauer:** - Okay, if there's no further business, we're looking for a motion to adjourn. - I'll move it.
 

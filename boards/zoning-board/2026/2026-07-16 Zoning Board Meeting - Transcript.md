@@ -18,9 +18,9 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 - Juan Figueroa (applicant) (1,594 words)
 - Joseph Kociuba, applicant's engineer (1,469 words)
 - Colleen McGurk, applicant's planner (1,382 words)
-- Zoning Board Attorney (Mr. Buckley) (877 words)
+- Zoning Board Attorney Martin Buckley (877 words)
 - Zoning Board Member Leon Scogno (791 words)
-- Mr. Granada, applicant's attorney (753 words)
+- Louis Granata, applicant's attorney (753 words)
 - Zoning Board Member Rosanne Andrews (748 words)
 - Gregory Waga, applicant's architect (511 words)
 - Nisha Dhaudhari (applicant) (492 words)
@@ -63,7 +63,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:09:53](https://youtu.be/4XJhvdZZr6c?t=593) Zoning Board Chairman James Sullivan:** i was just trying to save some time sorry item four is resolutions we have two this evening's the first one 8-2026 stephanie and john walcott uh design waiver mr buckley oh by the way martin buckley esquire uh council to the board this evening uh this is a resolution of the zoning
 
-**[00:10:14](https://youtu.be/4XJhvdZZr6c?t=614) Zoning Board Attorney (Mr. Buckley):** board of adjustment township of old bridge county of middlesex state of new jersey granting design waiver for property known and designated as Block 18047, Lot 24, also known as 30 Farm Brook Drive, Old Bridge Township, New Jersey. Whereas the Zoning Board of Adjustment, Township of Old Bridge, County Middlesex, State of New Jersey, hearing after referred to as the Zoning Board has received an application for design waiver relief for property known and designated as Block 18047, Lot 24, AKA 30 farm book drive and old bridge whereas the owner's applicants are stephanie and john walcott and the applicant is appearing appeared pro se the purpose of the application was to obtain a design waiver relief to legitimize a driveway expansion that was installed without a permit and the driveway was constructed 0.1 feet from the side yard property line where five feet minimum was required The property is located in the R6 medium, high-density residential zone. At the time of the public hearing, the applicant testified that they are seeking a side-door setback of 1.2 inches, where 5 feet minimum is required, which requires a design waiver. By way of history, the applicant purchased the property four years ago, and their intention to expand the driveway to accommodate two vehicles. And that's essentially it. The matter was open to the public, and there was no opposition.
+**[00:10:14](https://youtu.be/4XJhvdZZr6c?t=614) Zoning Board Attorney Martin Buckley:** board of adjustment township of old bridge county of middlesex state of new jersey granting design waiver for property known and designated as Block 18047, Lot 24, also known as 30 Farm Brook Drive, Old Bridge Township, New Jersey. Whereas the Zoning Board of Adjustment, Township of Old Bridge, County Middlesex, State of New Jersey, hearing after referred to as the Zoning Board has received an application for design waiver relief for property known and designated as Block 18047, Lot 24, AKA 30 farm book drive and old bridge whereas the owner's applicants are stephanie and john walcott and the applicant is appearing appeared pro se the purpose of the application was to obtain a design waiver relief to legitimize a driveway expansion that was installed without a permit and the driveway was constructed 0.1 feet from the side yard property line where five feet minimum was required The property is located in the R6 medium, high-density residential zone. At the time of the public hearing, the applicant testified that they are seeking a side-door setback of 1.2 inches, where 5 feet minimum is required, which requires a design waiver. By way of history, the applicant purchased the property four years ago, and their intention to expand the driveway to accommodate two vehicles. And that's essentially it. The matter was open to the public, and there was no opposition.
 
 **[00:11:44](https://youtu.be/4XJhvdZZr6c?t=704) Zoning Board Chairman James Sullivan:** Thank you Councillor. Board members, you've heard the resolution so we'll move it please.
 
@@ -71,7 +71,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:12:01](https://youtu.be/4XJhvdZZr6c?t=721) Zoning Board Chairman James Sullivan:** 072026Z, NFRA MCC LLC, Major Preliminary and Final Site Plan C&D Variants. Councillor. And this is the
 
-**[00:12:09](https://youtu.be/4XJhvdZZr6c?t=729) Zoning Board Attorney (Mr. Buckley):** the resolution of the Zoning Board of Adjustment, Township of Old Bridge, granting application for preliminary and final major site plan with use and bulk variance relief for property known and designated as Block 17000, Lot 28.11, which was formerly Lots 28.11 and 28.12 in Old Bridge. The Zoning Board of Adjustment has received an application for preliminary and major final site plan with use in bulk variance approval for those properties the applicant is infra mcc llc the applicant was represented by nile o'brien esquire and the purpose of the application is to receive preliminary and final major site plan approval with use and bulk variances to construct a solar photovoltaic array at the subject site canopying over the existing parking areas to the west and north of the main hospital building. The property is located within the hospital H zone. In support of the application, the applicant has submitted various documents and provided testimony of Todd Giddings Jr., a professional engineer, and let's see, Keith Coast for the applicant, Brandon Cole for the applicant, Lance Landgraf who's a professional planner, and the matter was open to the public and there was no opposition and the Board decided to grant the application.
+**[00:12:09](https://youtu.be/4XJhvdZZr6c?t=729) Zoning Board Attorney Martin Buckley:** the resolution of the Zoning Board of Adjustment, Township of Old Bridge, granting application for preliminary and final major site plan with use and bulk variance relief for property known and designated as Block 17000, Lot 28.11, which was formerly Lots 28.11 and 28.12 in Old Bridge. The Zoning Board of Adjustment has received an application for preliminary and major final site plan with use in bulk variance approval for those properties the applicant is infra mcc llc the applicant was represented by nile o'brien esquire and the purpose of the application is to receive preliminary and final major site plan approval with use and bulk variances to construct a solar photovoltaic array at the subject site canopying over the existing parking areas to the west and north of the main hospital building. The property is located within the hospital H zone. In support of the application, the applicant has submitted various documents and provided testimony of Todd Giddings Jr., a professional engineer, and let's see, Keith Coast for the applicant, Brandon Cole for the applicant, Lance Landgraf who's a professional planner, and the matter was open to the public and there was no opposition and the Board decided to grant the application.
 
 **[00:13:56](https://youtu.be/4XJhvdZZr6c?t=836) Zoning Board Chairman James Sullivan:** Thank you, Mr. Buckley. You've heard the resolution, so I'll move this, please. Gomez. Is there a second? Andrews. Roll call, please.
 
@@ -79,7 +79,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:14:16](https://youtu.be/4XJhvdZZr6c?t=856) Zoning Board Chairman James Sullivan:** At this time, Mr. Buckley, I would ask you, we have three professionals on the days this evening. I'd ask you to please swear them in.
 
-**[00:14:22](https://youtu.be/4XJhvdZZr6c?t=862) Zoning Board Attorney (Mr. Buckley):** Sure. Can everyone raise their right hand? Does everybody swear or affirm to tell the whole truth and nothing but the truth of Vida? I do too.
+**[00:14:22](https://youtu.be/4XJhvdZZr6c?t=862) Zoning Board Attorney Martin Buckley:** Sure. Can everyone raise their right hand? Does everybody swear or affirm to tell the whole truth and nothing but the truth of Vida? I do too.
 
 **[00:14:29](https://youtu.be/4XJhvdZZr6c?t=869) Zoning Board Chairman James Sullivan:** Would you please just state your name on the record for the audience?
 
@@ -91,7 +91,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:14:46](https://youtu.be/4XJhvdZZr6c?t=886) Zoning Board Chairman James Sullivan:** So we're going to go a little out of order this evening. We have a C variance that we're going to deal with first before we move on to the further applications. So if you're holding an agenda, it's the last one on. Please feel free to come up. It's 11-2026Z, Arthur Lessler. This is the R20 low medium density residential zone. It's block 13001, lot 50. Physical location is 5 Leanne Court here in the township. Applicant is seeking approval for an open air portico above the existing platform along Ellen Circle side of the property. Mr. Lester, I know you've appeared here before us, I think, and with your wife as well. The board attorney is going to swear you in first before you seat, okay?
 
-**[00:15:29](https://youtu.be/4XJhvdZZr6c?t=929) Zoning Board Attorney (Mr. Buckley):** Can you raise your right hand, both of you? Do you swear or affirm and tell the whole truth and nothing but the truth, so help you God? And can you state your name for the record?
+**[00:15:29](https://youtu.be/4XJhvdZZr6c?t=929) Zoning Board Attorney Martin Buckley:** Can you raise your right hand, both of you? Do you swear or affirm and tell the whole truth and nothing but the truth, so help you God? And can you state your name for the record?
 
 **[00:15:39](https://youtu.be/4XJhvdZZr6c?t=939) Zoning Board Chairman James Sullivan:** Just state your names. You can sit down and then just state your names and your physical address. Turn those on. They are directional, so they have to kind of be close to you.
 
@@ -99,7 +99,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:15:58](https://youtu.be/4XJhvdZZr6c?t=958) Zoning Board Chairman James Sullivan:** 5 Lee Ancourt, right? Correct. Okay. You could probably pass that, slide that over to the professional and I would ask that Mr. Buckley swears you in at this time as well. Do you,
 
-**[00:16:08](https://youtu.be/4XJhvdZZr6c?t=968) Zoning Board Attorney (Mr. Buckley):** raise your hand, do you swear or tell the whole truth and nothing but the truth? I do. All right,
+**[00:16:08](https://youtu.be/4XJhvdZZr6c?t=968) Zoning Board Attorney Martin Buckley:** raise your hand, do you swear or tell the whole truth and nothing but the truth? I do. All right,
 
 **[00:16:13](https://youtu.be/4XJhvdZZr6c?t=973) Gregory Waga, applicant's architect:** state your name for the record, spell your name. Sure. Gregory Middle Initial J, WAGA, W-A-G-A, 2109 St. George Avenue, Raleigh, New Jersey, 07065.
 
@@ -159,83 +159,83 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:24:13](https://youtu.be/4XJhvdZZr6c?t=1453) Zoning Board Chairman James Sullivan:** Yes. Has been approved. There will be a resolution by the next meeting. Thank you, Chair. Thank you for your presentation. Thank you for your coming in. We'll see you in three years for another project. okay sorry have a good evening you too thank you oh thank you sure take care all right as soon as they clear out all right we're going to do uh juan figueroa who's going to be next at 63-2023z juan figueroa it's edo one zone that's economic development opportunity an R7 medium high density residential this is block 26020 lot 5.11 minor site plan with devariance the applicant proposes to legitimize a the site as a mixed-use residential and commercial business for a flooring business the physical location here is 1123 English Town Road Mr. Lewis Granada Esquire representing the applicant. Mr. Granada.
 
-**[00:25:19](https://youtu.be/4XJhvdZZr6c?t=1519) Mr. Granada, applicant's attorney:** You're going to need a microphone too, Mr. Granada.
+**[00:25:19](https://youtu.be/4XJhvdZZr6c?t=1519) Louis Granata, applicant's attorney:** You're going to need a microphone too, Mr. Granada.
 
 **[00:25:34](https://youtu.be/4XJhvdZZr6c?t=1534) Zoning Board Chairman James Sullivan:** Feel free to be seated if you feel more comfortable.
 
-**[00:25:37](https://youtu.be/4XJhvdZZr6c?t=1537) Zoning Board Attorney (Mr. Buckley):** And you're not going to be using a stenographer?
+**[00:25:37](https://youtu.be/4XJhvdZZr6c?t=1537) Zoning Board Attorney Martin Buckley:** And you're not going to be using a stenographer?
 
 **[00:25:40](https://youtu.be/4XJhvdZZr6c?t=1540) Zoning Board Chairman James Sullivan:** That is the board rule, so you can waive that rule and you can take on your own for the, I guess, through the media.
 
-**[00:25:47](https://youtu.be/4XJhvdZZr6c?t=1547) Mr. Granada, applicant's attorney:** A short overview of the application. Mr. Figuero has owned this property for over 20 years. It's on Englishtown Road. He has operated a business there consisting of a flooring business. The operation, there is no business there. There's no commercial activity on the property other than employees coming there, getting into a van, and going off to a work site. There's no storage of any equipment, no storage of any materials. The application was, I believe, a neighbor complained about it, and that's how it came to a violation of, that's how this started. So for 20 years he was operating it, nobody ever bothered him. Mr. Figueroa, please.
+**[00:25:47](https://youtu.be/4XJhvdZZr6c?t=1547) Louis Granata, applicant's attorney:** A short overview of the application. Mr. Figuero has owned this property for over 20 years. It's on Englishtown Road. He has operated a business there consisting of a flooring business. The operation, there is no business there. There's no commercial activity on the property other than employees coming there, getting into a van, and going off to a work site. There's no storage of any equipment, no storage of any materials. The application was, I believe, a neighbor complained about it, and that's how it came to a violation of, that's how this started. So for 20 years he was operating it, nobody ever bothered him. Mr. Figueroa, please.
 
 **[00:26:39](https://youtu.be/4XJhvdZZr6c?t=1599) Juan Figueroa (applicant):** It's a good evening to everybody. Board of attorneys, where are you in, sir?
 
-**[00:26:43](https://youtu.be/4XJhvdZZr6c?t=1603) Zoning Board Attorney (Mr. Buckley):** You raise your right hand. Do you swear or affirm it's not the whole truth and nothing but the truth? I do. And can you state your name and spell your last?
+**[00:26:43](https://youtu.be/4XJhvdZZr6c?t=1603) Zoning Board Attorney Martin Buckley:** You raise your right hand. Do you swear or affirm it's not the whole truth and nothing but the truth? I do. And can you state your name and spell your last?
 
 **[00:26:49](https://youtu.be/4XJhvdZZr6c?t=1609) Juan Figueroa (applicant):** My name is Juan Figueroa, F-I-G-U-E-R-O-A.
 
-**[00:26:54](https://youtu.be/4XJhvdZZr6c?t=1614) Mr. Granada, applicant's attorney:** Mr. Figueroa, where do you reside?
+**[00:26:54](https://youtu.be/4XJhvdZZr6c?t=1614) Louis Granata, applicant's attorney:** Mr. Figueroa, where do you reside?
 
 **[00:26:57](https://youtu.be/4XJhvdZZr6c?t=1617) Juan Figueroa (applicant):** Currently, I reside overseas in Cali, Colombia, South America.
 
-**[00:27:02](https://youtu.be/4XJhvdZZr6c?t=1622) Mr. Granada, applicant's attorney:** And you're the owner of this property?
+**[00:27:02](https://youtu.be/4XJhvdZZr6c?t=1622) Louis Granata, applicant's attorney:** And you're the owner of this property?
 
 **[00:27:04](https://youtu.be/4XJhvdZZr6c?t=1624) Juan Figueroa (applicant):** Yes, sir. 1123 English Town Road.
 
-**[00:27:06](https://youtu.be/4XJhvdZZr6c?t=1626) Mr. Granada, applicant's attorney:** And how long has you owned this property?
+**[00:27:06](https://youtu.be/4XJhvdZZr6c?t=1626) Louis Granata, applicant's attorney:** And how long has you owned this property?
 
 **[00:27:09](https://youtu.be/4XJhvdZZr6c?t=1629) Juan Figueroa (applicant):** Since 2006.
 
-**[00:27:10](https://youtu.be/4XJhvdZZr6c?t=1630) Mr. Granada, applicant's attorney:** And in 2006, explain to the board what you did with regard to the property, the condition the property and what improvements, if any, you did to the property? Okay, the
+**[00:27:10](https://youtu.be/4XJhvdZZr6c?t=1630) Louis Granata, applicant's attorney:** And in 2006, explain to the board what you did with regard to the property, the condition the property and what improvements, if any, you did to the property? Okay, the
 
 **[00:27:20](https://youtu.be/4XJhvdZZr6c?t=1640) Juan Figueroa (applicant):** business I founded in 1996, I was renting a property in Arby's Landscaping down in English Town Road. I purchased the property for the reason of moving my business to my own location. When I purchased the property, the property was kind of like run down. The person that used to own it, he didn't live there all the time. So the backyard was in a little bit of a mess. There was an above ground pool. There was a lot of weeds and whatnot. So we cleaned up the backyard. We removed the pool. The garage was in need of some sort of a repair work. We did that. Throughout the years with this siding roofing to the house everything was done by Sodano contracting and the company always was based there. I at one point I used to live in 113 Bentley Avenue and the business was 1123 English Town Road. Then I sold the property in Bentley Avenue. I moved to leave at the property 1123 English Town Road and maintain the business there. The operations is about 8 o'clock in the morning. One vehicle comes to the property. About four guys comes into the property. They go into the garage. They change they load the equipment that is needed vacuums buffers sometimes poly everything water base a little bit of brushes and hand tools that is loading to the vents and then take off to the job sites which are 95% residential and about 5% commercial so they go they leave the car behind there is three commercial vehicles three vans for work so they go in the vans and where the vans maintained the vans are maintained well any kind of a work related to the vehicles is down the road or by the tire shop right here on 516 American tire no maintenance or repairs are done to the vehicle on site no maintenance no repair no washing of vehicles nothing to do with the vehicles there is just parking at night and take off in the morning
 
-**[00:30:03](https://youtu.be/4XJhvdZZr6c?t=1803) Mr. Granada, applicant's attorney:** does the board have a copy of the site plan yes there's a residence on the property would you describe to the board the the home that's there
+**[00:30:03](https://youtu.be/4XJhvdZZr6c?t=1803) Louis Granata, applicant's attorney:** does the board have a copy of the site plan yes there's a residence on the property would you describe to the board the the home that's there
 
 **[00:30:17](https://youtu.be/4XJhvdZZr6c?t=1817) Juan Figueroa (applicant):** yeah the house has uh four bedrooms there is a family of uh three adults and two children
 
-**[00:30:26](https://youtu.be/4XJhvdZZr6c?t=1826) Mr. Granada, applicant's attorney:** living in the household they live that's their home yes sir okay and what do they do with
+**[00:30:26](https://youtu.be/4XJhvdZZr6c?t=1826) Louis Granata, applicant's attorney:** living in the household they live that's their home yes sir okay and what do they do with
 
 **[00:30:31](https://youtu.be/4XJhvdZZr6c?t=1831) Juan Figueroa (applicant):** with regard to the business if anything well the business is man i manage the business from overseas via internet so the phone rings on my cell phone in colombia i answer i make the appointments. I schedule the appointments for estimating. I'll send them to the guy via WhatsApp and then he goes and does the estimating. He sends me the paperwork via WhatsApp. I do the estimating in computer at in Columbia. I'll send them to the homeowners via email and then that's
 
-**[00:31:07](https://youtu.be/4XJhvdZZr6c?t=1867) Mr. Granada, applicant's attorney:** how we we work in other than the vehicles being stored on the property and the use of the garage
+**[00:31:07](https://youtu.be/4XJhvdZZr6c?t=1867) Louis Granata, applicant's attorney:** how we we work in other than the vehicles being stored on the property and the use of the garage
 
 **[00:31:14](https://youtu.be/4XJhvdZZr6c?t=1874) Juan Figueroa (applicant):** there's no other operation of the business there no there is a desk with a computer and a telephone but there is nobody there answering the phone there is nobody going into the house uh to see any kind of products or any kind of materials because there is nothing there are there any deliveries to the property? No, all the property, all the materials are delivered to the job sites because the nature of my business is the wood has to acclimate in their home that is going to be installed so they cannot be brought into the shop and then brought into the homeowners to be installed. It has to be at the homeowners job site in order to be able to be installed.
 
-**[00:31:57](https://youtu.be/4XJhvdZZr6c?t=1917) Mr. Granada, applicant's attorney:** So the total operation of the business is the employees, you said four employees? yes arriving in one vehicle yes in the morning in the morning between what time
+**[00:31:57](https://youtu.be/4XJhvdZZr6c?t=1917) Louis Granata, applicant's attorney:** So the total operation of the business is the employees, you said four employees? yes arriving in one vehicle yes in the morning in the morning between what time
 
 **[00:32:07](https://youtu.be/4XJhvdZZr6c?t=1927) Juan Figueroa (applicant):** 7:45 to 8 o'clock they come in they get changed they load the vehicles with the hand tools they go to work 8:15 8:30 they leave the premises and the work vehicles when the job is completed then they come back unload the tools load getting to the vehicle that they came in the carpool every day from West New
 
-**[00:32:28](https://youtu.be/4XJhvdZZr6c?t=1948) Mr. Granada, applicant's attorney:** York, New Jersey and they go back home. And that's the total operation of total business activity that's at the site? Yes sir. Do you have any signs with regard to the operation of business on the property? No sir. So anyone walking down the street or traveling past this particular property just sees a house and a parking lot? Yes sir. No other activities? No. Does the house have any outside lighting to light to illuminate the parking area where you have
+**[00:32:28](https://youtu.be/4XJhvdZZr6c?t=1948) Louis Granata, applicant's attorney:** York, New Jersey and they go back home. And that's the total operation of total business activity that's at the site? Yes sir. Do you have any signs with regard to the operation of business on the property? No sir. So anyone walking down the street or traveling past this particular property just sees a house and a parking lot? Yes sir. No other activities? No. Does the house have any outside lighting to light to illuminate the parking area where you have
 
 **[00:32:58](https://youtu.be/4XJhvdZZr6c?t=1978) Juan Figueroa (applicant):** YOUR VEHICLES? NO, JUST RESIDENTIAL LIGHTNING.
 
-**[00:33:01](https://youtu.be/4XJhvdZZr6c?t=1981) Mr. Granada, applicant's attorney:** NOTHING COMMERCIAL. NOW, THERE'S A CONCRETE PAD INTO
+**[00:33:01](https://youtu.be/4XJhvdZZr6c?t=1981) Louis Granata, applicant's attorney:** NOTHING COMMERCIAL. NOW, THERE'S A CONCRETE PAD INTO
 
 **[00:33:08](https://youtu.be/4XJhvdZZr6c?t=1988) Unidentified:** THE -- IT'S NOT UP ON THE -- I'LL GET IT.
 
-**[00:33:11](https://youtu.be/4XJhvdZZr6c?t=1991) Mr. Granada, applicant's attorney:** COULD YOU PUT THE SECOND PAGE, PLEASE?
+**[00:33:11](https://youtu.be/4XJhvdZZr6c?t=1991) Louis Granata, applicant's attorney:** COULD YOU PUT THE SECOND PAGE, PLEASE?
 
 **[00:33:13](https://youtu.be/4XJhvdZZr6c?t=1993) Recording Secretary Maureen Porcelli:** just one second
 
-**[00:33:21](https://youtu.be/4XJhvdZZr6c?t=2001) Mr. Granada, applicant's attorney:** thank you on the right hand side of the site plan is the old bridge English town Middlesex County Route 527, and to the left, to the rear is Park Avenue? That's correct. And there's a concrete pad to the rear of the property in back of the masonry garage. Does the board see where that is? Do you want a pointer? Yeah, it would be helpful. My fingers aren't that long.
+**[00:33:21](https://youtu.be/4XJhvdZZr6c?t=2001) Louis Granata, applicant's attorney:** thank you on the right hand side of the site plan is the old bridge English town Middlesex County Route 527, and to the left, to the rear is Park Avenue? That's correct. And there's a concrete pad to the rear of the property in back of the masonry garage. Does the board see where that is? Do you want a pointer? Yeah, it would be helpful. My fingers aren't that long.
 
 **[00:34:10](https://youtu.be/4XJhvdZZr6c?t=2050) Juan Figueroa (applicant):** - Right there? - A rectangular, yes.
 
-**[00:34:12](https://youtu.be/4XJhvdZZr6c?t=2052) Mr. Granada, applicant's attorney:** - That's the concrete pad. What is that, what's the purpose of that concrete pad?
+**[00:34:12](https://youtu.be/4XJhvdZZr6c?t=2052) Louis Granata, applicant's attorney:** - That's the concrete pad. What is that, what's the purpose of that concrete pad?
 
 **[00:34:17](https://youtu.be/4XJhvdZZr6c?t=2057) Juan Figueroa (applicant):** - That's to hold a 15 yard dumpster to, when we finish the jobs or depending on the job that we are performing on a daily basis, sometimes we go to a home that we have to remove the carpeting because the hardwood floors are beneath the carpeting. So the client requests to remove the carpeting. So we take the carpet and cut it up, put it in this dumpster to be disposed when the dumpster is full.
 
-**[00:34:45](https://youtu.be/4XJhvdZZr6c?t=2085) Mr. Granada, applicant's attorney:** How often is the dumpster removed or emptied?
+**[00:34:45](https://youtu.be/4XJhvdZZr6c?t=2085) Louis Granata, applicant's attorney:** How often is the dumpster removed or emptied?
 
 **[00:34:50](https://youtu.be/4XJhvdZZr6c?t=2090) Juan Figueroa (applicant):** It's about a month, once a month during the day. This dumpster belongs to Sudano Waste Disposal. So he doesn't operate at night. He only operates during the day.
 
-**[00:35:03](https://youtu.be/4XJhvdZZr6c?t=2103) Mr. Granada, applicant's attorney:** So once during the entire month, other than your employees and the residents there, the only other vehicle that comes onto the property is Sedano to remove or replace that dumpster? That's correct. And do you know what time of day he does that?
+**[00:35:03](https://youtu.be/4XJhvdZZr6c?t=2103) Louis Granata, applicant's attorney:** So once during the entire month, other than your employees and the residents there, the only other vehicle that comes onto the property is Sedano to remove or replace that dumpster? That's correct. And do you know what time of day he does that?
 
 **[00:35:18](https://youtu.be/4XJhvdZZr6c?t=2118) Juan Figueroa (applicant):** Everything depends on his schedule, but mainly most of the time is in the morning.
 
-**[00:35:27](https://youtu.be/4XJhvdZZr6c?t=2127) Mr. Granada, applicant's attorney:** I have no further questions. Mr. Watt. - Mr. Heil, are you doing anything on this?
+**[00:35:27](https://youtu.be/4XJhvdZZr6c?t=2127) Louis Granata, applicant's attorney:** I have no further questions. Mr. Watt. - Mr. Heil, are you doing anything on this?
 
 **[00:35:42](https://youtu.be/4XJhvdZZr6c?t=2142) Zoning Officer Daniel Holihan:** - I have no questions at this point, Chairman.
 
@@ -321,11 +321,11 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:45:47](https://youtu.be/4XJhvdZZr6c?t=2747) Township Planner (Veena):** who would be testifying to, or is it just Allison? It's just Allison. So then who is going to respond to some of the questions related to the site?
 
-**[00:45:58](https://youtu.be/4XJhvdZZr6c?t=2758) Mr. Granada, applicant's attorney:** I believe that Mr. Key has already responded to the engineer and is going to comply with any of the requirements. No, but I...
+**[00:45:58](https://youtu.be/4XJhvdZZr6c?t=2758) Louis Granata, applicant's attorney:** I believe that Mr. Key has already responded to the engineer and is going to comply with any of the requirements. No, but I...
 
 **[00:46:08](https://youtu.be/4XJhvdZZr6c?t=2768) Township Planner (Veena):** We haven't seen anything, and there are some questions that need to be answered by the engineer I mean if you go to the memo there are significant amount of questions like giving you an example now I was just looking at it you have a fence you're asking for a use variance what are your positive criteria as I don't see any landscaping I know don't see any uh buffering to screen because there has been a neighbor who has been complaining over years about noise about dust uh on the property that is when i'm going to evaluate it for a use variance why why would the board grant it unless uh you know there is some efforts taken by the owner
 
-**[00:47:02](https://youtu.be/4XJhvdZZr6c?t=2822) Mr. Granada, applicant's attorney:** to address some of those concerns the owner is willing to put in landscaping and buffering especially where the cars are parked between where the cars are parked there's um he intends to install those um bumpers where the where you drive in and stop and then put some landscaping between the front of the vehicle and along the fence is that correct yes sir and also to uh
+**[00:47:02](https://youtu.be/4XJhvdZZr6c?t=2822) Louis Granata, applicant's attorney:** to address some of those concerns the owner is willing to put in landscaping and buffering especially where the cars are parked between where the cars are parked there's um he intends to install those um bumpers where the where you drive in and stop and then put some landscaping between the front of the vehicle and along the fence is that correct yes sir and also to uh
 
 **[00:47:29](https://youtu.be/4XJhvdZZr6c?t=2849) Township Planner (Veena):** landscape the property a little in the front i mean i understand that but we have asked for testimony on um noise does i mean the amount of cars that can be actually accommodated on
 
@@ -333,17 +333,17 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:48:04](https://youtu.be/4XJhvdZZr6c?t=2884) Township Planner (Veena):** I'm a little surprised that the engineer is not in attendance at this public year.
 
-**[00:48:13](https://youtu.be/4XJhvdZZr6c?t=2893) Mr. Granada, applicant's attorney:** Mr. Key indicated that he was going to contact the engineer and resolve all those.
+**[00:48:13](https://youtu.be/4XJhvdZZr6c?t=2893) Louis Granata, applicant's attorney:** Mr. Key indicated that he was going to contact the engineer and resolve all those.
 
 **[00:48:17](https://youtu.be/4XJhvdZZr6c?t=2897) Board Engineer Rakesh Darji:** He didn't? I've not heard from anyone from the engineer's office.
 
-**[00:48:21](https://youtu.be/4XJhvdZZr6c?t=2901) Mr. Granada, applicant's attorney:** I would ask the chair to allow the engineer to resolve all those issues that were raised by your engineer.
+**[00:48:21](https://youtu.be/4XJhvdZZr6c?t=2901) Louis Granata, applicant's attorney:** I would ask the chair to allow the engineer to resolve all those issues that were raised by your engineer.
 
 **[00:48:29](https://youtu.be/4XJhvdZZr6c?t=2909) Township Planner (Veena):** In fact, if I may... He's going to appear and
 
 **[00:48:33](https://youtu.be/4XJhvdZZr6c?t=2913) Zoning Board Chairman James Sullivan:** testify before us, right?
 
-**[00:48:35](https://youtu.be/4XJhvdZZr6c?t=2915) Mr. Granada, applicant's attorney:** I would ask you to carry it so that he can appear.
+**[00:48:35](https://youtu.be/4XJhvdZZr6c?t=2915) Louis Granata, applicant's attorney:** I would ask you to carry it so that he can appear.
 
 **[00:48:40](https://youtu.be/4XJhvdZZr6c?t=2920) Zoning Board Chairman James Sullivan:** Yeah, well, we can put the planning testimony on tonight. Okay, thank you.
 
@@ -363,11 +363,11 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:52:00](https://youtu.be/4XJhvdZZr6c?t=3120) Zoning Board Chairman James Sullivan:** Want to put it on and see if we have to adjourn? Okay, hold on one minute.
 
-**[00:52:06](https://youtu.be/4XJhvdZZr6c?t=3126) Mr. Granada, applicant's attorney:** I would ask that it be put on for the sixth in the event that it can't be resolved before then.
+**[00:52:06](https://youtu.be/4XJhvdZZr6c?t=3126) Louis Granata, applicant's attorney:** I would ask that it be put on for the sixth in the event that it can't be resolved before then.
 
 **[00:52:29](https://youtu.be/4XJhvdZZr6c?t=3149) Zoning Board Chairman James Sullivan:** I understand. Yes. I can do a lot of things as the chair. I can't schedule.
 
-**[00:52:33](https://youtu.be/4XJhvdZZr6c?t=3153) Mr. Granada, applicant's attorney:** and I would ask the Board to, since Mr. Figuero has testified, that it's not necessary for him to come back.
+**[00:52:33](https://youtu.be/4XJhvdZZr6c?t=3153) Louis Granata, applicant's attorney:** and I would ask the Board to, since Mr. Figuero has testified, that it's not necessary for him to come back.
 
 **[00:52:44](https://youtu.be/4XJhvdZZr6c?t=3164) Zoning Board Chairman James Sullivan:** He's been subject to cross-examination by the Board. I guess that we've asked what we what we wanted. I think that anything else would it wouldn't probably be necessary. I don't see any reason for him to be.
 
@@ -379,25 +379,25 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[00:53:23](https://youtu.be/4XJhvdZZr6c?t=3203) Zoning Board Chairman James Sullivan:** I'm fine with it. Okay. Very good.
 
-**[00:53:25](https://youtu.be/4XJhvdZZr6c?t=3205) Mr. Granada, applicant's attorney:** I can always arrange to have him here by soon.
+**[00:53:25](https://youtu.be/4XJhvdZZr6c?t=3205) Louis Granata, applicant's attorney:** I can always arrange to have him here by soon.
 
 **[00:53:28](https://youtu.be/4XJhvdZZr6c?t=3208) Zoning Board Chairman James Sullivan:** Okay. I doubt that will be necessary. Are we going to do august 6th and see what happens no do september 3rd september 3rd september 3rd mr granada september
 
-**[00:53:38](https://youtu.be/4XJhvdZZr6c?t=3218) Mr. Granada, applicant's attorney:** three all right i'll have to check my schedule but i'll okay all right no further notice thank you
+**[00:53:38](https://youtu.be/4XJhvdZZr6c?t=3218) Louis Granata, applicant's attorney:** three all right i'll have to check my schedule but i'll okay all right no further notice thank you
 
 **[00:53:46](https://youtu.be/4XJhvdZZr6c?t=3226) Zoning Board Chairman James Sullivan:** all right thank you all for being here this evening this matter very much this matter if you're uh listening in from home will be continued on the agenda september 3rd there will be no further notice
 
-**[00:54:00](https://youtu.be/4XJhvdZZr6c?t=3240) Mr. Granada, applicant's attorney:** - I'm just thinking, September 3rd.
+**[00:54:00](https://youtu.be/4XJhvdZZr6c?t=3240) Louis Granata, applicant's attorney:** - I'm just thinking, September 3rd.
 
 **[00:54:03](https://youtu.be/4XJhvdZZr6c?t=3243) Zoning Board Chairman James Sullivan:** - Labor Day's the seventh this year, it's the last. Labor Day is the seventh, so it's gonna be before the holiday.
 
-**[00:54:08](https://youtu.be/4XJhvdZZr6c?t=3248) Mr. Granada, applicant's attorney:** - I'm bringing my granddaughter down to SCAD, Savannah College of Art and Design, over that weekend.
+**[00:54:08](https://youtu.be/4XJhvdZZr6c?t=3248) Louis Granata, applicant's attorney:** - I'm bringing my granddaughter down to SCAD, Savannah College of Art and Design, over that weekend.
 
 **[00:54:14](https://youtu.be/4XJhvdZZr6c?t=3254) Zoning Board Chairman James Sullivan:** - You can figure it out with Ms. Porcelli on that. - Thank you. - Thank you, Mr. Granada. - Thank you, Mr. Granada. - Thank you, Mr. Granada. - Thank you, Mr. Granada. - Great. okay let's move along uh we're going to do uh shudari right yes okay uh 55-2025z uh shudari property group llc this is the og general office on block one five zero zero zero lot two physical location three three eight four highway nine this is uh for second floor residential apartment applicant seeking to convert the upstairs use for residential seeking major preliminary final site plan with C&D variances. David Himmelman, Esquire, representing the applicant. Mr. Himmelman. Mr. Chairman, David Himmelman for the applicant. Pleasure to see you. Pleasure to see you as well sir. We have another mic that we can slide over we could slide that over oh yeah there you go i'm sorry
 
 **[00:55:22](https://youtu.be/4XJhvdZZr6c?t=3322) David Himmelman, applicant's attorney:** thank you good evening uh i represent the applicant uh charioty property group llc and i have a brief opening mr chairman and then we'll proceed expeditiously with our witnesses so thank you in advance as you know the applicant has applied to this board for a final site plan preliminary and final site plan and use variance approval, and for the record, the property identified as block 15,000 lot two, of course on your tax map in Old Bridge, and the address is 3384 Route 9 in Old Bridge. As the Chairman indicated, the applicant filed an application with the Board seeking approval to convert the upstairs unit for residential use at the property. As your planner has indicated in her memorandum, the property is located in the office general zone district, otherwise known as OG1. The proposed use, as you know, is not permitted in the OG1 zone, therefore a D1 use variance is required under the municipal land use law. There are several also bulk C relief items that are required, and we will address those in our planning testimony. Just to give a little background, the property was previously zoned R6 and is now surrounded by the R6 zone. As noted in your planner's review memo in 1995, the previous owner sought a use variance to convert the residential dwelling to office use and that variance was granted. The upstairs unit, as you will hear from the applicant, has been vacant since 2022 despite efforts to lease the space for office use. You will hear testimony from our real estate expert that the existing layout is more suited for residential use in addition we believe the proposed change reflects the current market demand for residential apartments and makes better use of the space as you know from your planners review memorandum this is a d1 variance and we have to satisfy the requirements under that under the statute under the municipal land use law and as your planner indicated in her memo it this site is not wouldn't qualify for inherently beneficial, so we must satisfy that the site is particularly suited and you will hear from our planner accordingly. We also believe that there are special reasons can be satisfied that the property is particularly suited for the proposed residential use on the second floor of the existing building. We think the proposed use will provide an opportunity for affordable rental housing and The applicant believes that the use fundamentally will serve the public good and will promote the general welfare. With that, Mr. Chairman, assuming you don't have any questions or your board or your professionals, we can proceed with our first witness. Who is the applicant?
 
-**[00:58:23](https://youtu.be/4XJhvdZZr6c?t=3503) Zoning Board Attorney (Mr. Buckley):** Can you raise your right hand? Do you swear to affirm the testimony you're about to provide is the whole truth and nothing about the truth? I do. Can you state your name and spell your last name?
+**[00:58:23](https://youtu.be/4XJhvdZZr6c?t=3503) Zoning Board Attorney Martin Buckley:** Can you raise your right hand? Do you swear to affirm the testimony you're about to provide is the whole truth and nothing about the truth? I do. Can you state your name and spell your last name?
 
 **[00:58:32](https://youtu.be/4XJhvdZZr6c?t=3512) Nisha Dhaudhari (applicant):** Nisha Chathari. Spell your last name, please. D-H-A-U-D-H-A-R-I.
 
@@ -493,7 +493,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[01:10:47](https://youtu.be/4XJhvdZZr6c?t=4247) David Himmelman, applicant's attorney:** Our next witness is-- Thank you, Doctor. All right. Oh, you can go back, but don't leave. Don't go anywhere. Mr. Chairman, our next witness is our engineer, and he has to be sworn in and qualified.
 
-**[01:11:01](https://youtu.be/4XJhvdZZr6c?t=4261) Zoning Board Attorney (Mr. Buckley):** Raise your right hand. Do you swear or affirm that the testimony about the full truth and not the fact of truth? I do. Can you state your name and spell your last?
+**[01:11:01](https://youtu.be/4XJhvdZZr6c?t=4261) Zoning Board Attorney Martin Buckley:** Raise your right hand. Do you swear or affirm that the testimony about the full truth and not the fact of truth? I do. Can you state your name and spell your last?
 
 **[01:11:08](https://youtu.be/4XJhvdZZr6c?t=4268) Joseph Kociuba, applicant's engineer:** Certainly. Joseph Koshuba, K-O-C-I-U-B-A, KBA Engineering Services, Manasquah, New Jersey. I am standing in for Mark Lieber of East Point, who prepared the plans. I've personally reviewed the plans, as well as the review letters, and I'm testifying in my capacity as an engineer.
 
@@ -579,7 +579,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[01:24:41](https://youtu.be/4XJhvdZZr6c?t=5081) David Himmelman, applicant's attorney:** okay great thank you very much thank you sir uh jacob uh our next witness is our real estate uh expert who's going to testify on the uh the market issues relating to the unit, and I guess, Jacob, we'd have to have you sworn in and --
 
-**[01:25:00](https://youtu.be/4XJhvdZZr6c?t=5100) Zoning Board Attorney (Mr. Buckley):** Raise your hand. You swear or affirm that the testimony you're about to give is the whole truth and nothing but the truth. I do. And can you state your name and spell your last?
+**[01:25:00](https://youtu.be/4XJhvdZZr6c?t=5100) Zoning Board Attorney Martin Buckley:** Raise your hand. You swear or affirm that the testimony you're about to give is the whole truth and nothing but the truth. I do. And can you state your name and spell your last?
 
 **[01:25:08](https://youtu.be/4XJhvdZZr6c?t=5108) Jacob Khodakov, applicant's real estate broker:** Jacob Kotakov, K-H-O-D-A-K-O-V.
 
@@ -615,7 +615,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[01:29:16](https://youtu.be/4XJhvdZZr6c?t=5356) Zoning Board Member Leon Scogno:** see yeah and that didn't work out it didn't work out i see okay thank you all right mr rizzo uh
 
-**[01:29:23](https://youtu.be/4XJhvdZZr6c?t=5363) Zoning Board Attorney (Mr. Buckley):** no he explained everything well this is andrews okay how long did you have it on the market
+**[01:29:23](https://youtu.be/4XJhvdZZr6c?t=5363) Zoning Board Attorney Martin Buckley:** no he explained everything well this is andrews okay how long did you have it on the market
 
 **[01:29:30](https://youtu.be/4XJhvdZZr6c?t=5370) Jacob Khodakov, applicant's real estate broker:** 542 days how many people kept looked at it approximately 10 8 to 10 groups total and they didn't want it because of so one of the reasons was the overall layout um one of the particular people that i did the showing for was that they didn't want the full bath it was not not necessary for them to have the full bath so a lot of it wasn't being able to be utilized as office space so it wasn't really fit for their you know business
 
@@ -623,7 +623,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[01:30:06](https://youtu.be/4XJhvdZZr6c?t=5406) David Himmelman, applicant's attorney:** fit for the space correct yeah thank you Jacob thank you mr. chairman our last witnesses or a planner? The best for last. Good evening. We'd have to have Colleen
 
-**[01:30:28](https://youtu.be/4XJhvdZZr6c?t=5428) Zoning Board Attorney (Mr. Buckley):** some more inquire. Do you swear from that testimony you're about to provide is the whole truth and nothing but the truth? I do. Can you state your name and spell your last?
+**[01:30:28](https://youtu.be/4XJhvdZZr6c?t=5428) Zoning Board Attorney Martin Buckley:** some more inquire. Do you swear from that testimony you're about to provide is the whole truth and nothing but the truth? I do. Can you state your name and spell your last?
 
 **[01:30:36](https://youtu.be/4XJhvdZZr6c?t=5436) David Himmelman, applicant's attorney:** Colleen McGurk, MCGURK. Good evening, McGurk. If you could just briefly to go over your professional qualifications and confirm that your planning license is active?
 
@@ -695,7 +695,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[01:54:15](https://youtu.be/4XJhvdZZr6c?t=6855) David Himmelman, applicant's attorney:** Mr. Chairman, David Himmelman for the applicant, good evening again. As you indicated, Mr. Chairman, I'm here on behalf of BJ's Wholesale Club and we're here here on preliminary major final site plan and de-use variants and several bulk variants approvals. And you identified the property at 100 U.S. Highway Route 9, of course, here in Old Bridge. For the record, the property is located in the Regional Commercial Shopping Center District, which permits conditional use of gas stations. The site is currently improved with the BJ's Wholesale Club, which, as you know, is a permitted use. to add six automobile fuel dispensers with a kiosk. There will be 12 drive lanes covered by the canopy. A portion of the parking lot will be reconfigured to accommodate fuel dispensers and provide safe and on-site vehicle circulation. The D variances relate to the conditional D variances set forth in section 250-41 of your ordinance and since we can't satisfy one or more of those conditions, it triggers the D3 conditional use variance, and we also seek a D4 use variance for four area ratio. There are numerous bulk C variance relief, which, Mr. Chairman, I'm not going to go through all of those because that will be testified by our engineer and planner. Just for the record, the applicant had two TRC meetings with his staff and your board engineer from Environmental Resolutions and his team, and we've worked through extensive issues, and we've had two review memos from ERI, so we're hopeful, Mr. Chairman, to be able to get through the testimony based on the fact that this has had extensive review. We have several witnesses here tonight. We have engineering, traffic, and planning. So with that, I would ask, unless you or your board members or your professionals have any questions, we can proceed with our first witness. Please do. Okay. Richard? Oh, we'd have to have our engineer, Richard Banekick, sworn and qualified.
 
-**[01:56:33](https://youtu.be/4XJhvdZZr6c?t=6993) Zoning Board Attorney (Mr. Buckley):** Can you swear or affirm that the testimony you're about to provide is the whole truth and nothing but? I do. All right. State your name and spell your last.
+**[01:56:33](https://youtu.be/4XJhvdZZr6c?t=6993) Zoning Board Attorney Martin Buckley:** Can you swear or affirm that the testimony you're about to provide is the whole truth and nothing but? I do. All right. State your name and spell your last.
 
 **[01:56:40](https://youtu.be/4XJhvdZZr6c?t=7000) Peter Procanik, applicant's engineer:** Peter Prokannik, P as in Peter, R-O-C-A-N-I-K.
 
@@ -769,11 +769,11 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[02:18:26](https://youtu.be/4XJhvdZZr6c?t=8306) David Himmelman, applicant's attorney:** We will have to have our traffic engineer, John Korak, qualified and sworn in.
 
-**[02:18:37](https://youtu.be/4XJhvdZZr6c?t=8317) Zoning Board Attorney (Mr. Buckley):** And you raise your right hand. Do you swear or affirm that the testimony you're about to provide is the whole truth and nothing but truth?
+**[02:18:37](https://youtu.be/4XJhvdZZr6c?t=8317) Zoning Board Attorney Martin Buckley:** And you raise your right hand. Do you swear or affirm that the testimony you're about to provide is the whole truth and nothing but truth?
 
 **[02:18:42](https://youtu.be/4XJhvdZZr6c?t=8322) John Korak, applicant's traffic engineer:** I do.
 
-**[02:18:43](https://youtu.be/4XJhvdZZr6c?t=8323) Zoning Board Attorney (Mr. Buckley):** Can you state your name and spell your last?
+**[02:18:43](https://youtu.be/4XJhvdZZr6c?t=8323) Zoning Board Attorney Martin Buckley:** Can you state your name and spell your last?
 
 **[02:18:45](https://youtu.be/4XJhvdZZr6c?t=8325) John Korak, applicant's traffic engineer:** John Korak. Last name is spelled C-O-R-A-K.
 
@@ -787,7 +787,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[02:27:50](https://youtu.be/4XJhvdZZr6c?t=8870) David Himmelman, applicant's attorney:** can certainly show that um that's the queuing exhibit yeah queuing exhibit that was the last
 
-**[02:27:56](https://youtu.be/4XJhvdZZr6c?t=8876) Zoning Board Attorney (Mr. Buckley):** when I say you're worried that part of your submission I can stand for this you want to point it sure yeah right was this part of your submissions this was an
+**[02:27:56](https://youtu.be/4XJhvdZZr6c?t=8876) Zoning Board Attorney Martin Buckley:** when I say you're worried that part of your submission I can stand for this you want to point it sure yeah right was this part of your submissions this was an
 
 **[02:28:15](https://youtu.be/4XJhvdZZr6c?t=8895) David Himmelman, applicant's attorney:** exhibit that was not so we'll mark this a 4 right so so just on the exhibit a4 so that rectangular
 
@@ -875,7 +875,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[02:42:11](https://youtu.be/4XJhvdZZr6c?t=9731) John Korak, applicant's traffic engineer:** There's still two. It still will be? Yeah, there's still two full rows of, call it the overflow parking, as well as along the outside. Okay. They're not shown on this figure because they're existing to remain exactly as is. Okay.
 
-**[02:42:24](https://youtu.be/4XJhvdZZr6c?t=9744) Zoning Board Attorney (Mr. Buckley):** the gas is for members only correct or is that open to the general public as well it's for
+**[02:42:24](https://youtu.be/4XJhvdZZr6c?t=9744) Zoning Board Attorney Martin Buckley:** the gas is for members only correct or is that open to the general public as well it's for
 
 **[02:42:33](https://youtu.be/4XJhvdZZr6c?t=9753) John Korak, applicant's traffic engineer:** members only it used to be open to the public because everyone thought that was the law in new jersey and then that got challenged and a couple years ago okay just wanted to make that
 
@@ -939,7 +939,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[02:57:44](https://youtu.be/4XJhvdZZr6c?t=10664) David Himmelman, applicant's attorney:** Mr. Rickey, would you please be sworn in and qualified?
 
-**[02:57:47](https://youtu.be/4XJhvdZZr6c?t=10667) Zoning Board Attorney (Mr. Buckley):** Swear or affirm that the testimony you're about to provide is the whole truth and nothing but the truth.
+**[02:57:47](https://youtu.be/4XJhvdZZr6c?t=10667) Zoning Board Attorney Martin Buckley:** Swear or affirm that the testimony you're about to provide is the whole truth and nothing but the truth.
 
 **[02:57:51](https://youtu.be/4XJhvdZZr6c?t=10671) Paul Ricci, applicant's planner:** I do. Can you state your name and spell your last? It's Paul Rickey, R-I-C-C-I.
 
@@ -1013,7 +1013,7 @@ No speech from 01:45:40 to 01:52:46 (for example, a closed executive session).
 
 **[03:16:38](https://youtu.be/4XJhvdZZr6c?t=11798) David Himmelman, applicant's attorney:** the board to understand that bj's is committed to making sure that all these traffic issues are addressed. We're not looking to move forward the project. The the the applicant is in the business of obviously consumer sales and in this case would be fuel sales. The last thing we want to have is a situation where the site can't the there's there's queuing issues or there's there's backups going on to the various roads and I think I think with those conditions in place I think the town is safeguarded from that and so I'm hopeful that that would that addresses
 
-**[03:17:14](https://youtu.be/4XJhvdZZr6c?t=11834) Zoning Board Attorney (Mr. Buckley):** the board's concerns. There was just one concern here about the fire report. Do you agree to submit an updated and approved fire report? Absolutely. Well we would
+**[03:17:14](https://youtu.be/4XJhvdZZr6c?t=11834) Zoning Board Attorney Martin Buckley:** the board's concerns. There was just one concern here about the fire report. Do you agree to submit an updated and approved fire report? Absolutely. Well we would
 
 **[03:17:26](https://youtu.be/4XJhvdZZr6c?t=11846) David Himmelman, applicant's attorney:** provide yes and we would we would as a condition of the approval the fire
 

@@ -15,7 +15,7 @@ No speech from 00:06:18 to 00:36:51 (for example, a closed executive session).
 - Zoning Officer Daniel Holihan (410 words)
 - Township Planner (Veena) (389 words)
 - David Himmelman, applicant's attorney (234 words)
-- Dante Alferi, applicant's attorney (145 words)
+- Dante Alfieri, applicant's attorney (145 words)
 - Councilman Erik DePalma (131 words)
 
 ## How this was made, and its limits
@@ -145,7 +145,7 @@ No speech from 00:06:18 to 00:36:51 (for example, a closed executive session).
 
 **[00:48:50](https://youtu.be/w_VHZbHYTog?t=2930) Planning Board Chairman Edward Lauer:** Okay. Next application is 13-2025P, Peter Zimni, 95 Wesley Road, major preliminary subdivision and a major preliminary site plan with a C variance represented by Salvatore Alferi, Esquire. Good evening.
 
-**[00:49:09](https://youtu.be/w_VHZbHYTog?t=2949) Dante Alferi, applicant's attorney:** Good evening, Chairman, members of the board. Dante Alferi on behalf of the applicant. I'm here in the stead of my father. As the chairman stated, we're here seeking the board's approval for a minor subdivision. The property address is 95 Wesley Road. We're proposing to create two new lots. There is a house currently under construction, and we're proposing to subdivide and then construct a second house. I do have one individual to provide testimony tonight, Mr. Posconka, who will go through the engineering and planning.
+**[00:49:09](https://youtu.be/w_VHZbHYTog?t=2949) Dante Alfieri, applicant's attorney:** Good evening, Chairman, members of the board. Dante Alferi on behalf of the applicant. I'm here in the stead of my father. As the chairman stated, we're here seeking the board's approval for a minor subdivision. The property address is 95 Wesley Road. We're proposing to create two new lots. There is a house currently under construction, and we're proposing to subdivide and then construct a second house. I do have one individual to provide testimony tonight, Mr. Posconka, who will go through the engineering and planning.
 
 **[00:49:42](https://youtu.be/w_VHZbHYTog?t=2982) Planning Board Attorney Joseph Sordillo:** Would you please raise your right hand? Do you swear or affirm the testimony you're going to give this evening? It's the truth, the whole truth, and nothing but the truth.
 
@@ -155,11 +155,11 @@ No speech from 00:06:18 to 00:36:51 (for example, a closed executive session).
 
 **[00:50:01](https://youtu.be/w_VHZbHYTog?t=3001) John J. Ploskonka, applicant's engineer:** John J. Plaskonka, P-L-O-S-K-O-N-K-A, professional engineer, professional planner, Manelope, New Jersey.
 
-**[00:50:12](https://youtu.be/w_VHZbHYTog?t=3012) Dante Alferi, applicant's attorney:** Thank you. Can you please provide your qualifications for the board?
+**[00:50:12](https://youtu.be/w_VHZbHYTog?t=3012) Dante Alfieri, applicant's attorney:** Thank you. Can you please provide your qualifications for the board?
 
 **[00:50:16](https://youtu.be/w_VHZbHYTog?t=3016) John J. Ploskonka, applicant's engineer:** I've appeared before the board a number of times in Old Bridge, South River, South Amboy, Manalapin, Marlboro for the last 50 years. They're accepted. Thank you, Mr. Chairman.
 
-**[00:50:36](https://youtu.be/w_VHZbHYTog?t=3036) Dante Alferi, applicant's attorney:** Take it away, Mr. Pesconca.
+**[00:50:36](https://youtu.be/w_VHZbHYTog?t=3036) Dante Alfieri, applicant's attorney:** Take it away, Mr. Pesconca.
 
 **[00:50:37](https://youtu.be/w_VHZbHYTog?t=3037) John J. Ploskonka, applicant's engineer:** All right. I do have some aerial maps that show a little bit more detail if we want to hand these out to the board.
 
@@ -169,11 +169,11 @@ No speech from 00:06:18 to 00:36:51 (for example, a closed executive session).
 
 **[00:51:40](https://youtu.be/w_VHZbHYTog?t=3100) John J. Ploskonka, applicant's engineer:** So my client, Mr. Zimney, owns four acres of property on Wesley Road, which has water and sewer in the street. He's building the house on the lower lot, which is 48.11. That house is under construction and should be CO'd in a couple of weeks, almost finished. And he's dividing the property, which is, again, four acres into two 80,000 square foot lots. So we have a zoning requirement of 20,000 square feet in the zone, and we have four times the size for each lot. The lots are encumbered by wetlands and wetlands buffer. We've been to DEP. We have the LOI, and we've identified that on the plans that are on the screen as well as on this map, basically where the woods end for the existing house is the wetlands lined with the buffer, and that's been defined, again, by DEP in June 2024. The lots require variances for the non-critical area for lot 48.11 is 35,489, but it's not 65% of the requirement. It's 42% of the requirement. However, it's twice the size of the zone requirement of 20,000 square feet, so there's plenty of room to build a house and have other amenities. The second lot that's being proposed for a new home has an 18,000 square foot of non-critical area where it's 22% because most of the land behind it is wetlands and floodplain. If that land was cut off, it would be basically no variances if that was sold to the town or given away. That will be all encumbered with a conservation easement in the future. So based on the DEP requirements, we seek the two variances that we're asking for. And we also have a report from the arborist indicating that there was some additional clearing out there so that we will agree to his conditions in his letter that the board, I believe, has to make sure that when we apply for a clearing permit for the new lot that we set up the sill fence and the orange fence and make sure we guarantee that we will not go beyond the wetlands buffer line, which will also be required by DEP to be identified with poles and stanchions and identification for the whole, both lots. I'd say based on that, we respectfully request the board to approve this two lots of division.
 
-**[00:55:19](https://youtu.be/w_VHZbHYTog?t=3319) Dante Alferi, applicant's attorney:** You reviewed the professional, the four professionals report dated September 25th.
+**[00:55:19](https://youtu.be/w_VHZbHYTog?t=3319) Dante Alfieri, applicant's attorney:** You reviewed the professional, the four professionals report dated September 25th.
 
 **[00:55:54](https://youtu.be/w_VHZbHYTog?t=3354) John J. Ploskonka, applicant's engineer:** THINK I IDENTIFIED THE SQUARE FOOTAGE AS WELL. portion of the property, $18,000 for the upper lot and $35,000 for the lower lot. I don't see any other issues. We will provide what other information they ask for we agree to do.
 
-**[00:56:24](https://youtu.be/w_VHZbHYTog?t=3384) Dante Alferi, applicant's attorney:** Any technical comments you will agree to comply with? Yes. Thank you.
+**[00:56:24](https://youtu.be/w_VHZbHYTog?t=3384) Dante Alfieri, applicant's attorney:** Any technical comments you will agree to comply with? Yes. Thank you.
 
 **[00:56:32](https://youtu.be/w_VHZbHYTog?t=3392) Planning Board Chairman Edward Lauer:** Are you finished with your testimony? Yes. Okay. Rakesh, would you like to?
 
@@ -203,7 +203,7 @@ No speech from 00:06:18 to 00:36:51 (for example, a closed executive session).
 
 **[01:03:47](https://youtu.be/w_VHZbHYTog?t=3827) Planning Board Chairman Edward Lauer:** Well, sometimes with a deed, they have a little sketch attached with the deed, so that, you know, when you get your deed, there it is.
 
-**[01:03:57](https://youtu.be/w_VHZbHYTog?t=3837) Dante Alferi, applicant's attorney:** We can do that. We can attach a copy of the...
+**[01:03:57](https://youtu.be/w_VHZbHYTog?t=3837) Dante Alfieri, applicant's attorney:** We can do that. We can attach a copy of the...
 
 **[01:04:00](https://youtu.be/w_VHZbHYTog?t=3840) Planning Board Attorney Joseph Sordillo:** I think, Mr. Chairman, that there was going to be a conservation easement recorded as well. That actually has exactly what you... And that's in the title, so it might not be a deed, but any title report has come up with that. Okay. So, I mean, if the applicant's willing to do it, I'm not saying that you can't ask them to do it. do it but what you're asking for will be exactly in that conservation easement and it'll already
 
@@ -219,7 +219,7 @@ No speech from 00:06:18 to 00:36:51 (for example, a closed executive session).
 
 **[01:06:26](https://youtu.be/w_VHZbHYTog?t=3986) Zoning Officer Daniel Holihan:** Who's first? Mr. DePalma? Yes. Mr. Lenning? Yes. Mr. Agopian? Yes. Ms. Cannon? Yes. Mr. Renna? Yes. Mr. Petty? Yes. Ms. Micella? Yes. Mr. Brennan? Yes. And Chairman Lauer? Yes. Thank you.
 
-**[01:06:48](https://youtu.be/w_VHZbHYTog?t=4008) Dante Alferi, applicant's attorney:** Thank you, Chairman. We appreciate your time tonight.
+**[01:06:48](https://youtu.be/w_VHZbHYTog?t=4008) Dante Alfieri, applicant's attorney:** Thank you, Chairman. We appreciate your time tonight.
 
 **[01:06:52](https://youtu.be/w_VHZbHYTog?t=4012) Planning Board Chairman Edward Lauer:** Okay, I'd like to open up to general public comments. have a comment? Seeing no hands, I close the public comment portion. Can I get a motion to adjourn?
 

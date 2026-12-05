@@ -75,7 +75,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 16: "…Sorry, I'm just all over."
   - **[00:43:55]** "Well, you're, that's fine, just, yeah, just, yeah, it might be, I don't, it might be, I don't know, it's the 23rd, or it is, yeah, we have a hearing, and I have a hearing in another town that night, one step at a time, let's."
 
-## Speaker 19: Dante Alferi, applicant's attorney
+## Speaker 19: Dante Alfieri, applicant's attorney
 1.0 min of speech, 7 paragraphs, first at 00:49:09. Name source: names.json.
 
 - just before, Speaker 1: "… subdivision and a major preliminary site plan with a C variance represented by Salvatore Alferi, Esquire. Good evening."

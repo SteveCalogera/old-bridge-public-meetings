@@ -1,0 +1,2081 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.074 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.080 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.078 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.062 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.062 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.019 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.080 sec (max single = 0.080 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Zoning Board Meeting April 3rd, 2025/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Zoning Board Meeting April 3rd, 2025/work/audio.wav' (147739841 samples, 9233.7 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:06.320]   America, and the new republic for which it stands, one nation, under God, indivisible,
+[00:07:06.540 --> 00:07:08.580]   with liberty and justice for all.
+[00:07:10.840 --> 00:07:12.000]   Good evening, everyone.
+[00:07:12.720 --> 00:07:14.900]   Welcome to the Township of Old Bridge Zoning Board of Adjustment.
+[00:07:15.680 --> 00:07:17.520]   April 3, 2025.
+[00:07:17.860 --> 00:07:21.780]   Adequate notice of this meeting of the Old Bridge Township Board of Adjustment has been
+[00:07:21.780 --> 00:07:26.660]   provided in accordance with the Open Public Meetings Act at least 48 hours prior to the
+[00:07:26.660 --> 00:07:31.720]   commencement of this meeting by prominently posting in the municipal complex an announcement
+[00:07:31.720 --> 00:07:36.080]   giving the time, the date, the location, and the agenda of this meeting, also by mailing such
+[00:07:36.080 --> 00:07:40.360]   announcement to the Home News and Tribune, filing a copy of such announcement with the municipal
+[00:07:40.360 --> 00:07:46.240]   clerk, also posting the agenda on the municipal website. Do we have a roll call, Vice Secretary?
+[00:07:46.520 --> 00:07:56.380]   Absolutely. Mrs. Andrews? Present. Ms. Chevalier? Here. Mr. Izzo? Here. Mr. Scogno? Absent. Mr. Stoner?
+[00:07:56.660 --> 00:07:57.060]   Here.
+[00:07:57.360 --> 00:07:58.060]   Ms. Testaverde?
+[00:07:58.460 --> 00:07:58.800]   Present.
+[00:07:59.580 --> 00:08:00.180]   Mr. Singh?
+[00:08:01.860 --> 00:08:02.380]   Absent.
+[00:08:02.780 --> 00:08:03.220]   Ms. Gomez?
+[00:08:03.840 --> 00:08:04.100]   Here.
+[00:08:04.400 --> 00:08:05.060]   Chairman Sullivan?
+[00:08:05.260 --> 00:08:05.420]   Here.
+[00:08:06.640 --> 00:08:12.400]   Just a couple housekeeping items for those here that will be speaking in front of the board this evening.
+[00:08:12.940 --> 00:08:14.240]   There's microphones on the table.
+[00:08:14.460 --> 00:08:17.520]   If there's a public portion, we'll usually have a hand mic.
+[00:08:18.180 --> 00:08:19.580]   Please make sure that it's lit.
+[00:08:19.940 --> 00:08:21.540]   When it's red, we can't hear you.
+[00:08:21.620 --> 00:08:25.340]   When you push the button and it turns to green, we're good to go.
+[00:08:26.040 --> 00:08:33.500]   This meeting is being televised on OBTV Channel 15, the cable channel here in the township.
+[00:08:34.280 --> 00:08:37.580]   Simultaneously, it's being broadcast on YouTube Live.
+[00:08:37.940 --> 00:08:42.020]   If you ever need to refer back to a meeting, you can find them on the Old Bridge Township
+[00:08:42.020 --> 00:08:44.660]   when searching Old Bridge Township Zoning Board.
+[00:08:45.280 --> 00:08:49.460]   If you have a cell phone, finally, please turn it off or mute it
+[00:08:49.460 --> 00:08:53.040]   so we don't interfere with the testimony this evening.
+[00:08:53.500 --> 00:08:55.720]   Having said that, we're going to move forward with the business.
+[00:08:56.040 --> 00:09:00.600]   I am, as soon as we get through these resolutions, going to announce that there's two adjournments
+[00:09:00.600 --> 00:09:04.800]   this evening, but we'll get through the resolutions first as we're going to take the agenda in
+[00:09:04.800 --> 00:09:05.800]   order.
+[00:09:05.800 --> 00:09:12.040]   Mr. Dasty, the first one is 43-2024Z, Clayton DeWolf, there was a C and D variance, sir.
+[00:09:12.040 --> 00:09:13.040]   Thank you.
+[00:09:13.040 --> 00:09:16.920]   Clayton DeWolf was the applicant, is in the—the property is in the R20—
+[00:09:16.920 --> 00:09:17.920]   Oh, I'm sorry.
+[00:09:17.920 --> 00:09:18.920]   Excuse me.
+[00:09:18.920 --> 00:09:20.920]   The property is in the R20 zone.
+[00:09:20.920 --> 00:09:26.520]   The purpose of the application was to obtain C variances, and there's I'm going to say
+[00:09:26.520 --> 00:09:33.560]   half a dozen or so, seven listed on the resolution, and also a D variance for the FAR for floor area
+[00:09:33.560 --> 00:09:41.880]   ratio. The purpose of the application is to obtain approval to expand the laundry room by 157 square
+[00:09:41.880 --> 00:09:47.560]   feet, expand the bedroom, and a full bathroom. The total was about five, total of all of those
+[00:09:47.560 --> 00:09:53.640]   additions was 662 feet it was no pump there was no opposition to the public to the application
+[00:09:54.360 --> 00:09:59.560]   thank you counselor uh board members someone move that for adoption please is there a second iso
+[00:09:59.560 --> 00:10:08.600]   roll call please mrs andrews yes miss chevalier yes mr iso yes mr stoner yes ms testaverde
+[00:10:08.600 --> 00:10:17.320]   yes ms gomez yes chairman sullivan yes uh item 60 dayish 2024z christine wagner theibault that's
+[00:10:17.320 --> 00:10:18.320]   That's a C-variance.
+[00:10:18.320 --> 00:10:19.320]   Counselor?
+[00:10:19.320 --> 00:10:20.320]   Thank you.
+[00:10:20.320 --> 00:10:21.660]   This property is in the R-5 zone.
+[00:10:21.660 --> 00:10:28.340]   It's Block 1062, Lot 323, also known as 324 Raritan Boulevard.
+[00:10:28.340 --> 00:10:34.520]   The application was for a use—excuse me, I'm sorry—C-variance to remove the existing
+[00:10:34.520 --> 00:10:39.720]   shed which is on the property and replace it with a larger shed, 16 by 20.
+[00:10:39.720 --> 00:10:44.160]   You might recall that the purpose of the application was that they wanted to move the shed like
+[00:10:44.160 --> 00:10:48.400]   over to the corner to keep as much as the backyard open
+[00:10:48.400 --> 00:10:50.160]   as possible.
+[00:10:50.160 --> 00:10:52.720]   The application was approved with the understanding
+[00:10:52.720 --> 00:10:55.800]   that the shed would not get built until the CEO
+[00:10:55.800 --> 00:10:58.380]   for the house would be issued.
+[00:10:58.380 --> 00:11:01.440]   - Board members, someone move that for adoption, please.
+[00:11:01.440 --> 00:11:02.360]   - Testaverde.
+[00:11:02.360 --> 00:11:03.800]   - Is there a second?
+[00:11:03.800 --> 00:11:04.640]   - Andrews.
+[00:11:04.640 --> 00:11:05.800]   - Roll call, please.
+[00:11:05.800 --> 00:11:06.840]   - Mrs. Andrews?
+[00:11:06.840 --> 00:11:07.680]   - Yes.
+[00:11:07.680 --> 00:11:08.520]   - Ms. Chevalier?
+[00:11:08.520 --> 00:11:09.360]   - Yes.
+[00:11:09.360 --> 00:11:10.360]   - Mr. Izzo?
+[00:11:10.360 --> 00:11:11.200]   - Yes.
+[00:11:11.200 --> 00:11:12.360]   - Mr. Stoner?
+[00:11:12.360 --> 00:11:13.200]   - Yes.
+[00:11:13.200 --> 00:11:19.900]   Yes. Chairman Sullivan. Yes. 64-2024Z. Pull Mansfield. See variants. Thank you. This is block
+[00:11:19.900 --> 00:11:29.400]   1-8001, lot 18, 19 Culver Street. Properties in the R6, medium-high density residential zone.
+[00:11:30.160 --> 00:11:36.760]   The applicant wanted, was asking for approval to, for a covered front porch, which would measure 10
+[00:11:36.760 --> 00:11:46.900]   feet by 32 feet, 32 feet 4 inches, and it'll be about 15.4 feet on the front
+[00:11:46.900 --> 00:11:54.160]   property line where 25 feet is required. The application was straightforward, there
+[00:11:54.160 --> 00:11:58.380]   is no public opposition or comment with regard to the application. Thank you, Mr.
+[00:11:58.380 --> 00:12:04.780]   Dasty. Board members, someone move that for adoption. Mr. Izzo and Ms. Testaverde
+[00:12:04.780 --> 00:12:13.120]   was second. Roll call, please. Mrs. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Stoner? Yes.
+[00:12:13.280 --> 00:12:22.160]   Ms. Testaverde? Yes. Ms. Gomez? Yes. Chairman Sullivan? Yes. 02-2025Z, Frank Zaro, C variants.
+[00:12:22.420 --> 00:12:31.980]   Mr. Dasty. Thank you. This property is at block 15513, lot 602, also known as 23 Holly Street
+[00:12:31.980 --> 00:12:34.460]   in the R6 zone.
+[00:12:35.080 --> 00:12:36.160]   The purpose of the application
+[00:12:36.160 --> 00:12:38.760]   is to obtain a hardship variance
+[00:12:38.760 --> 00:12:39.940]   to allow for the construction
+[00:12:39.940 --> 00:12:42.300]   of a new one-story attached garage
+[00:12:42.300 --> 00:12:44.580]   with an unfinished attic space.
+[00:12:45.320 --> 00:12:47.460]   And it would measure 10 feet,
+[00:12:47.560 --> 00:12:49.080]   three inches by 36 feet.
+[00:12:49.820 --> 00:12:51.760]   And it would violate
+[00:12:51.760 --> 00:12:53.280]   the combined side yard
+[00:12:53.280 --> 00:12:55.460]   and the single side yard setbacks.
+[00:12:55.900 --> 00:12:57.280]   Again, no public opposition.
+[00:12:57.820 --> 00:12:58.700]   Thank you, Mr. Dasty.
+[00:12:58.840 --> 00:12:59.500]   Board members.
+[00:13:00.000 --> 00:13:00.680]   Izzo, move.
+[00:13:01.080 --> 00:13:01.300]   Yes.
+[00:13:01.620 --> 00:13:01.660]   Second.
+[00:13:01.980 --> 00:13:20.340]   Andrews second. Roll call please. Mrs. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Stoner? Yes. Ms. Testaverde? Yes. Ms. Gomez? Yes. Chairman Sullivan? Yes. Mr. Dasty, at this time I'd ask you to swear on our professions. Ms. Sawant is here this evening as our planner.
+[00:13:27.140 --> 00:13:28.340]   Thank you very much.
+[00:13:29.760 --> 00:13:38.140]   Those here in the audience this evening, I'm going to announce that there were four applications listed on the agenda for this evening.
+[00:13:38.500 --> 00:13:39.660]   Two of them have been postponed.
+[00:13:40.440 --> 00:13:45.720]   The first one is 22-2024Z, that's 335 Green Street, LLC.
+[00:13:46.560 --> 00:13:48.480]   Physical location, 335 Green Street.
+[00:13:48.480 --> 00:13:54.020]   That's a bifurcated application for 76 dwelling units
+[00:13:54.020 --> 00:13:57.720]   consisting of a mix of market rate and affordable units.
+[00:13:58.120 --> 00:14:02.280]   Application has been adjourned to a date to be determined with further notice.
+[00:14:02.740 --> 00:14:04.700]   I'm a little uncomfortable with the TBD.
+[00:14:04.840 --> 00:14:06.560]   Don't we have to put something on, Mr. Daz?
+[00:14:06.620 --> 00:14:07.780]   Do we have an expiration date?
+[00:14:07.840 --> 00:14:11.620]   If there's no date, then I think that the applicant is going to have to re-notice
+[00:14:11.620 --> 00:14:13.300]   to let everyone know when it's going to happen.
+[00:14:14.100 --> 00:14:17.880]   From what I understand, they are contemplating changing the design
+[00:14:17.880 --> 00:14:19.580]   and the style of the homes itself.
+[00:14:19.760 --> 00:14:22.960]   So anyways, it's going to be a new site plan, site layout.
+[00:14:23.120 --> 00:14:24.200]   They would have to notice,
+[00:14:24.320 --> 00:14:27.680]   and they would have to probably submit a new application.
+[00:14:28.160 --> 00:14:30.080]   I don't know if they're going to withdraw this application
+[00:14:30.080 --> 00:14:31.960]   and resubmit a new one.
+[00:14:32.500 --> 00:14:35.640]   So that is why I kept it as TBD.
+[00:14:36.020 --> 00:14:38.560]   Okay, so the expiration date will not apply then?
+[00:14:39.000 --> 00:14:39.200]   Yeah.
+[00:14:39.460 --> 00:14:41.600]   They haven't formally withdrawn the application.
+[00:14:41.600 --> 00:14:43.080]   They have to formally withdraw,
+[00:14:43.440 --> 00:14:46.160]   but they have not asked to withdraw yet.
+[00:14:46.160 --> 00:14:51.980]   They said the applicant is contemplating what they want to, how they want to proceed.
+[00:14:52.360 --> 00:14:59.880]   So I would give them time until the expiration and then ask them to submit a form for continuation
+[00:14:59.880 --> 00:15:02.480]   or submit a letter for withdrawal.
+[00:15:02.960 --> 00:15:07.180]   All right, but presuming that they're going to stay with this application, then they should
+[00:15:07.180 --> 00:15:07.980]   have to re-notice.
+[00:15:08.100 --> 00:15:09.700]   Yes, that is correct.
+[00:15:09.860 --> 00:15:11.940]   And the expiration on that's the end of the month?
+[00:15:12.420 --> 00:15:12.740]   Yes.
+[00:15:13.080 --> 00:15:13.980]   Okay, so you'll know.
+[00:15:13.980 --> 00:15:15.020]   All right.
+[00:15:16.160 --> 00:15:20.760]   So that matter will not be, in short, that matter is not going to be heard this evening.
+[00:15:21.140 --> 00:15:22.940]   It will be listed for a further date.
+[00:15:24.260 --> 00:15:28.920]   The second matter that's adjourned is 17-2023Z.
+[00:15:29.760 --> 00:15:32.280]   That's Northwood Manor at Old Bridge, LLC.
+[00:15:32.540 --> 00:15:34.460]   The physical location on that is Jake Brown Road.
+[00:15:35.160 --> 00:15:37.080]   That's a major preliminary and final site plan.
+[00:15:37.380 --> 00:15:43.920]   Applicant proposes constructing two three-story multifamily residential apartment buildings with a total of 30 units.
+[00:15:44.540 --> 00:15:51.800]   applicant has adjourned to a date with further notice once again the expiration
+[00:15:51.800 --> 00:15:58.580]   duration date is next week so Maureen did we receive a letter from him yeah I
+[00:15:58.580 --> 00:16:02.960]   sent consent to continuations I have not gotten the back yet and I'll reach out
+[00:16:02.960 --> 00:16:08.480]   tomorrow I did follow up with mr. Alferi who's the attorney for this one so we
+[00:16:08.480 --> 00:16:14.520]   should have a letter prior to next week but again with this application we have
+[00:16:14.520 --> 00:16:17.720]   had some serious engineering concerns,
+[00:16:17.720 --> 00:16:20.620]   and they were not ready to come in front of the board.
+[00:16:20.620 --> 00:16:22.980]   So we did have a technical review meeting.
+[00:16:22.980 --> 00:16:25.200]   - But what do you expect his letter to say?
+[00:16:25.200 --> 00:16:26.200]   Excuse me, I'm sorry.
+[00:16:26.200 --> 00:16:28.360]   Does he ask him to withdraw it, or?
+[00:16:28.360 --> 00:16:29.200]   - No, no, no.
+[00:16:29.200 --> 00:16:31.840]   They would just ask for a technical review meeting
+[00:16:31.840 --> 00:16:34.420]   and ask for an adjournment.
+[00:16:34.420 --> 00:16:36.660]   They would extend the time period.
+[00:16:36.660 --> 00:16:41.120]   So unless that happens, I cannot even give a date.
+[00:16:41.120 --> 00:16:42.760]   Because the expiration is next week.
+[00:16:42.760 --> 00:16:46.180]   So we have been following up with the attorney, and he's aware.
+[00:16:46.360 --> 00:16:50.360]   So if it's going to be adjourned, it's got to be with a re-notice, because we don't know.
+[00:16:50.360 --> 00:16:52.340]   Yes, yes, and he's aware of that.
+[00:16:53.780 --> 00:16:56.340]   All right, thank you both for that information.
+[00:16:56.760 --> 00:17:01.220]   Because I gave them time until this meeting to fill out the form.
+[00:17:01.280 --> 00:17:03.160]   They haven't, so they have to re-notice.
+[00:17:04.380 --> 00:17:08.620]   All right, so if you're here in the Northwood Manor, that will not be heard this evening as well.
+[00:17:09.160 --> 00:17:11.040]   be scheduled for a further date,
+[00:17:11.780 --> 00:17:12.660]   pending, I guess, the
+[00:17:12.660 --> 00:17:14.920]   attorney's notifying
+[00:17:14.920 --> 00:17:16.140]   planning.
+[00:17:17.360 --> 00:17:18.820]   All right, that leaves us with two this evening.
+[00:17:19.340 --> 00:17:21.040]   We're going to call the first one in.
+[00:17:21.640 --> 00:17:22.520]   That is
+[00:17:22.520 --> 00:17:24.980]   34-2024Z. It's
+[00:17:24.980 --> 00:17:26.400]   CCP Outdoor LLC
+[00:17:26.400 --> 00:17:28.920]   doing business as outdoor media.
+[00:17:29.560 --> 00:17:29.980]   This is
+[00:17:29.980 --> 00:17:32.600]   a digital billboard.
+[00:17:33.000 --> 00:17:34.140]   The physical location is
+[00:17:34.140 --> 00:17:36.620]   762 Texas Road.
+[00:17:36.620 --> 00:17:38.900]   It's block 21002
+[00:17:38.900 --> 00:17:44.960]   lot one major preliminary and final site plan with C&D variants. I see Mr. Clouser in front of me.
+[00:17:46.580 --> 00:17:52.560]   Let me just say that it says the applicant proposes to modify an existing static billboard
+[00:17:52.560 --> 00:17:58.640]   to allow for a digital display. Peter Clouser representing the applicant. Sir. Yeah. Mr. Clouser,
+[00:17:58.700 --> 00:18:03.440]   can we perhaps swear in any witnesses here that you're going to have? Sure. Well, we're going to
+[00:18:03.440 --> 00:18:07.380]   have five witnesses. Do you want to swear them in all at once? Swear them in all at once and then
+[00:18:07.380 --> 00:18:13.060]   they can identify themselves as they come up to testify if that's okay. I see four standing,
+[00:18:13.180 --> 00:18:18.580]   five standing now. Okay. Do you each and all swear or affirm to tell the whole truth? I hope
+[00:18:18.580 --> 00:18:24.380]   you got it. All right. And just when you do come up, give us your full name, spell your last.
+[00:18:24.740 --> 00:18:30.080]   Thank you. Thank you. Again, for the record, our firm on behalf of the
+[00:18:30.080 --> 00:18:34.980]   existing billboard that's constructed near the intersection. It's really the jug handle
+[00:18:34.980 --> 00:18:39.600]   of Texas Road and Route 9 near Route 18.
+[00:18:40.200 --> 00:18:42.380]   It's a billboard that was approved by this board
+[00:18:42.380 --> 00:18:46.800]   through a piece of litigation back in 2014 to 2016.
+[00:18:47.680 --> 00:18:49.880]   All of the variance relief that's identified
+[00:18:49.880 --> 00:18:54.080]   in Ms. Sawant's report was previously approved by the board.
+[00:18:54.380 --> 00:18:56.380]   It's a conditionally, as this board knows,
+[00:18:56.760 --> 00:18:58.300]   billboards are conditionally permitted uses.
+[00:18:58.440 --> 00:18:59.420]   You have a series of conditions.
+[00:18:59.920 --> 00:19:01.460]   There's two that we don't comply with.
+[00:19:01.540 --> 00:19:02.580]   We didn't comply with them then.
+[00:19:02.680 --> 00:19:03.780]   We don't comply with them now
+[00:19:03.780 --> 00:19:08.500]   because the billboard's constructed and they all have to do with the location of the billboard
+[00:19:08.500 --> 00:19:12.160]   setbacks. And Laurel, I'll take you through that. The only reason that we're here
+[00:19:12.160 --> 00:19:16.760]   is because whenever you have a D-variance, if you make a change to anything on the site,
+[00:19:16.760 --> 00:19:21.340]   with very limited exceptions, you have to come back and explain yourself to a zoning board.
+[00:19:21.780 --> 00:19:28.100]   So LED signs are allowed. It's taken a long time for us to all get very comfortable with them and
+[00:19:28.100 --> 00:19:31.060]   where they are. And we've done lots of studies and there's been lots of testimony.
+[00:19:32.280 --> 00:19:38.620]   And you might recall a few years ago, I did one all the way on the north end of Route 9, the other end of Old Bridge.
+[00:19:38.620 --> 00:19:44.660]   So we're hopefully, with the board's consent here, going to bookend the township with those two signs.
+[00:19:46.360 --> 00:19:57.040]   The LED signs, I say, are permitted because you actually specifically have an ordinance that says if you're going to have an LED sign, it has to have a dwell time between messages of 30 seconds.
+[00:19:57.740 --> 00:19:59.380]   So I bring that up for two reasons.
+[00:19:59.460 --> 00:20:01.260]   One, to tell you the applicant agrees to that.
+[00:20:01.300 --> 00:20:02.800]   We're not asking for any relief from that.
+[00:20:03.560 --> 00:20:10.820]   And then also, the lights on signs turned off at 11 o'clock at night,
+[00:20:11.280 --> 00:20:14.020]   and you've treated the LED signs in a similar fashion,
+[00:20:14.100 --> 00:20:16.040]   that they would be turned off at 11 o'clock at night
+[00:20:16.040 --> 00:20:18.540]   and come back on at 5 o'clock in the morning.
+[00:20:18.680 --> 00:20:21.780]   I know the last one I did, that was the condition that we reached.
+[00:20:22.240 --> 00:20:25.120]   So although this is not a lighted sign because it's LED,
+[00:20:25.880 --> 00:20:30.280]   we've agreed to the same condition that that would be turned off at 11 o'clock.
+[00:20:30.820 --> 00:20:41.100]   So other than that, all of the D3 standards that we missed, the two of them, we'll have Lorelei speak to, are not affected by the actual sign itself.
+[00:20:41.780 --> 00:20:48.100]   So I do have five witnesses this evening, and although that may sound like a lot, they're each brief because everybody's got a specialty.
+[00:20:48.580 --> 00:20:50.320]   We have Lorelei, who's our professional engineer.
+[00:20:50.420 --> 00:20:52.300]   She'll talk to you about the site.
+[00:20:52.440 --> 00:20:55.220]   We have Chris Bertoli, who is a representative of your applicant.
+[00:20:55.680 --> 00:20:58.500]   There's a couple of operation questions I want to make sure we get on the record.
+[00:20:59.300 --> 00:21:02.480]   Then we have John Tobias, that's our lighting fella.
+[00:21:02.640 --> 00:21:06.420]   He's a professional engineer as well, because we have to talk about ambient light.
+[00:21:06.980 --> 00:21:11.560]   And then we have Mr. Shopshire, who's going to talk about traffic, the traveling roadway.
+[00:21:11.640 --> 00:21:12.820]   We have to get that on the record.
+[00:21:13.520 --> 00:21:19.900]   And then lastly, we have Tiffany, who's our professional planner to provide that testimony for the board.
+[00:21:20.280 --> 00:21:22.920]   So if I could, I'll start with Lorelei, who's now been sworn.
+[00:21:23.280 --> 00:21:26.420]   Just ask her to remind the board that she's a professional engineer.
+[00:21:26.420 --> 00:21:27.980]   Her qualifications are still good.
+[00:21:28.080 --> 00:21:33.660]   And then, Lorelai, if you could just identify the property for the board and the existing sign that's out there.
+[00:21:34.100 --> 00:21:38.720]   Yes, Lorelai Totten, T as in Tom, O-T-T-E-N, with Crest Engineering.
+[00:21:38.980 --> 00:21:39.580]   Sorry, give it to me.
+[00:21:39.700 --> 00:21:40.900]   Can you spell your last name again, Lore?
+[00:21:41.280 --> 00:21:45.320]   T as in Tom, O-T-T-E-N, as in Nancy.
+[00:21:46.140 --> 00:21:46.640]   Thank you.
+[00:21:47.060 --> 00:21:47.760]   With Crest.
+[00:21:47.760 --> 00:21:55.480]   We're located in Millstone Township, New Jersey, where I've been a principal for way too many years, but I've been there for 31 at least.
+[00:21:55.980 --> 00:22:01.680]   And my engineering license is in good stand since 1983.
+[00:22:02.380 --> 00:22:05.140]   Ms. Totten has appeared before this board many times,
+[00:22:05.220 --> 00:22:08.540]   and I'm sure many various boards around the state.
+[00:22:08.740 --> 00:22:11.980]   I thank you for doing that for a newer member of the board that we have,
+[00:22:12.380 --> 00:22:15.440]   as well as those at home when they tune in and they say,
+[00:22:15.580 --> 00:22:17.620]   well, who is this person, what are they talking about?
+[00:22:17.680 --> 00:22:18.120]   So thank you.
+[00:22:18.140 --> 00:22:19.100]   You're a professional engineer.
+[00:22:19.420 --> 00:22:20.360]   We accept your expertise.
+[00:22:20.700 --> 00:22:21.120]   Thank you very much.
+[00:22:21.120 --> 00:22:24.680]   In fact, we saw each other in Robbinsville, I think, a month or two ago, right?
+[00:22:25.080 --> 00:22:25.440]   Yes.
+[00:22:25.660 --> 00:22:28.600]   We're following each other around, the professionals, I believe.
+[00:22:30.160 --> 00:22:35.320]   With regard to this project, I know I don't look anything like Mr. Strong who signed the plans,
+[00:22:35.500 --> 00:22:38.020]   but I have reviewed the plans in detail with him.
+[00:22:38.100 --> 00:22:39.420]   He's in Florida right now.
+[00:22:39.560 --> 00:22:40.100]   Isn't that nice?
+[00:22:40.220 --> 00:22:41.280]   Yes, isn't that nice?
+[00:22:41.440 --> 00:22:49.560]   Yes, this is lot one in block 21002, as shown as sheet 21 of the township tax maps.
+[00:22:49.760 --> 00:22:51.560]   It's the billboard and lot.
+[00:22:51.560 --> 00:23:02.260]   The lot is 2.2 acres, is located in the southeast corner of Route 9 and Texas Road, and is on the Marlboro-Marmouth County border.
+[00:23:02.940 --> 00:23:09.140]   All I really wanted to talk to you about, this is in the general, Office General 1 zone.
+[00:23:09.140 --> 00:23:25.060]   There are two conditions of the conditional permitted use for billboards with which this billboard does not comply and did not comply with previously to which you had previously granted the variance.
+[00:23:25.060 --> 00:23:31.860]   One is that the billboard will, it is 45 feet high, does not exceed that.
+[00:23:31.940 --> 00:23:41.500]   However, the distance from the side yard must be the height plus two feet for every one foot of excess height.
+[00:23:41.680 --> 00:23:46.940]   So it needs to be 55 feet off the side yard where it is only 10 feet.
+[00:23:46.940 --> 00:24:07.620]   And that 10 feet does comply with one of the other requirements in this conditional use list, which says it must be no less than 10 feet and no more than 100 feet from the right-of-way line, and it is just exactly 10 feet from the right-of-way line.
+[00:24:07.740 --> 00:24:09.340]   So it meets that condition.
+[00:24:09.440 --> 00:24:15.740]   the other condition it does not meet is that it is the billboard is supposed to be a minimum of 15
+[00:24:15.740 --> 00:24:21.880]   feet from a parking lot and it's actually in the parking lot and the location has not changed
+[00:24:21.880 --> 00:24:26.240]   the circumstances regarding the parking lot the parking around it the parking aisles
+[00:24:26.240 --> 00:24:32.520]   has not changed and I think that's my part of the testimony and Lorelai just to state the obvious
+[00:24:32.520 --> 00:24:37.860]   the sign is there it's fully constructed and it's operational yes that is correct and it has been
+[00:24:37.860 --> 00:24:43.960]   for a number of years? Yes, yes. There's not a lot of complicated engineering. Ms. Lorelei is
+[00:24:43.960 --> 00:24:49.720]   available if you have any questions. Otherwise, I can move on to Chris. Ms. Swant? I don't have any
+[00:24:49.720 --> 00:24:56.260]   questions. Just a thought. This is an LED sign, right? Do you have already electricity to the pole?
+[00:24:57.120 --> 00:25:01.760]   That's a good question. So, Lorelei, you can advise the board that when they construct these
+[00:25:01.760 --> 00:25:05.920]   signs now. They make them so that they are ready to support LED signs.
+[00:25:06.040 --> 00:25:10.060]   Correct. The LED signs need more structural
+[00:25:10.060 --> 00:25:13.440]   support as well as electricity, as you just noted. But this
+[00:25:13.440 --> 00:25:17.820]   billboard was built originally, hoping that they could
+[00:25:17.820 --> 00:25:20.780]   convert to digital someday. Okay, that's all.
+[00:25:21.560 --> 00:25:25.500]   For the flexibility. Thank you. Ms. Totten, for the record, is the board
+[00:25:25.500 --> 00:25:28.880]   is this in any way changing in height,
+[00:25:29.620 --> 00:25:35.620]   dimension and location no it is not so it's already built and it's there yes it
+[00:25:35.620 --> 00:25:40.540]   is thank you you're welcome if they pull the faces off and put the LED faces on
+[00:25:40.540 --> 00:25:45.700]   understand thank you Chris if you could just let me see is it oh I'm sorry I
+[00:25:45.700 --> 00:25:53.080]   also have a question on the board no I apologize my mistake if something else
+[00:25:53.080 --> 00:26:05.640]   comes up. Chris, have you been joined? Oh, there we go. Give us your full name and spell your last,
+[00:26:05.720 --> 00:26:13.700]   please. Chris Bartoli. B as in boy, A-R-T as in Tom, O-L-I. Just share with the board. You're not
+[00:26:13.700 --> 00:26:16.880]   an expert witness. You're a lay witness. You're a fact witness. If you could just share with the
+[00:26:16.880 --> 00:26:23.020]   board, what's your relationship to the applicant? I've been with Premier for 11 years, various roles,
+[00:26:23.080 --> 00:26:28.060]   operations sales currently as the director of real estate and development
+[00:26:28.060 --> 00:26:35.780]   yeah thank you so you're familiar with the operation of these signs and LED signs okay
+[00:26:35.780 --> 00:26:41.460]   and you're familiar with the sale of advertising time and how they're projected onto these signs
+[00:26:41.460 --> 00:26:47.680]   yes okay I made a couple of statements earlier on but we need you to affirm them that you're
+[00:26:47.680 --> 00:26:53.240]   agreeable to utilizing the 30 second dwell time which is part of the townships ordinance yes and
+[00:26:53.240 --> 00:26:58.400]   you're also agreeable that the sign would be turned off between 11 and 5 p.m. yes okay and
+[00:26:58.400 --> 00:27:05.460]   then there's often a question that comes from the board and I'll just preempt it should the town or
+[00:27:05.460 --> 00:27:10.400]   the state or even the federal government need to utilize the sign for an emergency statement or
+[00:27:10.400 --> 00:27:16.740]   something like that you have no problem with that correct so that how do the messages get to the
+[00:27:16.740 --> 00:27:23.200]   sign um we have someone in the office internally who is in charge of the scheduling and nothing
+[00:27:23.200 --> 00:27:29.080]   can get on the board without him approving it so it goes through our system and they're sent via
+[00:27:29.080 --> 00:27:35.640]   cellular signal to sign and is the sign monitored in any way to make sure that it it hasn't broken
+[00:27:35.640 --> 00:27:41.220]   down or that there's no issues with yes we have cameras that on are on each digital billboard
+[00:27:41.220 --> 00:27:46.220]   that face back at the billboard so we can tap in and look at the what's actually on the billboard
+[00:27:46.220 --> 00:27:53.140]   And then we would get notified also by our manufacturer, WatchFire, if anything should go out on the billboard.
+[00:27:53.680 --> 00:27:57.900]   Okay. And this is a V-shaped sign that has two faces, and both of the faces are proposed to be LED.
+[00:27:58.340 --> 00:27:58.640]   Yes.
+[00:27:59.380 --> 00:28:03.340]   And Lorelei made a statement earlier in response to a question of mine.
+[00:28:04.220 --> 00:28:08.620]   This sign is ready to receive LED faces, if the board should so approve.
+[00:28:08.900 --> 00:28:09.220]   Correct.
+[00:28:09.780 --> 00:28:15.000]   Now, there's a state agency, the DOT, that controls the placement and location of billboard signs.
+[00:28:15.000 --> 00:28:19.560]   in addition to the placement and location of led signs do you have a permit from the state for this
+[00:28:19.560 --> 00:28:25.080]   sign to be in that location yes okay i have no further questions for cressy's available should
+[00:28:25.080 --> 00:28:32.520]   the board have any questions mr want i don't have any questions i'll start the board members on my
+[00:28:32.520 --> 00:28:38.600]   left if they have any questions none on my right counselor i just want to make sure you said it
+[00:28:38.600 --> 00:28:42.120]   will be off from 11 p.m to 5 a.m is that what you said yes okay
+[00:28:44.440 --> 00:28:51.240]   would there be opportunity for emergencies uh that the township could uh ask for notifications
+[00:28:51.240 --> 00:28:57.800]   to be put upon that yes said board yes and i expect that both the time the dwell time and that
+[00:28:57.800 --> 00:29:01.560]   will make its way into its resolution into the resolution i looked at the old one and saw that's
+[00:29:01.560 --> 00:29:05.960]   what you wanted so i just brought it back thank you mr clauser thank you sir thank you all right
+[00:29:05.960 --> 00:29:08.820]   All right, so if I could have Mr. Tobias join me,
+[00:29:08.820 --> 00:29:10.560]   we could talk a little bit about lighting.
+[00:29:17.520 --> 00:29:19.560]   Mr. Tobias, you were previously sworn,
+[00:29:19.560 --> 00:29:20.660]   so if you could just share with the board
+[00:29:20.660 --> 00:29:23.520]   a little bit about your credentials and your license.
+[00:29:23.520 --> 00:29:24.600]   - Sure, good evening.
+[00:29:25.980 --> 00:29:28.820]   I'm a licensed professional engineer.
+[00:29:28.820 --> 00:29:29.940]   - Give me your first name, sir.
+[00:29:29.940 --> 00:29:31.060]   - What's that? - Your first name?
+[00:29:31.060 --> 00:29:35.060]   - Oh, John, and that's Tobias, T-O-B-I-A-S.
+[00:29:35.960 --> 00:29:36.620]   Thank you, sir.
+[00:29:37.220 --> 00:29:40.480]   I'm a licensed professional engineer in the state of New Jersey.
+[00:29:41.220 --> 00:29:44.680]   I have the doctoral degree in electrical engineering,
+[00:29:44.680 --> 00:29:51.960]   and my research work involved light and electromagnetic radiation in general.
+[00:29:52.680 --> 00:29:58.900]   And I've consulted as an engineer in a variety of fields for about 25 years now,
+[00:29:59.060 --> 00:30:02.060]   although I worked as an engineer for, I think, 33 years.
+[00:30:02.180 --> 00:30:04.720]   Dubois, you've been accepted by other boards as an expert in your field?
+[00:30:05.120 --> 00:30:08.380]   I have here, back in '14, last time I testified among--
+[00:30:08.380 --> 00:30:09.860]   We'll accept you again.
+[00:30:09.860 --> 00:30:11.620]   Thank you, I appreciate it.
+[00:30:11.620 --> 00:30:14.020]   So you know what the burning questions are
+[00:30:14.020 --> 00:30:15.940]   with regard to ambient light, and the lighting,
+[00:30:15.940 --> 00:30:17.400]   and the billboards, and how they work.
+[00:30:17.400 --> 00:30:19.040]   If you could just share that testimony
+[00:30:19.040 --> 00:30:20.000]   with the board, please.
+[00:30:20.000 --> 00:30:23.040]   Sure, by all means.
+[00:30:23.040 --> 00:30:27.980]   Many times the concern of any one of these LED billboards
+[00:30:27.980 --> 00:30:31.920]   is the contribution to the ambient lighting.
+[00:30:31.920 --> 00:30:36.920]   So, and generally categorized also glare, right?
+[00:30:37.740 --> 00:30:40.480]   So the one thing I wanted to make clear,
+[00:30:40.480 --> 00:30:43.340]   if it, I'm not sure if it came up before,
+[00:30:43.340 --> 00:30:45.880]   that the billboard itself auto arranges
+[00:30:45.880 --> 00:30:48.700]   to account for the conditions of darkness
+[00:30:48.700 --> 00:30:50.460]   or brightness as the case might be.
+[00:30:50.460 --> 00:30:55.460]   So in the evening hours, the brightness, if you will,
+[00:30:56.980 --> 00:30:59.480]   the luminance of the board will scale down
+[00:30:59.480 --> 00:31:01.760]   to a low level.
+[00:31:01.920 --> 00:31:07.560]   one of the questions I remember in the board correspondence was comparisons to
+[00:31:07.560 --> 00:31:14.940]   other things right so in actuality its actual contribution to the ambient
+[00:31:14.940 --> 00:31:22.020]   lighting in the surroundings is not any greater and it depends to some degree on
+[00:31:22.020 --> 00:31:27.780]   the ad right so ads with more white composition tend to be a little brighter
+[00:31:27.780 --> 00:31:35.940]   ones with more dark composition will be less bright of course but all things
+[00:31:35.940 --> 00:31:40.920]   being equal the contribution between that and what I call an illuminated or
+[00:31:40.920 --> 00:31:46.620]   static board where you have just a light pointing out the board or reflective
+[00:31:46.620 --> 00:31:52.920]   board if you will it's comparable at you know distances of a few hundred feet or
+[00:31:52.920 --> 00:32:02.040]   even closer and so yeah maybe pull it a little closer to you so just like all of our cell phones
+[00:32:02.040 --> 00:32:06.280]   that have an auto dimming feature is it starts to get a little bit darker the light comes down a
+[00:32:06.280 --> 00:32:10.600]   little bit and as it gets brighter during the day the light comes up a little bit that's precisely
+[00:32:10.600 --> 00:32:17.000]   correct and it's all measured by uh sensors photo sensors and on the uh on the the led signs well
+[00:32:17.000 --> 00:32:22.840]   that's exactly right so it auto ranges so during the day of course it'll be at its brightest otherwise
+[00:32:22.840 --> 00:32:26.920]   Otherwise, that's like if you try to look at your phone in sunlight, right?
+[00:32:26.960 --> 00:32:28.820]   If it's not very bright, you won't see it.
+[00:32:29.580 --> 00:32:33.540]   And then I think the watchfire sign has 100 steps.
+[00:32:34.120 --> 00:32:35.420]   There might be a little bit less,
+[00:32:35.540 --> 00:32:40.940]   but it basically auto ranges to account for periods of darkness or limited visibility.
+[00:32:41.660 --> 00:32:43.000]   Thank you, Mr. Tobias.
+[00:32:43.120 --> 00:32:45.120]   I don't have any further questions.
+[00:32:45.240 --> 00:32:46.740]   Mr. Chair, he's available to the board.
+[00:32:46.740 --> 00:32:54.260]   Would Mr. Tobias address on the review 2B on page 5 of 6?
+[00:32:54.700 --> 00:32:55.820]   What did I miss, Mr. Chair?
+[00:32:57.100 --> 00:32:59.840]   Applicants should provide testimony about the digital light boards,
+[00:32:59.940 --> 00:33:03.480]   ambient lighting, and glare to nearby buildings and streets.
+[00:33:04.260 --> 00:33:07.240]   Additionally, applicants should compare the lighting intensity of the proposed billboard
+[00:33:07.240 --> 00:33:08.880]   to that of the other billboards in the area.
+[00:33:09.360 --> 00:33:12.500]   That's what I attempted to do with that, the auto, you know,
+[00:33:12.540 --> 00:33:14.440]   it sort of matches the exterior light.
+[00:33:14.540 --> 00:33:15.960]   That was the testimony in response to that point.
+[00:33:15.960 --> 00:33:17.900]   - And the glare to the other buildings?
+[00:33:17.900 --> 00:33:20.040]   - I'd be happy to address it.
+[00:33:20.040 --> 00:33:25.040]   So glare is defined as a discomfort in the visual field.
+[00:33:25.280 --> 00:33:27.320]   So what I usually do is use a prop.
+[00:33:28.240 --> 00:33:30.380]   This is glare, right?
+[00:33:31.520 --> 00:33:36.520]   That's very different than, if I may,
+[00:33:37.520 --> 00:33:40.340]   I have a sample advertisement,
+[00:33:41.240 --> 00:33:45.140]   so what you would be viewing is something more like that
+[00:33:45.140 --> 00:33:47.640]   as opposed to-- sorry about shining a light in your eyes,
+[00:33:47.640 --> 00:33:50.280]   but I'm just making a point.
+[00:33:50.280 --> 00:33:54.360]   In fact, at that site, I went by earlier in the day today,
+[00:33:54.360 --> 00:33:58.860]   and the one light that's on the building that kind of shines,
+[00:33:58.860 --> 00:34:02.540]   that has far more glare than the sign ever will.
+[00:34:02.540 --> 00:34:06.300]   There is a security light or something like that.
+[00:34:06.300 --> 00:34:08.980]   So with the auto ranging, certainly at night,
+[00:34:08.980 --> 00:34:12.500]   the glare will be-- well, there won't be any glare.
+[00:34:12.500 --> 00:34:13.220]   Thank you.
+[00:34:13.220 --> 00:34:14.720]   Ms. Watt.
+[00:34:14.720 --> 00:34:16.440]   I have no questions for this witness.
+[00:34:16.440 --> 00:34:19.100]   Board members on my left.
+[00:34:19.100 --> 00:34:21.160]   On my right.
+[00:34:21.160 --> 00:34:22.160]   Thank you, Mr. DeVice.
+[00:34:22.160 --> 00:34:22.660]   Thank you.
+[00:34:22.660 --> 00:34:23.360]   Have a good evening.
+[00:34:23.360 --> 00:34:24.400]   It wasn't a setup.
+[00:34:24.400 --> 00:34:25.920]   I didn't know you were going to do that.
+[00:34:25.920 --> 00:34:27.120]   He didn't tell me that either.
+[00:34:27.120 --> 00:34:30.120]   We're going to talk about that in a hall.
+[00:34:30.120 --> 00:34:32.160]   Someone's talking.
+[00:34:32.160 --> 00:34:34.180]   I probably did it back in '14, so--
+[00:34:34.180 --> 00:34:35.640]   I believe you did.
+[00:34:35.640 --> 00:34:36.420]   I was sitting here.
+[00:34:36.420 --> 00:34:38.380]   This is a standard prop of my--
+[00:34:38.380 --> 00:34:40.040]   You used to be on the other end of that flashlight.
+[00:34:40.040 --> 00:34:41.200]   Yes.
+[00:34:41.200 --> 00:34:41.960]   Have a good evening.
+[00:34:41.960 --> 00:34:43.180]   Thank you, Mr. DeVice.
+[00:34:43.180 --> 00:34:44.920]   Mr. Shropshire, if you could join me.
+[00:34:52.040 --> 00:34:54.540]   Same thing, first and last name, spell your last name.
+[00:34:54.540 --> 00:34:59.460]   Dave Shropshire, S-H-R-O-P-S-H-I-R-E.
+[00:34:59.820 --> 00:35:01.620]   And you were also a professional engineer,
+[00:35:01.700 --> 00:35:03.300]   if you could talk to the board a little bit about that.
+[00:35:03.420 --> 00:35:05.280]   A professional engineer, professional planner,
+[00:35:05.740 --> 00:35:08.680]   specializing in traffic engineering and transportation planning.
+[00:35:09.020 --> 00:35:12.680]   I've appeared before this board and over 200 throughout the state of New Jersey
+[00:35:12.680 --> 00:35:16.980]   and been qualified. Thank you for putting your credentials on the record. For those at home
+[00:35:16.980 --> 00:35:21.220]   and those in the room, we certainly accept you as an expert. This isn't
+[00:35:21.220 --> 00:35:24.960]   your first billboard. No. Okay. So I wonder if you could just share with the board
+[00:35:24.960 --> 00:35:29.040]   and obviously there's a sign there that's been approved in this location by the
+[00:35:29.040 --> 00:35:32.920]   board, but if you could share with the board the traveling public and
+[00:35:32.920 --> 00:35:37.060]   maybe there's one comment in the report about the variance where it's located
+[00:35:37.060 --> 00:35:39.480]   within the parking area and how that would affect on-site circulation.
+[00:35:40.580 --> 00:35:52.900]   The state of New Jersey was mandated by the Federal Highway Administration to come up with regulations with regard to how to safely provide billboards along different types of highways.
+[00:35:53.600 --> 00:36:06.080]   This is a principal arterial, Route 9, and under those qualifications, this board was granted an application originally for static and now has been granted an application for a digital billboard.
+[00:36:06.340 --> 00:36:17.280]   And part of those regulations, it's pretty in detail, gets a little bit more detail with regard to changeable message signs from static signs.
+[00:36:17.800 --> 00:36:30.460]   But I think the one thing that is relevant in the permitting process is that NJDOT would permit a billboard to be 300 feet, a digital billboard to be 300 feet from another static billboard.
+[00:36:30.460 --> 00:36:38.820]   And we do have two billboards that are to the south, one on the same side of the road, one on the opposite side of the road, and it's spaced much further than 300 feet to both of those boards.
+[00:36:39.680 --> 00:36:48.700]   And one of them is a digital board on the opposite side of the road, but those qualifications with regard to separation on digitals only apply to the same side of the road.
+[00:36:48.700 --> 00:36:53.840]   So with all of that said, I know there's regulations in the township with regard to spacing.
+[00:36:54.600 --> 00:37:00.480]   According to NJDOT and the purpose of the regulation that they drew up,
+[00:37:00.940 --> 00:37:06.860]   this is a safe location for the proposed digital as it was for the static.
+[00:37:07.680 --> 00:37:14.800]   With regard to the specific comment, with regard to the location of the pole on the site and on-site circulation,
+[00:37:14.800 --> 00:37:20.540]   I think there was a concern with regard to interfering with parking, the drive-by, all site distances.
+[00:37:21.040 --> 00:37:24.660]   I was out at the site today to take a look exactly what the situation is.
+[00:37:25.100 --> 00:37:29.540]   The pole's located in a graveled area that looks like it's for overflow parking.
+[00:37:29.740 --> 00:37:35.180]   It's not on the main access circulation aisle for the commercial businesses that are on site.
+[00:37:35.680 --> 00:37:37.660]   It's also not impeding the site distances.
+[00:37:38.140 --> 00:37:42.540]   It's basically the site distance on the ramp that's coming off of Northbound Route 9,
+[00:37:43.020 --> 00:37:45.380]   and it would be the site distance as you're looking to your left.
+[00:37:45.380 --> 00:37:47.580]   It doesn't interfere with that site distance.
+[00:37:47.740 --> 00:37:51.900]   So I think even though it doesn't meet with the 15-foot requirement,
+[00:37:52.440 --> 00:37:56.160]   everything is safe today with the existing static billboard.
+[00:37:56.300 --> 00:37:58.140]   It will not change with the digital billboard.
+[00:37:58.580 --> 00:38:01.760]   And you heard us mention that there's a 30-second dwell time.
+[00:38:02.180 --> 00:38:06.540]   Are you familiar in the industry at all as to whether that's a longer dwell time or a shorter dwell time?
+[00:38:06.820 --> 00:38:08.420]   It's a much longer dwell time.
+[00:38:08.780 --> 00:38:11.340]   NJDOT came up with an eight-second regulation.
+[00:38:11.340 --> 00:38:20.460]   And based on some of the research that I've done, there are some jurisdictions that would allow down to six seconds and still have a safe transition.
+[00:38:21.140 --> 00:38:28.320]   So certainly a 30-second, you're basically driving along Route 9, you'll get to see one message.
+[00:38:29.080 --> 00:38:29.720]   Thank you.
+[00:38:30.080 --> 00:38:32.420]   I have no further questions for Mr. Shopshire.
+[00:38:32.540 --> 00:38:34.120]   He's available to the board and your professionals.
+[00:38:35.500 --> 00:38:35.880]   Ms. Wan.
+[00:38:36.100 --> 00:38:37.380]   I don't have any questions.
+[00:38:38.500 --> 00:38:39.560]   Word members to my left.
+[00:38:40.440 --> 00:38:45.200]   You'll have the ability to change that if you wanted the dwell time. Yeah
+[00:38:45.420 --> 00:38:49.700]   Well, your ordinance requires a minimum of 30 seconds and we will agree to that
+[00:38:50.120 --> 00:38:56.060]   Yeah idea that the client that they've told me that really it's usually eight seconds actually changed much more rapidly
+[00:38:56.280 --> 00:39:02.440]   But your town this town has decided to have it at 30 seconds and we're not asking for any relief from that
+[00:39:02.760 --> 00:39:07.640]   Yeah, do T says it's safe to do it eight seconds or more. This is obviously
+[00:39:08.440 --> 00:39:13.720]   But that's not being asked for tonight. Nope on the record 30 seconds. That's course the ordinance
+[00:39:14.680 --> 00:39:16.680]   Seeks compliance, right? Yes
+[00:39:18.280 --> 00:39:20.280]   Counselor you have anything no witness
+[00:39:20.860 --> 00:39:23.360]   And our last witness is our professional planner
+[00:39:25.060 --> 00:39:27.720]   Tiffany Morrissey, I can ask her to join me. I
+[00:39:28.840 --> 00:39:31.200]   Think we got it by the last one first last name
+[00:39:31.200 --> 00:39:36.020]   You've been sworn already and just share with the board your professional credentials. Yes, Tiffany Morrissey
+[00:39:36.020 --> 00:39:42.620]   m-o-r-r-i-s-s-e-y. I'm a licensed professional planner as well as a member of the American
+[00:39:42.620 --> 00:39:47.800]   Institute of Certified Planners, practicing for over 20 years and have appeared before
+[00:39:47.800 --> 00:39:53.100]   over 160 boards throughout New Jersey. That's good by me. Well, we're going to accept your,
+[00:39:53.200 --> 00:39:57.040]   have you testified before this board? I have not, so this will add to my list.
+[00:39:57.960 --> 00:40:01.580]   Thank you for appearing tonight. Thank you. We accept your expertise. Ms. Marcy,
+[00:40:02.040 --> 00:40:12.040]   robinsville also right uh not recently no no little egg maybe little egg i think maybe yeah
+[00:40:12.040 --> 00:40:17.320]   so you heard me say earlier that um billboards are conditionally permitted use uh it's a d3
+[00:40:17.320 --> 00:40:25.000]   variance because we violate a couple of those and literally a couple two of those um standards and
+[00:40:25.000 --> 00:40:29.640]   whenever you have a use variance if you make a change to the project you need variance relief
+[00:40:29.640 --> 00:40:33.880]   is that correct correct so if you could take us through the the standards that are applicable to
+[00:40:33.880 --> 00:40:38.840]   this project okay so what we're proposing is we have this existing billboard that was approved
+[00:40:38.840 --> 00:40:45.640]   by this board with the same standards that exist today existed at that time the only change here
+[00:40:45.640 --> 00:40:50.920]   is because we're adding the digital component so under your ordinance you have standards for
+[00:40:50.920 --> 00:40:56.040]   billboards and they're permitted as a conditional use in the general office zones which this is
+[00:40:56.040 --> 00:41:03.280]   located in the OG1 office general zone. So this is a permitted conditional use. We are changing the
+[00:41:03.280 --> 00:41:08.540]   face of the sign, kind of like you change the face of a static sign, because static billboards,
+[00:41:08.720 --> 00:41:14.560]   their sign faces do change, just not within minutes or seconds, but, you know, several weeks.
+[00:41:15.140 --> 00:41:20.420]   So we're changing the face of the sign to a digital face. And there are three conditions
+[00:41:20.420 --> 00:41:25.040]   of the conditional use. I think it's three, actually, not two. I think it's two. I just,
+[00:41:25.040 --> 00:41:34.820]   I went over that with the board's professional planner and item the first the first one with
+[00:41:34.820 --> 00:41:40.560]   regard to the 10 foot we actually do comply with that item B1 we do comply with that just a just
+[00:41:40.560 --> 00:41:48.480]   a typo yes but we we don't meet the setback of the 55 feet which is what the engineer testified
+[00:41:48.480 --> 00:41:54.220]   to we have a 10 foot setback because we're at the height of 45 feet we would need that 55 foot to
+[00:41:54.220 --> 00:42:02.180]   the side and we have 10 feet and then um the other item that we have non-conformance to or
+[00:42:02.180 --> 00:42:07.500]   discussion on I don't know that it's non-conformance based on Mr. Shropshire's testimony is item four
+[00:42:07.500 --> 00:42:12.540]   in the ordinance and that is being within that parking lot area but we're technically outside
+[00:42:12.540 --> 00:42:17.040]   of that parking lot area so that was just want to make sure we are clear that that is or is not a
+[00:42:17.040 --> 00:42:22.320]   variance because it's on the gravel it's not in the drive aisle and there's bollards to protect
+[00:42:22.320 --> 00:42:28.320]   That so I think as the board found it to be a variance last time and the condition remains the same that we'll still consider it a
+[00:42:28.620 --> 00:42:33.660]   Deviation from the standards and then the last one that we don't conform to is condition 9
+[00:42:33.660 --> 00:42:38.460]   Which is where billboards shall not be located closer than 2,000 feet from another billboard
+[00:42:39.300 --> 00:42:45.800]   And as you heard from mr. Shropshire within the adjoining municipality on route 9 there is another billboard
+[00:42:46.500 --> 00:42:49.740]   It is 600 approximately 680 feet
+[00:42:50.400 --> 00:42:56.960]   650 to 680 feet away from this sign. And as you heard from Mr. Shropshire, it meets the state
+[00:42:56.960 --> 00:43:03.300]   standard in terms of what is safe for adequate separation. And that sign was in existence when
+[00:43:03.300 --> 00:43:08.040]   this sign was approved here. So this is not a change. This sign didn't come after. So these
+[00:43:08.040 --> 00:43:14.340]   conditions existed at that time. So since we are asking for a D3 variance, a D3 variance is not a
+[00:43:14.340 --> 00:43:19.240]   use variance in its pure right because the use is permitted. The variance is related to the
+[00:43:19.240 --> 00:43:26.460]   Conditions that are not being satisfied there is a different standard for that under the positive in the negative criteria under that
+[00:43:26.980 --> 00:43:32.160]   Scenario we have to demonstrate that the site can accommodate the use as it was otherwise intended
+[00:43:32.380 --> 00:43:37.200]   Despite the fact that we're not meeting those three conditions and focus on those
+[00:43:37.360 --> 00:43:43.800]   The difference in the impotential impacts from not meeting those sorry two conditions in the ordinance
+[00:43:44.320 --> 00:43:49.580]   In terms of the application and the positive criteria under the municipal land use law,
+[00:43:50.040 --> 00:43:55.620]   this site does have an approval from the state DOT for the digital copy area.
+[00:43:56.020 --> 00:44:00.900]   So it is appropriately located based on state regulation and state policy.
+[00:44:01.940 --> 00:44:08.280]   When you promote a state policy and you promote a purpose of state regulations,
+[00:44:08.280 --> 00:44:10.460]   you can be found to promote the general welfare.
+[00:44:11.020 --> 00:44:15.760]   Under the municipal land use law, the promotion of the general welfare is a purpose of zoning.
+[00:44:15.760 --> 00:44:25.340]   And when the purpose of the state policy is advanced through the fact that we have that operational license from the state, we promote the general welfare.
+[00:44:25.620 --> 00:44:38.020]   Additionally, the municipal land use law includes a purpose to ensure that the development of individual municipalities does not conflict with the development and general welfare of neighboring municipalities, the county and the state as a whole.
+[00:44:38.300 --> 00:44:44.980]   Again, because we're able to comport with the New Jersey Roadside Control Act and have that license issued and meet those conditions
+[00:44:44.980 --> 00:44:49.680]   and all aspects of this sign as they are existing and proposed will meet those conditions.
+[00:44:49.680 --> 00:44:56.720]   We're not creating a conflict with state regulation and we're not creating conflicts in the local area
+[00:44:56.720 --> 00:45:00.780]   in terms of how this site will continue to operate with the existing sign.
+[00:45:01.320 --> 00:45:07.160]   And lastly, this site continues to provide sufficient space in an appropriate location for a variety of uses.
+[00:45:07.640 --> 00:45:12.540]   Again, given the fact that there are standards that this sign has adhered to,
+[00:45:12.860 --> 00:45:18.260]   changing it from static to digital is not going to change the impacts
+[00:45:18.260 --> 00:45:22.400]   in terms of the separation from the side yard setback
+[00:45:22.400 --> 00:45:27.280]   or the separation from the additional sign that's existing in the adjoining municipality.
+[00:45:27.780 --> 00:45:30.380]   So when you look at those two conditions,
+[00:45:30.380 --> 00:45:32.820]   when we go from static to digital,
+[00:45:33.020 --> 00:45:36.720]   we're not going to create any conflict in the state regulations.
+[00:45:37.020 --> 00:45:40.480]   We have that permit to allow for that approval for the digital,
+[00:45:40.480 --> 00:45:42.720]   so it's not conflicting with those state regulations.
+[00:45:43.000 --> 00:45:45.360]   We're still within an appropriate location.
+[00:45:45.500 --> 00:45:49.100]   We're not changing the height of the sign, the setback of the sign, or the size of the sign.
+[00:45:49.300 --> 00:45:53.020]   So none of that is impacted, and therefore, in my professional opinion,
+[00:45:53.020 --> 00:45:58.360]   when you look at the positive criteria, those purposes remain advanced under the municipal land use law,
+[00:45:58.500 --> 00:46:01.460]   and as they relate to those specific conditions,
+[00:46:01.460 --> 00:46:06.820]   are appropriately on this property in this location for the sign conversion.
+[00:46:07.020 --> 00:46:17.420]   In terms of the negative criteria, if you grant this variance, will there be a substantial impairment to your zoning ordinance, to your master plan, or a substantial detriment to the public good?
+[00:46:18.120 --> 00:46:19.780]   I did look at your master plan.
+[00:46:20.100 --> 00:46:35.500]   It was last reexamined in 2022, noted in your planner's report, and I verified there's nothing in the master plan that talks about this property particularly, and there's nothing that really talks about any need to readdress your assigned standards for billboards as a conditional use.
+[00:46:36.040 --> 00:46:42.340]   So, this site continues to function as it was approved by this board, and the changes
+[00:46:42.340 --> 00:46:46.840]   that we're asking for are really just a change to the copy of the sign, the face of the sign,
+[00:46:47.020 --> 00:46:48.100]   and not the location.
+[00:46:48.640 --> 00:46:54.360]   And so, I believe that that does not rise to the level of causing a substantial impairment
+[00:46:54.360 --> 00:46:56.600]   of your zoning ordinance or your master plan.
+[00:46:56.600 --> 00:47:04.100]   The sign has existed here for nine years now, I think it was 2016, so approximately nine
+[00:47:04.100 --> 00:47:08.660]   years without causing any problem any safety concerns any negative impact or
+[00:47:08.660 --> 00:47:13.360]   detriment to the surrounding area the use of the digital medium actually
+[00:47:13.360 --> 00:47:18.640]   provides less glare and less impact and provides an additional opportunity to
+[00:47:18.640 --> 00:47:23.720]   the community by by having not only space for the public to use the public
+[00:47:23.720 --> 00:47:27.900]   the township to use or public agencies to use but it also provides more
+[00:47:27.900 --> 00:47:32.060]   opportunity for small businesses and local businesses to advertise on a
+[00:47:32.060 --> 00:47:36.600]   On a corridor, where traffic is located, where your commercial corridor is, where you expect
+[00:47:36.600 --> 00:47:39.460]   to see signage and have advertisement.
+[00:47:39.460 --> 00:47:43.880]   And with the testimony from Mr. Shropshire and Mr. Tobias, both regarding the traffic
+[00:47:43.880 --> 00:47:48.660]   safety and the lighting, I believe that the impacts from this change are not so substantial
+[00:47:48.660 --> 00:47:52.000]   as to cause a substantial detriment to the public good.
+[00:47:52.000 --> 00:47:56.080]   So in balance, the positive criteria would substantially outweigh the detriment when
+[00:47:56.080 --> 00:48:01.120]   you're focusing on those conditions specifically and there will be no
+[00:48:01.120 --> 00:48:05.920]   substantial detriment from this application thank you I have no further
+[00:48:05.920 --> 00:48:12.600]   questions thank you I agree with the planners testimony I really don't have
+[00:48:12.600 --> 00:48:17.020]   any questions nothing is really changing on the site except for the face of the
+[00:48:17.020 --> 00:48:23.260]   sign it really does not exasperate any of the existing variances or the
+[00:48:23.260 --> 00:48:28.640]   variances that were granted in the past so I don't have any questions mr. want
+[00:48:28.640 --> 00:48:34.000]   do you feel this when you authored this and it came to conclusion you have no
+[00:48:34.000 --> 00:48:39.040]   objection for us to act upon it as long as they've satisfactorily addressed all
+[00:48:39.040 --> 00:48:44.140]   the comments in the memorandum do you think they've done so yes thank you I'm
+[00:48:44.140 --> 00:48:49.260]   gonna oh sure I'm gonna see if there's any questions from the board on my left
+[00:48:49.260 --> 00:48:56.660]   on my right. Once again, this board isn't changing in any way except the way it operates in its
+[00:48:56.660 --> 00:49:01.300]   advertisement. Correct. The face will come down, a new one will go up, it'll be the same size in
+[00:49:01.300 --> 00:49:08.340]   the same location. Thank you. Thank you, Mr. Chair. I have no further witnesses, so I would ask if the
+[00:49:08.340 --> 00:49:11.820]   board has any further questions of me, but I would ask if you would open up to the public. Sure, I'm
+[00:49:11.820 --> 00:49:18.480]   going to do that right now, Mr. Clauser. This is matter 34-2024Z. The physical location is the
+[00:49:18.480 --> 00:49:24.500]   corner of actually Texas Road and Route 9 on the northbound side. It's for a
+[00:49:24.500 --> 00:49:30.960]   billboard that's presently and has been existing since 2014. Approved in 2016.
+[00:49:30.960 --> 00:49:36.540]   16. They want to change it from static to LED. Anyone here in the courtroom this
+[00:49:36.540 --> 00:49:41.460]   evening wants to be heard, please raise your hand or stand. This will be the only
+[00:49:41.460 --> 00:49:46.100]   opportunity for any public comment. If you have any, please raise your hand now. I
+[00:49:46.100 --> 00:49:49.160]   I see none. I'm going to close the public portion. Final comment, sir?
+[00:49:50.020 --> 00:50:06.640]   Thank you, Mr. Chair. It's an existing sign. We're changing the face. We've modernized our understanding of billboards. I've been doing this for a long time. I think we've gotten comfortable with the idea of having these LED boards. You all see them on Route 9. They work just fine. So I would ask if the board would please grant the application.
+[00:50:06.640 --> 00:50:11.840]   Sure. I'm going to make sure that the board doesn't have any questions that are lingering from any of the witnesses.
+[00:50:12.100 --> 00:50:14.160]   And I'll start. Ms. Camos, any?
+[00:50:14.580 --> 00:50:14.780]   No.
+[00:50:15.340 --> 00:50:16.020]   Mr. Stoner?
+[00:50:16.500 --> 00:50:17.260]   Mr. Rizzo?
+[00:50:17.500 --> 00:50:17.660]   No.
+[00:50:17.780 --> 00:50:18.200]   Vice Chair?
+[00:50:19.020 --> 00:50:19.800]   Ms. Testaverde?
+[00:50:19.940 --> 00:50:20.140]   No.
+[00:50:20.220 --> 00:50:20.820]   Ms. Andrews?
+[00:50:20.880 --> 00:50:21.040]   No.
+[00:50:21.380 --> 00:50:25.260]   Okay. We have none. I have no comments. You're going to ask Cole for a vote?
+[00:50:25.400 --> 00:50:26.520]   I would please ask for you to vote.
+[00:50:26.580 --> 00:50:32.600]   On my board, this would be a D3 for its permit of conditional use for approval.
+[00:50:33.140 --> 00:50:34.940]   Then I think there are two bulks, right?
+[00:50:34.940 --> 00:50:38.300]   I think there's a side yard, minimum side yard
+[00:50:38.300 --> 00:50:40.800]   and minimum front yard setbacks, I believe, Mr. Klaser.
+[00:50:40.800 --> 00:50:55.140]   If I could make a suggestion, it might just be best to reference.
+[00:50:55.320 --> 00:50:58.240]   We agree with the variance relief identified in Ms. Sawant's report.
+[00:50:58.540 --> 00:51:01.900]   I think we can get that in the resolution just by taking it out of her report.
+[00:51:02.000 --> 00:51:02.360]   That's great.
+[00:51:02.440 --> 00:51:04.580]   So we'll talk to the D3 first.
+[00:51:04.940 --> 00:51:06.980]   Someone interested in moving this for approval?
+[00:51:08.200 --> 00:51:08.720]   Testaverde.
+[00:51:08.980 --> 00:51:09.700]   Is there a second?
+[00:51:10.000 --> 00:51:10.280]   Izzo?
+[00:51:11.280 --> 00:51:12.240]   You lost this time.
+[00:51:12.400 --> 00:51:12.680]   Good.
+[00:51:13.120 --> 00:51:14.120]   Andrew's got that.
+[00:51:14.620 --> 00:51:14.880]   Yes.
+[00:51:15.980 --> 00:51:16.560]   Roll call, please.
+[00:51:17.120 --> 00:51:17.740]   That's the D3.
+[00:51:19.740 --> 00:51:20.860]   Mrs. Andrews?
+[00:51:21.020 --> 00:51:21.300]   Yes.
+[00:51:21.400 --> 00:51:21.960]   Ms. Chevalier?
+[00:51:22.200 --> 00:51:22.520]   Yes.
+[00:51:22.680 --> 00:51:23.160]   Mr. Izzo?
+[00:51:23.540 --> 00:51:23.820]   Yes.
+[00:51:24.020 --> 00:51:24.600]   Mr. Stoner?
+[00:51:24.920 --> 00:51:25.240]   Yes.
+[00:51:25.440 --> 00:51:26.080]   Ms. Testaverde?
+[00:51:26.400 --> 00:51:26.720]   Yes.
+[00:51:27.280 --> 00:51:27.720]   Ms. Gomez?
+[00:51:28.200 --> 00:51:28.580]   Yes.
+[00:51:28.720 --> 00:51:29.280]   Chairman Sullivan?
+[00:51:29.660 --> 00:51:29.940]   Yes.
+[00:51:29.940 --> 00:51:34.180]   And as to the bulks, we're going to agree to agree, right?
+[00:51:34.400 --> 00:51:34.620]   Yes.
+[00:51:34.820 --> 00:51:39.780]   everything that was noted you agree with and councilor we agree with correct that's correct
+[00:51:39.780 --> 00:51:43.700]   all right they were described to the board and then i think it'll just be easy for council to
+[00:51:43.700 --> 00:51:46.980]   pull them right out of here so as to the bulks i'm going to ask someone to move them please
+[00:51:46.980 --> 00:51:51.580]   is there a second chevalier roll call please
+[00:51:51.580 --> 00:52:01.440]   mrs andrews yes miss chevalier yes mr izzo yes mr stoner yes miss testaverde yes miss gomez
+[00:52:01.440 --> 00:52:06.080]   yes chairman sullivan yes thank you mr klasser and all your professionals for the presentation
+[00:52:06.080 --> 00:52:10.320]   this evening thank you for your consideration nice to see everybody again have a good night
+[00:52:10.320 --> 00:52:21.700]   happy spring yeah keep your jacket handy okay angela are you staying on or you are uh do you
+[00:52:21.700 --> 00:52:26.380]   need a quick break okay i'm going to call the other matter as soon as they clear out all right
+[00:52:31.440 --> 00:52:44.860]   All right, a final matter for the evening, 55-2023, David Merwin.
+[00:52:44.860 --> 00:52:47.360]   This is Block 5, 2 Lot 111.
+[00:52:47.820 --> 00:52:50.340]   Physical address is 111 Bayview Drive.
+[00:52:50.840 --> 00:52:56.960]   Multifamily dwelling applicant seeks to legitimize a pre-existing three-family home in a single-family home zone.
+[00:52:57.500 --> 00:52:58.780]   Lawrence Sachs representing.
+[00:52:58.860 --> 00:52:59.400]   Mr. Sachs.
+[00:52:59.640 --> 00:53:01.360]   Yes, good evening, Mr.
+[00:53:01.440 --> 00:53:08.320]   Chairman, members of the board, Lawrence Sachs, on behalf of the applicant, David Merwin, who I believe is here.
+[00:53:08.600 --> 00:53:10.960]   Okay, I think he went out for a second.
+[00:53:12.020 --> 00:53:16.280]   This property is located at 111 Bayview Drive.
+[00:53:16.420 --> 00:53:18.840]   It's known as Block 52, Lot 111.
+[00:53:19.460 --> 00:53:27.660]   What we're seeking here this evening is to legitimize a pre-existing multifamily dwelling at 111 Bayview Drive.
+[00:53:28.040 --> 00:53:35.540]   We will present proofs this evening through Mr. Merwin, through our traffic engineer, through our planner,
+[00:53:36.060 --> 00:53:42.300]   that the subject property has been a three-family for decades, probably back as early.
+[00:53:42.600 --> 00:53:46.980]   We have proofs going back to 1964, maybe a few years even prior to that.
+[00:53:47.500 --> 00:53:54.420]   And as a result, we're asking, the initial relief we're asking for is for a certificate of nonconformity
+[00:53:54.420 --> 00:53:59.200]   under Section 68 of the Municipal Land Use Law.
+[00:53:59.600 --> 00:54:03.220]   Alternatively, we also have requested a D-variance,
+[00:54:03.360 --> 00:54:06.280]   a use variance, if, in fact, it's necessary.
+[00:54:07.560 --> 00:54:10.420]   As I've indicated, I have three witnesses here.
+[00:54:10.540 --> 00:54:12.640]   Mr. Dassey, if you want to swear them in.
+[00:54:12.660 --> 00:54:14.220]   If you want to swear them all in one time,
+[00:54:14.280 --> 00:54:17.060]   and you can identify yourself and come to testify.
+[00:54:17.760 --> 00:54:20.000]   Do you swear or affirm to tell the whole truth?
+[00:54:20.000 --> 00:54:20.480]   You have four.
+[00:54:21.020 --> 00:54:23.220]   Do you swear or affirm to tell the whole truth?
+[00:54:23.260 --> 00:54:24.960]   No, she's a member of the public, I think.
+[00:54:25.060 --> 00:54:25.400]   Okay.
+[00:54:25.540 --> 00:54:25.880]   Thank you.
+[00:54:26.580 --> 00:54:27.820]   Let me try it one more time.
+[00:54:28.300 --> 00:54:30.100]   Do you swear or affirm the Tiller-Holtrees?
+[00:54:30.500 --> 00:54:31.060]   Yes.
+[00:54:33.780 --> 00:54:34.220]   Okay.
+[00:54:34.680 --> 00:54:38.040]   So, Mr. Chairman, my first witness is David Merwin,
+[00:54:38.180 --> 00:54:39.420]   who is the owner of the property.
+[00:54:40.280 --> 00:54:42.040]   Mr. Merwin, you've been sworn in,
+[00:54:42.040 --> 00:54:44.380]   and I guess speaking to that microphone,
+[00:54:44.960 --> 00:54:48.120]   and you are the owner of 111 Bayview Drive.
+[00:54:48.200 --> 00:54:48.740]   Is that correct?
+[00:54:49.040 --> 00:54:49.360]   Yes.
+[00:54:49.720 --> 00:54:49.940]   Okay.
+[00:54:50.200 --> 00:54:50.800]   Is this on?
+[00:54:51.440 --> 00:54:52.360]   Yeah, I think this is on.
+[00:54:52.480 --> 00:54:52.700]   Okay.
+[00:54:53.260 --> 00:54:57.900]   um now you're very familiar with this particular neighborhood is that correct
+[00:54:57.900 --> 00:55:03.980]   yes sir how so i was born and raised in the neighborhood okay and in fact and in what
+[00:55:03.980 --> 00:55:11.660]   proximity to 111 bayview drive did you were you born and raised two doors away okay all right 163
+[00:55:11.660 --> 00:55:19.260]   bayview drive which is on the other corner one away from the other corner okay um so you were born
+[00:55:19.980 --> 00:55:29.340]   19 1954 okay all right and what's your earliest memory of this particular property at 111 bayview
+[00:55:29.340 --> 00:55:37.420]   did you know it always to be a three-family house yes sir i remember um like in 1962 the
+[00:55:37.420 --> 00:55:43.580]   karkowski family moving in why do i remember the karkowski family because i played little
+[00:55:43.580 --> 00:55:49.660]   league ball and their daughter was a cheerleader around the little league team and um there's some
+[00:55:49.660 --> 00:55:55.660]   pitch for the little league team okay so it was nice because there was at the there was five boys
+[00:55:55.660 --> 00:56:03.260]   in my family at that time and uh and their family all right and it was a three-family house occupied
+[00:56:03.260 --> 00:56:10.220]   as a three-family family house i you know i recall um several of the occupants that lived there
+[00:56:10.220 --> 00:56:19.900]   One being Carl Hood, and the other one being a Bill Knudsen, who, when he came back from Vietnam in the early 60s, resided there.
+[00:56:19.900 --> 00:56:27.180]   Okay. All right. I'm going to, Mr. Chairman, I have a number of documents which I'll hand out.
+[00:56:30.080 --> 00:56:32.160]   In fact, I have more than sufficient copies.
+[00:56:34.240 --> 00:56:36.480]   Thanks. We'll pass them around, Counselor.
+[00:56:38.820 --> 00:56:50.460]   Let me identify what that first document is. That's A-1, which is a tax card from the Ubridge Tax Assessor.
+[00:56:51.120 --> 00:56:52.720]   I'll wait until everyone passes it out.
+[00:56:53.740 --> 00:56:55.240]   What do you call that A-1?
+[00:56:55.320 --> 00:57:01.760]   A-1, Mr. Dasty, thank you, with today's date, April 3rd, 2025.
+[00:57:08.820 --> 00:57:16.420]   everyone has one now okay so mr merwin i we passed out a1 which is and i'll identify it it's a tax
+[00:57:16.420 --> 00:57:23.780]   card for 111 bayview drive it's indicated as block 52 lot 111 um there's a circle here where it says
+[00:57:23.780 --> 00:57:32.420]   3f um what is your understanding as to that 3f three family okay so as far as the old bridge tax
+[00:57:32.420 --> 00:57:38.340]   assessor has determined this property is taxed as a three family it is taxed and it's paid
+[00:57:38.820 --> 00:57:51.140]   that's a three family okay all right uh let me pass out a2
+[00:58:08.820 --> 00:58:25.860]   While that's being passed out, I'll indicate for the record that A2 is a card from the
+[00:58:25.860 --> 00:58:30.540]   Obridge MUA, and it's in the name of M. Charleau.
+[00:58:30.660 --> 00:58:33.500]   Is that the prior owner of the property?
+[00:58:33.700 --> 00:58:33.980]   Yes.
+[00:58:34.240 --> 00:58:34.460]   Okay.
+[00:58:34.460 --> 00:58:49.400]   And on this particular OBMUA card, it's got a number of dates here starting September 24th, 97, going up through June 14th of 01, and it's got some initials and some other indexes.
+[00:58:49.480 --> 00:59:00.740]   But I guess the significance of this particular document is, again, I've circled here, what's the indication as to, as far as the OBMUA is concerned, what they've classified this property as?
+[00:59:00.740 --> 00:59:04.780]   They classify it as a three-family, and they bill me as a three-family.
+[00:59:04.840 --> 00:59:05.120]   Okay.
+[00:59:13.040 --> 00:59:15.040]   I'm going to pass out now A3.
+[00:59:30.740 --> 00:59:36.920]   And I'll indicate that A-3 is another document from the O-Bridge MUA.
+[00:59:40.060 --> 00:59:50.680]   And while that's being passed out, again, Mr. Merwin, we've circled the number of units that are listed on this O-B-M-U-A ledger card.
+[00:59:50.680 --> 00:59:58.160]   And again, what's the number of units for sewer and water that are being serviced for this property by the O-B-M-U-A?
+[00:59:58.440 --> 00:59:58.660]   Three.
+[00:59:59.200 --> 00:59:59.520]   Okay.
+[01:00:00.740 --> 01:00:10.640]   All right, now you did a little digging here in order to satisfy some of the proofs here.
+[01:00:10.640 --> 01:00:16.460]   So I'm going to pass out what I would consider a very interesting document, and I'm amazed
+[01:00:16.460 --> 01:00:19.840]   that you were able to get your hands on it, but let me pass that out.
+[01:00:19.840 --> 01:00:42.140]   will be A4. All right. So A4, and I'll indicate for the record, is a three-page document,
+[01:00:42.140 --> 01:00:49.100]   And it lists the various JCP&L meters that are on this property.
+[01:00:49.100 --> 01:00:56.500]   I've circled, it's kind of difficult to read it, but the first page has meter 725, the second
+[01:00:56.500 --> 01:01:03.480]   page has meter 726, and the third page has meter 727.
+[01:01:03.480 --> 01:01:09.140]   Let's focus first on the first page for meter 725.
+[01:01:09.140 --> 01:01:14.700]   It indicates here, and this is from JCP&L's records, and we couldn't get anything earlier
+[01:01:14.700 --> 01:01:22.980]   than 1964, but it shows a move-in date for service on that particular meter as July 14th,
+[01:01:22.980 --> 01:01:23.980]   1964.
+[01:01:23.980 --> 01:01:24.980]   Is that correct, Mr. Merwin?
+[01:01:24.980 --> 01:01:25.980]   Yes, sir.
+[01:01:25.980 --> 01:01:26.980]   Okay.
+[01:01:26.980 --> 01:01:35.980]   And if I go to page two, this is for meter 726, it shows a move-in date of July 14th,
+[01:01:35.980 --> 01:01:36.980]   1964.
+[01:01:36.980 --> 01:01:37.980]   Yes.
+[01:01:37.980 --> 01:01:45.100]   and if i go to page three for meter 727 it shows a move-in date or the earliest we could get for
+[01:01:45.100 --> 01:01:52.460]   this was october 21st of 1976. yes sir all right so this in your opinion is this evidence that
+[01:01:53.260 --> 01:01:57.100]   well it's it's factual as well that there are three separate meters on this property is that
+[01:01:57.100 --> 01:02:05.980]   correct yes sir three separate jcpnl meters 725 726 727 and we know that 725 has been
+[01:02:06.780 --> 01:02:13.740]   the last one october of 76 or 76 76 yeah the first two were 64 the other one was 76. now
+[01:02:13.740 --> 01:02:18.060]   there may be records that were earlier but these are the earliest we could get for those particular
+[01:02:18.060 --> 01:02:25.100]   meters um those three meters are still there is that correct yes all right um and you get three
+[01:02:25.100 --> 01:02:33.100]   separate three separate bills okay all right um let me hand out a five
+[01:02:36.780 --> 01:02:51.640]   All right.
+[01:02:51.640 --> 01:03:06.180]   Actually, before we get to A-5, Vina,
+[01:03:06.180 --> 01:03:33.340]   Yeah, we have the architectural plans, could you --
+[01:03:33.340 --> 01:03:34.340]   There we go.
+[01:03:34.340 --> 01:03:35.340]   Okay.
+[01:03:35.340 --> 01:03:36.180]   Thank you.
+[01:03:36.180 --> 01:03:40.780]   All right, so, Mr. Morwen, I'm showing you the architectural plans that were submitted
+[01:03:40.780 --> 01:03:48.660]   as part of the application by JDR Consultants, and let's just quickly describe the layout
+[01:03:48.660 --> 01:03:51.620]   of the first floor and the second floor.
+[01:03:51.620 --> 01:03:56.120]   So the main level is actually the apartment that you reside in, is that correct?
+[01:03:56.120 --> 01:03:57.120]   Yes.
+[01:03:57.120 --> 01:04:04.280]   All right, and that has one bedroom -- that's okay, I think we can -- everyone can -- yeah,
+[01:04:04.280 --> 01:04:05.480]   I mean, I don't think it's necessary.
+[01:04:05.540 --> 01:04:05.900]   Thanks, Veena.
+[01:04:05.900 --> 01:04:15.260]   But anyway, so the main floor level, main level floor plan has one bedroom, one bath, one kitchen, living room, dining room, study.
+[01:04:15.600 --> 01:04:16.200]   All right.
+[01:04:16.780 --> 01:04:19.320]   Second floor has two separate apartments.
+[01:04:20.140 --> 01:04:26.860]   And the apartment on, apartment B on the left has one bedroom, one bath, one kitchen, one living room.
+[01:04:27.260 --> 01:04:36.560]   And the bedroom on the right, apartment A, has one bedroom, one kitchen, one bathroom, a living room, and a dining room.
+[01:04:36.840 --> 01:04:37.300]   Okay.
+[01:04:38.080 --> 01:04:44.640]   Now, the reason I'm asking you to point out this particular exhibit is that there are three kitchens in this house, are there not?
+[01:04:44.860 --> 01:04:45.600]   This is A5.
+[01:04:46.640 --> 01:04:48.140]   This is the architectural plan.
+[01:04:48.660 --> 01:04:52.700]   A5, I'm now going to point your attention to, is the tax assessor's card.
+[01:04:53.760 --> 01:04:58.320]   And, again, I've circled a number three under plumbing.
+[01:04:59.740 --> 01:05:02.940]   Does that indicate that there are three kitchens in this house?
+[01:05:03.540 --> 01:05:04.100]   Three bathrooms.
+[01:05:04.600 --> 01:05:05.360]   And three kitchens.
+[01:05:05.720 --> 01:05:06.380]   All right.
+[01:05:06.560 --> 01:05:09.580]   And this document is from 1983, is that correct?
+[01:05:09.760 --> 01:05:10.020]   Yes.
+[01:05:10.140 --> 01:05:11.640]   November 28th of 1983.
+[01:05:12.300 --> 01:05:12.580]   Okay.
+[01:05:16.300 --> 01:05:16.900]   All right.
+[01:05:16.900 --> 01:05:20.820]   Let me pass out now a six.
+[01:05:22.100 --> 01:05:26.200]   I'm sorry I have all these documents, but it's a paper-intensive proof.
+[01:05:46.200 --> 01:05:52.140]   All right, I believe this might be one of the more compelling documents that you're going to see this evening.
+[01:05:53.760 --> 01:06:02.880]   Mr. Morrow, and this is a certificate of inspection and registration that you've received from the state of New Jersey Department of Community Affairs.
+[01:06:03.200 --> 01:06:03.440]   Yes.
+[01:06:03.660 --> 01:06:09.820]   All right, and again, I've circled a very pertinent number on there, which is three.
+[01:06:10.240 --> 01:06:12.460]   It says here total units three.
+[01:06:13.320 --> 01:06:17.560]   To your knowledge, this is an inspection that is required by the state of New Jersey
+[01:06:17.560 --> 01:06:21.180]   for any three-family dwelling?
+[01:06:21.520 --> 01:06:22.620]   Three and above.
+[01:06:22.620 --> 01:06:27.000]   And they don't issue these documents lightly, is that correct?
+[01:06:27.480 --> 01:06:30.460]   Okay, so as far as the state of New Jersey is concerned,
+[01:06:30.960 --> 01:06:33.540]   they consider it to be a three-family house.
+[01:06:34.500 --> 01:06:37.200]   Presumably, they've considered it to be a three-family in the past,
+[01:06:37.660 --> 01:06:40.720]   based upon all the evidence that we've at least provided.
+[01:06:41.620 --> 01:06:46.300]   All right, I just have a few more exhibits.
+[01:06:49.360 --> 01:06:51.380]   This would be A7.
+[01:07:09.140 --> 01:07:17.680]   All right. A7 is a photograph that I believe you took, which shows three separate electric panels in the basement?
+[01:07:18.020 --> 01:07:18.440]   Yes, sir.
+[01:07:18.560 --> 01:07:25.660]   All right. And that is consistent with the JCP&L records of having three electric service meters in this house. Is that correct?
+[01:07:25.660 --> 01:07:26.040]   Yes.
+[01:07:26.280 --> 01:07:26.540]   Okay.
+[01:07:34.100 --> 01:07:36.740]   I'm going to pass out A8.
+[01:07:39.140 --> 01:07:59.060]   and i apologize for the clarity of that document one i have is actually much clearer but what it
+[01:07:59.060 --> 01:08:06.900]   shows mr merwin again i need you to identify this document this shows uh three um heating elements
+[01:08:06.900 --> 01:08:11.540]   leading into these particular units is that correct yeah three zone valves all right
+[01:08:13.300 --> 01:08:16.500]   okay three what sir i couldn't hear you zone zone valves
+[01:08:24.180 --> 01:08:31.780]   they open when the thermostat in each apartment right okay mr chairman i just want to make sure
+[01:08:31.780 --> 01:08:36.660]   i have no other exhibits i believe that's all that i have for mr merwin in terms of exhibits
+[01:08:36.900 --> 01:09:01.860]   But let me just make sure.
+[01:09:01.860 --> 01:09:06.900]   Mr. Merwin, the two units upstairs are not being occupied presently, is that correct?
+[01:09:06.900 --> 01:09:07.900]   That's correct.
+[01:09:07.900 --> 01:09:08.900]   That's correct.
+[01:09:08.900 --> 01:09:09.900]   Okay.
+[01:09:09.900 --> 01:09:16.540]   And you're seeking relief from this board this evening to recognize the preexisting nature
+[01:09:16.540 --> 01:09:20.140]   of this three-family house vis-a-vis the current zoning ordinance?
+[01:09:20.140 --> 01:09:21.140]   Yes.
+[01:09:21.140 --> 01:09:22.140]   Okay.
+[01:09:22.140 --> 01:09:25.140]   Mr. Chairman, I don't have any further questions of Mr. Merwin.
+[01:09:25.140 --> 01:09:26.620]   Certainly available for questioning.
+[01:09:26.620 --> 01:09:31.100]   I do have two other witnesses, Mr. Lieber, who is our professional engineer, who's just
+[01:09:31.100 --> 01:09:35.660]   going to talk a little bit about parking, and Ms. McGurk, who's our professional planner.
+[01:09:35.660 --> 01:09:36.660]   Mr. Watt.
+[01:09:36.660 --> 01:09:44.340]   so I don't have any questions the only thing I want to ask is should the board
+[01:09:44.340 --> 01:09:49.980]   act favorably on the application do you agree that none of these apartments will
+[01:09:49.980 --> 01:09:57.240]   be rented out as Airbnbs or transient because that should be one of the
+[01:09:57.240 --> 01:10:01.260]   the conditions of approval should the board act favorably?
+[01:10:01.260 --> 01:10:02.100]   Yes.
+[01:10:09.780 --> 01:10:12.400]   I'll go to my left for Mr. Merwin.
+[01:10:15.140 --> 01:10:16.560]   I have a question.
+[01:10:16.560 --> 01:10:19.360]   Does this town have a CO on this?
+[01:10:19.360 --> 01:10:21.320]   These three apartments?
+[01:10:21.320 --> 01:10:24.360]   A certificate of occupancy once it was renovated?
+[01:10:24.360 --> 01:10:26.620]   I don't know.
+[01:10:26.620 --> 01:10:29.020]   It's not required for--
+[01:10:29.020 --> 01:10:29.900]   I don't know.
+[01:10:29.900 --> 01:10:31.520]   Yeah, just for the record, I know--
+[01:10:31.520 --> 01:10:33.940]   Does this supersede this?
+[01:10:33.940 --> 01:10:35.060]   Do you know?
+[01:10:35.060 --> 01:10:36.380]   Well, that's the state approved for.
+[01:10:36.380 --> 01:10:37.580]   Yeah.
+[01:10:37.580 --> 01:10:40.820]   Yeah, actually, to answer that question, Ms. Chevalier,
+[01:10:40.820 --> 01:10:43.900]   the state-- on anything three-family and above,
+[01:10:43.900 --> 01:10:45.740]   the state has the jurisdiction on that.
+[01:10:45.740 --> 01:10:47.200]   OK, that's what I'm curious about.
+[01:10:47.200 --> 01:10:49.660]   And they call it a green card.
+[01:10:49.660 --> 01:10:50.860]   You've heard that.
+[01:10:50.860 --> 01:10:52.540]   Not a green card that we normally know,
+[01:10:52.540 --> 01:10:55.020]   but in land use terms, it's a green card.
+[01:10:55.020 --> 01:10:56.840]   - I would agree with Larry,
+[01:10:56.840 --> 01:10:58.760]   because the state would supersede.
+[01:10:58.760 --> 01:11:01.000]   - Yeah, I'm just curious, that's why I asked
+[01:11:01.000 --> 01:11:04.200]   if it's our town or this that supersedes everything.
+[01:11:04.200 --> 01:11:06.700]   So they did all the electrical inspections
+[01:11:06.700 --> 01:11:09.300]   and the plumbing inspections to get this.
+[01:11:09.300 --> 01:11:10.140]   Excellent.
+[01:11:13.660 --> 01:11:14.500]   - Am I right?
+[01:11:14.500 --> 01:11:15.660]   - Yeah.
+[01:11:15.660 --> 01:11:17.180]   - Oh, hold on.
+[01:11:17.180 --> 01:11:18.020]   Yes.
+[01:11:19.540 --> 01:11:20.540]   We're good.
+[01:11:20.540 --> 01:11:21.380]   Ms. Andrews.
+[01:11:21.380 --> 01:11:27.880]   something that you could explain in reading um turn your mic on please oh it's on just lower it
+[01:11:27.880 --> 01:11:33.700]   thank you i'm sorry uh the certificate um it said this application was born from this the contract
+[01:11:33.700 --> 01:11:38.460]   purchase slash code enforcement action exactly what is that which document you're referring to
+[01:11:38.460 --> 01:11:46.100]   i'm on the project history and the description a second paragraph which which is it i think she's
+[01:11:46.100 --> 01:11:52.160]   talking about the memorandum. Oh, the memorandum. Review letter. From Ms. Sawant. Yeah. Hold on. Let me, let me pull that out.
+[01:11:56.740 --> 01:11:57.920]   Which page, Ms. Andrews?
+[01:11:57.920 --> 01:12:15.640]   Uh, project 16. Page 2, I guess, uh, letter E, probably paragraph 2. Oh, yes. Okay. Yeah, let, let me, yeah, I connect, I can explain that. Uh, Mr. Merwin did not require any building permits to do the
+[01:12:15.640 --> 01:12:21.820]   renovations, because all he did was replace a kitchen, put in new fixtures, new bathroom,
+[01:12:22.000 --> 01:12:26.480]   new fixtures in the bathroom. So he wasn't expanding anything that would have triggered
+[01:12:26.480 --> 01:12:31.360]   any type of construction permit. He did go to the Construction Board of Appeals, Mr. Merwin,
+[01:12:31.360 --> 01:12:40.800]   and if you want to explain what their decision was. I was issued a notice of violation by the
+[01:12:40.800 --> 01:12:45.960]   township for doing work without a permit it was just normal routine work did not
+[01:12:45.960 --> 01:12:51.120]   require permit there was no structural changes there were no piping changes and
+[01:12:51.120 --> 01:12:56.580]   stuff so that when they issued the notice of violation I appealed it went to the
+[01:12:56.580 --> 01:13:01.320]   construction board of appeals in the project and they found in my favor that
+[01:13:01.320 --> 01:13:09.000]   it was not needed but I don't read I really don't think that that was I think
+[01:13:09.000 --> 01:13:11.320]   my application was the first thing that was.
+[01:13:11.320 --> 01:13:14.060]   - Yeah, I think that's what happened, the application.
+[01:13:14.060 --> 01:13:17.300]   Because if you remember, the application was filed
+[01:13:17.300 --> 01:13:20.100]   almost two and a half, three years ago.
+[01:13:20.100 --> 01:13:25.180]   And even this memo actually was written at that time
+[01:13:25.180 --> 01:13:27.500]   because we were scheduled for a hearing.
+[01:13:27.500 --> 01:13:30.680]   And then Mr. Mervin asked it to be carried over
+[01:13:30.680 --> 01:13:34.440]   because he wanted to go and do some more research.
+[01:13:34.440 --> 01:13:36.080]   Because if you look at the memo,
+[01:13:36.080 --> 01:13:40.600]   it says that we weren't able to find any records beyond 1983,
+[01:13:41.280 --> 01:13:45.060]   but to Mr. Sacks' credit, he was able to get all the records,
+[01:13:45.420 --> 01:13:48.840]   and I think that's why it took longer as well.
+[01:13:51.900 --> 01:13:53.340]   I'm sorry. I have one more question.
+[01:13:53.420 --> 01:13:55.580]   Was this house ever vacant at all?
+[01:13:56.080 --> 01:13:56.260]   No.
+[01:13:57.000 --> 01:13:57.280]   No?
+[01:13:57.500 --> 01:13:57.720]   No.
+[01:13:58.220 --> 01:14:00.260]   You lived in it the whole time since you bought it?
+[01:14:00.880 --> 01:14:02.640]   Well, going to construction,
+[01:14:04.340 --> 01:14:09.980]   There was tenants in it when I bought it, and I had them vacate so that I could...
+[01:14:09.980 --> 01:14:11.620]   Okay, during construction, it was vacant.
+[01:14:12.300 --> 01:14:12.820]   What was that?
+[01:14:12.980 --> 01:14:15.300]   When you were renovating the inside, it was vacant.
+[01:14:15.540 --> 01:14:15.840]   Yes.
+[01:14:16.620 --> 01:14:21.220]   Okay, so at that point in time, you could have converted it back into a single-family home
+[01:14:21.220 --> 01:14:22.120]   and made it compliant.
+[01:14:23.360 --> 01:14:25.380]   Well, it never was a single-family home.
+[01:14:25.960 --> 01:14:30.900]   It had to start that way eventually before 1964, 1962.
+[01:14:31.260 --> 01:14:32.080]   When was the house built?
+[01:14:32.680 --> 01:14:39.660]   House was built in 1930. Okay. All right, I believe in 1930 it was even constructed as a three-family home
+[01:14:40.180 --> 01:14:45.080]   I mean, we don't have proof of that either. No, I don't I don't think I'd ever find my whole point
+[01:14:45.080 --> 01:14:47.720]   But while it was vacant it could have been converted back into a single family
+[01:14:47.720 --> 01:14:53.240]   It could have been but the use wasn't abandoned because what mr. Merwin was doing was renovating the property
+[01:14:53.240 --> 01:14:55.240]   That doesn't constitute an abandonment
+[01:14:55.240 --> 01:14:57.000]   I wasn't going that way
+[01:14:57.000 --> 01:15:02.460]   But what I'm saying it was a vacant and it could have been changed back. Oh sure it could have been it also could have been demolished
+[01:15:02.460 --> 01:15:08.840]   and utilized as open space if anybody wanted to do that as well but uh in terms of an abandonment
+[01:15:08.840 --> 01:15:14.480]   and that's a legal theory uh the use was never abandoned it has never been abandoned uh and if
+[01:15:14.480 --> 01:15:19.420]   you go back and my planner will talk about it because your award the the proofs that i've
+[01:15:19.420 --> 01:15:25.720]   submitted uh and you'll obviously have to evaluate them predate your zoning ordinance uh so that's
+[01:15:25.720 --> 01:15:30.500]   why we're seeking the certificate of non-conformity but yes to answer your question sure uh while it
+[01:15:30.500 --> 01:15:35.700]   being renovated yes it could have been converted to any use but the use was not abandoned and that's
+[01:15:35.700 --> 01:15:40.660]   a legal term i'm sure your attorney and and you know i'm well aware of what that means too that's
+[01:15:40.660 --> 01:15:45.700]   why i was already asking my professional but my point being it then it would have been confirming
+[01:15:45.700 --> 01:15:50.500]   we wouldn't need any variances or to even be before this board correct we wouldn't be in front
+[01:15:52.500 --> 01:15:58.740]   yeah exactly we we we will provide testimony from other individuals other than mr merwin as
+[01:15:58.740 --> 01:16:02.280]   as to their understanding as to this three-family history.
+[01:16:03.100 --> 01:16:03.340]   Okay.
+[01:16:03.700 --> 01:16:04.040]   Thank you.
+[01:16:04.080 --> 01:16:04.380]   I'll wait.
+[01:16:04.940 --> 01:16:05.880]   Can I ask?
+[01:16:05.940 --> 01:16:06.400]   Sure, go ahead.
+[01:16:07.900 --> 01:16:13.800]   On your document A-1, you have it dated November 9th, 2017.
+[01:16:15.620 --> 01:16:19.620]   That's the soonest that you could get for what this document shows?
+[01:16:21.500 --> 01:16:22.360]   The tax?
+[01:16:23.940 --> 01:16:25.800]   No, I'm not sure what that date means.
+[01:16:25.900 --> 01:16:32.440]   This is just a tax bill showing taxes for 2021, 2023, 2022.
+[01:16:33.040 --> 01:16:33.380]   All right.
+[01:16:33.460 --> 01:16:35.680]   Yeah, I don't know what that date of November 9th, 2017.
+[01:16:35.940 --> 01:16:37.560]   On your document A-2?
+[01:16:37.820 --> 01:16:38.060]   Yep.
+[01:16:39.580 --> 01:16:45.060]   Where it has 2020, the very top one.
+[01:16:46.180 --> 01:16:48.600]   Next to that is a column that says remarks.
+[01:16:49.380 --> 01:16:51.020]   Do we have any idea what the remarks were?
+[01:16:53.720 --> 01:16:58.920]   A2 is the bill from, or is the ledger from the OBM UA?
+[01:16:59.200 --> 01:17:00.200]   Is that what you're referring to?
+[01:17:00.820 --> 01:17:01.420]   Is this OBM?
+[01:17:02.440 --> 01:17:02.880]   Yes.
+[01:17:03.140 --> 01:17:03.480]   Yes.
+[01:17:04.840 --> 01:17:07.700]   I don't see where, where do you see remarks, Mr. Rizzo?
+[01:17:07.940 --> 01:17:13.380]   On all your columns, date, index, remarks?
+[01:17:13.540 --> 01:17:14.540]   I have no idea what those mean.
+[01:17:14.540 --> 01:17:15.180]   You don't know what that means?
+[01:17:15.180 --> 01:17:15.980]   Yeah, I don't know what that means.
+[01:17:15.980 --> 01:17:29.820]   And on A3, document A3, we have, in a drop-down list, it says a change on April 15, 2016.
+[01:17:30.640 --> 01:17:32.100]   Do we know what was changed?
+[01:17:33.780 --> 01:17:34.260]   No.
+[01:17:35.380 --> 01:17:36.780]   Not sure what was changed.
+[01:17:39.460 --> 01:17:40.560]   Where do you see that?
+[01:17:40.860 --> 01:17:41.040]   Yeah.
+[01:17:42.200 --> 01:17:43.940]   Oh, change, 4, 15, 16.
+[01:17:43.940 --> 01:17:44.260]   Yep.
+[01:17:45.260 --> 01:17:54.320]   On document A5, if I can, the number of stories, top left, residential description, number of stories, it's X'd out.
+[01:17:55.520 --> 01:18:00.580]   And there's a lot of handwritten numbers instead of it being printed numbers.
+[01:18:01.640 --> 01:18:03.660]   How come that doesn't say number of stories?
+[01:18:06.340 --> 01:18:07.800]   That I can't answer for you.
+[01:18:07.840 --> 01:18:10.540]   That's a document that was prepared by your tax assessor.
+[01:18:11.440 --> 01:18:14.300]   I don't know what the handwritten notations are.
+[01:18:15.100 --> 01:18:21.900]   Presumably, they may have been measurements, I'm not sure, square footage measurements.
+[01:18:22.180 --> 01:18:24.160]   But number of stories was something.
+[01:18:24.160 --> 01:18:28.940]   There was no additional story added to the property, if that's what you're alluding to.
+[01:18:29.080 --> 01:18:35.200]   It's saying residential description, residence class, number of stories, and it's crossed out.
+[01:18:36.160 --> 01:18:38.000]   I'm just wondering why it's crossed out.
+[01:18:38.160 --> 01:18:39.220]   I can't answer that.
+[01:18:39.320 --> 01:18:41.480]   This is a document going back to 1983.
+[01:18:41.940 --> 01:18:53.700]   42 years old so I wish I could give you an answer mr. Rizzo but I'm good now mr.
+[01:18:53.700 --> 01:19:01.020]   chairman anybody else yeah mr. sex okay thank you mr. chairman I'd like to call
+[01:19:01.020 --> 01:19:14.620]   up mr lieber mr lieber i think you've been previously sworn but why don't you give the
+[01:19:14.620 --> 01:19:19.180]   board the benefit of your professional qualifications and background give us your full name spell your
+[01:19:19.180 --> 01:19:27.500]   last yeah it's good evening mark m-a-r-c lieber l-e-b-e-r i'm over at east point engineering in
+[01:19:27.500 --> 01:19:33.080]   Marlboro. Mr. Lieber, if you could give the board the benefit of your
+[01:19:33.080 --> 01:19:38.160]   educational background and professional qualifications and licensing. Sure.
+[01:19:38.160 --> 01:19:42.440]   Graduated with a Bachelor of Science degree in Civil Engineering from Drexel
+[01:19:42.440 --> 01:19:47.960]   University. I completed the part-time MBA program at Rutgers Graduate School was
+[01:19:47.960 --> 01:19:55.280]   licensed in 2003 as an engineer. In 2005 I passed the New Jersey planning exam and
+[01:19:55.280 --> 01:20:02.380]   And in 2006, I was able to complete the New Jersey Certified Municipal Engineering Certificate Program.
+[01:20:03.140 --> 01:20:09.260]   Mr. Lieber has appeared before this board many times, and he is recognized as an expert in this field, and we'll do so again this evening.
+[01:20:09.640 --> 01:20:10.040]   Thank you.
+[01:20:10.300 --> 01:20:11.160]   Thank you, Mr. Chairman.
+[01:20:11.700 --> 01:20:19.120]   So, Mr. Lieber, I know that you're really testifying in a limited capacity this evening, since we are not making any site changes.
+[01:20:19.320 --> 01:20:25.940]   But obviously, you have been engaged to address the parking with respect to this property.
+[01:20:26.080 --> 01:20:28.600]   So if you could give the board the benefit of your analysis.
+[01:20:28.920 --> 01:20:30.860]   And I see you have some exhibits as well.
+[01:20:31.440 --> 01:20:32.980]   Yeah, I just have a one-page exhibit.
+[01:20:33.460 --> 01:20:36.640]   It's two color photos that were taken today of the property.
+[01:20:37.600 --> 01:20:38.800]   I'm just going to hand them out.
+[01:20:39.080 --> 01:20:39.300]   Okay.
+[01:20:40.060 --> 01:20:41.560]   And that would be A9?
+[01:20:42.020 --> 01:20:42.320]   Yes.
+[01:20:42.320 --> 01:20:42.800]   Okay.
+[01:20:49.320 --> 01:21:06.060]   Okay, Mr. Lieber, while A9 is being passed, if you can briefly describe what these two
+[01:21:06.060 --> 01:21:09.500]   photographs depict, when they were taken, I think you said today?
+[01:21:09.760 --> 01:21:09.940]   Yeah.
+[01:21:10.100 --> 01:21:10.720]   Thank you.
+[01:21:12.160 --> 01:21:15.500]   So the house is on the corner of McKinley.
+[01:21:17.860 --> 01:21:23.160]   McKinley Street, although it is a two-way street, it's a little narrow, but it's typical of the streets in this neighborhood.
+[01:21:24.420 --> 01:21:27.160]   Obviously, the main road is Bavia, which is shown in the bottom photo.
+[01:21:28.260 --> 01:21:33.100]   So this building has two frontages.
+[01:21:33.220 --> 01:21:33.920]   It's a corner lot.
+[01:21:34.540 --> 01:21:37.280]   And you might have heard earlier the lot's about 80 feet in depth.
+[01:21:37.280 --> 01:21:44.320]   that 80 feet is along mckinley and the width of approximately 35 is along bayview i had looked at
+[01:21:45.440 --> 01:21:51.440]   the documents that govern parking for different types of uses and i had written a letter
+[01:21:51.440 --> 01:21:58.800]   to the board which was dated september 8th updated on september 20th of 2023 that
+[01:21:59.760 --> 01:22:04.560]   based upon the it parking generation manual for a lower mid-rise apartment
+[01:22:05.360 --> 01:22:09.520]   there was no other similar use it's not a single family dwelling and it's not a duplex dwelling so
+[01:22:09.520 --> 01:22:16.240]   the next category would be an apartment building and a low-rise apartment building is four stories
+[01:22:16.240 --> 01:22:25.280]   or less and i found that for the generation of three units one bedroom each they calculate 1.4
+[01:22:25.280 --> 01:22:31.680]   parking spaces per unit which results in a total demand of 4.2 spaces for the property
+[01:22:32.960 --> 01:22:35.840]   And 4.2 would just be rounded down to 4.0.
+[01:22:37.240 --> 01:22:39.020]   Don't you have to round up?
+[01:22:40.640 --> 01:22:45.900]   They usually don't round up if it's 0.2 or less than 0.5 is rounded down.
+[01:22:46.480 --> 01:22:49.840]   Doesn't the manual say that you have to round up, the ITE manual?
+[01:22:51.180 --> 01:22:54.640]   I know, like, in other governing documents, for example,
+[01:22:54.740 --> 01:22:57.700]   RSI says any fraction 0.5 or less is disregarded.
+[01:22:59.400 --> 01:23:01.780]   But my opinion would be it's four spaces.
+[01:23:02.960 --> 01:23:16.840]   I mean for parking, typically I round up even if it's like 0.1 or 0.5, because you can't have like a 0.1 or 0.5 parking space, so I would just say five parking spaces.
+[01:23:19.060 --> 01:23:28.600]   For every other calculation, we definitely, if it's less than 0.5, I round it down, whereas above 0.5, I round it up.
+[01:23:28.600 --> 01:23:34.180]   However, for parking, typically for all reviews, we have taken the whole number.
+[01:23:35.700 --> 01:23:36.180]   Okay.
+[01:23:36.940 --> 01:23:43.660]   So it sounds like we're going to be needing five spaces then to address the comment.
+[01:23:43.840 --> 01:23:48.820]   But what I wanted to show you in the pictures is that something that's very common on McKinley
+[01:23:48.820 --> 01:23:53.940]   is a lot of the houses have an area parallel to the street that has been notched out of
+[01:23:53.940 --> 01:23:55.400]   the road to accommodate vehicles.
+[01:23:55.940 --> 01:24:01.640]   In this particular picture, there are three cars shown in that space along the front of this building.
+[01:24:03.140 --> 01:24:05.380]   Physically, we could probably fit four cars.
+[01:24:06.380 --> 01:24:08.380]   Practically, I would say that's three spaces.
+[01:24:09.380 --> 01:24:15.260]   But we also have the opportunity to fit another space in front on Bayview, which would get us four on-street spaces.
+[01:24:16.160 --> 01:24:24.680]   Now, there is a sign that is posted on the corner that presents one parking restriction that says its parking is permitted with a permit.
+[01:24:25.220 --> 01:24:29.040]   So I gather you go to the clerk and you apply for a permit and you can park on the street there.
+[01:24:29.100 --> 01:24:34.620]   There are other cars parked on the streets and there are also houses in the area that rely on on-street parking.
+[01:24:35.080 --> 01:24:41.740]   The only thing I did want to add is the fact that given the history of this building and the three-bedroom use
+[01:24:41.740 --> 01:24:45.840]   and the fact that on-street parking is the only available parking,
+[01:24:45.940 --> 01:24:49.920]   there doesn't seem to be an issue either presently or I imagine in the past,
+[01:24:49.960 --> 01:24:53.440]   as you're going to hear from there are some neighbors here tonight,
+[01:24:53.540 --> 01:24:57.900]   that whether or not there is on-street or off-street parking, it didn't seem to be an issue.
+[01:24:58.580 --> 01:25:00.080]   So, really, nothing's changing.
+[01:25:01.440 --> 01:25:05.140]   At some point, someone had created these spaces that are all on the side of the road,
+[01:25:05.200 --> 01:25:10.140]   which is obviously a benefit and a convenience, so that cars can be parked on the side.
+[01:25:11.020 --> 01:25:15.860]   But my opinion would be that with that configuration and the frontage on Bayview,
+[01:25:15.860 --> 01:25:17.600]   you can easily accommodate four cars.
+[01:25:19.360 --> 01:25:23.660]   Mr. Lieber, let me just ask you a couple follow-up questions with respect to that.
+[01:25:24.040 --> 01:25:26.600]   We're not proposing any new construction here, is that correct?
+[01:25:26.900 --> 01:25:27.500]   That is correct.
+[01:25:27.640 --> 01:25:34.560]   All right, so basically we're asking for, we're attempting to satisfy the parking, but
+[01:25:34.560 --> 01:25:38.940]   in terms of the RSIS, that really wouldn't apply because we're not doing any new construction.
+[01:25:39.680 --> 01:25:45.760]   If you were preparing a brand new plan for development for residential use, our fallback
+[01:25:45.760 --> 01:25:51.960]   is usually RSIS, but I also rely on the ITE Parking Generation Manual, which is a governing
+[01:25:51.960 --> 01:25:55.600]   document when it comes to calculating parking for different uses.
+[01:25:57.020 --> 01:26:04.440]   And even if you're, so I know if you look at Exhibit A9, and by the way, Exhibit A9
+[01:26:04.440 --> 01:26:10.560]   shows the location of the three exterior gas and electric panels, is that correct?
+[01:26:11.200 --> 01:26:13.340]   Yeah, they happen to be there, yeah.
+[01:26:13.340 --> 01:26:15.080]   All right, they happen to be at the corner of the house there.
+[01:26:15.520 --> 01:26:22.960]   But looking on McKinley, right now there are three cars parked there.
+[01:26:22.960 --> 01:26:30.020]   And there appears to be room for a smaller car, maybe a compact car, next to that minivan.
+[01:26:30.160 --> 01:26:30.640]   Is that correct?
+[01:26:31.900 --> 01:26:32.140]   Yeah.
+[01:26:32.460 --> 01:26:32.760]   Okay.
+[01:26:33.120 --> 01:26:36.980]   And if I go over to Bayview, there's a fire hydrant on the corner.
+[01:26:37.120 --> 01:26:40.040]   Obviously, we've got to protect 10 feet from that fire hydrant.
+[01:26:40.520 --> 01:26:44.040]   And then there's a sign, which is not really that legible,
+[01:26:44.200 --> 01:26:48.420]   but I think you've indicated that that sign says resident permit parking only?
+[01:26:48.900 --> 01:26:49.160]   Yes.
+[01:26:49.320 --> 01:26:49.580]   All right.
+[01:26:49.820 --> 01:26:53.240]   So another vehicle could be parked there for someone who resides in this house.
+[01:26:53.700 --> 01:26:57.640]   Yeah, there are cars that do park on that side of Bayview presently.
+[01:26:57.640 --> 01:26:58.080]   Okay.
+[01:26:58.720 --> 01:27:02.260]   And you had an opportunity to drive up and down McKinley.
+[01:27:03.320 --> 01:27:06.000]   Did you see cars parked on the street on McKinley?
+[01:27:06.560 --> 01:27:08.240]   On this side of the street.
+[01:27:08.260 --> 01:27:09.220]   On the right side of the street?
+[01:27:09.360 --> 01:27:09.520]   Yeah.
+[01:27:09.600 --> 01:27:09.840]   Okay.
+[01:27:10.120 --> 01:27:10.340]   All right.
+[01:27:10.520 --> 01:27:16.800]   Mr. Chairman, I don't have any further questions at this point of Mr. Lieber.
+[01:27:16.800 --> 01:27:17.800]   Ms. Watson.
+[01:27:17.800 --> 01:27:24.740]   So Mr. Lieber, I'm pretty certain that you have done, you've walked around the neighborhood,
+[01:27:24.740 --> 01:27:25.740]   right?
+[01:27:25.740 --> 01:27:32.680]   Did you see any other homes that do not have parking?
+[01:27:32.680 --> 01:27:38.920]   Or did you come across any homes where you have just the one driveway space without a
+[01:27:38.920 --> 01:27:50.800]   garage where there is parking yes I I had other pictures which I didn't print
+[01:27:50.800 --> 01:28:03.580]   out let me let me help you here oh because I just this had come up when the
+[01:28:03.580 --> 01:28:09.800]   The application was submitted as well and a waiver was requested for a traffic impact
+[01:28:09.800 --> 01:28:11.200]   statement.
+[01:28:11.200 --> 01:28:15.180]   And I just want to probably help the board or just guide them.
+[01:28:15.180 --> 01:28:23.060]   In the past seven, eight years that I'm working here, the zoning board has come across numerous
+[01:28:23.060 --> 01:28:26.860]   applications that were in the harbor area.
+[01:28:26.860 --> 01:28:35.400]   And majority of the parcels in the harbor area are 2,000 square feet or 2,500 square feet.
+[01:28:35.740 --> 01:28:44.100]   And I say that because the entire area is zoned for R5, which is a minimum of 5,000 square feet.
+[01:28:44.100 --> 01:28:52.200]   If it's a 5,000 square feet lot, you can easily have a garage, a space in the garage and a space in the driveway.
+[01:28:52.620 --> 01:29:06.000]   When you have lot sizes or a land use pattern that is so compact and where the development is more bungalow style, there is limited room for parking.
+[01:29:06.000 --> 01:29:17.880]   And in the last seven, eight years that we have approved newer construction, we ensure that there is at least one parking space on the site within the driveway.
+[01:29:18.220 --> 01:29:21.720]   And I say that because those are single family homes.
+[01:29:22.100 --> 01:29:25.560]   It could be occupied by a couple with kids.
+[01:29:25.820 --> 01:29:27.080]   It could be just a couple.
+[01:29:27.200 --> 01:29:28.700]   It could be a couple with two kids.
+[01:29:30.020 --> 01:29:37.320]   But the parking in that area has worked out on its own with just one parking.
+[01:29:37.320 --> 01:29:49.060]   We have reviewed single-family homes that RSIs would require 2.5 or 3 parking spaces with just an allowed one parking space.
+[01:29:49.600 --> 01:29:58.060]   This home from the testimony that was provided and the proofs that were provided has been a three-family home.
+[01:29:58.600 --> 01:30:13.880]   And I want to know from you, have you ever, or Mr. Mervyn, have you ever received complaints that the tenants or there has been issues with parking in that on McKinley or Bayview?
+[01:30:13.880 --> 01:30:35.420]   Mr. Merwin doesn't have any tenants at this point. Certainly he's lived in the neighborhood. I don't think that there really have been any complaints about parking. I'm sure Mr. Merwin would indicate that. And I know there are some residents here as well who will talk during the public portion who could probably echo the same thoughts. I don't know if Mr. Lieber wants to respond if he can.
+[01:30:35.420 --> 01:30:42.340]   You know, when I originally looked at this application, you know, and I did put together the traffic assessment, because originally we did ask for a waiver.
+[01:30:43.880 --> 01:30:48.040]   And only because at the surface, I figured, well, what's the point of the traffic assessment?
+[01:30:48.580 --> 01:30:49.620]   The building's there.
+[01:30:50.160 --> 01:31:01.320]   And then when I wrote this report, and then we're preparing for tonight's meeting, it really occurred to me that, like, the most important thing about the application is that we're not here asking to construct a three-family unit on the corner.
+[01:31:02.080 --> 01:31:03.400]   This has always been here.
+[01:31:03.760 --> 01:31:11.660]   And if you go back maybe 20 or 30 years in the record, there weren't any parking spaces at all in front of this property.
+[01:31:12.100 --> 01:31:18.200]   Someone had added these parking spaces similar to where they were added along the other houses on the street that had the same exact issue.
+[01:31:19.060 --> 01:31:27.520]   So when I started to put together, you know, the testimony for tonight, it seemed obvious that nothing's really changing.
+[01:31:28.760 --> 01:31:38.120]   You know, what may have happened 30 or 40 years ago, if it was three one-bedroom units, is the way it is today and the way it hopefully will be tomorrow.
+[01:31:39.180 --> 01:31:51.480]   And whether or not we physically have four or five parking spaces in a parking lot that's off the street is really not an issue because, as your own planner stated, that in this area, yes, things are compact.
+[01:31:51.480 --> 01:31:55.940]   And I agree there's a lot of undersized lots, but things have just kind of been worked out on their own,
+[01:31:55.980 --> 01:31:59.700]   and there's no guarantee that this building will ever generate a need for five cars.
+[01:32:00.480 --> 01:32:05.960]   But, you know, even if it does and there has to be four cars parked on the street or one car parked in the front,
+[01:32:06.000 --> 01:32:09.000]   it's not unusual for this neighborhood that there are cars parked on the street.
+[01:32:10.280 --> 01:32:11.840]   Okay. Thank you, Mr. Lieber.
+[01:32:12.600 --> 01:32:14.660]   Mr. Chairman, I don't have any further questions of Mr. Lieber.
+[01:32:15.380 --> 01:32:16.320]   You have nothing else?
+[01:32:17.360 --> 01:32:17.920]   I do.
+[01:32:17.920 --> 01:32:20.920]   I have a question.
+[01:32:21.480 --> 01:32:29.120]   on a9 which is a9 a9 is your is the home photo yeah the top photo the three vehicles that are
+[01:32:29.120 --> 01:32:35.100]   parked yeah it appears that the three vehicles are parked on the grass and if there was parking
+[01:32:35.100 --> 01:32:40.780]   on both sides of the street i don't think a vehicles are a truck a fire truck i think it's
+[01:32:40.780 --> 01:32:46.560]   going to be a very tight squeeze you stated that you wanted to have room for another car to go in
+[01:32:46.560 --> 01:32:54.120]   front to negotiate a turn i i don't believe it's you have adequate adequate spacing mr i think the
+[01:32:54.120 --> 01:32:59.560]   the those cars are not parked on the street they're they're parked on that notched in area
+[01:32:59.560 --> 01:33:04.960]   that is obviously so now you're parking on the grass well i don't know if it's grass or it's
+[01:33:04.960 --> 01:33:09.040]   compact you're facing the wrong way i mean there's a couple of things there's a couple of things that
+[01:33:09.040 --> 01:33:14.540]   but i guess the point of that photograph is there is room to squeeze four cars there if necessary
+[01:33:14.540 --> 01:33:16.740]   But now you're going up and down that block.
+[01:33:16.980 --> 01:33:18.840]   If somebody went on the other side of the street,
+[01:33:19.000 --> 01:33:22.500]   there's no way that two cars are going to be able to pass each other on that street
+[01:33:22.500 --> 01:33:25.660]   with cars parked on both sides of the street, in my opinion.
+[01:33:26.060 --> 01:33:28.780]   Mr. Lieber, let me just as a follow-up to Mr. Izzo's question.
+[01:33:30.020 --> 01:33:33.200]   Cars do park on the street on McKinley.
+[01:33:34.100 --> 01:33:37.800]   These parking spaces here are off-street parking spaces.
+[01:33:37.800 --> 01:33:38.320]   Is that correct?
+[01:33:38.700 --> 01:33:38.820]   Yeah.
+[01:33:38.940 --> 01:33:41.800]   I mean, the situation that goes on on this street is that
+[01:33:41.800 --> 01:33:49.080]   each homeowner has notched out of whatever their property along the road is to park
+[01:33:49.080 --> 01:33:56.260]   so the cars are not actually parked on the street now whether or not these cars were parked there
+[01:33:56.260 --> 01:34:01.320]   they were were whether or not these cars were or were not parked in that particular spot in this
+[01:34:01.320 --> 01:34:06.760]   photo doesn't change the traffic pattern on the street because they're not in the asphalt
+[01:34:06.760 --> 01:34:11.480]   so it's not like they're parked on the edge of the asphalt and there's someone else on the other
+[01:34:11.480 --> 01:34:15.340]   side of the asphalt and only one car can get through so they're making their own room well
+[01:34:15.340 --> 01:34:18.540]   that's what everybody's been doing on the street but we're not here for everybody we're here for
+[01:34:18.540 --> 01:34:24.600]   mr merwin now we understand that and mr lieber certainly if the board puts a condition on that
+[01:34:24.600 --> 01:34:30.060]   they wanted this to be asphalted we could we could do that certainly yeah i mean i just wanted to be
+[01:34:30.060 --> 01:34:36.100]   clear that these cars are not parked on the street these are on mr merwin's property they won't be
+[01:34:36.100 --> 01:34:41.360]   able to fit on the street yeah but we're willing to certainly if it needs to be paved we'll
+[01:34:41.360 --> 01:34:48.160]   certainly pave it. It's not an issue. Also, with that photo, I see some panel, the solar panels on
+[01:34:48.160 --> 01:34:55.280]   the roof. Yeah. When he applies for the solar panels, does he have to, when the company comes
+[01:34:55.280 --> 01:34:59.580]   to install them, do they write down if it's a one-family house, a two-family house, a three-family
+[01:34:59.580 --> 01:35:05.620]   house, who gets charged for the electric? Yeah, well, we're getting charged. We're getting three
+[01:35:05.620 --> 01:35:12.080]   bills from jcp and l so we have three meters all right and i'm not sure mr merwin maybe could answer
+[01:35:12.080 --> 01:35:18.060]   that but i'm not sure how the solar is working all right thank you and the driveway i'm sorry
+[01:35:18.060 --> 01:35:27.120]   the bottom picture the driveway is mr warren no no no that's the neighbor property okay thank you
+[01:35:27.120 --> 01:35:34.080]   yep i have a question for mr lieber yes um so how how wide is this front yard where you're saying
+[01:35:34.080 --> 01:35:41.440]   another car can go you mean on bay view yeah on bay view there's about 35 feet of frontage there
+[01:35:41.440 --> 01:35:50.080]   which doesn't include the radius on the corner 35 feet just to the right of the stairs
+[01:35:50.080 --> 01:35:57.140]   it's well you could see where the building okay so the building's two feet the building's two
+[01:35:57.140 --> 01:36:03.620]   feet off that lot line so you know imagine uh the edge of their driveway is on the line
+[01:36:03.620 --> 01:36:06.760]   So you're saying he can park a car right there in the grass?
+[01:36:07.460 --> 01:36:09.200]   No, no, you could literally park on the asphalt.
+[01:36:11.360 --> 01:36:13.640]   Bayview is like a normal width.
+[01:36:14.620 --> 01:36:15.560]   Bayview is a one-way.
+[01:36:16.040 --> 01:36:18.380]   No, but the width is normal.
+[01:36:18.660 --> 01:36:20.100]   In other words, it's not a narrow road.
+[01:36:20.440 --> 01:36:21.540]   It's a normal road?
+[01:36:21.720 --> 01:36:24.060]   That's what was my next question because that's what I'm asking.
+[01:36:24.240 --> 01:36:27.380]   Will he like – because on the side parking,
+[01:36:27.480 --> 01:36:29.760]   you can clearly see they're not completely in the dirt.
+[01:36:30.260 --> 01:36:36.340]   but wheels on the side in this picture are still touching the pavement that's why i was asking about
+[01:36:36.340 --> 01:36:43.700]   the um width of the driveway if a car could get totally in yeah do you understand what i'm saying
+[01:36:43.700 --> 01:36:48.900]   like the width of a car wouldn't be on the road on bay on bayfield no the car would be on the
+[01:36:48.900 --> 01:36:53.860]   asphalt but i think you know if you look at a standard garage it's usually 20 feet in depth
+[01:36:53.860 --> 01:36:59.780]   or a parking stall at you know the mall is 18 feet in depth the front of this property has 35 feet so
+[01:36:59.780 --> 01:37:05.860]   there's ample length to accommodate you know a vehicle park on bayview yeah there are other cars
+[01:37:05.860 --> 01:37:17.220]   there okay thank you that's it anybody on my right ms andrews
+[01:37:22.180 --> 01:37:26.740]   i'm sorry yes i was uh i drove by yesterday quite a few times
+[01:37:28.980 --> 01:37:35.460]   i'm sorry that's what i thought i had was loud enough uh i drove by there and um i don't know
+[01:37:35.460 --> 01:37:41.060]   when you took this picture but there were quite a few cars and as you know the street here is
+[01:37:41.060 --> 01:37:48.100]   relatively narrow yeah if you have cars on both sides yeah mckinley is a narrow street yeah well
+[01:37:48.100 --> 01:37:56.740]   it's when and there are no sidewalks it's just the grass uh i i see a big problem with the parking
+[01:37:56.740 --> 01:38:02.020]   i'll be perfectly honest with you and i didn't just go by one time we were there from about 4 30
+[01:38:02.020 --> 01:38:06.980]   till about quarter after five driving around through the area to see what the traffic pattern
+[01:38:06.980 --> 01:38:13.780]   was like and as you know this on the other side of this road here there is no parking they just
+[01:38:13.780 --> 01:38:22.980]   have the guard rails because it's the one way and um 30 40 years ago everyone didn't have two cars
+[01:38:22.980 --> 01:38:29.860]   in a family most people didn't we can't go by what was 30 or 40 years ago and and put it to today
+[01:38:29.860 --> 01:38:34.740]   where you have these are mostly single-family homes i didn't see any that i would say were
+[01:38:34.740 --> 01:38:41.620]   a multiple family home i saw nothing today if you have a 16 17 18 year old they usually have their
+[01:38:41.620 --> 01:38:48.580]   own car and that's another space and if you have more than one child that can sometimes be two cars
+[01:38:48.580 --> 01:38:51.980]   because commuting is not the easiest in this area.
+[01:38:52.200 --> 01:38:54.880]   In a one-bedroom apartment, though, you're not going to have a teenager.
+[01:38:55.100 --> 01:38:57.520]   But a one-bedroom apartment can accommodate two people.
+[01:38:57.620 --> 01:39:02.360]   Two times three apartments is six people, and six people can be six cars.
+[01:39:03.320 --> 01:39:07.340]   I know you're saying 4.5, but in the real world,
+[01:39:08.340 --> 01:39:14.200]   my daughter is in a very small home in Seattle, much smaller than this.
+[01:39:14.520 --> 01:39:18.020]   There's four cars because there's a truck, there are two cars,
+[01:39:18.120 --> 01:39:21.540]   And that's just two people that drive, not counting a youngster.
+[01:39:22.280 --> 01:39:25.700]   So I see a very serious parking problem here.
+[01:39:32.120 --> 01:39:36.840]   I'm looking at Google Maps, and the area is a unique area.
+[01:39:37.180 --> 01:39:39.500]   You know, it's very condensed and small.
+[01:39:40.380 --> 01:39:42.820]   And it's the whole area.
+[01:39:43.180 --> 01:39:47.100]   You know, I have to admit that there's parking on the grass and what have you.
+[01:39:47.560 --> 01:39:52.400]   You know, I don't know how you, do we go forward to correct this, you know, then we do.
+[01:39:53.100 --> 01:39:55.540]   Otherwise, then you got to correct everybody.
+[01:39:55.780 --> 01:39:59.400]   You know, everybody's parking and in little coves.
+[01:39:59.780 --> 01:40:02.000]   I mean, at least that's what this is showing me.
+[01:40:02.260 --> 01:40:03.620]   It's very narrow.
+[01:40:03.620 --> 01:40:05.100]   I mean, should it be corrected?
+[01:40:05.340 --> 01:40:06.060]   It should be.
+[01:40:06.460 --> 01:40:08.840]   But it's everyone else is doing it, too.
+[01:40:09.240 --> 01:40:11.960]   You know, then we have to, you know, address that.
+[01:40:12.560 --> 01:40:17.120]   I mean, I'm looking at this could be, I don't know when this was taken, but they're on the
+[01:40:17.120 --> 01:40:23.380]   grass and it seems to be a pattern i don't know i'm just saying you know i don't want to cherry
+[01:40:23.380 --> 01:40:31.560]   pick but i don't know i mean i agree with you roseanne you know because you can't say you know
+[01:40:31.560 --> 01:40:38.060]   four cars are going to accommodate you know a three apartment dwelling you know it's just not
+[01:40:38.060 --> 01:40:45.320]   going to happen you know my sister has a single family house with three rooms bedrooms and her son
+[01:40:45.320 --> 01:40:50.220]   just is a car enthusiast, you know, and they're in her driveway, and he's got three, he's got three
+[01:40:50.220 --> 01:40:55.900]   cars. So he works on them, he likes it, you know, so, you know, it could, it's a problem, it's going
+[01:40:55.900 --> 01:41:01.500]   to be a problem, but again, the whole area is like that, so I don't know what to do. That's just me.
+[01:41:01.600 --> 01:41:10.200]   I'm being very honest, you know, what do you do, you know, and that's it. Mr. Sachs, have we
+[01:41:10.200 --> 01:41:19.220]   to determine whether we have a D variance here or not? Well, I'm going to request, my first vote
+[01:41:19.220 --> 01:41:23.640]   is going to be for a certificate of nonconformity because I'm seeking the grandfathering. And
+[01:41:23.640 --> 01:41:28.860]   depending on the vote that you take on that, then I would ask for a vote on the D. My planner is
+[01:41:28.860 --> 01:41:32.960]   going to provide the proofs for both. Okay. So my planner will provide the proofs for the D.
+[01:41:33.340 --> 01:41:37.580]   All right. I just wanted to see which way we were going on that. And let me just respond to the
+[01:41:37.580 --> 01:41:43.300]   concerned about what's going on in this neighborhood. And I'll ask it as a question to Mr. Lieber.
+[01:41:43.980 --> 01:41:50.300]   So again, we're not doing any new construction here. Correct. We're seeking to legitimize,
+[01:41:50.300 --> 01:41:55.960]   for lack of a better term, a three-family use that has been here for decades. Yeah.
+[01:41:56.820 --> 01:42:04.200]   So we don't have a requirement to provide additional parking or any parking, quite frankly.
+[01:42:04.440 --> 01:42:10.600]   However, in your analysis, because we are concerned about parking in this neighborhood,
+[01:42:10.600 --> 01:42:16.180]   under the ITE standards, you've indicated it's 4.2.
+[01:42:16.180 --> 01:42:21.620]   I respectfully disagree that I think you round it up, I think you round it down, all right?
+[01:42:21.620 --> 01:42:29.980]   But in any event, we have four parking spaces on McKinley, which can be parked off street
+[01:42:29.980 --> 01:42:37.420]   parking entirely on mr merwin's property and then we can enable one parking space on bayview
+[01:42:37.420 --> 01:42:44.220]   because we know that the how the lot frontage is 35 feet and we know that looking at the survey
+[01:42:48.620 --> 01:42:55.820]   the driveway for the adjacent house is about uh two feet off of the pro off of uh right off of
+[01:42:55.820 --> 01:43:02.620]   the building here so that and we know that if we look at the distance from the side of the house
+[01:43:02.620 --> 01:43:09.340]   to mckinley at the rear at 6.4 feet and at the front probably closer to maybe eight feet all
+[01:43:09.340 --> 01:43:17.980]   right so if i take eight feet and two feet that is uh 10 feet that leaves me 25 feet of available
+[01:43:17.980 --> 01:43:26.860]   space to park on bay view your normal your normal shopping center parking space is 18 9 by 18 yeah
+[01:43:26.860 --> 01:43:32.700]   i mean the spot fits and it's allowed because the sign permits that parking all right so not to
+[01:43:32.700 --> 01:43:38.140]   belabor the point but in your professional opinion based on the ite standards even if we go with the
+[01:43:38.140 --> 01:43:44.140]   higher number of five we are satisfying that is that correct yeah okay i have nothing further mr
+[01:43:44.140 --> 01:43:49.820]   chairman all right go ahead i just have one more question what if in the front yard
+[01:43:49.820 --> 01:43:55.420]   to the right of the porch instead of parking on bay view he did notch out just like he did on the
+[01:43:55.420 --> 01:44:01.020]   side of the house for a car we we could do that the only change that would be needed is that
+[01:44:01.020 --> 01:44:06.460]   the porch the stairs would have to go down parallel to the wall of the house
+[01:44:07.820 --> 01:44:12.700]   in other words we'd have to rotate the stairway so that it doesn't conflict with the space
+[01:44:14.140 --> 01:44:20.080]   is it a possibility i mean because then you don't even have anyone on bayview which is an issue
+[01:44:20.080 --> 01:44:24.780]   because it is a narrow road even when you're going two cars past i've been there a hundred times so
+[01:44:24.780 --> 01:44:29.560]   what you're suggesting is i'm looking at the survey towards the right yeah right you have
+[01:44:29.560 --> 01:44:35.680]   more than eight and a half feet and the neighbor's driveway we have that front yard and you have
+[01:44:35.680 --> 01:44:40.820]   that little lawn that's kind of useless to me yeah i mean what would happen if that was not
+[01:44:40.820 --> 01:44:45.100]   out he would never have to park on Bayview excuse me and you got the stairs
+[01:44:45.100 --> 01:44:51.180]   with Google Maps that even a car has a has the tires on the step so yeah that
+[01:44:51.180 --> 01:44:55.700]   could be that could be you know that could work if you eliminate those maybe
+[01:44:55.700 --> 01:45:00.800]   those two steps and put a spot there I don't disagree with that and I've spoken
+[01:45:00.800 --> 01:45:04.280]   to mr. Merwin and if that would be one of the conditions that the board would
+[01:45:04.280 --> 01:45:09.320]   impose he would comply I think you've got five spaces I think mark what can be
+[01:45:09.320 --> 01:45:19.520]   done is the steps right could be parallel to Bayview but entering from the McKinley side so
+[01:45:19.520 --> 01:45:28.040]   that's the direction your driveway is away from the intersection and you get a parking spot right
+[01:45:28.040 --> 01:45:33.660]   there to the right if you're looking at the picture to the right and that way your parking
+[01:45:33.660 --> 01:45:35.740]   is not close to the intersection
+[01:45:35.740 --> 01:45:37.580]   and you get an additional space.
+[01:45:38.340 --> 01:45:39.820]   I would tell you personally,
+[01:45:40.200 --> 01:45:42.120]   like the way these cars are parking on Google,
+[01:45:42.280 --> 01:45:43.960]   I would never park my car like that.
+[01:45:44.040 --> 01:45:45.200]   You're halfway in the road.
+[01:45:45.380 --> 01:45:46.520]   Yeah, because actually,
+[01:45:46.960 --> 01:45:47.740]   if you look at,
+[01:45:47.900 --> 01:45:48.800]   if you walk through,
+[01:45:48.940 --> 01:45:51.500]   most of the people are parking half on the lawn
+[01:45:51.500 --> 01:45:52.740]   and half on the roadway.
+[01:45:53.060 --> 01:45:55.880]   Instead, why not create at least a parking stop?
+[01:45:57.060 --> 01:45:58.420]   In other words, we can do that.
+[01:45:58.880 --> 01:46:00.320]   I mean, at least the owner
+[01:46:00.320 --> 01:46:02.940]   could have his own parking stop, right?
+[01:46:02.940 --> 01:46:09.720]   Mr. Chairman, hold up.
+[01:46:10.060 --> 01:46:10.860]   Mr. Dasty has something.
+[01:46:13.600 --> 01:46:14.280]   Mr. Lieber?
+[01:46:15.560 --> 01:46:15.820]   Oh, yeah.
+[01:46:17.220 --> 01:46:22.200]   On the top photo, do you know where that white door goes to?
+[01:46:22.940 --> 01:46:26.300]   On the first floor, and it's to the left of the building?
+[01:46:26.940 --> 01:46:28.180]   It's for the upstairs apartments.
+[01:46:29.480 --> 01:46:30.500]   That's the upstairs apartment.
+[01:46:31.500 --> 01:46:32.520]   That's the upstairs apartment.
+[01:46:32.940 --> 01:46:40.300]   The only thing I'm just looking at here is if we make the stairs go out toward McKinley,
+[01:46:40.300 --> 01:46:41.540]   there's a basement window there.
+[01:46:41.540 --> 01:46:48.080]   if the steps came down
+[01:46:48.080 --> 01:46:48.760]   in this direction
+[01:46:48.760 --> 01:46:53.460]   I think we can accommodate
+[01:46:53.460 --> 01:46:55.520]   the way it is right now
+[01:46:55.520 --> 01:47:02.200]   yeah
+[01:47:02.200 --> 01:47:04.340]   work
+[01:47:04.340 --> 01:47:06.720]   all right
+[01:47:06.720 --> 01:47:09.320]   Mr. Rizzo was next and you'll be next
+[01:47:09.320 --> 01:47:11.500]   on that bottom
+[01:47:11.500 --> 01:47:19.540]   On the bottom photo, talking about the parking in the front, you have this sign that says you need a permit.
+[01:47:20.100 --> 01:47:25.440]   Is it going to be hard or easy for him, for people, to apply for a permit parking?
+[01:47:26.620 --> 01:47:30.860]   Well, actually, if we put the space now on our property, it's not going to be parking.
+[01:47:31.600 --> 01:47:32.960]   The permit doesn't even apply anymore.
+[01:47:33.040 --> 01:47:33.260]   Right.
+[01:47:34.180 --> 01:47:35.400]   You're going to fit the whole car in that?
+[01:47:36.420 --> 01:47:37.340]   Are they for real?
+[01:47:37.340 --> 01:47:38.660]   I have them in my development.
+[01:47:39.040 --> 01:47:41.220]   I think it's to deter.
+[01:47:41.500 --> 01:47:43.280]   Ms. Andrews, go ahead. You were next.
+[01:47:43.420 --> 01:47:46.760]   I just wanted to just say, I'm looking at this picture.
+[01:47:46.920 --> 01:47:50.640]   I don't know which car is Mr. Merwin, but there are no tenants there.
+[01:47:50.700 --> 01:47:57.620]   So none of these cars that are there, they don't, so I really don't see how you have three on his property.
+[01:47:58.120 --> 01:48:00.500]   And then one in the front. I don't see four cars.
+[01:48:00.540 --> 01:48:02.980]   And we're not going for five, just four.
+[01:48:03.800 --> 01:48:08.860]   As I said, I don't know which car is Mr. Merwin, but the cars that are parked here behind there,
+[01:48:08.860 --> 01:48:11.160]   I don't see enough space for three cars here.
+[01:48:11.500 --> 01:48:16.980]   one two three i don't well i think it's you know what unfortunately it's kind of difficult to look
+[01:48:16.980 --> 01:48:23.060]   at it from this perspective but there is room for four parking spaces there certainly three but we
+[01:48:23.060 --> 01:48:27.920]   could probably squeeze a compact car in there as well but i think if we go with the suggestion
+[01:48:27.920 --> 01:48:34.580]   that ms chevalier has indicated we'll pick up an additional parking space you know there's there's
+[01:48:34.580 --> 01:48:39.540]   no one parking on the street and we'll be further enough far away enough from the hydrant oh yeah
+[01:48:39.540 --> 01:48:45.540]   10 foot yeah yeah all we need uh again i'll i'll acquit you know if the average parking
+[01:48:45.540 --> 01:48:51.940]   space in a shopping center is you know nine by 20 we've got enough room for that i hope nobody has
+[01:48:51.940 --> 01:49:01.300]   a graduation party i don't think so thank you the only thing i will say is that the the lawrence
+[01:49:01.300 --> 01:49:09.220]   harbor is a unique area of the township and people have existed there after its status probably left
+[01:49:09.220 --> 01:49:15.580]   bungalows going back to I don't know when 1920s and they've survived living
+[01:49:15.580 --> 01:49:20.540]   in undersized lots and undersized homes we've had many come before this board
+[01:49:20.540 --> 01:49:28.300]   for expansion of their homes and try to use every last inch of lot size because
+[01:49:28.300 --> 01:49:31.780]   none of them are in compliance there there are pre-existing non-conformities
+[01:49:31.780 --> 01:49:38.660]   so I don't think that those people that live there I should say I think that
+[01:49:38.660 --> 01:49:46.020]   those people that live there have been dealing with this situation since their birth. Uh, I didn't
+[01:49:46.020 --> 01:49:51.060]   know, but Mr. Merwin put on the record that he was born there. So his family probably has existed
+[01:49:51.060 --> 01:49:57.760]   there and probably people that he grew up with still live there. So I think in that area, people
+[01:49:57.760 --> 01:50:05.860]   get used to the parking. They get used to whose, whose spot is that and whose spot is mine. And I'm
+[01:50:05.860 --> 01:50:12.040]   And while it's not delineated, it's a courtesy, and it's the right that that belongs to this
+[01:50:12.040 --> 01:50:12.300]   house.
+[01:50:12.760 --> 01:50:18.040]   So it's not unusual that homes don't have parking spots, and I think that's a bulk that has
+[01:50:18.040 --> 01:50:22.020]   really nothing to do with what you're asking for until we vote on the bulks.
+[01:50:22.520 --> 01:50:26.860]   So I would hope that we would move on and we see where we're going with this.
+[01:50:27.480 --> 01:50:31.960]   And I'm sure, I guess, that some of the people in the audience are here for this matter,
+[01:50:32.200 --> 01:50:33.960]   so certainly we'd want to hear from them as well.
+[01:50:33.960 --> 01:50:34.720]   Thank you, Mr. Chairman.
+[01:50:34.920 --> 01:50:39.880]   So, absent any other questions, and of course, we can recall Mr. Lieber should we need him.
+[01:50:39.880 --> 01:50:46.040]   Thank you, Mr. Lieber. Thank you. Mr. Chairman, I have one more witness who is Colleen McGurk,
+[01:50:46.040 --> 01:50:54.200]   who is our professional planner. Ms. McGurk, if you could state your name for the record and spelling it.
+[01:50:56.360 --> 01:51:04.120]   Colleen McGurk, C-O-L-L-E-N-M-C-G-U-R-K. Good evening, board members. Good evening. Ms. McGurk,
+[01:51:04.120 --> 01:51:08.580]   if you could give the board the benefit of your professional background and licensing.
+[01:51:09.100 --> 01:51:13.500]   I received a master's in urban planning from Boston University in 1996.
+[01:51:14.500 --> 01:51:18.580]   Most of my experience was from the municipal end as a planner for municipalities.
+[01:51:19.140 --> 01:51:23.380]   I opened my company in 2019, Swick, Stahl & McGurk.
+[01:51:23.940 --> 01:51:27.420]   I am a member of AICP, and my license is current,
+[01:51:27.860 --> 01:51:31.660]   and I have testified before multiple boards, including this one.
+[01:51:32.020 --> 01:51:34.700]   And I recognize you as testifying before this board.
+[01:51:34.780 --> 01:51:36.400]   Once again, we'll accept your expertise.
+[01:51:36.600 --> 01:51:36.940]   Thank you.
+[01:51:37.740 --> 01:51:43.420]   Okay, Ms. McGurk, if you can give the board the benefit of your analysis for two issues.
+[01:51:43.520 --> 01:51:46.780]   One of them is our request for a certificate of nonconformity,
+[01:51:47.200 --> 01:51:50.360]   and secondly, for use variance if necessary.
+[01:51:50.740 --> 01:51:52.840]   Yes, I'll just provide both proofs.
+[01:51:55.760 --> 01:51:58.060]   I'll provide testimony for both of those.
+[01:51:58.840 --> 01:52:00.040]   Colleen Bullitt, closer.
+[01:52:02.020 --> 01:52:12.720]   Okay, in preparation for this testimony, I reviewed the land development ordinance, the application, the survey, and I did a site inspection.
+[01:52:13.320 --> 01:52:19.900]   I also reviewed multiple master plans, the 2020, 2013, 2011, and several redevelopment plans.
+[01:52:20.720 --> 01:52:27.460]   So the subject property is located at 111 Bayview Drive, known as Block 52, Lot 111.
+[01:52:27.460 --> 01:52:31.900]   It is a corner lot located at the intersection of Bayview Drive and McKinley Avenue.
+[01:52:32.020 --> 01:52:39.740]   It consists of 2,522 square feet and contains a two-and-a-half-story dwelling with three units.
+[01:52:40.120 --> 01:52:41.620]   Each unit contains one bedroom.
+[01:52:42.620 --> 01:52:47.720]   The dwelling was built in 1930 and is located within the R5 residential zoning district.
+[01:52:48.360 --> 01:52:54.660]   It was previously zoned R7 in 1970, which is far back as any records Olbrich was able to provide,
+[01:52:55.220 --> 01:52:58.260]   and the zoning officer stated that nothing earlier was in the archives.
+[01:52:58.440 --> 01:53:00.040]   That was the response to my OPRA request.
+[01:53:00.660 --> 01:53:08.400]   The R7 zone was changed to R5 in 1995, which reduced the minimum lot sizes, thereby increasing
+[01:53:08.400 --> 01:53:10.160]   the potential density and population.
+[01:53:10.820 --> 01:53:15.160]   The surrounding lots contain single-family dwellings, and directly to the north is Raritan
+[01:53:15.160 --> 01:53:15.500]   Bay.
+[01:53:15.880 --> 01:53:21.460]   The surrounding area consists of residential, the EDO1 zone, and also Route 35 and Lawrence
+[01:53:21.460 --> 01:53:21.920]   Parkway.
+[01:53:22.740 --> 01:53:26.100]   Lawrence Harbor consists of compact development and neighborhood commercial.
+[01:53:26.680 --> 01:53:35.620]   There are, within this property area, there are two separate residential dwellings on one lot, located at 22 Birchwood Drive.
+[01:53:35.620 --> 01:53:49.300]   There is a one single-family dwelling and one two-family dwelling, which received a D1 and D5 variants, approval along with multiple bulk variances that were subsumed under the D1 from the Zoning Board in 2016.
+[01:53:50.020 --> 01:53:54.580]   There is also a two-family located at 60 Wilson Avenue, which is two blocks away.
+[01:53:55.600 --> 01:54:02.640]   We are requesting a certificate of nonconformance based upon statute 4055D-68 in the MLUL.
+[01:54:03.060 --> 01:54:07.680]   Since we are beyond the one-year limitation, we must apply to the Zoning Board and, as
+[01:54:07.680 --> 01:54:12.080]   determined in several court cases, the Zoning Board may hear certificates of nonconformance
+[01:54:12.080 --> 01:54:17.060]   and, quote, is particularly well-equipped to address nonconforming disputes, which involve
+[01:54:17.060 --> 01:54:21.140]   questions as to when a use commenced, the interpretation of the zoning regulations then
+[01:54:21.140 --> 01:54:23.880]   enforced, and the interpretation of present regulations.
+[01:54:25.400 --> 01:54:30.300]   The question we need to answer is, quote, "What was the use which existed on the property
+[01:54:30.300 --> 01:54:33.520]   in question at the time of adoption of the zoning ordinance?
+[01:54:33.520 --> 01:54:38.900]   It is this use which the statute protects, and such use must have been continuous.
+[01:54:38.900 --> 01:54:43.560]   In determining the status of a purported nonconforming use or structure, the Board of Adjustment
+[01:54:43.560 --> 01:54:47.840]   must trace the nonconforming history of the property back to the zoning ordinance in existence
+[01:54:47.840 --> 01:54:52.920]   at the time, the use in question commenced in order to establish that it was in fact
+[01:54:52.920 --> 01:54:57.580]   conforming when commenced, or existed prior to an amendment which made it nonconforming.
+[01:54:58.140 --> 01:55:04.760]   That's Ferraro v. Keenberg in Cox's court case. In Eltram, Unova v. Keensburg, the court found
+[01:55:04.760 --> 01:55:10.300]   that applicants' proof of use before the ordinance rendering it nonconforming consisted of municipal
+[01:55:10.300 --> 01:55:17.160]   certificates of occupancy and tax certificates was deficient. The three-family located at 111
+[01:55:17.160 --> 01:55:23.560]   bayview has been in existence since 1964 according to jcpnl records which clearly show that there
+[01:55:23.560 --> 01:55:29.960]   were multiple units consisting consistently from 1964 to 2022 when the applicant purchased the
+[01:55:29.960 --> 01:55:39.000]   property jcpnl records show a meter for 1f and 2b with a move-in date of 1964 and 1976 for 2a
+[01:55:39.880 --> 01:55:44.600]   but logic would obviously indicate that 2a would have had to exist before 2b
+[01:55:46.440 --> 01:55:50.180]   The MUA records show that this is an existing three-family since 1997,
+[01:55:50.860 --> 01:55:54.960]   and tax assessor records show that it was taxed as a three-family since 1983.
+[01:55:55.740 --> 01:55:59.740]   The records prior to 1980 do not indicate the type of use.
+[01:56:01.320 --> 01:56:03.960]   The 1980 records show it as a one-family,
+[01:56:03.960 --> 01:56:07.700]   but they also show it as a ranch with a ground and second floor,
+[01:56:07.920 --> 01:56:11.380]   and that was corrected in 1983 to state colonial.
+[01:56:12.560 --> 01:56:15.720]   So it seemed like the 1980 records had some issues.
+[01:56:16.440 --> 01:56:17.880]   Do we do the exhibit?
+[01:56:19.340 --> 01:56:23.420]   I just have a few pictures of the dwelling to show the improvements that were made.
+[01:56:30.600 --> 01:56:35.220]   Did you say that in 1980 it was a single-family dwelling?
+[01:56:35.940 --> 01:56:40.360]   Tax assessor, the computer, showed it as a single-family dwelling.
+[01:56:40.640 --> 01:56:45.720]   In 1983, somebody went back and did a handwritten note that said,
+[01:56:46.280 --> 01:56:53.120]   They also did a handwritten note to indicate that it's a colonial, not a ranch, which this
+[01:56:53.120 --> 01:56:54.600]   house never was.
+[01:56:54.600 --> 01:56:59.980]   The square footage has never changed for this dwelling in tax records.
+[01:56:59.980 --> 01:57:06.200]   So that's the front of the house that shows the new siding and new windows.
+[01:57:06.200 --> 01:57:11.360]   The next slide shows the side door entrance.
+[01:57:11.360 --> 01:57:29.000]   The next slide shows the new fence and two air conditioning units, sorry, the side door.
+[01:57:29.000 --> 01:57:33.780]   And then the next slide would show the new fencing, the vinyl fencing, and the two air
+[01:57:33.780 --> 01:57:35.500]   conditioning units.
+[01:57:35.500 --> 01:57:41.000]   And then the last slide that I'm going to talk about right now is the three doorbells.
+[01:57:41.000 --> 01:57:46.020]   So I'll just continue with the testimony for the use of proofs.
+[01:57:46.020 --> 01:57:49.560]   This site is particularly suited for the --
+[01:57:49.560 --> 01:57:51.320]   Kaleem, I'm sorry.
+[01:57:51.320 --> 01:57:56.120]   I'm sorry to interrupt, but can you go to the previous picture?
+[01:57:56.120 --> 01:58:01.480]   Yeah, stay there.
+[01:58:01.480 --> 01:58:05.020]   So is this the cleared path?
+[01:58:05.020 --> 01:58:16.240]   that is that the parking where you see three cars okay yes so it's dirt it not
+[01:58:16.240 --> 01:58:29.140]   it's not even grass okay I think there's still work being done presumably the
+[01:58:29.140 --> 01:58:33.100]   suggestion that we provide a parking space on Bayview you'd want that paved
+[01:58:33.100 --> 01:58:37.920]   I'm assuming and I think I offered previously that this would be paid right
+[01:58:37.920 --> 01:58:43.480]   but it's already it's not grass so it's not right yeah thank you thank you sorry
+[01:58:43.480 --> 01:58:48.420]   sure okay with respect to the use variants this site is particularly
+[01:58:48.420 --> 01:58:52.780]   suited for the existing use because the historical use of this property has been
+[01:58:52.780 --> 01:58:57.040]   a three-family use and over multiple decades this has not changed the area
+[01:58:57.040 --> 01:59:00.220]   itself has some of the oldest housing stock in old bridge and there are
+[01:59:00.220 --> 01:59:04.360]   multiple two- and three-family dwellings in the area so it fits in with the character of the
+[01:59:04.360 --> 01:59:13.260]   neighborhood. I can show some of the rest of the slides. This is an image that I did on near maps
+[01:59:13.260 --> 01:59:18.620]   that shows all of the two- and three-family dwellings within the area, the majority of whom
+[01:59:18.620 --> 01:59:25.940]   are in the Lawrence Harbor area. The next is an action. Can you go back to that one again? I'm sorry.
+[01:59:26.540 --> 01:59:29.800]   Is the subject property in that photo?
+[01:59:29.800 --> 01:59:35.160]   It says property in question, down towards the bottom, towards Raritan Bay.
+[01:59:37.480 --> 01:59:44.640]   So, you'll see 238 Shoreland, 275 Lawrence, and above that is property in question.
+[01:59:45.000 --> 01:59:50.220]   Yeah, so just so the record is clear, Bayview is actually the last street.
+[01:59:50.380 --> 01:59:53.000]   Oh, PIQ, I see. It's just below 60 Wilson.
+[01:59:53.560 --> 02:00:00.240]   Yes. Yes. Yeah. But just so the record is clear, Ms. McGurk, Bayview runs parallel to Raritan Bay.
+[02:00:00.600 --> 02:00:04.160]   Yes. No street. No, nobody in front of them. They have a nice view of the water.
+[02:00:04.400 --> 02:00:04.760]   Thank you.
+[02:00:04.760 --> 02:00:11.100]   Ms. McGurk, it looks to be about 10 or 12 multifamily.
+[02:00:11.480 --> 02:00:11.920]   17.
+[02:00:13.820 --> 02:00:17.000]   How many dwelling units are there altogether?
+[02:00:17.280 --> 02:00:22.740]   Well, if we go to the next slide. Thank you. That's my list. That's all the addresses,
+[02:00:22.980 --> 02:00:29.360]   the block and lots, and the use, they're all within the R5 zone, except one of them, R7,
+[02:00:30.140 --> 02:00:31.580]   and then the year built.
+[02:00:32.080 --> 02:00:34.040]   So the majority of them are two-family.
+[02:00:34.540 --> 02:00:39.700]   There are a couple of three-family, 360 Route 35.
+[02:00:40.160 --> 02:00:43.320]   There's actually, it said, three houses, so three separate structures.
+[02:00:44.000 --> 02:00:49.980]   And then 22 Birchwood was the one I discussed that the board approved.
+[02:00:50.140 --> 02:00:53.660]   There's two separate structures on that property and a total of three units.
+[02:00:54.280 --> 02:00:57.080]   The rest are two family or two houses, two separate structures.
+[02:00:57.680 --> 02:01:01.760]   Now, what I meant to ask you is on the prior drone photo,
+[02:01:02.300 --> 02:01:08.180]   you showed 17 multifamily units as opposed to how many single-family units in that picture.
+[02:01:08.180 --> 02:01:10.360]   Well, that's how many I could find that were legal.
+[02:01:10.640 --> 02:01:12.360]   I don't know how many more that exist.
+[02:01:12.880 --> 02:01:16.800]   But, yeah, the rest we could presume are single-family or illegal multifamily.
+[02:01:17.940 --> 02:01:21.560]   I didn't investigate every single dwelling.
+[02:01:21.720 --> 02:01:23.720]   Could you estimate how many homes are there?
+[02:01:24.060 --> 02:01:24.320]   No.
+[02:01:25.220 --> 02:01:29.580]   Because 17 out of that aerial view is a very small percentage.
+[02:01:33.100 --> 02:01:33.620]   Okay.
+[02:01:33.900 --> 02:01:34.240]   Thank you.
+[02:01:34.560 --> 02:01:39.280]   I felt that that was enough to indicate that this is clearly not the only multifamily.
+[02:01:40.020 --> 02:01:41.840]   That they do exist in the area.
+[02:01:42.320 --> 02:01:45.880]   They might not be predominantly the use, but they exist.
+[02:01:46.480 --> 02:01:49.620]   You claim this, that it was a historical house.
+[02:01:50.500 --> 02:01:53.240]   Well, most of these dwellings were built in the 30s and 40s.
+[02:01:53.900 --> 02:01:57.900]   So historical houses, you had a siding on the house, that wasn't the...
+[02:01:57.900 --> 02:02:02.320]   No, I'm saying historically, that's the type of uses, not that it's a historic dwelling.
+[02:02:02.520 --> 02:02:04.400]   To our knowledge, it's not a historic structure.
+[02:02:04.400 --> 02:02:04.600]   No.
+[02:02:05.540 --> 02:02:08.300]   There's no historical significance to the dwelling.
+[02:02:09.780 --> 02:02:15.260]   So the relief that is required for a D1 variance is to satisfy what is known as the Medici criteria.
+[02:02:15.760 --> 02:02:17.100]   There are three ways to do this.
+[02:02:17.480 --> 02:02:19.960]   The main point, though, is that the general welfare would be served
+[02:02:19.960 --> 02:02:23.020]   because the existing site is particularly suited to the use.
+[02:02:23.640 --> 02:02:26.980]   The applicant still has some property rights, even as a nonconforming use.
+[02:02:27.640 --> 02:02:29.980]   This is a good location with no negative impact
+[02:02:29.980 --> 02:02:34.140]   since it has been consistently used as a three-family for 61 years or more,
+[02:02:34.460 --> 02:02:36.860]   with no complaints regarding the three-family use.
+[02:02:37.480 --> 02:02:40.680]   The applicant has made multiple interior and exterior improvements,
+[02:02:41.060 --> 02:02:45.340]   including new siding, fencing, windows, and an eco-friendly tankless water heater.
+[02:02:45.760 --> 02:02:49.860]   thereby improving the exterior aesthetics and the interior livability of the dwelling.
+[02:02:50.620 --> 02:02:55.620]   The 2020 Master Plan and earlier Master Plan re-exams discuss the older housing stock,
+[02:02:56.040 --> 02:03:01.400]   the fact that Lawrence Harbor is built out and must rely on redevelopment to increase population and employment,
+[02:03:01.400 --> 02:03:07.300]   and the two most recent redevelopment plans have serious concerns regarding substandard and dilapidated housing,
+[02:03:07.920 --> 02:03:11.580]   whereas this applicant has addressed those concerns by making various improvements,
+[02:03:11.940 --> 02:03:13.280]   and the dwelling will be code compliant.
+[02:03:14.180 --> 02:03:18.740]   the 2020 master plan re-exam states that the majority of old bridge housing stock
+[02:03:18.740 --> 02:03:24.740]   is single-family dwellings 71.2 percent and only 8.2 percent is three or four units
+[02:03:25.380 --> 02:03:30.100]   this indicates a lack of diversity in housing options this dwelling can provide these things
+[02:03:30.100 --> 02:03:34.820]   and also provide additional benefits considering the housing shortage it also supports the
+[02:03:34.820 --> 02:03:40.180]   principles of smart growth by providing residential units within a walkable community with available
+[02:03:40.180 --> 02:03:45.440]   goods, services, public transportation, and amenities such as recreation and beach access,
+[02:03:45.900 --> 02:03:50.400]   and is therefore aligned with the state development and redevelopment plan, since this property
+[02:03:50.400 --> 02:03:52.440]   is located within the Planning Area 1.
+[02:03:53.240 --> 02:03:57.960]   The master plan recommends redevelopment and mixed-use zoning and overlay zoning in order
+[02:03:57.960 --> 02:04:00.040]   to improve economic impacts to this area.
+[02:04:00.640 --> 02:04:05.240]   It also discusses jobs-to-population ratio and that looking for ways to increase the overall
+[02:04:05.240 --> 02:04:08.420]   population as needed prior to Old Bridge being fully built out.
+[02:04:09.060 --> 02:04:14.240]   Also, one of the stated goals of the 2011 master plan land use element is, quote, to
+[02:04:14.240 --> 02:04:18.440]   provide a diverse supply of desirable housing stock that meets the needs of households of
+[02:04:18.440 --> 02:04:22.080]   various age groups, income levels, sizes, and compositions.
+[02:04:22.640 --> 02:04:29.680]   The 2020 master plan also reiterates and reaffirms goals from the 2007 master plan, including
+[02:04:29.680 --> 02:04:34.920]   incorporating Middlesex County's Arthur Kill Rourdes Planning Area Report, in which Lawrence
+[02:04:34.920 --> 02:04:39.420]   harbors discussed in detail and includes establishing an overlay zone in accordance
+[02:04:39.420 --> 02:04:44.180]   with the county plan and also updating the zoning map and incorporate development plans
+[02:04:44.180 --> 02:04:52.400]   from the county's special areas. I have a couple of quotes from the county report so the board can
+[02:04:52.400 --> 02:04:56.440]   understand its recommendations and the reasons why it was included in Old Bridge Master Plan.
+[02:04:57.140 --> 02:05:03.240]   The county report describes the area as, quote, like most of Middlesex County, the Group 1 region
+[02:05:03.240 --> 02:05:07.940]   is experiencing rapid growth not only in the construction of housing but in the price of
+[02:05:07.940 --> 02:05:13.160]   housing. The result is that construction of upper class housing is booming but the availability of
+[02:05:13.160 --> 02:05:18.260]   housing for the middle and lower classes is substantially less. These needs must be addressed
+[02:05:18.260 --> 02:05:23.980]   if group one region is to have adequate housing supply for all of its inhabitants end quote. It
+[02:05:23.980 --> 02:05:30.540]   also is vital that all types of jobs are filled and businesses have necessary staffing. Another
+[02:05:30.540 --> 02:05:36.960]   quote what will allow the area to absorb a significant proportion of expected future growth
+[02:05:36.960 --> 02:05:42.180]   in population and employment changes to zoning and allowed development types can greatly alter
+[02:05:42.180 --> 02:05:48.380]   the carrying capacity of the land increasing in the efficiency of land use for example increased
+[02:05:48.380 --> 02:05:54.600]   use of mass transit smaller residential lot sizes multi-unit housing and expanding height limitations
+[02:05:54.600 --> 02:05:59.340]   on residential and commercial structures also allow greater development in a given area
+[02:05:59.340 --> 02:06:20.120]   Another strategium is that rather than using traditional zones devoted exclusively to one type of development, mixed use allows increases in development, other zoning changes can increase employment, and population changing the amount of type of home occupations allowed in residential zones, or rezoning residential land to denser residential zones.
+[02:06:20.600 --> 02:06:28.480]   All of this indicates a need to increase residential density in order to achieve a beneficial jobs-to-housing ratio and a more robust economy.
+[02:06:29.180 --> 02:06:39.000]   Therefore, eliminating residential units, no matter how small, would be contrary to these recommendations which the township participated in and incorporated into their master plan recommendations.
+[02:06:39.000 --> 02:06:51.160]   There are also two recent redevelopment rehabilitation plans, the 200 Lawrence Parkway, which would allow 1,800 square foot lots and 16 dwelling units.
+[02:06:51.460 --> 02:06:57.340]   So clearly an increase in density since the R5 zone only permits 7 dwelling units,
+[02:06:57.340 --> 02:07:04.020]   which is located, the redevelopment area, 0.6 miles from 111 Bayview.
+[02:07:04.800 --> 02:07:08.600]   There was also an investigation of an area in need of redevelopment draft,
+[02:07:08.980 --> 02:07:15.160]   which studied a 50-parcel area adjacent to this property located at Route 35 and Lawrence Parkway
+[02:07:15.160 --> 02:07:19.380]   with the goal of spurring economic growth and taking advantage of mass transit.
+[02:07:20.060 --> 02:07:22.880]   The tenant of economic growth is an increase in population.
+[02:07:23.540 --> 02:07:24.700]   It also stated, quote,
+[02:07:24.700 --> 02:07:30.460]   This designation also permits municipalities to grant five-year tax abatements and exemptions
+[02:07:30.460 --> 02:07:35.400]   that may encourage private property owners to rehabilitate and reinvest in their properties,
+[02:07:35.620 --> 02:07:37.720]   which this applicant has already done.
+[02:07:39.220 --> 02:07:44.600]   The township planner mentioned a D5 and a D4 variance.
+[02:07:45.220 --> 02:07:47.240]   I can address that if you feel that's necessary.
+[02:07:48.280 --> 02:07:52.540]   For the D4, the floor area ratio, the proofs are much less.
+[02:07:53.100 --> 02:07:58.680]   We need to show that the problems associated with additional floor area ratio can be accommodated on the property.
+[02:07:59.680 --> 02:08:09.500]   What is allowed is 0.40, whereas 0.56 is existing, but the planner's memo also stated 0.69, whereas I actually got 0.64.
+[02:08:09.500 --> 02:08:16.900]   But either way, this building has existed and was constructed in 1930, so it does predate the ordinance.
+[02:08:17.580 --> 02:08:23.380]   The tax assessor calculates the size as 1,622 square feet, and this has never changed.
+[02:08:24.980 --> 02:08:28.400]   The bulks, again, they're all existing.
+[02:08:28.600 --> 02:08:30.260]   The house was constructed in 1930.
+[02:08:30.780 --> 02:08:32.040]   It's an undersized lot.
+[02:08:32.600 --> 02:08:36.240]   No changes have been made, and the undersized lot is considered a hardship.
+[02:08:36.880 --> 02:08:47.280]   With regard to the D5 density variance, as I've shown, there are multiple structures within Lawrence Harbor that are two- and three-family.
+[02:08:47.580 --> 02:08:57.560]   So this dwelling is not out of character with the neighborhood, and the existing density has not had a negative impact on the area since the 1960s, possibly longer, and should be allowed to continue.
+[02:08:58.080 --> 02:09:02.040]   This use application also advances several purposes of the MLUL.
+[02:09:03.160 --> 02:09:12.740]   Goal A, to encourage municipal action to guide the appropriate use or development of all lands in the state in a manner which will promote the public health, safety, morals, and general welfare.
+[02:09:16.480 --> 02:09:20.360]   The units provide housing, which will help meet the needs of Old Bridge residents.
+[02:09:21.040 --> 02:09:29.500]   Goal G, to provide sufficient space in appropriate locations for a variety of agriculture, residential, recreational, commercial, and industrial uses,
+[02:09:29.920 --> 02:09:37.140]   and open space, both public and private, according to their respective environmental requirements, in order to meet the needs of all New Jersey citizens.
+[02:09:37.780 --> 02:09:44.080]   This existing three-family dwelling encourages well-designed, anti-sprawl land development that is consistent with land use patterns
+[02:09:44.080 --> 02:09:47.580]   and consistent with recommendations in the state redevelopment plan
+[02:09:47.580 --> 02:09:51.980]   for Metropolitan Planning Area 1 in which this property and area is located.
+[02:09:53.120 --> 02:09:55.680]   A diversity of housing stock needs to be provided,
+[02:09:56.160 --> 02:09:59.060]   and multifamily units are necessary to fulfill a housing need.
+[02:09:59.860 --> 02:10:03.920]   In Ulbridge, the majority of residential is owned, 69.4%,
+[02:10:03.920 --> 02:10:07.660]   and only 30.6% is rented, and as previously stated,
+[02:10:07.820 --> 02:10:10.180]   the majority of housing stock is single-family dwellings.
+[02:10:10.600 --> 02:10:13.280]   There will be no negative impacts from this existing use,
+[02:10:13.280 --> 02:10:15.240]   and the benefits outweigh any detriments.
+[02:10:15.720 --> 02:10:18.180]   There is also walkability and access to amenities,
+[02:10:18.700 --> 02:10:20.160]   services, and public transportation.
+[02:10:21.020 --> 02:10:23.700]   This is an existing use similar to other uses in the area.
+[02:10:24.180 --> 02:10:26.140]   While the majority may be single-family dwellings,
+[02:10:26.240 --> 02:10:30.040]   there are many other two and multifamily within Lawrence Harbor,
+[02:10:30.160 --> 02:10:31.900]   many of which also predate zoning.
+[02:10:32.620 --> 02:10:35.540]   This is how the area naturally developed prior to zoning regulations.
+[02:10:36.840 --> 02:10:40.420]   The D1, D4, and D5 variances are not inconsistent
+[02:10:40.420 --> 02:10:42.840]   with the intent and purposes of the master plan,
+[02:10:43.260 --> 02:10:47.560]   and zone plan, and carries out a general purpose of zoning due to the promotion of the general
+[02:10:47.560 --> 02:10:52.280]   welfare as the use is particularly suited to the proposed location and does not result
+[02:10:52.280 --> 02:10:53.800]   in any detriment to the public good.
+[02:10:54.340 --> 02:10:58.640]   It is my professional opinion that the MLUL would be advanced by the proposed deviation
+[02:10:58.640 --> 02:11:02.860]   from the zoning ordinance requirements and the benefits substantially outweigh any detriment.
+[02:11:03.420 --> 02:11:07.780]   The proposed use for most of the purposes of the MLUL occurs on a site that is particularly
+[02:11:07.780 --> 02:11:13.100]   suited for the use, accrues no significant detriment to the public good, and does not
+[02:11:13.100 --> 02:11:18.900]   substantially impair the intent and purpose of the zone plan and zoning ordinance that is all thank
+[02:11:18.900 --> 02:11:31.920]   you i have nothing further mr chairman miss what do you do you agree that the d5 is assumed by the
+[02:11:31.920 --> 02:11:39.000]   d1 yes so there is no need to actually go into detail with the proofs correct correct
+[02:11:39.000 --> 02:11:42.400]   I kept my testimony short.
+[02:11:42.400 --> 02:11:43.820]   - Sure.
+[02:11:43.820 --> 02:11:47.980]   The D4, there are other homes because of,
+[02:11:47.980 --> 02:11:50.220]   you don't even need to analyze them
+[02:11:50.220 --> 02:11:53.540]   because the lot sizes are,
+[02:11:53.540 --> 02:11:56.580]   so they're such undersized lot
+[02:11:56.580 --> 02:12:00.800]   that any two-story, two-and-a-half-story home
+[02:12:00.800 --> 02:12:04.540]   would definitely exceed the floor area ratio.
+[02:12:04.540 --> 02:12:08.100]   Therefore, there will be numerous other homes
+[02:12:08.100 --> 02:12:13.100]   in the neighborhood, that would also trigger a D4 variance.
+[02:12:13.360 --> 02:12:14.480]   - Correct, that's the other reason
+[02:12:14.480 --> 02:12:16.460]   I didn't go into a deep analysis.
+[02:12:16.460 --> 02:12:20.160]   - Right, so which means that the D4 and the D5
+[02:12:20.160 --> 02:12:23.180]   are not as significant as the D1.
+[02:12:23.180 --> 02:12:24.520]   - Correct.
+[02:12:24.520 --> 02:12:27.740]   - With the D1 and the site suitability,
+[02:12:27.740 --> 02:12:31.720]   would you agree that because this has been
+[02:12:31.720 --> 02:12:35.120]   an existing three-family home,
+[02:12:35.120 --> 02:12:37.420]   the site is particularly suitable
+[02:12:37.420 --> 02:12:41.980]   and there are no negative impacts it's not like you're putting a new home right the fact that it
+[02:12:41.980 --> 02:12:46.940]   has historically existed there for so long makes it particularly suited because there have been no
+[02:12:46.940 --> 02:12:52.380]   issues that have occurred due to do you see any negative impacts to the neighborhood i truly do
+[02:12:52.380 --> 02:13:01.100]   not um i think one of the conditions i've already stated should the board uh act favorably we also
+[02:13:01.100 --> 02:13:07.340]   talked about the parking i don't have any other questions by the way we're going to add another
+[02:13:07.340 --> 02:13:14.120]   condition as well that we can put in the leases that you have one car so these are one bedroom
+[02:13:14.120 --> 02:13:21.620]   apartments you have one car i think that helps yeah that would reduce it to three stalls which
+[02:13:21.620 --> 02:13:29.360]   we clearly can provide i don't know i'm looking at three cars here that are parked on the side of
+[02:13:29.360 --> 02:13:36.740]   the house that are not residents of the house now yeah well obviously once once mr if the board acts
+[02:13:36.740 --> 02:13:41.180]   favorably on this and we get a certificate of occupancy or we actually we have the DCA approval
+[02:13:41.180 --> 02:13:45.880]   but we get tenants in there we're going to police that there are people parking there now in the
+[02:13:45.880 --> 02:13:54.700]   neighborhood we can't control that but you know I think the way the neighborhood works is there
+[02:13:54.700 --> 02:14:00.700]   are permits issued but there is no assigned parking stall so it's like almost first come
+[02:14:00.700 --> 02:14:09.940]   first of anybody could come and park anywhere as long as you have a permit which means that the
+[02:14:09.940 --> 02:14:17.660]   tenants could park anywhere in the neighborhood as long as they have a permit so the fights
+[02:14:17.660 --> 02:14:27.700]   it has been that way in the harbor i mean if it was some other area yes i agree um but in the
+[02:14:27.700 --> 02:14:32.420]   Harbor, especially, that has been how parking has worked.
+[02:14:33.800 --> 02:14:37.580]   And as I mentioned, it's self-policing for the residents.
+[02:14:38.140 --> 02:14:41.500]   Once people move in, people will get the idea.
+[02:14:42.220 --> 02:14:43.960]   They probably live in the neighborhood already.
+[02:14:46.680 --> 02:14:48.300]   You have no further witnesses.
+[02:14:48.480 --> 02:14:52.520]   Let me see questions of the planner on my left.
+[02:14:52.920 --> 02:14:53.120]   No.
+[02:14:54.120 --> 02:14:54.560]   No.
+[02:14:54.980 --> 02:14:55.220]   None?
+[02:14:57.100 --> 02:14:59.020]   I would agree with most of what you said.
+[02:15:00.040 --> 02:15:07.720]   The dates that we're looking at pre-zoning ordinance would have to be prior to?
+[02:15:08.380 --> 02:15:08.780]   1970.
+[02:15:09.700 --> 02:15:10.060]   1970.
+[02:15:15.260 --> 02:15:17.200]   All right, that's the bulk of your testimony.
+[02:15:17.680 --> 02:15:20.040]   Why don't we get a public portion going, if that's okay with you?
+[02:15:20.740 --> 02:15:21.280]   Oh, sure, go ahead.
+[02:15:21.320 --> 02:15:21.760]   Wait, hold on.
+[02:15:21.880 --> 02:15:22.100]   Hold on.
+[02:15:22.120 --> 02:15:22.920]   No, not for the planner.
+[02:15:22.980 --> 02:15:23.220]   Okay.
+[02:15:23.820 --> 02:15:24.280]   Yes, yeah.
+[02:15:24.280 --> 02:15:30.440]   um for the zoning board's record i'd like the um documentation that mr merwin got
+[02:15:31.000 --> 02:15:36.440]   from the construction board in middlesex county that it was approved i'd like to see that
+[02:15:36.440 --> 02:15:37.560]   sure we can provide that
+[02:15:42.440 --> 02:15:46.120]   for it would be a condition yep yeah okay no problem
+[02:15:50.440 --> 02:15:57.240]   all right this is a matter 55-2023z the low physical location here is 11 bayview avenue
+[02:15:57.240 --> 02:16:08.200]   bayview drive i'm sorry is it driver avenue mr marwin is it bayview avenue or drive right right
+[02:16:08.200 --> 02:16:13.000]   and it's south amboy mailing address correct okay anyone here in the courtroom this evening mr be
+[02:16:13.000 --> 02:16:17.560]   heard please come forward sir the board attorney will swear you in before you testify feel free to
+[02:16:17.560 --> 02:16:25.400]   to be seated those are directional mics so you have to speak right into it sir thank you do you
+[02:16:25.400 --> 02:16:30.440]   swear or affirm that the whole through is a healthy guy i do would you give me your full names by your
+[02:16:30.440 --> 02:16:43.000]   left dennis kessler k-e-s-s-l-e-r i live at 40 at 36 tania t-a-n-i-a court in monroe township
+[02:16:43.960 --> 02:16:52.120]   i am the owner of 162 bayview drive which is directly across from the subject property
+[02:16:52.760 --> 02:16:58.440]   i've owned that property for approximately 43 years it is a rental unit
+[02:17:00.920 --> 02:17:09.320]   um my tenant also we have a driveway to the left my tenant also parks directly in front of his
+[02:17:09.320 --> 02:17:17.000]   house on the dirt in front of his front door they like that they don't mind it being on a main street
+[02:17:17.560 --> 02:17:25.240]   i will comment that for the past 43 years that i've owned the property i've always known this
+[02:17:25.240 --> 02:17:35.400]   property to be a three-family house okay um it has been deteriorating considerably the last 20 years
+[02:17:36.200 --> 02:17:42.080]   of the existence that it's been in, and it looks a ton better than it ever has, and it's
+[02:17:42.080 --> 02:17:48.680]   been an improvement to the area. To comment on Mr. Sullivan's point, one of the interesting
+[02:17:48.680 --> 02:17:54.160]   things that I find, and just for background, I'm a real estate broker. I own Century 21
+[02:17:54.160 --> 02:18:01.320]   Charles Smith Real Estate. We're approximately a quarter of a mile from Lawrence Harbor. We've
+[02:18:01.320 --> 02:18:09.220]   sold numerous homes over the last 55 years that we've been located there in Lawrence Harbor.
+[02:18:10.240 --> 02:18:14.240]   Most of the people in that area own their own homes.
+[02:18:14.860 --> 02:18:16.820]   There are not a lot of rentals.
+[02:18:17.640 --> 02:18:25.060]   And as a result, the people seem to take very good care of figuring out who's parking where
+[02:18:25.060 --> 02:18:27.080]   because it's their neighbors.
+[02:18:27.480 --> 02:18:33.960]   It's not a transient neighborhood where people keep coming in and out, tenants turn over.
+[02:18:33.960 --> 02:18:44.320]   I've had turnover on my property, although one of my tenants, Carol Rosell, resided there for 25 years as a single woman with one car in the driveway.
+[02:18:44.840 --> 02:18:50.940]   So I certainly don't see anything that would be detrimental to the neighborhood.
+[02:18:51.440 --> 02:18:56.140]   It's just a positive everybody and anybody that's renovating houses.
+[02:18:56.360 --> 02:18:58.780]   And that's all that's happening in Lawrence Harbor.
+[02:18:59.560 --> 02:19:04.280]   Anything that's original is being bought up and totally renovated.
+[02:19:05.260 --> 02:19:09.920]   Now, gut jobs down to the studs, as many as you can find,
+[02:19:10.000 --> 02:19:12.980]   and they're not easy to find because we look for them.
+[02:19:13.940 --> 02:19:16.320]   So it's just an area that's getting better and better.
+[02:19:16.960 --> 02:19:20.380]   And the more things that go on to improve it, such as this,
+[02:19:20.820 --> 02:19:23.000]   I think just overall it makes it better.
+[02:19:23.460 --> 02:19:25.080]   Bayview Drive is a tight street.
+[02:19:25.640 --> 02:19:35.760]   But as you watch traffic coming from both directions, you'll usually find somebody's coming towards you, there's a spot you move over, somebody passes you, they wave.
+[02:19:36.320 --> 02:19:40.960]   Vice versa, people know how to navigate the roads.
+[02:19:41.080 --> 02:19:42.980]   It's really not a problem.
+[02:19:42.980 --> 02:19:46.500]   So I would say that I think this is something positive.
+[02:19:46.900 --> 02:19:47.780]   Thank you very much.
+[02:19:47.800 --> 02:19:49.140]   Thank you, Mr. Kessler, before you leave.
+[02:19:49.260 --> 02:19:49.440]   Sure.
+[02:19:49.820 --> 02:19:51.320]   I do recognize you.
+[02:19:51.340 --> 02:19:53.240]   Yes, I've appeared before here as an applicant.
+[02:19:53.580 --> 02:19:54.260]   As an applicant.
+[02:19:54.400 --> 02:19:55.100]   And also as.
+[02:19:55.200 --> 02:20:00.800]   You said something interesting, and I'd like you to reaffirm it if it, in fact, is true, at least to best of your knowledge.
+[02:20:01.300 --> 02:20:06.360]   You said you've owned a three-family home, a rental home, around the corner.
+[02:20:06.760 --> 02:20:07.480]   Directly across.
+[02:20:07.720 --> 02:20:08.520]   Across the street, right?
+[02:20:08.700 --> 02:20:08.920]   Right.
+[02:20:09.660 --> 02:20:15.960]   To your knowledge, you understand that that was a three-family home at 111 Bayview for?
+[02:20:16.820 --> 02:20:19.500]   As far as I know, about 43 years that I've owned.
+[02:20:19.660 --> 02:20:20.180]   All right, thank you.
+[02:20:20.240 --> 02:20:20.780]   I appreciate that.
+[02:20:20.780 --> 02:20:27.720]   And we do own one other multifamily, the property at 60 Wilson, a two-family, a couple of blocks
+[02:20:27.720 --> 02:20:29.860]   away is something that I own.
+[02:20:29.960 --> 02:20:31.060]   But that's to the best of your knowledge.
+[02:20:31.080 --> 02:20:32.200]   Yes, to the best of my knowledge.
+[02:20:32.440 --> 02:20:35.200]   It's always at the three meters on the side of the house.
+[02:20:36.600 --> 02:20:36.840]   Okay.
+[02:20:38.000 --> 02:20:38.520]   That's fine.
+[02:20:38.580 --> 02:20:39.340]   Thank you very much, sir.
+[02:20:39.340 --> 02:20:39.780]   You're very well.
+[02:20:41.500 --> 02:20:45.060]   Any other public wish to be heard?
+[02:20:45.160 --> 02:20:46.140]   Come forward, ma'am.
+[02:20:48.640 --> 02:20:50.020]   Once again, you can take a seat.
+[02:20:50.100 --> 02:20:51.240]   The board attorney will swear you in.
+[02:20:55.980 --> 02:20:59.060]   I think I did swear you in, but let's try it again to be sure.
+[02:20:59.840 --> 02:21:02.860]   Do you swear or affirm to tell the whole truth to help you God?
+[02:21:03.020 --> 02:21:03.380]   I do.
+[02:21:03.720 --> 02:21:05.380]   Give us your full name, spell your last, please.
+[02:21:05.620 --> 02:21:08.180]   Diane French, F-R-E-N-C-H.
+[02:21:09.760 --> 02:21:13.100]   Mrs. French, what is it you're here to tell us tonight or question?
+[02:21:13.340 --> 02:21:18.040]   I've lived next door at 109 Bayview Drive since 1978.
+[02:21:18.920 --> 02:21:27.080]   And I was friends with the previous owner of 111 Bayview Drive.
+[02:21:28.000 --> 02:21:34.880]   And as long as I've been there, it was a three family.
+[02:21:35.320 --> 02:21:38.240]   And you said you've been there since 1978?
+[02:21:38.640 --> 02:21:39.340]   That's correct.
+[02:21:39.480 --> 02:21:41.160]   And it's always been a three family, to your knowledge.
+[02:21:41.400 --> 02:21:42.120]   To my knowledge.
+[02:21:42.120 --> 02:21:48.120]   Well, I was friends with the owner, and, you know, I know she did have tenants there all the time.
+[02:21:48.480 --> 02:21:50.720]   And the parking was never an issue.
+[02:21:51.940 --> 02:21:54.400]   You know, everybody coexisted very well.
+[02:21:55.820 --> 02:21:56.340]   Thank you.
+[02:21:56.360 --> 02:21:57.420]   Anything else you want to tell the board?
+[02:21:57.680 --> 02:22:00.380]   I think that's it, unless you have any questions.
+[02:22:00.760 --> 02:22:01.360]   I do not.
+[02:22:01.780 --> 02:22:03.120]   Any board member have questions?
+[02:22:03.600 --> 02:22:04.480]   Thank you very much.
+[02:22:05.560 --> 02:22:07.260]   Anyone else wish to be heard on this matter?
+[02:22:09.100 --> 02:22:10.180]   I see no further hands.
+[02:22:10.240 --> 02:22:11.260]   I'm going to close the public portion.
+[02:22:12.420 --> 02:22:16.420]   We come to have to decide what we're going to call this, Mr. Sachs.
+[02:22:17.080 --> 02:22:17.480]   Yes.
+[02:22:18.020 --> 02:22:27.600]   So, Mr. Chairman, you know, my first request would be that the board consider the Certificate of Nonconformity under Section 68.
+[02:22:28.480 --> 02:22:32.260]   I believe we've provided the requisite proofs for that.
+[02:22:33.360 --> 02:22:38.180]   I think the salient document, by the way, other than Mr. Merwin's testimony,
+[02:22:38.460 --> 02:22:45.360]   who can equate that to being a three-family back into the late 1950s when he was a child,
+[02:22:45.360 --> 02:22:55.420]   But, and that may be self-serving because he's the applicant, but I think the important evidence of everything we've shown here goes back to 1964.
+[02:22:55.760 --> 02:23:02.840]   I have JCP&L notations showing it as three units with three separate meters.
+[02:23:04.040 --> 02:23:08.500]   So I think we do predate the 1970 ordinance.
+[02:23:08.680 --> 02:23:21.700]   I think if you take all of the testimony as a whole, even the testimony from the witnesses, from Mr. Kessler, who stated that he bought that property back in the 80s, it was a three-family.
+[02:23:22.260 --> 02:23:24.940]   And Ms. French, back in the 70s, it was a three-family.
+[02:23:25.560 --> 02:23:33.300]   I mean, I don't think anything changed between the time Mr. Merwin recognized it as being a three-family and their observations.
+[02:23:33.300 --> 02:23:37.800]   So, you know, if it looks like a duck and quacks like a duck, it's a duck.
+[02:23:38.160 --> 02:23:39.100]   So, it's a three-family.
+[02:23:41.480 --> 02:23:43.880]   Quite frankly, it's an improvement to the property.
+[02:23:44.420 --> 02:23:49.840]   So, I'd request the first vote, Mr. Chairman, would be on that Certificate of Nonconformity under Section 68.
+[02:23:50.860 --> 02:23:53.940]   Depending on the outcome of that, you may have to vote on the use variance.
+[02:23:54.440 --> 02:23:55.240]   I'm hoping not.
+[02:23:55.740 --> 02:24:07.860]   We'll agree to those conditions that have been imposed, which are that, and I think Ms. Savant wants us to provide some paving, and we'll do that.
+[02:24:08.160 --> 02:24:14.720]   and i think ms chevalier's request uh to put that parking space on bayview is an excellent request
+[02:24:14.720 --> 02:24:19.200]   and we'll do that as well so this way we're providing probably more more off street parking
+[02:24:19.200 --> 02:24:23.760]   than anyone else would have in that neighborhood but we're willing to do that and certainly we'll
+[02:24:23.760 --> 02:24:29.280]   provide the uh information from the construction board of appeals um you know these are always
+[02:24:29.280 --> 02:24:33.760]   difficult cases because you gotta you gotta provide proofs uh but i think we have provided
+[02:24:33.760 --> 02:24:40.240]   that we've spent a good deal of time researching it we we hope that we've convinced you as to that
+[02:24:40.240 --> 02:24:45.120]   and request that you act favorably on the certificate of nonconformity um if that is
+[02:24:45.120 --> 02:24:48.480]   successful i don't think you don't need to address the use and i don't think you need to address the
+[02:24:48.480 --> 02:24:55.360]   bulks either so mr sachs can you just help me out on the parking there's going to be presumably one
+[02:24:55.360 --> 02:25:01.360]   parking space i guess to the right of the steps yes and that'll be paved is that what you said
+[02:25:01.360 --> 02:25:06.480]   yeah well i think we have to yeah okay and you're going to pave the mckinley side correct all right
+[02:25:08.000 --> 02:25:13.520]   thank you you'll work that out in plans if it's a if it's approved we'll have to probably provide
+[02:25:13.520 --> 02:25:19.840]   a revised plan for your staff just to make sure it's okay i'm sorry just one more thing too that
+[02:25:19.840 --> 02:25:25.200]   in the lease you were going to say the upstairs apartments have one car only yes great
+[02:25:27.840 --> 02:25:33.520]   all right uh go ahead now would be the time if anybody has issues let's talk about them now
+[02:25:38.800 --> 02:25:43.040]   i'm sorry with all of your research did you ever think of going to the census
+[02:25:43.680 --> 02:25:49.120]   and seeing the people who were supposed to have lived there as tenants because that would probably
+[02:25:49.120 --> 02:25:54.080]   have been saved you all of the other research that would have been the most you know what i
+[02:25:54.080 --> 02:25:57.640]   I will tell you that, and I've done this because I've done it within my own family.
+[02:25:57.960 --> 02:26:01.840]   Back in the 1920s and 30s, they were really accurate.
+[02:26:03.100 --> 02:26:06.000]   And they'll give names, occupations, ages.
+[02:26:06.920 --> 02:26:08.920]   The most recent censuses, forget it.
+[02:26:09.120 --> 02:26:09.980]   You wouldn't find that.
+[02:26:10.260 --> 02:26:15.500]   So yes, I guess if I went back to the 1930s, I probably could have reliable information,
+[02:26:15.620 --> 02:26:18.260]   but I don't even know if it would have indicated the barrier.
+[02:26:18.260 --> 02:26:21.680]   I would have thought the 1970s would be good enough, not the 30s.
+[02:26:21.680 --> 02:26:26.440]   I could tell you, I think back before World War II, we did much better with record keeping.
+[02:26:26.800 --> 02:26:29.960]   I think what's happened is, but anyway, no, we didn't do that.
+[02:26:30.080 --> 02:26:31.260]   Mr. Testaverde, did you have something?
+[02:26:32.560 --> 02:26:32.960]   I didn't.
+[02:26:33.020 --> 02:26:33.360]   Oh, okay.
+[02:26:33.480 --> 02:26:34.200]   I thought you were raising your hand.
+[02:26:34.320 --> 02:26:34.900]   Can I ask?
+[02:26:34.900 --> 02:26:35.120]   Go ahead.
+[02:26:35.160 --> 02:26:35.440]   Yeah, sure.
+[02:26:35.560 --> 02:26:36.200]   Mr. Rizzo, go ahead.
+[02:26:38.040 --> 02:26:40.340]   Mr. Merwin wants to legitimize this now.
+[02:26:40.560 --> 02:26:41.880]   That's why we're sitting here tonight.
+[02:26:42.520 --> 02:26:43.400]   Why did he pick now?
+[02:26:43.520 --> 02:26:44.120]   Like, what happened?
+[02:26:44.860 --> 02:26:45.600]   Why is it now?
+[02:26:46.000 --> 02:26:49.180]   Well, he only purchased the property a few years ago, Mr. Rizzo.
+[02:26:49.180 --> 02:26:54.280]   So he bought it from the Charlus, who were the owners for many, many years.
+[02:26:54.880 --> 02:27:04.320]   So I guess what happened is when he went to do the renovations, that's when they decided, well, the zoning ordinance in 1970, you know, provides for only single family.
+[02:27:04.880 --> 02:27:08.080]   So when he bought it, the deed wouldn't have said what it was?
+[02:27:08.740 --> 02:27:09.620]   No, no, no.
+[02:27:09.940 --> 02:27:14.800]   Obviously, that's why we had to do the research to support the certificate of nonconformity.
+[02:27:15.580 --> 02:27:15.880]   Thank you.
+[02:27:17.160 --> 02:27:18.320]   Anybody else on my list?
+[02:27:19.180 --> 02:27:27.580]   All right, I will say that the, I think that the exhibits of one through eight that you
+[02:27:27.580 --> 02:27:33.640]   presented, they speak for themselves for whatever value that may be.
+[02:27:33.640 --> 02:27:38.700]   I know there was a discrepancy, Mr. Rizzo brought up earlier on this, but if you go down
+[02:27:38.700 --> 02:27:44.860]   under structure, Mr. Rizzo, you'll see ground floor, upper floor, half stories, and then
+[02:27:44.860 --> 02:27:46.520]   with the area attached.
+[02:27:46.520 --> 02:27:57.160]   So I think what that was up there, where it has one, and you see a 2.0, probably handwritten,
+[02:27:57.300 --> 02:28:00.960]   whoever the inspector was when they did that update.
+[02:28:02.540 --> 02:28:05.180]   I mean, I'm satisfied from testimony.
+[02:28:05.180 --> 02:28:13.420]   I know Mr. Kessler, and I would doubt that he would put on the record something and lie about that.
+[02:28:13.460 --> 02:28:14.640]   He has too big of a reputation.
+[02:28:15.360 --> 02:28:20.880]   I would take Mr. Merwin's word, except he has more skin in the game.
+[02:28:21.580 --> 02:28:29.040]   And I was impressed by Miss, I believe, French, who also stated her knowledge goes back to 1978.
+[02:28:29.960 --> 02:28:32.160]   And that's pretty impressive to me.
+[02:28:32.380 --> 02:28:36.680]   So I have to believe that, yeah, it was a three-family.
+[02:28:37.200 --> 02:28:43.880]   I don't know if it was ever built that way originally, but maybe generations in the family started moving in and put up walls
+[02:28:43.880 --> 02:28:51.460]   and provided a habitat for grandma, mom, and maybe later the kids.
+[02:28:52.060 --> 02:28:58.760]   So I'm fairly satisfied that I think that this was what it was being portrayed as.
+[02:28:59.020 --> 02:29:04.400]   However, I don't have the legal knowledge to know whether we can do a certificate for me.
+[02:29:04.400 --> 02:29:06.040]   Now I'm going to turn it over to Mr. Dasty.
+[02:29:06.920 --> 02:29:10.180]   Well, you certainly can if you wish to.
+[02:29:10.640 --> 02:29:18.140]   The zoning ordinance was not only created until 1970, the testimony is that this building
+[02:29:18.140 --> 02:29:25.740]   was built 40 years before that, and the uncontroverted testimony from the neighbors who either live
+[02:29:25.740 --> 02:29:29.880]   there or own the house right next to it says it's been, well, I don't even know how many
+[02:29:29.880 --> 02:29:33.220]   years now, at least 43 years as a three-family.
+[02:29:33.220 --> 02:29:36.340]   So I think that you do have sufficient proofs
+[02:29:36.340 --> 02:29:39.260]   to legitimate a pre-existing non-conformity.
+[02:29:41.080 --> 02:29:43.460]   I haven't heard anything contrary.
+[02:29:43.460 --> 02:29:46.320]   Is that a plurality or is that a majority vote?
+[02:29:46.320 --> 02:29:47.660]   Majority vote, okay.
+[02:29:49.820 --> 02:29:53.400]   Board members have a problem with the vote if we take that.
+[02:29:56.360 --> 02:29:57.980]   We wouldn't have to vote on the D
+[02:29:57.980 --> 02:30:02.440]   if we give the certificate of non-conformity.
+[02:30:02.440 --> 02:30:03.580]   So it's still a vote.
+[02:30:03.860 --> 02:30:06.920]   It still has to be five positive votes.
+[02:30:07.380 --> 02:30:07.780]   No, four.
+[02:30:08.480 --> 02:30:09.540]   But it's a plurality.
+[02:30:10.440 --> 02:30:10.920]   Majority.
+[02:30:11.460 --> 02:30:13.040]   Well, it's four, but it's not a super majority.
+[02:30:13.060 --> 02:30:13.740]   It's not a super.
+[02:30:13.840 --> 02:30:14.060]   Okay.
+[02:30:14.240 --> 02:30:14.800]   All right.
+[02:30:14.860 --> 02:30:15.060]   Okay.
+[02:30:15.120 --> 02:30:16.080]   Then it's four.
+[02:30:17.640 --> 02:30:18.740]   It's not a D variance.
+[02:30:18.840 --> 02:30:20.020]   It's not a D is my point.
+[02:30:21.020 --> 02:30:22.480]   So everybody understands that?
+[02:30:22.560 --> 02:30:23.440]   Anybody have a problem with it?
+[02:30:24.120 --> 02:30:24.440]   All right.
+[02:30:24.600 --> 02:30:27.100]   So would we just introduce it as such?
+[02:30:27.780 --> 02:30:36.320]   A vote for a certificate of nonconformity under section 68 at block 52, lot 111, physical
+[02:30:36.320 --> 02:30:39.720]   location of 111 Bayway Drive.
+[02:30:39.720 --> 02:30:42.720]   Anyone in support of moving this for approval?
+[02:30:42.720 --> 02:30:43.720]   Testaverty.
+[02:30:43.720 --> 02:30:47.100]   Is there a second?
+[02:30:47.100 --> 02:30:49.500]   I'll second.
+[02:30:49.500 --> 02:30:52.300]   Roll call as to certificate of nonconformity.
+[02:30:52.300 --> 02:30:53.500]   Mrs. Andrews?
+[02:30:53.500 --> 02:30:54.500]   Yes.
+[02:30:54.500 --> 02:30:55.500]   Mrs. Chevalier?
+[02:30:55.500 --> 02:30:56.500]   Yes.
+[02:30:56.500 --> 02:30:57.500]   Mr. Izzo?
+[02:30:57.500 --> 02:30:58.500]   Yes.
+[02:30:58.500 --> 02:31:01.500]   Mr. Stoner.
+[02:31:01.500 --> 02:31:02.500]   Yes.
+[02:31:02.500 --> 02:31:03.500]   Ms. Testaverde.
+[02:31:03.500 --> 02:31:04.500]   Yes.
+[02:31:04.500 --> 02:31:05.500]   Ms. Gomez.
+[02:31:05.500 --> 02:31:06.500]   Yes.
+[02:31:06.500 --> 02:31:07.500]   Chairman Sullivan.
+[02:31:07.500 --> 02:31:08.500]   Yes.
+[02:31:08.500 --> 02:31:12.500]   Do we have to address any of the bulks because they're nonconformities, right?
+[02:31:12.500 --> 02:31:13.500]   No.
+[02:31:13.500 --> 02:31:14.500]   They're pre-existing nonconformities.
+[02:31:14.500 --> 02:31:15.500]   Okay.
+[02:31:15.500 --> 02:31:16.500]   All right.
+[02:31:16.500 --> 02:31:19.500]   Thank you for your lengthy presentation this evening.
+[02:31:19.500 --> 02:31:21.500]   Thank you, Mr. Chairman and members of the board.
+[02:31:21.500 --> 02:31:23.500]   I apologize for the time we had to spend.
+[02:31:23.500 --> 02:31:24.500]   That's okay.
+[02:31:24.500 --> 02:31:25.500]   Thank you very much.
+[02:31:25.500 --> 02:31:26.500]   And we thank your professionals as well.
+[02:31:26.500 --> 02:31:38.140]   board members that mr. Sachs just before we go off the record the condition of
+[02:31:38.140 --> 02:31:43.180]   the approval is the construction right you know you know before the resolution
+[02:31:43.180 --> 02:31:51.100]   you'll have that all right once again thank you mr. sex general public comments
+[02:31:51.100 --> 02:31:55.600]   I don't see anybody left in here in the public is there anything from the
+[02:31:55.600 --> 02:32:01.000]   township that you would like to tell us, Ms. Sawant? No. Mr. Dasty, anything legal?
+[02:32:01.000 --> 02:32:03.820]   No, we're fine sir. Anybody have anything that they need to bring up?
+[02:32:03.820 --> 02:32:11.600]   You know what, I would like to say somebody was putting on social media that we're canceling meetings, so I would like—
+[02:32:11.600 --> 02:32:19.100]   I've spoken to that before many times. This board has no control over the scheduling of meetings.
+[02:32:19.100 --> 02:32:25.040]   No one on this board works for the township, we're volunteers. So any scheduling takes place between
+[02:32:25.040 --> 02:32:29.780]   attorneys and the Planning Department, not the Zoning Board of Adjustment.
+[02:32:29.780 --> 02:32:31.580]   We have no control whatsoever.
+[02:32:31.580 --> 02:32:40.140]   We're civilians and volunteers who are appointed to this board, but we do not control any schedules.
+[02:32:40.140 --> 02:32:41.380]   Thank you for bringing that up.
+[02:32:41.380 --> 02:32:43.340]   Having said that, someone move for an adjournment, please.
+[02:32:43.340 --> 02:32:44.340]   Ms. De Verde.
+[02:32:44.340 --> 02:32:45.340]   All in favor?
+[02:32:45.340 --> 02:32:46.340]   Aye.
+[02:32:46.340 --> 02:32:47.340]   Any opposed?
+[02:32:47.340 --> 02:32:49.340]   We stand adjourned.
+[02:32:55.040 --> 02:33:25.020]   Thank you.
+[02:33:25.040 --> 02:33:53.740]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting April 3rd, 2025/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Zoning Board Meeting April 3rd, 2025/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1184.31 ms
+whisper_print_timings:     fallbacks =   1 p /   0 h
+whisper_print_timings:      mel time =  3008.31 ms
+whisper_print_timings:   sample time = 39769.86 ms / 162853 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 227712.19 ms /   335 runs (   679.74 ms per run)
+whisper_print_timings:   decode time =  1744.26 ms /   479 runs (     3.64 ms per run)
+whisper_print_timings:   batchd time = 133047.03 ms / 161702 runs (     0.82 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 407337.12 ms
+ggml_metal_free: deallocating
