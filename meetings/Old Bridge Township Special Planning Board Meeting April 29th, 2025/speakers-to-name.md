@@ -75,7 +75,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Plannin
 - just before, Speaker 29: "…permit."
   - **[01:35:42]** "The applicant agreed to maintain and including and negotiate the terminology in the developers agreement but to maintain the safety of the roadways until the townships takes over the public roadways the township will work with the township every applicant will work with the township professionals wi"
 
-## Speaker 14: Board Traffic Engineer (Mr. Tetreault)
+## Speaker 14: Board Traffic Engineer Bernard Tetreault
 4.3 min of speech, 6 paragraphs, first at 00:44:48. Name source: names.json.
 
 - just before, Speaker 1: "…Okay, I guess Mr. Tetrault, this is your forte."

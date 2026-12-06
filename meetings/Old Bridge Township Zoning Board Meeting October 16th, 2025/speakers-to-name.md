@@ -229,7 +229,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 17: "…ss is on Envoy, but I'm at the intersection right there. Yes. But yeah, the driveway for the variance is for Doyle Road."
   - **[00:48:07]** "And you'll have access from that driveway to your home? Yes. And what about the Envoy driveway?"
 
-## Speaker 36: Board Traffic Engineer (Mr. Tetreault)
+## Speaker 36: Board Traffic Engineer Bernard Tetreault
 0.6 min of speech, 1 paragraphs, first at 02:24:29. Name source: names.json.
 
 - just before, Speaker 47: "…Okay. All right."

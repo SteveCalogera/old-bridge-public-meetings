@@ -19,7 +19,7 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 - Joseph Sparone, applicant's engineer (620 words)
 - Zoning Board Member Rosanne Andrews (552 words)
 - Zoning Board Member Dolores Gomez (399 words)
-- Mark Policastro, applicant's attorney (295 words)
+- Marc Policastro, applicant's attorney (295 words)
 - Board Traffic Engineer Paul Desi (202 words)
 - Recording Secretary Maureen Porcelli (133 words)
 - Zoning Board Member Charles Mannino (106 words)
@@ -272,11 +272,11 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:02:04](https://youtu.be/i6TPf9jHcI0?t=3724) Zoning Board Chairman James Sullivan:** All right, a final application for the evening, 32-2025Z, Hazel Bell, NELLC. This is EDO three-zone major preliminary final site plan, C&D variants. proposes to construct drive-thru fast food restaurant on currently vacant landmark. Policastro Esquire on behalf of the applicant. Sir. Good evening
 
-**[01:02:40](https://youtu.be/i6TPf9jHcI0?t=3760) Mark Policastro, applicant's attorney:** Mr. Chairman. For the record again, Mark Policastro attorney for the applicant. We have limited testimony will be as efficient as possible. Thank you for having us. Our first witness is Mr. Sparone who has been previously sworn counsel. Just for the record, please state your name again for the record and your role in this transaction, this project.
+**[01:02:40](https://youtu.be/i6TPf9jHcI0?t=3760) Marc Policastro, applicant's attorney:** Mr. Chairman. For the record again, Mark Policastro attorney for the applicant. We have limited testimony will be as efficient as possible. Thank you for having us. Our first witness is Mr. Sparone who has been previously sworn counsel. Just for the record, please state your name again for the record and your role in this transaction, this project.
 
 **[01:03:04](https://youtu.be/i6TPf9jHcI0?t=3784) Joseph Sparone, applicant's engineer:** Yes, Joseph Sperone, director with Dynamic Engineering, located in Chester, New Jersey, and I am the civil engineer on the project.
 
-**[01:03:12](https://youtu.be/i6TPf9jHcI0?t=3792) Mark Policastro, applicant's attorney:** And you understand you're still under it? I do. So you have some brief cleanup testimony that you'd like to offer to the board and the members of the public. Is that true? Yes.
+**[01:03:12](https://youtu.be/i6TPf9jHcI0?t=3792) Marc Policastro, applicant's attorney:** And you understand you're still under it? I do. So you have some brief cleanup testimony that you'd like to offer to the board and the members of the public. Is that true? Yes.
 
 **[01:03:22](https://youtu.be/i6TPf9jHcI0?t=3802) Joseph Sparone, applicant's engineer:** I'd like to bring up the site plan rendering.
 
@@ -290,11 +290,11 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:07:56](https://youtu.be/i6TPf9jHcI0?t=4076) Zoning Board Chairman James Sullivan:** Spurlin though I was happy to hear that they've decided to do the entire road road rather than just the Hifflick. I was happy about that too. I think that was great. The pro rata
 
-**[01:08:06](https://youtu.be/i6TPf9jHcI0?t=4086) Mark Policastro, applicant's attorney:** share will address post post hearing with your your board professionals. Yeah and
+**[01:08:06](https://youtu.be/i6TPf9jHcI0?t=4086) Marc Policastro, applicant's attorney:** share will address post post hearing with your your board professionals. Yeah and
 
 **[01:08:12](https://youtu.be/i6TPf9jHcI0?t=4092) Board Engineer Rakesh Darji:** I'll explain that real quick for the board's edification. The township has a pro rata share contribution that's required by ordinance for all new development. It's based on the intensity of that development. There's a very extensive study that was prepared by our office a few years back identifying a bunch of improvements that are necessary throughout the town and as developers come through the township actually collects their fair share of that contribution so this applicant because we're asking them to to widen poor farm road really beyond what a normal applicant would be required to do for for this not widen i'm sorry mill and overlay old poor farm road beyond what normal applicant would be required to do, I've discussed this project with Ms. Shapiro, the Township Engineer, and we're going to be working with the applicant to provide a reduction in that pro rata share contribution the applicant is required to contribute, equal to the additional improvements that they'll be constructing, you know, beyond what, let's say, normally they would be required
 
-**[01:09:14](https://youtu.be/i6TPf9jHcI0?t=4154) Mark Policastro, applicant's attorney:** to do. Excellent. Thank you.
+**[01:09:14](https://youtu.be/i6TPf9jHcI0?t=4154) Marc Policastro, applicant's attorney:** to do. Excellent. Thank you.
 
 **[01:09:17](https://youtu.be/i6TPf9jHcI0?t=4157) Zoning Board Chairman James Sullivan:** Appreciate the clarification. Thank you. October 13th memo authored by yourself and Mr. Wan and Mr. Van Burnham is there anything you need to bring to the board's attention so you want them to
 
@@ -306,7 +306,7 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:10:25](https://youtu.be/i6TPf9jHcI0?t=4225) Zoning Board Chairman James Sullivan:** looks. Mr. Palkesha you put that on the record that you agree with. We affirm
 
-**[01:10:30](https://youtu.be/i6TPf9jHcI0?t=4230) Mark Policastro, applicant's attorney:** that Mr. Chairman. Thank you. It's the blame it on Veena. I like that.
+**[01:10:30](https://youtu.be/i6TPf9jHcI0?t=4230) Marc Policastro, applicant's attorney:** that Mr. Chairman. Thank you. It's the blame it on Veena. I like that.
 
 **[01:10:36](https://youtu.be/i6TPf9jHcI0?t=4236) Zoning Board Chairman James Sullivan:** Mr. Desi, do you have anything over there? I would just a second Rakesh's
 
@@ -324,11 +324,11 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:13:34](https://youtu.be/i6TPf9jHcI0?t=4414) Zoning Board Member Dolores Gomez:** poor farm road is a shortcut because you know right from perine road back that's always a traffic congestion yeah now with these trucks they're going to use that side road now with this development coming in there's there you'll have some of them are waiting to go into to your concerns about
 
-**[01:13:50](https://youtu.be/i6TPf9jHcI0?t=4430) Mark Policastro, applicant's attorney:** stacking is there sufficient backing our next witness sorry i didn't want to clarify our next witness will address traffic thank you mr scott no no thank you mr rizzo good this is andrews yes
+**[01:13:50](https://youtu.be/i6TPf9jHcI0?t=4430) Marc Policastro, applicant's attorney:** stacking is there sufficient backing our next witness sorry i didn't want to clarify our next witness will address traffic thank you mr scott no no thank you mr rizzo good this is andrews yes
 
 **[01:14:07](https://youtu.be/i6TPf9jHcI0?t=4447) Zoning Board Member Rosanne Andrews:** um at the last meeting i just want to know i don't know if you can help me with this um was that piece of property part of tesla's property
 
-**[01:14:20](https://youtu.be/i6TPf9jHcI0?t=4460) Mark Policastro, applicant's attorney:** Mr. McDonough will, our planner will address, I think, the question that Council raised on the genesis and the proofs that we have to make as a planning matter.
+**[01:14:20](https://youtu.be/i6TPf9jHcI0?t=4460) Marc Policastro, applicant's attorney:** Mr. McDonough will, our planner will address, I think, the question that Council raised on the genesis and the proofs that we have to make as a planning matter.
 
 **[01:14:30](https://youtu.be/i6TPf9jHcI0?t=4470) Zoning Board Member Rosanne Andrews:** Okay, now. But not recently, no. Poor Farm Road, is it just going to be an entrance or is it, they're not going to be able to exit out onto Poor Farm Road, right?
 
@@ -348,7 +348,7 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:16:01](https://youtu.be/i6TPf9jHcI0?t=4561) Elizabeth Dolan, applicant's traffic engineer:** Elizabeth Dolan, D-O-L-A-N.
 
-**[01:16:04](https://youtu.be/i6TPf9jHcI0?t=4564) Mark Policastro, applicant's attorney:** And take it away. Your credentials, please.
+**[01:16:04](https://youtu.be/i6TPf9jHcI0?t=4564) Marc Policastro, applicant's attorney:** And take it away. Your credentials, please.
 
 **[01:16:07](https://youtu.be/i6TPf9jHcI0?t=4567) Elizabeth Dolan, applicant's traffic engineer:** licensed professional engineer registered in state of New Jersey and neighboring states. My New Jersey license was just renewed and is in good standing. I have 40 years experience primarily in New Jersey in the field of traffic engineering and during that time I've testified in hundreds of municipalities including
 
@@ -368,7 +368,7 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:21:55](https://youtu.be/i6TPf9jHcI0?t=4915) Elizabeth Dolan, applicant's traffic engineer:** a drive aisle. And I would think that that would be the person coming from Poor Farm Road, turning right into the site, and if they're hanging out in the driveway, I think they're more likely to pull into a parking spot and park as opposed to hanging out. And again... That's based on
 
-**[01:22:13](https://youtu.be/i6TPf9jHcI0?t=4933) Mark Policastro, applicant's attorney:** your experience. With my experience
+**[01:22:13](https://youtu.be/i6TPf9jHcI0?t=4933) Marc Policastro, applicant's attorney:** your experience. With my experience
 
 **[01:22:15](https://youtu.be/i6TPf9jHcI0?t=4935) Elizabeth Dolan, applicant's traffic engineer:** and specifically with Taco Bell, they're not quite as busy in the drive-thru as some of the others.
 
@@ -396,13 +396,13 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:25:04](https://youtu.be/i6TPf9jHcI0?t=5104) Board Engineer Rakesh Darji:** This is a very common type of application along this highway and every state highway.
 
-**[01:25:09](https://youtu.be/i6TPf9jHcI0?t=5109) Mark Policastro, applicant's attorney:** I would agree that so thank you mr. McDonough final witness mr. chairman
+**[01:25:09](https://youtu.be/i6TPf9jHcI0?t=5109) Marc Policastro, applicant's attorney:** I would agree that so thank you mr. McDonough final witness mr. chairman
 
 **[01:25:15](https://youtu.be/i6TPf9jHcI0?t=5115) Board Attorney Pat Varga:** all right sir are you getting do you swear a firm tell you nothing but the truth to help you God yes I do please say your name is very last for the record sure hi everyone my name is John McDonough
 
 **[01:25:33](https://youtu.be/i6TPf9jHcI0?t=5133) John McDonough, applicant's planner:** MC capital D.O.N. OUGH project planner. Over to you counselor. Your credentials, please. Board members of the public. Yes, licensed planner, state of New Jersey, current and in good standing. Also member AICP. That's our national certification, same status. I've been here before. Mr. McDonough has testified before this board many times. Thank you, Mr. Chairman. We'll accept his credentials. Please proceed. Okay. I'm going to cut to the quick. I'm going to put a little exclamation point on what you just heard through Vena that this site is a good, that this plan is a good fit for this location i'm going to let the land do a little bit of the talking and just share some exhibits which i think we actually have um a digital copy but i'll give you some hard copies so you can see it up close we'll just mark that as the packet as exhibit and as it's being handed out a three for the record it's going to be a thousand one two three four part exhibit four page exhibits you're going to see an aerial satellite photograph on the first page and then you're going to see three drone photographs uh just to give you a bird's eye view of the property taken back in August months or so so as you've heard the subject property is a single tax lot it's block 302 lot 111 it's about 0.87 acres this is a one acre zone it ups to a 1.5 acres for the conditional use essentially any use on this property is going to require lot area relief from Any applicant and it's a 0.87 acre lot as you can see here I went back and looked at some aerial photographs if you go back to as far as the 40s Something was happening on this corner. There were buildings on this corner There was nothing on the Tesla piece until the early 2000s and somewhere around that time Those buildings on the corner Transformed to what was a gas station, which is now gone as you can see in the property as the three Aerial photographs show from the various vantage point is a fallow piece of land just sitting there This is prime real estate at a prominent corner in your community The applicant is here ready willing and able to revitalize that corner with what is effectively a permitted use It's a permitted conditional use. There's one condition that we don't meet which is the lot size and I think Based on all of the testimony that you've heard, this site can adequately accommodate the development that's before you. This is a name brand. There are more than 100 or so of these restaurants under this brand throughout New Jersey, so we've got some real-world proof that this restaurant can exist on a lot of this size. If you go to the site selection criteria for Taco Bell, the lot size range is 21,000 to 28,000 square feet. That's exactly where this site is at 37,960 square feet. It's actually larger. Building size, 1,600 to 2,700 square feet. You just heard Mr. Sperone. It's a 2,100-square-foot building, so right on the low end of the Taco Bell scale in size. Parking, 30 plus spaces. Site plan hits that. Seating, 2866 hits that. Other site selection site qualities, a corner location, that box is checked. Signalized intersection and high visibility. So all of the site selection criteria are met here for a name brand that has real world experience of fitting on sites such as this size. We're here in the EDO-3 Economic Development Zone, which we know is a permissive zone. You list out 21 categories of permitted uses here, including bars and taverns. You've got conditional uses as well. You've got gas stations. Fast food is a permitted use as well here. So the use, per se, does not require any relief. We're not here for D1. We're down to the lesser more relaxed standard of D3 Where the focus is not on the use per se but on the conditions that are hooked to it and again It's only that one condition related to the lot size 0.87 is what the applicant has here. It meets its site selection criteria 1.5 is what's required. I think if you look at the application holistically Given all of the testimony here, certainly the negative criteria can be addressed that the site plan before you can flow, function, and operate safely and efficiently without any detrimental impacts on a property of this size. In terms of the positive criteria, I think you can move on four purposes of zoning here, including purpose A, the promotion of the general welfare. It is a permitted use. It is a service use on a service corridor surrounded by similar service type or highway commercial type uses. So we've got excellent land use compatibility here. Also, the advancement of Purpose C, which is our planning goal for adequate light, air, and open space. That's really the legislative intent behind your lot area control. Again, you can see from the plans that have been put forth before you, The applicant has maintained a nice green band or a soft edge around the perimeter of the property To help this plan integrate with the surrounding landscape We do have the detention basin for the Tesla facility right behind the site So there is effective open space as well And you can see in the public eye that this site is certainly not going to Appear as though it's lacking adequate light and air given the context that's around it Additionally, Purpose Eye, the promotion of a desirable visual environment. Anything is better than what's out there now. We know that retail, more than any other land use, needs to stay fresh in the public eye. This is going to introduce a nice, fresh, recognizable brand here that will certainly add value and quality aesthetic to the area. That will enhance the image of the corridor and the community as a whole. And then finally, Purpose M, our planning goal for efficient use of land, redevelopment of a previously developed piece of property is as efficient as it gets from a planning standpoint. With that, I would offer that the paramount relief that the board is being asked to move here, the D3 conditional use relief for lot size, are met. Subsidiary to that and sort of subsumed within you've got a bulk setback and and other related Relief that the applicant is asking the board to move on the rear yard setback is at 56.7 feet where a hundred feet is the minimum required again That's backed by that detention basin. So you do have effective light and air back there The overall landscape ratio at 0.3 versus 0.4 in my view is not a substantial departure given the fact that the applicant is going to green up the site over its current condition. You've got accessory setbacks in the rear yard and the side yard for the refuse enclosure which is at the back of the site away from the corner. Approximate to that detention basin and to the Tesla facility so I think the relief with respect to the accessory setbacks are also met. You have good solid predicate testimony from our traffic witness that just put forth testimony that the site, again, will flow and function and operate safely and efficiently. There's parking relief in terms of the strict letter of the ordinance. 30 spaces proposed, 30 physical spaces, 33 with EV credit, where 71 would be required. As I just said, this meets the site selection for this brand and is typical of what we see for 100 restaurants throughout the state. That takes care of the bulk controls, which I think are reconcilable under the Flexible C Balancing Test, where the benefits of the application as a whole would substantially outweigh the detriments. I'm taking this down the C2 path, not the C1 path, so we're not asking for any hardship-related relief here. Lastly, there's relief related to the signage, and I believe through Mr. Sperone's testimony, all of the sign relief has gone away, but for the fact that on the building we have three signs, where two would be the maximum allowed, but no relief related to area, height, or the like. Three vantage points here, name brand recognition, customer familiarity. Again, not anything that's obtrusive or excessive or gaudy in the public eye, but tasteful and nicely integrated into the architectural package. I would reconcile that under C2 balancing as well as a better zoning alternative. And then lastly, there's a few design exceptions related to the street width, centerline grade, the number of street trees, the landscape buffer, all meeting that lesser standard of reasonable and appropriate and an element of impracticability as well, where strict or literal enforcement of those specific requirements, in my view, would serve no practical planning purpose. I think I've hit it all on the record.
 
-**[01:35:11](https://youtu.be/i6TPf9jHcI0?t=5711) Mark Policastro, applicant's attorney:** I think you hit every single one, counsel, or anyone, I think. Correct me if I'm wrong, I think we hit all of them. Appreciate your testimony.
+**[01:35:11](https://youtu.be/i6TPf9jHcI0?t=5711) Marc Policastro, applicant's attorney:** I think you hit every single one, counsel, or anyone, I think. Correct me if I'm wrong, I think we hit all of them. Appreciate your testimony.
 
 **[01:35:20](https://youtu.be/i6TPf9jHcI0?t=5720) John McDonough, applicant's planner:** Conclusion, criteria met, approval warranted.
 
@@ -414,7 +414,7 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:38:47](https://youtu.be/i6TPf9jHcI0?t=5927) Board Engineer Rakesh Darji:** don't have any questions the chairman he's pretty good right good job he does
 
-**[01:38:53](https://youtu.be/i6TPf9jHcI0?t=5933) Mark Policastro, applicant's attorney:** I haven't heard him for a while, but I've heard about him, and I've got to say, he still has his fastball.
+**[01:38:53](https://youtu.be/i6TPf9jHcI0?t=5933) Marc Policastro, applicant's attorney:** I haven't heard him for a while, but I've heard about him, and I've got to say, he still has his fastball.
 
 **[01:39:02](https://youtu.be/i6TPf9jHcI0?t=5942) Zoning Board Chairman James Sullivan:** Let's not go crazy. Let's see if the board has any fastballs to throw.
 
@@ -454,7 +454,7 @@ No speech from 00:45:06 to 00:51:00 (for example, a closed executive session).
 
 **[01:43:40](https://youtu.be/i6TPf9jHcI0?t=6220) Board Traffic Engineer Paul Desi:** vehicles are not included as a truck like a commercial vehicle so they're all good
 
-**[01:43:47](https://youtu.be/i6TPf9jHcI0?t=6227) Mark Policastro, applicant's attorney:** council we have nothing else from your final words nothing further except thank you especially to your professionals tough but as usual fair and thank you to the board appreciate it council
+**[01:43:47](https://youtu.be/i6TPf9jHcI0?t=6227) Marc Policastro, applicant's attorney:** council we have nothing else from your final words nothing further except thank you especially to your professionals tough but as usual fair and thank you to the board appreciate it council
 
 **[01:43:59](https://youtu.be/i6TPf9jHcI0?t=6239) Board Attorney Pat Varga:** certainly mr chairman this is an application for preliminary final major site plan approval with conditional use in bulk variance relief where members you've heard the uh explanation
 

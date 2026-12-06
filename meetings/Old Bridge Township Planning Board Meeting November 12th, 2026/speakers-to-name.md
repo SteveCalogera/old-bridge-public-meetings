@@ -101,7 +101,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 15: "…ed in there is it not really long-term storage right it's more what is it so the we're we it's custom work that we do so"
   - **[01:40:54]** "we can't order material until we can go out and measure so the construction schedule normally we measure it takes about three to four weeks to get the material we'll bring it in in a perfect world we can just bring it in and go right back out but with construction delays we wind up holding material "
 
-## Speaker 12: Board Planner (Mr. Van Buren)
+## Speaker 12: Board Planner Pat VanBernum
 3.9 min of speech, 8 paragraphs, first at 00:28:56. Name source: names.json.
 
 - just before, Speaker 47: "…be one of the items that will be discussed with the accountant okay uh i don't have any other questions mr chairman okay"

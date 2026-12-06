@@ -2,6 +2,11 @@
 
 Built automatically: every application number the transcripts mention, newest first, with the meeting and moment it came up. Numbers can be misheard and some mentions are missed, so search the transcripts for the applicant's name and address too. Official outcomes are in the board's Summaries of Action, resolutions and minutes.
 
+## #1-2029P
+Mentioned at 1 meeting.
+
+- **2024-02-13** [Special Virtual Planning Board Meeting](2024/2024-02-13%20Special%20Virtual%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:29:23](https://youtu.be/glr3P2zNBKY?t=1763), Planning Board Chair Barbara Cannon: "…Okay. Thank you, Daniel, for reminding us. Okay. Application 01-2029P, Old Bridge Entertainment, LLC, Zone Economic Development Opportunity, Block 8003, Lot 212-R.11, 292 Highway 516, Const…"
+
 ## #13-2026P
 Mentioned at 2 meetings.
 
@@ -156,6 +161,24 @@ Mentioned at 1 meeting.
 
 - **2025-01-23** [Planning Board Meeting](2025/2025-01-23%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:19:57](https://youtu.be/fclqlYvKAc8?t=1197), Planning Board Chairman Edward Lauer: "…Okay, next we have a resolution, well a resolution for K. Hovnanian 27-2024 P.K. Hovnanian at Oldbridge LLC. It's a minor subdivision. Do I have a motion?…"
 
+## #1-2024P
+Mentioned at 2 meetings.
+
+- **2024-04-25** [Planning Board Meeting](2024/2024-04-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:04:48](https://youtu.be/fRmELYjgt4Q?t=288), Planning Board Chair Barbara Cannon: "…Okay, and the resolutions is 01-2024P Old Bridge Entertainment, LLC, preliminary and final major site plan. Do I have a motion? I'll move it. Second. Second.…"
+- **2024-01-25** [Planning Board Reorganization Meeting](2024/2024-01-25%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:22:42](https://youtu.be/2nUbiBZIssw?t=1362), Planning Board Chair Barbara Cannon: "…Okay, completeness waiver 01-2024P Old Bridge Entertainment, LLC, Major Preliminary and Final Site Plan, Mr. Payton. Good evening.…"
+
+## #77-2023P
+Mentioned at 2 meetings.
+
+- **2024-05-23** [Virtual Planning Board Meeting](2024/2024-05-23%20Virtual%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:02](https://youtu.be/P1H_lRF5Qz0?t=362) (+1 more mention), Planning Board Chair Barbara Cannon: "…me, Fairway Lane Property, LLC, Amended Preliminary, and Final Major Site Plan, 77-2023P, Woodhaven, oh, we're going to do the first one, okay. yes okay so um does the attorney have anything you wanted to add…"
+- **2024-02-22** [Planning Board Meeting](2024/2024-02-22%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:02](https://youtu.be/fqCbnJ4atiU?t=362), Planning Board Vice Chairman Edward Lauer: "…Okay, for tonight's application is 77-2023P, Woodhaven Village Estates 2, amended, major, preliminary, and final site plan.…"
+
+## #57-2023P
+Mentioned at 2 meetings.
+
+- **2024-08-22** [Planning Board Meeting](2024/2024-08-22%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:29](https://youtu.be/vY8qkOh8jNo?t=329), Planning Board Vice Chairman Edward Lauer: "…- Mr. MacIsaac? - Yes. - And Mr. Brennan? - Yes. - Okay, the second resolution, 57-2023 P. LED on wheels major preliminary and final site plan with a C variance. Can I get a motion to approve?…"
+- **2024-06-27** [Planning Board Meeting](2024/2024-06-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:12:06](https://youtu.be/nGZjv_Fs05A?t=726), Planning Board Chair Barbara Cannon: "…Okay, applications. 57-2023P, LED on wheels, Zone ED03, Block 1-0258, Lot 10, 1795, Highway 9, major preliminary and final site plan with C variance…"
+
 ## #51-2023P
 Mentioned at 4 meetings.
 
@@ -164,10 +187,32 @@ Mentioned at 4 meetings.
 - **2025-03-27** [Planning Board Meeting](2025/2025-03-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:14:44](https://youtu.be/dfExU3VEqFA?t=884), Planning Board Chairman Edward Lauer: "…Very good. The next application is vision at Old Bridge 51-2023P, a major preliminary site plan with C variances, and we're going to run the meeting a little differently tonight.…"
 - **2025-02-27** [Planning Board Meeting](2025/2025-02-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:59:56](https://youtu.be/UxGVz0qa0Zg?t=3596), Planning Board Chairman Edward Lauer: "…ay, we have some order, we're going to listen to our next application, which is 51-2023P, Vision Old Bridge 4 Urban Renewal LLC major preliminary site plan with a C…"
 
+## #49-2023P
+Mentioned at 3 meetings.
+
+- **2024-08-22** [Planning Board Meeting](2024/2024-08-22%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:29](https://youtu.be/vY8qkOh8jNo?t=329), Planning Board Vice Chairman Edward Lauer: "…Okay. First, tonight, one of our resolutions, 49-2023P, HHFT, Urban Renewal, LLC, Amended Major Calumity, and Final Major Site Plan. Do I have a motion to approve it? I'll mo…"
+- **2024-07-25** [Planning Board Meeting](2024/2024-07-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:14:56](https://youtu.be/ELt9KFxAuhk?t=896), Zoning Officer Daniel Holihan: "…es. Ms. Masella? Yes. Mr. McIsaac? Yes. And Chairwoman Kenton? Okay. Yes. Okay. Application 49-2023…"
+- **2024-01-25** [Planning Board Reorganization Meeting](2024/2024-01-25%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:28:23](https://youtu.be/2nUbiBZIssw?t=1703), Planning Board Chair Barbara Cannon: "…Okay. Okay, now we have application 49-2023P, Kennedy International, HHFT, Urban Renewal, LLC, for major preliminary and final site plan. Good evening.…"
+
+## #45-2023P
+Mentioned at 1 meeting.
+
+- **2024-04-25** [Planning Board Meeting](2024/2024-04-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:19](https://youtu.be/fRmELYjgt4Q?t=319), Planning Board Chair Barbara Cannon: "…Yes. Resolution 45-2023-P, St. Mary and Archangel Raphael Coptic Orthodox Church Preliminary and Final Major Site Plan. Do I have a motion?…"
+
+## #35-2023P
+Mentioned at 1 meeting.
+
+- **2024-04-25** [Planning Board Meeting](2024/2024-04-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:50](https://youtu.be/fRmELYjgt4Q?t=350), Planning Board Chair Barbara Cannon: "…Yes. Okay, under applications, 35-2023 PLE Development Group LLC has been adjourned to date to be announced with further notice.…"
+
 ## #32-2023P
 Mentioned at 1 meeting.
 
 - **2025-04-24** [Planning Board Meeting](2025/2025-04-24%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:04:43](https://youtu.be/KrjNEeXlI2M?t=283), Planning Board Chairman Edward Lauer: "…Okay, next we have resolutions. Resolution 32-2023P, Stanton Construction Corporation. We have any questions about that?…"
+
+## #20-2023P
+Mentioned at 1 meeting.
+
+- **2024-01-25** [Planning Board Reorganization Meeting](2024/2024-01-25%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:21:43](https://youtu.be/2nUbiBZIssw?t=1303), Planning Board Chair Barbara Cannon: "…And Chairwoman Kenton? Yes. Okay. And we have resolutions, 20-2023P 341 Route 34 LLC, Preliminary and Final Major Site Plan.…"
 
 ## #13-2022P
 Mentioned at 3 meetings.
@@ -177,11 +222,23 @@ Mentioned at 3 meetings.
 - **2025-03-27** [Planning Board Meeting](2025/2025-03-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:13:00](https://youtu.be/dfExU3VEqFA?t=780), Planning Board Chairman Edward Lauer: "…Chairman Lauer. Yes. Okay. Next, we have applications 13-2022P. MBM at Old Bridge is asking for a continuance tonight to a new date, which we haven't established yet.…"
 
 ## #12-2022P
-Mentioned at 3 meetings.
+Mentioned at 4 meetings.
 
 - **2025-07-24** [Planning Board Meeting](2025/2025-07-24%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:58](https://youtu.be/hJYJdYt3EPk?t=418), Planning Board Chairman Edward Lauer: "…yes mr ferrara yes and chairman lauer yes okay number two uh 12-2022p alferi at old bridge second…"
 - **2025-05-19** [Planning Board Meeting](2025/2025-05-19%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:24:41](https://youtu.be/sodaokoqR_4?t=1481), Planning Board Chairman Edward Lauer: "…Okay, next, we have an application tonight, 12-2022P, Alferi O'Bridge Associates, LLC, Major Preliminary Subdivision, Major Preliminary Site Plan with a C Variance, represe…"
 - **2025-01-23** [Planning Board Meeting](2025/2025-01-23%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:20:34](https://youtu.be/fclqlYvKAc8?t=1234), Planning Board Attorney Joseph Sordillo: "…mr chairman if i may uh the next thing on the uh agenda is the applications The application number 12-2022P, Alferi-Old Bridge Associates, LLC. I will note that the application has been filed. This is in connection with the set…"
+- **2024-11-14** [Planning Board Meeting](2024/2024-11-14%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:20:43](https://youtu.be/ab4aNkt5Jd0?t=1243), Planning Board Vice Chairman Edward Lauer: "…Okay, next for discussion is 12-2022P Alferi Old Bridge Association LLC Application Scheduling.…"
+
+## #42-2021P
+Mentioned at 2 meetings.
+
+- **2024-05-23** [Virtual Planning Board Meeting](2024/2024-05-23%20Virtual%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:02](https://youtu.be/P1H_lRF5Qz0?t=362), Planning Board Chair Barbara Cannon: "…- Okay, we have, we had a roll call, right? Okay, the first, we have Resolution 42-2021P, Segme, Fairway Lane Property, LLC, Amended Preliminary, and Final Major Site Plan, 77-2023P, Woodhaven, oh, we're goin…"
+- **2024-04-25** [Planning Board Meeting](2024/2024-04-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:39](https://youtu.be/fRmELYjgt4Q?t=399), Planning Board Chair Barbara Cannon: "…Yes. Okay, and the application on for tonight is 42-2021 PA, Segme, LLC, Glenwood Country Club, amended major preliminary and final site plan, certified complete 4-5-24, and the e…"
+
+## #69-2020P
+Mentioned at 1 meeting.
+
+- **2024-06-27** [Planning Board Meeting](2024/2024-06-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:32](https://youtu.be/nGZjv_Fs05A?t=332), Planning Board Chair Barbara Cannon: "…Under resolutions, we have 69-2020P Oak 18 LLC, extension of time.…"
 
 ## #37-2004P
 Mentioned at 1 meeting.

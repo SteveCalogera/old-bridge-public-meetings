@@ -21,7 +21,7 @@
 - Zoning Board Member Doreen Chevalier (287 words)
 - Planning Board Chairman Edward Lauer (262 words)
 - Zoning Board Member Leon Scogno (236 words)
-- Board Traffic Engineer (Mr. Tetreault) (127 words)
+- Board Traffic Engineer Bernard Tetreault (127 words)
 - Zoning Board Member Dolores Gomez (95 words)
 - Zoning Board Member Rosanne Andrews (81 words)
 - Zoning Board Vice Chairman Louis Izzo (66 words)
@@ -844,7 +844,7 @@
 
 **[02:24:27](https://youtu.be/0XiMkb1Jwzs?t=8667) Benjamin Spinelli Jr. (public comment):** Okay. All right.
 
-**[02:24:29](https://youtu.be/0XiMkb1Jwzs?t=8669) Board Traffic Engineer (Mr. Tetreault):** Mr. Tetrault, hold on, Mr. Spinelli, wait a minute. If I might, the one thing that could come into play, I don't know when you had to give up this land in the county, they could have in the meantime changed their right-of-way dedication requirements along this road. They might have changed, you know, at one time they might have been looking at a four-lane-divided roadway, and now they're looking at something less. Right, no, I understand the reasoning behind it. And as the chair said, once this goes to the county, to give that property to them they're they're going to decide what has to be given you know uh dedicated to them that'll be decision by the county when that when that application goes into
+**[02:24:29](https://youtu.be/0XiMkb1Jwzs?t=8669) Board Traffic Engineer Bernard Tetreault:** Mr. Tetrault, hold on, Mr. Spinelli, wait a minute. If I might, the one thing that could come into play, I don't know when you had to give up this land in the county, they could have in the meantime changed their right-of-way dedication requirements along this road. They might have changed, you know, at one time they might have been looking at a four-lane-divided roadway, and now they're looking at something less. Right, no, I understand the reasoning behind it. And as the chair said, once this goes to the county, to give that property to them they're they're going to decide what has to be given you know uh dedicated to them that'll be decision by the county when that when that application goes into
 
 **[02:25:06](https://youtu.be/0XiMkb1Jwzs?t=8706) Zoning Board Chairman James Sullivan:** them okay see you guys at the next meeting thank you mr spinelli uh on this side mrs jachnowitz
 

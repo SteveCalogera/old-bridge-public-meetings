@@ -1,0 +1,966 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.003 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.016 sec (max single = 0.016 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Planning Board Meeting February 22nd, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Planning Board Meeting February 22nd, 2024/work/audio.wav' (111849593 samples, 6990.6 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:18.640]   call the order of the february 22nd 2024 old bridge township planning board meeting
+[00:04:19.360 --> 00:04:28.640]   could we please rise for a pledge
+[00:04:30.000 --> 00:04:41.520]   Roll call, Danny.
+[00:04:45.100 --> 00:04:46.080]   Mr. Lennon?
+[00:04:47.280 --> 00:04:47.880]   Here.
+[00:04:48.420 --> 00:04:49.020]   Mr. Agopian?
+[00:04:49.740 --> 00:04:50.300]   Present.
+[00:04:50.860 --> 00:04:51.540]   Mr. De Palma?
+[00:04:51.820 --> 00:04:52.100]   Here.
+[00:04:52.480 --> 00:04:53.080]   Mr. Lauer?
+[00:04:53.360 --> 00:04:53.600]   Here.
+[00:04:54.020 --> 00:04:54.600]   Mr. Renna?
+[00:04:55.760 --> 00:04:56.680]   Mr. Petty?
+[00:04:56.980 --> 00:04:57.220]   Here.
+[00:04:57.580 --> 00:04:58.140]   Ms. Masella?
+[00:04:58.220 --> 00:04:58.420]   Here.
+[00:04:58.720 --> 00:04:59.600]   Mr. McIsaac?
+[00:04:59.740 --> 00:04:59.980]   Here.
+[00:05:00.000 --> 00:05:06.560]   Mr. Brennan? Yes. Mr. Ferrara? Absent. And Chairwoman Ken is absent.
+[00:05:09.120 --> 00:05:19.040]   Okay, first order of business. Minutes of December 14, 2023. We have a motion. I'll move it. Second.
+[00:05:24.560 --> 00:05:36.180]   Mr. Lenning? Yes. Mr. Haglapian? Yes. Mr. De Palma? Yes. Mr. Lauer? Yes. Mr. Petty? Yes. Ms. Macella? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes.
+[00:05:39.760 --> 00:05:47.920]   Second order of business, February 13, 2024 minutes. Can I get a motion? Move it. Second.
+[00:05:50.060 --> 00:06:01.220]   Mr. Lenning? Yes. Mr. Agapian? Yes. Mr. De Palma? Yes. Mr. Lauer? Yes. Mr. Petty? Yes. Ms. Macella? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes.
+[00:06:02.440 --> 00:06:15.400]   Okay, for tonight's application is 77-2023P, Woodhaven Village Estates 2, amended, major, preliminary, and final site plan.
+[00:06:20.060 --> 00:06:50.040]   Thank you.
+[00:06:50.060 --> 00:07:04.700]   good evening mr shamanowicz good you go ahead
+[00:07:04.700 --> 00:07:18.860]   got it now try one more time good evening mr chair members of the board
+[00:07:18.860 --> 00:07:22.640]   Ron Shamanowicz, on behalf of the applicant, Woodhaven Village, Inc.
+[00:07:23.180 --> 00:07:28.440]   We're before you tonight seeking an amendment to a preliminary major subdivision approval
+[00:07:28.440 --> 00:07:31.400]   for the section of Woodhaven known as a Stage 2.
+[00:07:32.140 --> 00:07:38.240]   This section was granted approval by this board, granted preliminary major subdivision approval
+[00:07:38.240 --> 00:07:43.600]   by this board by resolution adopted on January 5, 2016.
+[00:07:44.600 --> 00:07:51.560]   That resolution was pursuant to application number 57-14P.
+[00:07:52.300 --> 00:07:57.400]   You'll hear tonight the rationale for some modifications to that prior approval.
+[00:07:58.100 --> 00:07:59.200]   They're fairly minor.
+[00:07:59.320 --> 00:08:04.920]   We're actually reducing the number of single-family lots that are in the development.
+[00:08:04.920 --> 00:08:11.920]   We're going from 120 single-family lots down to 117 building lots.
+[00:08:13.080 --> 00:08:16.620]   The applicant is also seeking extended vesting.
+[00:08:16.620 --> 00:08:20.220]   You'll hear from our planner and the applicant on that.
+[00:08:21.320 --> 00:08:25.240]   Just by way of preview for the board,
+[00:08:25.240 --> 00:08:27.660]   I plan to call Mr. Eiff,
+[00:08:27.660 --> 00:08:29.200]   who's fairly well known to the board
+[00:08:29.200 --> 00:08:33.420]   after all these years as a representative of the applicant.
+[00:08:33.420 --> 00:08:37.040]   Scott Turner is our engineer from Menlo Engineering.
+[00:08:37.040 --> 00:08:40.060]   Rob Larson is our professional planner from the Atlantic.
+[00:08:40.900 --> 00:08:44.680]   And we do have the joint review letter
+[00:08:44.680 --> 00:08:49.840]   from your engineering and planning personnel
+[00:08:49.840 --> 00:08:53.420]   dated February 21st, 2024.
+[00:08:53.420 --> 00:08:55.960]   And we're prepared to address that.
+[00:08:55.960 --> 00:08:58.020]   Unless there's any other housekeeping or issues,
+[00:08:58.020 --> 00:09:01.260]   I would call my first witness, Mr. Eiff.
+[00:09:01.260 --> 00:09:02.980]   Go right ahead.
+[00:09:02.980 --> 00:09:05.320]   I'm going to have Mr. Eiff come forward and be sworn.
+[00:09:08.420 --> 00:09:09.280]   Good evening.
+[00:09:09.280 --> 00:09:10.420]   Excuse me.
+[00:09:10.420 --> 00:09:13.640]   Would you please raise your right hand?
+[00:09:13.640 --> 00:09:15.080]   Do you swear or affirm the testimony
+[00:09:15.080 --> 00:09:16.460]   you're going to give this evening is the truth,
+[00:09:16.460 --> 00:09:17.860]   the whole truth, and nothing but the truth?
+[00:09:17.860 --> 00:09:18.520]   Yes, I do.
+[00:09:18.520 --> 00:09:20.900]   Can you please just state and spell your name for the record?
+[00:09:20.900 --> 00:09:25.180]   My name is William Eiff, spelled I-A-F like Florida-E.
+[00:09:30.040 --> 00:09:31.300]   And Bill, if you just want to--
+[00:09:31.300 --> 00:09:33.040]   most members recognize you because you've
+[00:09:33.040 --> 00:09:35.300]   been here so many times, but just your connection
+[00:09:35.300 --> 00:09:36.780]   to the applicant.
+[00:09:36.780 --> 00:09:39.040]   I'm a project manager with Woodhaven Village
+[00:09:39.040 --> 00:09:41.640]   And I have been for over 20 years.
+[00:09:42.120 --> 00:09:44.480]   I'm a licensed engineer and planner in the state of New Jersey.
+[00:09:46.040 --> 00:09:50.660]   And I'm responsible for the permitting and approvals for Woodhaven Village.
+[00:09:51.200 --> 00:09:56.080]   If you could give the board a little bit of background of where we've been with regard to Estates 2
+[00:09:56.080 --> 00:09:59.860]   and the history of what brought us to tonight's application.
+[00:09:59.860 --> 00:10:05.760]   Okay. Estates 2 is in the far southwest corner part of Woodhaven Village.
+[00:10:06.280 --> 00:10:12.480]   It's on Englishtown Road and generally bounded by the Metroponics Brook and Englishtown Road
+[00:10:12.480 --> 00:10:14.820]   at the far southern tip of the township.
+[00:10:15.980 --> 00:10:23.840]   It consists of, it was approved for 120,000 square foot lots, single families.
+[00:10:24.620 --> 00:10:29.500]   It is now 117 single family, 20,000 square foot lots.
+[00:10:30.300 --> 00:10:33.920]   The reason for the reduction, there are a few reasons.
+[00:10:34.500 --> 00:10:41.920]   One is some of the lots in Woodhaven Village were moved from Estates II into Section II.
+[00:10:42.740 --> 00:10:48.500]   And Woodhaven Village has a GDP approval, and there is a total number of units allowable in Woodhaven Village.
+[00:10:48.500 --> 00:10:55.780]   So the movement of lots from one to the other to increase it in Section II means they have to be decreased in Estates II.
+[00:10:56.260 --> 00:11:01.360]   So three lots have to come out of Estates II, and we're doing that.
+[00:11:01.940 --> 00:11:05.000]   The layout is different, is slightly different.
+[00:11:05.000 --> 00:11:07.500]   It's different in the northern part of the site.
+[00:11:08.900 --> 00:11:14.920]   DEPs, stormwater regulations, and flood hazard area regulations prohibit development in what
+[00:11:14.920 --> 00:11:17.520]   they call riparian zones, which you may be familiar with.
+[00:11:18.100 --> 00:11:25.300]   This is any ditch or creek with a drainage area of 50 acres or more, has a 50-foot no-build
+[00:11:25.300 --> 00:11:28.520]   zone, a buffer zone around it, and you're not allowed to build a net.
+[00:11:28.940 --> 00:11:36.180]   So inadvertently, years ago, there were some lots laid out in the riparian zones, so they had to come out.
+[00:11:38.320 --> 00:11:44.560]   Since those lots have come out, we have gone to DEP, and we've got a flood hazard area permit from them.
+[00:11:45.260 --> 00:11:49.860]   So DEP is happy that we're in complying with their flood hazard regulations.
+[00:11:50.620 --> 00:11:55.580]   They're also happy with the wetland impacts at Woodhaven Estates, too.
+[00:11:55.580 --> 00:11:59.180]   We have an administrative consent order with DEP.
+[00:11:59.920 --> 00:12:02.280]   Estates 2 predates the wetland regulations.
+[00:12:02.600 --> 00:12:04.340]   It was back into the 1980s.
+[00:12:05.040 --> 00:12:12.640]   And we have many deals with DEP and a consent order with DEP that allows development on Estates 2,
+[00:12:12.740 --> 00:12:18.020]   and we've developed in those areas and not in areas where we're not supposed to be developing.
+[00:12:18.820 --> 00:12:21.140]   So the layout is a little bit different.
+[00:12:21.140 --> 00:12:26.880]   It's three units smaller, and it complies with all of DEP's regulations.
+[00:12:30.900 --> 00:12:34.400]   That's sort of the general background of what we're doing here tonight.
+[00:12:35.180 --> 00:12:39.400]   Mr. Reif, we do have our engineer who's going to testify and show you exhibits, obviously.
+[00:12:40.000 --> 00:12:46.160]   But Mr. Reif is prepared to sort of give a summary response to the review letter.
+[00:12:46.560 --> 00:12:49.460]   If we could allow him to do that, that would be good.
+[00:12:49.460 --> 00:12:51.100]   Bill, are you prepared to do that?
+[00:12:51.160 --> 00:12:53.360]   Just sort of hit the highlights on the review letter?
+[00:12:53.560 --> 00:12:54.160]   Yes, I am.
+[00:12:54.400 --> 00:12:56.060]   Okay, if you could help me with that.
+[00:12:56.700 --> 00:13:00.460]   We received a review letter from the Goldbridge Planning Board,
+[00:13:00.920 --> 00:13:04.940]   from the planning professionals at the township,
+[00:13:05.480 --> 00:13:09.420]   and the engineering consultant of the township.
+[00:13:11.160 --> 00:13:17.400]   The application that we submitted was pretty much in the form of a compliance submission
+[00:13:17.400 --> 00:13:18.960]   for the prior application.
+[00:13:19.460 --> 00:13:25.860]   The older application had an engineering review letter, and that letter had a number of conditions in it.
+[00:13:26.400 --> 00:13:33.840]   So our submission of this application not only had the layout changed to satisfy the getting out of the riparian zones,
+[00:13:33.840 --> 00:13:38.680]   but it also attempted to address all of the conditions from the prior letter.
+[00:13:39.860 --> 00:13:46.880]   So most of the things that the townships professionals were concerned about, I believe we addressed with that letter.
+[00:13:47.100 --> 00:13:52.940]   Since the layout's different and now time has gone by, there are a few other things that we need to talk about.
+[00:13:54.680 --> 00:13:56.760]   One is waivers.
+[00:13:57.300 --> 00:14:04.220]   Since this is actually a new application, there is an item in the ordinance that talks about critical and sensitive areas.
+[00:14:05.240 --> 00:14:08.240]   And wetlands are one of the critical and sensitive areas.
+[00:14:08.240 --> 00:14:12.980]   The AACO with DEP addresses the wetlands at the site.
+[00:14:13.840 --> 00:14:20.960]   So DEP is – according to DEP, we're okay with the wetlands, but we do need to check
+[00:14:20.960 --> 00:14:29.800]   the box with the ordinance about a waiver from the ordinance section about wetlands.
+[00:14:29.800 --> 00:14:38.760]   We are – there is also a section in the ordinance that asks about groundwater recharge.
+[00:14:38.760 --> 00:14:46.000]   We have had our geotechnical, our geohydrological expert, hydraulic expert, check for aquifer
+[00:14:46.000 --> 00:14:51.180]   recharge on the site and also check for groundwater.
+[00:14:51.180 --> 00:14:53.220]   The site is underlain by the woodbury clay.
+[00:14:53.220 --> 00:14:55.400]   There is no aquifer recharge on the site.
+[00:14:55.400 --> 00:14:59.060]   We've gone over this many times before.
+[00:14:59.060 --> 00:15:04.140]   But the preexisting recharge is zero and the post-development is zero, so we technically
+[00:15:04.140 --> 00:15:08.020]   comply and don't require a waiver for aquifer recharge.
+[00:15:08.020 --> 00:15:10.220]   as far as groundwater recharge is concerned,
+[00:15:10.220 --> 00:15:12.300]   it relates to aquifer recharge.
+[00:15:12.300 --> 00:15:14.720]   But we've got a high seasonal, high groundwater level
+[00:15:14.720 --> 00:15:15.740]   at the site.
+[00:15:15.740 --> 00:15:21.640]   So additional groundwater recharge is actually
+[00:15:21.640 --> 00:15:25.240]   advised against.
+[00:15:25.240 --> 00:15:27.880]   We do not have any landscaping waivers.
+[00:15:27.880 --> 00:15:30.080]   There's an item in the review letter that talks about that.
+[00:15:30.080 --> 00:15:31.780]   But we're going to comply with the ordinance
+[00:15:31.780 --> 00:15:33.140]   landscaping requirements.
+[00:15:35.620 --> 00:15:37.460]   The next item that I'd like to address
+[00:15:37.460 --> 00:15:40.180]   is a homeowner's association.
+[00:15:40.180 --> 00:15:43.100]   In the 2016 approval, at the time,
+[00:15:43.100 --> 00:15:47.600]   the township wanted us to endow, in other words,
+[00:15:47.600 --> 00:15:50.340]   pay a certain amount of money, to fund maintenance
+[00:15:50.340 --> 00:15:55.380]   of the detention basin over time by the township.
+[00:15:55.380 --> 00:15:59.120]   Since then, we've been advised by the township engineer
+[00:15:59.120 --> 00:16:01.840]   that the township does not want to do that anymore.
+[00:16:01.840 --> 00:16:03.360]   The alternative to that is for us
+[00:16:03.360 --> 00:16:06.120]   to have an association, a homeowner's association,
+[00:16:06.120 --> 00:16:10.160]   take care of the detention base and maintenance.
+[00:16:10.160 --> 00:16:14.180]   And also, the township was going to accept the open spaces.
+[00:16:14.180 --> 00:16:15.780]   We've been advised that the township does not
+[00:16:15.780 --> 00:16:17.500]   want to accept the open spaces.
+[00:16:17.500 --> 00:16:20.540]   And so the association will own and maintain
+[00:16:20.540 --> 00:16:22.860]   those in perpetuity.
+[00:16:22.860 --> 00:16:25.060]   So there's a change now where we will
+[00:16:25.060 --> 00:16:27.360]   have an association, a homeowner's association.
+[00:16:30.780 --> 00:16:33.120]   Since we're going to have a homeowner's association,
+[00:16:33.120 --> 00:16:34.540]   there's another comment here to ask
+[00:16:34.540 --> 00:16:36.840]   about if we were going to have a sign out front,
+[00:16:36.840 --> 00:16:40.180]   kind of a monument sign, or identify Woodhaven Estates 2
+[00:16:40.180 --> 00:16:43.420]   as the Woodhaven Estates 2 development.
+[00:16:43.420 --> 00:16:46.340]   Without an association, there's nobody to maintain it,
+[00:16:46.340 --> 00:16:48.700]   so we did not plan to have a sign.
+[00:16:48.700 --> 00:16:52.480]   With an association, we now have a source of maintenance,
+[00:16:52.480 --> 00:16:55.520]   so we will probably have a sign, and we'll give a plot plan
+[00:16:55.520 --> 00:16:58.100]   to the township to approve.
+[00:17:04.080 --> 00:17:06.480]   We were also asked about phasing.
+[00:17:06.480 --> 00:17:10.580]   And we intend to build the project as one unit,
+[00:17:10.580 --> 00:17:14.880]   to put all the improvements in and then build the project
+[00:17:14.880 --> 00:17:16.140]   and not come in--
+[00:17:16.140 --> 00:17:18.720]   in other words, come in for one final approval.
+[00:17:18.720 --> 00:17:20.760]   This is not an application for final.
+[00:17:20.760 --> 00:17:23.620]   Come in for one final approval instead of two or three
+[00:17:23.620 --> 00:17:27.140]   smaller phases of finals.
+[00:17:27.140 --> 00:17:30.580]   We will also comply with PROAG, which
+[00:17:30.580 --> 00:17:33.820]   addresses handicapped access on public streets.
+[00:17:33.820 --> 00:17:37.140]   Public right-of-way accessibility guidelines is what PROAG says.
+[00:17:37.540 --> 00:17:38.480]   We'll comply with that.
+[00:17:41.020 --> 00:17:49.280]   There's also always the question about what's the impact of your project on adjoining properties to the south and to the west.
+[00:17:50.220 --> 00:17:57.800]   We are bounded by the metroponics brook, so there's no drainage impact or any kind of impact on any properties to the south and west.
+[00:17:58.580 --> 00:18:01.580]   And flanking the metroponics brook are floodplains and wetlands.
+[00:18:01.860 --> 00:18:04.700]   So we're buffered from any properties on the other side
+[00:18:04.700 --> 00:18:06.440]   of the brook.
+[00:18:06.440 --> 00:18:09.460]   To the north, there is a wetland complex
+[00:18:09.460 --> 00:18:12.860]   and a ditch with a 50-foot wide riparian zone
+[00:18:12.860 --> 00:18:14.100]   and a property to the north.
+[00:18:14.100 --> 00:18:16.240]   And I don't like to talk about other people's property,
+[00:18:16.240 --> 00:18:19.680]   but to the best of our knowledge,
+[00:18:19.680 --> 00:18:23.280]   it has some wetland issues on it.
+[00:18:23.280 --> 00:18:27.800]   So we don't think we're going to have any competing development
+[00:18:27.800 --> 00:18:30.880]   that we would be bothering them or them bothering us.
+[00:18:30.880 --> 00:18:34.560]   And the drainage, because there's a ditch and a wetland
+[00:18:34.560 --> 00:18:38.500]   separating us, and our drainage system drains toward our detention
+[00:18:38.500 --> 00:18:41.500]   basin, we don't have any--
+[00:18:41.500 --> 00:18:44.260]   you don't drain on anyone else.
+[00:18:44.260 --> 00:18:50.000]   To the east is Englishtown Road, and Raceway Park
+[00:18:50.000 --> 00:18:54.780]   is 1,000 feet to the east of Englishtown Road.
+[00:19:00.880 --> 00:19:06.460]   As far as utilities go, we are required to obtain approvals from the Old Bridge MUA.
+[00:19:06.460 --> 00:19:14.080]   We have filed a tentative, which is the second of the three-step process with the MUA, water and sewer applications.
+[00:19:16.020 --> 00:19:22.460]   Capacity for this site was determined way back when, when Woodhaven started.
+[00:19:23.220 --> 00:19:29.460]   We had preliminary approval from the MUA for Woodhaven Village as a whole.
+[00:19:30.460 --> 00:19:35.820]   So, and Estates 2 is covered by that.
+[00:19:35.820 --> 00:19:41.580]   Stormwater management, again, we comply with the DEP regulations, and the Old Bridge Township
+[00:19:41.580 --> 00:19:44.720]   regulations are fundamentally the same as those.
+[00:19:44.720 --> 00:19:55.260]   So I would submit that we comply with the Old Bridge Township stormwater regulations.
+[00:19:55.260 --> 00:20:01.600]   Beyond that, there are several other permits and approvals that we need to get.
+[00:20:01.860 --> 00:20:12.000]   Middlesex County, preliminary subdivision, free oil soil conservation service, NDEP, sewer and water extensions.
+[00:20:14.420 --> 00:20:17.280]   And we will get all of those before we come in for final.
+[00:20:19.420 --> 00:20:23.900]   And all our taxes are paid, and we will pay our inspection fees.
+[00:20:24.140 --> 00:20:27.780]   And I believe that's really all that I have.
+[00:20:28.480 --> 00:20:32.860]   Okay, Mr. I'd like to hear from Ms. Sawant.
+[00:20:34.680 --> 00:20:37.140]   Do you have any questions or comments on this?
+[00:20:37.700 --> 00:20:38.620]   No, I don't.
+[00:20:39.580 --> 00:20:40.480]   Mr. Darci?
+[00:20:42.560 --> 00:20:43.420]   Thank you, Mr. Lauer.
+[00:20:45.500 --> 00:20:49.820]   I think I did get a chance to speak to Mr. I earlier in the day
+[00:20:49.820 --> 00:20:51.120]   to go over our review memo,
+[00:20:51.260 --> 00:20:55.480]   So I'm satisfied that the comments will be addressed.
+[00:20:55.480 --> 00:20:57.280]   Just one quick question for the record, Bill.
+[00:20:57.280 --> 00:20:59.000]   One of the comments that we had in our memo
+[00:20:59.000 --> 00:21:04.440]   was to provide some sort of recreation within this section.
+[00:21:04.440 --> 00:21:05.640]   Could you just address that?
+[00:21:05.640 --> 00:21:08.200]   I missed that one.
+[00:21:08.200 --> 00:21:12.480]   The property that are not laid out as single-family lots
+[00:21:12.480 --> 00:21:15.320]   are open space, and the open spaces are predominantly
+[00:21:15.320 --> 00:21:17.300]   regulated wetlands.
+[00:21:17.300 --> 00:21:20.300]   That they are too--
+[00:21:20.300 --> 00:21:21.980]   we do not have any recreation.
+[00:21:21.980 --> 00:21:24.340]   We do not have any parks or anything on the side
+[00:21:24.340 --> 00:21:27.140]   except for passive recreation through the wetlands.
+[00:21:27.140 --> 00:21:28.340]   You're allowed to walk through them.
+[00:21:28.340 --> 00:21:29.260]   You're allowed to fish.
+[00:21:29.260 --> 00:21:31.060]   You're allowed to do things like that.
+[00:21:31.060 --> 00:21:34.680]   You're not allowed to build anything.
+[00:21:34.680 --> 00:21:36.580]   It being part of Woodhaven Village,
+[00:21:36.580 --> 00:21:39.760]   we have two large recreation areas at Woodhaven Village--
+[00:21:39.760 --> 00:21:45.900]   swim clubs, clubhouses-- that is open to the folks at Estates.
+[00:21:45.900 --> 00:21:46.960]   They do not have to join.
+[00:21:47.140 --> 00:21:49.280]   If their family and friends belong somewhere else
+[00:21:49.280 --> 00:21:51.960]   or they go to the shore, they don't have to belong.
+[00:21:52.560 --> 00:21:55.260]   But that is open to them as residents of Woodhaven Village.
+[00:21:55.420 --> 00:21:56.180]   They're part of the family.
+[00:21:57.160 --> 00:21:59.960]   The second reason why we don't have any particular recreation
+[00:21:59.960 --> 00:22:02.580]   on the site is because they're half-acre lots.
+[00:22:03.300 --> 00:22:05.860]   And half-acre lots typically have their own swimming pools
+[00:22:05.860 --> 00:22:10.180]   and their own swing sets and their own recreation facilities
+[00:22:10.180 --> 00:22:12.220]   on the lots.
+[00:22:15.900 --> 00:22:25.680]   And in an area where you have apartments and townhouses, you don't have that kind of space, so you have to have totlots and recreation off-site.
+[00:22:26.460 --> 00:22:33.420]   We think the folks here, we have developments like this, and they function very well.
+[00:22:33.520 --> 00:22:39.160]   So we don't have a totlots, and I don't have a spot to put one.
+[00:22:42.600 --> 00:22:44.500]   Mr. Dorsey, do you have any more?
+[00:22:45.620 --> 00:22:51.620]   and now actually i'm i'm satisfied with the mr mr i've represented there as far as the size of
+[00:22:51.620 --> 00:22:57.300]   lots these are fairly large lots so mostly homeowners will probably have their own small
+[00:22:57.300 --> 00:23:02.740]   amenities and and the only thing you really could fit on within the open spaces here would be some
+[00:23:02.740 --> 00:23:08.420]   sort of small tot lot which really would be at that point a redundant kind of amenity i imagine
+[00:23:08.420 --> 00:23:14.260]   so i i'm satisfied with that that testimony one of the things that mrs savant was just asking about
+[00:23:14.260 --> 00:23:20.740]   bill and maybe i don't know if you want to talk about this or scott um we've had some concerns
+[00:23:20.740 --> 00:23:25.300]   with with the impervious coverage and all that as far as after the homes are built when people
+[00:23:25.300 --> 00:23:30.180]   want to come in for decks and patios and all that um do we want to address that at this stage
+[00:23:33.220 --> 00:23:40.340]   so uh mr rife i know that um some of these homeowners when they come to the zoning office
+[00:23:40.340 --> 00:23:48.220]   for patios decks because there was a variance granted on the lot coverage or it was the building
+[00:23:48.220 --> 00:23:54.180]   coverage is the same as the lot coverage they were denied of permits and I had talked to Bill
+[00:23:54.180 --> 00:24:03.620]   Life Jr. that maybe I need to create probably the plan developments I need to create zones
+[00:24:03.620 --> 00:24:11.000]   which allow these single-family homeowners to put decks and patios because now you are in front of
+[00:24:11.000 --> 00:24:17.740]   the board if that same issue exists even on estate two maybe this is the time for you to address it
+[00:24:17.740 --> 00:24:25.980]   because I'm looking at the square footage on the homes it's 4,400 square feet right
+[00:24:25.980 --> 00:24:31.580]   i see it on your uh zoning data
+[00:24:31.580 --> 00:24:41.160]   so basically at 15 percent um you'd be permitted about 3 000 square feet of impervious coverage
+[00:24:41.160 --> 00:24:45.720]   is would is that going to be sufficient for for future homeowners to build
+[00:24:45.720 --> 00:24:53.220]   decks and patios and all that i guess is the question i i would think so um because they are
+[00:24:53.220 --> 00:24:56.620]   They're a minimum half-acre lots, and some of them
+[00:24:56.620 --> 00:24:58.140]   are a lot larger.
+[00:24:58.140 --> 00:25:02.380]   That is an issue on the smaller ones, admitted.
+[00:25:02.380 --> 00:25:05.100]   But on these larger ones--
+[00:25:05.100 --> 00:25:06.400]   Is that something maybe we might
+[00:25:06.400 --> 00:25:08.640]   want to consider at final, rather than dealing
+[00:25:08.640 --> 00:25:10.040]   with it on the fly?
+[00:25:10.040 --> 00:25:12.360]   Maybe we'll discuss it between now and final
+[00:25:12.360 --> 00:25:14.220]   and maybe try to address that at final?
+[00:25:14.220 --> 00:25:19.020]   It might be a good idea to certainly do it at final
+[00:25:19.020 --> 00:25:22.920]   and to let people know ahead of time
+[00:25:22.920 --> 00:25:29.480]   they buy them that that's what the story is okay because bill at 15 percent of the lot coverage
+[00:25:29.480 --> 00:25:35.320]   in 20 000 square feet lot you might have an issue i think that's something we should address it
+[00:25:35.320 --> 00:25:39.960]   before the final so that you don't have to i don't have to change anything later
+[00:25:39.960 --> 00:25:44.360]   or the homeowners who buy the lots don't have to go through the zoning board again
+[00:25:49.080 --> 00:25:51.520]   Before final, at resolution compliance for preliminary?
+[00:25:52.580 --> 00:25:53.480]   At final.
+[00:25:53.920 --> 00:25:54.520]   At final.
+[00:25:54.660 --> 00:25:56.700]   I think we'll address that at final, I think.
+[00:25:56.760 --> 00:26:00.220]   But let's discuss that between us and your office,
+[00:26:00.360 --> 00:26:01.640]   and we'll figure that at final.
+[00:26:04.880 --> 00:26:05.280]   No.
+[00:26:05.760 --> 00:26:06.600]   It has to be at final.
+[00:26:07.920 --> 00:26:09.320]   It has to be at final.
+[00:26:09.420 --> 00:26:11.460]   It cannot be during resolution compliance.
+[00:26:11.540 --> 00:26:12.880]   But that's something we should look at.
+[00:26:15.100 --> 00:26:15.540]   OK.
+[00:26:15.620 --> 00:26:17.600]   Do we have any questions from the rest of the board?
+[00:26:19.080 --> 00:26:24.520]   Okay, thank you.
+[00:26:24.520 --> 00:26:26.040]   Next witness.
+[00:26:26.040 --> 00:26:28.940]   We've got to open it to the public.
+[00:26:28.940 --> 00:26:33.720]   Anybody from the public like to ask a question to Mr. Eiff?
+[00:26:33.720 --> 00:26:37.000]   Say no hands.
+[00:26:37.000 --> 00:26:38.000]   Thank you.
+[00:26:38.000 --> 00:26:39.000]   Thank you.
+[00:26:39.000 --> 00:26:45.320]   My next witness is Mr. Scott Turner, site engineer.
+[00:26:45.320 --> 00:26:55.620]   Mr. Turner, would you please raise your right hand to swear or affirm the testimony going
+[00:26:55.620 --> 00:26:57.820]   to give this evening is the truth, the whole truth, and nothing but the truth?
+[00:26:57.820 --> 00:26:58.820]   I do.
+[00:26:58.820 --> 00:27:00.820]   Can you please just state your name and spell it for the record?
+[00:27:00.820 --> 00:27:01.820]   Scott Turner.
+[00:27:01.820 --> 00:27:02.820]   T's and Tom.
+[00:27:02.820 --> 00:27:03.820]   U-R-N-E-R.
+[00:27:03.820 --> 00:27:04.820]   Thank you.
+[00:27:04.820 --> 00:27:08.320]   And Scott, your qualifications, and you've also mentioned whether you've been accepted
+[00:27:08.320 --> 00:27:09.820]   by this board in the past.
+[00:27:09.820 --> 00:27:10.820]   Yes.
+[00:27:10.820 --> 00:27:11.820]   Good evening, everybody.
+[00:27:11.820 --> 00:27:12.820]   It's good to see you all.
+[00:27:12.820 --> 00:27:16.220]   I have been in front of this board on many occasion.
+[00:27:16.220 --> 00:27:18.260]   My name once again is Scott Turner.
+[00:27:18.260 --> 00:27:21.960]   I am a graduate of the New Jersey Institute of Technology.
+[00:27:21.960 --> 00:27:24.940]   I have a bachelor's of science degree in civil engineering.
+[00:27:24.940 --> 00:27:28.000]   I am a principal with Menlo Engineering Associates.
+[00:27:28.000 --> 00:27:30.180]   I have over 30 years of experience in the field
+[00:27:30.180 --> 00:27:32.240]   of civil engineering and land development.
+[00:27:32.240 --> 00:27:35.340]   I'm a licensed professional engineer in the state of New Jersey.
+[00:27:35.340 --> 00:27:37.140]   My license is in good standing,
+[00:27:37.140 --> 00:27:39.780]   and I provided professional engineering testimony.
+[00:27:39.780 --> 00:27:41.480]   You're accepted. Thank you.
+[00:27:41.480 --> 00:27:43.800]   Thank you. Appreciate that, Mr. Lauer.
+[00:27:43.800 --> 00:27:45.240]   Scott, I'm going to turn it over to you.
+[00:27:45.240 --> 00:27:49.740]   If you can walk the board through the approved subdivision
+[00:27:49.740 --> 00:27:51.840]   and then what the proposed changes are.
+[00:27:58.400 --> 00:27:59.080]   Mark a board.
+[00:27:59.080 --> 00:28:01.500]   We'll start with exhibit A1.
+[00:28:01.500 --> 00:28:05.280]   A1, if you could tell us what that is by title, date,
+[00:28:05.280 --> 00:28:06.000]   and prepare.
+[00:28:11.480 --> 00:28:18.860]   Thank you.
+[00:28:18.860 --> 00:28:21.260]   So this is an exhibit that was prepared by my office.
+[00:28:21.260 --> 00:28:24.260]   It's Woodhaven Village Estates 2.
+[00:28:24.260 --> 00:28:30.700]   It is a titled proposed site plan exhibit and it has a date of 9/8/15.
+[00:28:30.700 --> 00:28:35.720]   And the reason for the 9/8/15 date is because I wanted to represent to you what the current
+[00:28:35.720 --> 00:28:39.060]   approval is with regards to the application.
+[00:28:39.060 --> 00:28:44.820]   So Mr. Eiff stole a lot of my thunder, so I'm not going to go back and spend a lot of time on that.
+[00:28:45.000 --> 00:28:54.860]   So what this plan represents is 123 tax lots, which include 127 tax lots,
+[00:28:54.960 --> 00:29:02.080]   which include 120 single-family homes, six open space lots, and one stormwater management lot.
+[00:29:02.080 --> 00:29:06.540]   The stormwater management lot is located down in the southwest corner of the property,
+[00:29:06.660 --> 00:29:08.700]   and it's represented by the blue color.
+[00:29:08.880 --> 00:29:15.600]   a wet pond so this this plan has two uh points of access into the site uh off of old bridge english
+[00:29:15.600 --> 00:29:21.280]   town road uh it they are uh labeled as road a and road a is sort of like a horseshoe
+[00:29:21.920 --> 00:29:26.320]   uh configuration and road a kind of loops back out onto old bridge english town road
+[00:29:27.120 --> 00:29:37.280]   off of road a are a number of other public rights of way uh roads b c d e and f
+[00:29:38.240 --> 00:29:43.440]   and so primarily what this plan represents and the changes you're going to see is you're not
+[00:29:43.440 --> 00:29:48.000]   going to see in my opinion much of a change in terms of what the layout looks like here the
+[00:29:48.000 --> 00:29:52.080]   stormwater management is still down in the southwest corner there's been no change the
+[00:29:52.080 --> 00:29:57.760]   points of access out onto old bridge english town road has not changed road a itself which is again
+[00:29:57.760 --> 00:30:04.000]   the main loop road has not changed other than some very slight configuration changes but not much at
+[00:30:04.000 --> 00:30:09.920]   all uh the primary changes occur up in the northerly section of the property where you'll see
+[00:30:10.560 --> 00:30:17.840]   uh road d up at the north comes across and t's back into road a it's another again loop road
+[00:30:17.840 --> 00:30:23.360]   so the new plan what you'll see is that that road has been split so we have road d will be ending a
+[00:30:23.360 --> 00:30:30.960]   cul-de-sac and then road d has been reconfigured into another cul-de-sac so if there's no questions
+[00:30:30.960 --> 00:30:51.960]   in regards to what you see here we can move on to what the proposal is Ron will
+[00:30:51.960 --> 00:31:05.760]   mark this a - okay this is another exhibit prepared by my office Woodhaven
+[00:31:05.760 --> 00:31:13.440]   Village Estates 2 proposed site plan exhibit with a date of 2/22/24 so what
+[00:31:13.440 --> 00:31:18.360]   this plan represents is the application in front of your of this evening for an
+[00:31:18.360 --> 00:31:24.120]   amended preliminary major subdivision approval and again for point of
+[00:31:24.120 --> 00:31:29.080]   comparison Road A is in the exact location in terms of its points of
+[00:31:29.080 --> 00:31:33.360]   ingress and egress out onto Old Bridge English Town Road and what you'll see
+[00:31:33.360 --> 00:31:37.800]   when you come into the site from the northerly Road A intersection you come
+[00:31:37.800 --> 00:31:43.300]   into the site and then you you you run into Road D as in dog if you were to
+[00:31:43.300 --> 00:31:49.940]   the right at that intersection and on the prior application that road continued straight through
+[00:31:50.820 --> 00:31:57.460]   and looped back down onto road a so now what's happened is we've created a cul-de-sac
+[00:31:57.460 --> 00:32:03.460]   in order to avoid the riparian buffers and wetland buffers uh in this immediate
+[00:32:03.460 --> 00:32:09.780]   wooded area in the in the north what we also did is in order to capture the lots back on the other
+[00:32:09.780 --> 00:32:17.220]   side of that buffer area we created a new road h which comes in and again terminates at a cul-de-sac
+[00:32:17.220 --> 00:32:25.460]   all the way up to the north we've also shortened road f as you come around the site and head down
+[00:32:25.460 --> 00:32:34.260]   towards the south making a counter clockwise move around road a and you hit road f same location
+[00:32:34.260 --> 00:32:39.140]   as it was prior the only thing we did is we shortened up the cul-de-sac by about 150 feet
+[00:32:39.140 --> 00:32:46.040]   again to pull it out of the regulated area in terms of comparing this plan to
+[00:32:46.040 --> 00:32:53.180]   the old plan this plan now is 123 tax lots 120 117 single-family homes five
+[00:32:53.180 --> 00:32:58.400]   open space lots as opposed to six and one stormwater management lot again the
+[00:32:58.400 --> 00:33:02.000]   open space lots and the stormwater management lots were for all intents and
+[00:33:02.000 --> 00:33:09.380]   purposes in the same location as they were as approved in terms of some numbers
+[00:33:09.380 --> 00:33:15.820]   on the property the open space lots when you compare the new to the old the the
+[00:33:15.820 --> 00:33:21.560]   new open space area is forty seven point one seven acres as opposed to the
+[00:33:21.560 --> 00:33:26.060]   current approval which is forty four point four two acres the right-of-way
+[00:33:26.060 --> 00:33:29.840]   which is the physical prop of the roadways themselves the public roadways
+[00:33:29.840 --> 00:33:39.040]   themselves uh totaled 11.9 acres on this new plan versus 13.36 acres as previously approved
+[00:33:39.040 --> 00:33:44.000]   and then the stormwater management lot remains the same at 11.9 acres uh so the reason why i
+[00:33:44.000 --> 00:33:49.520]   wanted to say that is because on this plan here there's less road and there's more open space
+[00:33:49.520 --> 00:33:55.600]   so in my my opinion that's that's a benefit to the to the municipality uh the project is completely
+[00:33:55.600 --> 00:34:00.480]   compliant with new jersey residential site improvement standards as it was prior and all
+[00:34:00.480 --> 00:34:08.080]   the utilities lighting landscaping storm water uh remain for the most part as previously provided
+[00:34:08.080 --> 00:34:13.680]   other than the minor revisions and modifications necessary to accommodate the layout uh changes
+[00:34:13.680 --> 00:34:22.480]   that i just spoke of thank you scott i know mr rife uh did a summary view of the review letter by
+[00:34:22.480 --> 00:34:26.480]   the planner and engineer or anything that you want to add or we you know we'll
+[00:34:26.480 --> 00:34:31.840]   comply response yeah we my office did review the review letter and mr. I've
+[00:34:31.840 --> 00:34:36.160]   pointed out the the points that we needed to speak about I have no other
+[00:34:36.160 --> 00:34:42.760]   comments and we can comply thank you mr. Turner you're finished now I am
+[00:34:42.760 --> 00:34:51.440]   finished yes sir you have any comments on this no I don't mr. Darcy the same as
+[00:34:51.440 --> 00:34:55.720]   with Mr. Reif, Mr. Lauer, that we've had a conversation already about our review memo
+[00:34:55.720 --> 00:35:00.620]   and the applicants agreed to comply. So between now and when they come in for a final, we'll
+[00:35:00.620 --> 00:35:05.600]   be able to meet again, I imagine, and make sure that the project is compliant with our
+[00:35:05.600 --> 00:35:08.480]   review letter at the time of final. So I have no questions for Mr. Turner.
+[00:35:08.480 --> 00:35:15.280]   Thank you. I'd like to open up to the Planning Board. Anyone have a question? Mr. Turner,
+[00:35:15.480 --> 00:35:25.480]   comment only question i have so if we're looking at the prior plan the biggest change is uh we're
+[00:35:25.480 --> 00:35:32.060]   going to go from left to right so cul-de-sac a cul-de-sac b cul-de-sac c they're just not
+[00:35:32.060 --> 00:35:38.180]   connecting any longer because of the wetlands yes in essence what what's going on and we had to take
+[00:35:38.180 --> 00:35:42.900]   out those three lots basically okay yes correct there was a reconfiguring of some of the lots
+[00:35:42.900 --> 00:35:50.120]   because of capturing them on what I'll call the west side of that open wetland area and regulated area.
+[00:35:50.240 --> 00:35:57.540]   But we basically took road D and ended it in a cul-de-sac rather than crossing over the regulated feature.
+[00:35:57.540 --> 00:36:00.180]   So D is the squiggly up one up.
+[00:36:00.180 --> 00:36:05.020]   Road D is the first road you get into from the northerly road A intersection.
+[00:36:05.360 --> 00:36:08.580]   When you're coming up and you make the right, you hit that first cul-de-sac on the right hand.
+[00:36:08.580 --> 00:36:08.900]   Correct.
+[00:36:08.920 --> 00:36:09.820]   So that's road D.
+[00:36:09.820 --> 00:36:16.640]   So instead of connecting, you cul-de-sac'd it, and then the top two you cul-de-sac'd as well.
+[00:36:16.900 --> 00:36:17.140]   Right.
+[00:36:17.260 --> 00:36:25.100]   This road E, which is furthest to the northwest, was always there as an end of it as a cul-de-sac.
+[00:36:25.200 --> 00:36:26.260]   We really didn't change that.
+[00:36:26.800 --> 00:36:35.100]   Road F is, or I'm sorry, road H is the new road that took the place of the road D as it looped back around onto road A.
+[00:36:36.060 --> 00:36:36.220]   Okay.
+[00:36:36.600 --> 00:36:37.200]   Thank you.
+[00:36:37.200 --> 00:36:42.460]   And nothing changed with the stormwater management on the south side, right?
+[00:36:42.600 --> 00:36:42.760]   No.
+[00:36:42.760 --> 00:36:44.960]   It's the same configuration, nothing changed?
+[00:36:44.960 --> 00:36:46.560]   Same configuration, everything, yes.
+[00:36:46.880 --> 00:36:50.040]   And I should point out, and I failed to mention that, and I think Mr. Reif did,
+[00:36:50.460 --> 00:36:56.580]   we do and had received our NJDEP flood hazard area individual permits for the project.
+[00:36:56.760 --> 00:36:57.820]   Okay, thank you.
+[00:36:58.280 --> 00:37:00.060]   Any more questions, comments?
+[00:37:00.640 --> 00:37:02.300]   I have a question, a couple.
+[00:37:04.300 --> 00:37:10.960]   All the wooded land that's going to remain wooded, that's not being deeded to the township, correct?
+[00:37:11.100 --> 00:37:11.920]   That's going to remain?
+[00:37:12.260 --> 00:37:13.300]   Homeowners Association.
+[00:37:13.380 --> 00:37:13.820]   HOA?
+[00:37:14.080 --> 00:37:14.260]   Correct.
+[00:37:14.320 --> 00:37:14.460]   Okay.
+[00:37:15.900 --> 00:37:17.940]   And you brought up the HOA.
+[00:37:18.020 --> 00:37:19.880]   This came up in another development.
+[00:37:20.900 --> 00:37:23.520]   Now, Vena might be able to school me on this.
+[00:37:23.960 --> 00:37:28.360]   If there's an HOA, the roads remain private, in my understanding.
+[00:37:28.360 --> 00:37:36.400]   Actually, the roads are built to RIS standards, and we are offering them for dedication, so the proposed is public roads.
+[00:37:36.860 --> 00:37:44.280]   But the open space areas, the wooded areas you referred to, the basin, that will be managed and owned by the HOM.
+[00:37:45.640 --> 00:37:52.620]   Mr. Lending, all the roadways in the Woodhaven GDP are public roadways.
+[00:37:52.620 --> 00:37:57.740]   Other than the multifamily apartments and things like that, those are private parking lots.
+[00:37:57.940 --> 00:38:00.640]   But all the roadways are actually dedicated roadways
+[00:38:00.640 --> 00:38:01.660]   to the township.
+[00:38:01.660 --> 00:38:02.580]   OK.
+[00:38:02.580 --> 00:38:05.560]   I just wanted to make sure we were clear about it.
+[00:38:05.560 --> 00:38:07.700]   Yeah, no, that's a really good question.
+[00:38:07.700 --> 00:38:11.080]   Because there are HOAs where there are private roadways.
+[00:38:11.080 --> 00:38:14.260]   In this case, the HOA, we've asked--
+[00:38:14.260 --> 00:38:17.320]   Nicole, Veena, and I asked the applicant
+[00:38:17.320 --> 00:38:22.320]   to form an HOA for the management of the stormwater management
+[00:38:22.320 --> 00:38:23.900]   basins and the open space.
+[00:38:23.900 --> 00:38:30.280]   because the township doesn't want to accept any more open space or stormwater basins.
+[00:38:31.220 --> 00:38:31.880]   I agree with that.
+[00:38:31.900 --> 00:38:33.100]   Mr. De Palma kicks me every time.
+[00:38:34.160 --> 00:38:36.420]   Casey's calculating snow removal.
+[00:38:36.480 --> 00:38:36.680]   Yeah.
+[00:38:37.680 --> 00:38:40.660]   How many more trucks are going to need on the road?
+[00:38:40.660 --> 00:38:46.700]   Open space, mowing, road maintenance, repair, snow plowing, all that falls in my realm.
+[00:38:47.180 --> 00:38:52.100]   So we usually find out about it when it's snowing.
+[00:38:52.980 --> 00:38:58.040]   so i just you know want to make sure the record's clear public roads which is fine that gives us
+[00:38:58.040 --> 00:39:03.120]   plenty of time to plan for uh maintenance and you know have the proper staff what's that
+[00:39:03.120 --> 00:39:08.600]   put that on your schedule absolutely add it to the list you know but uh you know i think with
+[00:39:08.600 --> 00:39:14.160]   the hoa i think that's really beneficial to the town and the residents you know they're going to
+[00:39:14.160 --> 00:39:18.580]   expect a certain quality of uh work you know some neighborhoods that we have to maintain you know
+[00:39:18.580 --> 00:39:24.260]   that sometimes becomes an issue so I think that's really good thank you for
+[00:39:24.260 --> 00:39:26.820]   what it's worth Vena and I actually had a bet on how long it would take for you
+[00:39:26.820 --> 00:39:35.020]   to chime up about that okay anyone else just let me know who won mr. Turner I
+[00:39:35.020 --> 00:39:40.600]   have a couple well maybe one question your previous layout you don't to show
+[00:39:40.600 --> 00:39:46.600]   it okay okay was that filed in the county no no okay so you don't have to
+[00:39:46.600 --> 00:39:52.680]   file this will be filed this will be filed once so there's no need for an amended no okay the the
+[00:39:52.680 --> 00:39:58.840]   approval from 2016 was preliminary correct so we never proceeded to final so therefore we never
+[00:39:58.840 --> 00:40:05.320]   filed the map so there's no map filed as the original approval this also will be preliminary
+[00:40:05.320 --> 00:40:10.360]   if the board's inclined to grant this approval we will have to come back to you for final before we
+[00:40:10.360 --> 00:40:16.600]   file the map but we absolutely will have to file a map to create these lots thank you uh we can
+[00:40:16.600 --> 00:40:23.560]   open it up to the public now any of you seeing no hands like to close the public
+[00:40:25.880 --> 00:40:31.560]   thank you mr turner thank you thank you scott we have one more witness who is our planner which is
+[00:40:31.560 --> 00:40:32.700]   Mr. Rob Larson.
+[00:40:40.760 --> 00:40:42.480]   Mr. Larson, would you please raise your right hand?
+[00:40:42.600 --> 00:40:44.960]   Do you swear or affirm the testimony you're going to give this evening?
+[00:40:45.040 --> 00:40:46.540]   Is the truth, the whole truth, and nothing but the truth?
+[00:40:46.860 --> 00:40:47.160]   I do.
+[00:40:47.340 --> 00:40:47.740]   Thank you.
+[00:40:47.760 --> 00:40:49.420]   Would you please state your name and spell it for the record?
+[00:40:49.680 --> 00:40:49.860]   Sure.
+[00:40:49.960 --> 00:40:51.980]   Robert Larson, L-A-R-S-E-N.
+[00:40:52.200 --> 00:40:52.580]   Thank you.
+[00:40:53.160 --> 00:40:55.580]   And, Rob, the benefit of your qualifications for the board.
+[00:40:55.840 --> 00:40:56.140]   Sure.
+[00:40:56.300 --> 00:41:00.300]   I am a licensed professional planner as well as a licensed architect here in the state of New Jersey.
+[00:41:01.300 --> 00:41:06.460]   sat in front of this board and knows both those capacities many times and it's
+[00:41:06.460 --> 00:41:11.920]   nice to be back. You're accepted. Thank you, Mr. Chair. Rob, you're here tonight
+[00:41:11.920 --> 00:41:16.580]   with regard to the applicant's request for extended vesting under section 49 D
+[00:41:16.580 --> 00:41:21.820]   of the land use law, so I'm going to ask you to speak to that, the rationale for
+[00:41:21.820 --> 00:41:26.740]   the applicant requesting more than what is the standard vesting under the land
+[00:41:26.740 --> 00:41:31.180]   Sure, just to clarify what Mr.
+[00:41:31.180 --> 00:41:37.660]   Chemendowicz has referred to, in the case of an application for preliminary major
+[00:41:37.660 --> 00:41:43.320]   subdivision, we fit under one of the criteria of the MLUL, which is when a development has
+[00:41:43.320 --> 00:41:49.820]   greater than 100 dwelling units or a certain amount of commercial space, the applicant
+[00:41:49.820 --> 00:41:55.740]   can request that the board would consider an extended vesting beyond the three years,
+[00:41:55.740 --> 00:42:02.240]   And that is why what we are asking, and really the law gives the board three considerations.
+[00:42:02.240 --> 00:42:07.560]   One is that what is the number of permissible dwelling units under this preliminary approval.
+[00:42:07.560 --> 00:42:15.480]   The second is the current economic condition, as well as number three, which is the comprehensiveness
+[00:42:15.480 --> 00:42:17.200]   of the overall development.
+[00:42:17.200 --> 00:42:23.440]   And I'm going to sort of start in reverse, because the comprehensiveness of this development
+[00:42:23.440 --> 00:42:26.440]   Obviously, in being part of Woodhaven, we've heard Mr.
+[00:42:26.440 --> 00:42:33.060]   Eiff speak extensively about the relationship to the previous
+[00:42:33.060 --> 00:42:37.980]   orders and DEP interactions that we have been through, as well
+[00:42:37.980 --> 00:42:41.700]   as this current reduction in units.
+[00:42:41.700 --> 00:42:46.640]   So we have a number of jurisdictional agencies that are
+[00:42:46.640 --> 00:42:48.600]   applied to this site.
+[00:42:48.600 --> 00:42:52.300]   We still have county approval to obtain, which I understand has
+[00:42:52.300 --> 00:42:57.260]   That's proven to be a difficult process and time-consuming.
+[00:42:57.260 --> 00:43:03.920]   We have an expectation that, given the various outside agencies that we need to pursue, there
+[00:43:03.920 --> 00:43:08.240]   will be a significant amount of time before we would even begin improvements and then
+[00:43:08.240 --> 00:43:15.780]   putting in the road improvements we expect would take 18 months, two years to do that
+[00:43:15.780 --> 00:43:16.780]   work.
+[00:43:16.780 --> 00:43:21.480]   So, the basic period of time for this approval would be three years.
+[00:43:21.480 --> 00:43:27.000]   We would meet that very quickly, all things considered.
+[00:43:27.000 --> 00:43:29.960]   Second is the economic condition.
+[00:43:29.960 --> 00:43:36.400]   These are, in terms of product, somewhat unique to the overall of Woodhaven.
+[00:43:36.400 --> 00:43:42.020]   These are half-acre lots, larger homes, and we expect that they will be absorbed at a
+[00:43:42.020 --> 00:43:47.340]   slower rate than some of the smaller homes that are being sold, as well as, obviously,
+[00:43:47.340 --> 00:43:49.120]   the apartments.
+[00:43:49.120 --> 00:43:57.280]   I believe our client expects about 20 units per year and at 117 units it's
+[00:43:57.280 --> 00:44:02.880]   pretty easy math that's about six years to absorb these homes and again the
+[00:44:02.880 --> 00:44:06.080]   number of permissible units really speaks to the fact that we do have more
+[00:44:06.080 --> 00:44:12.680]   than 100 units and the the idea of being permissible is again within the the
+[00:44:12.680 --> 00:44:17.400]   realm of all of the various outside agencies that have their their
+[00:44:17.400 --> 00:44:22.960]   jurisdiction over this site so at this time we are trying to be conservative in
+[00:44:22.960 --> 00:44:28.740]   our request and we're asking for an additional well for a total of 12 years
+[00:44:28.740 --> 00:44:34.860]   that may seem a lot longer than three years but given again all of the the
+[00:44:34.860 --> 00:44:38.460]   things that I just described and really just the absorption of this project we
+[00:44:38.460 --> 00:44:44.340]   we again are trying to make a conservative appeal I guess also we
+[00:44:44.340 --> 00:44:47.900]   would not have to appear in front of this board as many times for extensions
+[00:44:47.900 --> 00:44:52.440]   as well. So that is what I have for you today, and again, I hope the board would
+[00:44:52.440 --> 00:44:59.580]   consider the extension of time. Thank you, Mr. Larson. Veena, would you like to comment?
+[00:44:59.580 --> 00:45:07.660]   I don't have any questions. Mr. Darcy? I don't have any specific questions for
+[00:45:07.660 --> 00:45:13.680]   Mr. Larson. I think the testimony he provided sort of supports the, you know,
+[00:45:13.680 --> 00:45:17.920]   the argument for extended vesting i mean i think the only thing i would advise the board is it's
+[00:45:17.920 --> 00:45:24.400]   the the applicant can actually request extended vesting at really at any time right so they're
+[00:45:24.400 --> 00:45:29.600]   asking for you for this extended vesting at this time and again i'll i'll defer mr sardillo to give
+[00:45:29.600 --> 00:45:37.040]   you all the legal advice but this isn't something where you know if if the if the board were to
+[00:45:37.040 --> 00:45:43.120]   decline to act on that joe could that can come back uh well they could come back based on other
+[00:45:43.120 --> 00:45:47.380]   circumstances another justification but if they just don't act on if they not
+[00:45:47.380 --> 00:45:51.280]   not that they deny it but they just say listen we don't we're gonna table it
+[00:45:51.280 --> 00:45:54.520]   we're not gonna act on it they could actually come back at any time right yes
+[00:45:54.520 --> 00:45:59.080]   the approval gives them the three years automatically what they're asking is for
+[00:45:59.080 --> 00:46:02.980]   the additional time now so if the board's not comfortable granting the 12
+[00:46:02.980 --> 00:46:06.760]   years you don't have to deny it necessarily you could just not act upon
+[00:46:06.760 --> 00:46:10.840]   that request and then they can come back at another time based upon change of
+[00:46:10.840 --> 00:46:15.000]   circumstances, or the board can act upon it this evening based upon the testimony that's been
+[00:46:15.000 --> 00:46:18.740]   provided, and then grant them the 12 years. What that means, and I'll just get into it now,
+[00:46:18.760 --> 00:46:24.040]   it's going to get into it later, is that when you grant preliminary approval, that approval is
+[00:46:24.040 --> 00:46:29.720]   basically good for three years. That means you can't, doesn't matter what changes at the township
+[00:46:29.720 --> 00:46:35.280]   level, if they change the ordinances, change of circumstances, they're 100%, when they say
+[00:46:35.280 --> 00:46:40.820]   vested, it's protected from any of those changes, and they have their rights to develop the
+[00:46:40.820 --> 00:46:46.020]   property as was approved in the preliminary approval. And under the Municipal Land Use Law,
+[00:46:46.840 --> 00:46:52.880]   that approval by law is for a three-year period. It does provide for the Municipal Land Use Law,
+[00:46:52.940 --> 00:46:58.360]   it does provide for an applicant to request additional time so that it can go longer than
+[00:46:58.360 --> 00:47:04.640]   three years. What typically happens is, you know, an applicant doesn't, this is not a typical type
+[00:47:04.640 --> 00:47:13.160]   request. What happens more often is the preliminary approval is granted, they get the three years,
+[00:47:13.360 --> 00:47:17.960]   they come nearing the end of the three years, or sometimes more often than not, they exceed the
+[00:47:17.960 --> 00:47:22.340]   three years, and they come back to the board asking for an extension at that time. And the board can
+[00:47:22.340 --> 00:47:27.000]   grant an extension of that period based on that application, based on the proofs that were granted
+[00:47:27.000 --> 00:47:32.020]   to it. What they're doing now, and the municipal land use law allows for it, is asking that up front
+[00:47:32.020 --> 00:47:36.740]   because they know ahead of time they have these challenges ahead of them they know it's going to
+[00:47:36.740 --> 00:47:40.380]   take them a while to get there they know have these other approvals as based on the testimony
+[00:47:40.380 --> 00:47:45.940]   provided so they're asking for 12 years at this point meaning that within that 12 years if anything
+[00:47:45.940 --> 00:47:52.720]   changes in in the the township any zoning changes that would affect this property it doesn't affect
+[00:47:52.720 --> 00:47:56.760]   this approval this approval stays in effect for for a period of 12 years if that's what the board
+[00:47:56.760 --> 00:48:00.920]   grants right it's it's basically three years with two one-year extensions that are that are
+[00:48:00.920 --> 00:48:04.840]   they're allowed and and really for a preliminary approval what that means is you have
+[00:48:05.960 --> 00:48:11.800]   the five years to file your final right come back in for final approval and file your final final
+[00:48:11.800 --> 00:48:18.440]   plaque um which as far as you know building of homes and all that you'd have to file to before
+[00:48:18.440 --> 00:48:24.760]   you start building homes anyway so so the 12 years really the the consideration of absorbing
+[00:48:24.760 --> 00:48:30.120]   the 20 units a year and all that really isn't part of that argument because you would have to
+[00:48:30.120 --> 00:48:34.760]   have filed for final already before you start building homes so so the extension for 12 years
+[00:48:34.760 --> 00:48:40.280]   really what what they're asking is they would like 12 years to to actually file that final plaque
+[00:48:41.400 --> 00:48:47.160]   which gives them the 12 years to get whatever approvals perhaps find a buyer if they're not
+[00:48:47.160 --> 00:48:51.800]   going to build the homes that kind of stuff so that that's really what what that is so that's
+[00:48:51.800 --> 00:48:56.680]   i just want the board to be aware that there's your your options are obviously grant the 12 years
+[00:48:57.880 --> 00:49:01.800]   deny which means they can't do it or table and now they can come back at some other time
+[00:49:02.520 --> 00:49:11.480]   there is one more option that is grant extended vesting for less than 12 years so as mr cedillo
+[00:49:11.480 --> 00:49:17.560]   correctly stated the automatic vesting under the land you saw is three years if that expires we can
+[00:49:17.560 --> 00:49:23.320]   come back to you uh and ask for two one-year extensions if the board's inclined to grant
+[00:49:23.320 --> 00:49:30.360]   those you can vest a preliminary for five years so i i view you know the sort of the basic
+[00:49:30.360 --> 00:49:38.200]   protection as a five-year period we're asking for 12 as mr larson testified it's a conservative
+[00:49:38.760 --> 00:49:47.240]   request from our point of view but you can also consider a number of years less than 12. we would
+[00:49:47.240 --> 00:49:52.920]   like to know the vesting up front we we've been through a lot with woodhaven and coming back to
+[00:49:52.920 --> 00:49:58.360]   you periodically and you know telling the tale hello it's going to take some time to get this
+[00:49:58.360 --> 00:50:05.320]   this rolling so offer that for your consideration okay 12 12 years so
+[00:50:08.120 --> 00:50:14.040]   nice because this board and some folks that are up here some folks that aren't we've dealt with
+[00:50:14.840 --> 00:50:16.840]   planning developments that have been
+[00:50:16.940 --> 00:50:23.320]   20-plus years in the making that have all of a sudden turned around and changed 12 years is a long time and
+[00:50:24.160 --> 00:50:30.400]   As a council person and as a planning board member 12 years. That's not that's not an acceptable time frame
+[00:50:31.340 --> 00:50:35.080]   In 12 years from now my daughters will be at one of my daughters will be out of college
+[00:50:35.840 --> 00:50:41.380]   She's 12. I agree with Eric, right? 12 years. I mean you're talking about 12 years this time
+[00:50:41.840 --> 00:50:47.560]   I've been in this town since 2009 and this town has changed dramatically in that time
+[00:50:47.900 --> 00:50:49.900]   Right, and that's only 15 years
+[00:50:50.840 --> 00:50:58.840]   To grant something to say art in 12. We have 12 years to do something. That's that's that's an unacceptable request
+[00:51:00.080 --> 00:51:03.760]   You know three to five years. I would say I think the board would be
+[00:51:04.520 --> 00:51:07.480]   amenable to it and I think the residents would be amenable to it because
+[00:51:08.360 --> 00:51:09.320]   Building is building.
+[00:51:10.180 --> 00:51:18.160]   I mean, everyone who's had a bathroom done in any shape or form could take four months, right?
+[00:51:18.220 --> 00:51:22.260]   Building a house could take even longer, but 12 years is not something that's amenable.
+[00:51:22.800 --> 00:51:25.120]   I think bringing it down, I don't know what the board thinks.
+[00:51:26.300 --> 00:51:30.900]   Five years the right time or that, I don't know.
+[00:51:30.900 --> 00:51:35.380]   If I could just clarify, by statute, they essentially have five years.
+[00:51:35.780 --> 00:51:37.620]   So it's three years with two one-year extensions.
+[00:51:37.900 --> 00:51:44.060]   By statute, they already have five years, so if you wanted to go above, if you wanted to give them any relief, it would be above five years.
+[00:51:44.060 --> 00:51:45.800]   I would say just keep...
+[00:51:45.800 --> 00:51:47.720]   Five years is a long, long time.
+[00:51:48.340 --> 00:51:49.380]   Five years is a long time.
+[00:51:49.580 --> 00:51:55.240]   A lot of things change in this town in five years, so I think five years is more than enough.
+[00:51:56.440 --> 00:51:56.800]   Okay.
+[00:51:57.760 --> 00:52:00.740]   Any comments or questions to my left?
+[00:52:01.120 --> 00:52:12.140]   Yeah, I'm just in agreeance with that because, you know, it just opens the door for a 12-year site, you know, where trucks and whatever could be going on.
+[00:52:12.300 --> 00:52:18.880]   And not that you're going to drag your feet, but 20 units, you said per year, so that's five years.
+[00:52:19.260 --> 00:52:26.720]   You need really 120, so you need six years, but then you need a buffer for all the county stuff.
+[00:52:26.720 --> 00:52:35.640]   And so, I mean, if the five is already existing, maybe we could just come to seven or something for them.
+[00:52:38.780 --> 00:52:39.740]   Anyone else?
+[00:52:40.160 --> 00:52:43.200]   Yeah, I still think five is more than enough.
+[00:52:43.680 --> 00:52:44.760]   I wouldn't go past that.
+[00:52:44.840 --> 00:52:45.540]   Things change.
+[00:52:46.000 --> 00:52:47.060]   I do agree with Eric.
+[00:52:47.660 --> 00:52:49.440]   I've been in this town for 30 years.
+[00:52:49.540 --> 00:52:51.380]   I've seen a lot going on.
+[00:52:51.480 --> 00:52:53.320]   I wouldn't grant anybody more than five.
+[00:52:54.320 --> 00:52:55.560]   Things change from there.
+[00:52:56.720 --> 00:53:08.420]   so is it a cumbersome burden to come back in five years and actually the extension if we table it now
+[00:53:08.420 --> 00:53:14.400]   I mean I just I've lived in old bridge my whole life and you hear about developments that are
+[00:53:14.400 --> 00:53:19.960]   starting you know before I was even born and now they're getting built and I mean this original
+[00:53:19.960 --> 00:53:26.700]   plan was adopted in 2016 and now we're back with a change and 12 years I'm ready to retire at
+[00:53:26.700 --> 00:53:36.580]   that point I I think yeah all these new roads to plow now so I I think the five
+[00:53:36.580 --> 00:53:45.480]   is sufficient you could always come back you at a later date okay are we done
+[00:53:45.480 --> 00:53:53.440]   with questions comments okay I think we'll open it up to the public so you know
+[00:53:53.440 --> 00:54:04.420]   hands close it to the public next that's it mr. chair that's our presentation
+[00:54:04.420 --> 00:54:08.080]   then we just need to open up to the public for any comments not necessarily
+[00:54:08.080 --> 00:54:11.860]   limited to questions of the witnesses but any comments before we take care of
+[00:54:11.860 --> 00:54:19.720]   this yes okay we would open up to the public again for any comments of any
+[00:54:19.720 --> 00:54:34.600]   sort? Close the public. Mr. Cedillo, you're up. Okay. So, based upon, well, I think before
+[00:54:34.600 --> 00:54:40.540]   I can summarize what the board will be voting on, I think we need to come to a final decision
+[00:54:40.540 --> 00:54:48.740]   on the vesting extension request, so I can put that into the vote. And I guess maybe also
+[00:54:48.740 --> 00:54:52.620]   going back to the applicant, do you want us to make a vote at this time? Do you want to maybe
+[00:54:52.620 --> 00:54:57.920]   withdraw it and then come back at another time as was discussed? Or do you want us to grant it
+[00:54:57.920 --> 00:55:04.100]   for the five years so you don't have to come back for the extensions? How would the applicant
+[00:55:04.100 --> 00:55:08.580]   like to proceed? Can I take one moment to confirm that with my client? I think that's reasonable.
+[00:55:08.580 --> 00:55:09.720]   Right ahead.
+[00:55:18.740 --> 00:55:44.140]   It's already been grandfathered in, it's already been.
+[00:55:48.740 --> 00:55:59.660]   our preference mr. Cedillo and chairman it would be the board's inclined to grant five years which
+[00:55:59.660 --> 00:56:08.480]   seems pretty clear then we would appreciate that protection okay I'll put it in I'll put it in the
+[00:56:08.480 --> 00:56:14.480]   summary and then we can make a motion so as typical I will provide a summary of what was
+[00:56:14.480 --> 00:56:20.640]   being requested tonight uh there is um amended the application is requesting and a vote for in
+[00:56:20.640 --> 00:56:28.220]   favor of the application will be granting amended preliminary um subdivision approval uh or actually
+[00:56:28.220 --> 00:56:33.520]   site plan and subdivision approval correct just just subdivision just subdivision okay uh amended
+[00:56:33.520 --> 00:56:40.280]   preliminary subdivision approval excuse me uh for the property uh it will be granting uh the
+[00:56:40.280 --> 00:56:47.260]   waivers that were presented by or requested by the applicant being dealing with the critical
+[00:56:47.260 --> 00:56:54.320]   and sensitive areas and the landscaping. Landscaping, we will. Oh, no, I apologize.
+[00:56:54.540 --> 00:56:59.340]   Yes, you were right. That is complying. I did write a note on that. It was the groundwater
+[00:56:59.340 --> 00:57:12.060]   recharge correct thank you I know it's a little mixed up there so the applicant will continue to
+[00:57:12.060 --> 00:57:16.400]   will comply with the professionals reports oh and actually while we're discussing that there was a
+[00:57:16.400 --> 00:57:24.520]   second report I don't think it was addressed was from the fire district Matthew Bond dated February
+[00:57:24.520 --> 00:57:30.160]   7th 2024 it just says that it's satisfactory at this time but I just want to make note of it for
+[00:57:30.160 --> 00:57:38.480]   the record that it was part of the application packet the and including will be compliance with
+[00:57:38.480 --> 00:57:45.120]   the conditions of the prior approval as except as otherwise modified by this application and they
+[00:57:45.120 --> 00:57:53.380]   would also included in this would be a granting of an extension for the vesting of the preliminary
+[00:57:53.380 --> 00:58:00.520]   approval for a period of five years, and I believe that's all that's, there was any other
+[00:58:00.520 --> 00:58:04.000]   specific conditions outlined in this discussion at this public area.
+[00:58:06.480 --> 00:58:11.180]   Okay, do we have a motion with a length of time?
+[00:58:12.560 --> 00:58:14.060]   A motion five years.
+[00:58:14.980 --> 00:58:16.180]   Do we have a second?
+[00:58:16.380 --> 00:58:16.740]   Second.
+[00:58:19.140 --> 00:58:20.100]   Mr. Brennan?
+[00:58:20.100 --> 00:58:20.540]   Mr. Brennan.
+[00:58:23.380 --> 00:58:25.180]   Mr. Lenin?
+[00:58:25.180 --> 00:58:26.100]   Yes.
+[00:58:26.100 --> 00:58:27.100]   Mr. Agopian?
+[00:58:27.100 --> 00:58:28.100]   Yes.
+[00:58:28.100 --> 00:58:29.100]   Mr. De Palma?
+[00:58:29.100 --> 00:58:30.100]   Yes.
+[00:58:30.100 --> 00:58:31.100]   Mr. Lauer?
+[00:58:31.100 --> 00:58:32.100]   Yes.
+[00:58:32.100 --> 00:58:33.100]   Mr. Petty?
+[00:58:33.100 --> 00:58:34.100]   Yes.
+[00:58:34.100 --> 00:58:35.100]   Ms. Macella?
+[00:58:35.100 --> 00:58:36.100]   Yes.
+[00:58:36.100 --> 00:58:37.100]   Mr. McIsaac?
+[00:58:37.100 --> 00:58:38.100]   Yes.
+[00:58:38.100 --> 00:58:39.100]   Mr. Brennan?
+[00:58:39.100 --> 00:58:40.100]   Yes.
+[00:58:40.100 --> 00:58:41.100]   Thank you.
+[00:58:41.100 --> 00:58:44.100]   Thank you.
+[00:58:44.100 --> 00:58:53.100]   Thank you.
+[00:58:53.100 --> 00:59:23.080]   Thank you.
+[00:59:23.100 --> 00:59:40.240]   Okay, I'm opening up to the public for any comments, questions about anything tonight.
+[00:59:40.240 --> 00:59:41.240]   All right.
+[00:59:41.240 --> 00:59:42.240]   Seeing no hands.
+[00:59:42.240 --> 00:59:47.240]   Close the public.
+[00:59:47.240 --> 01:00:11.780]   I need a motion to go into Executive Session please.
+[01:00:11.780 --> 01:00:12.780]   I'll make a motion.
+[01:00:12.780 --> 01:00:13.780]   Second.
+[01:00:13.780 --> 01:00:14.780]   Second.
+[01:00:14.780 --> 01:00:21.240]   And for the record, the discussion item for executive session will be the Elferi litigation.
+[01:00:21.240 --> 01:00:31.040]   Mr. Lenning, Mr. Aglapian, Mr. De Palma, Mr. Lauer, Mr. Petty, Mr. Micella, Mr. McIsaac,
+[01:00:31.040 --> 01:00:33.820]   Mr. Brennan.
+[01:00:44.780 --> 01:01:14.760]   Thank you.
+[01:01:14.780 --> 01:01:44.760]   Thank you.
+[01:01:44.780 --> 01:02:14.760]   Thank you.
+[01:02:14.780 --> 01:02:44.760]   Thank you.
+[01:02:44.780 --> 01:03:14.760]   Thank you.
+[01:03:14.780 --> 01:03:44.760]   Thank you.
+[01:03:44.780 --> 01:04:14.760]   Thank you.
+[01:04:14.780 --> 01:04:44.760]   Thank you.
+[01:04:44.780 --> 01:05:14.760]   Thank you.
+[01:05:14.780 --> 01:05:44.760]   Thank you.
+[01:05:44.780 --> 01:06:14.760]   Thank you.
+[01:06:14.780 --> 01:06:44.760]   Thank you.
+[01:06:44.780 --> 01:07:14.760]   Thank you.
+[01:07:14.780 --> 01:07:44.760]   Thank you.
+[01:07:44.780 --> 01:08:14.760]   Thank you.
+[01:08:14.780 --> 01:08:44.760]   Thank you.
+[01:08:44.780 --> 01:09:14.760]   Thank you.
+[01:09:14.780 --> 01:09:44.760]   Thank you.
+[01:09:44.780 --> 01:10:14.760]   Thank you.
+[01:10:14.780 --> 01:10:44.760]   Thank you.
+[01:10:44.780 --> 01:11:14.760]   Thank you.
+[01:11:14.780 --> 01:11:44.760]   Thank you.
+[01:11:44.780 --> 01:12:14.760]   Thank you.
+[01:12:14.780 --> 01:12:44.760]   Thank you.
+[01:12:44.780 --> 01:13:14.760]   Thank you.
+[01:13:14.780 --> 01:13:44.760]   Thank you.
+[01:13:44.780 --> 01:14:14.760]   Thank you.
+[01:14:14.780 --> 01:14:44.760]   Thank you.
+[01:14:44.780 --> 01:15:14.760]   Thank you.
+[01:15:14.780 --> 01:15:44.760]   Thank you.
+[01:15:44.780 --> 01:16:14.760]   Thank you.
+[01:16:14.780 --> 01:16:44.760]   Thank you.
+[01:16:44.780 --> 01:17:14.760]   Thank you.
+[01:17:14.780 --> 01:17:44.760]   Thank you.
+[01:17:44.780 --> 01:18:14.760]   Thank you.
+[01:18:14.780 --> 01:18:44.760]   Thank you.
+[01:18:44.780 --> 01:19:14.760]   Thank you.
+[01:19:14.780 --> 01:19:44.760]   Thank you.
+[01:19:44.780 --> 01:20:14.760]   Thank you.
+[01:20:14.780 --> 01:20:44.760]   Thank you.
+[01:20:44.780 --> 01:21:14.760]   Thank you.
+[01:21:14.780 --> 01:21:44.760]   Thank you.
+[01:21:44.780 --> 01:22:14.760]   Thank you.
+[01:22:14.780 --> 01:22:44.760]   Thank you.
+[01:22:44.780 --> 01:23:14.760]   Thank you.
+[01:23:14.780 --> 01:23:44.760]   Thank you.
+[01:23:44.780 --> 01:24:14.760]   Thank you.
+[01:24:14.780 --> 01:24:44.760]   Thank you.
+[01:24:44.780 --> 01:25:14.760]   Thank you.
+[01:25:14.780 --> 01:25:44.760]   Thank you.
+[01:25:44.780 --> 01:26:14.760]   Thank you.
+[01:26:14.780 --> 01:26:44.760]   Thank you.
+[01:26:44.780 --> 01:27:14.760]   Thank you.
+[01:27:14.780 --> 01:27:44.760]   Thank you.
+[01:27:44.780 --> 01:28:14.760]   Thank you.
+[01:28:14.780 --> 01:28:44.760]   Thank you.
+[01:28:44.780 --> 01:29:14.760]   Thank you.
+[01:29:14.780 --> 01:29:44.760]   Thank you.
+[01:29:44.780 --> 01:30:14.760]   Thank you.
+[01:30:14.780 --> 01:30:44.760]   Thank you.
+[01:30:44.780 --> 01:31:14.760]   Thank you.
+[01:31:14.780 --> 01:31:44.760]   Thank you.
+[01:31:44.780 --> 01:32:14.760]   Thank you.
+[01:32:14.780 --> 01:32:44.760]   Thank you.
+[01:32:44.780 --> 01:33:14.760]   Thank you.
+[01:33:14.780 --> 01:33:44.760]   Thank you.
+[01:33:44.780 --> 01:34:14.760]   Thank you.
+[01:34:14.780 --> 01:34:44.760]   Thank you.
+[01:34:44.780 --> 01:35:14.760]   Thank you.
+[01:35:14.780 --> 01:35:44.760]   Thank you.
+[01:35:44.780 --> 01:36:14.760]   Thank you.
+[01:36:14.780 --> 01:36:44.760]   Thank you.
+[01:36:44.780 --> 01:37:14.760]   Thank you.
+[01:37:14.780 --> 01:37:44.760]   Thank you.
+[01:37:44.780 --> 01:38:14.760]   Thank you.
+[01:38:14.780 --> 01:38:44.760]   Thank you.
+[01:38:44.780 --> 01:39:14.760]   Thank you.
+[01:39:14.780 --> 01:39:44.760]   Thank you.
+[01:39:44.780 --> 01:40:14.760]   Thank you.
+[01:40:14.780 --> 01:40:44.760]   Thank you.
+[01:40:44.780 --> 01:41:14.760]   Thank you.
+[01:41:14.780 --> 01:41:44.760]   Thank you.
+[01:41:44.780 --> 01:42:14.760]   Thank you.
+[01:42:14.780 --> 01:42:44.760]   Thank you.
+[01:42:44.780 --> 01:43:14.760]   Thank you.
+[01:43:14.780 --> 01:43:44.760]   Thank you.
+[01:43:44.780 --> 01:44:14.760]   Thank you.
+[01:44:14.780 --> 01:44:44.760]   Thank you.
+[01:44:44.780 --> 01:45:14.760]   Thank you.
+[01:45:14.780 --> 01:45:44.760]   Thank you.
+[01:45:44.780 --> 01:46:14.760]   Thank you.
+[01:46:14.780 --> 01:46:44.760]   Thank you.
+[01:46:44.780 --> 01:47:14.760]   Thank you.
+[01:47:14.780 --> 01:47:44.760]   Thank you.
+[01:47:44.780 --> 01:48:14.760]   Thank you.
+[01:48:14.780 --> 01:48:44.760]   Thank you.
+[01:48:44.780 --> 01:49:14.760]   Thank you.
+[01:49:14.780 --> 01:49:44.760]   Thank you.
+[01:49:44.780 --> 01:50:14.760]   Thank you.
+[01:50:14.780 --> 01:50:44.760]   Thank you.
+[01:50:44.780 --> 01:51:14.760]   Thank you.
+[01:51:14.780 --> 01:51:44.760]   Thank you.
+[01:51:44.780 --> 01:52:14.760]   Thank you.
+[01:52:14.780 --> 01:52:44.760]   Thank you.
+[01:52:44.780 --> 01:53:14.760]   Thank you.
+[01:53:14.780 --> 01:53:44.760]   Thank you.
+[01:53:44.780 --> 01:54:14.760]   Thank you.
+[01:54:14.780 --> 01:54:44.760]   Thank you.
+[01:54:44.780 --> 01:55:14.760]   Thank you.
+[01:55:14.780 --> 01:55:27.960]   Okay, I'd like to open it up to the public.
+[01:55:27.960 --> 01:55:28.960]   One more time.
+[01:55:28.960 --> 01:55:31.880]   I'm seeing no hands or?
+[01:55:31.880 --> 01:55:32.880]   Nobody.
+[01:55:32.880 --> 01:55:33.880]   Nobody.
+[01:55:33.880 --> 01:55:35.080]   Close the public.
+[01:55:35.080 --> 01:55:36.960]   I need a motion to adjourn.
+[01:55:36.960 --> 01:55:37.960]   Move it.
+[01:55:37.960 --> 01:55:38.960]   Second.
+[01:55:38.960 --> 01:55:43.860]   All in favor?
+[01:55:43.860 --> 01:55:44.860]   Aye.
+[01:55:44.860 --> 01:55:45.860]   Aye.
+[01:55:45.860 --> 01:55:46.860]   Aye.
+[01:55:46.860 --> 01:55:47.860]   Aye.
+[01:55:47.860 --> 01:55:49.340]   Aye, everybody.
+[01:56:07.960 --> 01:56:30.590]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Planning Board Meeting February 22nd, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Planning Board Meeting February 22nd, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   716.63 ms
+whisper_print_timings:     fallbacks =   1 p /   2 h
+whisper_print_timings:      mel time =  2217.05 ms
+whisper_print_timings:   sample time = 15660.44 ms / 61255 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 173526.55 ms /   245 runs (   708.27 ms per run)
+whisper_print_timings:   decode time =  2097.26 ms /   569 runs (     3.69 ms per run)
+whisper_print_timings:   batchd time = 50554.32 ms / 60194 runs (     0.84 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 245474.11 ms
+ggml_metal_free: deallocating

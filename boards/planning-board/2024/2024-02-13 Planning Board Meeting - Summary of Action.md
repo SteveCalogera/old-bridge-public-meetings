@@ -1,6 +1,7 @@
 # Planning Board: Summary of Action, Planning Board Meeting of 2024-02-13
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/851c4e7e-7dd5-42da-80ad-657c5562e125/2024-02-13_Planning_Board_Summary_of_Action.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2024-02-13 Special Virtual Planning Board Meeting - Transcript](2024-02-13%20Special%20Virtual%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

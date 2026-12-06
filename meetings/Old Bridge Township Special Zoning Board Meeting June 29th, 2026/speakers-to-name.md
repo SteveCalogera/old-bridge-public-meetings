@@ -65,7 +65,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Zoning 
 - just before, Speaker 8: "…disturbance. So what are some of the additional benefits we talked about covered carports what"
   - **[00:36:17]** "are some of the additional benefits here? So some of the additional benefits is it's going to reduce the snow and maintenance for the parking lots you're obviously going to have less sunlight beating down on the parking lot less plow trucks salting on the road so the parking lots will last longer it"
 
-## Speaker 7: Board Planner (Mr. Van Buren)
+## Speaker 7: Board Planner Pat VanBernum
 1.6 min of speech, 8 paragraphs, first at 00:07:02. Name source: names.json.
 
 - just before, Speaker 21: "…nly look at pulling that back a little bit. We'll work with environmental resolutions to do that. Absolutely. Thank you,"

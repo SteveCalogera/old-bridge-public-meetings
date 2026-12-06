@@ -113,7 +113,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 16: "…e easement line. As long as he doesn't encroach into it, my office doesn't have an objection to it being in an easement."
   - **[00:51:04]** "But we still have to get the letter saying that they can put it there."
 
-## Speaker 15: Board Planner (Mr. Van Buren)
+## Speaker 15: Board Planner Pat VanBernum
 0.2 min of speech, 3 paragraphs, first at 00:16:59. Name source: names.json.
 
 - just before, Speaker 1: "…questions for this witness, Mr. Chairman. Mr. Burnham? Van Burnham. I told you I'd"

@@ -29,7 +29,7 @@ Speech recognition mishears names and places. When researching, search for every
 | Taeb (Freshta) | Tayyib, Tayyip |
 | Lenning (Casey, Public Works; Planning Board secretary) | Public Works Director (Casey), Kasey, Acting Business Administrator (Mr. Lenning) |
 | Sordillo (Planning Board attorney) | Cedillo, Cerdillo, Cerdilla |
-| Agopian (Planning Board, 2025) | Hagopian |
+| Hagopian (Gary, Planning Board) | Agopian |
 | Pedi | Petty |
 | Renna | Renner |
 | Darji (Rakesh, board engineer) | Darje |
@@ -63,3 +63,16 @@ Speech recognition mishears names and places. When researching, search for every
 | Franconero (Anthony) | Frankenero |
 | Schuck (Patricia) | Shook |
 | W. Lane Miller (attorney) | Elaine Miller |
+| VanBernum (Pat, board planner) | Van Buren, Van Burnham, Vanbernum |
+| Tetreault (Bernard, board traffic engineer) | Tetro, Tetrault |
+| Leber (Marc, engineer) | Lieber |
+| Gonchar (Meryl, attorney) | Goncher |
+| Policastro (Marc, attorney) | Policastra |
+| Feranda (Andrew, traffic engineer) | Ferranda |
+| Malellari (Enkela, architect) | Malilari |
+| Himmelman (David, attorney) | Himelman |
+| Shimanowitz (Ronald, attorney) | Shamanowicz |
+| Hutchinson (Kathryn, Township Clerk "Kate") | |
+| Shah (Himanshu, Business Administrator 2023) | Hamancho |
+| Mamakas (Steve, Economic Development) | Mackis, Mamakis |
+| Jochnowitz (Nina) | Joknowicz, Jachnowitz, Jocknowitz |

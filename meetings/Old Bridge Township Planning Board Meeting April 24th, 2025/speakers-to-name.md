@@ -133,7 +133,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 4: "…Okay, thank you Veena. Do we have any questions about this? - Okay, I have a question."
   - **[00:15:22]** "- Okay, Ed? - You know, the 5,000 square feet, these properties that are quadruplex properties, they're HOA regulated, so would there be a conflict between the HOA and the people, the owners?"
 
-## Speaker 11: Planning Board Member Gary Agopian
+## Speaker 11: Planning Board Member Gary Hagopian
 0.7 min of speech, 5 paragraphs, first at 01:28:29. Name source: names.json.
 
 - just before, Speaker 35: "…ilds that buffer and that little factor of safety in there on when you're going to have the overlap between the two uses"

@@ -25,7 +25,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 3: "…Absent. Ms. Chevalier? Here. Mr. Izzo? Here. Mr. Scogno? Absent. Mr. Stoner? Here. Ms. Testaverde?"
   - **[00:08:50]** "Absent. Mr. Singh? Absent. Ms. Gomez? Here. Chairman Sullivan? Here. A couple announcements. One, this meeting is being televised here in the township on our cable station, which I found out is no longer around 15. It's another number. What's the number? 1300 if you're at home I don't know if my old"
 
-## Speaker 8: Board Traffic Engineer (Mr. Tetreault)
+## Speaker 8: Board Traffic Engineer Bernard Tetreault
 8.3 min of speech, 7 paragraphs, first at 00:19:33. Name source: names.json.
 
 - just before, Speaker 7: "… I'm happy to dabble with the civil. But if it's DOT and their requirements and regulations, I would defer to Mr. Chase."

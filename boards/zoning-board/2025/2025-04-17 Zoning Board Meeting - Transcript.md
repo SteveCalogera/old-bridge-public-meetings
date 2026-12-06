@@ -16,7 +16,7 @@
 - Bob McDade (applicant) (291 words)
 - Recording Secretary Maureen Porcelli (216 words)
 - Board Engineer Rakesh Darji (159 words)
-- Board Planner (Mr. Van Buren) (34 words)
+- Board Planner Pat VanBernum (34 words)
 - Zoning Board Member Rosanne Andrews (34 words)
 - Zoning Board Vice Chairman Louis Izzo (4 words)
 
@@ -92,7 +92,7 @@
 
 **[00:16:54](https://youtu.be/_DAzyu8vJ4o?t=1014) Zoning Board Chairman James Sullivan:** questions for this witness, Mr. Chairman. Mr. Burnham? Van Burnham. I told you I'd
 
-**[00:16:59](https://youtu.be/_DAzyu8vJ4o?t=1019) Board Planner (Mr. Van Buren):** forget it thanks um I don't have any questions right now mr. Holly I have no
+**[00:16:59](https://youtu.be/_DAzyu8vJ4o?t=1019) Board Planner Pat VanBernum:** forget it thanks um I don't have any questions right now mr. Holly I have no
 
 **[00:17:06](https://youtu.be/_DAzyu8vJ4o?t=1026) Salvatore Alfieri, applicant's attorney:** questions good thank you sir thank you now I'm gonna call Scott Kendall who is our traffic expert Scott you've been sworn in but could you identify yourself and then place your credentials sure please Scott kennel k-e-n-n-e-l with
 
@@ -122,7 +122,7 @@
 
 **[00:22:32](https://youtu.be/_DAzyu8vJ4o?t=1352) Board Engineer Rakesh Darji:** - That will address all the technical comments, sure. - The technical comments that need to be addressed, I'm comfortable that the applicant will be able to address them. The letter of no interest, I don't believe it should be a condition based off of the minor nature of the application that we have.
 
-**[00:22:48](https://youtu.be/_DAzyu8vJ4o?t=1368) Board Planner (Mr. Van Buren):** - Mr. Van Berenam, anything? I have no questions relating to traffic, no.
+**[00:22:48](https://youtu.be/_DAzyu8vJ4o?t=1368) Board Planner Pat VanBernum:** - Mr. Van Berenam, anything? I have no questions relating to traffic, no.
 
 **[00:22:53](https://youtu.be/_DAzyu8vJ4o?t=1373) Zoning Board Chairman James Sullivan:** Back to you, Mr. Ruffieri. Oh, you have any or no? Mr. Hale, how are you? No, sir. I read his mind.
 
@@ -176,7 +176,7 @@
 
 **[00:27:39](https://youtu.be/_DAzyu8vJ4o?t=1659) Zoning Board Chairman James Sullivan:** Okay, well, please go home and have your dinner. Thank you. Happy Easter to you. Happy Easter. Mr. Van Burnham?
 
-**[00:27:48](https://youtu.be/_DAzyu8vJ4o?t=1668) Board Planner (Mr. Van Buren):** He's my ride, so. Okay.
+**[00:27:48](https://youtu.be/_DAzyu8vJ4o?t=1668) Board Planner Pat VanBernum:** He's my ride, so. Okay.
 
 **[00:27:51](https://youtu.be/_DAzyu8vJ4o?t=1671) Zoning Board Chairman James Sullivan:** Okay. Thank you very much, everyone. Have a good weekend. Have a good Easter. Thanks for your appearance. I hope it could be longer next time, right? Me too. All right, we'll just give them a moment to step off the dais. I will call that 60, the next one on the agenda is 632024Z, that's 1103 Route 35 LLC. This matter, this public hearing for this application has been adjourned to May 1st. There will be no further notice. Applicant seeks to appeal the zoning officer's denial dated 10/7/24 of a zoning permit to establish a gentleman's club so this is the second uh time there's been an adjournment so may one will be the next appearance on that matter it's 63 2024 z it's uh gentlemen's club appeal on route 35. having said that we'll move forward 012025z matthew and christine bradley this is our 20 low medium density residential zone black one one two five seven lot one three uh physical location is uh four two eight four highway five sixteen and old bridge it's for steve entrance for an addition applicant proposes to demolish the existing kitchen and sunroom and construct a one-story addition to the home you want mr bradley yes sir
 

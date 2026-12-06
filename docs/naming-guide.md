@@ -55,7 +55,10 @@ Spell names the way they are said or spelled for the record. Where the transcrip
 
 ### Planning Board strings (learned December 2026)
 
-Planning Board Chairman Edward Lauer · Planning Board Vice Chair Barbara Cannon · Planning Board Member Daniel Renna / Joseph Pedi / Tina Masella / Keith McIsaac / Edward Ferrara / Gary Agopian (2025) · Councilman Erik DePalma · Mayor Debbie Walker · Public Works Director (Casey) · Planning Board Attorney Joseph Sordillo (heard as "Cedillo"; substitutes: Board Attorney Pat Varga, Planning Board Attorney (Mr. DeFazio)) · Zoning Officer Daniel Holihan and Recording Secretary Maureen Porcelli (they call the roll) · Board Engineer Rakesh Darji · Planning Board Landscape Architect (Tim) · Township Planner (Veena)
+In 2024 Barbara Cannon chaired and Edward Lauer was vice chair: `Planning Board Chair Barbara Cannon`, `Planning Board Vice Chairman Edward Lauer`. From 2025 it is the other way round (strings below).
+
+
+Planning Board Chairman Edward Lauer · Planning Board Vice Chair Barbara Cannon · Planning Board Member Daniel Renna / Joseph Pedi / Tina Masella / Keith McIsaac / Edward Ferrara / James Brennan / Gary Hagopian (mayor's designee; spelled Hagopian in the minutes) · Councilman Erik DePalma · Mayor Debbie Walker · Public Works Director (Casey) · Planning Board Attorney Joseph Sordillo (heard as "Cedillo"; substitutes: Board Attorney Pat Varga, Planning Board Attorney (Mr. DeFazio)) · Zoning Officer Daniel Holihan and Recording Secretary Maureen Porcelli (they call the roll) · Board Engineer Rakesh Darji · Planning Board Landscape Architect (Tim) · Township Planner (Veena)
 
 - Public Works Director (Casey) is Casey Lenning, the board's Secretary officer. Keep this string: it links his voice to Council meetings.
 - Recurring applicants' professionals: Peter Clauser, Kenneth Pape, Frank Petrino, Larry Calley, Lawrence Sachs and Matthew Posada (attorneys); Allison Coffin (planner); Frank Miskovich and Justin Taylor (traffic engineers); Scott Turner and Josh Seewald (engineers); Michael Testa (architect). Use the `, applicant's <role>` form.
@@ -66,7 +69,7 @@ Zoning Board Chairman James Sullivan · Zoning Board Vice Chairman Louis Izzo ·
 
 2025 members also included Zoning Board Member Doreen Chevalier, Zoning Board Member Benjamin Stoner and Zoning Board Member Patricia Testaverde. Doreen Chevalier also speaks at Council as a resident: `Doreen Chevalier (public comment)` there and after she left the board.
 
-- **Consultants who serve both boards get a board-neutral name**, so one voice keeps one label: Board Attorney Pat Varga (the regular Zoning attorney), Board Engineer Rakesh Darji, Board Engineer Ryan McCarthy, Board Traffic Engineer Paul Desi, Board Traffic Engineer (Mr. Tetreault), Board Planner (Mr. Van Buren) (swore in as "Pat Van Burnham"; spelling unsure).
+- **Consultants who serve both boards get a board-neutral name**, so one voice keeps one label: Board Attorney Pat Varga (the regular Zoning attorney), Board Engineer Rakesh Darji, Board Engineer Ryan McCarthy, Board Traffic Engineer Paul Desi, Board Traffic Engineer Bernard Tetreault, Board Planner Pat VanBernum (minutes: "my name is Pat VanBernum"; heard as "Van Buren", "Van Burnham").
 - The township's minutes in `boards/zoning-board/<year>/` list who attended, who moved and seconded each motion, the board attorney and each applicant's attorney. Use them to confirm names.
 - Chevalier and Andrews are easy to swap in 2025 (and Chevalier was once labelled Izzo). A member who says "Chevalier will move it" is usually Chevalier; check with the voice check.
 - Gomez and Spinelli are easy to swap. Check each against the voice library (centroid similarity), not only seating order.
@@ -75,7 +78,8 @@ Zoning Board Chairman James Sullivan · Zoning Board Vice Chairman Louis Izzo ·
 ## Council
 
 - Jill DeCaro was on the council in 2025. In 2026 she speaks as a resident, so use `Former Councilwoman Jill DeCaro (public comment)` there.
-- `Township Attorney (Mark)` (likely Mark Roselli) is the regular attorney. `Assistant Township Attorney (Ken)` is a stand-in.
+- `Township Attorney (Mark)` (Mark Roselli) is the regular attorney. `Assistant Township Attorney (Ken)` (Kenneth Lozier) is a stand-in.
+- 2023 titles: `Mayor Owen Henry` (until Dec 31, 2023; later `State Senator Owen Henry (guest)`), `Council Vice President Debbie Walker`, `Councilwoman Dr. Anita Greenberg-Belli`, `Business Administrator Himanshu Shah`, `Senior Center Director Anna Feltz` (later `Business Administrator (Anna)`), `Acting Police Chief Donald Fritz`. Members of other boards speaking at Council are `(public comment)`.
 
 ## Recurring residents: use these spellings
 

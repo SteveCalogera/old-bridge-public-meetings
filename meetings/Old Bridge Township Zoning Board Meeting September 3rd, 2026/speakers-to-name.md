@@ -85,7 +85,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 8: "…equipment or supplies on site at any point the applicant also testified that"
   - **[00:14:33]** "the in the building the other structure they keep their tools and equipment that's the only thing that's there they take the tools and equipment put it in these service trucks the vehicles that they have there and they leave the site they come back in the evening and that's the only activity there d"
 
-## Speaker 9: Board Planner (Mr. Van Buren)
+## Speaker 9: Board Planner Pat VanBernum
 6.4 min of speech, 16 paragraphs, first at 00:08:15. Name source: names.json.
 
 - just before, Speaker 33: "…twice we'll see how it goes it's 22 units one dumpster maybe it's okay maybe it's not gotcha"

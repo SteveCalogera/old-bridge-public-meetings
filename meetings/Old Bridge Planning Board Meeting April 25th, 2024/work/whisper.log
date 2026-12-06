@@ -1,0 +1,719 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.003 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.002 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.005 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.017 sec (max single = 0.016 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Planning Board Meeting April 25th, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Planning Board Meeting April 25th, 2024/work/audio.wav' (71890466 samples, 4493.2 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:34.400]   of the old bridge planning boards if everybody would stand in the flags
+[00:03:36.960 --> 00:03:43.760]   i pledge allegiance to the flag of the united states of america and to the republic which stands
+[00:03:43.760 --> 00:03:48.480]   one nation under god indivisible with liberty and justice for all
+[00:03:51.120 --> 00:03:52.720]   okay wait roll call please
+[00:03:55.280 --> 00:03:57.920]   Mr. Lenning is absent.
+[00:03:57.920 --> 00:03:59.480]   Mr. Hagopian?
+[00:03:59.480 --> 00:04:00.280]   Present.
+[00:04:00.280 --> 00:04:01.280]   Mr. De Palma?
+[00:04:01.280 --> 00:04:01.880]   Here.
+[00:04:01.880 --> 00:04:02.680]   Mr. Lauer?
+[00:04:02.680 --> 00:04:03.280]   Here.
+[00:04:03.280 --> 00:04:04.080]   Mr. Renner?
+[00:04:04.080 --> 00:04:04.580]   Here.
+[00:04:04.580 --> 00:04:05.280]   Mr. Petty?
+[00:04:05.280 --> 00:04:05.980]   Here.
+[00:04:05.980 --> 00:04:06.780]   Ms. Masella?
+[00:04:06.780 --> 00:04:07.380]   Here.
+[00:04:07.380 --> 00:04:09.980]   Mr. McIsaac?
+[00:04:09.980 --> 00:04:10.480]   Absent.
+[00:04:10.480 --> 00:04:11.280]   Mr. Brennan?
+[00:04:11.280 --> 00:04:11.880]   Here.
+[00:04:11.880 --> 00:04:12.780]   Mr. Ferrara?
+[00:04:12.780 --> 00:04:13.280]   Here.
+[00:04:13.280 --> 00:04:14.680]   And Chairwoman Kent?
+[00:04:14.680 --> 00:04:15.980]   Thank you.
+[00:04:15.980 --> 00:04:23.280]   Okay, we have the minutes of the February 22, 2024 meeting.
+[00:04:23.280 --> 00:04:33.680]   I HAVE A MOTION TO APPROVE. MOVE IT. SECOND. SECOND BY MR. LOWER. ROLL CALL PLEASE.
+[00:04:33.680 --> 00:04:41.600]   MR. AGUBIAN? YES. MR. DE PALMA? YES. MR. LOWER? YES. MR. RUNNA? YES. MR. PETTY? YES.
+[00:04:41.600 --> 00:04:48.940]   MR. MISELLA? YES. MR. BRENNAN? YES. MR. FERRARA? YES.
+[00:04:48.940 --> 00:05:00.080]   Okay, and the resolutions is 01-2024P Old Bridge Entertainment, LLC, preliminary and final major site plan.
+[00:05:01.340 --> 00:05:02.560]   Do I have a motion?
+[00:05:02.920 --> 00:05:03.540]   I'll move it.
+[00:05:05.200 --> 00:05:05.800]   Second.
+[00:05:06.300 --> 00:05:06.680]   Second.
+[00:05:07.240 --> 00:05:07.980]   Low call, please.
+[00:05:08.280 --> 00:05:08.780]   Mr. Agopian?
+[00:05:09.180 --> 00:05:09.460]   Yes.
+[00:05:09.620 --> 00:05:10.200]   Mr. De Palma?
+[00:05:10.640 --> 00:05:10.960]   Yes.
+[00:05:11.100 --> 00:05:11.560]   Mr. Lauer?
+[00:05:11.840 --> 00:05:12.140]   Yes.
+[00:05:12.140 --> 00:05:12.820]   Mr. Renna?
+[00:05:13.060 --> 00:05:13.380]   Yes.
+[00:05:13.520 --> 00:05:14.060]   Mr. Petty?
+[00:05:14.200 --> 00:05:14.500]   Yes.
+[00:05:14.720 --> 00:05:15.240]   Ms. Macella?
+[00:05:15.500 --> 00:05:15.740]   Yes.
+[00:05:15.860 --> 00:05:16.420]   Mr. Brennan?
+[00:05:16.760 --> 00:05:17.040]   Yes.
+[00:05:17.320 --> 00:05:17.880]   Mr. Ferrara?
+[00:05:18.160 --> 00:05:18.420]   Yes.
+[00:05:18.560 --> 00:05:19.260]   And Chairwoman Ken.
+[00:05:19.500 --> 00:05:19.800]   Yes.
+[00:05:20.440 --> 00:05:29.980]   Resolution 45-2023-P, St. Mary and Archangel Raphael Coptic Orthodox Church Preliminary and Final Major Site Plan.
+[00:05:31.060 --> 00:05:31.880]   Do I have a motion?
+[00:05:32.980 --> 00:05:33.940]   I'll move to approve.
+[00:05:34.300 --> 00:05:34.860]   Mr. Lauer?
+[00:05:34.940 --> 00:05:35.420]   I'll second.
+[00:05:36.280 --> 00:05:36.660]   Second.
+[00:05:37.380 --> 00:05:38.120]   Roll call, please.
+[00:05:38.900 --> 00:05:39.460]   Mr. Agopian?
+[00:05:39.780 --> 00:05:40.080]   Yes.
+[00:05:40.220 --> 00:05:40.820]   Mr. De Palma?
+[00:05:41.180 --> 00:05:41.480]   Yes.
+[00:05:41.620 --> 00:05:42.100]   Mr. Lauer?
+[00:05:42.400 --> 00:05:42.700]   Yes.
+[00:05:42.860 --> 00:05:43.300]   Mr. Renner?
+[00:05:43.620 --> 00:05:43.940]   Yes.
+[00:05:44.140 --> 00:05:44.640]   Mr. Petty?
+[00:05:44.780 --> 00:05:45.100]   Yes.
+[00:05:45.360 --> 00:05:45.860]   Ms. Macella?
+[00:05:46.080 --> 00:05:46.340]   Yes.
+[00:05:46.620 --> 00:05:47.160]   Mr. Brennan?
+[00:05:47.480 --> 00:05:47.720]   Yes.
+[00:05:47.720 --> 00:05:48.520]   Mr. Ferrara?
+[00:05:48.560 --> 00:05:49.040]   Yes.
+[00:05:49.180 --> 00:05:49.880]   And Chairwoman Ken.
+[00:05:50.220 --> 00:05:50.560]   Yes.
+[00:05:51.740 --> 00:06:04.440]   Okay, under applications, 35-2023 PLE Development Group LLC has been adjourned to date to be announced with further notice.
+[00:06:04.760 --> 00:06:06.360]   So do we have to do anything with that?
+[00:06:07.280 --> 00:06:10.260]   Historically, our board has approved those by vote.
+[00:06:10.260 --> 00:06:18.760]   Oh, okay, so do I have a motion to agree to the delay or adjournment?
+[00:06:19.420 --> 00:06:20.120]   I'll move it.
+[00:06:20.820 --> 00:06:22.600]   Okay, moved by Mr. Lauer, will call.
+[00:06:23.100 --> 00:06:23.740]   Our second?
+[00:06:24.660 --> 00:06:25.580]   I'll second it.
+[00:06:25.580 --> 00:06:27.260]   Okay, second, please.
+[00:06:28.120 --> 00:06:28.780]   Mr. Hagopian?
+[00:06:29.040 --> 00:06:29.300]   Yes.
+[00:06:29.660 --> 00:06:30.280]   Mr. De Palma?
+[00:06:30.500 --> 00:06:30.840]   Yes.
+[00:06:31.000 --> 00:06:31.500]   Mr. Lauer?
+[00:06:31.740 --> 00:06:32.020]   Yes.
+[00:06:32.200 --> 00:06:32.700]   Mr. Renna?
+[00:06:32.940 --> 00:06:33.240]   Yes.
+[00:06:33.420 --> 00:06:33.940]   Mr. Petty?
+[00:06:34.080 --> 00:06:34.400]   Yes.
+[00:06:34.580 --> 00:06:35.100]   Ms. Macella?
+[00:06:35.260 --> 00:06:35.520]   Yes.
+[00:06:35.740 --> 00:06:36.280]   Mr. Brennan?
+[00:06:36.520 --> 00:06:36.840]   Yes.
+[00:06:36.980 --> 00:06:37.560]   Mr. Ferrara?
+[00:06:37.780 --> 00:06:38.080]   Yes.
+[00:06:38.080 --> 00:06:38.920]   And Chairwoman Ken?
+[00:06:39.240 --> 00:06:39.520]   Yes.
+[00:06:40.000 --> 00:06:51.880]   Okay, and the application on for tonight is 42-2021 PA, Segme, LLC, Glenwood Country Club,
+[00:06:52.060 --> 00:06:57.640]   amended major preliminary and final site plan, certified complete 4-5-24, and the expiration
+[00:06:57.640 --> 00:06:59.500]   and I'll date 83-20-24.
+[00:07:00.380 --> 00:07:01.600]   Good evening.
+[00:07:10.020 --> 00:07:12.220]   Again, for the record, Mark Poli Castro,
+[00:07:12.320 --> 00:07:13.120]   attorney for the applicant.
+[00:07:13.120 --> 00:07:17.060]   I believe this is a fairly straightforward application,
+[00:07:17.200 --> 00:07:18.060]   famous last words.
+[00:07:19.220 --> 00:07:23.740]   We have one witness this evening, Mr. Lam.
+[00:07:24.520 --> 00:07:25.440]   Please state your name for the record.
+[00:07:27.640 --> 00:07:34.640]   Tung Toh Lam, last name L-A-M, first name T-U-N-G hyphen T-L.
+[00:07:34.640 --> 00:07:36.640]   Raise your right hand.
+[00:07:36.640 --> 00:07:38.640]   Do you swear or affirm the testimony you're going to give this evening?
+[00:07:38.640 --> 00:07:40.640]   It's the truth, the whole truth, and nothing but the truth?
+[00:07:40.640 --> 00:07:41.640]   Yes, sir.
+[00:07:41.640 --> 00:07:42.640]   Thank you.
+[00:07:42.640 --> 00:07:44.640]   And just super briefly --
+[00:07:44.640 --> 00:07:45.640]   I want to give your credentials.
+[00:07:45.640 --> 00:07:46.640]   Your credentials.
+[00:07:46.640 --> 00:07:52.640]   A 2004 graduate from Rochester Institute of Technology with a Bachelor of Science degree in Civil Engineering Tech.
+[00:07:52.640 --> 00:07:57.900]   CHD candidate for Mucker in civil and environmental engineering, licensed engineer in the state
+[00:07:57.900 --> 00:08:01.320]   of New Jersey and the surrounding state, licensed still in good standing.
+[00:08:01.320 --> 00:08:02.580]   Thank you.
+[00:08:02.580 --> 00:08:05.260]   And whose birthday is tonight?
+[00:08:05.260 --> 00:08:07.260]   My son's.
+[00:08:07.260 --> 00:08:08.260]   Nine years old.
+[00:08:08.260 --> 00:08:09.260]   Oh.
+[00:08:09.260 --> 00:08:10.260]   Okay.
+[00:08:10.260 --> 00:08:11.260]   That's important to know.
+[00:08:11.260 --> 00:08:12.260]   You have a brief presentation.
+[00:08:12.260 --> 00:08:13.260]   Is that correct?
+[00:08:13.260 --> 00:08:14.260]   Very brief.
+[00:08:14.260 --> 00:08:15.260]   Six exhibits.
+[00:08:15.260 --> 00:08:20.160]   Really just want to highlight there are a couple changes and just a before and after
+[00:08:20.160 --> 00:08:21.160]   shot.
+[00:08:21.160 --> 00:08:25.300]   just three sections that we want to go through and just for when you say
+[00:08:25.300 --> 00:08:27.980]   exhibits these are new they haven't been provided to the board already or these
+[00:08:27.980 --> 00:08:31.120]   have already been provided for a brand new exhibits for tonight's will mark
+[00:08:31.120 --> 00:08:38.160]   those right thank you you want to mark them individually sheet or as a package
+[00:08:38.160 --> 00:08:42.640]   or whatever the board's pleasure we can do as a package yeah we want we do it as
+[00:08:42.640 --> 00:08:45.880]   a package and just identify when you switch sheets which sheet we are looking
+[00:08:45.880 --> 00:08:52.540]   great and if you can just identify what the exhibit is in general it's described
+[00:08:52.540 --> 00:09:04.720]   with what all the sheets are together collectively excuse me collectively
+[00:09:04.720 --> 00:09:10.040]   they are a sightline exhibit it's a package of six sheets in total prepared
+[00:09:10.040 --> 00:09:26.200]   by boulder and it is dated 4 22 2024. the first sheet is um sight line a t just give him one minute
+[00:09:33.000 --> 00:09:40.600]   gotcha so the first exhibit is site line a this is the highest point in the previously proposed
+[00:09:40.600 --> 00:09:47.400]   sound wall that prior sound wall just consists of a 14 foot high fence basically from the edge of
+[00:09:47.400 --> 00:09:52.760]   the drive aisle there was some concern about screening and things of that nature from the
+[00:09:52.760 --> 00:09:58.760]   original application and the simplest um texture that we had to propose at that moment was put up
+[00:09:58.760 --> 00:10:04.680]   a fence um that's 14 feet high and we label it as a sand wall but as construction went on
+[00:10:05.400 --> 00:10:11.320]   we're noticing the surroundings and we've came up with a alternative idea which is what we want to
+[00:10:11.320 --> 00:10:18.520]   present to you tonight which consists of a landscape berm and on top of the berm will
+[00:10:18.520 --> 00:10:25.560]   either have landscaping and or plantings so what we think what we're proposing is a better alternative
+[00:10:25.560 --> 00:10:31.240]   to what was previously proposed which was simply a 14 foot high wooden fence
+[00:10:33.880 --> 00:10:43.640]   so the first exhibit which is section a highest point in the sound wall which is at elevation 54
+[00:10:44.280 --> 00:10:50.680]   so at the top of that previously proposed sound wall was at elevation 54 and what is shown in red
+[00:10:50.680 --> 00:10:56.920]   is that cross section that we took and at the bottom of that page it simply describes from the
+[00:10:56.920 --> 00:11:02.280]   left hand side which is the glenwood apartments to the right hand side which is the proposed warehouse
+[00:11:03.240 --> 00:11:09.720]   and the cross section in between them and once again the height of the sound wall is at 54 and
+[00:11:09.720 --> 00:11:15.240]   that's of importance and danny can you flip over to the next sheet which is site line b
+[00:11:20.680 --> 00:11:33.360]   so site line b is the same as site line a site line a was taking a point where the sound wall was
+[00:11:33.360 --> 00:11:41.160]   now what we propose on the bottom is the earthen berm which is either a function of a slope on the
+[00:11:41.160 --> 00:11:49.240]   side of the grass berm and on top there's a six foot high fence and there's additional landscaping
+[00:11:49.240 --> 00:11:57.660]   so the top of the berm that we're proposing is at elevation 55 so previously the sound wall was at
+[00:11:57.660 --> 00:12:04.900]   elevation 54 at top on the berm we're going one foot higher with just soil and on top of that
+[00:12:04.900 --> 00:12:11.260]   we're proposing plantings and at the time of insulation it will be at a elevation of 61
+[00:12:11.260 --> 00:12:20.140]   so we're comparing elevation 61 to 54 and that is at the highest point so we also cut two more
+[00:12:20.140 --> 00:12:26.720]   sections on the book end of the proposed sound wall previously so danny if you flip over to the
+[00:12:26.720 --> 00:12:29.000]   third sheet which is exhibit c
+[00:12:29.000 --> 00:12:48.660]   so exhibit c is shown to the sound wall on the western end of the site so at that sound wall
+[00:12:48.660 --> 00:12:54.780]   elevation that's at 52 once again we're going to do another comparison so danny can flip over to
+[00:12:54.780 --> 00:13:04.220]   next exhibit which is d so same exact location but now with the berm option so the berm is at elevation
+[00:13:04.220 --> 00:13:11.100]   46 but the planting is going to get you up to elevation 51 and the fence is going to get you
+[00:13:11.100 --> 00:13:16.940]   up to elevation 52 so we're comparing the previously approved sound wall at elevation 52
+[00:13:17.500 --> 00:13:24.700]   versus elevation 52 in this also condition and then the last two exhibit is on the eastern
+[00:13:24.700 --> 00:13:31.580]   and of that sound wall previously then you can flip to sheet five which is site line e
+[00:13:33.580 --> 00:13:41.740]   in that section the sound wall elevation is at 49 and you go to the last exhibit which is
+[00:13:43.580 --> 00:13:51.260]   exhibit f sheet six if you take a look now the berm itself is being proposed at elevation 45
+[00:13:51.260 --> 00:13:56.800]   But at the time of planting, both the plants and the top of the fence is at elevation 51.
+[00:13:56.960 --> 00:14:03.000]   So we're comparing elevation 49 that was previously proposed to 51 now.
+[00:14:03.300 --> 00:14:09.340]   So what we had in mind was we are either going to be equal to what we previously proposed
+[00:14:09.340 --> 00:14:12.920]   or better as part of this alternative solution.
+[00:14:14.020 --> 00:14:15.940]   And that's why we're here tonight.
+[00:14:16.160 --> 00:14:18.280]   And we did receive a review letter.
+[00:14:18.840 --> 00:14:20.380]   So you believe it's a better plan, is that correct?
+[00:14:20.540 --> 00:14:20.780]   Yes.
+[00:14:21.160 --> 00:14:26.760]   why in layman's terms why is it it's a softer look you know you look at greenery there's a
+[00:14:26.760 --> 00:14:32.760]   smaller fence six feet high at most as opposed to just you know 14 foot high fence that you're
+[00:14:32.760 --> 00:14:36.200]   looking at so we believe that this is an improvement overall
+[00:14:39.880 --> 00:14:45.800]   okay um what was the first one again what were the two numbers first one top of sound wall was
+[00:14:45.800 --> 00:14:57.480]   at elevation 54 and the top of planting is at elevation 61 so significantly better so the
+[00:14:57.480 --> 00:15:02.120]   planting that's going to be the size of the planting when you initially put it initially
+[00:15:02.120 --> 00:15:07.160]   install and then it will only grow higher what um what plant what plant is you putting at the top
+[00:15:07.160 --> 00:15:13.160]   of the berm they're every greens okay and if there's a other suggestions with your board
+[00:15:13.160 --> 00:15:17.640]   professional we could work with them so we spoke to morgan i do have some recommendations with
+[00:15:17.640 --> 00:15:23.640]   regard to the planning i mean they have two species like it's douglas fur and um norway made um spruce
+[00:15:23.640 --> 00:15:27.000]   so it's more or less going to be evergreens that are going to grow into each other
+[00:15:27.880 --> 00:15:34.440]   grow toll and even further block the site line from glenwood apartments into the warehousing
+[00:15:34.440 --> 00:15:40.760]   exactly and the intent is to landscape that whole berm with different you know trees and shrubs and
+[00:15:40.760 --> 00:15:45.480]   correct things like that and if the trees die we have a making spouse for a
+[00:15:45.480 --> 00:15:58.880]   minimum two years two years minimum yes before before mr. K goes into like
+[00:15:58.880 --> 00:16:04.340]   deeper into the review comments I just want the board to understand that you
+[00:16:04.340 --> 00:16:08.420]   know when when the revisions came first I was trying to see if I could
+[00:16:08.420 --> 00:16:12.440]   administratively approve it the only reason they are in front of the board is
+[00:16:12.440 --> 00:16:18.020]   because when we had a resolution of approval one of the condition of
+[00:16:18.020 --> 00:16:23.180]   approval was the sound wall so there was extensive testimony provided at the
+[00:16:23.180 --> 00:16:26.420]   original hearing that there was a mention of the sound wall in the
+[00:16:26.420 --> 00:16:30.840]   resolution that that's why I recommended that the applicant come back to the
+[00:16:30.840 --> 00:16:35.840]   board and explain to the board why they're doing I believe that from the
+[00:16:35.840 --> 00:16:41.020]   sound wall because that was a request that had come from me but I believe the
+[00:16:41.020 --> 00:16:48.080]   landscape berm is more aesthetically pleasing I also know that the applicant
+[00:16:48.080 --> 00:16:53.060]   has reached out to the neighbor which is Brunetti owns the Glenwood apartments
+[00:16:53.060 --> 00:16:59.360]   and they have tried to work out where in Brunetti would have some input in where
+[00:16:59.360 --> 00:17:03.320]   the trees would be planted I think there was a request that most of the trees be
+[00:17:03.320 --> 00:17:10.040]   planted on the applicant side versus the Glenwood side which was a weird request
+[00:17:10.040 --> 00:17:14.120]   because usually you would see neighbors saying that plant on our side but it has
+[00:17:14.120 --> 00:17:18.500]   come from the Brunetti organization they want to see more of the plantation on
+[00:17:18.500 --> 00:17:24.020]   the other side the applicant and the entire professional team had a meeting
+[00:17:24.020 --> 00:17:29.400]   yesterday as well as this morning to go over any concerns that we may have they
+[00:17:29.400 --> 00:17:35.040]   They have agreed to work with us on fine-tuning the species of landscaping that is going to
+[00:17:35.040 --> 00:17:36.340]   go on the berm.
+[00:17:36.340 --> 00:17:43.560]   The one thing, T, we agreed is there is one section of the berm where the berm goes lower,
+[00:17:43.560 --> 00:17:50.240]   and I recommended that the fence be 10 feet high instead of 6 feet, and the applicant
+[00:17:50.240 --> 00:17:52.960]   has agreed to make it to 10 feet.
+[00:17:52.960 --> 00:17:58.300]   The ordinance allows you to have a 10-foot fence in a non-residential zone, and I think
+[00:17:58.300 --> 00:18:01.460]   that there's one section where you need a higher fence
+[00:18:01.460 --> 00:18:04.200]   to provide adequate screening.
+[00:18:04.200 --> 00:18:05.600]   I think I covered everything.
+[00:18:05.600 --> 00:18:06.540]   I think you did.
+[00:18:06.540 --> 00:18:07.540]   Yes.
+[00:18:10.540 --> 00:18:11.680]   Do you have some comments?
+[00:18:11.680 --> 00:18:14.460]   Because I wanted to ask a couple of questions.
+[00:18:14.460 --> 00:18:15.540]   Go ahead.
+[00:18:15.540 --> 00:18:18.160]   Is everybody aware where the berm is?
+[00:18:18.160 --> 00:18:18.660]   Yeah.
+[00:18:18.660 --> 00:18:19.160]   OK.
+[00:18:19.160 --> 00:18:19.740]   Well, I don't know.
+[00:18:19.740 --> 00:18:21.940]   Does everybody know what a berm is?
+[00:18:21.940 --> 00:18:25.660]   Where it is on the site, too.
+[00:18:25.660 --> 00:18:27.960]   The one thing we didn't see was .
+[00:18:28.300 --> 00:18:37.260]   from can you put up a collective site plan that shows all the exhibits captured in one
+[00:18:39.500 --> 00:18:42.300]   um danny can you pull up near maps
+[00:18:58.300 --> 00:19:19.120]   As far as the applicant doesn't have an objection, we just got to explain what it is.
+[00:19:19.120 --> 00:19:21.200]   notice. Yeah, absolutely no objection.
+[00:19:49.120 --> 00:19:59.600]   Looks like Venice.
+[00:20:19.120 --> 00:20:49.080]   This is actually an aerial imagery taken on March 11, 2024, so it's quite
+[00:20:49.080 --> 00:21:02.040]   accurately can you worry it can you orient them yeah north is their top of
+[00:21:02.040 --> 00:21:07.140]   page in the middle of the page is about nine running in a north-south direction
+[00:21:07.140 --> 00:21:11.580]   their largest warehouse you see on that plan view that is the warehouse in
+[00:21:11.580 --> 00:21:16.960]   question and the berm that's being proposed is at the tip of the building
+[00:21:16.960 --> 00:21:23.280]   closest to glenwood apartment where the mouse is right now and the glenwood apartment is um
+[00:21:23.280 --> 00:21:31.840]   their existing buildings you see to near between our project and route nine and the buffering is to
+[00:21:32.560 --> 00:21:36.320]   screen their apartments from the closest point of the warehouse
+[00:21:40.160 --> 00:21:43.360]   so basically the berm goes along the uh that corner there yes
+[00:21:45.040 --> 00:21:49.360]   and it it varies in height in the middle section it's it's where it's the highest i think it's up
+[00:21:49.360 --> 00:21:53.440]   to the top of it's like 18 feet tall so that's definitely going to be better than than what the
+[00:21:53.440 --> 00:21:57.520]   sound wall was before it's much denser and we're going to landscape it um or they're going to
+[00:21:57.520 --> 00:22:08.480]   landscape it and then as you go to the um i guess north basically stays the same elevation maybe a
+[00:22:08.480 --> 00:22:13.760]   little bit higher in section when you go to the south yeah the other way it kind of it has a
+[00:22:13.760 --> 00:22:18.160]   little dip in there because the road has a high point and the burn is basically the same elevation
+[00:22:18.720 --> 00:22:23.360]   so that's where um we're trying we went we went them to put additional fence in there
+[00:22:24.320 --> 00:22:30.720]   and i think from speaking with the um the residents that kind of gives us a better um avenue to
+[00:22:30.720 --> 00:22:34.080]   landscaping because if they wanted on the other side what they were doing they're putting three
+[00:22:34.080 --> 00:22:40.320]   to one slopes on the resident side so so we could put some additional landscaping and one of my
+[00:22:40.320 --> 00:22:45.080]   my concerns was the level planting area on the top of the berm was only like
+[00:22:45.080 --> 00:22:49.320]   five feet so I was trying to stretch it out so you have a wider area to get more
+[00:22:49.320 --> 00:22:54.920]   plants on the top to stagger them and make it more dense so if we can you know
+[00:22:54.920 --> 00:23:01.060]   steepen that side up we can expand on the top of the berm and give it a better
+[00:23:01.060 --> 00:23:08.200]   planting and we've had conversations and they're willing to you know do a lot of
+[00:23:08.200 --> 00:23:11.860]   landscaping. We can actually reforest, I think, you know, part of the previous
+[00:23:11.860 --> 00:23:20.540]   hearings, there's saplings that were supposed to be placed at various locations, and one of my
+[00:23:20.540 --> 00:23:25.040]   questions was, have they been designated locations yet? And apparently they haven't.
+[00:23:25.520 --> 00:23:30.260]   So what we can do is recreate a really nice reforestation out there. We can select some
+[00:23:30.260 --> 00:23:38.180]   really nice species, beech, American sycamores, oaks, and restore that area so it'll reforest.
+[00:23:38.200 --> 00:23:50.700]   the the original plan sound wall that was to mitigate sound or view and how
+[00:23:50.700 --> 00:23:57.280]   does the berm compare in terms of mitigating sounds so I had done my
+[00:23:57.280 --> 00:24:04.480]   research I'm not an expert but before I even said you know it's a good idea right
+[00:24:04.480 --> 00:24:11.520]   I had done some research, and apparently when the berm is two feet taller than the sound wall,
+[00:24:11.720 --> 00:24:19.200]   it does the same or it has a better protection with acoustics, noise, and, you know,
+[00:24:19.280 --> 00:24:22.600]   visual barrier, obviously because of the height, but even with noise.
+[00:24:23.160 --> 00:24:25.180]   So I had confirmed that.
+[00:24:25.580 --> 00:24:28.060]   We can also confirm that as well.
+[00:24:28.060 --> 00:24:29.440]   So that is why?
+[00:24:29.680 --> 00:24:33.980]   The reason why we don't see berms as often is you don't have that much property.
+[00:24:34.480 --> 00:24:41.620]   Correct and I mean if you've traveled along in New York State you see a lot of
+[00:24:41.620 --> 00:24:46.800]   those sound walls and to me they look very rigid and like harsh whereas when
+[00:24:46.800 --> 00:24:51.860]   you see a landscape berm it's much softer on your eyes and more aesthetically
+[00:24:51.860 --> 00:24:58.740]   pleasing and then the previous solution didn't have any landscape it's basically
+[00:24:58.740 --> 00:25:04.300]   just a wall another comment or question so my question was that we're going to
+[00:25:04.300 --> 00:25:12.960]   put up a 14-foot sound wall, not a wood fence, as per original plan. So now that was going to be
+[00:25:12.960 --> 00:25:22.060]   895 feet. So now at the height where we're going to go down to 5.2 to 8.5 feet is going to be about
+[00:25:22.060 --> 00:25:30.400]   300 feet. What is the decibel of noise differential between the berm, the trees, and the wall,
+[00:25:30.400 --> 00:25:31.900]   and the soundproof wall.
+[00:25:32.140 --> 00:25:34.940]   And the reason I'm asking this question is
+[00:25:34.940 --> 00:25:38.480]   we do have residents that live there.
+[00:25:40.040 --> 00:25:41.840]   I might just clarify one.
+[00:25:41.940 --> 00:25:44.560]   There's only a small spot where it's that low.
+[00:25:44.680 --> 00:25:47.120]   The rest of it, the road dips down.
+[00:25:47.480 --> 00:25:48.900]   Correct, correct. I understand.
+[00:25:49.620 --> 00:25:53.560]   And I also understand that when we are putting the trees and everything up
+[00:25:53.560 --> 00:25:57.960]   and we put the wooden wall up or the wooden fence,
+[00:25:58.460 --> 00:26:00.140]   it's not going to be maintained.
+[00:26:00.400 --> 00:26:01.400]   It's going to be put there.
+[00:26:01.940 --> 00:26:03.900]   It's going to rot away in a couple of years.
+[00:26:04.360 --> 00:26:05.580]   The trees are going to die.
+[00:26:05.680 --> 00:26:09.960]   The only reason I know that is because that happened with the overjokes,
+[00:26:10.500 --> 00:26:12.960]   where they build a berm, put the trees, they die.
+[00:26:13.440 --> 00:26:14.400]   Nothing has been done.
+[00:26:14.840 --> 00:26:16.840]   So what are we doing with this?
+[00:26:16.840 --> 00:26:20.000]   Let's say three, four years down the road, everything falls down,
+[00:26:20.480 --> 00:26:21.940]   and we have nothing to show for it.
+[00:26:22.100 --> 00:26:23.580]   I mean, this is a huge project.
+[00:26:23.760 --> 00:26:25.000]   There is a maintenance bond.
+[00:26:25.260 --> 00:26:27.100]   Our inspectors go and inspect it.
+[00:26:27.300 --> 00:26:29.460]   There have been times on other projects, too,
+[00:26:29.500 --> 00:26:36.860]   If we see the trees dying, we have had asked the developer to replace them with the applicant.
+[00:26:37.520 --> 00:26:40.180]   We have been working with him for the last five years now.
+[00:26:40.620 --> 00:26:47.960]   And every time there has been a complaint or has been an issue, he has been more than willing to work with us or take care of it.
+[00:26:47.960 --> 00:26:54.220]   So obviously the township professionals will keep an eye on it and we will monitor it.
+[00:26:54.300 --> 00:26:58.400]   But I am pretty confident that they will be maintained in a very...
+[00:26:58.400 --> 00:27:11.860]   That's fine. I just would like to know what is the decibel difference between the sad wall, which is 14 feet high, and having the berm and everything else, which is going to be about 10 feet high, 8, 10 feet high.
+[00:27:12.580 --> 00:27:20.220]   Now I'm talking off my memory. I think it was 2 decibels, something like that, but I'm not too sure.
+[00:27:20.880 --> 00:27:25.780]   will we find that out at all or is comparable and at the end of the day we still have to meet their
+[00:27:25.780 --> 00:27:31.560]   state requirement and a township requirement so either option we will comply with that
+[00:27:31.560 --> 00:27:37.140]   right because the state has its own regulations for sound as well as the township has a performance
+[00:27:37.140 --> 00:27:43.920]   standards ordinance which they have to comply which the police enforce as well so this is just
+[00:27:43.920 --> 00:27:49.640]   to approve the physical design but there they still have to go through other steps and comply
+[00:27:49.640 --> 00:27:54.520]   with the other sections of the ordinance which pertain to the sound all right thank you and just
+[00:27:54.520 --> 00:27:59.640]   to give you a little comfort level on the uh the trees we've on all their sites they they've agreed
+[00:27:59.640 --> 00:28:04.040]   to put drip irrigate that's why the trees die because they just don't have enough water well
+[00:28:04.040 --> 00:28:08.600]   i know that there's no irrigation and i know yeah so so they've agreed on all the other projects to
+[00:28:08.600 --> 00:28:13.640]   put drip irrigation and it's been pretty successful where we've had it i mean it really you know spurs
+[00:28:13.640 --> 00:28:17.640]   good growth and keeps them healthy so we don't anticipate i mean you're always going to have
+[00:28:17.640 --> 00:28:21.740]   some death with and they're gonna have to replace that but generally it makes
+[00:28:21.740 --> 00:28:26.160]   you know it provides good means for them to grow and I just wanted to ask though
+[00:28:26.160 --> 00:28:32.880]   as far as the ongoing maintenance you know as long as the builder is involved
+[00:28:32.880 --> 00:28:37.460]   and is active in on the site now it's understand you know that he'll maintain
+[00:28:37.460 --> 00:28:42.400]   it but when what happens ten years from now or twice do we can do we you know we
+[00:28:42.400 --> 00:28:46.760]   used to do which I know they got rid of about maintaining having the township
+[00:28:46.760 --> 00:28:50.620]   hold on to money to provide maintenance.
+[00:28:50.800 --> 00:28:53.380]   But yeah, I mean, what's going to happen in 10 years?
+[00:28:54.080 --> 00:28:58.440]   And what if the warehouses are sold and not, you know, maintained by...
+[00:28:58.440 --> 00:29:01.980]   It's very hard to control that at this point, right?
+[00:29:02.080 --> 00:29:07.440]   We can only ask for as long as the maintenance bond is in place.
+[00:29:07.440 --> 00:29:11.940]   But what would happen after 10 years is we'll keep an eye.
+[00:29:12.760 --> 00:29:15.420]   Court enforcement goes and looks at properties.
+[00:29:15.760 --> 00:29:18.500]   If there is a problem, if they see violations,
+[00:29:18.740 --> 00:29:22.600]   they do inform the owner, whoever it may be,
+[00:29:22.760 --> 00:29:25.600]   whether it's Mr. Gershberg or someone else,
+[00:29:25.740 --> 00:29:27.440]   they would still enforce those.
+[00:29:28.240 --> 00:29:30.700]   So, I mean, I don't...
+[00:29:30.700 --> 00:29:31.960]   I think that's a fair statement, yeah.
+[00:29:32.500 --> 00:29:35.600]   This is not a build-and-sell developer.
+[00:29:36.200 --> 00:29:37.340]   There's a history to this.
+[00:29:37.500 --> 00:29:38.420]   I think you can...
+[00:29:38.420 --> 00:29:39.480]   No, I understand that.
+[00:29:39.480 --> 00:29:41.240]   If you look at what he's done elsewhere, just not here.
+[00:29:41.900 --> 00:29:45.340]   And elsewhere, he's built.
+[00:29:45.760 --> 00:29:53.040]   kept it generally what we're going to be working with the developer on the type
+[00:29:53.040 --> 00:29:57.640]   of vegetation and the vegetation we select is pretty much native and it
+[00:29:57.640 --> 00:30:01.780]   handles this and if generally if something's going to die it dies in that
+[00:30:01.780 --> 00:30:06.580]   first year you know it's not you know all the time but you can see whether it's
+[00:30:06.580 --> 00:30:10.880]   stressed out before the maintenance bond comes out so that that is the key if it
+[00:30:10.880 --> 00:30:14.500]   looks like it's starting to die then you know during the next planting season you
+[00:30:14.500 --> 00:30:20.500]   know it should be replaced and I actually agree with mr. K because we do
+[00:30:20.500 --> 00:30:24.820]   have a project on route 34 which is an active construction site it has been
+[00:30:24.820 --> 00:30:30.640]   under construction for last two years there they're raisable the trees are
+[00:30:30.640 --> 00:30:35.980]   dying and we have been you know the engineering office has been following up
+[00:30:35.980 --> 00:30:39.220]   with the developer because the project was sold it's a new developer now but
+[00:30:39.220 --> 00:30:45.440]   he's still tied to all those improvements and he we are ensuring that they plant those trees
+[00:30:45.440 --> 00:30:53.160]   so i'm not too worried about these ones this is a this is a huge project it is going to take a
+[00:30:53.160 --> 00:30:58.220]   couple of years if they have to die it would have it it will die in the first one year where
+[00:30:58.220 --> 00:31:03.040]   they would have to replant anyways and if and if it looks like it's not going to make it you know
+[00:31:03.040 --> 00:31:07.820]   past the two years you can always extend the maintenance bond i mean you know it's not
+[00:31:07.820 --> 00:31:18.820]   satisfactory mr. Lowry yes I'd like to say the sound wall versus the berm I'm in
+[00:31:18.820 --> 00:31:27.560]   favor of the berm I think it makes a pleasant view and it cuts down on
+[00:31:27.560 --> 00:31:36.220]   graffiti because if you had nobody goes and puts painting on grass and I think
+[00:31:36.220 --> 00:31:42.320]   it'll look nice what the wooden fence on top will people be able to get around
+[00:31:42.320 --> 00:31:47.760]   that or over it it's a solid stock a fence minimum six feet high some
+[00:31:47.760 --> 00:31:52.400]   sections we are agreeing with from your staff to increase it from six to ten so
+[00:31:52.400 --> 00:31:58.720]   Okay, so it'll be secure. Yes. Okay. Thank you. Is anybody else? Yes. Is there anyway?
+[00:31:58.720 --> 00:32:01.760]   I'm sorry that yeah, did you want to say something?
+[00:32:02.880 --> 00:32:10.240]   Yeah, I'm not sure what that there's a yellow line. There's a couple of yellow lines there depicting. Is that the edge of the berm?
+[00:32:10.640 --> 00:32:19.760]   Is that the property line? Those are lot lines. Lot lines. Okay, so where would the berm begin and end according to that yellow line?
+[00:32:22.400 --> 00:32:39.560]   Just keep in mind the yellow line here is GIS property line, so these are not surveys.
+[00:32:39.560 --> 00:32:45.080]   So we have survey documents on our file, but there's significant room between the pinch
+[00:32:45.080 --> 00:32:51.780]   point of the property line as shown on the GIS mapping and the corner of the
+[00:32:51.780 --> 00:32:57.260]   building closest to Glenwood apartments but it's roughly 800 feet around that
+[00:32:57.260 --> 00:33:07.580]   corner. So what would be the depth of the of the berm itself the widest to the
+[00:33:07.580 --> 00:33:13.760]   narrowest? It varies based on the height so as a 3 to 1 to 2 to 1 so you know
+[00:33:13.760 --> 00:33:18.820]   every foot that goes up it's either three feet wide or it's two feet wide and then it's two sides to it
+[00:33:18.820 --> 00:33:27.760]   so it's a trapezoidal shape but the berm would be on the warehouse side not on the glenwood side
+[00:33:27.760 --> 00:33:33.600]   no disturbance on off-site property from all the disturbances on site no changes to the roadway
+[00:33:33.600 --> 00:33:38.720]   geometry no change the size of building or anything it's simply between the curb line that
+[00:33:38.720 --> 00:33:42.940]   was previously approved and the property line that remains the same and all work is within
+[00:33:42.940 --> 00:33:51.340]   the subject property you have an idea of what the the distance between the trees
+[00:33:51.340 --> 00:33:57.400]   would be I mean how thick is the density of the of the trees and shrubs of
+[00:33:57.400 --> 00:34:02.200]   whatever you're putting in there between them it varies and we're still in
+[00:34:02.200 --> 00:34:07.180]   discussion with your board professionals - yeah generally it's 12 feet 12 to 15
+[00:34:07.180 --> 00:34:10.660]   feet depending on the species some of them are broad evergreens some of them
+[00:34:10.660 --> 00:34:16.260]   narrow on the idea to try to mix mix them in so you can you know cheat a little bit on the sizing
+[00:34:16.260 --> 00:34:21.060]   that so it still allows them enough room to grow so that's what we're going to be working on i mean
+[00:34:21.060 --> 00:34:26.660]   maybe we'll have some green giant arborvitaes and you know red cedars maybe some you know american
+[00:34:26.660 --> 00:34:37.460]   hollies you know norway spruce hemlocks things like that i agree that a shrubbery and trees are
+[00:34:37.460 --> 00:34:43.300]   much better than a wall but it's going to take quite a few years for it to grow in and actually
+[00:34:43.300 --> 00:34:50.500]   become a barrier a soundproof barrier um the day one just to burn itself and the fence itself achieve
+[00:34:51.060 --> 00:34:57.700]   what is equivalent to what was this um 17 foot high sound wall so the planting is just bonus on top
+[00:34:57.700 --> 00:35:06.820]   of it yes did you have instead of uh instead of having the uh wood fence will be possible to get
+[00:35:06.820 --> 00:35:14.500]   the vinyl fencing if that's the preference we were simply proposing wood because that's what we did
+[00:35:14.500 --> 00:35:21.380]   at the jake brown south project that's nearly complete and that's near control so consistent
+[00:35:21.380 --> 00:35:26.180]   but we can switch but we're just looking to be consistent so is that what you want
+[00:35:28.100 --> 00:35:31.700]   i was just we don't think that would be preferable i was just asking yeah yeah so
+[00:35:31.700 --> 00:35:35.700]   we're open to hearing it but i don't think that was the intent of the design
+[00:35:36.820 --> 00:35:38.220]   I think let's be consistent.
+[00:35:38.880 --> 00:35:42.580]   We have been using the same fence throughout the project now.
+[00:35:42.860 --> 00:35:45.460]   I would really not want to change it.
+[00:35:50.800 --> 00:35:53.560]   Anybody else have questions or comments?
+[00:35:58.040 --> 00:36:02.840]   Yeah, I mean, I agree that the berm is certainly aesthetically much more pleasing.
+[00:36:03.000 --> 00:36:06.780]   And if you're saying that it's going to have the same effect in terms of the noise,
+[00:36:06.820 --> 00:36:13.660]   thing. My only concern is the Terracan. Having lived in a development for 50-some years with a
+[00:36:13.660 --> 00:36:20.880]   lot of trees, they're all starting to fall down. And we're having a lot of major issues in our
+[00:36:20.880 --> 00:36:27.900]   green belt, where's why we bought there a lot. So, but I guess I can't, I don't know, forward that.
+[00:36:27.900 --> 00:36:30.180]   As long as there's no power lines right near those trees.
+[00:36:30.180 --> 00:36:34.660]   Oh, yeah. Well, we have power lines in our thing, too, which makes it really hazardous. But
+[00:36:34.660 --> 00:36:42.480]   anyway um all right and you're you're saying that as far as the effect for the the noise aspect it's
+[00:36:42.480 --> 00:36:52.060]   as good or better yes than than the noise i mean the original all right anybody else have any
+[00:36:52.060 --> 00:36:58.580]   okay do you have anything any final comments no
+[00:36:58.580 --> 00:37:06.120]   absolutely i uh so a vote in favor of this would be a vote in amending the site plan
+[00:37:06.120 --> 00:37:12.500]   a prior assignment approval it really is limited to just with regard to uh the change and the sound
+[00:37:12.500 --> 00:37:17.480]   wall which was a specific condition of approval uh that was granted for the site plan to allow for
+[00:37:17.480 --> 00:37:24.000]   uh a landscaped berm as been testified before the board uh no other waivers or variances are being
+[00:37:24.000 --> 00:37:27.960]   requested all the original approvals will remain in place including all the conditions of approval
+[00:37:27.960 --> 00:37:43.100]   With regard to this particular amendment, the applicant agreed as a condition of approval that they will work with the board's professionals for their location and the type of plantings that would be included on the berm.
+[00:37:43.480 --> 00:38:08.400]   They will agree to increase the height of the fence in certain areas to 10 feet working with the board professionals and that they will also work with the board with regard to potentially steepening the slope in certain areas to allow for a larger planting area at the top of the berm, once again working with the board professionals in a reasonable manner.
+[00:38:08.780 --> 00:38:13.060]   And that is what I have in addition to just the standard conditions of approval,
+[00:38:13.600 --> 00:38:19.980]   the continued conditions of approval that were for the underlying original approval aside for what is being amended by this application.
+[00:38:20.280 --> 00:38:22.400]   I presume there are no public comments.
+[00:38:22.820 --> 00:38:23.300]   Oh, yes.
+[00:38:23.420 --> 00:38:24.060]   Oh, sorry.
+[00:38:24.440 --> 00:38:24.900]   Thank you.
+[00:38:26.140 --> 00:38:27.300]   There's no one here.
+[00:38:27.680 --> 00:38:29.080]   Sleepless nights, I would remember that.
+[00:38:29.560 --> 00:38:33.140]   Yeah, we do have to open it up to the public for any questions or comments.
+[00:38:33.560 --> 00:38:33.760]   Right.
+[00:38:34.100 --> 00:38:35.600]   Anybody from the public want to speak?
+[00:38:37.640 --> 00:38:39.360]   Eric, does your daughter have any comment?
+[00:38:39.560 --> 00:38:42.480]   I don't know if my daughter wants to come up here and speak.
+[00:38:43.940 --> 00:38:44.700]   Apparently not.
+[00:38:45.420 --> 00:38:49.220]   Taylor Swift just came out with a new album, so I'm sure that's what's going on right now.
+[00:38:50.000 --> 00:38:50.380]   All right.
+[00:38:50.480 --> 00:38:53.040]   Seeing no hands, we'll close the public portion.
+[00:38:54.440 --> 00:38:57.880]   And, okay, any other comments?
+[00:38:57.980 --> 00:39:00.800]   Otherwise, I'll ask for a motion.
+[00:39:01.120 --> 00:39:01.660]   I'll move it.
+[00:39:01.940 --> 00:39:02.560]   I'll second.
+[00:39:04.020 --> 00:39:04.460]   Hi.
+[00:39:04.980 --> 00:39:05.820]   Moved and seconded.
+[00:39:05.820 --> 00:39:06.620]   Roll call, please.
+[00:39:07.640 --> 00:39:08.640]   MR.
+[00:39:08.640 --> 00:39:09.640]   Mr. Agopian?
+[00:39:09.640 --> 00:39:10.640]   Yes.
+[00:39:10.640 --> 00:39:11.640]   MR.
+[00:39:11.640 --> 00:39:12.640]   Mr. DePalma?
+[00:39:12.640 --> 00:39:13.640]   Yes.
+[00:39:13.640 --> 00:39:14.640]   MR.
+[00:39:14.640 --> 00:39:15.640]   Mr. Lauer?
+[00:39:15.640 --> 00:39:16.640]   Yes.
+[00:39:16.640 --> 00:39:17.640]   MR.
+[00:39:17.640 --> 00:39:18.640]   Mr. Renner?
+[00:39:18.640 --> 00:39:19.640]   Yes.
+[00:39:19.640 --> 00:39:20.640]   MR.
+[00:39:20.640 --> 00:39:21.640]   Mr. Fetty?
+[00:39:21.640 --> 00:39:22.640]   Yes.
+[00:39:22.640 --> 00:39:23.640]   MR.
+[00:39:23.640 --> 00:39:24.640]   Mr. Brennan?
+[00:39:24.640 --> 00:39:25.640]   Yes.
+[00:39:25.640 --> 00:39:26.640]   MR.
+[00:39:26.640 --> 00:39:27.640]   Mr. Ferraro?
+[00:39:27.640 --> 00:39:28.640]   Yes.
+[00:39:28.640 --> 00:39:29.640]   MR.
+[00:39:29.640 --> 00:39:30.640]   Mr. Fetty?
+[00:39:30.640 --> 00:39:31.640]   Yes.
+[00:39:31.640 --> 00:39:32.640]   MR.
+[00:39:32.640 --> 00:39:33.640]   Mr. Brennan?
+[00:39:33.640 --> 00:39:34.640]   Yes.
+[00:39:34.640 --> 00:39:35.640]   MR.
+[00:39:35.640 --> 00:39:36.640]   Mr. Ferraro?
+[00:39:36.640 --> 00:39:37.640]   Yes.
+[00:39:37.640 --> 00:39:48.300]   Okay, do we have anybody from the public that has any comments?
+[00:39:48.300 --> 00:39:52.760]   Okay, if not, I'll close the public portion.
+[00:39:52.760 --> 00:39:57.140]   I'm informed by our attorney that we need to go into executive session.
+[00:39:57.140 --> 00:40:01.700]   Yes, Madam Chairwoman, we do have an executive session to discuss this evening with regard
+[00:40:01.700 --> 00:40:07.380]   to the RD management pending litigation, so if we can have a motion and second to move
+[00:40:07.380 --> 00:40:10.160]   out of a public session into executive session.
+[00:40:10.160 --> 00:40:11.540]   - Okay.
+[00:40:11.540 --> 00:40:13.280]   - I'll make the motion.
+[00:40:13.280 --> 00:40:14.200]   - Second.
+[00:40:14.200 --> 00:40:16.500]   - Okay, moved and seconded.
+[00:40:16.500 --> 00:40:17.340]   - Roll call.
+[00:40:17.340 --> 00:40:18.940]   - Mr. Hagopian?
+[00:40:18.940 --> 00:40:19.780]   - Yes.
+[00:40:19.780 --> 00:40:20.620]   - Mr. De Palma?
+[00:40:20.620 --> 00:40:21.460]   - Yes.
+[00:40:21.460 --> 00:40:22.300]   - Mr. Lauer?
+[00:40:22.300 --> 00:40:23.140]   - Yes.
+[00:40:23.140 --> 00:40:23.960]   - Mr. Renner?
+[00:40:23.960 --> 00:40:24.800]   - Yes.
+[00:40:24.800 --> 00:40:25.680]   - Mr. Petty?
+[00:40:25.680 --> 00:40:26.520]   - Yes.
+[00:40:26.520 --> 00:40:27.420]   - Ms. Masella?
+[00:40:27.420 --> 00:40:28.260]   - Yes.
+[00:40:28.260 --> 00:40:29.160]   - Mr. McKenzie?
+[00:40:29.160 --> 00:40:30.000]   - Yes.
+[00:40:30.000 --> 00:40:30.900]   - Mr. Brennan?
+[00:40:30.900 --> 00:40:31.740]   - Yes.
+[00:40:31.740 --> 00:40:32.740]   - Mr. Ferrara?
+[00:40:32.740 --> 00:40:33.580]   - Yes.
+[00:40:33.580 --> 00:40:34.520]   - And Chairman McKenna?
+[00:40:34.520 --> 00:40:35.520]   - Yes.
+[00:40:37.380 --> 00:41:07.360]   Thank you.
+[00:41:07.380 --> 00:41:37.360]   Thank you.
+[00:41:37.380 --> 00:42:07.360]   Thank you.
+[00:42:07.380 --> 00:42:37.360]   Thank you.
+[00:42:37.380 --> 00:43:07.360]   Thank you.
+[00:43:07.380 --> 00:43:37.360]   Thank you.
+[00:43:37.380 --> 00:44:07.360]   Thank you.
+[00:44:07.380 --> 00:44:37.360]   Thank you.
+[00:44:37.380 --> 00:45:07.360]   Thank you.
+[00:45:07.380 --> 00:45:37.360]   Thank you.
+[00:45:37.380 --> 00:46:07.360]   Thank you.
+[00:46:07.380 --> 00:46:37.360]   Thank you.
+[00:46:37.380 --> 00:47:07.360]   Thank you.
+[00:47:07.380 --> 00:47:37.360]   Thank you.
+[00:47:37.380 --> 00:48:07.360]   Thank you.
+[00:48:07.380 --> 00:48:37.360]   Thank you.
+[00:48:37.380 --> 00:49:07.360]   Thank you.
+[00:49:07.380 --> 00:49:37.360]   Thank you.
+[00:49:37.380 --> 00:50:07.360]   Thank you.
+[00:50:07.380 --> 00:50:37.360]   Thank you.
+[00:50:37.380 --> 00:51:07.360]   Thank you.
+[00:51:07.380 --> 00:51:37.360]   Thank you.
+[00:51:37.380 --> 00:52:07.360]   Thank you.
+[00:52:07.380 --> 00:52:37.360]   Thank you.
+[00:52:37.380 --> 00:53:07.360]   Thank you.
+[00:53:07.380 --> 00:53:37.360]   Thank you.
+[00:53:37.380 --> 00:54:07.360]   Thank you.
+[00:54:07.380 --> 00:54:37.360]   Thank you.
+[00:54:37.380 --> 00:55:07.360]   Thank you.
+[00:55:07.380 --> 00:55:37.360]   Thank you.
+[00:55:37.380 --> 00:56:07.360]   Thank you.
+[00:56:07.380 --> 00:56:37.360]   Thank you.
+[00:56:37.380 --> 00:57:07.360]   Thank you.
+[00:57:07.380 --> 00:57:37.360]   Thank you.
+[00:57:37.380 --> 00:58:07.360]   Thank you.
+[00:58:07.380 --> 00:58:37.360]   Thank you.
+[00:58:37.380 --> 00:59:07.360]   Thank you.
+[00:59:07.380 --> 00:59:37.360]   Thank you.
+[00:59:37.380 --> 01:00:07.360]   Thank you.
+[01:00:07.380 --> 01:00:37.360]   Thank you.
+[01:00:37.380 --> 01:01:07.360]   Thank you.
+[01:01:07.380 --> 01:01:37.360]   Thank you.
+[01:01:37.380 --> 01:02:07.360]   Thank you.
+[01:02:07.380 --> 01:02:37.360]   Thank you.
+[01:02:37.380 --> 01:03:07.360]   Thank you.
+[01:03:07.380 --> 01:03:37.360]   Thank you.
+[01:03:37.380 --> 01:04:07.360]   Thank you.
+[01:04:07.380 --> 01:04:37.360]   Thank you.
+[01:04:37.380 --> 01:05:07.360]   Thank you.
+[01:05:07.380 --> 01:05:37.360]   Thank you.
+[01:05:37.380 --> 01:06:07.360]   Thank you.
+[01:06:07.380 --> 01:06:37.360]   Thank you.
+[01:06:37.380 --> 01:07:07.360]   Thank you.
+[01:07:07.380 --> 01:07:37.360]   Thank you.
+[01:07:37.380 --> 01:08:07.360]   Thank you.
+[01:08:07.380 --> 01:08:37.360]   Thank you.
+[01:08:37.380 --> 01:09:07.360]   Thank you.
+[01:09:07.380 --> 01:09:37.360]   Thank you.
+[01:09:37.380 --> 01:10:07.360]   Thank you.
+[01:10:07.380 --> 01:10:37.360]   Thank you.
+[01:10:37.380 --> 01:11:07.360]   Thank you.
+[01:11:07.380 --> 01:11:37.360]   Thank you.
+[01:11:37.380 --> 01:12:07.360]   Thank you.
+[01:12:07.380 --> 01:12:37.360]   Thank you.
+[01:12:37.380 --> 01:13:07.360]   Thank you.
+[01:13:07.380 --> 01:13:37.360]   Thank you.
+[01:13:37.380 --> 01:14:07.360]   Thank you.
+[01:14:07.380 --> 01:14:37.360]   Thank you.
+[01:14:37.380 --> 01:14:53.150]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Planning Board Meeting April 25th, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Planning Board Meeting April 25th, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   686.62 ms
+whisper_print_timings:     fallbacks =   0 p /   3 h
+whisper_print_timings:      mel time =  1441.90 ms
+whisper_print_timings:   sample time = 10121.68 ms / 39609 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 118590.21 ms /   158 runs (   750.57 ms per run)
+whisper_print_timings:   decode time =  1080.55 ms /   281 runs (     3.85 ms per run)
+whisper_print_timings:   batchd time = 32913.18 ms / 39012 runs (     0.84 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 165263.61 ms
+ggml_metal_free: deallocating

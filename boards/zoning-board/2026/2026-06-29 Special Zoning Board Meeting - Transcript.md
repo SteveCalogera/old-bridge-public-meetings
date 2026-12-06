@@ -14,7 +14,7 @@
 - Zoning Board Chairman James Sullivan (1,100 words)
 - Keith Kost (applicant's witness) (847 words)
 - Board Engineer Rakesh Darji (291 words)
-- Board Planner (Mr. Van Buren) (269 words)
+- Board Planner Pat VanBernum (269 words)
 - Board Attorney Pat Varga (172 words)
 - Zoning Board Member Leon Scogno (165 words)
 - Zoning Board Member Rosanne Andrews (118 words)
@@ -44,7 +44,7 @@
 
 **[00:06:52](https://youtu.be/wOjuh4TmBd4?t=412) Board Attorney Pat Varga:** in the professionals. Mr. Varga. You just state your name, gentlemen. Rakesh Darji with
 
-**[00:07:02](https://youtu.be/wOjuh4TmBd4?t=422) Board Planner (Mr. Van Buren):** environmental resolutions. Patrick Van Burnham with environmental resolutions.
+**[00:07:02](https://youtu.be/wOjuh4TmBd4?t=422) Board Planner Pat VanBernum:** environmental resolutions. Patrick Van Burnham with environmental resolutions.
 
 **[00:07:07](https://youtu.be/wOjuh4TmBd4?t=427) Zoning Board Chairman James Sullivan:** Thank you both. This meeting is being simultaneously sent out over cable TV channel 15 here in the township as well as YouTube live. If you're watching at home and you ever need to refer Refer to the meeting, you can find that on YouTube. Tonight we have one application. As I said, I'll read it into the record it's 072026Z, NFRA MCC LLC. This is in the H Zone, the hospital. Block 17000, lot 28.11, Hospital Plaza Road, and Furry Road. The applicant is seeking to add a solar array in the existing medical center. This is going to require a major preliminary final site plan with C and D variances. Niall O'Brien, Esquire, representing the applicant. Sir.
 
@@ -164,11 +164,11 @@
 
 **[00:28:04](https://youtu.be/wOjuh4TmBd4?t=1684) Zoning Board Chairman James Sullivan:** Okay, Mr. Van Bergen?
 
-**[00:28:05](https://youtu.be/wOjuh4TmBd4?t=1685) Board Planner (Mr. Van Buren):** I just have one question, too. Regarding the ground-mounted equipment, the inverters, Has there been conversations with the fire marshal in terms of their location, specifically with regard to fire suppression?
+**[00:28:05](https://youtu.be/wOjuh4TmBd4?t=1685) Board Planner Pat VanBernum:** I just have one question, too. Regarding the ground-mounted equipment, the inverters, Has there been conversations with the fire marshal in terms of their location, specifically with regard to fire suppression?
 
 **[00:28:22](https://youtu.be/wOjuh4TmBd4?t=1702) Niall O'Brien, applicant's attorney:** We had a meeting with the fire official today, and we'll give you some testimony regarding that meeting, too.
 
-**[00:28:26](https://youtu.be/wOjuh4TmBd4?t=1706) Board Planner (Mr. Van Buren):** Okay. Thank you. Thank you. I have no further questions, Mr. Chairman.
+**[00:28:26](https://youtu.be/wOjuh4TmBd4?t=1706) Board Planner Pat VanBernum:** Okay. Thank you. Thank you. I have no further questions, Mr. Chairman.
 
 **[00:28:30](https://youtu.be/wOjuh4TmBd4?t=1710) Zoning Board Chairman James Sullivan:** Thank you, Mr. Chairman. I'll start on my left, going down. Ms. Franbeck? No. Mr. Singh? No.
 
@@ -332,7 +332,7 @@
 
 **[00:53:41](https://youtu.be/wOjuh4TmBd4?t=3221) Board Engineer Rakesh Darji:** Mr. Darjeet. I don't have any questions for this witness, Mr. Chairman.
 
-**[00:53:46](https://youtu.be/wOjuh4TmBd4?t=3226) Board Planner (Mr. Van Buren):** Mr. Van Burnam. I just have one question. We touched on the lighting a little bit. What is the kind of schedule for that? Will it ever be dimmed?
+**[00:53:46](https://youtu.be/wOjuh4TmBd4?t=3226) Board Planner Pat VanBernum:** Mr. Van Burnam. I just have one question. We touched on the lighting a little bit. What is the kind of schedule for that? Will it ever be dimmed?
 
 **[00:53:55](https://youtu.be/wOjuh4TmBd4?t=3235) Brandon Cole (applicant):** um you know if you just give some testimony it will not be dimmed it's just a fixed uh fixture uh sorry is a fixed schedule so they have a current a lighting schedule that with their circuit all we're going to do is just integrate the existing circuit so whatever schedule they have before but there's no dimming capabilities with our lighting okay the hospital of course
 
@@ -412,7 +412,7 @@
 
 **[01:07:07](https://youtu.be/wOjuh4TmBd4?t=4027) Mr. Landgraf, applicant's planner:** the apartments and sure if we need a little bit more space to get some landscaping in there and distance you can certainly look at pulling that back a little bit. We'll work with environmental resolutions to do that. Absolutely. Thank you,
 
-**[01:07:19](https://youtu.be/wOjuh4TmBd4?t=4039) Board Planner (Mr. Van Buren):** Mr. Chairman. Mr. Van Bergen, we'll go with you first. Thank you. I have a question and I would agree, I wouldn't argue with calling this inherently beneficial use or combination of two inherently beneficial uses. I guess just in your opinion, you know, we don't have to meet site suitability because it's being inherently beneficial um but could you just provide some testimony in terms of how you know this configuration may align with other projects of a similar scale um just because we are dealing with the subsuming of the setback sure variant their setback standards so i i've
+**[01:07:19](https://youtu.be/wOjuh4TmBd4?t=4039) Board Planner Pat VanBernum:** Mr. Chairman. Mr. Van Bergen, we'll go with you first. Thank you. I have a question and I would agree, I wouldn't argue with calling this inherently beneficial use or combination of two inherently beneficial uses. I guess just in your opinion, you know, we don't have to meet site suitability because it's being inherently beneficial um but could you just provide some testimony in terms of how you know this configuration may align with other projects of a similar scale um just because we are dealing with the subsuming of the setback sure variant their setback standards so i i've
 
 **[01:07:57](https://youtu.be/wOjuh4TmBd4?t=4077) Mr. Landgraf, applicant's planner:** worked on one other hospital type application um in neptune actually it wasn't on the physical hospital but it was on their i.t building their building is separate from the hospital but very Very similar, they actually were able to put some on their roof as well, but we had similar issues with residences in the neighborhood. And we provided buffering. It's a little bit of a catch-22 if you've ever been around a solar facility. You don't want trees hanging over the sides of it because it blocks the sun. I actually learned that even one wire hanging over one solar panel can actually degrade that by a certain amount of percentage. So you don't want anything that can block the solar, the sun from hitting the solar panels. But certainly here, especially with us angling away, that's only a 5 percent slope on these, so it's very minimal, but they're angled away. So any trees or landscaping that we put on those -- that buffering side, I don't think would be -- would not impact the operation of this site and would certainly be a benefit to those neighbors. We had to do similar adjustments at the site in Neptune.
 
@@ -420,11 +420,11 @@
 
 **[01:09:13](https://youtu.be/wOjuh4TmBd4?t=4153) Mr. Landgraf, applicant's planner:** Agreed. The other aspect of that is, well, you said it, it's paved already. So it's already impervious coverage. This is just adding a cover to that. Well, I think it will enhance the parking lot. Certainly walking out of my office today into my car that was probably 115 degrees, that was a little -- it will be a little bit nicer. Removing snow in the wintertime is a lot easier. I heard that stated tonight. So I think those things add to the benefit of the hospital, which in essence benefits this community as well. I hope I answered your question.
 
-**[01:09:45](https://youtu.be/wOjuh4TmBd4?t=4185) Board Planner (Mr. Van Buren):** It's a long way to get to an answer. You touched on the landscaping that's surrounding it as well. I guess, in your opinion, do you feel that there's still, you know, acceptable lighting for, or sunlighting for that landscaping, the trees and everything surrounding it? These wouldn't impact the survivability of any of the surrounding landscape.
+**[01:09:45](https://youtu.be/wOjuh4TmBd4?t=4185) Board Planner Pat VanBernum:** It's a long way to get to an answer. You touched on the landscaping that's surrounding it as well. I guess, in your opinion, do you feel that there's still, you know, acceptable lighting for, or sunlighting for that landscaping, the trees and everything surrounding it? These wouldn't impact the survivability of any of the surrounding landscape.
 
 **[01:10:06](https://youtu.be/wOjuh4TmBd4?t=4206) Mr. Landgraf, applicant's planner:** We would have to be careful what landscaping we chose to put in there. We certainly don't want to put something that needs bright sunlight. You want to put things in there that are a little bit more -- can deal with shade a little bit and I think that would be an appropriate design. Once you see where those shadows fall, after the canopy is put in, do a site visit and walk around the site and say, look, we have to add things here, we have to, you know, maybe change some of the plantings in the area. Okay.
 
-**[01:10:29](https://youtu.be/wOjuh4TmBd4?t=4229) Board Planner (Mr. Van Buren):** I have no more questions, Mr. Chairman. Mr. Dhargy?
+**[01:10:29](https://youtu.be/wOjuh4TmBd4?t=4229) Board Planner Pat VanBernum:** I have no more questions, Mr. Chairman. Mr. Dhargy?
 
 **[01:10:34](https://youtu.be/wOjuh4TmBd4?t=4234) Zoning Board Chairman James Sullivan:** i don't have any questions the chairman all right we'll start again down on the left
 
@@ -470,7 +470,7 @@
 
 **[01:14:28](https://youtu.be/wOjuh4TmBd4?t=4468) Board Engineer Rakesh Darji:** We are. Okay. Mr. Chairman, I have no questions or concerns with regard to the applicant's responses. We did receive a response memo from the applicant, responding to every one of our comments in a point-by-point fashion. I'm satisfied with those responses. I'm confident that should the board act favorably, the plans and other documents will be revised to comply with our memo. Mr. Van Barton?
 
-**[01:14:54](https://youtu.be/wOjuh4TmBd4?t=4494) Board Planner (Mr. Van Buren):** Based on the testimony and the responses given in the response memo by the applicant, I have no further questions, Mr. Chairman.
+**[01:14:54](https://youtu.be/wOjuh4TmBd4?t=4494) Board Planner Pat VanBernum:** Based on the testimony and the responses given in the response memo by the applicant, I have no further questions, Mr. Chairman.
 
 **[01:15:01](https://youtu.be/wOjuh4TmBd4?t=4501) Zoning Board Chairman James Sullivan:** Okay. Councilor, do you have anything to add? Nothing from me, Mr. Chairman. All right. We're going to take one vote, correct, Councilor? major preliminary final site plan C and D variance and design there's three
 

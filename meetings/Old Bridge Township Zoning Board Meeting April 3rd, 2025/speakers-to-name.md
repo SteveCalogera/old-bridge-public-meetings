@@ -55,7 +55,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 - just before, Speaker 13: "…illboard And then we would get notified also by our manufacturer, WatchFire, if anything should go out on the billboard."
   - **[00:27:53]** "Okay. And this is a V-shaped sign that has two faces, and both of the faces are proposed to be LED. Yes. And Lorelei made a statement earlier in response to a question of mine. This sign is ready to receive LED faces, if the board should so approve. Correct. Now, there's a state agency, the DOT, tha"
 
-## Speaker 33: Mark Lieber, applicant's engineer
+## Speaker 33: Marc Leber, applicant's engineer
 8.0 min of speech, 23 paragraphs, first at 01:19:19. Name source: names.json.
 
 - just before, Speaker 8: "…down, whereas above 0.5, I round it up. However, for parking, typically for all reviews, we have taken the whole number."

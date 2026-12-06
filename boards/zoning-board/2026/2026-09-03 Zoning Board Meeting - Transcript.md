@@ -18,7 +18,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 - Board Traffic Engineer Paul Desi (1,188 words)
 - Louis Granata, applicant's attorney (1,143 words)
 - Justin Taylor, applicant's traffic engineer (1,143 words)
-- Board Planner (Mr. Van Buren) (1,059 words)
+- Board Planner Pat VanBernum (1,059 words)
 - Board Attorney Pat Varga (980 words)
 - Zoning Board Member Leon Scogno (819 words)
 - Zoning Board Member Rosanne Andrews (298 words)
@@ -86,7 +86,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[00:08:10](https://youtu.be/bdDizfKsZ_Q?t=490) Board Traffic Engineer Paul Desi:** I'm Paul Desi with environmental resolutions. I'm an engineer and a traffic engineer.
 
-**[00:08:15](https://youtu.be/bdDizfKsZ_Q?t=495) Board Planner (Mr. Van Buren):** My name is Pat Van Burnham. I'm a licensed professional planner with environmental resolutions.
+**[00:08:15](https://youtu.be/bdDizfKsZ_Q?t=495) Board Planner Pat VanBernum:** My name is Pat Van Burnham. I'm a licensed professional planner with environmental resolutions.
 
 **[00:08:20](https://youtu.be/bdDizfKsZ_Q?t=500) Township Planner (Veena):** Veena Savin, Township Planner.
 
@@ -500,7 +500,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[01:19:25](https://youtu.be/bdDizfKsZ_Q?t=4765) Calisto Bertin, applicant's engineer:** Well, we have that, and we have the wetlands permits. I thought we did provide you the permits we have.
 
-**[01:19:32](https://youtu.be/bdDizfKsZ_Q?t=4772) Board Planner (Mr. Van Buren):** I believe in our review we noted there was a map for the permitting that was submitted. In terms of the physical LOI document, though, we would just ask for that. Just to review in conjunction with the map that was submitted.
+**[01:19:32](https://youtu.be/bdDizfKsZ_Q?t=4772) Board Planner Pat VanBernum:** I believe in our review we noted there was a map for the permitting that was submitted. In terms of the physical LOI document, though, we would just ask for that. Just to review in conjunction with the map that was submitted.
 
 **[01:19:44](https://youtu.be/bdDizfKsZ_Q?t=4784) Brian Chukaski, applicant's attorney:** I've got all that in the old file for this job. All right. So we'll provide the letter of interpretation.
 
@@ -534,27 +534,27 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[01:23:00](https://youtu.be/bdDizfKsZ_Q?t=4980) Board Traffic Engineer Paul Desi:** I have no further comments.
 
-**[01:23:02](https://youtu.be/bdDizfKsZ_Q?t=4982) Board Planner (Mr. Van Buren):** mr van bergen yes thank you sir i had a couple questions um the first of which just a bit of housekeeping too because you mentioned on the start that we're looking at three c bulk variances but i believe there was testimony provided that one of the one pertaining to the
+**[01:23:02](https://youtu.be/bdDizfKsZ_Q?t=4982) Board Planner Pat VanBernum:** mr van bergen yes thank you sir i had a couple questions um the first of which just a bit of housekeeping too because you mentioned on the start that we're looking at three c bulk variances but i believe there was testimony provided that one of the one pertaining to the
 
 **[01:23:19](https://youtu.be/bdDizfKsZ_Q?t=4999) Calisto Bertin, applicant's engineer:** sign dimensions that that we we have no if we you want us to meet the sign ordinance we'll meet the sign organs. There was no magic in what we did. Understood.
 
-**[01:23:31](https://youtu.be/bdDizfKsZ_Q?t=5011) Board Planner (Mr. Van Buren):** And speaking of the signs, too, just because for my notes I was trying to write everything down, the initial sign dimensions that you were contemplating were 16 foot by I forgot the second
+**[01:23:31](https://youtu.be/bdDizfKsZ_Q?t=5011) Board Planner Pat VanBernum:** And speaking of the signs, too, just because for my notes I was trying to write everything down, the initial sign dimensions that you were contemplating were 16 foot by I forgot the second
 
 **[01:23:43](https://youtu.be/bdDizfKsZ_Q?t=5023) Calisto Bertin, applicant's engineer:** dimension. They were 15 square feet. I think they were 6 feet to the top. So whatever, it was 3 by 5. And then with a space between and then base.
 
-**[01:23:55](https://youtu.be/bdDizfKsZ_Q?t=5035) Board Planner (Mr. Van Buren):** Thank you. Thank you for the testimony that you provided in terms of disbursing the units, the affordable units throughout the development. So on the kind of how the site walks and talks, in terms of residents handling solid waste that's generated, you mentioned that there was going to be areas designated within the garages for the can storage, typical can storage. and then the expectation would be that they would walk it to the enclosed dumpster areas there
+**[01:23:55](https://youtu.be/bdDizfKsZ_Q?t=5035) Board Planner Pat VanBernum:** Thank you. Thank you for the testimony that you provided in terms of disbursing the units, the affordable units throughout the development. So on the kind of how the site walks and talks, in terms of residents handling solid waste that's generated, you mentioned that there was going to be areas designated within the garages for the can storage, typical can storage. and then the expectation would be that they would walk it to the enclosed dumpster areas there
 
 **[01:24:27](https://youtu.be/bdDizfKsZ_Q?t=5067) Calisto Bertin, applicant's engineer:** wouldn't be any pickup anything like that they could actually put it in front of their garage you know and the truck would come and pick it up that way okay so there's a lot of townhouse
 
-**[01:24:36](https://youtu.be/bdDizfKsZ_Q?t=5076) Board Planner (Mr. Van Buren):** projects they just put it out in front of the garage so it would be curb curbside pickup because we're dealing with a private private access but curbside pickup and then clearing of the dumpster the same movement that the trash truck would make well that the recycling would be done differently
+**[01:24:36](https://youtu.be/bdDizfKsZ_Q?t=5076) Board Planner Pat VanBernum:** projects they just put it out in front of the garage so it would be curb curbside pickup because we're dealing with a private private access but curbside pickup and then clearing of the dumpster the same movement that the trash truck would make well that the recycling would be done differently
 
 **[01:24:52](https://youtu.be/bdDizfKsZ_Q?t=5092) Calisto Bertin, applicant's engineer:** than the trash okay right the recycling is done you know the township it is yes yeah yeah so so recycling and trash and paper i mean cans and paper are done all different okay um and then
 
-**[01:25:08](https://youtu.be/bdDizfKsZ_Q?t=5108) Board Planner (Mr. Van Buren):** speaking to um because you you provide a testimony that potentially and based on i guess the demand for it hauling of trash may need to happen up to two times on this building we may have to have it
+**[01:25:08](https://youtu.be/bdDizfKsZ_Q?t=5108) Board Planner Pat VanBernum:** speaking to um because you you provide a testimony that potentially and based on i guess the demand for it hauling of trash may need to happen up to two times on this building we may have to have it
 
 **[01:25:22](https://youtu.be/bdDizfKsZ_Q?t=5122) Calisto Bertin, applicant's engineer:** twice we'll see how it goes it's 22 units one dumpster maybe it's okay maybe it's not gotcha
 
-**[01:25:28](https://youtu.be/bdDizfKsZ_Q?t=5128) Board Planner (Mr. Van Buren):** just because our review did ask for as as it's required by the ordinance recycling plan that provides a detailed analysis of everything like that I don't believe that was included If you could just provide a narrative, check in the boxes of the ordinance, should the board act favorably, that would be preferential, as well as we'll defer to the recycling coordinator for adequacy of everything in terms of dimensions and path and things like that. And I guess one of the other questions, too, and this goes a bit into the variances that we're looking at here, and this is kind of looking at the larger picture of the area, because there was testimony that was put forth again by the professionals, the professional engineer, you know, saying that the potential impacts to the neighboring area would be minimal because there's not much in the neighboring area. And so one of the concerns that at least I have from a planning perspective is I believe there's areas around this that are designated as areas in need of redevelopment. And so I think that it's worthwhile to consider if there's future development and future growth in this area, how might that be affected? This goes also into some of the testimony provided, say, regarding traffic of, oh, there's not much that's out there now. But following, you know, a program of redevelopment, which is zoning is a redevelopment area as a start.
+**[01:25:28](https://youtu.be/bdDizfKsZ_Q?t=5128) Board Planner Pat VanBernum:** just because our review did ask for as as it's required by the ordinance recycling plan that provides a detailed analysis of everything like that I don't believe that was included If you could just provide a narrative, check in the boxes of the ordinance, should the board act favorably, that would be preferential, as well as we'll defer to the recycling coordinator for adequacy of everything in terms of dimensions and path and things like that. And I guess one of the other questions, too, and this goes a bit into the variances that we're looking at here, and this is kind of looking at the larger picture of the area, because there was testimony that was put forth again by the professionals, the professional engineer, you know, saying that the potential impacts to the neighboring area would be minimal because there's not much in the neighboring area. And so one of the concerns that at least I have from a planning perspective is I believe there's areas around this that are designated as areas in need of redevelopment. And so I think that it's worthwhile to consider if there's future development and future growth in this area, how might that be affected? This goes also into some of the testimony provided, say, regarding traffic of, oh, there's not much that's out there now. But following, you know, a program of redevelopment, which is zoning is a redevelopment area as a start.
 
 **[01:27:16](https://youtu.be/bdDizfKsZ_Q?t=5236) Calisto Bertin, applicant's engineer:** All this land behind this building, all that, the rest of that 50 acres, all that. So nothing's going to be developed.
 
@@ -716,17 +716,17 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[02:07:03](https://youtu.be/bdDizfKsZ_Q?t=7623) Board Traffic Engineer Paul Desi:** Okay, and this will all be shown on our revised plan? Yes. Okay. Thank you. That was all, Mr. Chairman.
 
-**[02:07:11](https://youtu.be/bdDizfKsZ_Q?t=7631) Board Planner (Mr. Van Buren):** Thank you, Mr. Chairman. Just one question too. So you mentioned that the trash and recycling cans are going to be inside of the garage. That's not going to impede the usability to park a car in there just because we're at the parking requirement.
+**[02:07:11](https://youtu.be/bdDizfKsZ_Q?t=7631) Board Planner Pat VanBernum:** Thank you, Mr. Chairman. Just one question too. So you mentioned that the trash and recycling cans are going to be inside of the garage. That's not going to impede the usability to park a car in there just because we're at the parking requirement.
 
 **[02:07:30](https://youtu.be/bdDizfKsZ_Q?t=7650) Donna Bullock, applicant's engineer:** No, there was a nudge. If you look at the architectural plans, you'll see at the base of the steps, there's a little knockout that will accommodate them.
 
-**[02:07:38](https://youtu.be/bdDizfKsZ_Q?t=7658) Board Planner (Mr. Van Buren):** Understood. Thank you. And then there was a number of general comments really leading towards the subdivision that's on the table, subdivision comments and general comments. Are there any objections to providing the information as requested there, mostly because that pertains to MAP filing law?
+**[02:07:38](https://youtu.be/bdDizfKsZ_Q?t=7658) Board Planner Pat VanBernum:** Understood. Thank you. And then there was a number of general comments really leading towards the subdivision that's on the table, subdivision comments and general comments. Are there any objections to providing the information as requested there, mostly because that pertains to MAP filing law?
 
 **[02:07:59](https://youtu.be/bdDizfKsZ_Q?t=7679) Donna Bullock, applicant's engineer:** Yes. Well, I agree with the comments. We will comply with them. Okay.
 
 **[02:08:10](https://youtu.be/bdDizfKsZ_Q?t=7690) Unidentified:** Just making sure I got everything.
 
-**[02:08:14](https://youtu.be/bdDizfKsZ_Q?t=7694) Board Planner (Mr. Van Buren):** Mr. Chairman, I think that's all the questions I have for this witness. Thank you. Thank you, sir.
+**[02:08:14](https://youtu.be/bdDizfKsZ_Q?t=7694) Board Planner Pat VanBernum:** Mr. Chairman, I think that's all the questions I have for this witness. Thank you. Thank you, sir.
 
 **[02:08:20](https://youtu.be/bdDizfKsZ_Q?t=7700) Township Planner (Veena):** So what? Actually, I don't have any questions.
 
@@ -810,7 +810,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[02:26:00](https://youtu.be/bdDizfKsZ_Q?t=8760) Board Traffic Engineer Paul Desi:** Thank you, Mr. Chairman. I have no comments. Okay.
 
-**[02:26:03](https://youtu.be/bdDizfKsZ_Q?t=8763) Board Planner (Mr. Van Buren):** Mr. Dabrard. Thank you, Mr. Chairman. Ms. McGurk, in the planning comments that we had in our memo dated August 31st, we had a couple of questions kind of regarding how the proposal came to be in terms of how the, you know, proposed configuration is beneficial. I know you gave the presentation on the surrounding area, but I, you know, just want to also get on the record as well. You know, was there consideration given in terms of the size for the new dwelling that would provide for a compliant FAR that otherwise wouldn't need the D4 variants? And, you know, I know you put on the testimony as to the resultant home is smaller, potentially more affordable because of that. But if you could just provide some testimony as to if there was consideration given to provide a dwelling that would have that compliant FAR.
+**[02:26:03](https://youtu.be/bdDizfKsZ_Q?t=8763) Board Planner Pat VanBernum:** Mr. Dabrard. Thank you, Mr. Chairman. Ms. McGurk, in the planning comments that we had in our memo dated August 31st, we had a couple of questions kind of regarding how the proposal came to be in terms of how the, you know, proposed configuration is beneficial. I know you gave the presentation on the surrounding area, but I, you know, just want to also get on the record as well. You know, was there consideration given in terms of the size for the new dwelling that would provide for a compliant FAR that otherwise wouldn't need the D4 variants? And, you know, I know you put on the testimony as to the resultant home is smaller, potentially more affordable because of that. But if you could just provide some testimony as to if there was consideration given to provide a dwelling that would have that compliant FAR.
 
 **[02:26:59](https://youtu.be/bdDizfKsZ_Q?t=8819) Township Planner (Veena):** Actually, you know what, in other words, with the lot size, what would be the size of the home if you were to propose? Because I think that's a better analogy.
 
@@ -824,7 +824,7 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[02:28:02](https://youtu.be/bdDizfKsZ_Q?t=8882) Colleen McGurk, applicant's planner:** We thought 1,500.
 
-**[02:28:06](https://youtu.be/bdDizfKsZ_Q?t=8886) Board Planner (Mr. Van Buren):** It would be for a smaller lottery.
+**[02:28:06](https://youtu.be/bdDizfKsZ_Q?t=8886) Board Planner Pat VanBernum:** It would be for a smaller lottery.
 
 **[02:28:08](https://youtu.be/bdDizfKsZ_Q?t=8888) Township Planner (Veena):** 1,500 would bring you. So the existing is, okay, one second. So 3491 times 0.4.
 
@@ -838,17 +838,17 @@ No speech from 01:43:52 to 01:50:14 (for example, a closed executive session).
 
 **[02:28:36](https://youtu.be/bdDizfKsZ_Q?t=8916) Colleen McGurk, applicant's planner:** And I guess. We were trying to maintain a three-bedroom dwelling rather than have a two-bedroom dwelling, which is really not.
 
-**[02:28:42](https://youtu.be/bdDizfKsZ_Q?t=8922) Board Planner (Mr. Van Buren):** That wouldn't be feasible in a 1,400-square-foot home then. Okay. And then I guess, too, as part of that, comment number 18, I think you provided testimony in terms of the surrounding area, but just getting on the record as well that you're creating two undersized lots with this, and you do have an oversized lot that we're beginning with. So, in your opinion, the configuration of creating two undersized lots, given the existing conditions and everything that are out there, is more beneficial than creating one adequately sized lot at 5,000 square feet as the minimum lot area and then the smaller resultant lot. I think that it's a little bit backwards because we just talked about the, you know, maximum size of the home under the compliant FAR. But, you know, just in your opinion as well, going with the approach of two undersized may be more beneficial given the existing configuration versus only one undersized.
+**[02:28:42](https://youtu.be/bdDizfKsZ_Q?t=8922) Board Planner Pat VanBernum:** That wouldn't be feasible in a 1,400-square-foot home then. Okay. And then I guess, too, as part of that, comment number 18, I think you provided testimony in terms of the surrounding area, but just getting on the record as well that you're creating two undersized lots with this, and you do have an oversized lot that we're beginning with. So, in your opinion, the configuration of creating two undersized lots, given the existing conditions and everything that are out there, is more beneficial than creating one adequately sized lot at 5,000 square feet as the minimum lot area and then the smaller resultant lot. I think that it's a little bit backwards because we just talked about the, you know, maximum size of the home under the compliant FAR. But, you know, just in your opinion as well, going with the approach of two undersized may be more beneficial given the existing configuration versus only one undersized.
 
 **[02:29:44](https://youtu.be/bdDizfKsZ_Q?t=8984) Colleen McGurk, applicant's planner:** If you drive around the neighborhood, it would not appear that these lots would be severely undersized and it would fit in adequately with the neighborhood and it would provide an additional home, which is a benefit.
 
-**[02:29:56](https://youtu.be/bdDizfKsZ_Q?t=8996) Board Planner (Mr. Van Buren):** Thank you. And then we had one comment later under planning comments. this was this is kind of procedural as well um comment number 26 there's a requirement under attachment 12 uh talking about if you're dealing with undersized slots or resolve undersized slots just testimony that that be provided i think it just needs to be provided i can respond to that
+**[02:29:56](https://youtu.be/bdDizfKsZ_Q?t=8996) Board Planner Pat VanBernum:** Thank you. And then we had one comment later under planning comments. this was this is kind of procedural as well um comment number 26 there's a requirement under attachment 12 uh talking about if you're dealing with undersized slots or resolve undersized slots just testimony that that be provided i think it just needs to be provided i can respond to that
 
 **[02:30:22](https://youtu.be/bdDizfKsZ_Q?t=9022) Lawrence Sachs, applicant's attorney:** i mean this is always the conundrum if we had a large really large lot next to us we could potentially do that but if we were to acquire property say lot 130 that would make that lot non-conforming plus the house would have to be knocked down because it's only about 15 feet from where the other house is so you know i i know that's always the conundrum you know but for what
 
 **[02:30:45](https://youtu.be/bdDizfKsZ_Q?t=9045) Board Attorney Pat Varga:** it's worth it's only required under the c1 they're doing a c2 yeah yeah yeah thank you
 
-**[02:30:53](https://youtu.be/bdDizfKsZ_Q?t=9053) Board Planner (Mr. Van Buren):** i have no further comments mr chairman thank you thank you uh miss one anything oh just one thing
+**[02:30:53](https://youtu.be/bdDizfKsZ_Q?t=9053) Board Planner Pat VanBernum:** i have no further comments mr chairman thank you thank you uh miss one anything oh just one thing
 
 **[02:30:59](https://youtu.be/bdDizfKsZ_Q?t=9059) Township Planner (Veena):** i think a density variance is not required yeah i i may have noticed for it just to play it safe yeah because it's a single family home so my d5 does not apply so it's just the d4 i'll start on my left
 

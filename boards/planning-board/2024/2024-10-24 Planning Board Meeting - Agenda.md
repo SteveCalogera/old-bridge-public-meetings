@@ -1,6 +1,7 @@
 # Planning Board: Agenda, Planning Board Meeting of 2024-10-24
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d72c390b-b5dd-4659-9630-77b39773da2d/2024-10-24_Planning_Board_Meeting_Agenda.pdf?disposition=inline) (1 pages)
+- **Video transcript of this meeting:** [2024-10-24 Virtual Planning Board Meeting - Transcript](2024-10-24%20Virtual%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

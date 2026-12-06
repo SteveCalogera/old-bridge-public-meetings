@@ -5,7 +5,7 @@ Several numbers can share one name (one voice sometimes gets split).
 Public commenters: use the form `Name (public comment)`.
 Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Planning Board Meeting July 29th, 2025"`.
 
-## Speaker 13: Tungto Lam, applicant's engineer
+## Speaker 13: Tung-To Lam, applicant's engineer
 27.5 min of speech, 39 paragraphs, first at 00:15:49. Name source: names.json.
 
 - just before, Speaker 7: "…and your experience briefly been before this board and accepted as before this board as an expert"
@@ -114,7 +114,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Plannin
 - just before, Speaker 11: "…alesman from a to z so they you know they've done this they have numerous uh they have numerous um dealerships and their"
   - **[00:56:39]** "average is 55 to 60 on a dealership this size oh so the the franchisee or the owner of the dealership gave you those numbers that's that's what they're yeah yeah this is that this is an"
 
-## Speaker 7: Mark Policastro, applicant's attorney
+## Speaker 7: Marc Policastro, applicant's attorney
 1.4 min of speech, 16 paragraphs, first at 00:11:42. Name source: names.json.
 
 - just before, Speaker 1: "…perty LLC, major preliminary and final site plan with a C variance, represented by Mark D. Policastro, Esquire. Welcome."

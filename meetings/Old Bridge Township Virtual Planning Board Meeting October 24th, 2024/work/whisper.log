@@ -1,0 +1,466 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.077 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.114 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.078 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.144 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.136 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.135 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.128 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.080 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.144 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.136 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.084 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.084 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.081 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.134 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.038 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.145 sec (max single = 0.144 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Virtual Planning Board Meeting October 24th, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Virtual Planning Board Meeting October 24th, 2024/work/audio.wav' (46254150 samples, 2890.9 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:21.920]   hello everyone do you hear me yes yes sir we can all right great mr de palma good evening
+[00:05:22.480 --> 00:05:26.720]   hello joe how are you good good good how's everybody doing tonight
+[00:05:29.200 --> 00:05:38.720]   excellent 7 30 ready to rock i don't know have we got quorum
+[00:05:41.360 --> 00:05:48.240]   yeah we're good barbara we're okay yep okay i'd like to call to order the meeting of the
+[00:05:48.240 --> 00:05:53.280]   planning board october 24th they would all stand and salute the flag
+[00:05:59.040 --> 00:06:14.540]   I pledge allegiance to the flag of the United States of America and to the republic of which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:06:16.440 --> 00:06:18.140]   Okay, roll call, please.
+[00:06:19.580 --> 00:06:20.120]   Mr. Lennon?
+[00:06:21.080 --> 00:06:21.680]   Here.
+[00:06:22.560 --> 00:06:24.540]   Mr. Hagopian is absent.
+[00:06:24.760 --> 00:06:25.420]   Mr. De Palma?
+[00:06:25.840 --> 00:06:26.120]   Here.
+[00:06:26.700 --> 00:06:27.480]   Mr. Lauer?
+[00:06:28.000 --> 00:06:28.280]   Here.
+[00:06:29.040 --> 00:06:33.440]   Mr. Renner, he is absent.
+[00:06:33.440 --> 00:06:34.540]   Mr. Petty.
+[00:06:34.540 --> 00:06:35.720]   - Here.
+[00:06:35.720 --> 00:06:37.280]   - Ms. Macella.
+[00:06:37.280 --> 00:06:38.580]   - Here.
+[00:06:38.580 --> 00:06:39.960]   - Mr. McIsaac.
+[00:06:39.960 --> 00:06:40.980]   - Here.
+[00:06:40.980 --> 00:06:42.120]   - Mr. Brennan.
+[00:06:42.120 --> 00:06:43.280]   - Here.
+[00:06:43.280 --> 00:06:46.960]   - And Mr. Ferrara is absent.
+[00:06:46.960 --> 00:06:48.720]   And Cheryl McKenna.
+[00:06:48.720 --> 00:06:49.560]   - Here.
+[00:06:50.860 --> 00:06:54.860]   Okay, I'll call the meeting to order.
+[00:06:54.860 --> 00:06:59.040]   We have the minutes of July 25th, 2024.
+[00:06:59.040 --> 00:07:02.460]   Do I have a motion to approve those minutes?
+[00:07:04.000 --> 00:07:04.600]   I'll move them.
+[00:07:05.680 --> 00:07:07.040]   Okay, moved by Mr. Lauer.
+[00:07:07.960 --> 00:07:08.320]   Second?
+[00:07:09.500 --> 00:07:10.240]   Mr. Petty.
+[00:07:10.800 --> 00:07:12.500]   Mr. Petty, roll call, please.
+[00:07:13.160 --> 00:07:13.760]   Mr. Lenning?
+[00:07:14.280 --> 00:07:14.640]   Yes.
+[00:07:15.160 --> 00:07:15.820]   Mr. DePalma?
+[00:07:16.700 --> 00:07:17.100]   Yes.
+[00:07:17.560 --> 00:07:18.160]   Mr. Lauer?
+[00:07:18.540 --> 00:07:18.940]   Yes.
+[00:07:19.560 --> 00:07:20.160]   Mr. Petty?
+[00:07:20.640 --> 00:07:20.960]   Yes.
+[00:07:21.580 --> 00:07:22.180]   Ms. Macella?
+[00:07:25.480 --> 00:07:26.120]   Yes.
+[00:07:27.020 --> 00:07:28.180]   Mr. McIsaac?
+[00:07:28.720 --> 00:07:38.800]   yes mr brennan yes and chairwoman ken yes okay we also have the minutes of august 22nd 2024
+[00:07:39.760 --> 00:07:46.720]   um roll call for that please uh i'll move it i'll second it
+[00:07:49.920 --> 00:07:58.240]   okay roll call mr lennon yes mr palma yes mr lauer yes mr petty
+[00:07:58.720 --> 00:07:59.780]   - Yes.
+[00:07:59.780 --> 00:08:01.060]   - Ms. Macella?
+[00:08:01.060 --> 00:08:02.080]   - Yes.
+[00:08:02.080 --> 00:08:03.280]   - Mr. McIsaac?
+[00:08:03.280 --> 00:08:04.280]   - Yes.
+[00:08:04.280 --> 00:08:05.440]   - Mr. Brennan?
+[00:08:05.440 --> 00:08:06.420]   - Yes.
+[00:08:06.420 --> 00:08:07.800]   - And Chairwoman Ken?
+[00:08:07.800 --> 00:08:08.640]   - Yes.
+[00:08:10.340 --> 00:08:12.180]   Okay, so on the agenda tonight,
+[00:08:12.180 --> 00:08:15.600]   we have basically one issue.
+[00:08:15.600 --> 00:08:17.780]   Consistency review,
+[00:08:17.780 --> 00:08:20.940]   Ordinance of the Township of Old Bridge Chapter 250
+[00:08:20.940 --> 00:08:22.740]   of the Code of the Township of Old Bridge
+[00:08:22.740 --> 00:08:26.320]   entitled Old Bridge Township Land Development Ordinance
+[00:08:26.320 --> 00:08:28.840]   by rezoning certain properties
+[00:08:28.840 --> 00:08:33.840]   from the OG-1 zone to the EDO-1 commercial zone.
+[00:08:36.020 --> 00:08:39.900]   So is Veena here to talk to us about that?
+[00:08:39.900 --> 00:08:40.740]   - I'm here.
+[00:08:41.880 --> 00:08:43.040]   - Hi, Veena.
+[00:08:43.040 --> 00:08:44.740]   - Hi, Barbara.
+[00:08:44.740 --> 00:08:47.680]   I did get your message, thank you so much.
+[00:08:47.680 --> 00:08:49.440]   - Good to see you.
+[00:08:49.440 --> 00:08:51.320]   - Thank you, thank you.
+[00:08:51.320 --> 00:08:53.580]   Joe, do I need to be sworn in?
+[00:08:56.320 --> 00:09:00.980]   No, Vinny, you're not giving testimony. You're just advising the board. This is not a testimony situation.
+[00:09:00.980 --> 00:09:25.520]   Okay. So, board members, if you recall, in 2022, April of 2022, we did our last master plan re-exam. And post-COVID, that master plan re-exam covered a lot of new recommendations related to redevelopment and then rezoning of the properties that are currently under GDP.
+[00:09:25.520 --> 00:09:38.440]   So we have two GDPs, and we had said it's time for us to re-evaluate the bulk standards and eliminate some of the inconsistencies that lie between the GDP and the underlying zoning.
+[00:09:38.980 --> 00:09:50.060]   At the same time, there was a recommendation that was added, and that was very specific to the changes that have occurred in the last 10 years in the office industry.
+[00:09:50.060 --> 00:10:00.720]   Office users are dying because people are working remotely and most of the office buildings are lying empty throughout the state, throughout the United States.
+[00:10:00.720 --> 00:10:24.080]   So one of the recommendations that was added was that we need to re-evaluate our OG zone, which was specific to office general use, and open it up to more commercial uses because these are spaces that are anyways non-residential, can be taken over by commercial uses, and that way we bring in more businesses to the town.
+[00:10:24.620 --> 00:10:50.860]   This is the first step towards it. It's a long way because OG zone is placed in different sections of the town. Not everywhere can I change it to ETO1 zone. There are certain areas closer to Route 9, which actually abut CC zone. And it would make sense to change that into CC zone because the CC zone also allows a lot of commercial use.
+[00:10:50.860 --> 00:11:08.820]   But then, again, a separate thought is, do we really need CC zone? Why can't we make it ED01 itself? But that needs more evaluation. I have started off with OG zoned properties along 516, and this ordinance is to change those properties.
+[00:11:08.820 --> 00:11:14.260]   I believe there are like 26 properties, which I'm recommending that it be changed to ED01.
+[00:11:14.880 --> 00:11:22.440]   What that will do is it allows the property owners to bring in more commercial and retail type of users.
+[00:11:22.600 --> 00:11:28.940]   And obviously, we will evaluate them when it comes to the zoning permit, whether there is adequate parking or not.
+[00:11:29.220 --> 00:11:34.280]   And if there isn't adequate parking, then it comes back to the planning board for reviews.
+[00:11:34.420 --> 00:11:36.900]   But this would be a good first start.
+[00:11:37.380 --> 00:11:51.880]   Also, I've been putting efforts in trying to see if we can eliminate zones that are hindering or that are very specific to certain uses.
+[00:11:52.040 --> 00:11:57.420]   And I'm trying to combine those uses because I've never seen a town that has like 43 zones.
+[00:11:57.620 --> 00:12:03.020]   We have created so many zones and some of them have quite similar bulk standard requirements.
+[00:12:03.020 --> 00:12:05.760]   We don't really need those many zones.
+[00:12:05.760 --> 00:12:09.200]   So I'm trying to clean up the zoning map at the same time.
+[00:12:09.560 --> 00:12:14.380]   So the ordinance that is in front of you is consistent with the master plan recommendation.
+[00:12:14.380 --> 00:12:21.640]   And I really request the planning board to move it up to the council for second reading.
+[00:12:23.820 --> 00:12:26.160]   I can take any questions you may have.
+[00:12:27.240 --> 00:12:29.480]   All right. Anybody have any questions?
+[00:12:29.860 --> 00:12:30.500]   Yeah, Chairman.
+[00:12:31.580 --> 00:12:32.160]   I'm sorry.
+[00:12:32.500 --> 00:12:34.140]   I have a question for Veena.
+[00:12:34.620 --> 00:12:35.100]   Yes.
+[00:12:35.100 --> 00:12:48.520]   Will there be a map depicting what, I saw all the block and lots and I'm very familiar with them, but I don't know if other members are, will there be a map that we can see?
+[00:12:48.520 --> 00:12:54.620]   Yes. So with every zone change, what I have been doing is I have been updating the zoning map
+[00:12:54.620 --> 00:12:59.340]   because when I started with Old Bridge, I was struggling because the zoning map was not up to
+[00:12:59.340 --> 00:13:06.340]   date with all the redevelopment areas and all the zone changes that had happened. So now we have the
+[00:13:06.340 --> 00:13:12.040]   most current zoning map. Every time I make an ordinance change, I update the zoning map as well.
+[00:13:12.340 --> 00:13:16.920]   So yes, the map will be updated when it goes for the second reading in front of the council,
+[00:13:16.920 --> 00:13:23.340]   they will have a zoning map as well. Okay, and my second question, at what point do the people
+[00:13:23.340 --> 00:13:30.420]   affected by this, the business owners, at what point do they get to put their input or ask
+[00:13:30.420 --> 00:13:36.540]   questions or even understand, you know, what you're doing, which probably is a good thing,
+[00:13:37.220 --> 00:13:42.460]   at what point do they get? Actually, you know, this whole thing has started because of the
+[00:13:42.460 --> 00:13:47.740]   requests we have been receiving from the businesses. So they are fully aware. To give
+[00:13:47.740 --> 00:13:54.880]   you an example, there is one property within this zone which received a used variance for a Pilates
+[00:13:54.880 --> 00:14:02.080]   studio long back, but the Pilates studio was restricted to the second floor. Now they have
+[00:14:02.080 --> 00:14:07.380]   someone else who wants to come into another tenant space, but because the used variance was so
+[00:14:07.380 --> 00:14:13.320]   specific, by law, they're required to go to the zoning board, which is actually a waste of the
+[00:14:13.320 --> 00:14:18.100]   zoning board's time as well as a lot of money that the owner has to spend to get this done.
+[00:14:18.100 --> 00:14:24.860]   And it just makes sense because 516 was our commercial corridor. We don't want uses that
+[00:14:24.860 --> 00:14:29.660]   allow trucking and stuff like that, but we definitely want to allow retail and commercial
+[00:14:29.660 --> 00:14:37.300]   uses that are more, that support the nearby neighboring residents. So this has not been
+[00:14:37.300 --> 00:14:43.020]   done in a vacuum. We had received requests to reevaluate the ordinance and make it more
+[00:14:43.020 --> 00:14:50.760]   business friendly. And that's an attempt. So going back to your answer, when this will go
+[00:14:50.760 --> 00:14:57.120]   for second reading in front of the council, there will be a notice sent out to the properties that
+[00:14:57.120 --> 00:15:01.780]   that get affected as well as, is it a mass noticing, Joe?
+[00:15:01.920 --> 00:15:03.840]   I think you have better knowledge of that.
+[00:15:06.800 --> 00:15:10.860]   For zoning changes, when you're changing properties,
+[00:15:11.040 --> 00:15:14.860]   each individual property ownership is supposed to be provided notice of that
+[00:15:14.860 --> 00:15:16.520]   change that's going to be affected.
+[00:15:16.680 --> 00:15:20.360]   So they will be provided plus the general notice of an zoning ordinance in
+[00:15:20.360 --> 00:15:23.720]   general for the public hearing, which is published town-wide.
+[00:15:23.720 --> 00:15:27.940]   So those individual property owners will be provided notice under the MLUL.
+[00:15:28.280 --> 00:15:36.420]   So they will have an opportunity to come in front of the council and voice their opinion if they have any concerns.
+[00:15:36.820 --> 00:15:39.680]   Okay, I agree. I think it's a good thing. Thank you.
+[00:15:40.200 --> 00:15:41.400]   Thank you so much.
+[00:15:42.440 --> 00:15:46.680]   Okay, does anybody else have any questions or comments or suggestions?
+[00:15:48.100 --> 00:15:51.200]   Yeah, this is Tina, just a quick one, and I could be missing something.
+[00:15:51.200 --> 00:15:56.660]   And on the resolution, it said planning boards at the regular meeting, October 8th, 2024.
+[00:15:57.120 --> 00:16:00.140]   Was that supposed to be 2022, Veena, you had mentioned?
+[00:16:02.120 --> 00:16:09.020]   The master plan was last amended in 2022, April of 2022.
+[00:16:10.320 --> 00:16:17.400]   No, the resolution quotes that the planning board at our regular meeting on October 8th, 2024, which would have been two weeks ago.
+[00:16:17.900 --> 00:16:19.440]   I mean, I could have missed something, but.
+[00:16:20.040 --> 00:16:21.320]   So, Joe, maybe the resolution.
+[00:16:21.320 --> 00:16:22.900]   Or is that supposed to be today's date?
+[00:16:23.960 --> 00:16:24.580]   Let's see.
+[00:16:26.400 --> 00:16:28.680]   We're on the resolution because I actually don't see that.
+[00:16:29.020 --> 00:16:29.660]   Second paragraph.
+[00:16:31.600 --> 00:16:32.240]   Oh, yes.
+[00:16:32.400 --> 00:16:32.980]   Yes, that is.
+[00:16:33.040 --> 00:16:33.700]   It's supposed to be 20.
+[00:16:33.760 --> 00:16:34.280]   That's a typo.
+[00:16:34.360 --> 00:16:35.920]   That should be today's date, 2024.
+[00:16:36.220 --> 00:16:36.780]   Thank you.
+[00:16:36.880 --> 00:16:37.260]   Thank you.
+[00:16:37.360 --> 00:16:37.660]   Thank you.
+[00:16:37.700 --> 00:16:38.540]   I totally missed that one.
+[00:16:38.680 --> 00:16:39.260]   I appreciate it.
+[00:16:41.660 --> 00:16:42.060]   Okay.
+[00:16:42.060 --> 00:16:48.620]   Does anybody else have any comments or suggestions regarding the recommended changes?
+[00:16:50.040 --> 00:16:55.040]   - Okay, so Joe, we need to vote on that then?
+[00:17:00.560 --> 00:17:02.200]   - I accidentally muted myself.
+[00:17:02.200 --> 00:17:04.600]   Yes, we need to, as I was pointing out,
+[00:17:04.600 --> 00:17:06.540]   there is a resolution that's been circulated.
+[00:17:06.540 --> 00:17:08.980]   So if the board acts in favor,
+[00:17:08.980 --> 00:17:11.140]   if we could have a motion and second in roll call
+[00:17:11.140 --> 00:17:13.780]   on the resolution as amended to be corrected.
+[00:17:14.700 --> 00:17:17.540]   - Okay, so if there's, again,
+[00:17:17.540 --> 00:17:21.100]   Is there any other comments or suggestions?
+[00:17:22.300 --> 00:17:27.300]   Okay, then can we have a motion then to approve it?
+[00:17:29.520 --> 00:17:33.500]   Okay, moved by Mr. Lauer, is there a second?
+[00:17:33.500 --> 00:17:35.060]   - Second.
+[00:17:35.060 --> 00:17:40.060]   - Seconded by Mr. Isaac, roll call please.
+[00:17:40.540 --> 00:17:41.540]   - Mr. Lenning?
+[00:17:41.540 --> 00:17:42.500]   - Yes.
+[00:17:42.500 --> 00:17:43.620]   - Mr. De Palma?
+[00:17:43.620 --> 00:17:44.540]   - Yes.
+[00:17:44.540 --> 00:17:45.560]   - Mr. Lauer?
+[00:17:45.560 --> 00:17:46.520]   - Yes.
+[00:17:46.520 --> 00:17:47.520]   - Mr. Petty?
+[00:17:47.520 --> 00:17:48.360]   - Yes.
+[00:17:48.360 --> 00:17:49.600]   - Ms. Masella?
+[00:17:49.600 --> 00:17:50.440]   - Yes.
+[00:17:50.440 --> 00:17:51.700]   - Mr. McIsaac?
+[00:17:51.700 --> 00:17:52.520]   - Yes.
+[00:17:52.520 --> 00:17:53.560]   - Mr. Brennan?
+[00:17:53.560 --> 00:17:54.400]   - Yes.
+[00:17:54.400 --> 00:17:55.680]   - And Chairwoman Kenton?
+[00:17:55.680 --> 00:17:56.520]   - Yes.
+[00:17:58.000 --> 00:18:00.460]   Okay, well, I guess that concludes our agenda,
+[00:18:00.460 --> 00:18:04.540]   but are there any public comments?
+[00:18:06.940 --> 00:18:08.940]   Anyone from the public want to comment?
+[00:18:10.780 --> 00:18:12.840]   - I don't see any hands raised.
+[00:18:12.840 --> 00:18:14.460]   - No hands, okay.
+[00:18:15.740 --> 00:18:18.140]   - Then does anybody else have anything they want to bring up?
+[00:18:18.140 --> 00:18:20.900]   Otherwise we'll go to adjourn
+[00:18:20.900 --> 00:18:23.940]   and then we're going to have an executive session.
+[00:18:23.940 --> 00:18:26.280]   - Yes, Madam Chair, technically we don't adjourn yet.
+[00:18:26.280 --> 00:18:29.120]   We make a motion to go move into executive session.
+[00:18:29.120 --> 00:18:31.180]   - No, I know, I just-
+[00:18:31.180 --> 00:18:32.420]   - Okay, sorry.
+[00:18:34.040 --> 00:18:39.040]   - All right, so, okay, so we're going to have a motion
+[00:18:39.600 --> 00:18:41.700]   to go into executive session.
+[00:18:41.700 --> 00:18:42.900]   - I'll move it.
+[00:18:45.740 --> 00:18:47.340]   - Okay.
+[00:18:47.340 --> 00:18:49.060]   - I'll second it.
+[00:18:49.060 --> 00:18:51.280]   - All right, second by Mr. De Palma.
+[00:18:51.280 --> 00:18:52.800]   - Roll call.
+[00:18:52.800 --> 00:18:53.740]   - Mr. Lenny.
+[00:18:53.740 --> 00:18:54.520]   - Yes.
+[00:18:54.520 --> 00:18:55.540]   - Mr. De Palma.
+[00:18:55.540 --> 00:18:56.360]   - Yes.
+[00:18:56.360 --> 00:18:57.200]   - Mr. Lauer.
+[00:18:57.200 --> 00:18:58.120]   - Yes.
+[00:18:58.120 --> 00:18:59.080]   - Mr. Petty.
+[00:18:59.080 --> 00:18:59.920]   - Yes.
+[00:18:59.920 --> 00:19:01.600]   - Ms. Macella.
+[00:19:01.600 --> 00:19:02.520]   - Yes.
+[00:19:02.520 --> 00:19:03.680]   - Mr. McIsaac.
+[00:19:03.680 --> 00:19:04.660]   - Yes.
+[00:19:04.660 --> 00:19:05.740]   - Mr. Brennan.
+[00:19:05.740 --> 00:19:06.700]   - Yes.
+[00:19:06.700 --> 00:19:08.160]   - And Chairwoman Kent.
+[00:19:08.160 --> 00:19:09.000]   - Yes.
+[00:19:09.000 --> 00:19:12.420]   So we're going to adjourn and go into executive session
+[00:19:12.420 --> 00:19:17.420]   attorney-client privilege regarding RG Management Appeal?
+[00:19:18.800 --> 00:19:19.800]   - Joe.
+[00:19:42.420 --> 00:20:12.400]   Thank you.
+[00:20:12.420 --> 00:20:42.400]   Thank you.
+[00:20:42.420 --> 00:21:12.400]   Thank you.
+[00:21:12.420 --> 00:21:42.400]   Thank you.
+[00:21:42.420 --> 00:22:12.400]   Thank you.
+[00:22:12.420 --> 00:22:42.400]   Thank you.
+[00:22:42.420 --> 00:23:12.400]   Thank you.
+[00:23:12.420 --> 00:23:42.400]   Thank you.
+[00:23:42.420 --> 00:24:12.400]   Thank you.
+[00:24:12.420 --> 00:24:42.400]   Thank you.
+[00:24:42.420 --> 00:25:12.400]   Thank you.
+[00:25:12.420 --> 00:25:42.400]   Thank you.
+[00:25:42.420 --> 00:26:12.400]   Thank you.
+[00:26:12.420 --> 00:26:42.400]   Thank you.
+[00:26:42.420 --> 00:27:12.400]   Thank you.
+[00:27:12.420 --> 00:27:42.400]   Thank you.
+[00:27:42.420 --> 00:28:12.400]   Thank you.
+[00:28:12.420 --> 00:28:42.400]   Thank you.
+[00:28:42.420 --> 00:29:12.400]   Thank you.
+[00:29:12.420 --> 00:29:42.400]   Thank you.
+[00:29:42.420 --> 00:30:12.400]   Thank you.
+[00:30:12.420 --> 00:30:42.400]   Thank you.
+[00:30:42.420 --> 00:31:12.400]   Thank you.
+[00:31:12.420 --> 00:31:42.400]   Thank you.
+[00:31:42.420 --> 00:32:12.400]   Thank you.
+[00:32:12.420 --> 00:32:42.400]   Thank you.
+[00:32:42.420 --> 00:33:12.400]   Thank you.
+[00:33:12.420 --> 00:33:42.400]   Thank you.
+[00:33:42.420 --> 00:34:12.400]   Thank you.
+[00:34:12.420 --> 00:34:42.400]   Thank you.
+[00:34:42.420 --> 00:35:12.400]   Thank you.
+[00:35:12.420 --> 00:35:42.400]   Thank you.
+[00:35:42.420 --> 00:36:12.400]   Thank you.
+[00:36:12.420 --> 00:36:42.400]   Thank you.
+[00:36:42.420 --> 00:37:12.400]   Thank you.
+[00:37:12.420 --> 00:37:42.400]   Thank you.
+[00:37:42.420 --> 00:38:12.400]   Thank you.
+[00:38:12.420 --> 00:38:42.400]   Thank you.
+[00:38:42.420 --> 00:39:12.400]   Thank you.
+[00:39:12.420 --> 00:39:42.400]   Thank you.
+[00:39:42.420 --> 00:40:12.400]   Thank you.
+[00:40:12.420 --> 00:40:42.400]   Thank you.
+[00:40:42.420 --> 00:41:12.400]   Thank you.
+[00:41:12.420 --> 00:41:42.400]   Thank you.
+[00:41:42.420 --> 00:42:12.400]   Thank you.
+[00:42:12.420 --> 00:42:42.400]   Thank you.
+[00:42:42.420 --> 00:43:12.400]   Thank you.
+[00:43:12.420 --> 00:43:42.400]   Thank you.
+[00:43:42.420 --> 00:44:12.400]   Thank you.
+[00:44:12.420 --> 00:44:42.400]   Thank you.
+[00:44:42.420 --> 00:45:12.400]   Thank you.
+[00:45:12.420 --> 00:45:42.400]   Thank you.
+[00:45:42.420 --> 00:46:12.400]   Thank you.
+[00:46:12.420 --> 00:46:13.420]   - Can I have a motion to adjourn?
+[00:46:13.420 --> 00:46:14.420]   - Not yet.
+[00:46:14.420 --> 00:46:15.420]   Not yet, Barbara.
+[00:46:15.420 --> 00:46:16.420]   I don't know.
+[00:46:16.420 --> 00:46:17.420]   - Not yet?
+[00:46:17.420 --> 00:46:18.420]   - Okay.
+[00:46:18.420 --> 00:46:19.420]   - Yeah.
+[00:46:19.420 --> 00:46:20.420]   - Yeah.
+[00:46:20.420 --> 00:46:21.420]   - Okay.
+[00:46:21.420 --> 00:46:22.420]   - All right.
+[00:46:22.420 --> 00:46:25.420]   Can I have a motion to adjourn?
+[00:46:25.420 --> 00:46:26.420]   - Not yet.
+[00:46:26.420 --> 00:46:27.420]   Not yet, Barbara.
+[00:46:27.420 --> 00:46:28.420]   I don't know.
+[00:46:28.420 --> 00:46:29.420]   - Not yet?
+[00:46:29.420 --> 00:46:30.420]   - Okay.
+[00:46:30.420 --> 00:46:31.420]   - Yeah.
+[00:46:31.420 --> 00:46:32.420]   - Yeah.
+[00:46:32.420 --> 00:46:33.420]   - Yeah.
+[00:46:33.420 --> 00:46:34.420]   - Yeah.
+[00:46:34.420 --> 00:46:35.420]   - We just got to make sure we're going to adjourn.
+[00:46:35.420 --> 00:46:36.420]   - Okay.
+[00:46:36.420 --> 00:46:37.420]   - Okay.
+[00:46:37.420 --> 00:46:38.420]   - Okay.
+[00:46:38.420 --> 00:46:39.420]   - All right.
+[00:46:39.420 --> 00:46:40.420]   - Can I have a motion to adjourn?
+[00:46:40.420 --> 00:46:41.420]   - Not yet.
+[00:46:41.420 --> 00:46:44.780]   Yeah, we just got to make sure that we get the okay from the TV.
+[00:46:44.880 --> 00:46:45.040]   Okay.
+[00:46:45.800 --> 00:46:46.900]   We are live now.
+[00:46:49.820 --> 00:46:50.260]   Okay.
+[00:46:50.320 --> 00:46:50.920]   Are we live now?
+[00:46:51.740 --> 00:46:51.940]   Yes.
+[00:46:51.940 --> 00:46:52.200]   Yes.
+[00:46:52.640 --> 00:46:52.980]   Okay.
+[00:46:53.100 --> 00:46:54.180]   Can I motion to adjourn?
+[00:46:54.800 --> 00:46:55.500]   I motion.
+[00:46:57.160 --> 00:46:57.980]   Me, Joe Petty.
+[00:46:57.980 --> 00:46:59.020]   Mr. Petty, second.
+[00:46:59.400 --> 00:46:59.760]   Second.
+[00:47:01.020 --> 00:47:02.320]   I don't know who that was.
+[00:47:02.540 --> 00:47:03.100]   That was me.
+[00:47:03.340 --> 00:47:04.080]   Mr. Palma.
+[00:47:05.140 --> 00:47:05.580]   Okay.
+[00:47:05.860 --> 00:47:06.400]   All in favor?
+[00:47:07.140 --> 00:47:07.980]   All in favor?
+[00:47:08.600 --> 00:47:08.920]   Aye.
+[00:47:09.160 --> 00:47:09.420]   Aye.
+[00:47:10.000 --> 00:47:10.720]   Any opposed?
+[00:47:11.420 --> 00:47:12.420]   Okay.
+[00:47:12.420 --> 00:47:15.420]   Hope to see you in the next month.
+[00:47:15.420 --> 00:47:16.420]   Good night.
+[00:47:16.420 --> 00:47:19.420]   Board members, hope to see you next month.
+[00:47:19.420 --> 00:47:20.420]   Good night, everybody.
+[00:47:20.420 --> 00:47:21.420]   Good night, everybody.
+[00:47:21.420 --> 00:47:22.420]   Take care, everybody.
+[00:47:22.420 --> 00:47:23.420]   I appreciate it.
+[00:47:23.420 --> 00:47:24.420]   Bye.
+[00:47:24.420 --> 00:47:25.420]   Bye-bye.
+[00:47:25.420 --> 00:47:26.420]   Bye-bye.
+[00:47:41.420 --> 00:48:10.880]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Virtual Planning Board Meeting October 24th, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Virtual Planning Board Meeting October 24th, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1300.63 ms
+whisper_print_timings:     fallbacks =   0 p /   2 h
+whisper_print_timings:      mel time =  1219.03 ms
+whisper_print_timings:   sample time =  5267.10 ms / 18511 runs (     0.28 ms per run)
+whisper_print_timings:   encode time = 71246.59 ms /   100 runs (   712.47 ms per run)
+whisper_print_timings:   decode time =   767.37 ms /   195 runs (     3.94 ms per run)
+whisper_print_timings:   batchd time = 16543.44 ms / 18116 runs (     0.91 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 96857.88 ms
+ggml_metal_free: deallocating

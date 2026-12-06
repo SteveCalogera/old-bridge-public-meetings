@@ -20,7 +20,7 @@
 - Zoning Officer Daniel Holihan (223 words)
 - Planning Board Member Edward Ferrara (139 words)
 - Planning Board Member Tina Masella (135 words)
-- Planning Board Member Gary Agopian (123 words)
+- Planning Board Member Gary Hagopian (123 words)
 - Kenneth Pape, applicant's attorney (112 words)
 - Planning Board Member Joseph Pedi (71 words)
 
@@ -361,23 +361,23 @@
 
 **[01:28:00](https://youtu.be/KrjNEeXlI2M?t=5280) Justin Taylor, applicant's traffic engineer:** down the formulas no I don't breathe every day but you see where I'm I do I think the 16 that you've got over there right and then if we were to take Dollar Tree as a discount store that we're talking about for IT numbers it's another 16 we're at 32 we are now up to 37 40 44 I think between 43 and 45 depending on how it all lays out so i think there's it does it builds that buffer and that little factor of safety in there on when you're going to have the overlap between the two uses
 
-**[01:28:29](https://youtu.be/KrjNEeXlI2M?t=5309) Planning Board Member Gary Agopian:** um i i think it's a great idea that's all i have okay um yeah i just have a question i know we keep talking about the big trailers that are going to come between five and seven what time are the box
+**[01:28:29](https://youtu.be/KrjNEeXlI2M?t=5309) Planning Board Member Gary Hagopian:** um i i think it's a great idea that's all i have okay um yeah i just have a question i know we keep talking about the big trailers that are going to come between five and seven what time are the box
 
 **[01:28:46](https://youtu.be/KrjNEeXlI2M?t=5326) Justin Taylor, applicant's traffic engineer:** trucks coming it's not five and seven no they have because i mean if we're taking those parking
 
-**[01:28:52](https://youtu.be/KrjNEeXlI2M?t=5332) Planning Board Member Gary Agopian:** spots the island everything away they still have to come in pull up and back in so there's two
+**[01:28:52](https://youtu.be/KrjNEeXlI2M?t=5332) Planning Board Member Gary Hagopian:** spots the island everything away they still have to come in pull up and back in so there's two
 
 **[01:29:01](https://youtu.be/KrjNEeXlI2M?t=5341) Justin Taylor, applicant's traffic engineer:** solutions to that one it the box truck doesn't need nearly the swing area that the tractor trailer
 
-**[01:29:06](https://youtu.be/KrjNEeXlI2M?t=5346) Planning Board Member Gary Agopian:** does to get in and out correct they still have to pull up and back in right they do have to
+**[01:29:06](https://youtu.be/KrjNEeXlI2M?t=5346) Planning Board Member Gary Hagopian:** does to get in and out correct they still have to pull up and back in right they do have to
 
 **[01:29:10](https://youtu.be/KrjNEeXlI2M?t=5350) Justin Taylor, applicant's traffic engineer:** potentially back into that area but they also don't need the depth that the tractor trailer needs as well. So if we have the ability if we start to put the spaces, the employee spaces that we're talking about. I understand what I'm
 
-**[01:29:24](https://youtu.be/KrjNEeXlI2M?t=5364) Planning Board Member Gary Agopian:** saying. Where is
+**[01:29:24](https://youtu.be/KrjNEeXlI2M?t=5364) Planning Board Member Gary Hagopian:** saying. Where is
 
 **[01:29:26](https://youtu.be/KrjNEeXlI2M?t=5366) Justin Taylor, applicant's traffic engineer:** then the box truck has the ability to come in and stage in this area right along the edge in front of the parked cars. So the parked cars could be there while the box truck delivery is taking place.
 
-**[01:29:37](https://youtu.be/KrjNEeXlI2M?t=5377) Planning Board Member Gary Agopian:** So where's the entrance where all the supplies are going to go? To the store into Dollar Tree and to the restaurant are they going to go through the front door with the box trucks the restaurant
+**[01:29:37](https://youtu.be/KrjNEeXlI2M?t=5377) Planning Board Member Gary Hagopian:** So where's the entrance where all the supplies are going to go? To the store into Dollar Tree and to the restaurant are they going to go through the front door with the box trucks the restaurant
 
 **[01:29:48](https://youtu.be/KrjNEeXlI2M?t=5388) Justin Taylor, applicant's traffic engineer:** is absolutely going to go to the front door the loading dock on the loading area on this side is anticipated for the dollar general similar to the last application the small box truck food deliveries that the restaurants get in would most likely stage either in a parking space out front um or in the aisle in the morning before the peak happens for the whole place And they go in through the front door of the restaurant.
 
