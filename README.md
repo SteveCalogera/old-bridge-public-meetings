@@ -37,11 +37,11 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 ## Meetings
 
 <!-- meetings:start -->
-899 meetings across 11 boards.
+900 meetings across 11 boards.
 
 | Board | Meetings | From | To | Transcripts | Minutes | Other records | |
 |---|---|---|---|---|---|---|---|
-| **Township Council** | 139 | 2020-01-01 | 2026-12-01 | 38 | 133 | 142 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
+| **Township Council** | 140 | 2020-01-01 | 2026-12-01 | 58 | 133 | 142 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
 | **Planning Board** | 146 | 2016-01-05 | 2026-12-10 | 26 | 72 | 275 | [Open](boards/planning-board/README.md) · [Applications](boards/planning-board/applications.md) |
 | **Zoning Board of Adjustment** | 219 | 2016-01-07 | 2026-12-03 | 39 | 97 | 389 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
 | **Library Board** | 137 | 2015-02-10 | 2026-12-09 | 0 | 128 | 126 | [Open](boards/library-board/README.md) |

@@ -167,7 +167,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 6: "…Oh, yeah, that's right. I'm coming the other way. I'm sorry. That's why she's the engineer and I'm not."
   - **[00:49:48]** "From the Wawa towards Route 9 will be closed, right? I'm sorry? From Wawa towards Route 9 will be closed. Yes. Okay. And is there any, why are we doing this at 7 o'clock in the morning on one of the busiest thoroughfares in the township of Old Bridge?"
 
-## Speaker 15: Roseanne Andrews (public comment)
+## Speaker 15: Rosanne Andrews (public comment)
 1.2 min of speech, 2 paragraphs, first at 00:31:14. Name source: names.json.
 
 - just before, Speaker 1: "…okay is there anyone else in the public who wishes to be heard this evening"

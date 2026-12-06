@@ -1,6 +1,7 @@
 # Township Council: Executive Session Minutes, Council Meeting of 2024-03-26
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2d2c39b1-a25e-4b8d-940f-ecf0fdc8c94b/Executive-Minutes-March-26-2024.pdf?disposition=inline) (1 pages)
+- **Video transcript of this meeting:** [2024-03-26 Council Meeting - Transcript](2024-03-26%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

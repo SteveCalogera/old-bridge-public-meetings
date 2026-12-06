@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2024-09-10
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3c71bba6-2187-4192-8e5d-048eac5c344b/September_10__2024_Signed_Minutes.pdf?disposition=inline) (19 pages)
+- **Video transcript of this meeting:** [2024-09-10 Council Meeting - Transcript](2024-09-10%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

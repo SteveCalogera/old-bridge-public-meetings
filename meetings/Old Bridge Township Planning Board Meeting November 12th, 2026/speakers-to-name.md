@@ -161,7 +161,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 4: "…ertainly can you just give the council Counselor, just for the record, just identify who you are and who your client is."
   - **[00:33:50]** "Yep, Priscilla Schoendorf, Schoendorf Law. I have three clients which have been represented. Sorry. Vinkat and Anand Mehta."
 
-## Speaker 18: Kyler Dineen (public comment)
+## Speaker 18: Kyla Dineen (public comment)
 1.5 min of speech, 10 paragraphs, first at 00:35:47. Name source: names.json.
 
 - just before, Speaker 9: "…i would agree it can be whatever you want it to look like but i don't think i would have been the"

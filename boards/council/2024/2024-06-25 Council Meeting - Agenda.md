@@ -1,6 +1,7 @@
 # Township Council: Agenda, Council Meeting of 2024-06-25
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/afb98894-ca63-4237-aebe-1d661e0a3578/Final_Numbered_Agenda_6-25-24.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2024-06-25 Council Meeting - Transcript](2024-06-25%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

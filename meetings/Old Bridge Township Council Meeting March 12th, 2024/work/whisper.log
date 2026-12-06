@@ -1,0 +1,962 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.001 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.008 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.067 sec (max single = 0.066 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting March 12th, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting March 12th, 2024/work/audio.wav' (76000212 samples, 4750.0 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:43.620]   We will begin very shortly, we're very excited, and we're just giving it a few minutes in case
+[00:06:43.620 --> 00:06:48.400]   anyone is arriving now, we figured we'd give it just, you know, two or three minutes because
+[00:06:48.400 --> 00:06:52.040]   people have come and I'm sure some a long way to participate.
+[00:06:52.040 --> 00:06:55.240]   So we will be getting on very shortly, okay?
+[00:06:55.240 --> 00:06:56.760]   Thank you.
+[00:07:00.000 --> 00:07:29.980]   Thank you.
+[00:07:30.000 --> 00:07:59.980]   Thank you.
+[00:08:00.000 --> 00:08:29.980]   Thank you.
+[00:08:30.000 --> 00:08:59.980]   Thank you.
+[00:09:00.000 --> 00:09:29.980]   Thank you.
+[00:09:30.000 --> 00:09:59.980]   Thank you.
+[00:10:00.000 --> 00:10:29.980]   Thank you.
+[00:10:30.000 --> 00:10:59.980]   Thank you.
+[00:11:00.000 --> 00:11:29.980]   Thank you.
+[00:11:30.000 --> 00:11:59.980]   Thank you.
+[00:12:00.000 --> 00:12:29.980]   Thank you.
+[00:12:30.000 --> 00:12:54.160]   good evening i'd like to call to order the march 20 march 12 2024 old bridge township council
+[00:12:54.160 --> 00:12:59.840]   meeting please stand for a pledge of allegiance and then for a moment of silence i pledge allegiance
+[00:12:59.840 --> 00:13:06.640]   to the flag of the United States of America and to the republic for which it stands, one nation
+[00:13:06.640 --> 00:13:14.140]   under God, indivisible, with liberty and justice for all. As in this chamber is customary, we always
+[00:13:14.140 --> 00:13:19.200]   stand for a moment to remember those who are protecting our freedoms, both here and abroad.
+[00:13:19.200 --> 00:13:25.260]   And this evening, we'd like to also recognize the people who lost their lives during COVID.
+[00:13:25.660 --> 00:13:34.860]   There were several here on Old Bridge, and we are really always want to, you know, take the time to remember that their loss was great to their families and to the community.
+[00:13:35.360 --> 00:13:41.940]   We will be having a plaque at Cottrell Farm to remember all those who passed during the COVID period.
+[00:13:41.940 --> 00:13:46.140]   I have a gentleman up here. If you'd like to stand here while we do the moment of silence.
+[00:13:55.660 --> 00:14:01.420]   Thank you and please be seated and good evening, sir.
+[00:14:01.420 --> 00:14:04.420]   Yes.
+[00:14:04.420 --> 00:14:20.740]   Okay, start all over.
+[00:14:20.740 --> 00:14:25.500]   Okay, I just want to take this moment to thank the mayor and the city council for acknowledging
+[00:14:25.500 --> 00:14:27.980]   all the COVID victims of
+[00:14:27.980 --> 00:14:29.520]   Old Bridge, my wife of
+[00:14:29.520 --> 00:14:31.180]   42 years who
+[00:14:31.180 --> 00:14:33.420]   died very young, 61.
+[00:14:34.280 --> 00:14:35.820]   So, I mean, she fought like hell
+[00:14:35.820 --> 00:14:37.500]   in the hospital for 25 days
+[00:14:37.500 --> 00:14:39.620]   and she had to die all alone.
+[00:14:40.220 --> 00:14:41.880]   So, we don't want
+[00:14:41.880 --> 00:14:42.940]   to let them be forgotten.
+[00:14:43.340 --> 00:14:45.820]   So, I just appreciate everything that you
+[00:14:45.820 --> 00:14:47.720]   do for us and just
+[00:14:47.720 --> 00:14:48.860]   thank you for everything.
+[00:14:48.860 --> 00:14:50.000]   Thank you.
+[00:14:55.500 --> 00:15:06.060]   okay so now i'd ask everyone just for a moment while we do our prayer mr peschetti would you
+[00:15:06.060 --> 00:15:15.580]   please do the prayer let's pray dear lord bless thy servants in the ministry of public affairs
+[00:15:15.580 --> 00:15:21.260]   who serve thee in this chamber give us quiet minds and hearts that we may hear your voice
+[00:15:21.820 --> 00:15:26.940]   help us to know when to speak when to be silent give us strength to oppose the wrong
+[00:15:26.940 --> 00:15:31.500]   and uphold the right and grant that we are at peace with one another amen
+[00:15:32.860 --> 00:15:40.220]   thank you please be seated and welcome to the meeting
+[00:15:45.100 --> 00:15:50.220]   all right we will we will be with you in one moment okay
+[00:15:51.820 --> 00:16:10.040]   just have to wait a moment for our clerk she forgot to bring something with her and she'll
+[00:16:10.040 --> 00:16:12.040]   be right back. I feel like I'm
+[00:16:12.040 --> 00:16:12.540]   on the hill.
+[00:16:14.240 --> 00:16:16.240]   They're too exciting. Everyone got excited
+[00:16:16.240 --> 00:16:17.240]   for getting our place.
+[00:16:19.740 --> 00:16:20.180]   Lord,
+[00:16:20.400 --> 00:16:22.000]   they'll be saying, who runs that meeting?
+[00:16:22.800 --> 00:16:23.440]   Crazy woman.
+[00:16:40.040 --> 00:17:10.020]   Thank you.
+[00:17:10.040 --> 00:17:40.020]   Thank you.
+[00:17:40.040 --> 00:17:50.160]   okay we're good okay all right we'll we'll start proceeding now with our swearing in of our new
+[00:17:50.160 --> 00:18:09.560]   chief we're just going to do roll call real quick council person as a truly yeah council person to
+[00:18:09.560 --> 00:18:10.560]   Here.
+[00:18:10.560 --> 00:18:11.560]   Councilperson De Palma.
+[00:18:11.560 --> 00:18:12.560]   Here.
+[00:18:12.560 --> 00:18:13.560]   Councilperson Desai.
+[00:18:13.560 --> 00:18:14.560]   Here.
+[00:18:14.560 --> 00:18:15.560]   Councilperson Garcia.
+[00:18:15.560 --> 00:18:16.560]   Here.
+[00:18:16.560 --> 00:18:17.560]   Councilperson Murphy.
+[00:18:17.560 --> 00:18:18.560]   Here.
+[00:18:18.560 --> 00:18:19.560]   Councilperson Paschetti.
+[00:18:19.560 --> 00:18:20.560]   Here.
+[00:18:20.560 --> 00:18:22.560]   Council Vice President Dr. Greenberg-Belli.
+[00:18:22.560 --> 00:18:23.560]   Here.
+[00:18:23.560 --> 00:18:24.560]   And Council President Sohar.
+[00:18:24.560 --> 00:18:25.560]   Here.
+[00:18:25.560 --> 00:18:26.560]   Okay.
+[00:18:26.560 --> 00:18:27.560]   All right.
+[00:18:27.560 --> 00:18:43.180]   It is with great pleasure that I'd like to bring down our new chief of police, Thomas
+[00:18:43.180 --> 00:19:07.640]   Montaga I would like to read a little about now chief Montagna if he gets
+[00:19:07.640 --> 00:19:15.220]   sworn in. Thomas Montaga began his law enforcement career in 1993 with the Spotswood Police Department
+[00:19:15.220 --> 00:19:20.600]   where he served for six years prior to coming to Ulbridge. While serving with the Spotswood
+[00:19:20.600 --> 00:19:28.440]   Police Department, Tom received the Maturius, oh my god, service medal, the life-saving award,
+[00:19:28.440 --> 00:19:33.680]   and the gallantry star. Tom took his oath of office with the Ulbridge Police Department on
+[00:19:33.680 --> 00:19:41.860]   July 1st, 1999. In 2005, Tom was transferred from the Patrol Bureau to Detective Bureau Criminal
+[00:19:41.860 --> 00:19:48.320]   Investigations. In January 2007, he served with the Middlesex County Prosecutor's Office Task
+[00:19:48.320 --> 00:19:54.740]   Force for one year. Upon his return to Ulbridge, he was assigned to the Nacardix Bureau. In July of
+[00:19:54.740 --> 00:20:01.060]   2007, Tom was selected to receive Honorable Service Award from the Monmouth and Ocean County
+[00:20:01.060 --> 00:20:07.560]   Intelligence Bureau. His keen observation skills and recollection enabled him to provide information
+[00:20:07.560 --> 00:20:13.340]   and to make an arrest of the subject and close an unsolved case. Tom was promoted to sergeant
+[00:20:13.340 --> 00:20:23.200]   on October 15, 2015, and to lieutenant on September 13, 2022. In September 2018, Tom was instrumental
+[00:20:23.200 --> 00:20:28.780]   in establishing the school security program, which led to Ulbridge being the forefront of school
+[00:20:28.780 --> 00:20:34.560]   security. Throughout his 33 years of service, he has received numerous department commendations,
+[00:20:34.760 --> 00:20:40.120]   including the unit citation award and letters of gratitude from the public for his assistance
+[00:20:40.120 --> 00:20:45.760]   and support. Tonight, it is a privilege and an honor for me to bestow the title of chief
+[00:20:45.760 --> 00:20:47.480]   of police to Thomas Montaga.
+[00:20:58.780 --> 00:21:07.860]   I WOULD LIKE TO CALL UP THOMAS'S FAMILY FOR THE SWEARING IN.
+[00:21:07.860 --> 00:21:11.860]   You need a mic?
+[00:21:19.860 --> 00:21:21.860]   We've got to switch around here.
+[00:21:25.860 --> 00:21:27.860]   Raise your right hand.
+[00:21:27.860 --> 00:21:28.860]   Repeat after me.
+[00:21:28.860 --> 00:21:29.860]   Aye.
+[00:21:29.860 --> 00:21:30.860]   State your name.
+[00:21:30.860 --> 00:21:31.860]   Aye.
+[00:21:31.860 --> 00:21:32.860]   Thomas Montague.
+[00:21:32.860 --> 00:21:33.860]   Do solemnly swear.
+[00:21:33.860 --> 00:21:34.860]   Do solemnly swear.
+[00:21:34.860 --> 00:21:36.860]   That I'll support the Constitution of the United States.
+[00:21:36.860 --> 00:21:39.960]   That I will support the Constitution of the United States.
+[00:21:40.000 --> 00:21:41.680]   And the Constitution of New Jersey.
+[00:21:41.940 --> 00:21:43.600]   And the Constitution of New Jersey.
+[00:21:43.720 --> 00:21:46.140]   That I will bear true faith and allegiance to the same.
+[00:21:46.360 --> 00:21:48.720]   That I will bear true faith and allegiance to the same.
+[00:21:48.760 --> 00:21:51.240]   And to the governments established in the United States.
+[00:21:51.580 --> 00:21:53.760]   And the governments established in the United States.
+[00:21:53.900 --> 00:21:54.800]   And in this state.
+[00:21:54.920 --> 00:21:55.580]   And in this state.
+[00:21:55.720 --> 00:21:57.080]   Under the authority of the people.
+[00:21:57.320 --> 00:21:58.600]   Under the authority of the people.
+[00:21:58.740 --> 00:22:01.780]   That I will faithfully, impartially, and justly perform.
+[00:22:01.780 --> 00:22:05.020]   That I will faithfully, impartially, and justly perform.
+[00:22:05.240 --> 00:22:07.220]   All the duties of my position of--
+[00:22:07.220 --> 00:22:08.720]   All the duties of my position of--
+[00:22:08.720 --> 00:22:11.260]   Township of Old Bridge, Chief of Police.
+[00:22:11.260 --> 00:22:13.060]   Township of Old Bridge, Chief of Police.
+[00:22:13.060 --> 00:22:14.240]   To the best of my ability.
+[00:22:14.240 --> 00:22:15.180]   To the best of my ability.
+[00:22:15.180 --> 00:22:15.940]   So help me God.
+[00:22:15.940 --> 00:22:16.840]   So help me God.
+[00:22:16.840 --> 00:22:17.340]   OK.
+[00:22:35.240 --> 00:22:57.140]   I'd like to say a few words.
+[00:22:57.140 --> 00:23:03.460]   I couldn't make the font any bigger, so I'm going to have to wear my glasses.
+[00:23:03.460 --> 00:23:15.300]   Mayor, council, Old Bridge police officers, friends, colleagues, and the residents of Old Bridge.
+[00:23:16.340 --> 00:23:21.800]   I want to express my heartfelt appreciation to Mayor Debbie Walker
+[00:23:21.800 --> 00:23:26.940]   and all those who played a part in appointing me as the chief of police
+[00:23:26.940 --> 00:23:29.400]   in the Old Bridge Township Police Department.
+[00:23:29.400 --> 00:23:36.280]   It is my privilege to assuming this role, one that comes with significant responsibilities,
+[00:23:36.740 --> 00:23:42.180]   and I am truly honored by the trust and confidence you have placed in me.
+[00:23:42.900 --> 00:23:44.840]   Thank you for this incredible opportunity.
+[00:23:46.060 --> 00:23:52.060]   I want to take a moment to express my deep appreciation to each and every one of you
+[00:23:52.060 --> 00:23:57.480]   who has taken the time out of their busy schedules to join us tonight.
+[00:23:57.680 --> 00:24:00.160]   your presence here is profoundly meaningful.
+[00:24:01.520 --> 00:24:04.280]   I also, of course, want to thank my family.
+[00:24:05.860 --> 00:24:08.700]   As those of us in law enforcement understand,
+[00:24:09.760 --> 00:24:11.180]   the support of family is crucial
+[00:24:11.180 --> 00:24:14.320]   for the success of any police officer.
+[00:24:15.400 --> 00:24:17.540]   The demanding nature of our profession,
+[00:24:18.580 --> 00:24:23.040]   with its long hours, shifts, and sacrifices,
+[00:24:23.040 --> 00:24:25.820]   can take a toll on family life.
+[00:24:26.940 --> 00:24:31.540]   I am incredibly fortunate to have such a wonderful and supportive family by my side.
+[00:24:33.680 --> 00:24:43.280]   To the esteemed members of the Old Bridge Council, I extend my sincere gratitude for your unwavering support of the Old Bridge PD.
+[00:24:44.280 --> 00:24:50.180]   I am eager to collaborate with you as we work together to serve and protect the residents of Old Bridge.
+[00:24:52.620 --> 00:24:59.700]   To the dedicated men and women of the Old Bridge Police Department, I want to assure you that I haven't forgotten my roots.
+[00:25:02.240 --> 00:25:05.040]   And I'll always stand by your side.
+[00:25:07.780 --> 00:25:13.760]   The residents of Old Bridge are blessed to have such outstanding individuals serving in our department.
+[00:25:14.600 --> 00:25:17.260]   Please, let's take a moment and show our appreciation
+[00:25:17.260 --> 00:25:23.160]   with a round of applause for the hard-working men and women of the O'Bridge PD.
+[00:25:23.160 --> 00:25:52.920]   My vision for this police department is rooted in reducing crime, community partnerships,
+[00:25:53.160 --> 00:25:58.620]   transparency and accountability. I want to emphasize to the residents of Old Bridge
+[00:25:58.620 --> 00:26:05.700]   that your safety is my top priority. We will not tolerate individuals coming to
+[00:26:05.700 --> 00:26:10.560]   our community and committing crimes. Our approach to crime prevention will be
+[00:26:10.560 --> 00:26:17.180]   proactive and unyielding. The relationship between the Old Bridge PD and the
+[00:26:17.180 --> 00:26:22.240]   community is paramount and is something I'm deeply passionate about. We will
+[00:26:22.240 --> 00:26:28.240]   exert maximum effort to strengthen our relationship i am committed to being proactive in the community
+[00:26:28.240 --> 00:26:32.340]   and i'm eagerly anticipating meeting many many of you along this journey
+[00:26:32.340 --> 00:26:40.040]   i am honored and humbled to lead this police department and i pledge to work tirelessly
+[00:26:40.040 --> 00:26:46.020]   to make a positive difference in the lives of the people we serve together we can build a stronger
+[00:26:46.020 --> 00:26:51.140]   and safer community thank you again i look forward to working with each and every one of you
+[00:26:51.140 --> 00:26:54.340]   AND IN THE DAYS AND MONTHS AHEAD.
+[00:26:54.340 --> 00:26:56.080]   GOD BLESS THE ULBRIDGE POLICE DEPARTMENT.
+[00:26:56.080 --> 00:26:56.840]   THANK YOU.
+[00:27:21.140 --> 00:27:43.760]   I just want to say Old Bridge is very lucky to have Chief Montagna.
+[00:27:51.140 --> 00:28:09.700]   This meeting is being held in conformance with the Open Public Meetings Act.
+[00:28:09.700 --> 00:28:14.160]   Notice has been given to the official newspapers of the Township on January 6, 2024 and has
+[00:28:14.160 --> 00:28:15.460]   been posted in public places.
+[00:28:15.600 --> 00:28:20.920]   Next open public meeting of the Township Council will be held on Tuesday, March 26, 2024 at
+[00:28:20.920 --> 00:28:27.400]   7:30 p.m. And just as a reminder, the budget workshop meeting will be tomorrow night upstairs
+[00:28:27.400 --> 00:28:34.640]   in room 201 at 6 p.m. Okay, thank you. And thank you again for being here. Congratulations. We are
+[00:28:34.640 --> 00:28:43.060]   so excited and proud. We really are Old Bridge proud. We'll give you a few minutes if you want
+[00:28:43.060 --> 00:28:54.280]   to move on with this boring meeting thank you old bridge police yes it was a very nice ceremony
+[00:28:54.280 --> 00:28:59.380]   a little slow in coming but it was once it was here it was good very good
+[00:28:59.380 --> 00:29:05.960]   we gotta be so proud
+[00:29:05.960 --> 00:29:10.180]   oh no it's so nice
+[00:29:10.180 --> 00:29:12.060]   we're so happy he's wonderful
+[00:29:12.060 --> 00:29:13.340]   he's gonna be so different
+[00:29:13.340 --> 00:29:16.180]   yeah
+[00:29:16.180 --> 00:29:20.120]   yeah my husband Roman
+[00:29:20.120 --> 00:29:20.560]   was there
+[00:29:20.560 --> 00:29:24.320]   I was really good friends with Ellie
+[00:29:24.320 --> 00:29:25.840]   we were always out up and around
+[00:29:25.840 --> 00:29:27.240]   with Ellie yeah
+[00:29:27.240 --> 00:29:29.940]   She was such a great lady, really nice lady.
+[00:29:30.260 --> 00:29:31.160]   Now this is, you have to be.
+[00:29:46.220 --> 00:29:47.600]   I'll see you on Friday, right?
+[00:29:53.260 --> 00:29:54.020]   We're happy.
+[00:29:54.540 --> 00:29:56.300]   I'll see you Friday, no TVs for you.
+[00:29:57.240 --> 00:30:02.080]   Oh, my husband likes to smoke.
+[00:30:02.220 --> 00:30:03.980]   We don't drink, but we go anywhere.
+[00:30:03.980 --> 00:30:05.040]   No, no, it's a good time.
+[00:30:06.500 --> 00:30:07.300]   Thank you.
+[00:30:27.240 --> 00:30:57.220]   Thank you.
+[00:30:57.240 --> 00:31:27.220]   Thank you.
+[00:31:27.240 --> 00:31:57.220]   Thank you.
+[00:31:57.240 --> 00:32:21.900]   What a night.
+[00:32:21.900 --> 00:32:24.060]   Good evening everyone once again.
+[00:32:24.060 --> 00:32:25.980]   That was a really beautiful ceremony.
+[00:32:25.980 --> 00:32:31.900]   very proud and uh old bridge really has a very very strong chief so that's a good thing now
+[00:32:31.900 --> 00:32:38.620]   WE'RE GOING TO MOVE ON WITH MORE PRESENTATIONS. MAYOR WALKER.
+[00:32:38.620 --> 00:32:58.000]   I WOULD LIKE TO CALL UP BARBARA GRIPPY FROM OUR PUBLIC WORKS DEPARTMENT.
+[00:33:01.900 --> 00:33:05.600]   And also Casey Lennon.
+[00:33:07.320 --> 00:33:10.480]   So Barbara won an award, and I just want to tell you,
+[00:33:10.500 --> 00:33:12.660]   she won an award for our Clean Communities Program.
+[00:33:12.900 --> 00:33:16.340]   For those of you that don't know, it began about 12 years ago.
+[00:33:17.280 --> 00:33:20.200]   And what happens is volunteer organizations sign up,
+[00:33:20.280 --> 00:33:24.120]   and I think it was full on a wait list within an hour of hope.
+[00:33:24.860 --> 00:33:27.040]   So our volunteer organizations sign up,
+[00:33:27.180 --> 00:33:29.000]   and they earn money by cleaning up the road.
+[00:33:29.080 --> 00:33:31.700]   So it's a win-win for our community because we get our roads cleaned,
+[00:33:31.700 --> 00:33:38.100]   our volunteer organizations get money that it's very hard to come by and barbara runs that program
+[00:33:38.100 --> 00:33:44.660]   very well and i just want to read a little something about barbara on march 7th 2024
+[00:33:44.660 --> 00:33:51.300]   barbara grippy received the 2024 new jersey clean communities municipal program award at the annual
+[00:33:51.300 --> 00:33:56.660]   sustainability conference in atlantic city this award is given each year to a local government
+[00:33:56.660 --> 00:34:02.560]   agency who demonstrates and achieves measurable results and reducing litter. This award speaks
+[00:34:02.560 --> 00:34:07.640]   volumes of Barbara's commitment to advancing the Clean Communities objective and going above and
+[00:34:07.640 --> 00:34:13.600]   beyond to engage the residents in litter abatement activities. The award recognizes the entire Clean
+[00:34:13.600 --> 00:34:19.100]   Communities team at Old Bridge Township for being a valued contributor of the collective mission.
+[00:34:20.740 --> 00:34:24.760]   Barbara, I'd like to present you with this certificate of recognition.
+[00:34:26.660 --> 00:34:34.860]   This is a certificate to commend Barbara Grippe for being chosen by New Jersey Clean Communities
+[00:34:34.860 --> 00:34:41.480]   Council to receive the 2024 Municipal Program Award. Also, this is the award that Barbara received
+[00:34:41.480 --> 00:34:47.100]   in Atlantic City. It was really a big deal. This was through the whole state. She won this award,
+[00:34:47.100 --> 00:34:56.380]   so that's pretty amazing. This is Casey Lenning, our Director of Public Works. He does an amazing
+[00:34:56.380 --> 00:35:02.300]   job we have amazing employees over there also our business administrator is going to present another
+[00:35:02.300 --> 00:35:10.540]   award thank you mayor and thank thank you barbara i was exciting to see you on that stage accepting
+[00:35:10.540 --> 00:35:16.940]   the award uh i didn't realize how big that would be um and what the clean communities program means
+[00:35:16.940 --> 00:35:23.420]   to new jersey so for our municipality to have been chosen is a big deal so thank you barbara
+[00:35:24.140 --> 00:35:28.860]   i also wanted to take a moment to thank all of our groups who volunteer in the clean communities
+[00:35:28.860 --> 00:35:33.820]   program to go out and clean and i would be remiss if we didn't also mention our part our public
+[00:35:33.820 --> 00:35:39.660]   works department uh our men and women who go out there on saturday mornings to assist with the
+[00:35:39.660 --> 00:35:44.380]   safety of those clean communities group who go out and make sure to then pick up all those bags that
+[00:35:44.380 --> 00:35:50.140]   are collected by our teams who sometimes pull tire out of the ocean and lakes and things like that
+[00:35:52.700 --> 00:35:55.360]   So, with great pleasure, I'd like to present this plaque
+[00:35:55.360 --> 00:35:57.860]   to our Director of Public Works, Casey Lenning,
+[00:35:57.860 --> 00:36:00.920]   as a certificate of appreciation for their hard work
+[00:36:00.920 --> 00:36:03.680]   and dedication in the support of the Mayor's Clean Team
+[00:36:03.680 --> 00:36:05.940]   and Clean Communities Program.
+[00:36:10.820 --> 00:36:11.820]   - Thank you so much.
+[00:36:11.820 --> 00:36:12.940]   - Thank you, thank you very much.
+[00:36:12.940 --> 00:36:14.980]   - Thank you, thank you.
+[00:36:17.020 --> 00:36:18.400]   - Can we all slide over?
+[00:36:22.700 --> 00:36:43.220]   thank you I never pass up an opportunity to talk so as the mayor and Anna had mentioned
+[00:36:43.220 --> 00:36:49.340]   Old Bridge was selected out of number one out of 564 townships within the state of New Jersey
+[00:36:49.940 --> 00:36:51.880]   So to us, this is a really big deal.
+[00:36:55.680 --> 00:36:59.600]   Over the years, this program has developed, and Barbara has really taken it to the next level.
+[00:36:59.880 --> 00:37:02.720]   And it's really an honor to work with Barbara every day.
+[00:37:02.800 --> 00:37:04.440]   She's the backbone of this program.
+[00:37:04.880 --> 00:37:07.800]   So there's more than just, you know, sending groups out on the road.
+[00:37:07.800 --> 00:37:11.960]   All the paperwork, the insurance waivers, locating the spots that need to be cleaned,
+[00:37:12.200 --> 00:37:15.540]   and making sure everybody's safe, you know, all is behind the scenes.
+[00:37:16.140 --> 00:37:19.540]   Last year, we had 65 groups participate.
+[00:37:20.100 --> 00:37:24.880]   These are nonprofit organizations within the township, school groups, Boy Scouts, Girl Scouts.
+[00:37:25.380 --> 00:37:28.720]   Any 501c3 organization is eligible.
+[00:37:29.300 --> 00:37:32.640]   So if you want to participate, feel free to check out the recycling website.
+[00:37:33.040 --> 00:37:34.100]   Barbara will get you signed up.
+[00:37:34.680 --> 00:37:38.720]   And I have to thank the mayor, the council for your support.
+[00:37:39.220 --> 00:37:42.460]   I think every council member has been out on a road cleaning up.
+[00:37:42.460 --> 00:37:46.280]   they roll their sleeves up you know with the residents and you know they they see the hard
+[00:37:46.280 --> 00:37:51.860]   work that the public works department puts in and it's really appreciated um i i just have to thank
+[00:37:51.860 --> 00:37:56.420]   barbara again you know barbara does an amazing job i'm going to keep it short you know but uh you
+[00:37:56.420 --> 00:38:00.960]   know i appreciate everybody's support the residents that come out uh at the end of every cleanup we
+[00:38:00.960 --> 00:38:05.500]   ask the the group if they're going to litter anymore and they say no after a couple hours
+[00:38:05.500 --> 00:38:09.180]   of hard work so we appreciate that as well so thank you everybody
+[00:38:09.180 --> 00:38:23.100]   thank you thank you very much we're very very proud of all of our employees but this was a very
+[00:38:23.100 --> 00:38:29.520]   special honor and Barbara has brought a lot to the the whole program she really took it to another
+[00:38:29.520 --> 00:38:37.200]   level and I really think this is such a successful program and we have a great team in place here that
+[00:38:37.200 --> 00:38:47.640]   work together. It's wonderful. Congratulations, Barbara and Casey. Okay. Moving into the body
+[00:38:47.640 --> 00:38:56.660]   of the meeting now, we'll be doing the bill list. Mr. Garcia. Thank you. Good evening. Bill list as
+[00:38:56.660 --> 00:39:08.760]   of March 12, 2024. Accounts payable, March 12, 2024, $1,433,719.69. Payroll, March 1st,
+[00:39:08.760 --> 00:39:22.960]   2024, $1,287,934.48. Payroll overtime, March 1st, 2024, $45,620.36. That's the end of
+[00:39:22.960 --> 00:39:32.320]   report thank you okay move it mr garcia do you have a breakdown of the overtime
+[00:39:36.880 --> 00:39:43.120]   thank you council council president um so we did have a slight uptick in our overtime as council
+[00:39:43.120 --> 00:39:49.120]   person garcia mentioned uh that was due to budget preparation in our finance department as well as
+[00:39:49.120 --> 00:39:55.820]   two snowstorm events on February 13th and 19th for Public Works and Parks and
+[00:39:55.820 --> 00:40:02.140]   Recreation. Our police over time during that time period was 13,062 dollars and
+[00:40:02.140 --> 00:40:10.900]   20 cents, deduct 1,120 dollars and 92 cents, deduct 1,698 dollars and 53 cents
+[00:40:10.900 --> 00:40:16.640]   for eto deduct accreditation zero for a total of ten thousand two hundred and
+[00:40:16.640 --> 00:40:20.380]   forty two dollars and seventy five cents for a total of a hundred and thirty one
+[00:40:20.380 --> 00:40:26.200]   and a half hours and went men and women hours we had no officer on light duty
+[00:40:26.200 --> 00:40:30.820]   and no no one injured as well okay thank you very much do I have a motion
+[00:40:30.820 --> 00:40:35.020]   I'll move it and second okay
+[00:40:35.020 --> 00:40:48.640]   roll call council person Asatouli yes council person Decaro yes council person De Palma yes
+[00:40:48.640 --> 00:40:55.160]   council person Desai yes council person Garcia yes council person Murphy yes council person
+[00:40:55.160 --> 00:41:00.560]   Paschetti yes council vice president Dr. Greenberg-Belle yes and council president Sohar yes
+[00:41:00.560 --> 00:41:07.520]   motion carries okay next is uh ordinances for second reading h1 ordinance establishing the
+[00:41:07.520 --> 00:41:21.980]   municipal budget appropriation limits and cap bank njsa 40a colon 4-45.14 for the calendar year 2024
+[00:41:21.980 --> 00:41:29.200]   okay um council president i need to ask for a motion to carry this uh public hearing to the
+[00:41:29.200 --> 00:41:36.480]   april 9th meeting as to uh the fact that there was not enough time to timely notice the ordinance
+[00:41:36.480 --> 00:41:42.160]   okay uh we required 10 days and we did not have enough time so we're going to move it to the april
+[00:41:42.160 --> 00:41:50.400]   9th budget okay second okay moved by dr greenberg belli second by mr de palma roll call council
+[00:41:50.400 --> 00:41:56.800]   person asatouli yes council person de caro yes council person de palma yes council person desai
+[00:41:56.800 --> 00:42:02.800]   yes council person garcia yes council person murphy yes council person paschetti yes council
+[00:42:02.800 --> 00:42:08.640]   vice president dr greenberg belli yes council president sohar yes nine yeses okay next will
+[00:42:08.640 --> 00:42:15.040]   be our consent agenda i'd like to get a motion and a second and then i will ask for separations
+[00:42:15.920 --> 00:42:21.440]   second okay moved by dr greenberg belli second by mr murphy
+[00:42:23.920 --> 00:42:27.840]   Councilperson Asatouli, any items removed from the consent?
+[00:42:28.080 --> 00:42:28.860]   Nope, none.
+[00:42:29.160 --> 00:42:29.720]   Councilperson DeCaro?
+[00:42:30.220 --> 00:42:30.780]   No, thank you.
+[00:42:31.160 --> 00:42:32.280]   Councilperson DePalma?
+[00:42:32.420 --> 00:42:32.980]   No, thank you.
+[00:42:33.280 --> 00:42:34.360]   Councilperson Desai?
+[00:42:34.820 --> 00:42:35.120]   Yes.
+[00:42:36.340 --> 00:42:37.580]   Any items removed?
+[00:42:37.580 --> 00:42:38.160]   No, no, no.
+[00:42:38.220 --> 00:42:38.420]   Okay.
+[00:42:38.520 --> 00:42:39.220]   Anything said no?
+[00:42:39.360 --> 00:42:39.480]   Okay.
+[00:42:39.680 --> 00:42:40.400]   Councilperson Garcia?
+[00:42:40.720 --> 00:42:41.260]   None, thank you.
+[00:42:41.520 --> 00:42:42.440]   Councilperson Murphy?
+[00:42:42.760 --> 00:42:43.320]   No, thank you.
+[00:42:43.600 --> 00:42:44.720]   Councilperson Paschetti?
+[00:42:44.860 --> 00:42:45.940]   No separations, thank you.
+[00:42:46.120 --> 00:42:47.920]   Council Vice President Dr. Greenberg-Belli?
+[00:42:48.100 --> 00:42:48.720]   No, thank you.
+[00:42:48.920 --> 00:42:50.040]   And Council President Sohar?
+[00:42:50.160 --> 00:42:51.180]   No, none, thank you.
+[00:42:51.780 --> 00:42:56.980]   roll call on the full adoption of the full consent agenda councilperson as a tool yes
+[00:42:57.540 --> 00:43:04.420]   councilperson de caro councilperson de palma yes councilperson desai yes councilperson
+[00:43:04.420 --> 00:43:10.900]   garcia yes councilperson murphy yes councilperson paschetti yes council vice president dr greenberg
+[00:43:10.900 --> 00:43:17.540]   belly yes council president sohar yes nine yeses okay report of the township clerk i have no report
+[00:43:17.540 --> 00:43:17.960]   Okay.
+[00:43:18.500 --> 00:43:19.920]   What is the township attorney?
+[00:43:20.160 --> 00:43:21.520]   It's the same, Madam President, report.
+[00:43:21.860 --> 00:43:22.320]   Okay.
+[00:43:22.480 --> 00:43:24.920]   And then our administrative report.
+[00:43:25.440 --> 00:43:27.140]   Thank you, Council President Sohar.
+[00:43:28.180 --> 00:43:33.300]   First, the 2024 Middlesex County Paper Shred event will be held at the Township Municipal
+[00:43:33.300 --> 00:43:36.940]   Complex on Sunday, March 24th from 9 a.m. to 12 p.m.
+[00:43:37.140 --> 00:43:41.940]   This event is open to all Middlesex County residents and will be held red or shine.
+[00:43:42.440 --> 00:43:45.780]   Please visit oldbridge.com slash recycling for more information.
+[00:43:46.840 --> 00:43:52.300]   Middlesex County will hold a Household Hazardous Waste Drop-Off Day on Sunday, March 17th,
+[00:43:52.300 --> 00:43:58.900]   from 8 a.m. to 2 p.m. at Middlesex College, located at 2600 Woodbridge Avenue in Edison Township.
+[00:43:59.260 --> 00:44:06.560]   This service is open to all county residents, and for more information, please visit MiddlesexCountyNJ.gov.
+[00:44:07.740 --> 00:44:13.640]   Registration is now open for the Mayor's Health and Wellness 5K Race, Honoring Our Hometown Heroes.
+[00:44:13.800 --> 00:44:15.900]   It will be held on Saturday, April 20th.
+[00:44:16.400 --> 00:44:17.840]   The race will start and finish
+[00:44:17.840 --> 00:44:19.680]   at the Old Bridge Municipal Building.
+[00:44:19.680 --> 00:44:20.740]   In addition to the race,
+[00:44:20.740 --> 00:44:22.260]   there will be a health and wellness fair
+[00:44:22.260 --> 00:44:25.100]   where residents can take advantage of free giveaways
+[00:44:25.100 --> 00:44:28.240]   and healthy, helpful tips from local sponsors.
+[00:44:28.240 --> 00:44:30.560]   For more information and to register,
+[00:44:30.560 --> 00:44:33.580]   please visit runsignup.com
+[00:44:33.580 --> 00:44:36.540]   and just look for Old Bridge Township Race.
+[00:44:36.540 --> 00:44:40.000]   Old Bridge Township recognizes Women History Month.
+[00:44:40.000 --> 00:44:42.020]   Women's History Month is a dedicated time
+[00:44:42.020 --> 00:44:44.040]   to celebrate and honor the achievements
+[00:44:44.040 --> 00:44:46.940]   and contributions of women throughout history.
+[00:44:46.940 --> 00:44:49.720]   It serves as a reminder of the resilience, courage,
+[00:44:49.720 --> 00:44:52.020]   and accomplishments of women in various fields,
+[00:44:52.020 --> 00:44:55.940]   including science, politics, literature, and activism.
+[00:44:55.940 --> 00:44:57.860]   It is a time to recognize the progress
+[00:44:57.860 --> 00:44:59.500]   made toward gender equality
+[00:44:59.500 --> 00:45:01.240]   and to acknowledge the ongoing efforts
+[00:45:01.240 --> 00:45:03.140]   to ensure that women's voices are heard
+[00:45:03.140 --> 00:45:04.980]   and their stories are remembered.
+[00:45:04.980 --> 00:45:08.600]   It gives me great pleasure to serve under Mayor Walker
+[00:45:08.600 --> 00:45:13.120]   and to have a council filled of strong women and leaders.
+[00:45:14.040 --> 00:45:22.660]   And also several of our directors and department heads, including our engineer, our CFO, our
+[00:45:22.660 --> 00:45:27.900]   township planner, our clerk, and many, many of our employees, managers, and all of our
+[00:45:27.900 --> 00:45:28.460]   women employees.
+[00:45:28.620 --> 00:45:30.580]   We are grateful and thankful for all their service.
+[00:45:35.000 --> 00:45:39.080]   And finally, I would just like to say happy Ramadan to all of those who celebrate.
+[00:45:39.080 --> 00:45:41.260]   We have several employees that do observe the holiday.
+[00:45:41.900 --> 00:45:46.920]   The holidays started yesterday and will last a month, so happy Ramadan to those that celebrate.
+[00:45:46.920 --> 00:45:47.920]   Thank you.
+[00:45:47.920 --> 00:45:49.700]   Thank you very much, Anna.
+[00:45:49.700 --> 00:45:53.460]   Does any council member have a question or a comment for Anna?
+[00:45:53.460 --> 00:45:55.560]   Yes, Mr. Desai, you're going to move it?
+[00:45:55.560 --> 00:45:56.560]   Second.
+[00:45:56.560 --> 00:45:57.560]   Okay, anyone had a question?
+[00:45:57.560 --> 00:45:58.560]   No?
+[00:45:58.560 --> 00:45:59.560]   Okay, move by Mr. Desai.
+[00:45:59.560 --> 00:46:00.560]   Second.
+[00:46:00.560 --> 00:46:03.520]   Okay, seconded by Mr. Paschetti.
+[00:46:03.520 --> 00:46:08.280]   Roll call on the acceptance of the administrative report.
+[00:46:08.280 --> 00:46:09.280]   Councilperson Asatouli.
+[00:46:09.280 --> 00:46:10.280]   Yes.
+[00:46:10.280 --> 00:46:11.280]   Councilperson DiCaro.
+[00:46:11.280 --> 00:46:11.280]   Yes.
+[00:46:11.280 --> 00:46:12.900]   Councilperson De Palma. Yes.
+[00:46:13.060 --> 00:46:14.600]   Councilperson Desai. Yes.
+[00:46:14.780 --> 00:46:16.260]   Councilperson Garcia. Yes.
+[00:46:16.440 --> 00:46:18.080]   Councilperson Murphy. Yes.
+[00:46:18.320 --> 00:46:19.820]   Councilperson Pascati. Yes.
+[00:46:20.180 --> 00:46:22.560]   CouncilVicePresident Dr. Greenberg-Bellet. Yes.
+[00:46:22.680 --> 00:46:24.160]   CouncilPresident Sohar. Yes.
+[00:46:24.420 --> 00:46:25.800]   Nine yeses. Thank you again.
+[00:46:26.500 --> 00:46:33.700]   Okay. Next will be public comment on any subject matter for a maximum period of three minutes.
+[00:46:34.200 --> 00:46:39.500]   The public comment portion of our meeting is to allow the public to bring to the council's attention their concerns or comments.
+[00:46:39.640 --> 00:46:43.400]   This section is open for any topic or items in the Consent Agenda.
+[00:46:43.600 --> 00:46:47.800]   In accordance with NJSA 10, 4-12A and the Old Bridge Rules of Council,
+[00:46:47.900 --> 00:46:51.640]   the Council asks the public to limit their comments to three minutes or less.
+[00:46:52.000 --> 00:46:55.420]   Only one member of the public shall approach to speak to Council at a time.
+[00:46:55.760 --> 00:46:58.580]   The Council will respect the public's time by refraining from any comment
+[00:46:58.580 --> 00:47:00.800]   until the Speaker has finished with their allotted time.
+[00:47:01.160 --> 00:47:04.000]   It should be further noted that the public comment portion of our meeting
+[00:47:04.000 --> 00:47:06.480]   is not structured as a question and answer section.
+[00:47:06.740 --> 00:47:09.520]   If a member of the public has questions they seek answers to
+[00:47:09.520 --> 00:47:13.660]   An appointment can be made with the corresponding department's office during regular business hours.
+[00:47:14.020 --> 00:47:17.380]   The township clerk will regulate the time during the comment portion of your meeting.
+[00:47:17.760 --> 00:47:24.320]   We do ask that when you come up to the microphone, just please state whether you are a resident of Old Bridge and no name or address, please.
+[00:47:26.020 --> 00:47:28.460]   So good evening.
+[00:47:28.980 --> 00:47:34.100]   Good evening. I'm a resident of Old Bridge. I'm also a parent and a grandparent.
+[00:47:35.040 --> 00:47:40.800]   Prop 5756 was rescinded because it was denying parents their right to know what was taking
+[00:47:40.800 --> 00:47:42.860]   place regarding their children in school.
+[00:47:43.460 --> 00:47:44.960]   It was about parents' rights.
+[00:47:45.240 --> 00:47:46.260]   How could you miss it?
+[00:47:46.580 --> 00:47:49.160]   It was all over Old Bridge this past election cycle.
+[00:47:49.160 --> 00:47:53.040]   When the new school board members were candidates, they spoke about it all the time.
+[00:47:53.720 --> 00:47:54.900]   Didn't you get the message?
+[00:47:55.620 --> 00:48:00.520]   Therefore, I propose a resolution to protect children who are deaf, children who are blind,
+[00:48:01.000 --> 00:48:04.060]   children who have autism, children who have Down syndrome,
+[00:48:04.600 --> 00:48:10.380]   children who have cerebral palsy, children who have muscular dystrophy,
+[00:48:10.860 --> 00:48:13.320]   children who are overweight, children who are underweight,
+[00:48:13.680 --> 00:48:18.000]   children who have cancer, children who are diabetic, children who are adopted.
+[00:48:18.000 --> 00:48:22.260]   I apologize if I missed any children with other handicaps or illnesses
+[00:48:22.260 --> 00:48:24.760]   and for those children who have none of the above.
+[00:48:25.140 --> 00:48:27.800]   In short, all children must be protected.
+[00:48:28.300 --> 00:48:29.580]   Stop being a divider.
+[00:48:30.040 --> 00:48:32.840]   There is enough division going on already.
+[00:48:32.840 --> 00:48:34.240]   Stop feeding it.
+[00:48:34.240 --> 00:48:37.000]   There are laws against discrimination.
+[00:48:37.000 --> 00:48:38.900]   Protect all children.
+[00:48:38.900 --> 00:48:41.260]   And just one other thing, you have a wonderful police
+[00:48:41.260 --> 00:48:42.160]   department.
+[00:48:42.160 --> 00:48:45.320]   I think I'm on their speed dial.
+[00:48:45.320 --> 00:48:48.300]   And also, Mr. Desai, maybe someday you'll
+[00:48:48.300 --> 00:48:51.580]   help me find the Republicans who are in Governor Phil Murphy's
+[00:48:51.580 --> 00:48:52.900]   administration.
+[00:48:52.900 --> 00:48:54.160]   Thank you for your time.
+[00:48:58.220 --> 00:49:03.740]   there anyone else in the audience who wishes to be heard this evening? Good
+[00:49:03.740 --> 00:49:11.120]   evening. Good evening, my name is Dorothy Daly and I'm here. Oh okay, okay well it
+[00:49:11.120 --> 00:49:16.400]   doesn't really matter anyhow. Okay, I'm here on regards to our road which is Joy
+[00:49:16.400 --> 00:49:21.340]   Lane in Old Bridge. We have been residents in this township for 80 years. My
+[00:49:21.340 --> 00:49:26.840]   parents bought a house on Marshead Drive and we bought a house on Joy Lane. Now
+[00:49:26.840 --> 00:49:33.080]   our road is a disgusting disgrace and it's a paper road that we are willing to
+[00:49:33.080 --> 00:49:38.180]   pay give it our part of the road to the township the township does not want to
+[00:49:38.180 --> 00:49:43.340]   keep on maintaining it now the township has maintained it for 50 years now if
+[00:49:43.340 --> 00:49:49.140]   somebody gets hurt hurt on there there's a liability for township and it's
+[00:49:49.140 --> 00:49:54.560]   really it's very big potholes and I don't know there's a similar there was a
+[00:49:54.560 --> 00:50:01.120]   a similar road our road like a paper road and they had their road paved and we didn't i'm looking
+[00:50:01.120 --> 00:50:06.980]   for you know like why was their road paved and our road wasn't now we pay taxes just like everybody
+[00:50:06.980 --> 00:50:13.940]   else i'm not asking for a handout because i i give to the township and stuff i just want it done
+[00:50:13.940 --> 00:50:20.720]   because it's a hazard to our cars to our children and that's what i'm here for you know and i i
+[00:50:20.720 --> 00:50:28.160]   think that our township should, you know, the chief of police said safety. The girl Barbara said
+[00:50:28.160 --> 00:50:33.720]   safety. Everybody's talking about safety. Our road is a hazard to everybody that comes down the way.
+[00:50:33.720 --> 00:50:41.360]   My father was 88 years old. We had a call emergency for my dad. Yeah, that's your time, ma'am.
+[00:50:41.600 --> 00:50:44.780]   - Oh, okay, okay, thank you for listening.
+[00:50:44.780 --> 00:50:45.860]   - I'll keep talking.
+[00:50:48.380 --> 00:50:50.640]   - All right, well, we have concerns,
+[00:50:50.640 --> 00:50:54.140]   and if you, we will get back to you, okay?
+[00:50:58.760 --> 00:50:59.740]   - First, it's really great,
+[00:50:59.740 --> 00:51:01.300]   you finally have a chief of police.
+[00:51:01.300 --> 00:51:02.460]   Thank you very much, Mayor,
+[00:51:02.460 --> 00:51:04.200]   for appointing a chief, finally.
+[00:51:05.100 --> 00:51:07.760]   Not finally for you, but finally in general.
+[00:51:07.760 --> 00:51:09.780]   That said, I actually do know Joy Lane,
+[00:51:09.780 --> 00:51:13.680]   because my friend Martha and Joe Kasisa, 69 Joy Lane,
+[00:51:13.680 --> 00:51:16.160]   I worked for them for many, many years, party ponies,
+[00:51:16.160 --> 00:51:17.580]   and I can tell you the potholes
+[00:51:17.580 --> 00:51:19.200]   are bigger than the ponies were.
+[00:51:19.200 --> 00:51:21.700]   So it would be really good if you guys could get on it,
+[00:51:21.700 --> 00:51:23.340]   that's for sure.
+[00:51:23.340 --> 00:51:25.920]   But I am actually here because I'm wondering
+[00:51:25.920 --> 00:51:29.360]   what's going on with the person that you hired
+[00:51:29.360 --> 00:51:32.580]   to lower our rates and get us electric rates
+[00:51:32.580 --> 00:51:36.180]   that were going to be environmentally,
+[00:51:36.180 --> 00:51:38.540]   that you were looking for cleaner solutions.
+[00:51:38.540 --> 00:51:40.140]   this was something that was negotiated.
+[00:51:40.140 --> 00:51:45.140]   It was voted on, it was voted by the people in the township.
+[00:51:45.140 --> 00:51:48.200]   You guys appointed somebody well over a year ago,
+[00:51:48.200 --> 00:51:49.960]   and we haven't heard anything.
+[00:51:49.960 --> 00:51:51.960]   And this is like two years in the running,
+[00:51:51.960 --> 00:51:55.960]   and so I'm kind of wondering, what's the problem?
+[00:51:58.980 --> 00:52:02.960]   - We were the contract, we're working with the vendor,
+[00:52:02.960 --> 00:52:05.540]   with the contract for him to get out the necessary bid,
+[00:52:05.540 --> 00:52:07.800]   So we didn't forget about it, believe me.
+[00:52:10.300 --> 00:52:13.780]   Kate and I communicate with him, so we have to finalize with him
+[00:52:13.780 --> 00:52:17.220]   so that we can get the necessary information out on that.
+[00:52:17.220 --> 00:52:21.780]   I mean, just so you know, the township already takes advantage of this plan, right?
+[00:52:22.100 --> 00:52:22.680]   We know this.
+[00:52:23.440 --> 00:52:27.020]   So I'm just pointing this out to you guys.
+[00:52:27.300 --> 00:52:30.840]   So it shouldn't be rocket science for the person to do it.
+[00:52:31.700 --> 00:52:38.000]   And that really is it, other than the fact that I think that it would be really nice to see you guys make nice comments
+[00:52:38.000 --> 00:52:42.980]   and make nice on the council instead of being rude to a lot of the council people,
+[00:52:43.460 --> 00:52:46.420]   for the people who don't even look up when we're talking to them.
+[00:52:46.940 --> 00:52:47.880]   Thank you very much.
+[00:52:49.400 --> 00:52:53.120]   Is there anyone else who wishes to be heard this evening in the public?
+[00:52:54.500 --> 00:52:55.980]   Okay. No? Okay.
+[00:52:55.980 --> 00:53:00.440]   See, no hands. I'll close public, and I'll go to council comments.
+[00:53:01.700 --> 00:53:20.600]   Yeah, I was excited to see the police department here today, and we're the fourth, and to everyone
+[00:53:20.600 --> 00:53:27.240]   watching at home, I just want to say thank you, and by the way, we're top five, safest
+[00:53:27.240 --> 00:53:35.180]   town in all of New Jersey so I just okay that's all right so it's okay it's all
+[00:53:35.180 --> 00:53:37.920]   good don't worry about it I just want to say thank you to the police department
+[00:53:37.920 --> 00:53:43.140]   and Public Works and all that you guys do um really make this town something
+[00:53:43.140 --> 00:53:47.180]   special so just want to say thank you man
+[00:53:51.360 --> 00:54:19.480]   Councilperson DeCaro. Thanks, Kate. First I want to say, wow, what an exciting, exciting evening it was tonight. I just want to extend my congratulations to Chief Montagna for clearly having an amazing following and everyone seemed to be clearly very, very happy that he was chosen as police chief.
+[00:54:19.480 --> 00:54:23.960]   I want to thank Mayor Walker for making the decision and getting that done.
+[00:54:24.040 --> 00:54:27.620]   It seems like you really made a great decision, so thank you for that.
+[00:54:28.240 --> 00:54:29.280]   It's a wonderful thing.
+[00:54:30.380 --> 00:54:33.520]   Also, congratulations to Barbara Grape and to Casey.
+[00:54:33.720 --> 00:54:43.320]   You guys do an amazing job, and I have definitely been out there picking up garbage, you know, doing that road work.
+[00:54:43.400 --> 00:54:45.460]   And the guys that you have out there, they're so great.
+[00:54:45.820 --> 00:54:47.340]   You know, they keep everybody safe.
+[00:54:47.340 --> 00:54:51.660]   they make sure that we're all protected in the side of the road and you know they do a great job
+[00:54:51.660 --> 00:54:58.860]   so thank you guys it's a wonderful program that old bridge has um also um just real quick just
+[00:54:58.860 --> 00:55:04.140]   with regard to the resolution that i talked about last uh last meeting um i just want to
+[00:55:06.460 --> 00:55:12.380]   it was approached a little bit quickly and and whatnot so what i did is i sent an email and i
+[00:55:12.380 --> 00:55:21.360]   appreciate the response Anna and Council President so far I appreciate you guys responding and I know
+[00:55:21.360 --> 00:55:28.240]   that our attorney Mark is going to review it and I would love to see something done you know I'd
+[00:55:28.240 --> 00:55:34.280]   love to sit down and work with you guys for the wording whatever you know Pride Month is in June
+[00:55:34.280 --> 00:55:40.140]   so we have plenty of time you know and it's all about just making everyone feel good so I appreciate
+[00:55:40.140 --> 00:55:46.620]   you guys looking into that and uh and that's that and uh the only other thing i have to say is
+[00:55:46.620 --> 00:55:53.180]   happy ramadan uh to those that celebrate and also we have saint patrick's day coming up soon so
+[00:55:53.180 --> 00:55:58.040]   happy saint patrick's day to everyone i am not wearing green today but i do have green nail polish
+[00:55:58.040 --> 00:56:04.580]   so i am celebrating so i'm wearing green all the time but um and that's it thank you all
+[00:56:04.580 --> 00:56:11.960]   councilperson de palma thank you uh again i would like to congratulate our new chiefs
+[00:56:11.960 --> 00:56:16.940]   uh montagna i look forward to working with him and the rest of the police department in the years
+[00:56:16.940 --> 00:56:24.020]   to come to continue to keep the community um safe i also wanted to thank our former acting chief
+[00:56:24.020 --> 00:56:32.580]   captain fritz for for his time as chief he was the acting chief for for quite some time uh and i
+[00:56:32.580 --> 00:56:37.260]   wanted to thank him for always being available to me when I had to pester him with questions and
+[00:56:37.260 --> 00:56:41.360]   concerns that he had, and thank him very much for his professionalism through this time.
+[00:56:43.620 --> 00:56:48.700]   Congratulations to Barbara. I know Barbara personally. She does take a lot of this stuff
+[00:56:48.700 --> 00:56:52.860]   extremely seriously. She takes it to heart. She believes in everything she does, and it's a
+[00:56:52.860 --> 00:56:58.980]   wonderful award that she received, and I'm very happy to see her get it. St. Patrick's Day, as
+[00:56:58.980 --> 00:57:01.400]   And Councilwoman DeCaro said, please, everyone be safe.
+[00:57:01.840 --> 00:57:07.820]   I'm going to break my promise and not talk about driving safely on the roads, Dr. Greenberg.
+[00:57:07.980 --> 00:57:11.620]   But please, if you're out there this weekend, please drive safe.
+[00:57:12.040 --> 00:57:12.600]   Take an Uber.
+[00:57:13.220 --> 00:57:14.240]   Take a car service.
+[00:57:14.380 --> 00:57:15.880]   Get a designated driver.
+[00:57:16.040 --> 00:57:16.900]   Stay off the road.
+[00:57:16.900 --> 00:57:24.940]   If you are out having a good time, please, you know, for the safety of yourself, for the goodness of your family and other people's families, just be safe.
+[00:57:25.500 --> 00:57:28.580]   And everyone that is celebrating Happy Ramadan,
+[00:57:28.580 --> 00:57:32.220]   this week marked the start of the Holy Month.
+[00:57:32.220 --> 00:57:34.320]   So I just wanted to wish everyone celebrating
+[00:57:34.320 --> 00:57:36.280]   a month of peace and prosperity.
+[00:57:36.280 --> 00:57:39.020]   And that's all, thank you.
+[00:57:39.020 --> 00:57:40.500]   - Councilperson Desai.
+[00:57:42.620 --> 00:57:46.120]   - First, my congratulations to our new chief,
+[00:57:46.120 --> 00:57:51.120]   Mr. Montagana, and also the Public Works Department
+[00:57:51.380 --> 00:57:53.600]   for winning the award.
+[00:57:53.600 --> 00:57:58.680]   And Old Bridge has a habit to get this kind of award.
+[00:57:58.680 --> 00:58:02.520]   In last few years, we have received, as I recall,
+[00:58:02.520 --> 00:58:06.840]   I think there was a finance department
+[00:58:06.840 --> 00:58:09.040]   received the award at the state level.
+[00:58:09.040 --> 00:58:17.100]   So Old Bridge is good in getting the award from the state.
+[00:58:17.100 --> 00:58:22.880]   Now, last week, last Sunday, we lost one hour of the sleep.
+[00:58:22.880 --> 00:58:31.640]   But what we are going to gain, one or two-hour extra daylight saving in the evening for six months.
+[00:58:32.180 --> 00:58:35.680]   So you have to give something to gain something.
+[00:58:35.680 --> 00:58:45.520]   So we lost one hour of sleep, but we are going to get two hours every day in the evening for six months.
+[00:58:46.420 --> 00:58:50.660]   And that is the sign of spring is just around the corner.
+[00:58:52.160 --> 00:58:59.920]   And as we all already experienced, the weather is getting warmer,
+[00:58:59.920 --> 00:59:04.400]   and I hope everybody will enjoy the coming spring.
+[00:59:06.480 --> 00:59:17.560]   I want to wish happy Ramadan to all Muslim who lives in this town and this county and this country.
+[00:59:18.720 --> 00:59:22.920]   Also, there are lots of green.
+[00:59:23.220 --> 00:59:27.180]   I did not have a green, but St. Patrick's Day.
+[00:59:27.600 --> 00:59:29.140]   Happy St. Patrick's Day.
+[00:59:29.140 --> 00:59:34.200]   I don't drink, otherwise I would join to drink the green beer.
+[00:59:37.200 --> 00:59:43.060]   So, everybody, please be safe and enjoy the spring.
+[00:59:43.780 --> 00:59:44.420]   Thank you.
+[00:59:45.760 --> 00:59:47.020]   Councilperson Garcia.
+[00:59:47.840 --> 00:59:48.400]   Thank you.
+[00:59:48.720 --> 00:59:50.640]   I'll have a drink for you.
+[00:59:50.680 --> 00:59:51.100]   How's that?
+[00:59:52.420 --> 00:59:53.600]   I'll have two drinks.
+[00:59:54.340 --> 00:59:57.440]   And we should keep daylight savings in effect forever.
+[00:59:57.700 --> 00:59:58.740]   I think it's a great thing.
+[01:00:00.020 --> 01:00:03.600]   I also want to thank, congratulate the new chief.
+[01:00:03.960 --> 01:00:05.120]   Couldn't ask for a better guy.
+[01:00:05.860 --> 01:00:09.600]   I mean, I've known Tom for the past, chief Montagno, I should say,
+[01:00:09.760 --> 01:00:12.580]   for the past couple years, and I tell you, he's a great guy.
+[01:00:12.700 --> 01:00:14.760]   So I'm happy the guys like him.
+[01:00:15.080 --> 01:00:17.340]   I want to thank the mayor, everybody involved, and Anna.
+[01:00:17.760 --> 01:00:19.960]   Everybody involved because they picked a great person.
+[01:00:20.280 --> 01:00:20.900]   So thank you.
+[01:00:21.720 --> 01:00:24.300]   As well, the ex-chief, Don.
+[01:00:24.380 --> 01:00:27.300]   I've gotten to know Don for the past year and a half or whatever it was.
+[01:00:27.860 --> 01:00:31.420]   And like Councilman De Palma said, he was a good guy.
+[01:00:31.460 --> 01:00:32.340]   I liked him as well.
+[01:00:32.700 --> 01:00:33.560]   He was always attentive.
+[01:00:33.680 --> 01:00:34.900]   Every time I can always call him.
+[01:00:35.300 --> 01:00:37.780]   So I wish him nothing but good luck going forward.
+[01:00:37.900 --> 01:00:39.060]   I'm not sure what his plans are.
+[01:00:39.380 --> 01:00:41.940]   So I want to thank him as well because he was a good guy.
+[01:00:43.360 --> 01:00:54.900]   I also, earlier, we had a moment of silence for the gentleman that was here, as well of all the other, you know, victims of COVID, unfortunately.
+[01:00:55.880 --> 01:00:57.800]   I worked with Jim. His name is Jim.
+[01:00:58.360 --> 01:01:00.600]   Jim was a cop. I worked in Jersey City with him.
+[01:01:00.640 --> 01:01:01.460]   He was a good man.
+[01:01:02.080 --> 01:01:08.060]   I didn't know his wife, but his mission is, because he's been an old bridge resident for probably 40 years,
+[01:01:08.640 --> 01:01:11.740]   and he's been on me for two years now to get this thing going.
+[01:01:12.400 --> 01:01:13.340]   And we've been trying.
+[01:01:13.560 --> 01:01:15.420]   It just finally came to fruition.
+[01:01:15.540 --> 01:01:17.160]   I'm happy to make a thank you as well.
+[01:01:17.860 --> 01:01:19.420]   This means so much to Jim.
+[01:01:19.460 --> 01:01:21.540]   I get chills thinking about it because Jim's a good guy.
+[01:01:22.000 --> 01:01:23.700]   It just means so much to him.
+[01:01:23.740 --> 01:01:27.140]   So I want to thank everybody involved for giving him that moment
+[01:01:27.140 --> 01:01:29.920]   and all the residents that we've lost to COVID.
+[01:01:30.840 --> 01:01:31.880]   It's heartfelt.
+[01:01:32.180 --> 01:01:33.980]   It's just a horrible disease.
+[01:01:34.520 --> 01:01:36.260]   So I want to thank the mayor again.
+[01:01:36.260 --> 01:01:37.180]   So thank you for that.
+[01:01:39.680 --> 01:01:42.140]   St. Pat's Day, like the councilman said,
+[01:01:42.260 --> 01:01:48.760]   promises enjoy don't drink or drink and don't drive whatever case may be and those celebrating
+[01:01:48.760 --> 01:01:55.020]   uh ramadan happy ramadan to you guys your family and that's uh it's pretty much all i have so thank
+[01:01:55.020 --> 01:02:02.260]   you i would just like to say that we are working on a proclamation for the victims of covid and
+[01:02:02.260 --> 01:02:05.300]   we're also going to have a plaque at the new market trail here.
+[01:02:10.820 --> 01:02:12.160]   Councilperson Murphy.
+[01:02:12.740 --> 01:02:13.260]   Yes.
+[01:02:13.380 --> 01:02:16.300]   First of all, I'd like to thank Tom.
+[01:02:16.900 --> 01:02:19.340]   I congratulate Tommy Metagno.
+[01:02:19.480 --> 01:02:20.520]   He's a great person.
+[01:02:20.620 --> 01:02:21.560]   I've known him for years.
+[01:02:22.300 --> 01:02:24.140]   And St. Patrick's Day is coming up.
+[01:02:24.680 --> 01:02:25.980]   I probably won't drink.
+[01:02:27.340 --> 01:02:29.040]   But what I do want to say,
+[01:02:30.240 --> 01:02:36.000]   When I was on the MUA, I served on it for 45 years.
+[01:02:36.000 --> 01:02:38.640]   At that time, when I became superintendent,
+[01:02:38.640 --> 01:02:44.520]   I told the people, consider Joy Lane a public road.
+[01:02:44.520 --> 01:02:45.960]   And they fixed potholes.
+[01:02:45.960 --> 01:02:47.700]   They did everything.
+[01:02:47.700 --> 01:02:49.680]   And I'm sorry you called me.
+[01:02:49.680 --> 01:02:50.940]   I mean, I'm not sorry you called me.
+[01:02:50.940 --> 01:02:51.500]   I went out.
+[01:02:51.500 --> 01:02:52.320]   I looked at the road.
+[01:02:52.320 --> 01:02:53.200]   It was horrible.
+[01:02:53.200 --> 01:02:54.840]   I spoke to the engineer.
+[01:02:54.840 --> 01:02:58.800]   She said that she offered you some different options
+[01:02:58.800 --> 01:03:01.140]   to become a public road.
+[01:03:01.140 --> 01:03:02.360]   They didn't-- anyway.
+[01:03:02.360 --> 01:03:05.360]   What I want to do right now, I'd like to make a motion
+[01:03:05.360 --> 01:03:08.800]   that we make that road public, and the township takes care of it.
+[01:03:20.800 --> 01:03:24.040]   So Mr. Murphy, I think there's a lot of issues
+[01:03:24.040 --> 01:03:28.820]   associated with that particular Paper Street,
+[01:03:28.820 --> 01:03:32.020]   which my understanding is it goes back a number of years,
+[01:03:32.020 --> 01:03:34.780]   and the same request had been made over a number of years
+[01:03:34.780 --> 01:03:40.080]   as well, relative to that, the Joy Lane.
+[01:03:40.080 --> 01:03:44.000]   That being said, I know Nicole and prior engineers
+[01:03:44.000 --> 01:03:47.960]   have reviewed and examined the same issue.
+[01:03:47.960 --> 01:03:52.660]   So, you know, and again, it's my understanding
+[01:03:52.660 --> 01:03:55.800]   that it wasn't regularly maintained by the township.
+[01:03:55.800 --> 01:03:57.900]   There were times, I think, when-- because it's stone,
+[01:03:57.900 --> 01:04:01.240]   I think-- that there would be some stone put on the road
+[01:04:01.240 --> 01:04:03.160]   as an accommodation.
+[01:04:03.160 --> 01:04:05.560]   And there may have been some snow removal.
+[01:04:05.560 --> 01:04:07.720]   But it's clearly not a township road.
+[01:04:07.720 --> 01:04:09.940]   And just like any other-- and unfortunately,
+[01:04:09.940 --> 01:04:11.340]   how it was built, I'm not sure.
+[01:04:11.340 --> 01:04:13.760]   I mean, it's kind of-- the whole area is kind of strange.
+[01:04:13.760 --> 01:04:15.460]   It looks like there was probably one property owner
+[01:04:15.460 --> 01:04:19.360]   at one time who just cut up the lots and then bobbed over time
+[01:04:19.360 --> 01:04:22.420]   without getting a real street put in.
+[01:04:22.420 --> 01:04:28.280]   And then, like any other municipal, to the extent that a road becomes a municipal roadway,
+[01:04:28.720 --> 01:04:34.360]   there's certain conditions or requirements that need to be met, notably the width of
+[01:04:34.360 --> 01:04:40.060]   the road, and then the condition, whether or not it even can meet a public road, I'm
+[01:04:40.060 --> 01:04:46.420]   not even sure, and then proceeding, whether or not, given the condition of the town, that's
+[01:04:46.420 --> 01:04:50.380]   something the township can do, because the other thing you have to determine is if there
+[01:04:50.380 --> 01:04:56.140]   other encroachments in the area where the road would be just because there's a people have used
+[01:04:56.140 --> 01:05:00.140]   it as a drive i should say i'm not sure if it's ever been surveyed so you need to know all that
+[01:05:00.140 --> 01:05:05.820]   information as well right i understand it could be taxpayers but there's legal ramifications to
+[01:05:05.820 --> 01:05:12.780]   actions and then and then ultimately and this is something relative to actions taken um it
+[01:05:12.780 --> 01:05:17.820]   wouldn't be a resolution anyway ultimately would be required ordinance and then and then there's
+[01:05:17.820 --> 01:05:21.660]   steps that have to be taken relative to that.
+[01:05:21.660 --> 01:05:28.140]   So that wouldn't be the appropriate process, if the township were interested in doing it.
+[01:05:28.140 --> 01:05:32.320]   It certainly would require a study by the engineering department, and then it may even
+[01:05:32.320 --> 01:05:38.920]   require a survey to see what encroachments, if then you're out there.
+[01:05:38.920 --> 01:05:44.420]   It even appears as if the MUA -- there's an MUA drive, and it may be something that the
+[01:05:44.420 --> 01:05:53.160]   the MUA have used over time, because on a survey that I've seen, it showed as if there's
+[01:05:53.160 --> 01:06:00.100]   MUA property behind those lots, is my understanding as well, and it may have been a drive that
+[01:06:00.100 --> 01:06:03.600]   MUA used, and over time, other property owners developed it as well.
+[01:06:03.600 --> 01:06:10.920]   So there are a lot of legal issues associated with that area, and the proper course wouldn't
+[01:06:10.920 --> 01:06:16.040]   BE A MOTION WHICH AGAIN YOU WOULDN'T NECESSARILY ULTIMATELY NEED TO BE AN ORDINANCE BUT I
+[01:06:16.040 --> 01:06:22.600]   THINK THE ITEMS HAVE TO BE STUDIED FIRST BY ENGINEERING AND THEN MOVING FORWARD TO FIGURE OUT
+[01:06:22.600 --> 01:06:29.160]   WHAT WHAT ACTUALLY IS OUT THERE WHO OWNS WHAT AND THEN AND THEN MAKE THE STEP FORWARD AS TO WHETHER
+[01:06:29.160 --> 01:06:32.760]   OR NOT IT NEEDS TO BE IMPROVED OR WILL BE IMPROVED IF THE TANGER WILL ACCEPT IT.
+[01:06:32.760 --> 01:06:59.120]   This is comment time for the council, if you want after to talk about it you could go and
+[01:06:59.120 --> 01:07:02.340]   talk about it with the ladies.
+[01:07:02.760 --> 01:07:12.440]   No, of course, but what it is, at this particular time, this is time for comments.
+[01:07:12.440 --> 01:07:18.280]   He made his comment, the lawyer explained, excuse me, excuse me, you were just talking
+[01:07:18.280 --> 01:07:23.420]   about rude up here, were you not?
+[01:07:23.420 --> 01:07:31.880]   So it doesn't matter what you said, you commented about people being rude, that's rude.
+[01:07:31.880 --> 01:07:38.320]   But anyway, at the end of the day, the lawyer explained why this could not be done now.
+[01:07:38.820 --> 01:07:45.080]   He explained the legal ramifications, there needs to be an official study, there are steps
+[01:07:45.080 --> 01:07:47.280]   that need to be followed that are legal.
+[01:07:49.920 --> 01:07:55.980]   Well, this, like I said, he just, but he just brought it here this evening, so we can't
+[01:07:55.980 --> 01:07:56.700]   act on it.
+[01:08:01.880 --> 01:08:10.340]   Our engineering department has gotten back to you numerous times.
+[01:08:10.680 --> 01:08:12.400]   I had sent the emails to them.
+[01:08:14.040 --> 01:08:19.520]   Well, it seems to be that this is something that needs a little more investigation
+[01:08:19.520 --> 01:08:21.160]   and a little more discussion.
+[01:08:21.420 --> 01:08:23.700]   So tonight would not be the place to do it.
+[01:08:23.700 --> 01:08:25.120]   We have to research it.
+[01:08:25.200 --> 01:08:26.560]   We have to get all the information.
+[01:08:27.040 --> 01:08:31.340]   Yeah, so that we can make a decision, an informed decision.
+[01:08:31.600 --> 01:08:36.240]   We're not trying to put you off, and as I said, the lawyer explained, this is all legal,
+[01:08:36.480 --> 01:08:42.440]   so we can't, it would be, John has his feelings on it, but he can't act on it this evening.
+[01:08:43.260 --> 01:08:44.480]   Okay, so, you know.
+[01:08:44.620 --> 01:08:48.800]   The only thing I would add is it's not, it's an issue that was brought up in prior administrations,
+[01:08:48.800 --> 01:08:52.340]   and the property owners were told it's not a municipal road.
+[01:08:52.440 --> 01:08:53.780]   It's clearly not a municipal road.
+[01:08:54.240 --> 01:09:00.580]   I think the fact that it's been used, the fact that it's been used as a driveway for those homeowners
+[01:09:00.580 --> 01:09:06.340]   Again, I'm not sure how it evolved, but again, it evolved over time, but it's not a municipal
+[01:09:06.340 --> 01:09:07.340]   road.
+[01:09:07.340 --> 01:09:11.340]   It's never been accepted as a municipal road, nor recognized as a municipal road, so I just
+[01:09:11.340 --> 01:09:15.460]   want the record to be clear on that.
+[01:09:15.460 --> 01:09:28.200]   I didn't say that.
+[01:09:28.200 --> 01:09:36.420]   I said Joy Lane is not a public roadway, has never been a public roadway, and again, you're
+[01:09:36.420 --> 01:09:37.420]   saying that.
+[01:09:37.420 --> 01:09:39.020]   I don't know what that means.
+[01:09:39.020 --> 01:09:44.000]   When you say the township, and I'm not -- so again, if it's the township, I don't know.
+[01:09:44.000 --> 01:09:49.820]   It could be the MUA, but these are all issues that need to be explored so everyone has a
+[01:09:49.820 --> 01:09:55.960]   proper understanding of what this is, what it has been, and who owns what because that
+[01:09:55.960 --> 01:09:56.960]   has not been produced.
+[01:09:56.960 --> 01:10:05.040]   right so that there is well this council has it so we will definitely do the vetting out
+[01:10:05.040 --> 01:10:14.940]   okay thank you very much council person paschetti no comments thank you council vice president dr
+[01:10:14.940 --> 01:10:22.360]   greenberg belli yes i would like uh once again to congratulate our new chief um tom montanga
+[01:10:22.360 --> 01:10:26.240]   and look forward to working with him and his vision for Ulbridge
+[01:10:26.240 --> 01:10:30.680]   and to see all the support that he got through tonight with the men here
+[01:10:30.680 --> 01:10:32.820]   and women of the police department.
+[01:10:32.820 --> 01:10:35.960]   It was very, very nice to see that.
+[01:10:35.960 --> 01:10:41.040]   And I want to also thank the acting chief, Don Fritz,
+[01:10:41.100 --> 01:10:46.260]   for his service and commitment and all the years that he has given to Ulbridge.
+[01:10:47.020 --> 01:10:51.080]   I would also like to say tonight when we see awards,
+[01:10:51.400 --> 01:10:57.420]   Not only tonight, but if you listen or come to council meetings, you see very often what
+[01:10:57.420 --> 01:11:02.820]   our departments strive and always try to do better, whether it's through grants, getting
+[01:11:02.820 --> 01:11:09.760]   things done, achieving different awards, accolades, and it reflects throughout the whole town
+[01:11:09.760 --> 01:11:14.620]   by what you do, and especially in finance, the way we manage the town.
+[01:11:15.240 --> 01:11:20.280]   We've had a double-A bond rating, which is totally phenomenal.
+[01:11:20.740 --> 01:11:27.800]   So when you hear all these things, it comes to mind, why does the Governor Murphy take $2 million
+[01:11:27.800 --> 01:11:36.680]   away from our Board of Ed? Why? It doesn't make any sense. You know, it's a burden on our taxpayers.
+[01:11:36.900 --> 01:11:43.540]   So now when the tax comes around again, first of all, it's a stress on our Board of Ed to begin
+[01:11:43.540 --> 01:11:49.460]   with. Now, I remember the first time he took money away, the budget was already done. And then
+[01:11:49.460 --> 01:11:54.980]   then the the school budget was already done and then Murphy comes in and takes money and they've
+[01:11:54.980 --> 01:12:01.800]   been paying back money um for the past few years when I say paying back the township residents have
+[01:12:01.800 --> 01:12:10.240]   enough is enough enough is enough and so I think everyone here should reach out to Governor Murphy's
+[01:12:10.240 --> 01:12:17.220]   office and say why two million dollars at this time if you look at some of the other townships
+[01:12:17.220 --> 01:12:22.680]   that got more money? If you look out through the whole region, is it because Republican and he's
+[01:12:22.680 --> 01:12:28.120]   Democrat? So when you always talk about that, so what's the reason? What is the reason? I want to
+[01:12:28.120 --> 01:12:35.080]   know that, okay? So I know I'm not asking you. I want to ask Governor Murphy what the reason is,
+[01:12:35.220 --> 01:12:39.980]   okay? And I'm not happy with it. So if you're happy with it, then you should call him and
+[01:12:39.980 --> 01:12:45.320]   congratulate him for taking $2 million away from Ulbrich. So anyway, I'm not talking to the public
+[01:12:45.320 --> 01:12:51.080]   right now, this is my time to speak. So I would like to say that that is very disheartening to me
+[01:12:51.080 --> 01:12:57.560]   when you see that. When, if you need money for other things that need to get done. So everyone
+[01:12:57.560 --> 01:13:03.460]   is stressed right now to the limit with what's going on. So when you think of COVID, someone
+[01:13:03.460 --> 01:13:10.160]   brought up about the Board of Ed tonight, it is crazy that the school was closed for nearly two
+[01:13:10.160 --> 01:13:18.080]   years and you come back and you talk about this curriculum, sexual curriculum, 57, 56, whatever you
+[01:13:18.080 --> 01:13:25.420]   want to call it, the right to read porn, you should be talked about learning loss and how to educate
+[01:13:25.420 --> 01:13:32.140]   these kids so they can go on in their life and be successful. It's about success, not sex. And so
+[01:13:32.140 --> 01:13:38.020]   that goes on and it's utterly disgusting to even think about it. But with that said, I always like
+[01:13:38.020 --> 01:13:44.340]   to be in a festive mood, so I wish everyone a pot of gold and the joy, all the joy your heart can
+[01:13:44.340 --> 01:13:50.340]   hold. So happy St. Patrick's everyone. Be safe and enjoy. Thank you.
+[01:13:53.260 --> 01:13:58.100]   Well, I also read at the end, it's kind of just redundant, but it still should be said.
+[01:13:58.540 --> 01:14:04.380]   I'm very, very pleased with the appointment of Chief Montagna being chosen as our chief of police.
+[01:14:04.920 --> 01:14:09.280]   I'm sure most people that lived here as long know him and his family
+[01:14:09.280 --> 01:14:12.620]   and how he really does have Ulbridge at the forefront.
+[01:14:13.080 --> 01:14:18.340]   And I think he's going to be a wonderful example for all the new police coming in
+[01:14:18.340 --> 01:14:22.300]   and someone for the people that are here are ready to look up to.
+[01:14:22.440 --> 01:14:23.480]   I'm very happy.
+[01:14:23.480 --> 01:14:26.220]   And, of course, Acting Chief Fritz, we wish him well.
+[01:14:27.120 --> 01:14:28.660]   You know, it's not an easy job.
+[01:14:28.940 --> 01:14:31.500]   So that's, you know, how I feel about that.
+[01:14:31.800 --> 01:14:33.960]   But also there was a lot going on this week.
+[01:14:34.020 --> 01:14:35.800]   We had ribbon cuttings of new businesses.
+[01:14:36.040 --> 01:14:36.820]   We're so pleased.
+[01:14:37.220 --> 01:14:40.400]   It's so nice to see that people are having these small businesses.
+[01:14:40.960 --> 01:14:43.040]   They mean so much to the community.
+[01:14:43.740 --> 01:14:46.660]   And we were really, it was a lot, it was really nice, the openings.
+[01:14:46.920 --> 01:14:50.040]   And then the ShopRite, Debbie, it's Sunday?
+[01:14:50.380 --> 01:14:54.200]   Okay, Sunday is the grand opening, the ribbon cutting for the ShopRite.
+[01:14:54.200 --> 01:14:58.820]   And I know a lot of people were anxious to see, you know, what was going on with the ShopRite.
+[01:14:59.380 --> 01:15:01.940]   Also, we had a program at the Senior Center.
+[01:15:02.380 --> 01:15:06.840]   And one of the local residents, and she's also someone who's lived here a very long time.
+[01:15:07.120 --> 01:15:08.240]   Her name is Pat Shook.
+[01:15:08.600 --> 01:15:13.780]   And she gave a whole program on all the different things that went on here.
+[01:15:13.860 --> 01:15:17.500]   The school, she had all the things for the school, you know, that were in the schoolhouse.
+[01:15:17.700 --> 01:15:20.040]   And she brought all kinds of memorabilia.
+[01:15:20.040 --> 01:15:24.640]   And she talked about Mary Brown, who was the clerk for how many years.
+[01:15:24.940 --> 01:15:26.780]   So it was such an interesting program.
+[01:15:26.900 --> 01:15:28.260]   The seniors, everybody loved it.
+[01:15:28.260 --> 01:15:32.360]   They start reminiscing, right, Deb, of how, you know, who went here and how long.
+[01:15:32.380 --> 01:15:38.060]   right? It was really, it was just a fun day. So those are the nice things, and thank you for that,
+[01:15:38.120 --> 01:15:43.900]   really. I'm proud of Barbara. She does a great job. That went so far from the beginning, and it's just
+[01:15:43.900 --> 01:15:50.500]   such a great program. Again, happy St. Patrick's Day to everyone. I will care and have that Irish
+[01:15:50.500 --> 01:15:58.520]   coffee, definitely, and also naturally Ramadan to everyone who celebrates. We are very happy. Again,
+[01:15:58.520 --> 01:16:05.100]   I think this was a very positive evening for Olbridge, and I think it's going to be a very, very good thing for us.
+[01:16:05.340 --> 01:16:06.400]   So thank you again.
+[01:16:10.000 --> 01:16:10.920]   Closed session?
+[01:16:11.380 --> 01:16:14.860]   We're going to take a motion to adjourn and enter closed session.
+[01:16:14.860 --> 01:16:15.560]   Right, okay.
+[01:16:15.660 --> 01:16:19.700]   So the motion is to adjourn the body of the meeting, but go into a closed session.
+[01:16:19.740 --> 01:16:26.920]   Anyone who has a motion to adopt the resolution for purposes of contract negotiation and litigation update, national litigation?
+[01:16:28.120 --> 01:16:29.120]   Second.
+[01:16:29.120 --> 01:16:34.060]   Okay, moved by Mr. De Palma, second by Dr. Greenberg-Belli.
+[01:16:34.060 --> 01:16:36.120]   Roll call, Councilperson Asatouli?
+[01:16:36.120 --> 01:16:37.120]   Yes.
+[01:16:37.120 --> 01:16:38.120]   Councilperson DeCaro?
+[01:16:38.120 --> 01:16:39.120]   Yes.
+[01:16:39.120 --> 01:16:40.120]   Councilperson De Palma?
+[01:16:40.120 --> 01:16:41.120]   Yes.
+[01:16:41.120 --> 01:16:42.120]   Councilperson Desai?
+[01:16:42.120 --> 01:16:43.120]   Yes.
+[01:16:43.120 --> 01:16:44.120]   Councilperson Garcia?
+[01:16:44.120 --> 01:16:45.120]   Yes.
+[01:16:45.120 --> 01:16:46.120]   Councilperson Murphy?
+[01:16:46.120 --> 01:16:47.120]   Yes.
+[01:16:47.120 --> 01:16:48.120]   Councilperson Paskitti?
+[01:16:48.120 --> 01:16:49.120]   Yes.
+[01:16:49.120 --> 01:16:50.120]   Council Vice President Dr. Greenberg-Belli?
+[01:16:50.120 --> 01:16:51.120]   Yes.
+[01:16:51.120 --> 01:16:52.120]   Council President Sohar?
+[01:16:52.120 --> 01:16:53.120]   Yes, yes.
+[01:16:53.120 --> 01:16:54.120]   Good evening, everyone.
+[01:16:54.120 --> 01:16:55.120]   Have a good night.
+[01:16:58.120 --> 01:17:28.100]   Thank you.
+[01:17:28.120 --> 01:17:58.100]   Thank you.
+[01:17:58.120 --> 01:18:28.100]   Thank you.
+[01:18:28.120 --> 01:18:58.100]   Thank you.
+[01:18:58.120 --> 01:19:10.010]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting March 12th, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting March 12th, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   789.17 ms
+whisper_print_timings:     fallbacks =   0 p /   2 h
+whisper_print_timings:      mel time =  1505.23 ms
+whisper_print_timings:   sample time = 15469.55 ms / 63461 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 123402.32 ms /   173 runs (   713.31 ms per run)
+whisper_print_timings:   decode time =  1509.77 ms /   415 runs (     3.64 ms per run)
+whisper_print_timings:   batchd time = 52265.29 ms / 62701 runs (     0.83 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 195375.31 ms
+ggml_metal_free: deallocating

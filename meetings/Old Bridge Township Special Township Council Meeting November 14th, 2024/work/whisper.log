@@ -1,0 +1,1586 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.075 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.076 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.084 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.072 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.081 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.013 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.084 sec (max single = 0.084 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Special Township Council Meeting November 14th, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Special Township Council Meeting November 14th, 2024/work/audio.wav' (133566752 samples, 8347.9 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:29.980]   Thank you.
+[00:07:30.000 --> 00:07:59.980]   Thank you.
+[00:08:00.000 --> 00:08:29.980]   Thank you.
+[00:08:30.000 --> 00:08:59.980]   Thank you.
+[00:09:00.000 --> 00:09:29.980]   Thank you.
+[00:09:30.000 --> 00:09:59.980]   Thank you.
+[00:10:00.000 --> 00:10:29.980]   Thank you.
+[00:10:30.000 --> 00:10:59.980]   Thank you.
+[00:11:00.000 --> 00:11:11.520]   A pledge of allegiance, a moment of silence, and our prayer.
+[00:11:11.520 --> 00:11:17.640]   I pledge allegiance to the black, the United States of America, and to the republic for
+[00:11:17.640 --> 00:11:23.860]   which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:11:25.400 --> 00:11:29.780]   In this chamber, we stand for a moment to remember those who are protecting our freedoms,
+[00:11:30.000 --> 00:11:43.100]   both here and abroad, for our first responders, for everyone we wish peace, moment of silence.
+[00:11:43.100 --> 00:11:45.320]   Our prayer, Mr. Paschitti.
+[00:11:45.320 --> 00:11:52.100]   Dear Lord, bless the servants in the Ministry of Public Affairs who serve thee in this chamber.
+[00:11:52.100 --> 00:11:55.460]   Give us quiet minds and hearts that we may hear your voice.
+[00:11:55.460 --> 00:11:57.580]   Help us to know when to speak, when to be silent.
+[00:11:57.580 --> 00:12:00.320]   Give us strength to oppose the wrong and uphold the right.
+[00:12:00.800 --> 00:12:04.640]   Grant that we have a good conscience and a soul at peace with thee and with one another.
+[00:12:04.840 --> 00:12:05.040]   Amen.
+[00:12:05.540 --> 00:12:05.780]   Amen.
+[00:12:06.040 --> 00:12:06.940]   Please be seated.
+[00:12:12.660 --> 00:12:18.860]   Let the record reflect that Councilman Assetulli is absent.
+[00:12:19.380 --> 00:12:20.380]   Councilwoman DeCaro?
+[00:12:21.000 --> 00:12:21.520]   Present.
+[00:12:22.020 --> 00:12:23.040]   Councilman DePalma?
+[00:12:23.260 --> 00:12:23.460]   Here.
+[00:12:23.860 --> 00:12:24.960]   Councilman Desai?
+[00:12:25.420 --> 00:12:25.600]   Here.
+[00:12:25.880 --> 00:12:26.780]   Councilman Garcia?
+[00:12:27.180 --> 00:12:27.400]   Here.
+[00:12:27.580 --> 00:12:31.340]   - Let the record reflect that Councilman Murphy is absent.
+[00:12:31.340 --> 00:12:32.700]   Councilman Peskitti.
+[00:12:32.700 --> 00:12:33.540]   - Here.
+[00:12:33.540 --> 00:12:35.420]   - Council Vice President Dr. Greenberg-Belli.
+[00:12:35.420 --> 00:12:36.260]   - Here.
+[00:12:36.260 --> 00:12:37.360]   - Council President Sohar.
+[00:12:37.360 --> 00:12:38.500]   - Here.
+[00:12:38.500 --> 00:12:39.960]   - This meeting's being held in conformance
+[00:12:39.960 --> 00:12:41.340]   with the Open Public Meetings Act.
+[00:12:41.340 --> 00:12:43.460]   Notice has been given to the official newspapers
+[00:12:43.460 --> 00:12:45.960]   of the Township on November 7th, 2024,
+[00:12:45.960 --> 00:12:48.160]   and has been posted in public places.
+[00:12:48.160 --> 00:12:51.280]   Next regularly scheduled open public meeting
+[00:12:51.280 --> 00:12:53.080]   of the Township Council will be held on Monday,
+[00:12:53.080 --> 00:12:56.000]   November 18th, 2024 at 7:30 p.m.
+[00:12:57.580 --> 00:13:03.820]   we're beginning with an executive session i i listed that to in the event because we obviously
+[00:13:03.820 --> 00:13:08.700]   hadn't had a chance to talk if uh any council member felt that they needed to go in executive
+[00:13:08.700 --> 00:13:13.500]   session have any questions uh of me that i can explain before we start that's i just put it there
+[00:13:13.500 --> 00:13:21.660]   yeah thank you thank you anyone have any concerns no okay okay and we'll proceed um just going to go
+[00:13:21.660 --> 00:13:30.180]   back sort of give what had happened procedural history obviously the this is
+[00:13:30.180 --> 00:13:35.940]   this came about as a result of a lawsuit that was filed by the applicant at
+[00:13:35.940 --> 00:13:43.200]   Testino LLC in connection with the hearing that was held by the council a
+[00:13:43.200 --> 00:13:48.960]   few years ago ultimately the matter went to Superior Court actually in
+[00:13:48.960 --> 00:13:54.300]   Hunterdon County because of the conflicts in the conflict in Middlesex County and was sent to
+[00:13:54.300 --> 00:13:59.500]   Somerset County. Somerset County didn't have enough judges so they sent to Hunterdon County
+[00:13:59.500 --> 00:14:06.700]   and finally Judge Menon had the matter. Back over the summer there was or back in May there
+[00:14:06.700 --> 00:14:15.020]   was oral argument relative to the appeal that was filed by the applicant regarding this council's
+[00:14:15.020 --> 00:14:23.640]   decision to reverse the Zoning Board's approval or actually granted a use variance for a site
+[00:14:23.640 --> 00:14:31.480]   that's at issue. Again, the oral argument was heard back in May and then July of this past year,
+[00:14:31.800 --> 00:14:38.060]   Judge Menon renders a decision in which he basically remanded the matter back to council
+[00:14:38.060 --> 00:14:42.440]   for purposes of making findings of fact and conclusions.
+[00:14:43.900 --> 00:14:49.660]   This got a little bit complicated because some of the members who were present at the time the decision was rendered
+[00:14:49.660 --> 00:14:54.180]   are either no longer on council, for instance, Mayor Walker,
+[00:14:54.840 --> 00:14:59.080]   and or we have new members who were not members back then.
+[00:15:01.460 --> 00:15:05.680]   The issue isn't clear relative to who should participate or not participate,
+[00:15:05.680 --> 00:15:28.560]   But typically, I would say that, for instance, when there's a planning board matter and new members come on, those members or zoning board matter, those members can continue to participate, assuming that they reviewed the transcripts that preceded the hearing and they were brought up to speed by, you know, reading the record.
+[00:15:28.900 --> 00:15:36.140]   In this instance, it was a record of the Zoning Board of Appeal, and then the record that was developed in front of the Zoning Board.
+[00:15:37.220 --> 00:15:43.540]   But one important thing here is the board's decision to reverse was not reversed by the judge.
+[00:15:43.660 --> 00:15:44.960]   So that stays in place.
+[00:15:45.580 --> 00:15:52.760]   Again, we're here for the purpose of making findings of fact and conclusions based upon the record,
+[00:15:52.760 --> 00:16:07.480]   Because the judge basically felt, and we were all given a copy of his decision, that there was not enough information there in total to determine whether or not the counsel acted arbitrarily capriciously, which is the standard for a court to review.
+[00:16:08.820 --> 00:16:16.460]   And I know Jill DeCaro and Karen Tsai were not, didn't participate.
+[00:16:16.780 --> 00:16:20.460]   Jill was not on counsel last time, and Karen didn't participate in either one.
+[00:16:21.640 --> 00:16:25.840]   again the extent that you're going to participate you can the decision doesn't
+[00:16:25.840 --> 00:16:31.060]   get reversed the only thing I would ask and have to certify that did review the
+[00:16:31.060 --> 00:16:35.860]   transcript from the zoning board and you reviewed the record in anticipation
+[00:16:35.860 --> 00:16:41.200]   tonight's hearing you just yes all right yes that's fine it's the same thing I
+[00:16:41.200 --> 00:16:44.020]   just want to make sure what I'm going to do I think what I'll do is I'll start
+[00:16:44.020 --> 00:16:50.260]   sort of give a a little bit of what I've talked about and gives us basically
+[00:16:50.260 --> 00:16:56.500]   review the facts and procedural history, and then once we get there, I think the easiest
+[00:16:56.500 --> 00:17:01.000]   thing to do is sort of take it step by step on the analysis that's required for a use
+[00:17:01.000 --> 00:17:05.440]   variance because of the fact that it's not something that you are accustomed to doing.
+[00:17:05.440 --> 00:17:11.980]   It's not -- it's a sort of a little -- it's a different program in that typically governing
+[00:17:11.980 --> 00:17:16.740]   bodies obviously do not do a review for use variances, billing boards do.
+[00:17:16.740 --> 00:17:24.080]   So some of you may or may not have experience, many of you may not with respect to use variants.
+[00:17:24.080 --> 00:17:28.100]   So it's a little bit difficult, but I think we just want to get it right and we'll work
+[00:17:28.100 --> 00:17:29.100]   through the process.
+[00:17:29.100 --> 00:17:32.500]   To just pay away, background, Edward Tostino, LLC.
+[00:17:32.500 --> 00:17:37.200]   If I talk too fast, let me know, I tend to.
+[00:17:37.200 --> 00:17:42.440]   I see yelled at by court reporters in court all the time.
+[00:17:42.440 --> 00:17:48.280]   to the Old Bridge Township Zoning Board of Adjustment for a use variance pursuant to NJSA
+[00:17:48.280 --> 00:17:56.440]   40:55D-70D1 and a density variance pursuant to 40:55D-70D5 and connects with
+[00:17:56.440 --> 00:18:03.720]   the property at 121 Route 34, Old Bridge, New Jersey, identified as Block 4187, Lot 311 on the
+[00:18:03.720 --> 00:18:11.480]   tax map. The application number was 12-21Z. The subject property is located in the township's
+[00:18:11.480 --> 00:18:14.820]   OG1 office general zoning district.
+[00:18:14.820 --> 00:18:17.760]   In the application, the plaintiff or the applicant
+[00:18:17.760 --> 00:18:20.580]   proposed constructing a mixed-use building
+[00:18:20.580 --> 00:18:23.220]   with non-medical office use on the first floor
+[00:18:23.220 --> 00:18:26.200]   and four residential apartments on the second floor
+[00:18:26.200 --> 00:18:28.560]   comprised of three one-bedroom units
+[00:18:28.560 --> 00:18:31.040]   and one two-bedroom unit,
+[00:18:31.040 --> 00:18:33.660]   notwithstanding that residential uses,
+[00:18:33.660 --> 00:18:36.640]   multifamily uses are not permitted in the OG1 zone.
+[00:18:38.300 --> 00:18:40.600]   And because the plaintiff's project
+[00:18:40.600 --> 00:18:46.120]   included the non-permitted residential use it exceeded the maximum dwelling gross area for the
+[00:18:46.120 --> 00:18:52.840]   zone therefore necessitating the density variance zoning board conducted a public hearing on july
+[00:18:52.840 --> 00:18:59.720]   15 2021 and as part of that hearing the zoning board was provided with reports for consideration
+[00:19:01.400 --> 00:19:08.360]   the tent of volbridge land development application received may 21 2021 a community impact statement
+[00:19:09.160 --> 00:19:15.640]   prepared by mcdonough and ray dated march 21 march 2021 rather a traffic impact analysis
+[00:19:16.280 --> 00:19:23.800]   prepared by bright engineering llc in november 4 2020 a one-page site plan entitled use variant
+[00:19:23.800 --> 00:19:32.520]   sketch prepared by center state engineering dated january 28 2021 a five-page architectural plan
+[00:19:32.520 --> 00:19:40.160]   prepared by Michael Test Architects, dated May 3, 2021, a boundary and topographic survey
+[00:19:40.160 --> 00:19:45.800]   for the subject property, prepared by William Kurtz, dated March 10th, 2028.
+[00:19:46.380 --> 00:19:53.220]   Now, one thing that I want to bring, and it was I highlighted previously, as part of the
+[00:19:53.220 --> 00:20:00.480]   court's ruling, if you recall, it was determined that the township's professionals were not
+[00:20:00.480 --> 00:20:05.580]   sworn in, meaning the planner and the engineer.
+[00:20:05.580 --> 00:20:10.640]   And consequently, as a result of that, the court determined that this council, in rendering
+[00:20:10.640 --> 00:20:16.660]   its decision, is not permitted to consider any testimony by either Venus Wont, as part
+[00:20:16.660 --> 00:20:23.380]   of the zoning board hearing, or the engineer, Rakesh Dergy, or to consider the memorandums
+[00:20:23.380 --> 00:20:27.240]   that they prepared as part of that application.
+[00:20:27.240 --> 00:20:32.700]   So that was highlighted, and we had talked about that before.
+[00:20:32.700 --> 00:20:35.480]   Ultimately, the hearing was held.
+[00:20:35.480 --> 00:20:45.260]   The Zoning Board adopted a resolution on October 7, 2021, and by which the Zoning Board granted
+[00:20:45.260 --> 00:20:54.720]   the use variance and the density variance, pursuant to NJSA 40:55D17A and Township Code
+[00:20:54.720 --> 00:21:04.780]   Section 2250-18, an appeal was filed on October 15, 2021 in the Office of Municipal Clerk by
+[00:21:04.780 --> 00:21:06.900]   Mr. Williams Serra.
+[00:21:06.900 --> 00:21:16.780]   On December 15, 2021, the Municipal Clerk served in notice of meeting to be held by the Council
+[00:21:16.780 --> 00:21:23.860]   and for purposes of reviewing the Zoning Board record on December 28, 2021, pursuant
+[00:21:23.860 --> 00:21:26.680]   to the statutory and code section.
+[00:21:27.760 --> 00:21:30.000]   And a meeting to review the record and hear arguments
+[00:21:30.000 --> 00:21:34.100]   of counsel was held by this counsel on January 11, 2022.
+[00:21:35.860 --> 00:21:38.920]   And at that time, counsel, we had the hearing,
+[00:21:39.620 --> 00:21:43.600]   considered the record, including the verbatim record
+[00:21:43.600 --> 00:21:44.780]   of the zoning board.
+[00:21:45.340 --> 00:21:47.300]   They heard arguments of counsel
+[00:21:47.300 --> 00:21:51.620]   from both the appellant's attorney
+[00:21:51.620 --> 00:21:53.740]   and the attorney for the applicant.
+[00:21:53.860 --> 00:22:02.100]   And again, if you recall, it's a de novo review, meaning this board is reviewing the application
+[00:22:02.100 --> 00:22:08.400]   and the hearing and the record on a record for M to make its own decision.
+[00:22:08.400 --> 00:22:20.580]   Ultimately, this board adopted a resolution on -- decided -- determined to reverse the
+[00:22:20.580 --> 00:22:30.500]   Zoning Board's grant of use variance pursuant to NJSA 40:55D-70D1. And then it moralized this decision
+[00:22:30.500 --> 00:22:40.020]   by adoption of Resolution 22-042 on January 20, 2022. Following the adoption of the resolution,
+[00:22:40.020 --> 00:22:46.820]   the applicant, on February 15, 2022, filed a prerogative writ action, challenged in Council's
+[00:22:46.820 --> 00:22:52.180]   Council's decision, arguing essentially that the Council acted arbitrarily unreasonable
+[00:22:52.180 --> 00:22:57.100]   and capricious, which is the standard that the Court uses to review the Board's action,
+[00:22:57.100 --> 00:23:02.860]   and that the Council failed to properly articulate its findings of facts and legal conclusions
+[00:23:02.860 --> 00:23:06.340]   as are required to be included in the Council's resolution.
+[00:23:06.340 --> 00:23:15.420]   The Court, as I said, heard oral argument, and on July 3, 2024, it issued an order and
+[00:23:15.420 --> 00:23:21.780]   opinion and in which the court remanded the matter back to the Tantive Council.
+[00:23:21.780 --> 00:23:29.580]   This is a quote from the order to make findings of fact and conclusions sufficient to permit
+[00:23:29.580 --> 00:23:34.480]   this court to determine the basis for the Council's decision.
+[00:23:34.480 --> 00:23:38.480]   Council should make said findings and conclusions upon the record before the Zoning Board of
+[00:23:38.480 --> 00:23:45.300]   Adjustment from July 15th, 2021 and in making said findings and conclusion, Tantive Council
+[00:23:45.300 --> 00:23:51.300]   shall be guided by that portion of the court's July 3, 2024 opinion pertaining to the unsworn
+[00:23:51.300 --> 00:23:55.080]   testimony of the Township Planner.
+[00:23:55.080 --> 00:24:00.840]   So now, as we said, we're back before this council for purposes of making those findings
+[00:24:00.840 --> 00:24:11.680]   and conclusions.
+[00:24:11.680 --> 00:24:14.260]   So what's being required of counsel now?
+[00:24:14.260 --> 00:24:20.240]   Given the court's decision, counsel is required to make detailed findings of fact and conclusions
+[00:24:20.240 --> 00:24:24.940]   based on the Zoning Board record sufficient enough, providing detailed analysis for the
+[00:24:24.940 --> 00:24:28.700]   court to determine the basis for the counsel's decision.
+[00:24:28.700 --> 00:24:34.500]   That will ultimately be included in a resolution again, and that will be adopted after a conclusion
+[00:24:34.500 --> 00:24:36.480]   of this hearing.
+[00:24:36.480 --> 00:24:44.680]   As I noted before, the last vote was a 6-0 vote.
+[00:24:44.680 --> 00:24:48.800]   Of the six who were present then, that included Mayor Walker.
+[00:24:48.800 --> 00:24:53.640]   Since Mayor Walker is now mayor, she could not participate, but five of the six remain
+[00:24:53.640 --> 00:25:00.940]   on council who voted, and those were Councilman De Palma, Councilman Garcia, Councilwoman
+[00:25:00.940 --> 00:25:07.200]   Greenberg-Belli, Councilman Pisciti, and Council President
+[00:25:07.200 --> 00:25:09.620]   Sohar.
+[00:25:09.620 --> 00:25:14.440]   Now, under the law, council must review the zoning board's
+[00:25:14.440 --> 00:25:16.700]   action based on the record established before the zoning
+[00:25:16.700 --> 00:25:18.600]   board and reach its own decision.
+[00:25:18.600 --> 00:25:21.100]   As I said, if you guys reach your decision,
+[00:25:21.100 --> 00:25:22.300]   that won't be changed.
+[00:25:22.300 --> 00:25:24.880]   It's a matter of the findings of the fact and conclusions
+[00:25:24.880 --> 00:25:25.380]   of law.
+[00:25:30.940 --> 00:25:40.620]   In rendering its decision, a governing body is required to make detailed findings of facts
+[00:25:40.620 --> 00:25:42.860]   and conclusions of law.
+[00:25:42.860 --> 00:25:46.020]   Findings and conclusions must be supported by the record.
+[00:25:46.020 --> 00:25:51.420]   The governing body's decision should clearly articulate the factual findings that support
+[00:25:51.420 --> 00:25:54.180]   the statutory criteria for the case.
+[00:25:54.180 --> 00:26:00.100]   A council's resolution rejecting a zoning board's decision to grant a variance, again,
+[00:26:00.100 --> 00:26:04.140]   contain the detailed findings of fact based on the record of the Zoning Board.
+[00:26:04.140 --> 00:26:07.980]   The findings must support the legal conclusions that are made.
+[00:26:07.980 --> 00:26:13.100]   Simply stating a conclusion or representing or repeating statutory language is not sufficient.
+[00:26:13.100 --> 00:26:17.860]   The resolution must clearly lay out specific findings and explain how they lead to the
+[00:26:17.860 --> 00:26:22.660]   Council's decision to reject the Zoning Board's determination.
+[00:26:22.660 --> 00:26:27.600]   Findings which are based upon the proof submitted at the Zoning Board hearing must be sufficient
+[00:26:27.600 --> 00:26:33.340]   to satisfy a review in court that the applicant's variance request was analyzed in accordance
+[00:26:33.340 --> 00:26:39.860]   with the statute and in light of the municipality's master plan and zoning ordinance. The resolution
+[00:26:39.860 --> 00:26:44.540]   must demonstrate that the master plan and zoning ordinance were analyzed and a determination
+[00:26:44.540 --> 00:26:49.840]   was made whether the governing body's prohibition of the proposed use is incompatible with a
+[00:26:49.840 --> 00:26:55.780]   grant for the variance. The variance is denied. The resolution must contain a statement of
+[00:26:55.780 --> 00:26:57.600]   specific findings of fact.
+[00:26:57.600 --> 00:26:59.600]   Once the board reached the conclusion,
+[00:26:59.600 --> 00:27:01.460]   that's a statutory criteria for a variance
+[00:27:01.460 --> 00:27:02.460]   we're not satisfied.
+[00:27:07.140 --> 00:27:11.200]   When the board considers conflicting expert testimony
+[00:27:11.200 --> 00:27:15.000]   as you review the record, remember in this instance,
+[00:27:15.000 --> 00:27:18.360]   the primary testimony came from the planner,
+[00:27:18.360 --> 00:27:19.560]   from the applicant.
+[00:27:19.560 --> 00:27:22.660]   You cannot consider Venus Awant's testimony.
+[00:27:22.660 --> 00:27:25.300]   There really wouldn't be any conflicting testimony
+[00:27:25.300 --> 00:27:27.000]   Is that, in that regard.
+[00:27:29.880 --> 00:27:32.740]   We should be aware that the council's not required
+[00:27:32.740 --> 00:27:34.860]   to accept an expert's opinion.
+[00:27:34.860 --> 00:27:36.320]   Governing body like the zoning board
+[00:27:36.320 --> 00:27:38.620]   need not accept an expert's opinion.
+[00:27:38.620 --> 00:27:41.040]   Zoning boards may choose which witnesses,
+[00:27:41.040 --> 00:27:44.320]   including expert witnesses to believe.
+[00:27:44.320 --> 00:27:46.920]   To the extent council chooses to reject the testimony
+[00:27:46.920 --> 00:27:50.080]   of an expert or claim it was not credible,
+[00:27:50.080 --> 00:27:52.440]   there should be a statement as to why certain testimony
+[00:27:52.440 --> 00:28:06.000]   rejected beyond bare allegations or unsubstantiated facts.
+[00:28:06.000 --> 00:28:16.360]   So I think at this point, so it was the analysis that needs to be done as relative to the grant
+[00:28:16.360 --> 00:28:17.360]   of the use variance.
+[00:28:17.360 --> 00:28:24.040]   As I said, the D1 variance is what Council did at that time.
+[00:28:24.040 --> 00:28:30.360]   So what I would like to do now is start out with background on the property itself as
+[00:28:30.360 --> 00:28:34.100]   we delve into the record, and then we'll get to the point where you'll have to do
+[00:28:34.100 --> 00:28:39.540]   the analysis on the grant of the use variance, recite the law for you to consider, and then
+[00:28:39.540 --> 00:28:41.740]   we'll go each step, okay?
+[00:28:41.740 --> 00:28:47.740]   So I think these are facts based upon the record.
+[00:28:47.740 --> 00:28:53.520]   The property is located, as I said, at 121 Route 34, Old Bridge, New Jersey, is identified
+[00:28:53.520 --> 00:29:00.560]   as Block 4187, Lot 311, the town's tax map, and is located in the township's OG1 General
+[00:29:00.560 --> 00:29:04.140]   Office Zoning District, or the OG1 zone.
+[00:29:04.140 --> 00:29:12.540]   is 1.484 acres it's approximately 125 feet wide and 650 feet deep and that
+[00:29:12.540 --> 00:29:16.800]   comes from the zoning board transcript. There's an existing office building on
+[00:29:16.800 --> 00:29:21.060]   the subject property and a large conservation easement that encompasses
+[00:29:21.060 --> 00:29:25.360]   approximately two-thirds of the rear of the property. The site is located on the
+[00:29:25.360 --> 00:29:30.640]   north side of Route 34 between Rachel Court and Old Mill Road. The west of the
+[00:29:30.640 --> 00:29:35.560]   property is Cheesequake Fire Squad and an elementary school to the east is
+[00:29:35.560 --> 00:29:40.780]   Cheesequake First Aid Squad. To the south across Route 34 is a commercial
+[00:29:40.780 --> 00:29:47.080]   businesses and scattered residents along Route 34. Now in reviewing the
+[00:29:47.080 --> 00:29:52.600]   application, the applicant proposed constructing a mixed-use building with
+[00:29:52.600 --> 00:29:57.760]   non-medical offices on the first floor as I said and four residential apartments
+[00:29:57.760 --> 00:30:01.920]   on the second floor, comprised of three one-bedroom units
+[00:30:01.920 --> 00:30:03.380]   and one two-bedroom unit.
+[00:30:05.020 --> 00:30:08.820]   The site is accessed from Route 34 by a single driveway.
+[00:30:08.820 --> 00:30:11.080]   The proposed new development is scheduled
+[00:30:11.080 --> 00:30:14.520]   to have 16 parking spaces in front of the building,
+[00:30:14.520 --> 00:30:17.060]   including two handicapped spaces
+[00:30:17.060 --> 00:30:20.360]   and additional 17 parking spaces
+[00:30:20.360 --> 00:30:22.540]   to the rear of the proposed new building.
+[00:30:22.540 --> 00:30:25.520]   Now, if you may recall, this hearing was bifurcated, right?
+[00:30:25.520 --> 00:30:27.760]   So they didn't get into the site plan.
+[00:30:27.760 --> 00:30:29.680]   the first thing that the Zoning Board was only there
+[00:30:29.680 --> 00:30:33.000]   to consider was whether or not the applicant
+[00:30:33.000 --> 00:30:34.580]   should be given the use variance.
+[00:30:34.580 --> 00:30:37.580]   So some of the things that a board would consider
+[00:30:37.580 --> 00:30:40.760]   in granting a site plan were not necessarily discussed,
+[00:30:40.760 --> 00:30:42.640]   though there was some of that discussed
+[00:30:42.640 --> 00:30:45.460]   as part of the record and as part of the application.
+[00:30:49.560 --> 00:30:53.760]   Now, as stated above, the proposed mixed-use
+[00:30:53.760 --> 00:30:56.400]   residential apartment building is located
+[00:30:56.400 --> 00:31:04.240]   the township's OG1 zoning district. And while the office use is permitted, residential, in this
+[00:31:04.240 --> 00:31:11.520]   instance, multifamily apartments are not permitted in the OG zone. This necessitated a use variance.
+[00:31:12.320 --> 00:31:18.560]   And because the plaintiff's proposed project also included a non-permitted residential use,
+[00:31:18.560 --> 00:31:24.720]   it exceeded the maximum dwelling gross area for the zone. Again, that required a density variance.
+[00:31:26.000 --> 00:31:34.800]   the applicant himself sought relief pursuant to njsa 40:55d-70d and specifically the d1
+[00:31:35.440 --> 00:31:40.160]   use variants because the plaintiff's proposed mixed-use building with an office on the first
+[00:31:40.160 --> 00:31:44.960]   floor in the four apartments is not permitted in the township's og1 zoning district
+[00:31:45.600 --> 00:31:51.760]   as residential uses are not permitted in that zone and also they saw as i said sought the d5
+[00:31:51.760 --> 00:31:58.720]   density variance because the project exceeds the maximum dwelling gross area for the zone now
+[00:32:00.240 --> 00:32:05.360]   first thing is the d1 variance and the standards that you all must consider
+[00:32:06.480 --> 00:32:09.280]   in deciding whether or not to grant a d1 variance
+[00:32:11.920 --> 00:32:18.480]   in this instance and in the analysis as we've said before it consists of a positive and negative
+[00:32:18.480 --> 00:32:24.480]   criteria. So the first thing that you're going to consider is the positive criteria of whether
+[00:32:24.480 --> 00:32:31.260]   or not, and again it's the applicant's burden of proof, applicant has to show by a preponderance
+[00:32:31.260 --> 00:32:36.520]   of the evidence, meaning that little more than not, to determine based upon the evidence
+[00:32:36.520 --> 00:32:41.640]   presented whether or not they met that meet the positive criteria. I think again we should
+[00:32:41.640 --> 00:32:45.020]   take, the council should take this in steps, so the first thing you're going to be focusing
+[00:32:45.020 --> 00:32:47.300]   on is a positive criteria.
+[00:32:47.300 --> 00:32:53.520]   The zoning board had the power to grant a D1 variance to permit non-permitted uses and
+[00:32:53.520 --> 00:33:02.460]   or non-permitted principal structures pursuant to 40:55D-71, and this is in quotes under
+[00:33:02.460 --> 00:33:06.240]   the statute in particular cases and for special reasons.
+[00:33:06.240 --> 00:33:10.580]   This is also known as the positive criteria of a D1 variance.
+[00:33:10.580 --> 00:33:16.700]   The New Jersey Supreme Court has held that the promotion of the general welfare is the
+[00:33:16.700 --> 00:33:21.160]   zoning purpose that most clearly amplifies the meaning of special reasons.
+[00:33:21.160 --> 00:33:26.920]   In the case that most people, that people cite, and if you recall during the oral argument,
+[00:33:26.920 --> 00:33:32.300]   was the Medici versus BPR case, heard the term people usually refer to as the Medici
+[00:33:32.300 --> 00:33:36.680]   case, and that's at 107 NJ1.
+[00:33:36.680 --> 00:33:38.440]   Our courts have held that certain uses
+[00:33:38.440 --> 00:33:40.540]   are deemed inherently beneficial,
+[00:33:40.540 --> 00:33:42.860]   which means, by definition,
+[00:33:42.860 --> 00:33:45.200]   use per se promotes the general welfare.
+[00:33:46.380 --> 00:33:48.120]   Benefits of the general welfare
+[00:33:48.120 --> 00:33:51.740]   from typical non-inherently beneficial uses,
+[00:33:51.740 --> 00:33:53.860]   such as what we have here,
+[00:33:53.860 --> 00:33:55.500]   the multifamily residential use
+[00:33:55.500 --> 00:33:57.320]   is not inherently beneficial,
+[00:33:59.760 --> 00:34:01.400]   so that the general welfare derived
+[00:34:01.400 --> 00:34:03.740]   not from the uses themselves,
+[00:34:03.740 --> 00:34:05.920]   but from the development of a site
+[00:34:05.920 --> 00:34:09.660]   in the community that is particularly suited
+[00:34:09.660 --> 00:34:11.300]   for the very use proposed.
+[00:34:12.460 --> 00:34:17.120]   Thus, in a non-inherently beneficial use application,
+[00:34:17.120 --> 00:34:19.180]   the standard council must employ
+[00:34:19.180 --> 00:34:22.980]   to determine whether special reasons have been proven
+[00:34:22.980 --> 00:34:26.420]   is whether the proposed use will promote some purpose
+[00:34:26.420 --> 00:34:28.880]   of the municipal land use law,
+[00:34:28.880 --> 00:34:31.800]   and as to the general welfare purpose,
+[00:34:31.800 --> 00:34:34.180]   whether the development of the property
+[00:34:34.180 --> 00:34:37.680]   is particularly suited for the very use proposed.
+[00:34:37.680 --> 00:34:41.060]   So it's a two-pronged analysis, right?
+[00:34:41.060 --> 00:34:46.060]   There's the, they have to meet special purpose
+[00:34:46.680 --> 00:34:48.760]   of the municipal land use law,
+[00:34:48.760 --> 00:34:53.760]   and in that instance, that's under 40:55D-2,
+[00:35:00.260 --> 00:35:04.620]   where they list there's nine or 10 reasons,
+[00:35:04.620 --> 00:35:07.840]   and then the other part of that prong
+[00:35:07.840 --> 00:35:10.920]   is what's referred to as the particularly suited
+[00:35:10.920 --> 00:35:15.160]   for the use proposed, or as the courts have said,
+[00:35:15.160 --> 00:35:17.320]   meeting the general welfare purpose.
+[00:35:19.740 --> 00:35:21.440]   So what is that issue in this case
+[00:35:21.440 --> 00:35:24.160]   is whether the granting of the D-1 variance
+[00:35:24.160 --> 00:35:27.160]   will promote some purpose of the municipal land use law,
+[00:35:27.160 --> 00:35:29.520]   and as to the general welfare purpose,
+[00:35:29.520 --> 00:35:32.060]   whether the development of the property
+[00:35:32.060 --> 00:35:34.900]   is particularly suited for the proposed use,
+[00:35:34.900 --> 00:35:38.480]   that being a mixed office, apartment, residential,
+[00:35:38.480 --> 00:35:39.700]   as being proposed.
+[00:35:44.080 --> 00:35:45.660]   And in making the analysis,
+[00:35:45.660 --> 00:35:48.500]   the New Jersey Supreme Court has held that,
+[00:35:48.500 --> 00:35:52.860]   proof that a site is particularly suited for proposed use
+[00:35:52.860 --> 00:35:55.420]   does not require a demonstration
+[00:35:55.420 --> 00:35:58.940]   that there are no other viable locations for the use.
+[00:35:58.940 --> 00:36:01.600]   in the area, or a Knoll Bridge in this instance.
+[00:36:02.540 --> 00:36:05.060]   As such, the applicant does not have to prove
+[00:36:05.060 --> 00:36:07.940]   that the property is the only site
+[00:36:07.940 --> 00:36:09.100]   which is particularly suited
+[00:36:09.100 --> 00:36:12.700]   for the proposed mixed office apartment residential use,
+[00:36:12.700 --> 00:36:14.760]   or that the property is the only site
+[00:36:14.760 --> 00:36:16.700]   which is particularly suited
+[00:36:16.700 --> 00:36:18.940]   for the proposed office apartment use.
+[00:36:18.940 --> 00:36:20.760]   What the applicant has to prove
+[00:36:20.760 --> 00:36:23.700]   is that the property is particularly suited
+[00:36:23.700 --> 00:36:26.880]   for the proposed office mixed use.
+[00:36:26.880 --> 00:36:29.300]   Again, it's not that it's the only site,
+[00:36:29.300 --> 00:36:31.080]   but that this particular site,
+[00:36:31.080 --> 00:36:33.140]   that this site is particularly suited,
+[00:36:33.140 --> 00:36:35.120]   and give the reasons why.
+[00:36:35.120 --> 00:36:39.160]   The inquiry Council must make and answer is whether,
+[00:36:39.160 --> 00:36:42.260]   in the context of the specific property at issue,
+[00:36:42.260 --> 00:36:44.380]   the site is particularly well-suited
+[00:36:44.380 --> 00:36:46.340]   for the proposed mixed use,
+[00:36:46.340 --> 00:36:48.660]   in spite of the fact that multifamily dwelling,
+[00:36:48.660 --> 00:36:50.820]   in this instance, the four apartments,
+[00:36:50.820 --> 00:36:53.280]   is not permitted in the zone.
+[00:36:53.280 --> 00:36:56.780]   And in the context of the specific property,
+[00:36:56.780 --> 00:37:07.180]   The court in the Price case explained that particular suitability means that strict adherence
+[00:37:07.180 --> 00:37:15.060]   to the established zoning requirements would be less beneficial to the general welfare,
+[00:37:15.060 --> 00:37:20.580]   so that if, in fact, you could only build the office space rather than the office space
+[00:37:20.580 --> 00:37:24.540]   with the apartments, that would be less beneficial to the general welfare.
+[00:37:24.540 --> 00:37:27.000]   That's what you're focused.
+[00:37:27.000 --> 00:37:30.000]   Finally, the burden of proving the right to relief
+[00:37:30.000 --> 00:37:32.300]   sought in this application rests all time
+[00:37:32.300 --> 00:37:35.200]   on the applicant, as I said.
+[00:37:35.200 --> 00:37:38.480]   If the applicant does not meet his burden,
+[00:37:38.480 --> 00:37:47.100]   and this is a quote from Cox, which is a treatise.
+[00:37:47.100 --> 00:37:49.680]   The board, in this instance, counsel
+[00:37:49.680 --> 00:37:52.720]   has no alternative but to deny the application.
+[00:37:52.720 --> 00:37:55.700]   Significant applicant is required to prove entitlement
+[00:37:55.700 --> 00:37:58.780]   to approval at the time of the hearing and the application.
+[00:38:00.940 --> 00:38:03.680]   So again, and we'll talk about the negative criteria,
+[00:38:03.680 --> 00:38:04.600]   which is the other side.
+[00:38:04.600 --> 00:38:07.500]   We're focusing now on the positive criteria,
+[00:38:07.500 --> 00:38:09.420]   with the exception of the negative criteria
+[00:38:09.420 --> 00:38:11.780]   of a D-1 variance.
+[00:38:11.780 --> 00:38:16.780]   Council must find satisfied by an enhanced quality proof,
+[00:38:18.620 --> 00:38:21.900]   this level proof that the applicant must meet,
+[00:38:21.900 --> 00:38:25.760]   and council must find on all issues, I'm sorry,
+[00:38:25.760 --> 00:38:27.400]   with the exception of the negative criteria,
+[00:38:27.400 --> 00:38:30.120]   the level of proof that the applicant must meet
+[00:38:30.120 --> 00:38:33.040]   and council must find on all the issues
+[00:38:33.040 --> 00:38:36.020]   except on the negative is the preponderance
+[00:38:36.020 --> 00:38:38.020]   of the evidence standards, which I said,
+[00:38:38.020 --> 00:38:40.140]   which means that the applicant must prove
+[00:38:40.140 --> 00:38:43.260]   and council must find is more likely than not
+[00:38:43.260 --> 00:38:46.400]   that each element of the required relief has been proven.
+[00:38:46.400 --> 00:38:48.180]   This application, the applicant is required
+[00:38:48.180 --> 00:38:50.600]   to meet his burden approving the granting
+[00:38:50.600 --> 00:38:52.760]   of the D1 variants will, again,
+[00:38:52.760 --> 00:38:55.920]   will promote the purposes of the municipal land use law.
+[00:38:55.920 --> 00:38:58.240]   And as to the general welfare purpose,
+[00:38:58.240 --> 00:39:00.520]   the applicant is required to prove that the property
+[00:39:00.520 --> 00:39:03.240]   is particularly suited for the use proposed,
+[00:39:03.240 --> 00:39:06.500]   that being the office with the residential component.
+[00:39:07.480 --> 00:39:10.600]   So I think that we, right at this point,
+[00:39:10.600 --> 00:39:14.340]   it may be better to stay focused on the positive criteria
+[00:39:14.340 --> 00:39:16.280]   before we get into the negative criteria
+[00:39:17.360 --> 00:39:21.960]   and take it each step of the way.
+[00:39:21.960 --> 00:39:26.040]   And again, when making those, having the discussion,
+[00:39:26.040 --> 00:39:28.500]   you know, have to make findings of fact
+[00:39:28.500 --> 00:39:31.620]   based upon the record that's presented.
+[00:39:32.560 --> 00:39:36.740]   Which again, includes the testimony of the primary,
+[00:39:36.740 --> 00:39:39.800]   the planner, but again, there may be other instances
+[00:39:39.800 --> 00:39:44.180]   where information was provided by other witnesses
+[00:39:44.180 --> 00:39:47.220]   who testified at the hearing.
+[00:39:47.360 --> 00:39:55.360]   anybody want to start? Anybody have any questions?
+[00:39:55.360 --> 00:40:08.080]   I have one question. Do we have to give you specific verbiage from the transcripts
+[00:40:08.080 --> 00:40:09.080]   that we're --
+[00:40:09.080 --> 00:40:14.800]   Typically, yeah. Typically, you go to the zoning board, not the council. You go back
+[00:40:14.800 --> 00:40:22.420]   to the zoning board hearing, you would go back to the zoning board transcript, you can
+[00:40:22.420 --> 00:40:24.620]   consider the testimony there.
+[00:40:24.620 --> 00:40:29.920]   The record also included reports prepared by the applicant's experts, those can be relied
+[00:40:29.920 --> 00:40:35.360]   upon because they were sworn in, they can be used, and the application itself, which
+[00:40:35.360 --> 00:40:39.560]   is one of the documents I think you all were given, so any of that stuff.
+[00:40:39.560 --> 00:40:45.200]   But typically, yeah, you'll go back to the transcript and point those parts of the record
+[00:40:45.200 --> 00:40:51.160]   relative to whether or not the, you know, the criteria, again, the determination was
+[00:40:51.160 --> 00:40:54.800]   that the use fairness wasn't granted.
+[00:40:54.800 --> 00:41:01.260]   So now you have to, what your focus is, is to show why the applicant failed to meet the
+[00:41:01.260 --> 00:41:03.260]   positive criteria initially.
+[00:41:03.260 --> 00:41:06.240]   Again, there's the negative criteria, which we haven't discussed yet.
+[00:41:06.240 --> 00:41:12.920]   That's the second side and the positive criteria, there's the two prong, there's the special
+[00:41:12.920 --> 00:41:19.360]   purposes and then there's the general welfare or the site suitability analysis.
+[00:41:19.360 --> 00:41:25.100]   And I think if you look at the record, when the planner testified, he did the site suitability
+[00:41:25.100 --> 00:41:31.140]   analysis first and then he did the purposes second as part of his analysis.
+[00:41:31.140 --> 00:41:33.140]   That's the way it was presented.
+[00:41:33.140 --> 00:41:39.660]   Council, I think you said a lot of things which may be not clear to me.
+[00:41:39.800 --> 00:41:39.980]   Right.
+[00:41:41.120 --> 00:41:52.300]   And I raised this question before, and I'm looking at the William Serra's October 15, 2021 complaint.
+[00:41:53.300 --> 00:41:57.680]   In that, he says the application was eventually approved
+[00:41:57.680 --> 00:42:03.540]   after the township planner and engineer recommended the board not to approve.
+[00:42:03.540 --> 00:42:11.880]   I went through this whole book of transcripts, and I didn't see anywhere there is a no or yes.
+[00:42:12.320 --> 00:42:17.680]   And that is my experience on zoning board 15-year planner.
+[00:42:18.700 --> 00:42:22.380]   It may be before Veena, we had Sam Rezo.
+[00:42:23.160 --> 00:42:29.280]   An engineer, before Nicole, we had Englishes and other--
+[00:42:29.280 --> 00:42:32.220]   but they never said any time.
+[00:42:32.220 --> 00:42:35.460]   They just guide you what the law is,
+[00:42:35.460 --> 00:42:38.000]   and leave up to the board to decide.
+[00:42:38.000 --> 00:42:40.560]   And I went through the transcript,
+[00:42:40.560 --> 00:42:47.560]   and I didn't see any damaging question from any board member
+[00:42:47.560 --> 00:42:50.620]   to the applicant or applicant's attorney.
+[00:42:50.620 --> 00:42:57.580]   Matter of fact, our consultant, Mr. Rakesh Narji, who is a traffic engineer,
+[00:42:58.600 --> 00:43:01.100]   has favoured this traffic study also.
+[00:43:02.140 --> 00:43:04.720]   And Ms. Sawant did not say anything.
+[00:43:05.780 --> 00:43:13.180]   And Nicole is not mentioned in the whole transcript by even first name or last name.
+[00:43:13.580 --> 00:43:32.360]   So I just want to be clear how we can rely on somebody's letter or complaint without proving that the facts of that letter is true or false.
+[00:43:32.620 --> 00:43:42.700]   believe it was false and this was in my opinion and I'm sorry I'm not going to
+[00:43:42.700 --> 00:43:49.480]   any individual personal member of the council but this in my opinion was a
+[00:43:49.480 --> 00:43:56.860]   political job so it was so mr. just I'm gonna finish no no not I'm gonna cut you
+[00:43:56.860 --> 00:44:04.880]   off you can finish but I just was so you so we're clear that this issue about it being a political
+[00:44:04.880 --> 00:44:11.260]   decision that that was raised before the court and the court basically dismissed it it wasn't
+[00:44:11.260 --> 00:44:17.060]   it was raised wasn't argued by the applicant he abandoned that argument yeah but please show me
+[00:44:17.060 --> 00:44:22.140]   where it is it's in the court's decision it's in the court's decision right that's where it is in
+[00:44:22.140 --> 00:44:29.120]   the court's decision. That was raised. So we're beyond that. The issue again here, and we're not
+[00:44:29.120 --> 00:44:34.620]   going to get sidetracked, the issue here is for this council to make findings of fact and conclusion
+[00:44:34.620 --> 00:44:41.400]   based upon the zoning board record. It's a de novo review, which again means that this board
+[00:44:41.400 --> 00:44:47.160]   gets to review the record and make this council and make its own decision, right? That's the whole
+[00:44:47.160 --> 00:44:53.240]   point of this process it gets to make its own decision and it gets to determine as doing the
+[00:44:53.240 --> 00:45:00.040]   analysis whether or not there's sufficient evidence presented by the applicant's expert
+[00:45:01.000 --> 00:45:06.520]   to to see if he met the positive criteria and the negative criteria that's what we're doing
+[00:45:07.800 --> 00:45:13.720]   right so the issues that you raise i understand but those issues those issues are are past us
+[00:45:13.720 --> 00:45:26.100]   Yeah, but Mr. Counsel, you should have advised that this esteemed body of the council that this statement from Mr. Sehra is not 100% correct or correct.
+[00:45:26.840 --> 00:45:29.600]   Again, those issues and you didn't participate.
+[00:45:29.980 --> 00:45:32.360]   Yeah, I know. It's under the water now.
+[00:45:32.360 --> 00:45:40.460]   Right. So all those issues were raised. They were raised initially. Those issues were argued. So we're not here to have that discussion.
+[00:45:41.180 --> 00:45:43.880]   What we're here to have is for the Council
+[00:45:43.880 --> 00:45:45.600]   to make findings and conclusions.
+[00:45:45.600 --> 00:45:46.940]   That's what we're here for.
+[00:45:46.940 --> 00:45:50.740]   The first part we're looking at is the positive criteria.
+[00:45:50.740 --> 00:45:54.520]   - The Council has already denied the application.
+[00:45:54.520 --> 00:45:55.360]   - Right.
+[00:45:55.360 --> 00:45:58.120]   - And overturned the decision of zoning board.
+[00:45:58.120 --> 00:46:00.600]   - So again, Council's here to make findings
+[00:46:00.600 --> 00:46:03.180]   of fact and conclusions, and we're starting
+[00:46:03.180 --> 00:46:05.440]   with the positive criteria, as I said.
+[00:46:05.440 --> 00:46:08.020]   There's two prongs to the positive criteria
+[00:46:08.020 --> 00:46:11.180]   of a D1 variance, and where the applicant
+[00:46:11.180 --> 00:46:16.080]   -- planning expert, for the most part, provided testimony.
+[00:46:16.080 --> 00:46:23.420]   So what the council needs to do is to, as that first prong, to look at -- to see whether
+[00:46:23.420 --> 00:46:30.560]   or not I think when his testimony pertained to the site suitability, whether or not the
+[00:46:30.560 --> 00:46:34.840]   property was particularly suited for the proposed mixed use.
+[00:46:34.840 --> 00:46:39.820]   And if you look at -- you go back to the transcript and you look at his testimony and the other
+[00:46:39.820 --> 00:46:46.280]   evidence to see that he did he make the council didn't agree that he he he met
+[00:46:46.280 --> 00:46:49.380]   his burden he didn't meet the preponderance of the evidence but now
+[00:46:49.380 --> 00:46:54.340]   they need to go back and say you know friend for example the planner said this
+[00:46:54.340 --> 00:46:58.580]   is why the property is particularly suited we reject that and this is the
+[00:46:58.580 --> 00:47:09.280]   reason why and that's what that's what we're here for right okay I I'm trying I
+[00:47:09.280 --> 00:47:12.000]   I highlighted a lot of things, but I didn't know, you know,
+[00:47:12.000 --> 00:47:16.080]   I didn't organize it into a positive and negative.
+[00:47:16.080 --> 00:47:17.880]   So I'm just, you bear with me.
+[00:47:19.460 --> 00:47:21.700]   So what I'm seeing is, and this is the,
+[00:47:21.700 --> 00:47:24.960]   from the testimony from, how do you say his name?
+[00:47:24.960 --> 00:47:26.940]   Mr. Osiello, and I believe he is.
+[00:47:26.940 --> 00:47:27.760]   - Osiello.
+[00:47:27.760 --> 00:47:29.380]   - Osiello, he's the planner.
+[00:47:29.380 --> 00:47:31.440]   - He was the applicant's planning expert.
+[00:47:31.440 --> 00:47:34.100]   - The applicant's planning expert.
+[00:47:34.100 --> 00:47:39.100]   So I'm seeing, he says it's consistent
+[00:47:39.980 --> 00:47:43.460]   with the character of the area, especially the property
+[00:47:43.460 --> 00:47:45.200]   that's right across the street.
+[00:47:45.200 --> 00:47:47.640]   So there's minimal to no impact.
+[00:47:49.240 --> 00:47:50.920]   You know, and I'm assuming that these,
+[00:47:50.920 --> 00:47:53.240]   'cause I know that there was very specific criteria
+[00:47:53.240 --> 00:47:54.300]   for positive and negative.
+[00:47:54.300 --> 00:47:57.600]   So I'm trying to find, I'm trying, yeah.
+[00:47:57.600 --> 00:48:00.860]   So that's section A, page 43,
+[00:48:02.200 --> 00:48:15.160]   line around line 12 and then so and then and then the next page page 44 line three
+[00:48:16.520 --> 00:48:21.960]   showing of suitability and whether or not this site is particularly suited to accommodate the
+[00:48:21.960 --> 00:48:27.000]   proposed use right so that that's the beginning that's the beginning of his testimony relative to
+[00:48:27.000 --> 00:48:28.620]   to the positive criteria.
+[00:48:28.620 --> 00:48:30.100]   That's the first prong.
+[00:48:30.100 --> 00:48:33.580]   Usually, that's sort of the second prong, but right.
+[00:48:33.580 --> 00:48:35.160]   So now he's starting, you're right.
+[00:48:35.160 --> 00:48:39.520]   This is testimony relative to site suitability,
+[00:48:39.520 --> 00:48:41.540]   or that's where it starts.
+[00:48:41.540 --> 00:48:43.680]   - And he's referring to the,
+[00:48:43.680 --> 00:48:46.400]   I don't know how you pronounce it, Medici, Medici?
+[00:48:46.400 --> 00:48:47.680]   The Medici case. - Medici, yeah.
+[00:48:47.680 --> 00:48:48.520]   - Yeah.
+[00:48:48.520 --> 00:48:53.520]   So he's saying that the proposed,
+[00:48:54.660 --> 00:49:00.780]   trying I'm sorry my apologies it's well suited on line 14 it's well suited for a
+[00:49:00.780 --> 00:49:07.420]   structure that will be oriented closer than closer to route 34 they aren't in
+[00:49:07.420 --> 00:49:13.980]   the site plan phase so he talks about the side yard variance I don't really I
+[00:49:13.980 --> 00:49:20.040]   didn't really and then he said it's particularly suited because there's
+[00:49:20.040 --> 00:49:29.480]   sufficient space on the property um so that's another thing on page 45 that's reason number one
+[00:49:29.480 --> 00:49:36.120]   okay okay that's reason number one why he thinks it's uh particularly suited because there's
+[00:49:36.120 --> 00:49:42.680]   sufficient space so i would say that that's reason number one or two for the positive criteria
+[00:49:44.200 --> 00:49:51.080]   right these are his reasons okay okay maybe i'm unclear as to what so what you're asking so no i'm
+[00:49:51.080 --> 00:49:58.280]   not so what council had determined the council reversed the zoning board's decision um because
+[00:49:58.280 --> 00:50:06.440]   they found that he did not um provide enough evidence or testimony uh to support the granting
+[00:50:06.440 --> 00:50:12.120]   of the use variance so so what council has to do again is to include the findings of fact
+[00:50:12.120 --> 00:50:18.100]   For instance, if you go back where he says, right, the first, when he's doing the analysis
+[00:50:18.100 --> 00:50:23.180]   on the positive criteria, the first is showing of suitability, right, site suitability, which
+[00:50:23.180 --> 00:50:27.100]   again, he sort of gets it backwards, but we'll start with that because that's where he started.
+[00:50:27.700 --> 00:50:33.040]   And as I said, with respect to the site suitability, the courts have said that you look at, you
+[00:50:33.040 --> 00:50:34.360]   know, general reasons.
+[00:50:34.780 --> 00:50:39.860]   So then he says, as you alluded to, Mr. Caro, one of the first things as a planner that I
+[00:50:39.860 --> 00:50:43.520]   always look to in order to try to determine what makes a particular site
+[00:50:43.520 --> 00:50:51.080]   particular suited for use is the layout in this instance as I said he's saying
+[00:50:51.080 --> 00:50:56.000]   that the site is narrow and deep and it said he says it's well suited for
+[00:50:56.000 --> 00:51:04.520]   structure that will be oriented to route 34 so then he continues as you said on
+[00:51:04.520 --> 00:51:20.580]   On page 45, his first reason for meeting site suitability is, that's reason number one why I think, as a particular planner, the site is particularly suited, because there's sufficient space on the property to accommodate it, right?
+[00:51:20.680 --> 00:51:23.880]   That's his first reason.
+[00:51:24.680 --> 00:51:32.420]   And he says, and I'm reading from the transcript, also, as I previously stated, and that's on page 44, this is on Route 34.
+[00:51:32.420 --> 00:51:37.840]   it's a regional highway that's a second reason when you look to mixed uses you
+[00:51:37.840 --> 00:51:42.800]   know this is one of those locations that we think is appropriate this will allow
+[00:51:42.800 --> 00:51:48.420]   easy access not just from route 34 route 9 the Garden State Parkway etc and
+[00:51:48.420 --> 00:51:54.180]   that's then another reason I think also too and he says I guess there's just what
+[00:51:54.180 --> 00:51:59.660]   I'd say is reason number three I think it's unique that's a quote given that
+[00:51:59.660 --> 00:52:07.180]   is located next to the firehouse and the first aid station so that would be his third reason for why
+[00:52:07.180 --> 00:52:14.940]   it's uh particularly suited why this use is particularly suited for the site um he says
+[00:52:14.940 --> 00:52:20.460]   the residential on the other side route 34 and also to the rear but what's proposed here in my
+[00:52:20.460 --> 00:52:29.020]   opinion is not going to have much in the way of impacting right um so are those are those considered
+[00:52:29.020 --> 00:52:36.460]   the positive criteria those are those are the reasons that he the planner provided for purposes
+[00:52:36.460 --> 00:52:44.140]   of justifying that one prong the positive criteria that the property is particularly suited uh for the
+[00:52:44.140 --> 00:52:50.540]   use as i said there's two prongs the other one which he provides testimony later on is uh meeting
+[00:52:50.540 --> 00:52:57.580]   the purposes uh there's various purposes of the mlul so the first thing for council since they've
+[00:52:57.580 --> 00:53:03.900]   denied it is to look at these reasons and to see if they agree or they disagree and they have
+[00:53:03.900 --> 00:53:09.500]   obviously disagreed and to the extent they disagree they then have to give reasons why they disagree
+[00:53:09.500 --> 00:53:15.980]   with those particular uh that testimony and his opinion since it's planning testimony and he's the
+[00:53:15.980 --> 00:53:26.700]   expert sure my question is being that five of us rejected this as far as we're concerned there is
+[00:53:26.700 --> 00:53:32.860]   no positivity there's nothing positive about this request so so again that's not the standard right
+[00:53:33.340 --> 00:53:40.060]   this the the the standard is uh when you do an analysis of the use variance as i described
+[00:53:41.580 --> 00:53:47.740]   what what courts and what the statute says they that there's a there's a there's a positive
+[00:53:47.740 --> 00:53:54.140]   criteria right that you have to you the reviewing board has to analyze and the negative criteria
+[00:53:54.140 --> 00:53:55.800]   and we didn't get to the negative criteria.
+[00:53:56.380 --> 00:53:58.640]   And the positive criteria, as I explained,
+[00:53:59.040 --> 00:54:00.880]   there's two parts to that.
+[00:54:01.460 --> 00:54:04.740]   What the applicant has to show is that the proposed use,
+[00:54:04.860 --> 00:54:07.980]   because it's looking for a useful variance,
+[00:54:08.640 --> 00:54:11.380]   meets at least one of the purposes
+[00:54:11.380 --> 00:54:13.340]   of the municipal land use law, right?
+[00:54:13.940 --> 00:54:15.920]   There's various purposes.
+[00:54:16.580 --> 00:54:17.540]   That's one prong.
+[00:54:18.020 --> 00:54:19.360]   The second prong, as I said,
+[00:54:19.360 --> 00:54:23.420]   is the site suitability component
+[00:54:23.420 --> 00:54:24.500]   of the positive criteria.
+[00:54:25.320 --> 00:54:27.440]   So what council has to do is say,
+[00:54:27.980 --> 00:54:30.820]   you've already said no, we're reversing.
+[00:54:31.740 --> 00:54:34.320]   The planner said, these are the reasons I gave.
+[00:54:34.400 --> 00:54:36.040]   He basically gave three reasons
+[00:54:36.040 --> 00:54:38.860]   why he found this particular property
+[00:54:38.860 --> 00:54:42.220]   to be suitable for the proposed mixed use.
+[00:54:42.220 --> 00:54:44.440]   And what council then has to do is say,
+[00:54:44.780 --> 00:54:47.840]   I disagree on reason number one,
+[00:54:48.080 --> 00:54:51.000]   because, and give the reason why, right?
+[00:54:51.580 --> 00:54:55.300]   And then you do that analysis for each of the prong.
+[00:54:55.300 --> 00:54:59.060]   And it ends up being four different prongs,
+[00:54:59.060 --> 00:55:01.480]   two for the positive and two for the negative.
+[00:55:01.480 --> 00:55:04.960]   Then, because you're not used to this,
+[00:55:04.960 --> 00:55:07.940]   I thought it would be easier to go step by step.
+[00:55:07.940 --> 00:55:09.460]   - So Mark, can you--
+[00:55:09.460 --> 00:55:12.720]   - I just want to make last statement.
+[00:55:12.720 --> 00:55:17.500]   On page 71, the vice chairman of zoning board,
+[00:55:17.500 --> 00:55:26.680]   Mr. Dewar, when he's saying yes for approval, his statement, while at first I was not in
+[00:55:26.680 --> 00:55:32.900]   favor because I thought we were going to be re-zoning, as one of our former member would
+[00:55:32.900 --> 00:55:34.800]   say all the time.
+[00:55:34.800 --> 00:55:37.140]   We all know that.
+[00:55:37.140 --> 00:55:42.380]   As looking at this, I actually think it is a combination of having housing and retail
+[00:55:42.380 --> 00:55:46.740]   work, commercial space kind of covers both areas.
+[00:55:46.740 --> 00:55:49.860]   And I think it is going to be a nice building.
+[00:55:49.860 --> 00:55:54.980]   You know, with some improvement on 34, my vote is yes.
+[00:55:54.980 --> 00:56:01.540]   So I want everybody to read the reasoning when they approve it, because there was only
+[00:56:01.540 --> 00:56:02.540]   two no.
+[00:56:02.540 --> 00:56:04.760]   This stop was yes.
+[00:56:04.760 --> 00:56:13.080]   So I think they must have heard testimony from applicants professional and our professional
+[00:56:13.080 --> 00:56:15.080]   before doing decision.
+[00:56:15.080 --> 00:56:23.540]   again this board rejected but this board what i'm trying again and again what should have looked at
+[00:56:23.540 --> 00:56:32.180]   it who is right and what is right and what is wrong i'm not saying the board just ignoring
+[00:56:32.180 --> 00:56:41.140]   but i think what may did not was advised by you as a council what was there or what may did not
+[00:56:41.140 --> 00:56:49.920]   have a time to read all the testimony line by line. And I have read line by line because my
+[00:56:49.920 --> 00:56:57.980]   experience as a zoning board chairman. Oh, we're past that. Okay. That's it. Now we understand what
+[00:56:57.980 --> 00:57:04.920]   you want us to do. So Mark, what I'd like, what I'm just wondering if you could do is if you could
+[00:57:04.920 --> 00:57:11.520]   read the positive criteria maybe for for us I don't know is that what do you
+[00:57:11.520 --> 00:57:17.280]   mean as far as the testimony or the law I'm just I'm just a little confused as
+[00:57:17.280 --> 00:57:21.120]   to what because I was trying to give you testimony and you said no that's
+[00:57:21.120 --> 00:57:28.200]   testimony so I'm not sure what I'm just confused so so again the the the
+[00:57:28.200 --> 00:57:35.380]   analysis is councils determine that they they've reversed the zoning board's
+[00:57:35.380 --> 00:57:41.960]   decision and in an analysis you have to again for a grant of use variants show
+[00:57:41.960 --> 00:57:47.580]   positive criteria and negative criteria all right so so what evidence was
+[00:57:47.580 --> 00:57:53.880]   presented by the applicants experts to justify the positive criteria as I said
+[00:57:53.880 --> 00:57:58.840]   and look the planners testimony would start on page 44 and he begins his
+[00:57:58.840 --> 00:58:03.420]   analysis of the positive criteria he started with the site suitability right
+[00:58:03.420 --> 00:58:07.000]   and we went through and they're basically those three reasons that he
+[00:58:07.000 --> 00:58:12.140]   gives so then so then as a reviewing board because it's called a de novo you
+[00:58:12.140 --> 00:58:18.000]   know fancy Latin word it's a new review as if as if they were testifying in front
+[00:58:18.000 --> 00:58:22.320]   of you but you don't you only have the transfer so now you have to so again the
+[00:58:22.320 --> 00:58:28.720]   board said no we reject it so now we have to give reasons this board has to give reasons why it
+[00:58:28.720 --> 00:58:36.400]   rejects it and may and conclude why he did not make that meet that criteria right no i i get that
+[00:58:36.400 --> 00:58:43.760]   i just so what exactly are you looking for from the for the positive on again what council has to
+[00:58:43.760 --> 00:58:51.680]   do is make findings of fact give me facts give the record facts as to why this property is not
+[00:58:51.680 --> 00:58:56.000]   particularly suited again what he first says is he talks about there's sufficient
+[00:58:56.000 --> 00:59:00.460]   space on the property to accommodate it and then he also says it's located on
+[00:59:00.460 --> 00:59:06.380]   route 34 and he also says because it's located between the firehouse and the
+[00:59:06.380 --> 00:59:11.540]   and the first aid squad so are you asking for council to now to not a
+[00:59:11.540 --> 00:59:17.120]   debate I don't mean debate that's the wrong word to say why that's not true to
+[00:59:17.120 --> 00:59:19.620]   give evidence as to why the statement is.
+[00:59:19.620 --> 00:59:21.560]   - To give facts, right, to give facts.
+[00:59:21.560 --> 00:59:22.400]   - Okay.
+[00:59:22.400 --> 00:59:24.620]   - And then reach the conclusion
+[00:59:24.620 --> 00:59:27.940]   that the site suitability component
+[00:59:27.940 --> 00:59:30.000]   of the positive criteria was not met.
+[00:59:37.200 --> 00:59:39.800]   - I just wanna make a comment that, you know,
+[00:59:41.880 --> 00:59:44.920]   the criteria that their planner uses
+[00:59:44.920 --> 00:59:48.860]   that there's sufficient space, appropriate location.
+[00:59:48.860 --> 00:59:51.040]   It can accommodate this use.
+[00:59:52.780 --> 00:59:55.400]   That's not enough criteria,
+[00:59:55.400 --> 01:00:00.400]   because sure, you could build whatever and wherever,
+[01:00:00.400 --> 01:00:02.960]   and you can use the same criteria.
+[01:00:02.960 --> 01:00:07.960]   But if specifically it's not allowed, then it's moot.
+[01:00:09.160 --> 01:00:13.420]   So you want to talk about positive reasons.
+[01:00:14.760 --> 01:00:16.700]   Well, you can't get to the positive reasons
+[01:00:16.700 --> 01:00:21.020]   until you establish, is it acceptable to build there?
+[01:00:22.180 --> 01:00:24.320]   - No, no, I'm missing a point.
+[01:00:28.660 --> 01:00:31.260]   Let's get rid of this provision of the code, please.
+[01:00:31.260 --> 01:00:32.900]   You're missing the point.
+[01:00:34.760 --> 01:00:36.480]   The applicant has the burden,
+[01:00:36.480 --> 01:00:38.280]   pretend you're the zoning board.
+[01:00:38.280 --> 01:00:40.360]   The applicant has the burden,
+[01:00:40.360 --> 01:00:42.780]   by preponderance of the evidence of the positive criteria,
+[01:00:42.780 --> 01:00:47.780]   I mean more than not, to prove this two prongs
+[01:00:49.020 --> 01:00:51.740]   of the positive criteria, as I said.
+[01:00:52.840 --> 01:00:54.240]   Is the site particularly suited?
+[01:00:54.240 --> 01:00:57.240]   That's a legal type of term, right?
+[01:00:58.600 --> 01:01:02.780]   And then the second part, do they meet any of the reasons
+[01:01:02.780 --> 01:01:04.620]   that are proposed by the municipal landius law?
+[01:01:04.620 --> 01:01:06.420]   We haven't gotten to that.
+[01:01:06.420 --> 01:01:11.420]   And so, you provide evidence and you're sitting as a court.
+[01:01:11.860 --> 01:01:18.900]   The court weighs the evidence, again, because this was remanded back, the judge didn't reverse
+[01:01:18.900 --> 01:01:24.380]   the counsel's decision because he wants the counsel to put, as I said before, meat on
+[01:01:24.380 --> 01:01:25.380]   the bone.
+[01:01:25.380 --> 01:01:27.260]   Give him the facts.
+[01:01:27.260 --> 01:01:29.580]   Why did you reject that testimony?
+[01:01:29.580 --> 01:01:35.380]   What facts do you have to say that no, the fact that he says that there's sufficient space
+[01:01:35.380 --> 01:01:44.580]   on the property to accommodate the the proposed development why does why is that not why does that
+[01:01:44.580 --> 01:01:49.860]   not matter why does that not make it suitable particularly suited right he's talking about that
+[01:01:49.860 --> 01:01:55.780]   the fact that it's located on route 34 does that what does that have to do you know why does that
+[01:01:55.780 --> 01:02:02.420]   matter not matter and and explain that the fact that it's located between a firehouse and a first
+[01:02:02.420 --> 01:02:08.620]   aid squad give me reasons why you already saying that you disagreed why
+[01:02:08.620 --> 01:02:14.060]   does that not make it particularly suited you know that that's the focus
+[01:02:14.060 --> 01:02:19.520]   and that's again because it's a it's a legal and a factual analysis that you
+[01:02:19.520 --> 01:02:23.180]   have to combine and it's what's developed as a result of the municipal
+[01:02:23.180 --> 01:02:27.600]   land use law and the case the cases that I had cited that's the analysis that a
+[01:02:27.600 --> 01:02:38.360]   reviewing board has to go through and undertake I just think that you know
+[01:02:38.360 --> 01:02:42.100]   again I just we were I think if the fact is if we start with the site suitability
+[01:02:42.100 --> 01:02:47.220]   because if that's now I just need to hear from counsel as to here's the
+[01:02:47.220 --> 01:02:52.080]   distance the testimony provided you know you've already disagreed why you
+[01:02:52.080 --> 01:03:01.440]   disagree yeah so one of the one of the reasons next to the first aid squadron
+[01:03:01.440 --> 01:03:06.720]   firehouse saying that it makes it unique I would disagree with that in the fact
+[01:03:06.720 --> 01:03:13.140]   that being next to a firehouse and EMS doesn't make it necessarily a good use
+[01:03:13.140 --> 01:03:17.400]   for a residential property right that firehouse next door has bells that go
+[01:03:17.400 --> 01:03:24.520]   off loudness in the testimony itself it is talking about it being two bedrooms so folks could utilize
+[01:03:24.520 --> 01:03:32.120]   it for zoom for zoom meetings if you're on a zoom meeting and bells start going off it's not
+[01:03:32.120 --> 01:03:40.760]   necessarily the greatest use for for a residential property within there mr testino gives testimony
+[01:03:41.800 --> 01:03:45.320]   based off of a question he was asked by a board member of renting it to children
+[01:03:45.960 --> 01:03:52.840]   and it seems like there is no accommodation for school children so a two-bedroom regardless if
+[01:03:52.840 --> 01:03:58.360]   you want to market it to a family or not potentially could have maybe two children
+[01:03:58.360 --> 01:04:04.680]   that share a bedroom there's no accommodation specifically that they're saying and his words is
+[01:04:04.680 --> 01:04:12.360]   on page 21 of the testimony on line number 12 i would be intending to to rent to singles or a
+[01:04:12.360 --> 01:04:17.080]   married couple but a lot of people would like to have the second room especially in this day
+[01:04:17.080 --> 01:04:22.360]   so they could have zoom so that was a marketing decision not taking into account that there could
+[01:04:22.360 --> 01:04:28.360]   be children how will the buses get in and out what is the effect on a bus on route 34 whether it's
+[01:04:29.240 --> 01:04:35.960]   high school middle school or um grade school on the traffic flow yes there's there are the
+[01:04:35.960 --> 01:04:40.840]   testimony that they're they're saying is there will be less potential less traffic i think it
+[01:04:40.840 --> 01:04:48.600]   it was trips yeah 14 versus 10 something along those lines trips is one thing but when those
+[01:04:48.600 --> 01:04:55.000]   trips occur is the second right the trips for a residential unit happen during rush hours right
+[01:04:55.000 --> 01:05:02.600]   during when more trips are happening or a office space you'll have folks those 14 trips maybe
+[01:05:03.560 --> 01:05:08.360]   five to five of them happen during rush hour but the rest of them happen off hours where the
+[01:05:08.360 --> 01:05:12.320]   the majority of these will probably be happen as people are leaving and coming
+[01:05:12.320 --> 01:05:16.160]   home from work leaving and coming home from maybe picking up children and all
+[01:05:16.160 --> 01:05:20.240]   those happen during the the most busy time on Route 34 and if you look at the
+[01:05:20.240 --> 01:05:25.320]   traffic on Route 34 it's not necessarily the greatest coming up to that light
+[01:05:25.320 --> 01:05:32.120]   right if there is a fire or an EMS emergency what happens to that as well
+[01:05:32.120 --> 01:05:36.020]   so I think that based off of that they're not meeting that criteria and the
+[01:05:36.020 --> 01:05:40.100]   testimony that they're given is that it makes it unique but I believe it does
+[01:05:40.100 --> 01:05:53.700]   not make you good you can certainly chime in or not I think sorry go ahead go
+[01:05:53.700 --> 01:06:08.940]   Yeah, I personally think it's a horrible location because of the kids.
+[01:06:09.720 --> 01:06:16.440]   He mentioned two kids living there, but that's not safe, I don't believe, for kids to be living in an apartment.
+[01:06:16.720 --> 01:06:19.980]   I'm amazed there's even two other units on that side.
+[01:06:20.300 --> 01:06:21.260]   That's amazing to me.
+[01:06:22.600 --> 01:06:24.360]   Houses don't belong on that side of the street.
+[01:06:24.580 --> 01:06:25.220]   That's what I believe.
+[01:06:25.580 --> 01:06:27.500]   Being at the visit house there now, it's a business.
+[01:06:27.980 --> 01:06:28.820]   I understand that.
+[01:06:28.860 --> 01:06:32.980]   But as far as there being rentals, no, I totally disagree with that.
+[01:06:33.400 --> 01:06:35.640]   Because, let's face it, there will be kids there.
+[01:06:35.940 --> 01:06:36.560]   I believe it.
+[01:06:37.540 --> 01:06:39.520]   So I think it's wrong.
+[01:06:39.520 --> 01:06:41.260]   I don't think kids should be living on 34.
+[01:06:43.640 --> 01:06:53.080]   So, again, yeah, let's stay focused to the testimony evidence presented, right?
+[01:06:53.420 --> 01:06:57.100]   I mean, generally, you know, those are the types of things the court's not going to want, right?
+[01:06:57.120 --> 01:06:58.280]   It's just general statements.
+[01:06:58.820 --> 01:07:08.660]   Like, you know, I think as Mr. DePalma said, right, the first reason the planner had indicated was for site suitability,
+[01:07:08.660 --> 01:07:15.180]   he found it was unique because of the fact that it sat between a firehouse and the ambulance squad, right?
+[01:07:15.300 --> 01:07:20.240]   And then, you know, again, as Mr. De Palma had stated, he disagreed with that.
+[01:07:20.320 --> 01:07:27.820]   And the reason why was, again, number one, it's going to, again, if there's alarms and there's bells,
+[01:07:28.100 --> 01:07:33.840]   and if you happen to live in the apartment and you are single and you're working from home, that becomes a distraction.
+[01:07:34.140 --> 01:07:41.140]   The issue relative to buses getting in and out of the site on Route 34, because it's a busy highway.
+[01:07:41.780 --> 01:07:52.580]   Again, and coupled with the potential for emergency vehicles going in and out of the site is, again, contrary to that opinion.
+[01:07:54.100 --> 01:08:03.920]   And the fact that it happens to be situated between those two is in and of itself a unique aspect.
+[01:08:04.140 --> 01:08:08.480]   the site that makes it particularly suited again so that's that's where the
+[01:08:08.480 --> 01:08:14.640]   focus and the analysis needs to be - because you you have to give reasons why
+[01:08:14.640 --> 01:08:20.820]   you disagree with that opinion since he's the expert and you're again and you
+[01:08:20.820 --> 01:08:25.080]   know again I think the thing is and we talked before is because you all live
+[01:08:25.080 --> 01:08:29.020]   here you're allowed to bring you know your personal experience knowledge of the
+[01:08:29.020 --> 01:08:33.980]   site with Eric Ed Mr. Palm had referred to a light that's close by I mean I don't
+[01:08:33.980 --> 01:08:38.900]   personally know that but he knows of it and and that's going to impact the
+[01:08:38.900 --> 01:08:43.640]   ability of ingrat potentially ingress and egress and out of the site depending
+[01:08:43.640 --> 01:08:47.700]   on that you know the time of the day again if it's in the morning I'm not
+[01:08:47.700 --> 01:08:51.020]   going to put words in mr. de palma's mouth and let's say it's in the morning
+[01:08:51.020 --> 01:08:54.560]   you have a bus and then you have a fire alarm and Lord let's save your fire
+[01:08:54.560 --> 01:09:00.140]   alarm in the first aid squad a lot right so I mean that's the type of the
+[01:09:00.140 --> 01:09:10.020]   analysis that that's that yet yet yet the focus needs to be they were stated in
+[01:09:10.020 --> 01:09:19.220]   here there's a based off of a New York Times article in early 21 possibly that
+[01:09:19.220 --> 01:09:24.920]   office space is going away when I look at it the I think it was that would have
+[01:09:24.920 --> 01:09:28.880]   been he was part of the negative the negative criteria when the planner was
+[01:09:28.880 --> 01:09:34.760]   talking about market market trends okay right so yeah so let's save that let's say that when we
+[01:09:34.760 --> 01:09:39.060]   later okay yeah okay because that is one of the one of the that was on the on the on the negative
+[01:09:39.060 --> 01:09:46.080]   criteria aspect of it and the other thing I would say part of the testimony is saying that the
+[01:09:46.080 --> 01:09:53.560]   the property is narrow and deep being narrow and deep and only being able to build closer through
+[01:09:53.560 --> 01:09:58.540]   34 how does that make it unique in the fact that there should be apartments on there right how is
+[01:09:58.540 --> 01:10:06.380]   that how is it being narrow and deep any you know play into putting apartments on top instead of the
+[01:10:06.380 --> 01:10:15.980]   original application which was apartments I'm sorry office yes putting apartments versus office
+[01:10:15.980 --> 01:10:23.940]   and the lot size is I think that's a moot point because regardless of what's there the lots the
+[01:10:23.940 --> 01:10:31.860]   lot it does make it unique to have a to have an apartment on top instead of a office i think again
+[01:10:31.860 --> 01:10:37.380]   i think that then the next focus i mean it's part of that though is he says be on route 34 right
+[01:10:37.380 --> 01:10:44.100]   that's that that makes it particularly suited so i think what the board has to ask itself the fact
+[01:10:44.100 --> 01:10:51.140]   that it's located on a state highway uh with this mixed use does that make it particularly suited or
+[01:10:51.140 --> 01:10:59.940]   not um so you you you know you look around you look what's there uh you know existing
+[01:10:59.940 --> 01:11:06.180]   and and the fact that it happens to be on a state highway um versus any other road
+[01:11:06.180 --> 01:11:11.700]   or any other use on that site could be you know the office is there as well on the state highway
+[01:11:11.700 --> 01:11:17.700]   i think again you look at that and determine you think that that's sufficient and again i think
+[01:11:17.700 --> 01:11:25.940]   That's what Mr. De Palma was alluded to, that the fact that being on a state highway doesn't necessarily make it particularly suited.
+[01:11:26.760 --> 01:11:27.880]   Anything could go on Route 3.
+[01:11:28.060 --> 01:11:35.120]   And also being built closer to a state highway is probably not the right thing for an apartment.
+[01:11:35.340 --> 01:11:39.840]   You'd want to be further off of the roadway as opposed to closer to the roadway.
+[01:11:40.220 --> 01:11:44.340]   And I believe the slot size is roughly one and a half acres.
+[01:11:45.160 --> 01:11:46.600]   1.8 acres, yeah.
+[01:11:46.600 --> 01:11:56.520]   1.8 but that's that's that's not the point that i'm arguing um the back part of the lot is the
+[01:11:56.520 --> 01:12:02.360]   part that is constrained so you have to build in the front part so there are apartments that will
+[01:12:02.360 --> 01:12:08.600]   be facing route 34. so being closer to a state highway is not conducive to building a residential
+[01:12:08.600 --> 01:12:13.400]   unit as opposed to an office offices are more conducive to being close to the streets
+[01:12:13.400 --> 01:12:18.360]   as opposed to a residential property i think what you have to ask yourself is
+[01:12:19.640 --> 01:12:23.240]   the fact that that it's located on a state highway
+[01:12:25.240 --> 01:12:30.920]   does it distinguish itself from any other use on the state highway right again it's site suitability
+[01:12:31.480 --> 01:12:38.920]   right so from that perspective um and you know the office being there right it's all it exists
+[01:12:38.920 --> 01:12:45.240]   and it was approved the fact being on a state highway does that in fact you know
+[01:12:45.240 --> 01:12:49.780]   what impact if any or does it distinguish it from it you know from any
+[01:12:49.780 --> 01:12:57.400]   other use you know again that's what you need to look at and and you know give
+[01:12:57.400 --> 01:13:14.880]   reasons why it's not well I'll add also that calling it unique doesn't make unique for apartments
+[01:13:14.880 --> 01:13:25.940]   and as far as route 34 we know that's a state highway it's a corridor that the road cannot be
+[01:13:25.940 --> 01:13:35.540]   also expand it and it is congested there already and it's unfortunate if you build
+[01:13:35.540 --> 01:13:42.420]   apartments there there's no place for the tenants to walk there's it's not convenient to get by foot
+[01:13:42.420 --> 01:13:49.140]   to get anywhere else and so that I think is definitely a negative when you consider that
+[01:13:49.140 --> 01:13:59.900]   So the uniqueness that you said between a fire station and a first aid, but I don't think it's a positive.
+[01:14:00.960 --> 01:14:05.000]   And so that's the points that I would like to make about that.
+[01:14:06.380 --> 01:14:17.860]   And once again, I said 34 is congested, so it's not like people in this apartment are going to be able to walk and go to any other businesses in the area.
+[01:14:17.860 --> 01:14:24.240]   and it's not conducive for apartments over there you know and again as part of the analysis i think
+[01:14:24.240 --> 01:14:30.800]   you have to look at um again based on testimony of the planner saying that being located basically
+[01:14:30.800 --> 01:14:39.080]   next to a firehouse and the fire an ambulance squad makes it unique but i think again knowing
+[01:14:39.080 --> 01:14:46.060]   the community are there other instances where residences are located next to fire stations
+[01:14:46.060 --> 01:14:52.420]   I mean that's a question I think you need to consider you know and let's talk about that
+[01:14:52.420 --> 01:15:01.480]   yeah I mean I think there are to go into Madison Park area right across the street from that from
+[01:15:01.480 --> 01:15:07.600]   Madison Park the development is the Madison Park firehouse a lot of these are they're older
+[01:15:07.600 --> 01:15:11.740]   developments they're not newer developments right they were built I believe right after World War
+[01:15:11.740 --> 01:15:18.700]   to if i'm not mistaken madison park um the madison park firehouse has expanded i would imagine over
+[01:15:18.700 --> 01:15:25.260]   time so i don't think that it is there's not a direct correlation to that right there is a need
+[01:15:25.260 --> 01:15:31.420]   for fire stations to be next to or close to residential development you can't get away from
+[01:15:31.420 --> 01:15:36.300]   that because we can't put all our fire stations on route nine because by the time they they respond
+[01:15:36.300 --> 01:15:43.020]   it may not be in time but to put a brand new um a brand new residential development
+[01:15:43.580 --> 01:15:49.740]   in this case the four apartments right next to existing i would say that that's it's not
+[01:15:49.740 --> 01:15:59.180]   responsible for the for the site itself if we were if you look back in time having a smaller firehouse
+[01:15:59.180 --> 01:16:05.100]   that folks were volunteers at that's that was really the name of that game back then right in
+[01:16:05.100 --> 01:16:09.740]   the late 60s and 70s folks were to volunteers it would be close to their home they could
+[01:16:09.740 --> 01:16:17.260]   quickly get there to respond that's not what this is about this is four units that is what they're
+[01:16:17.260 --> 01:16:21.980]   trying to say is marketing to either single or married folks but you can't deny if a family
+[01:16:21.980 --> 01:16:26.620]   decides four families decide to move in then it's not conducive to that
+[01:16:34.300 --> 01:16:43.820]   yes yes please thank you um so just to um talk about what you're saying you know so it's three
+[01:16:43.820 --> 01:16:50.540]   one-bedroom apartments so families aren't going to be renting a one-bedroom apartment it's you're not
+[01:16:50.540 --> 01:16:55.260]   going to have a one-bedroom apartment um if you have kids and if you do it's going to be a big
+[01:16:55.260 --> 01:16:59.180]   you know little baby and then when they grow you know when they actually start moving you're going
+[01:16:59.180 --> 01:17:05.740]   to need to expand to a bigger place so i think that that that's um not something that we should
+[01:17:05.740 --> 01:17:13.020]   be concerned about and according to mr testino's testimony um he did say that the reason for the
+[01:17:13.020 --> 01:17:19.420]   two-bedroom was that he wants to use that he wants to be a snowbird one day and he wants that unit
+[01:17:19.420 --> 01:17:26.060]   for himself obviously you know he's saying that another use would be to rent to someone but he
+[01:17:26.060 --> 01:17:31.340]   really wants that unit as he stated in his testimony for himself so the really
+[01:17:31.340 --> 01:17:35.420]   the only ones that would be rented would be the one bedrooms and you're not
+[01:17:35.420 --> 01:17:41.180]   having families in a one-bedroom apartment and as far as you know being
+[01:17:41.180 --> 01:17:46.000]   worried about children on 34 of course I'm always worried about children on on
+[01:17:46.000 --> 01:17:51.620]   a major highway but you know for many many years there was Cheesequake School
+[01:17:51.620 --> 01:17:57.740]   right on route 34 and currently there is a preschool right on 34 so there's
+[01:17:57.740 --> 01:18:03.320]   buses going in and out of 34 so it's not you know a bus isn't gonna pull in if
+[01:18:03.320 --> 01:18:06.260]   they're gonna pick that child up they're gonna pick them up they're gonna pull
+[01:18:06.260 --> 01:18:12.020]   over I mean I imagine on 34 I don't see the issue with the buses they're not
+[01:18:12.020 --> 01:18:15.860]   gonna be pulling into the actual development you know I imagine that
+[01:18:15.860 --> 01:18:21.020]   they're going to be just pulling up just to the side of you know and there's
+[01:18:21.020 --> 01:18:28.300]   crossing guards i mean we all know when you're when you're stopping with a bus um traffic stops
+[01:18:28.300 --> 01:18:35.740]   you know uh or it's or you know the person goes to jail gets a ticket whatever so just i'm just
+[01:18:35.740 --> 01:18:42.140]   going to push i just needed to just push back on that a little bit um but i do understand that you
+[01:18:42.140 --> 01:18:48.380]   know route 34 is a main road and you know you want to be worried about children but again there is
+[01:18:48.380 --> 01:18:54.860]   there used to be a an elementary school on 34 and there is currently a preschool on 34 so i just
+[01:18:54.860 --> 01:19:02.700]   needed to add that to the conversation and again the intention is not for one bedroom apartments
+[01:19:02.700 --> 01:19:11.820]   to have a family in there so um and i would say that based off of what he said the only reason
+[01:19:11.820 --> 01:19:17.420]   i'm asking for two in case i decide so he's not saying definitively that he is based off of his
+[01:19:17.420 --> 01:19:23.180]   testimony i can't look at his i can't look at him and say well oh you'll probably use it and he say
+[01:19:23.180 --> 01:19:28.620]   in case he decides he may never decide and have that and i would even counter to say that there
+[01:19:28.620 --> 01:19:35.740]   are folks that do raise families in one bedroom apartments not everyone can step up to a bigger
+[01:19:35.740 --> 01:19:42.140]   apartment based off of financial responsibilities that they have that they maybe cannot go to
+[01:19:42.140 --> 01:19:46.540]   a two or three bedroom apartment so if somebody's in a one bedroom apartment already
+[01:19:47.100 --> 01:19:52.940]   they may have to make that decision they need to stay there for whatever reason from a financial
+[01:19:52.940 --> 01:19:58.860]   standpoint so you can't you can't say that there isn't because i i do know folks that i grew up with
+[01:19:58.860 --> 01:20:06.140]   that were raised in a one-bedroom apartment where there were two children plus the parents and the
+[01:20:06.140 --> 01:20:11.900]   living room was made into a makeshift bedroom for the kids for whatever reason until they were able
+[01:20:11.900 --> 01:20:18.540]   to financially get out and some of the folks that that i knew growing up were not able to get out
+[01:20:18.540 --> 01:20:23.660]   until they hit high school so i mean that's that's one of the things we can never look at who's going
+[01:20:23.660 --> 01:20:29.020]   to rent that apartment i understand we just need to you know look at what the facts are yeah that's
+[01:20:29.020 --> 01:20:34.860]   a good point right you have to look at the facts as presented um i'm yeah i know literally yeah yeah
+[01:20:34.860 --> 01:20:44.220]   Yeah, I know. Yeah, right. I'm just recognizing that if you look at the transcript, too, there's analysis done based upon a Rutgers study.
+[01:20:44.220 --> 01:20:47.400]   I think people have sat on boards before and are familiar with the Rutgers study.
+[01:20:47.940 --> 01:20:53.740]   You know, they assume the number. They shouldn't say assume. They give you a number based upon the square footage.
+[01:20:53.760 --> 01:20:54.520]   And that's in the testimony.
+[01:20:54.540 --> 01:20:55.200]   Yeah, right. Exactly.
+[01:20:55.540 --> 01:21:03.860]   We are talking about traffic. When our consultant, traffic engineer, Rakesh Darji, in his testimony.
+[01:21:03.860 --> 01:21:06.560]   - We cannot consider his testimony.
+[01:21:06.560 --> 01:21:08.880]   - But he's talking about the traffic.
+[01:21:09.840 --> 01:21:14.840]   - But I am not saying that I took his into account.
+[01:21:15.920 --> 01:21:19.040]   I'm giving my own testimony as to what I believe,
+[01:21:19.040 --> 01:21:20.480]   the reasons I believe.
+[01:21:20.480 --> 01:21:25.560]   I did not look at Ms. Sawant or Mr. Darji's testimony
+[01:21:25.560 --> 01:21:28.620]   whatsoever based off of what the attorney told us.
+[01:21:28.620 --> 01:21:30.380]   So I did not look at theirs at all.
+[01:21:30.380 --> 01:21:35.380]   - I'm just one to state out that Mr. Dargi has said
+[01:21:35.820 --> 01:21:39.560]   from a traffic standpoint, I believe it is on the line here.
+[01:21:39.560 --> 01:21:40.660]   - So, so again.
+[01:21:40.660 --> 01:21:43.160]   - So our professional agreed with that.
+[01:21:43.160 --> 01:21:47.380]   - I cannot, we cannot consider their testimony.
+[01:21:52.580 --> 01:21:53.960]   - Anyone else?
+[01:21:53.960 --> 01:21:57.240]   All right, then I'll just stand at the end of this.
+[01:21:57.240 --> 01:21:59.040]   I think everyone took their time
+[01:21:59.040 --> 01:22:05.160]   And I think they reviewed everything despite Mr. Desai's question of what we were doing.
+[01:22:05.900 --> 01:22:11.480]   I think that overall, everyone obviously from you here, the comments that they read everything
+[01:22:11.480 --> 01:22:16.740]   and it was done in a way to make sure that we did the right decision.
+[01:22:16.740 --> 01:22:23.500]   So, you know, so no, but I think the inconsistency with the master plan played into it.
+[01:22:23.500 --> 01:22:24.640]   Oh, we're not into that yet.
+[01:22:24.920 --> 01:22:27.460]   We're not, again, let's one step at a time.
+[01:22:27.840 --> 01:22:29.840]   because it's, again, you're not used to it.
+[01:22:29.840 --> 01:22:32.220]   I'm trying to keep everyone going forward.
+[01:22:32.220 --> 01:22:34.380]   If it's going to take longer, we'll have to continue it.
+[01:22:34.380 --> 01:22:37.020]   I want to make sure we get it right, we have a record,
+[01:22:37.020 --> 01:22:41.040]   because, right, so that, but again, the focus is.
+[01:22:41.040 --> 01:22:43.280]   And one thing I do want to note, if you remember earlier,
+[01:22:43.280 --> 01:22:47.560]   I talked about, there was a case dealing with
+[01:22:47.560 --> 01:22:49.660]   in the analysis of site suitability.
+[01:22:49.660 --> 01:22:53.200]   It says in the context, the court in Price
+[01:22:53.200 --> 01:22:56.040]   explained that for a particular suitability,
+[01:22:56.040 --> 01:23:00.980]   again, this is a quote, means that strict adherence
+[01:23:00.980 --> 01:23:03.460]   to the established zoning requirements,
+[01:23:03.460 --> 01:23:05.780]   that would mean only office space,
+[01:23:06.840 --> 01:23:11.060]   would be less beneficial to the general welfare.
+[01:23:11.060 --> 01:23:13.320]   So I think one of the questions you have to ask yourself
+[01:23:13.320 --> 01:23:16.400]   is that if it was just office,
+[01:23:16.400 --> 01:23:20.140]   is that less beneficial to the general welfare
+[01:23:20.140 --> 01:23:26.560]   and if it was office with the multi-family use.
+[01:23:26.560 --> 01:23:31.860]   And then consider the testimony provided,
+[01:23:31.860 --> 01:23:35.080]   or the evidence provided, and to see
+[01:23:35.080 --> 01:23:41.680]   if was that analysis done by the applicant as well.
+[01:23:41.680 --> 01:23:44.200]   I think you should consider and look
+[01:23:44.200 --> 01:23:46.780]   at that as part of your analysis.
+[01:23:50.140 --> 01:24:06.060]   I don't know, is there any more comments relative to the particular site suitability
+[01:24:06.060 --> 01:24:11.760]   relative to the testimony provided, like I said, he had used those reasons, the fact
+[01:24:11.760 --> 01:24:18.700]   that it was sufficient space located on Route 34 and the location between the squad and the
+[01:24:18.700 --> 01:24:25.980]   fire station and then the development being in the front half of the property
+[01:24:25.980 --> 01:24:29.980]   development being on the in the front half of the property and then the other
+[01:24:29.980 --> 01:24:34.460]   the other item he indicated was I'm sorry there's a fifth one it was the fact
+[01:24:34.460 --> 01:24:40.180]   that the building was built in the 1950s and that it's a need of substantial
+[01:24:40.180 --> 01:24:45.500]   improvement and this would give it much more curb appeal
+[01:24:47.500 --> 01:24:50.980]   In their testimony, they're, in essence, bulldozing it and building new.
+[01:24:51.100 --> 01:24:56.860]   They're not improving that particular building.
+[01:24:57.000 --> 01:24:57.960]   They're building a new one.
+[01:24:58.560 --> 01:24:59.000]   Right.
+[01:24:59.120 --> 01:25:10.460]   And I think, though, Eric, as part of Mr. De Palma, part of your reasoning, you didn't agree with it being closer to 34 as being a site suitability for the use that they're proposed with the mixed use, right?
+[01:25:10.580 --> 01:25:15.580]   I think your indication was that actually, given that there's a residential component.
+[01:25:15.580 --> 01:25:19.980]   It should be further away from Route 34 as opposed to closer to a state highway.
+[01:25:24.280 --> 01:25:27.660]   Anybody else want to comment on those other four and five reasons?
+[01:25:39.380 --> 01:25:42.300]   I'd like to agree with Councilman De Palma.
+[01:25:42.680 --> 01:25:44.040]   Very, very good points.
+[01:25:45.580 --> 01:25:54.120]   I don't think a planner, just using the word unique, that it equates to apartments there.
+[01:25:54.300 --> 01:25:58.140]   There's other non-residential use you could have there,
+[01:25:58.800 --> 01:26:05.400]   and the criteria that they use, for me, doesn't make it positive for apartments.
+[01:26:15.580 --> 01:26:25.280]   So then the next part of the positive criteria that the planner had referred to, now we go
+[01:26:25.280 --> 01:26:42.680]   into the purposes of the MLUL, and that starts on page 47 I believe.
+[01:26:42.680 --> 01:26:52.680]   So if you, again, so the second prong which we're discussing is whether or not the particular
+[01:26:52.680 --> 01:26:58.300]   use would promote any of the purposes of the Municipal Land Use Law.
+[01:26:58.300 --> 01:27:17.360]   The municipal land use law sets forth a myriad of purposes at 40:55D2 and includes purposes
+[01:27:17.360 --> 01:27:19.800]   A through Q.
+[01:27:19.800 --> 01:27:29.400]   And in this instance, the planning expert provided his opinion that the proposal would
+[01:27:29.400 --> 01:27:35.260]   be promoted by two of the purposes, and they only have to meet one of them, but the purposes
+[01:27:35.260 --> 01:27:45.840]   that he cited were 40:55D2G by providing sufficient, again, if you look at the testimony, sufficient
+[01:27:45.840 --> 01:27:50.940]   space in appropriate locations by providing sufficient space for the
+[01:27:50.940 --> 01:27:57.420]   proposed mixed-use development giving that was previous and then the other
+[01:27:57.420 --> 01:28:11.940]   particular was I use I is to promote the conservation to promote a desirable
+[01:28:11.940 --> 01:28:16.560]   visual environment to creative development techniques and good civic
+[01:28:16.560 --> 01:28:23.520]   design so again if you it starts at page 47 then what you the council has to do
+[01:28:23.520 --> 01:28:30.600]   is to determine whether or not looking at the evidence presented whether or not
+[01:28:30.600 --> 01:28:37.460]   those two criteria the purpose of the municipal land use law were met again
+[01:28:37.460 --> 01:28:42.480]   Again, you've determined that the use fairness wasn't granted, you've determined they were
+[01:28:42.480 --> 01:29:02.940]   not met, so now you have to give reasons why, again, the criteria were not met.
+[01:29:02.940 --> 01:29:05.140]   It starts actually on page 46.
+[01:29:09.700 --> 01:29:12.080]   This is again, this is the second aspect
+[01:29:12.080 --> 01:29:13.960]   of the positive criteria,
+[01:29:13.960 --> 01:29:17.480]   and whether or not the proposed development
+[01:29:17.480 --> 01:29:21.620]   meets any of the purposes of the municipal land use law,
+[01:29:21.620 --> 01:29:25.840]   and the planner had proposed that purpose G,
+[01:29:25.840 --> 01:29:27.520]   that there's sufficient space
+[01:29:27.520 --> 01:29:30.160]   and appropriate location of the development,
+[01:29:30.160 --> 01:29:34.040]   and Purpose I, that, and again,
+[01:29:34.040 --> 01:29:36.560]   he used the term visual environment.
+[01:29:36.560 --> 01:29:39.920]   As I explained, there's more to it than, you know,
+[01:29:39.920 --> 01:29:42.620]   he just, he's cited.
+[01:29:42.620 --> 01:29:45.460]   So in the first analysis, again,
+[01:29:45.460 --> 01:29:47.200]   you think that the proposed development
+[01:29:47.200 --> 01:29:51.300]   and what's proposed dealing with Purpose I,
+[01:29:51.300 --> 01:29:53.860]   did he provide enough evidence to say
+[01:29:53.860 --> 01:29:58.860]   that he met Purpose, rather Purpose G first and Purpose I?
+[01:29:59.120 --> 01:30:02.460]   the purpose being to provide sufficient space
+[01:30:02.460 --> 01:30:06.560]   in appropriate locations for a variety of agricultural,
+[01:30:06.560 --> 01:30:09.740]   residential, recreational, commercial,
+[01:30:09.740 --> 01:30:12.300]   and industrial uses in open space,
+[01:30:12.300 --> 01:30:14.000]   both public and private,
+[01:30:14.000 --> 01:30:17.000]   according to the respective environmental requirements
+[01:30:17.000 --> 01:30:20.140]   in order to meet the needs of all New Jersey residents.
+[01:30:29.040 --> 01:30:36.040]   have questions as to what I'm talking about I'm up so as to discuss the
+[01:30:36.040 --> 01:30:40.380]   sufficient space in appropriate location I think we kind of talked about that
+[01:30:40.380 --> 01:30:49.500]   right the front being it's an it yes the lot size is one thing but the actual
+[01:30:49.500 --> 01:30:54.600]   building size is another right so it's probably roughly around a half an acre
+[01:30:54.600 --> 01:31:00.580]   or so maybe a little bit more from a developable side it's only on the front
+[01:31:00.580 --> 01:31:06.640]   portion of it the location between the fire and EMS I don't think that it meets
+[01:31:06.640 --> 01:31:09.260]   the criteria
+[01:31:24.600 --> 01:31:31.200]   I always look at it what's the benefit of this for the town what what is the
+[01:31:31.200 --> 01:31:42.540]   benefit of having departments versus something else and I don't say it it can
+[01:31:42.540 --> 01:31:53.460]   be used for other things other than residential yeah that whole area there's
+[01:31:53.460 --> 01:32:03.060]   no sidewalks you know it's just not conducive for people so so again let's let's you're going astray
+[01:32:03.060 --> 01:32:08.820]   let's stay focused right visual environment right the first thing it actually the first thing is
+[01:32:08.820 --> 01:32:14.980]   sufficient space right so so that's what i just that's what i just just discussed so provide
+[01:32:14.980 --> 01:32:21.380]   sufficient that does the applicant with the proposed development provides sufficient space
+[01:32:21.380 --> 01:32:27.380]   in appropriate locations that's what he shortened it but there's more to it for a variety of
+[01:32:27.380 --> 01:32:34.980]   agricultural residential recreational commercial and industrial uses and open so look at the
+[01:32:34.980 --> 01:32:42.740]   proposed development and say that is this purpose being met right so if you're saying no why is
+[01:32:42.740 --> 01:32:48.740]   it not being met because that's what you believe it's not being met right it's talking about um
+[01:32:48.740 --> 01:32:55.700]   recreation what recreation is going there for no outdoor space right the site itself is fairly
+[01:32:55.700 --> 01:33:01.540]   small and based off of the site plan if i'm not mistaken a lot of it is the sketch plan right yeah
+[01:33:01.540 --> 01:33:07.460]   a lot of it will be paved there's uh the site actually there's two-thirds of it is encumbered
+[01:33:07.460 --> 01:33:13.540]   with the conservation two-thirds that is not being built right correct right now you know you take
+[01:33:13.540 --> 01:33:17.620]   that out of the play that's behind that will be behind the building that's right that you're not
+[01:33:17.620 --> 01:33:22.740]   going to beautify the front side that people are going to see you're leaving in essence bare woodlands
+[01:33:22.740 --> 01:33:27.700]   behind it so you're not beautifying the area it's not it's not adding to the visual environment
+[01:33:28.820 --> 01:33:34.820]   i would even argue that if you asked residents they would say i'd rather that that home or that
+[01:33:34.820 --> 01:33:40.900]   office now was the existing building to be there because that's what our residents look at they'd
+[01:33:40.900 --> 01:33:46.820]   like to see what was of the past they don't want to see the new it's not the residents that drive
+[01:33:46.820 --> 01:33:52.980]   up and down that i've spoken to they don't want to see these big buildings come up right and by
+[01:33:52.980 --> 01:33:58.660]   tearing down an older building to go to a a newer bigger building i just don't think it's conducive
+[01:33:58.660 --> 01:34:03.780]   to what they're saying is that it would enhance the visual environment it would make it look more
+[01:34:03.780 --> 01:34:09.460]   like a cityscape as opposed to over that goes to purpose i the visual environment right
+[01:34:13.540 --> 01:34:21.460]   how about as far as the uh the the appropriate location between the fire and just the location
+[01:34:21.460 --> 01:34:28.980]   of it on route 34 right being right next to a fire and ems there is a school slash daycare which is
+[01:34:28.980 --> 01:34:37.060]   right up the block that to put now apartments up there right that school which was the cheese wake
+[01:34:37.060 --> 01:34:42.420]   school is not used by old bridge it's utilized by sayerville so it's not even there's no potential
+[01:34:42.420 --> 01:34:48.260]   to be utilized by anybody within that if there were children there to use that right so being
+[01:34:48.260 --> 01:34:54.100]   there it i just feel that it does not it's not an appropriate location to put a residential unit
+[01:34:56.420 --> 01:35:06.340]   so again yeah and then you know ask yourself um does does the you said the light the site location
+[01:35:06.340 --> 01:35:12.420]   but does the development as proposed does it provide uh does it provide sufficient space
+[01:35:13.060 --> 01:35:18.500]   i think eric what you had said that the fact that it's two-thirds of it is not being built right it's
+[01:35:18.500 --> 01:35:24.820]   going to remain wooded which is which is a good thing but to the extent that the one-third that's
+[01:35:24.820 --> 01:35:31.220]   being developed is in the front uh there's um and most of that will be blacktop as a parking lot
+[01:35:32.660 --> 01:35:39.700]   right uh that in fact um and then you're gonna have a residential use coupled with that right
+[01:35:39.700 --> 01:35:46.740]   on top of that i believe each floor it said was over 4 000 square feet it's 9 000 square feet
+[01:35:47.940 --> 01:35:54.820]   roughly 9 000. 4 000 plus square feet on each level yeah right existing well the the approval
+[01:35:54.820 --> 01:36:00.900]   back in um prior approval was a 9 000 square foot office so right this is about 4 000 square feet
+[01:36:00.900 --> 01:36:08.580]   each building up and down look i have a question regarding eye the visual environment so basically
+[01:36:08.580 --> 01:36:15.460]   the building may be beautiful but i don't think the residents people driving by really care i don't
+[01:36:15.460 --> 01:36:20.420]   think people even know the building's there now so as far as anything else being beautiful i don't
+[01:36:20.420 --> 01:36:28.340]   know how that could how that how is that better for the camera and then if you look at that that
+[01:36:28.340 --> 01:36:35.140]   whole purpose it's to promote a desirable visual environment through creative development techniques
+[01:36:35.140 --> 01:36:40.580]   and good civic design and arrangement and then you know compare that purpose to what the
+[01:36:40.580 --> 01:36:45.780]   testimony was you look at the planner's testimony and again you have to ask yourself did he meet
+[01:36:45.780 --> 01:36:51.220]   that did he provide evidence of meeting that criteria for that purpose did he provide evidence
+[01:36:51.220 --> 01:36:57.540]   of meeting the purpose g that we had talked about uh as well uh you know i think you you need to
+[01:36:57.540 --> 01:37:04.660]   take a delve further into the purposes and and the evidence provided and provide more of a basis
+[01:37:05.220 --> 01:37:09.140]   you have enough right now i think he also said that he would work with the township
+[01:37:09.780 --> 01:37:15.460]   to modify any plans that he had if you want if they if the township had any specific criteria so
+[01:37:15.460 --> 01:37:19.460]   he did say that he would modify whatever he had right but to help right and that's stuff that
+[01:37:19.460 --> 01:37:23.380]   usually happens at site plan but we don't have that so we don't know what those would be right
+[01:37:23.940 --> 01:37:28.580]   um that's that that's why you know with the bifurcated applications a little more difficult
+[01:37:28.580 --> 01:37:33.540]   because you don't have that part of it you just have the the used part uh and then you you know
+[01:37:33.540 --> 01:37:40.180]   you have to sort of draw some inference the conservation easement that's in the back is the
+[01:37:40.180 --> 01:37:45.620]   the land that's in the back it's a conservation easement so you can't do anything with it anyway
+[01:37:46.260 --> 01:37:53.860]   so we would would would stay that way permanently and then i just think when you start with
+[01:37:54.820 --> 01:38:01.860]   if you think of this as a whole so we're gonna if they they were allowed to build this this is the
+[01:38:01.860 --> 01:38:07.620]   first of its kind in that area in that whole area there's nothing else that's been approved other
+[01:38:07.620 --> 01:38:14.820]   mixed uses um the project within this zone so yes it's unique in that way but what does that do to
+[01:38:14.820 --> 01:38:17.760]   to the area, it's not consistent with the area.
+[01:38:44.820 --> 01:39:08.500]   well I know I understand that but I yeah right I'd rather you get it right I get that right
+[01:39:08.500 --> 01:39:14.020]   right you know because again I just want to make sure that we have a complete record
+[01:39:14.820 --> 01:39:19.780]   uh for the thing again i think one of the things too is i think eric you alluded to it
+[01:39:19.780 --> 01:39:25.860]   uh with respect to the criteria i um and the um the visual environment um
+[01:39:27.620 --> 01:39:32.100]   sort of desired visual environment to create development techniques and good civic design
+[01:39:32.100 --> 01:39:37.860]   um but i think you allude to the fact that they're going to demolish the building that's their
+[01:39:37.860 --> 01:39:44.100]   reason of getting rid of it right which i think then you ask yourself does that is that a is that
+[01:39:44.100 --> 01:39:49.060]   creative development techniques and a good civic design i mean any building can be knocked down
+[01:39:49.060 --> 01:39:54.820]   right i think there anything there's nothing unique about that uh from that perspective
+[01:40:08.020 --> 01:40:14.660]   all right so is there any more uh discussion relative to the uh the planner uh failing to
+[01:40:14.660 --> 01:40:21.380]   meet purposes g and i uh and not meeting that aspect of the positive criteria
+[01:40:25.700 --> 01:40:29.700]   so uh we then you would conclude and just a question
+[01:40:32.340 --> 01:40:39.860]   that you would conclude that um the planner in this instance again didn't provide sufficient
+[01:40:39.860 --> 01:40:46.420]   information and provide sufficient testimony there isn't sufficient evidence uh to meet the
+[01:40:46.420 --> 01:40:58.580]   positive criteria um in this instance any anyone we're all good with that okay uh so then the next
+[01:40:58.580 --> 01:41:06.580]   analysis we talked about is the negative criteria. Again, negative criteria, there's two aspects
+[01:41:06.580 --> 01:41:15.940]   to negative criteria. Council may not exercise the power to grant D1 variance otherwise warranted
+[01:41:15.940 --> 01:41:22.340]   by virtue of an applicant approving unless the so-called negative criteria has been satisfied.
+[01:41:23.060 --> 01:41:31.860]   last letter paragraph of NJSA 40:55 D 70 provides no variance or other relief may be granted
+[01:41:31.860 --> 01:41:37.780]   without a showing that such variances or other relief can be granted without substantial detriment
+[01:41:37.780 --> 01:41:42.820]   to the public good which is the first prong of the negative criteria and that it will not
+[01:41:42.820 --> 01:41:48.260]   substantially impair the intent and purpose of the zone plan and zoning ordinance which is the
+[01:41:48.260 --> 01:41:55.220]   second prong of the negative criteria again two prongs and then the term its own plan basically
+[01:41:55.220 --> 01:42:01.380]   means your master plan and that's the medici court made that determination and then as to the
+[01:42:01.380 --> 01:42:07.060]   applicant's burden of proof the applicant must prove and council must find initially that it is
+[01:42:07.060 --> 01:42:12.740]   more likely than not that the d1 variance can be granted without substantial detriment to the public
+[01:42:12.740 --> 01:42:19.860]   good the first prong but as to the second prong the not meeting the intent and
+[01:42:19.860 --> 01:42:23.540]   purposes of the zone plan zoning ordinance it's an enhanced quality of
+[01:42:23.540 --> 01:42:30.300]   proof the variance can be granted the applicant must prove and accounts must
+[01:42:30.300 --> 01:42:34.500]   find by an enhanced quality proof that the D1 variance can be granted without
+[01:42:34.500 --> 01:42:38.500]   substantial impairment of the intent and purpose of the master plan and zoning
+[01:42:38.500 --> 01:42:42.940]   ordinance and then as part of the enhanced proof the applicant must
+[01:42:42.940 --> 01:42:49.300]   reconcile right they have to actually do an analysis that the proposal to
+[01:42:49.300 --> 01:42:54.520]   place the mixed use with residential apartment on the property with the
+[01:42:54.520 --> 01:42:58.780]   ordinance prohibition against that use that has to be done right that's an
+[01:42:58.780 --> 01:43:04.380]   important part of it in the enhanced part so as we go through on the negative
+[01:43:04.380 --> 01:43:12.060]   criteria he the first testimony with respect to that was that he again he
+[01:43:12.060 --> 01:43:16.920]   found that the variance could be granted without substantial detriment to the
+[01:43:16.920 --> 01:43:21.300]   public good and without substantially impairing the intent and purpose of the
+[01:43:21.300 --> 01:43:30.240]   master plan and zoning ordinance so that's again first prong would be grant
+[01:43:30.240 --> 01:43:36.540]   would be the applicant's planning expert talking about being able to grant the D1
+[01:43:36.540 --> 01:43:40.680]   variance without substantial detriment to the public good and what his
+[01:43:40.680 --> 01:43:47.760]   testimony was I think that starts at page 51 testimony in that instance
+[01:43:47.760 --> 01:43:53.680]   pertained to there were less trips would be generated with this proposal the
+[01:43:53.680 --> 01:43:57.660]   drainage the fact that there's gonna be drainage to the basin to collect water
+[01:43:57.660 --> 01:44:02.560]   on the rear of the property, and it would drain to the northeast side of the site, that
+[01:44:02.560 --> 01:44:06.500]   the applicant agreed that there would be no medical use, there currently is no medical
+[01:44:06.500 --> 01:44:11.680]   use, and the building to be constructed would be designed to have an appearance of a commercial
+[01:44:11.680 --> 01:44:12.840]   building.
+[01:44:12.840 --> 01:44:21.480]   So those are the reasons why the planner gave as to meeting the first prong of the negative
+[01:44:21.480 --> 01:44:27.480]   criteria that it could be granted without some substantial detriment to the public public good
+[01:44:28.120 --> 01:44:36.040]   so what i'd like to counsel again is to respond to those uh that reasoning and that rationale as to
+[01:44:38.680 --> 01:44:44.840]   why it wasn't met so to the fact that they're bringing up drainage
+[01:44:45.720 --> 01:44:50.520]   they'd have to do that regardless regardless if it's residential or not there would have to be a
+[01:44:50.520 --> 01:44:58.200]   basin they'd have to drain i would say that the the water coming onto the property would be exactly
+[01:44:58.200 --> 01:45:06.120]   the same there that doesn't that's not a reason to build a residential unit in drainage or granted
+[01:45:06.120 --> 01:45:12.520]   the use variance yeah yeah the they would have to put that drainage in regardless of what was built
+[01:45:12.520 --> 01:45:17.640]   there if they build something new they have to meet the new um standards that that would have
+[01:45:17.640 --> 01:45:27.480]   to be for drainage and then from a fewer trip perspective that's based off of a calculation
+[01:45:27.480 --> 01:45:29.880]   you don't know how many people are going to be in there you don't know how many
+[01:45:31.480 --> 01:45:37.640]   cars will be in and out right yes based off of calculations 14 versus 10 but when those trips
+[01:45:37.640 --> 01:45:43.080]   happen are different stories residential trips as i explained before i feel that they they happen
+[01:45:43.080 --> 01:45:50.120]   during the rush hour period which would be more detrimental to route 34 if anyone is driven on
+[01:45:50.120 --> 01:45:57.960]   route 34 if you're trying to get out of driveway right it's not a quick let's go it's you know no
+[01:45:57.960 --> 01:46:03.240]   one's letting you go you have to get out right does that potentially cause more harm right yes
+[01:46:03.240 --> 01:46:12.040]   maybe it's a trip or two less but does the timing of those trips become detrimental to route 34. 34
+[01:46:12.040 --> 01:46:18.040]   gets into work there's an accident on route 34 it cripples that part of town so that would just
+[01:46:18.040 --> 01:46:23.560]   increase the ability to have to for those trips to happen and that potential to occur
+[01:46:24.600 --> 01:46:30.920]   but remember um under the the proposal was that existing existing um
+[01:46:33.960 --> 01:46:37.880]   right the the proposed building would have actually less trips than the than the office
+[01:46:37.880 --> 01:46:42.520]   bill does that make sense well it's a it's a calculation it's a calculation whether it's a
+[01:46:42.520 --> 01:46:47.880]   calculation or not i mean we've got to use our common well no no no they have expert testimony
+[01:46:47.880 --> 01:46:54.760]   they have a they have a a report right and the report is that you know if it's with the with the
+[01:46:54.760 --> 01:47:04.360]   proposed mixed juice it's uh it's uh 10 in the morning um i think it was 10 a.m and um 14 right
+[01:47:05.240 --> 01:47:11.640]   right 10 versus 14 and then i think uh seven or less trips actually the number oh that that's
+[01:47:11.640 --> 01:47:17.480]   there so uh the what you have to ask yourself is you know you look at the record is there anything
+[01:47:17.480 --> 01:47:22.840]   to contradict that we have no there is no engineering testimony provided on our side to
+[01:47:22.840 --> 01:47:28.520]   contradict that we don't know how many people are going to be in any given apartment right
+[01:47:29.400 --> 01:47:34.440]   based off of a calculation but if you have a married couple right that's two cars in and out
+[01:47:35.240 --> 01:47:46.220]   So if two cars in and out every day, when I look at this on the planning, too, I always try to figure out what's the real trips versus the calculated trips.
+[01:47:46.820 --> 01:47:51.260]   Calculated trips are one thing, but the actual real trips are another.
+[01:47:52.720 --> 01:47:54.940]   So I just don't agree with that.
+[01:47:54.940 --> 01:48:07.900]   I think that there's, you know, just the calculation may be one thing, but there's go out onto Route 34, go out onto any other development that has mixed use and or residential use.
+[01:48:08.360 --> 01:48:14.100]   The trips are a lot more, they're generated a lot more than the calculations would say.
+[01:48:14.580 --> 01:48:20.720]   And then again, I think you had, Eric had, Mr. DePalma had referenced the fact that the basin, but right, there'd be basin.
+[01:48:20.720 --> 01:48:25.920]   and then the third reason he gave was the applicant agreed that there would be no medical office use
+[01:48:25.920 --> 01:48:32.560]   so you have to ask yourself is that you know that sufficient to say that there would be no
+[01:48:32.560 --> 01:48:42.320]   substantial impairment um um judgment to the public good they did say about the medical use
+[01:48:42.320 --> 01:48:46.320]   was that it would create much more traffic right but i think the point is that currently there's
+[01:48:46.320 --> 01:48:52.800]   no medical use there right and the prior approval there was no medical use either so i think the
+[01:48:52.800 --> 01:48:58.800]   question right okay we know that there wasn't any uh he's just continuing the same thing
+[01:48:58.800 --> 01:49:04.800]   so is that is that enough of uh you know again he provided but it's not really moving the needle
+[01:49:04.800 --> 01:49:10.800]   either way from the perspective and then and then the building to be constructed will be designed to
+[01:49:10.800 --> 01:49:16.720]   have an appearance of a commercial building garrick you had commented about that earlier part about
+[01:49:17.360 --> 01:49:23.840]   folks the it's more pleasant right now to look at a home even though it's an office it's still
+[01:49:23.840 --> 01:49:28.720]   it's still a home in the past and i think mr testino testified that when he was younger he
+[01:49:28.720 --> 01:49:34.240]   remembers a friend of his i believe that may may have lived there um and and i don't know
+[01:49:34.240 --> 01:49:40.800]   if that was the testimony in zoning board or the um when he came to council so i wouldn't be council
+[01:49:40.800 --> 01:49:44.480]   would have been part of the zoning board okay there's a lot of yeah i've read this twice there's
+[01:49:44.480 --> 01:49:50.640]   a lot of reading here so i'm getting a little um so i think folks and i think it's more pleasing to
+[01:49:50.640 --> 01:49:57.440]   see that home there rather than now a new two-story because right now it's a single story right you're
+[01:49:57.440 --> 01:50:03.840]   going from a single-story residential look unit to a two-story commercial looking building
+[01:50:04.240 --> 01:50:13.660]   the residential unit is more pleasing the but it's a it's a commercial zone so
+[01:50:13.660 --> 01:50:23.380]   there technically can be a two-story right yes not their reasoning is that
+[01:50:23.380 --> 01:50:27.340]   that it's going that it's going to be pleasing is because it's going to look
+[01:50:27.340 --> 01:50:31.900]   like it's office space and I would disagree that it's pleasing that it's
+[01:50:31.900 --> 01:50:36.940]   gonna look like office space if it was if they're building a office building in
+[01:50:36.940 --> 01:50:41.680]   an og1 zone then it's going to be an office but now one of the reasons they
+[01:50:41.680 --> 01:50:49.720]   wanted the og1 zone change is they want to have residential and part of that is
+[01:50:49.720 --> 01:50:53.500]   saying that they want they'll make it look like office space and that's one of
+[01:50:53.500 --> 01:50:59.580]   reasons why we should we should give them the use variants and i don't this i don't agree that that's
+[01:50:59.580 --> 01:51:04.300]   a good reason for use variants you're going to make it look commercial so then have a commercial
+[01:51:04.300 --> 01:51:08.780]   building i know but one of the things again they did say was that oh okay well we just they were
+[01:51:08.780 --> 01:51:16.380]   doing that to try to fit the design or the main of the master plan but they can definitely soften
+[01:51:16.380 --> 01:51:23.020]   the top up because i know you know to make it look more residential and more pleasing i'm sure
+[01:51:23.020 --> 01:51:24.320]   - I'm sure they could, but if--
+[01:51:24.320 --> 01:51:26.900]   - But that was part of the testimony is what I'm saying.
+[01:51:26.900 --> 01:51:28.180]   - No, but if one of their reason is
+[01:51:28.180 --> 01:51:30.320]   we're gonna make it look like an office space
+[01:51:30.320 --> 01:51:34.120]   and which is the reason why you should give us a variance,
+[01:51:34.120 --> 01:51:37.080]   a D1 variance on it not being all office,
+[01:51:37.080 --> 01:51:39.260]   I don't think that's a good reason.
+[01:51:42.000 --> 01:51:44.420]   - Anybody else have any comments on that part?
+[01:51:44.420 --> 01:51:47.560]   And then I think that was the, yeah,
+[01:51:47.560 --> 01:51:51.060]   that was the fourth part as the not,
+[01:51:53.020 --> 01:52:00.560]   It could be granted without substantial detriment.
+[01:52:00.560 --> 01:52:08.500]   So then the next part, component of the analysis on the second PROG, again, that the D1 variance
+[01:52:08.500 --> 01:52:14.260]   could be granted without substantially impairing the intent and purpose of the master plan and
+[01:52:14.260 --> 01:52:16.060]   the zoning ordinance.
+[01:52:16.060 --> 01:52:21.060]   I think that testimony is at page 48 and 49.
+[01:52:22.660 --> 01:52:24.980]   And then the opinion that he provided
+[01:52:26.020 --> 01:52:29.100]   that there was no impairment to the master plan
+[01:52:29.100 --> 01:52:32.400]   because the applicant had approval in 2019
+[01:52:32.400 --> 01:52:34.880]   of a 9,000 square foot office.
+[01:52:34.880 --> 01:52:38.060]   And in 2021, the application was
+[01:52:38.060 --> 01:52:40.440]   for mixed use office building with apartments.
+[01:52:40.440 --> 01:52:43.700]   And then his testimony, again, this is in quotes,
+[01:52:43.700 --> 01:52:46.620]   that made the application consistent
+[01:52:46.620 --> 01:52:48.520]   with changing market trends.
+[01:52:48.520 --> 01:52:49.880]   That was his comment.
+[01:52:51.520 --> 01:52:55.000]   That he also, and another reason why,
+[01:52:55.000 --> 01:52:56.880]   for meeting the second prong,
+[01:52:56.880 --> 01:52:59.840]   is the fact that he did not, again, this is in quotes,
+[01:52:59.840 --> 01:53:03.500]   see a substantial impact to the zoning ordinance.
+[01:53:03.500 --> 01:53:06.160]   The purpose of the Tantum Zoning Ordinance,
+[01:53:06.160 --> 01:53:09.220]   for the most part, mirrors the MLUL.
+[01:53:09.220 --> 01:53:11.820]   Remember, we just reviewed those purposes.
+[01:53:11.820 --> 01:53:16.820]   What he was saying was that it didn't substantially impact
+[01:53:17.460 --> 01:53:22.320]   the zoning ordinance and the purpose of the OG1 zone
+[01:53:22.320 --> 01:53:27.320]   because in fact, it mirrored the purposes of the MLUL.
+[01:53:30.520 --> 01:53:33.180]   And then regarding the zone plan,
+[01:53:33.180 --> 01:53:36.540]   he opined that while the OG1 zone
+[01:53:36.540 --> 01:53:39.380]   did not permit residential like uses,
+[01:53:39.380 --> 01:53:48.140]   He did say it permitted residential lake uses, hotels, motels, he said they were transient
+[01:53:48.140 --> 01:53:53.720]   in nature, home occupations as principal use, and home businesses as home professional office
+[01:53:53.720 --> 01:53:55.300]   as a conditional use.
+[01:53:56.000 --> 01:54:03.840]   And he said because the OG1 had these elements of residential, it did not conflict with the
+[01:54:03.840 --> 01:54:05.580]   township's master plan.
+[01:54:07.600 --> 01:54:16.120]   So comments on that aspect of the analysis for the negative criteria.
+[01:54:17.960 --> 01:54:18.760]   Okay.
+[01:54:19.660 --> 01:54:26.860]   When the master plan was reviewed in 2020, it was specific at that time.
+[01:54:27.280 --> 01:54:33.280]   We specifically stated non-residential units in this OG zone.
+[01:54:34.340 --> 01:54:43.180]   we have a responsibility to adhere to the master plan but also the pulse in this town is that we
+[01:54:43.180 --> 01:54:49.160]   have a lot of requirements and there's certain areas that there are apartments and there's
+[01:54:49.160 --> 01:54:55.940]   actually areas that are designated for apartments to be built so I really don't see the value of
+[01:54:55.940 --> 01:55:00.940]   building more apartments in an OG zone.
+[01:55:01.120 --> 01:55:03.220]   There's other uses that can be done
+[01:55:03.220 --> 01:55:07.860]   other than non-residential uses, other than offices.
+[01:55:10.100 --> 01:55:13.140]   And as we have talked about before,
+[01:55:13.140 --> 01:55:17.660]   you know, being on 34, it's not the best area.
+[01:55:17.660 --> 01:55:19.020]   And if you look in that area,
+[01:55:19.020 --> 01:55:22.580]   there are no other approved mixed-use projects
+[01:55:22.580 --> 01:55:24.120]   within the zone.
+[01:55:24.120 --> 01:55:26.860]   And I think it's wise to keep it that way.
+[01:55:28.140 --> 01:55:30.820]   Yeah, I think when you look at this analysis, look at two things.
+[01:55:31.340 --> 01:55:34.220]   There's the OG1 zoning ordinance, right,
+[01:55:34.720 --> 01:55:37.440]   and look at what its purpose is.
+[01:55:37.860 --> 01:55:39.320]   Is there a stated purpose for that?
+[01:55:39.780 --> 01:55:44.260]   And then you look at the master plan, and it's in a record
+[01:55:44.260 --> 01:55:49.900]   that there was a master plan re-exam updated in 2020
+[01:55:49.900 --> 01:56:01.240]   that talked about looking to change the OG1 zone which included non-residential uses yeah so the
+[01:56:01.240 --> 01:56:07.160]   mass plan re-examination the OG1 zones are being looked at for non-residential uses not not to put
+[01:56:07.160 --> 01:56:16.080]   mixed use or residential in there no and I think the testimony that they're giving that the that
+[01:56:16.080 --> 01:56:22.840]   Even though it permits hotels and motels, hotels and motels are not residential, right?
+[01:56:23.180 --> 01:56:26.540]   And they say it here, they're transient in nature.
+[01:56:27.000 --> 01:56:35.060]   Transient in nature, people don't have an expectation of quiet as they would with a residential when they're going into a hotel.
+[01:56:35.240 --> 01:56:40.960]   You're going into a hotel, most hotels are in places where it is louder and things like that.
+[01:56:40.960 --> 01:56:46.160]   You're going there just later at night to sleep and not really spend a lot of time.
+[01:56:46.460 --> 01:56:49.680]   Hotels aren't meant to spend 12 to 18 hours a day in.
+[01:56:49.780 --> 01:56:50.800]   Residential units are.
+[01:56:51.700 --> 01:57:00.060]   So I think that that point, and he even says it, the fact that they are transient in nature kind of takes his argument out.
+[01:57:00.640 --> 01:57:06.180]   And they are specifically stating that the residential use is not permitted in the OG zone, the OG1 zone.
+[01:57:08.620 --> 01:57:13.160]   They're telling us that there is no permitted use in there.
+[01:57:13.380 --> 01:57:18.160]   So for us to grant that, you know, based off of everything that they're saying.
+[01:57:18.160 --> 01:57:20.780]   It clearly conflicts with what the master plan reexams.
+[01:57:21.040 --> 01:57:25.900]   He's saying that I don't see a substantial detriment to the zone plan and zoning ordinance.
+[01:57:26.120 --> 01:57:29.320]   The zone plan and zoning ordinance specifically states no residential.
+[01:57:30.480 --> 01:57:33.160]   That is a detriment by putting residential.
+[01:57:33.940 --> 01:57:41.020]   It's like saying, I don't see a detriment to a residential by putting a commercial piece of property in a residential neighborhood.
+[01:57:41.580 --> 01:57:42.940]   There is a detriment to that.
+[01:57:43.720 --> 01:57:48.040]   Because you're flipping what the zone is, you're flipping the usage for it.
+[01:57:48.220 --> 01:57:54.160]   And again, with respect to the purpose of the OG1 zone, which he says again,
+[01:57:56.060 --> 01:58:01.940]   It seems as if he conflates the purposes of the MLU that we had talked about
+[01:58:01.940 --> 01:58:05.460]   with the purpose of the OG1 zone, which are different.
+[01:58:06.200 --> 01:58:08.920]   If you look at that, you have to ask yourself,
+[01:58:09.980 --> 01:58:13.360]   he doesn't discuss the purpose of the OG1 zone, his testimony.
+[01:58:17.960 --> 01:58:22.180]   Basically, the project's not compatible with the neighboring uses.
+[01:58:22.980 --> 01:58:27.720]   When you talk about a motel, you would not be able to fit a motel on that property.
+[01:58:27.740 --> 01:58:33.020]   I think what he's saying is that hotels and motels are permitted in the OG1 zone.
+[01:58:33.240 --> 01:58:34.940]   It probably couldn't go on that site, right?
+[01:58:35.780 --> 01:58:38.720]   And then it permits home occupation businesses.
+[01:58:39.100 --> 01:58:45.000]   Okay, but is that the same as permitting a use that's specifically prohibited, right?
+[01:58:45.900 --> 01:58:47.200]   That's what you have to ask yourself.
+[01:58:47.880 --> 01:58:48.480]   Is it?
+[01:58:49.100 --> 01:58:50.400]   I mean, is it the same?
+[01:58:51.620 --> 01:58:52.780]   That's the question, right?
+[01:58:52.980 --> 01:58:59.200]   And he also states in his testimony that the OG1 zone permits, and this is on page 50,
+[01:58:59.420 --> 01:59:05.460]   it starts on line 11, the OG1 zone permits a variety of uses, and some of which, in my
+[01:59:05.460 --> 01:59:10.340]   professional opinion, are, you know, intense, and, but you know, I'm sorry to say you know
+[01:59:10.340 --> 01:59:11.260]   this, I'm reading it.
+[01:59:12.020 --> 01:59:18.560]   They're uses that can never be developed on the site, but still, these are the uses that
+[01:59:18.560 --> 01:59:20.920]   are certainly more intense than a residential use.
+[01:59:21.760 --> 01:59:33.620]   They may be permitted on the site, but you can't put them there because you're not able to build on, in essence, a one-half acre to, let's say, three-quarter acre lot.
+[01:59:34.200 --> 01:59:38.880]   Yes, they might be permitted in the OG1 zone, but it's not permissible within the lot size.
+[01:59:39.360 --> 01:59:49.480]   So to make that argument that there are uses that are more intense, which I would agree with, there are uses that are more intense, but this is not a 10-acre lot that is buildable.
+[01:59:49.620 --> 01:59:58.440]   this is a small really it's a the size of a residential lot right and to say
+[01:59:58.440 --> 02:00:03.720]   that we could build a giant building on it right it's not right right this is a
+[02:00:03.720 --> 02:00:08.220]   small og1 lot it's yes it's a three-quarter an acre lock you can't
+[02:00:08.220 --> 02:00:13.500]   build those big office buildings on right so even put the testimony that
+[02:00:13.500 --> 02:00:19.080]   there are there are uses that are more intense that is true but this is not the
+[02:00:19.080 --> 02:00:25.240]   right the right case for it it is a small three-quarter acre lot that's
+[02:00:25.240 --> 02:00:34.020]   zoned office and then again I think if he one of the things that he commented on
+[02:00:34.020 --> 02:00:42.560]   was the purposes had to do with yeah he talked about the market trends
+[02:00:45.000 --> 02:00:55.320]   it's the New York Times article this will make sure I hit that we address stress
+[02:00:55.320 --> 02:00:58.000]   all his points
+[02:01:09.240 --> 02:01:11.760]   No, no, no. I'm sorry. Yeah, that was no impairment.
+[02:01:12.560 --> 02:01:13.860]   That's the essential impact.
+[02:01:18.860 --> 02:01:20.440]   No, those were the two, right? I'm sorry.
+[02:01:20.560 --> 02:01:22.840]   Yeah, market trends had to do with the site suitability.
+[02:01:39.240 --> 02:01:59.180]   Anything else you guys want to add, anybody want to add relative to those, and again with
+[02:01:59.180 --> 02:02:08.840]   respect to that second prong, there needs to be an enhanced quality of proof.
+[02:02:08.840 --> 02:02:13.920]   And, you know, if you look at his testimony, you know, it was he just gave basically the
+[02:02:13.920 --> 02:02:23.340]   reasons for reasons that we articulated, but nothing further than that.
+[02:02:23.340 --> 02:02:31.080]   I would like to add that this applicant went for first to use variants, then it would have
+[02:02:31.080 --> 02:02:33.600]   to go for the density variants, correct?
+[02:02:33.600 --> 02:02:34.600]   Yeah.
+[02:02:34.600 --> 02:02:37.600]   And we didn't get to the density variants because if you don't get to use variants,
+[02:02:37.600 --> 02:02:43.540]   Yeah, and we've never approved the density variance in that area, in that zone.
+[02:02:43.800 --> 02:02:47.440]   That's something you can, right, the fact that the reason why it needs a density variance
+[02:02:47.440 --> 02:02:53.380]   is because the resident uses are not permitted, the zoning ordinance or the bulk standards,
+[02:02:53.700 --> 02:02:57.200]   there isn't one for that, so it's going to violate it, right?
+[02:02:57.660 --> 02:03:02.280]   That sort of goes to the site suitability, right, talking about does it meet that?
+[02:03:07.600 --> 02:03:19.300]   yeah right right the there was yeah he did have discussion relative to the
+[02:03:19.300 --> 02:03:26.560]   market trends earlier was that because yeah the applicant was seeking to change
+[02:03:26.560 --> 02:03:30.700]   the proposed use from Justin office to the office with the multi that it was
+[02:03:30.700 --> 02:03:34.540]   consistent with the changing market trends and then that would make it
+[02:03:34.540 --> 02:03:38.780]   consistent with the 2020 master plan re-exam report because i think he
+[02:03:38.780 --> 02:03:41.500]   referenced that there was language in the re-exam report
+[02:03:41.500 --> 02:03:44.540]   talking about market trends but the market trends
+[02:03:44.540 --> 02:03:48.780]   but the market trends that yes we were going away from the og1 zone
+[02:03:48.780 --> 02:03:52.220]   and looking at non-residential uses for the og1 zones
+[02:03:52.220 --> 02:03:56.220]   because not residential uses office buildings were not being built
+[02:03:56.220 --> 02:03:59.980]   i think that was the market trends that well the market trend was
+[02:03:59.980 --> 02:04:03.740]   uh i mean there's the new york times article that i was referencing there and
+[02:04:03.740 --> 02:04:08.700]   there are multiple articles on it and you'll actually read New York Times articles now that
+[02:04:08.700 --> 02:04:13.920]   are saying how people are going back into the office. I am one of those people who go back into
+[02:04:13.920 --> 02:04:22.480]   the office now almost every week, every day. So the trend has changed and I tried to look at
+[02:04:22.480 --> 02:04:29.740]   multiple articles. The articles that are really referenced are referenced to cityscapes, like New
+[02:04:29.740 --> 02:04:37.000]   York City, Newark, Jersey City, where those offices are not potentially being utilized back then as
+[02:04:37.000 --> 02:04:43.580]   much because all companies went to remote work during COVID. Those buildings are now being
+[02:04:43.580 --> 02:04:50.720]   reoccupied by the same companies coming back into that. And when you look at what the office space
+[02:04:50.720 --> 02:04:57.680]   would be utilized in this particular case the let's just say it's for office
+[02:04:57.680 --> 02:05:04.100]   spaces of you know 2700 square feet each those are different types of
+[02:05:04.100 --> 02:05:10.740]   businesses than large-scale you know financial operations or real estate
+[02:05:10.740 --> 02:05:15.800]   companies that have three four five six hundred associates or thousands of
+[02:05:15.800 --> 02:05:20.260]   associates my company has 80,000 associates at this point it's a
+[02:05:20.260 --> 02:05:27.880]   different use this office as opposed to that right if this was a like an office
+[02:05:27.880 --> 02:05:34.000]   park back then that that was the that article was referring to not the smaller
+[02:05:34.000 --> 02:05:40.000]   base businesses that have six or seven employees if that you know an office of
+[02:05:40.000 --> 02:05:44.620]   that size would probably only have maybe four or five so you're not looking at
+[02:05:44.620 --> 02:05:48.340]   those folks working from home those smaller base maybe family businesses
+[02:05:48.340 --> 02:05:56.420]   privately owned businesses still needed a use for offices i think the trend is as you said uh
+[02:05:56.420 --> 02:06:02.580]   mr de palma going back to the office because they realize by not being in the office um you have
+[02:06:02.580 --> 02:06:09.220]   decimated biz businesses around that office space i mean you can just look at trenton for example
+[02:06:09.220 --> 02:06:16.100]   when people aren't going to work what has happened there um so it is really unfortunate when you think
+[02:06:16.660 --> 02:06:22.660]   that even federal state we have buildings that aren't being occupied by the people that are
+[02:06:22.660 --> 02:06:27.940]   that are working working from home but still we're paying for those buildings at the taxpayers
+[02:06:27.940 --> 02:06:33.140]   dollars it's not sensible so you're right the trend is to get back to work
+[02:06:38.980 --> 02:06:45.060]   yeah quick my concern is going forward if this gets approved is it going to affect all the other
+[02:06:45.060 --> 02:06:51.120]   So again, you're just looking at this application, you can't look at things going forward, right?
+[02:06:51.620 --> 02:06:55.860]   You're only here to give the, for this particular application.
+[02:06:56.960 --> 02:07:01.160]   Again, I know there's a 730 meeting, but I think one of the other things that's important that you need to,
+[02:07:01.720 --> 02:07:07.160]   you know, maybe you can take a look at is the re-exam report and what it is that the planning board,
+[02:07:07.260 --> 02:07:12.680]   because they did the report, what is it that they said versus what is it that they didn't say?
+[02:07:13.300 --> 02:07:22.820]   remember they're doing a re-exam and they have specific language in there about um uh not having
+[02:07:22.820 --> 02:07:28.500]   having other non-residential uses in the og so at that time the planning board had the ability to
+[02:07:28.500 --> 02:07:40.260]   review it and put in comments right so again right right i mean if they again if they wanted
+[02:07:40.260 --> 02:07:44.700]   residential uses they could have put the residential uses in there right that's
+[02:07:44.700 --> 02:07:48.440]   that's what you have to look at from that perspective the other thing is is
+[02:07:48.440 --> 02:07:52.140]   that when you look at his testimony I think you have to consider whether or
+[02:07:52.140 --> 02:08:00.180]   not the planner itself you know did you see any analysis reconciling the fact
+[02:08:00.180 --> 02:08:08.580]   that the proposed at the proposed multifamily housing with with you were
+[02:08:08.580 --> 02:08:16.320]   did he reconcile the proposal to allow the multi-family housing with the
+[02:08:16.320 --> 02:08:21.120]   ordinance prohibition against multi-family housing when you look at his
+[02:08:21.120 --> 02:08:26.880]   testimony did you see any of that that what he provided because that's one of
+[02:08:26.880 --> 02:08:31.380]   the things that the planner needed to do he needed to reconcile that difference
+[02:08:31.380 --> 02:08:36.900]   saying that hey even though the you know the zone the zone doesn't allow it we're
+[02:08:36.900 --> 02:08:43.220]   putting it we want to put it we want to put it in here and these are the reasons why that and
+[02:08:43.220 --> 02:08:48.340]   reconcile that difference i don't know if you if you considered that aspect as well
+[02:08:53.220 --> 02:08:54.100]   anyone anyone
+[02:08:56.500 --> 02:09:02.420]   yeah i just want to go on record as saying that the residential use is prohibited in the og1 zone
+[02:09:02.980 --> 02:09:09.860]   and is not suited for the proposed use i know we didn't talk about density but there are no
+[02:09:09.860 --> 02:09:17.380]   density requirements for the og1 zone therefore residential is not only restricted but not well
+[02:09:17.380 --> 02:09:23.620]   suited for the zone oh yeah well and you got that you know when you as part of the analysis
+[02:09:23.620 --> 02:09:28.820]   i think that goes back to the uh site suitability right uh analysis and then i think part of the
+[02:09:28.820 --> 02:09:30.760]   of the positive criteria, right,
+[02:09:30.760 --> 02:09:35.640]   that there are no density requirements in there, right?
+[02:09:35.640 --> 02:09:36.940]   And so that's one of the reasons
+[02:09:36.940 --> 02:09:39.540]   why they needed that variance, that D5 variance.
+[02:09:40.460 --> 02:09:42.780]   That is part of your, I think, analysis,
+[02:09:44.300 --> 02:09:47.600]   with respect to that, because if it was suited,
+[02:09:49.260 --> 02:09:52.000]   you wouldn't need that type of variance, right?
+[02:09:52.000 --> 02:09:54.620]   I think if you look at the application itself,
+[02:09:54.620 --> 02:09:57.760]   even though there was not a site plan application,
+[02:09:57.760 --> 02:10:02.040]   You know, you look at some of the things that they would need if they went to site plan,
+[02:10:02.040 --> 02:10:08.140]   there were a number of C variances and waivers that were also requested, right?
+[02:10:08.140 --> 02:10:11.620]   You know, it's part of that application.
+[02:10:11.620 --> 02:10:18.520]   So you know, again, perfect situation, you go in, and you don't need any types of variances,
+[02:10:18.520 --> 02:10:23.980]   but you know, those are items, too, that shows -- that deals with the site suitability.
+[02:10:23.980 --> 02:10:33.460]   all right anybody else i i just want to say that you know as a as a governing body we take great
+[02:10:33.460 --> 02:10:43.340]   pains into adhering to our master plan and we look at it often right so you know how how else
+[02:10:43.340 --> 02:10:50.260]   are we supposed to make sure that commercials over here residential is over here you know we have the
+[02:10:50.260 --> 02:10:58.380]   town center which allows mixed use right so we have different zones right so how as a governing
+[02:10:58.380 --> 02:11:07.660]   body do we make sure that you know we're adhering to those you know there's a process yeah um all
+[02:11:07.660 --> 02:11:12.640]   right just want to make sure so at this point what I do is just uh no other comments anybody
+[02:11:12.640 --> 02:11:18.920]   wants to make relative to the findings of fact and the conclusion being that the fact that the
+[02:11:18.920 --> 02:11:28.840]   planner, in this instance, failed to meet the, there was insufficient evidence to support
+[02:11:28.840 --> 02:11:34.980]   the both prongs of the positive criteria, there was insufficient evidence presented
+[02:11:34.980 --> 02:11:39.080]   that the applicant met both prongs of the negative criteria, is that correct?
+[02:11:39.660 --> 02:11:41.680]   Everyone agrees with those conclusions as well?
+[02:11:42.320 --> 02:11:48.180]   All right, so then we'll just, again, I'm going to do a, once I get the transcript from
+[02:11:48.180 --> 02:11:54.900]   debbie help uh we'll put a resolution together and then you'll adopt that uh hopefully kevin
+[02:11:54.900 --> 02:12:01.140]   you're gonna are you back for the first meeting in december
+[02:12:05.060 --> 02:12:05.380]   all right
+[02:12:08.740 --> 02:12:11.860]   must be nice to say i don't know if i'll be back maybe maybe if
+[02:12:11.860 --> 02:12:14.420]   necessary you can call in because we're gonna you know you're gonna have to
+[02:12:18.180 --> 02:12:23.040]   yeah I just we have a let's only let's finish a common case management
+[02:12:23.040 --> 02:12:26.740]   conference I was hoping to get it adopted at that first meeting in December
+[02:12:26.740 --> 02:12:33.520]   but if need be you can call in so at this point any of any more comments
+[02:12:33.520 --> 02:12:40.680]   anybody I would just let's as a not formality just take a motion to approve
+[02:12:40.680 --> 02:12:47.000]   the findings and conclusions that we discussed on the record and then which
+[02:12:47.000 --> 02:12:52.680]   Which will include, you know, I do the resolution, expand upon it, and then ultimately we'll
+[02:12:52.680 --> 02:12:53.680]   adopt the resolution.
+[02:12:53.680 --> 02:12:58.900]   But if it's just going to have a motion to approve those findings and conclusions that
+[02:12:58.900 --> 02:12:59.900]   were discussed.
+[02:12:59.900 --> 02:13:01.500]   Do we have a motion?
+[02:13:01.500 --> 02:13:03.100]   Motion to approve the findings.
+[02:13:03.100 --> 02:13:04.100]   Second.
+[02:13:04.100 --> 02:13:05.100]   Motion.
+[02:13:05.100 --> 02:13:06.100]   And conclusion.
+[02:13:06.100 --> 02:13:07.100]   And conclusion.
+[02:13:07.100 --> 02:13:09.100]   Roll call.
+[02:13:09.100 --> 02:13:10.100]   Councilwoman DeCaro?
+[02:13:10.100 --> 02:13:11.100]   Epstein.
+[02:13:11.100 --> 02:13:12.100]   Councilman DePalma?
+[02:13:12.100 --> 02:13:13.100]   Yes.
+[02:13:13.100 --> 02:13:14.100]   Councilman DeCai?
+[02:13:14.100 --> 02:13:31.260]   yes Councilman Desai yep sure it's a we're taking a vote to a voice vote on
+[02:13:31.260 --> 02:13:40.140]   the findings of fact into conclusions that were discussed on the record to
+[02:13:40.140 --> 02:13:46.120]   approve them verbally and then I have to do a resolution that will encompass the
+[02:13:46.120 --> 02:13:52.860]   discussion on the record and expand upon them. I do not agree with the findings
+[02:13:52.860 --> 02:14:01.580]   and there are reason for it. I want to put on the record number one appellant
+[02:14:01.580 --> 02:14:09.180]   mr. William Sarah is reasoning to reverse zoning board's approval was based on a
+[02:14:09.180 --> 02:14:15.500]   false statement in court board approved the application against the
+[02:14:15.500 --> 02:14:22.060]   recommendation of township professional court ends when I find the memo of
+[02:14:22.060 --> 02:14:28.200]   township planner miss sovereign does not even mention about approval or not
+[02:14:28.200 --> 02:14:37.500]   approval it leaves up to board second on the transcript of the meeting on page
+[02:14:37.500 --> 02:14:46.960]   1871, the vice chairman of the board, Mr. Dewar, stating at the time of the voting,
+[02:14:48.000 --> 02:14:54.700]   yes to approve D1 variance. In quote, I think it is going to be a nice building.
+[02:14:55.760 --> 02:15:07.480]   You know some improvement on 34. So my vote is yes. Also, chairman Mr. Sullivan says,
+[02:15:07.500 --> 02:15:15.420]   in court, I don't think there is any detrimental to the zoning and or the public good.
+[02:15:16.540 --> 02:15:29.200]   So based upon these three and today's discussion, I still could not agree how initially in January
+[02:15:29.200 --> 02:15:41.100]   of 22, this esteemed counsel has voted on this without checking the facts of the
+[02:15:41.100 --> 02:15:47.280]   appealants. Appealants has a motive. I don't want to say because counsel say I
+[02:15:47.280 --> 02:15:54.980]   should not say that. But the motive was bad and we went along with that bad
+[02:15:54.980 --> 02:16:03.020]   motive so thank you that's your comment thank you thanks councilman Garcia yes
+[02:16:03.020 --> 02:16:08.220]   councilman Pascati yes council vice president dr. Greenberg Belli council
+[02:16:08.220 --> 02:16:13.080]   president so hard just for a quick motion of in the public because it's a
+[02:16:13.080 --> 02:16:21.300]   public meeting. Can we have a motion to open to public? Move it. Second. Councilman De Palma. Second by
+[02:16:21.300 --> 02:16:37.500]   Mr. Councilman Paschetti. All in favor? Aye. Anybody from the public? Motion to close. Motion to close. Motion by
+[02:16:37.500 --> 02:16:39.660]   Dr. Greenberg-Villai.
+[02:16:39.740 --> 02:16:39.980]   Second.
+[02:16:40.560 --> 02:16:42.200]   Second by Councilman Paschetti.
+[02:16:43.100 --> 02:16:43.700]   All in favor?
+[02:16:44.080 --> 02:16:44.320]   Aye.
+[02:16:45.540 --> 02:16:46.620]   Motion to adjourn.
+[02:16:46.660 --> 02:16:47.820]   Now a motion to adjourn.
+[02:16:48.020 --> 02:16:48.440]   Move it.
+[02:16:49.260 --> 02:16:49.580]   Second.
+[02:16:50.240 --> 02:16:52.500]   Second by Paschetti.
+[02:16:52.780 --> 02:16:53.900]   Motion by De Palma.
+[02:16:54.940 --> 02:16:56.700]   Roll call, Councilman Asatouli.
+[02:16:57.660 --> 02:16:58.660]   Councilwoman De Palma.
+[02:16:58.940 --> 02:16:59.360]   Yes.
+[02:16:59.860 --> 02:17:00.740]   Councilman De Palma.
+[02:17:00.860 --> 02:17:01.180]   Yes.
+[02:17:01.520 --> 02:17:02.400]   Councilman Desai.
+[02:17:02.620 --> 02:17:02.900]   Yes.
+[02:17:03.100 --> 02:17:03.880]   Councilman Garcia.
+[02:17:04.260 --> 02:17:04.520]   Yes.
+[02:17:04.740 --> 02:17:05.720]   Councilman Paschetti.
+[02:17:05.860 --> 02:17:06.080]   Yes.
+[02:17:06.080 --> 02:17:08.240]   Council Vice President Dr. Greenberg-Billai.
+[02:17:08.460 --> 02:17:08.800]   Yes.
+[02:17:08.940 --> 02:17:10.200]   Council President Sohar.
+[02:17:10.820 --> 02:17:13.080]   Jerman at 7.45 p.m.
+[02:17:36.080 --> 02:18:06.060]   Thank you.
+[02:18:06.080 --> 02:18:36.060]   Thank you.
+[02:18:36.080 --> 02:19:06.060]   Thank you.
+[02:19:06.080 --> 02:19:07.880]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Special Township Council Meeting November 14th, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Special Township Council Meeting November 14th, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1269.94 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =  2573.94 ms
+whisper_print_timings:   sample time = 31618.26 ms / 122335 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 208569.55 ms /   308 runs (   677.17 ms per run)
+whisper_print_timings:   decode time =  1426.31 ms /   387 runs (     3.69 ms per run)
+whisper_print_timings:   batchd time = 102162.74 ms / 121332 runs (     0.84 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 348482.69 ms
+ggml_metal_free: deallocating

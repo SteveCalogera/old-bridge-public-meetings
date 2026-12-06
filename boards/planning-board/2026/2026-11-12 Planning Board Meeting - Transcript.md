@@ -27,7 +27,7 @@ No speech from 01:25:13 to 01:30:53 (for example, a closed executive session).
 - Planning Board Member Edward Ferrara (106 words)
 
 **Public comment, in speaking order.** Names are as spoken; spellings are not verified:
-- Kyler Dineen (public comment)
+- Kyla Dineen (public comment)
 - Drew Weingarth (public comment)
 - Ankit Modi (public comment)
 - Bina Bhavsar (public comment)
@@ -162,27 +162,27 @@ No speech from 01:25:13 to 01:30:53 (for example, a closed executive session).
 
 **[00:35:43](https://youtu.be/zGp5fJhs_HI?t=2143) Board Attorney Pat Varga:** raise your right hand you swear or affirm tell truth nothing about the truth so help you God I
 
-**[00:35:47](https://youtu.be/zGp5fJhs_HI?t=2147) Kyler Dineen (public comment):** do please state your name and spell your last for the record Kyler Dineen k-y-l-e-r-d-i-n-e-e-n resident of Old Bridge. Can you just spell your last name? Sure, no problem. D-I-N-E-E-N.
+**[00:35:47](https://youtu.be/zGp5fJhs_HI?t=2147) Kyla Dineen (public comment):** do please state your name and spell your last for the record Kyler Dineen k-y-l-e-r-d-i-n-e-e-n resident of Old Bridge. Can you just spell your last name? Sure, no problem. D-I-N-E-E-N.
 
 **[00:35:59](https://youtu.be/zGp5fJhs_HI?t=2159) Board Attorney Pat Varga:** All right, and just so you understand, this is your opportunity to ask questions of the applicants' witnesses. This isn't your time to have a public comment. There will be that opportunity at the end of the meeting, okay? Thank you. I did have a question for the
 
-**[00:36:11](https://youtu.be/zGp5fJhs_HI?t=2171) Kyler Dineen (public comment):** applicants. There was a mention to the aesthetic qualities of the building. Could that be expounded
+**[00:36:11](https://youtu.be/zGp5fJhs_HI?t=2171) Kyla Dineen (public comment):** applicants. There was a mention to the aesthetic qualities of the building. Could that be expounded
 
 **[00:36:16](https://youtu.be/zGp5fJhs_HI?t=2176) Scott Murdoch, applicant's architect:** upon yes I think this is a good rendering that's on the screen so what you can see is you know and I might suggest when you look at this rendering you can see a variety of things that we have done first we're introducing while these are concrete precast panels that are hung on a steel frame you can see a series of vertical lines that work to create shadow lines and that they're at an regular regular spacing that was done specifically to create texture if you will around and in the areas where people entrance or enter you can also see that they there's a big what I will call a carve out of that mass that and then a pushback which allows a whole nother secondary wall that is yet again a different material that has additional texture a different color would like color punctuated by tall glass to let light in to what will be the future office areas you can see a series of columns that are actually exposed on the facade as opposed to being hidden by by a solid wall and then beyond a little further to the right you can see those acts vertical accent areas that happen at a periodic spacing consistent with the redevelopment ordinance that are then broken apart with man personnel doors as well as clear story windows so all those features combined together create a highly articulated facade that's broken down in multiple ways with warm colors to
 
-**[00:37:49](https://youtu.be/zGp5fJhs_HI?t=2269) Kyler Dineen (public comment):** help reduce its visible impact sir would you agree that it looks like a barcode perhaps
+**[00:37:49](https://youtu.be/zGp5fJhs_HI?t=2269) Kyla Dineen (public comment):** help reduce its visible impact sir would you agree that it looks like a barcode perhaps
 
 **[00:37:57](https://youtu.be/zGp5fJhs_HI?t=2277) Scott Murdoch, applicant's architect:** i would agree it can be whatever you want it to look like but i don't think i would have been the
 
-**[00:38:01](https://youtu.be/zGp5fJhs_HI?t=2281) Kyler Dineen (public comment):** first thing that i would have suggested i i don't know that it's a roshaw test i it's verted they are vertical lines correct that's correct um did was there any design consideration that it's my understanding that most basic design um experts would tell you that vertical lines actually makes a structure look more imposing that it leads the eye into thinking that something is taller perhaps
+**[00:38:01](https://youtu.be/zGp5fJhs_HI?t=2281) Kyla Dineen (public comment):** first thing that i would have suggested i i don't know that it's a roshaw test i it's verted they are vertical lines correct that's correct um did was there any design consideration that it's my understanding that most basic design um experts would tell you that vertical lines actually makes a structure look more imposing that it leads the eye into thinking that something is taller perhaps
 
 **[00:38:26](https://youtu.be/zGp5fJhs_HI?t=2306) Scott Murdoch, applicant's architect:** than it is i don't think it is in this az while that's an interesting comment design can take on many forms and an expert in design is what i am and i believe what i would tell you is that when you actually look for the design inspiration which i won't bother the public for this is actually if you go into a wood land and you see the vertical lines that trees make especially in this pine barren northern section of the pine barrens it creates a highly verticalized facade that creates a denser top and a lighter bottom so that was the inspiration whether you agree with it or not isn't really of matter tonight but it is a there is a distinct idea that was taken through to create a
 
-**[00:39:13](https://youtu.be/zGp5fJhs_HI?t=2353) Kyler Dineen (public comment):** higher degree of articulation well I didn't say whether I agreed with it or not I was just asking the question and to your point about the design considerations and the inspiration um is is it
+**[00:39:13](https://youtu.be/zGp5fJhs_HI?t=2353) Kyla Dineen (public comment):** higher degree of articulation well I didn't say whether I agreed with it or not I was just asking the question and to your point about the design considerations and the inspiration um is is it
 
 **[00:39:23](https://youtu.be/zGp5fJhs_HI?t=2363) Scott Murdoch, applicant's architect:** constructed of wood the facade no it is not of wood as i said it's precast concrete panels i think
 
-**[00:39:29](https://youtu.be/zGp5fJhs_HI?t=2369) Kyler Dineen (public comment):** i said that a few times okay i apologize if um that was already uh mentioned okay thank you you're
+**[00:39:29](https://youtu.be/zGp5fJhs_HI?t=2369) Kyla Dineen (public comment):** i said that a few times okay i apologize if um that was already uh mentioned okay thank you you're
 
 **[00:39:37](https://youtu.be/zGp5fJhs_HI?t=2377) Board Attorney Pat Varga:** sure welcome okay step right up sir sir before we begin please raise your right hand do you swear or affirm, tell truth, nothing but the truth, so help you God?
 
@@ -760,19 +760,19 @@ No speech from 01:25:13 to 01:30:53 (for example, a closed executive session).
 
 **[02:52:56](https://youtu.be/zGp5fJhs_HI?t=10376) Board Attorney Pat Varga:** you swear i do i'd like to nope oh sure kyler denine d-i-n-e-e-n i'm an old bridge
 
-**[02:53:12](https://youtu.be/zGp5fJhs_HI?t=10392) Kyler Dineen (public comment):** um i'd like to ask the applicant could you give us an idea of the length of the trucks that would be entering and exiting the property
+**[02:53:12](https://youtu.be/zGp5fJhs_HI?t=10392) Kyla Dineen (public comment):** um i'd like to ask the applicant could you give us an idea of the length of the trucks that would be entering and exiting the property
 
 **[02:53:19](https://youtu.be/zGp5fJhs_HI?t=10399) Sharif Ali, applicant's engineer:** sure if the largest truck uh the largest truck is uh what we call it wb 50 um it's the smallest trucks that you see um on the turnpike are you aware of what that is that that's the largest
 
-**[02:53:38](https://youtu.be/zGp5fJhs_HI?t=10418) Kyler Dineen (public comment):** truck. Are you aware what that would be? That's the largest one. Are you able to tell me what that would be in square footage? Like a length? The length? Not square footage, but footage. Yeah,
+**[02:53:38](https://youtu.be/zGp5fJhs_HI?t=10418) Kyla Dineen (public comment):** truck. Are you aware what that would be? That's the largest one. Are you able to tell me what that would be in square footage? Like a length? The length? Not square footage, but footage. Yeah,
 
 **[02:53:48](https://youtu.be/zGp5fJhs_HI?t=10428) Sharif Ali, applicant's engineer:** the length. That's a box truck. Yeah. So it's on the screen. You will see the, from the beginning to the end that the box itself it's about let's say 43 feet 42 and a half feet yeah so let's say 43 feet yeah okay and that doesn't include it's about seven and a half so let's say about eight
 
-**[02:54:18](https://youtu.be/zGp5fJhs_HI?t=10458) Kyler Dineen (public comment):** so we're talking about 50 feet of truck entering and exiting the property um are you aware of the
+**[02:54:18](https://youtu.be/zGp5fJhs_HI?t=10458) Kyla Dineen (public comment):** so we're talking about 50 feet of truck entering and exiting the property um are you aware of the
 
 **[02:54:23](https://youtu.be/zGp5fJhs_HI?t=10463) Sharif Ali, applicant's engineer:** turning radius of that truck uh so the turning radius is shown on the screen and uh articulating And you could see a truck going in, it's going all the way to the left, and it's back into the loading dock. And as it's coming out, obviously it's a lot easier, it's straight forward into the roadway.
 
-**[02:54:45](https://youtu.be/zGp5fJhs_HI?t=10485) Kyler Dineen (public comment):** Do you foresee any blockage of the roadway with trucks entering and exiting?
+**[02:54:45](https://youtu.be/zGp5fJhs_HI?t=10485) Kyla Dineen (public comment):** Do you foresee any blockage of the roadway with trucks entering and exiting?
 
 **[02:54:50](https://youtu.be/zGp5fJhs_HI?t=10490) Sharif Ali, applicant's engineer:** Again, you know, we're talking about just a typical truck that is going to take a few seconds to clear the area, pretty much.
 

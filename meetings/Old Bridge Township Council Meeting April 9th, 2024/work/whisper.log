@@ -1,0 +1,2055 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.081 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.077 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.081 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.073 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.031 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.082 sec (max single = 0.082 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting April 9th, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting April 9th, 2024/work/audio.wav' (139863632 samples, 8741.5 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:28.680]   Good evening, and welcome to the April 9th, 2024, Old Bridge Township Council meeting.
+[00:05:29.200 --> 00:05:33.980]   Please rise for a Pledge of Allegiance, and please remain standing for a moment of silence.
+[00:05:33.980 --> 00:05:46.560]   I pledge allegiance to the flag of the United States of America, and to the republic for which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:05:47.040 --> 00:05:54.080]   As customary in this chamber, we stand for a moment of silence to remember those who are protecting our freedoms, both here and abroad.
+[00:05:54.080 --> 00:06:00.640]   for our first responders for those who made the ultimate sacrifice for everyone that's suffering
+[00:06:00.640 --> 00:06:07.140]   and pain across across the world and now tonight mr paschetti would like to also add something
+[00:06:07.140 --> 00:06:15.860]   um asking for um everyone to keep in their thoughts and prayers um the family of charlie
+[00:06:15.860 --> 00:06:24.000]   Breitweiser. He was a good friend. He was a fast pole worker. And he got hit by a car on 5-16
+[00:06:24.000 --> 00:06:32.860]   and lost his life. And I just ask for prayers for his family. Thank you.
+[00:06:33.340 --> 00:06:34.340]   Dr. Greenberg.
+[00:06:34.620 --> 00:06:41.520]   I would like to add a mention to Dr. Charlie. Charlie was quite a special person. He became
+[00:06:41.520 --> 00:06:49.160]   He overcame many adversities in his life when he was a young boy graduating from Saraville High School.
+[00:06:49.380 --> 00:06:50.580]   He was a football player there.
+[00:06:50.660 --> 00:06:53.520]   He was in a car accident and almost died at that time.
+[00:06:53.940 --> 00:06:58.840]   He was revived, and he was in a coma for six months, and he came out of that.
+[00:06:59.300 --> 00:07:04.180]   But when he came out of it, he could not use his left arm and his left leg well,
+[00:07:04.580 --> 00:07:08.700]   but through therapy and years of counseling, he got back on his feet.
+[00:07:08.700 --> 00:07:10.560]   He was very inspirational.
+[00:07:11.200 --> 00:07:15.280]   He actually brought to this town the program
+[00:07:15.280 --> 00:07:18.740]   Hooked on Fishing Instead of Hooked on Drugs for the Kids.
+[00:07:18.740 --> 00:07:22.520]   He was instrumental in that and very passionate about it.
+[00:07:22.520 --> 00:07:23.740]   And also, you should look him up.
+[00:07:23.740 --> 00:07:28.560]   He wrote a book of poems, Inspirational Thoughts,
+[00:07:28.560 --> 00:07:30.360]   and it's quite moving.
+[00:07:30.360 --> 00:07:33.880]   So it just shows what happens in your life
+[00:07:33.880 --> 00:07:35.960]   that you never know what's going to happen,
+[00:07:35.960 --> 00:07:38.720]   but you can make a difference to a lot of people
+[00:07:38.720 --> 00:07:41.300]   and be positive in spite of what can happen to you.
+[00:07:41.300 --> 00:07:43.020]   So, please keep him.
+[00:07:43.020 --> 00:07:44.740]   Charlie, we're praying for you.
+[00:07:44.740 --> 00:07:46.040]   May you rest in peace.
+[00:07:52.400 --> 00:07:53.740]   - Okay, our prayer.
+[00:07:56.460 --> 00:07:58.680]   - Dear Lord, bless thy servants
+[00:07:58.680 --> 00:08:00.800]   in the Ministry of Public Affairs
+[00:08:00.800 --> 00:08:03.300]   who serve you in this chamber.
+[00:08:03.300 --> 00:08:05.080]   Give us quiet minds and hearts
+[00:08:05.080 --> 00:08:06.960]   that we may hear your voice.
+[00:08:06.960 --> 00:08:08.660]   Help us to know when to speak,
+[00:08:08.660 --> 00:08:14.740]   to be silent give us strength to oppose the wrong and uphold the right and grant that we have a good
+[00:08:14.740 --> 00:08:22.260]   conscience so peace with thee and one another amen amen please be seated
+[00:08:28.740 --> 00:08:36.260]   roll call councilman s de tuli present council person de caro here council person de palma
+[00:08:36.260 --> 00:08:43.700]   here let the record reflect that councilman desai is absent councilperson garcia yeah councilperson
+[00:08:43.700 --> 00:08:50.100]   murphy here councilperson paschetti president council vice president dr greenberg belli here
+[00:08:50.100 --> 00:08:55.060]   council president sohar here this meeting is being held in conformance with the open public meetings
+[00:08:55.060 --> 00:09:00.180]   act notice has been given to the official newspapers of the township on january 6 2024
+[00:09:00.180 --> 00:09:05.060]   and has been posted in public places next open public meeting of the township council will be
+[00:09:05.060 --> 00:09:09.080]   be held on Tuesday, April 30th, 2024 at 7:30 p.m.
+[00:09:09.080 --> 00:09:17.300]   Thank you very much, everyone, welcome to the meeting, first proceed, first, we good?
+[00:09:17.300 --> 00:09:33.160]   All right, okay, so first order of business will be budget items, municipal budget presentation.
+[00:09:35.060 --> 00:09:54.140]   Okay. Good evening, ladies. Welcome. And we also have our auditor here, Mr. Bob Allison.
+[00:09:54.140 --> 00:10:04.680]   Good evening, Bob. I just had to get the mic on. Yeah. Good evening, council members. I'm
+[00:10:04.680 --> 00:10:08.900]   used to sitting up there. This is my first time sitting on this side of the dais. First, I'd like
+[00:10:08.900 --> 00:10:13.860]   to begin by saying council members, as we prepare to present our budget for this upcoming fiscal
+[00:10:13.860 --> 00:10:19.300]   year, I wanted to take a moment to express my gratitude to each of you for your dedication and
+[00:10:19.300 --> 00:10:24.920]   tireless efforts in serving our community. Our budget presentation serves as a reflection of our
+[00:10:24.920 --> 00:10:30.240]   collective commitment to fiscal responsibility, aiming to address the diverse needs and aspirations
+[00:10:30.240 --> 00:10:36.080]   of our constituents let us continue to work together with diligence transparency and integrity
+[00:10:36.080 --> 00:10:41.760]   mindful of our duty to serve the best interests of our constituents i would also like to extend
+[00:10:41.760 --> 00:10:47.360]   my sincere appreciation to our esteemed directors for their invaluable contributions and unwavering
+[00:10:47.360 --> 00:10:52.800]   support throughout the budgetary process together we can navigate the challenges ahead and seize
+[00:10:52.800 --> 00:10:57.680]   the opportunities that lie before us advancing the prosperity and well-being of our community
+[00:10:57.680 --> 00:11:02.200]   And I'd like to have a special thank you to Dawn and Vicky for their extra work.
+[00:11:02.280 --> 00:11:03.520]   They work very, very hard.
+[00:11:03.600 --> 00:11:05.560]   This is a year-long process.
+[00:11:09.420 --> 00:11:10.540]   Thank you, Mary Walker.
+[00:11:10.840 --> 00:11:14.560]   I would also like to take a moment to recognize and thank our CFO, Dawn,
+[00:11:14.560 --> 00:11:17.440]   as well as our finance team, especially Vicky Carey,
+[00:11:17.700 --> 00:11:21.560]   all of our directors and managers for their hard work and efforts in crafting this year's budget.
+[00:11:22.160 --> 00:11:27.660]   Their strategic planning and thinking have laid the foundation for a successful year ahead
+[00:11:27.660 --> 00:11:31.600]   ensuring prudent allocation of resources and sustainable growth.
+[00:11:31.900 --> 00:11:37.720]   Their expertise, foresight, and collaborative spirit have been instrumental in shaping our proposed budget,
+[00:11:38.240 --> 00:11:40.980]   ensuring that it reflects our community's priorities and value.
+[00:11:41.400 --> 00:11:45.540]   I am confident that our proposed budget will not only align with our goals,
+[00:11:45.640 --> 00:11:48.960]   but also pave the way for sustainable growth and development.
+[00:11:49.280 --> 00:11:49.720]   Thank you.
+[00:11:57.660 --> 00:12:09.420]   all right so I'll be kick I'll be kicking off our budget presentation for you all this evening and
+[00:12:09.420 --> 00:12:15.480]   we start with our municipal budget goals our goals are to maintain or improve core municipal services
+[00:12:15.480 --> 00:12:20.220]   for the residents of Old Bridge it is also to minimize tax impact and remain under statutory
+[00:12:20.220 --> 00:12:26.100]   statutory caps we look to continue to implement a sound and long-term financial plan for the
+[00:12:26.100 --> 00:12:31.300]   township and we would one of our main goals is to identify potential areas for operational
+[00:12:31.300 --> 00:12:38.700]   improvements and or cost savings for 2025 and 2026 so we're always looking ahead we look back
+[00:12:38.700 --> 00:12:43.000]   to learn from the past but we always make sure that we look ahead especially in planning for
+[00:12:43.000 --> 00:12:51.140]   this year under the municipal budget guidelines the state law and under state law a municipality
+[00:12:51.140 --> 00:12:53.600]   must pass its annual budget in order to spend money
+[00:12:53.600 --> 00:12:55.520]   and or tax residence for that year.
+[00:12:55.960 --> 00:12:58.920]   These guidelines include a strict municipal budget forms
+[00:12:58.920 --> 00:13:00.840]   are prepared and submitted to the state,
+[00:13:01.280 --> 00:13:04.900]   state oversight performed by Division of Local Government Services
+[00:13:04.900 --> 00:13:06.940]   and the Department of Community Affairs.
+[00:13:07.740 --> 00:13:10.000]   It then requires that our budget be adopted,
+[00:13:10.940 --> 00:13:13.540]   be approved by the state before we move forward.
+[00:13:14.180 --> 00:13:17.040]   By law, the municipal tax levy must equal appropriations
+[00:13:17.040 --> 00:13:18.720]   less non-tax revenues.
+[00:13:19.500 --> 00:13:23.940]   Projected non-tax revenue cannot exceed last year's actual non-tax revenue.
+[00:13:24.780 --> 00:13:27.400]   Actual expenditures cannot exceed the budgeted amount.
+[00:13:28.200 --> 00:13:32.260]   Transfers within CAP are only allowed in the last two months of the year.
+[00:13:32.260 --> 00:13:39.600]   And finally, the fund balance or surplus cannot be added to the budget to increase spending after the budget has been adopted.
+[00:13:42.960 --> 00:13:47.680]   As you all may be aware, our budget development process is a very long process.
+[00:13:47.920 --> 00:13:50.260]   It's basically an eight-month process.
+[00:13:51.340 --> 00:13:56.040]   This year's 2024 budget began in August of 2023.
+[00:13:56.760 --> 00:14:00.060]   Memorandum and budget guidelines were sent to all the department heads.
+[00:14:00.060 --> 00:14:05.580]   In September, department heads were required to submit budget requests to the finance department.
+[00:14:06.220 --> 00:14:15.520]   Between the months of October and February 2024, we held many department budget meetings with administration and finance.
+[00:14:16.080 --> 00:14:19.820]   In February of 24, our proposed municipal budget was finalized
+[00:14:19.820 --> 00:14:23.340]   and transmitted to council at our February 27 council meeting.
+[00:14:24.060 --> 00:14:27.900]   Our budget was also introduced at the February 27 council meeting.
+[00:14:28.900 --> 00:14:34.620]   In March of 2024, we were notified of stated certification on March 6th.
+[00:14:34.620 --> 00:14:37.500]   We then held our council budget subcommittee meetings,
+[00:14:37.800 --> 00:14:40.780]   March 12th, 13th, and March 20th, bless you.
+[00:14:41.720 --> 00:14:44.780]   We thank all of you for attending our subcommittee meetings.
+[00:14:44.900 --> 00:14:47.520]   We had a great turnout, and your input was very valuable.
+[00:14:48.240 --> 00:14:54.300]   And finally, this evening, we're holding our public hearing, our budget amendment, and hopefully our budget adoption.
+[00:14:54.900 --> 00:14:55.300]   Thank you.
+[00:14:59.980 --> 00:15:00.680]   Thank you.
+[00:15:02.140 --> 00:15:05.680]   One thing I want to mention on here, we have budget amendment.
+[00:15:06.060 --> 00:15:10.720]   Similar to last year, when the state came out with the state aid certification,
+[00:15:11.240 --> 00:15:15.860]   They gave us a slight increase of 0.5%,
+[00:15:15.860 --> 00:15:19.680]   which they now require us to amend the budget for.
+[00:15:19.680 --> 00:15:22.560]   So it's a state-required amendment.
+[00:15:22.560 --> 00:15:24.900]   It doesn't require advertising.
+[00:15:24.900 --> 00:15:26.840]   So we can just vote on it tonight and then
+[00:15:26.840 --> 00:15:28.620]   move forward with the adoption of the budget.
+[00:15:33.680 --> 00:15:35.300]   We got 0.7 last year.
+[00:15:35.300 --> 00:15:37.820]   So this is-- it equates to about $31,000.
+[00:15:41.240 --> 00:15:48.060]   All right. 2024 municipal budget overview. The municipal budget represents 18% of the total tax
+[00:15:48.060 --> 00:15:52.480]   rate and is the only portion of the tax bill that township officials can directly control.
+[00:15:53.580 --> 00:16:01.040]   So our percentage of municipal taxes has been on a downward trend. In 2013, it represented 21%
+[00:16:01.040 --> 00:16:10.680]   of the total tax rate, and for 23 and 24, it's been 18%. This 18% covers the majority of municipal
+[00:16:10.680 --> 00:16:16.280]   services that are provided to the residents of the old bridge uh township of old bridge including
+[00:16:16.280 --> 00:16:23.320]   public safety public works health and senior services parks and facilities recreation programs
+[00:16:23.320 --> 00:16:28.440]   code enforcement and community development the remaining portion of the tax bill funds the
+[00:16:28.440 --> 00:16:33.800]   old bridge public schools old bridge public library middlesex county government middlesex
+[00:16:33.800 --> 00:16:39.880]   county open space program and four fire districts cheesequake lawrence harbor madison park and south
+[00:16:39.880 --> 00:16:46.600]   old bridge by statute the township collects the taxes for for all agencies but the township has
+[00:16:46.600 --> 00:16:52.920]   no control over the other agencies budgets so the school board and the county commissioners vote on
+[00:16:52.920 --> 00:17:00.200]   and approve their budgets the library is set by state statute and all the fire district budgets
+[00:17:00.200 --> 00:17:03.480]   are voted on by the residents of their respective districts
+[00:17:06.760 --> 00:17:13.160]   this slide is a graphical presentation of the total 2024 tax rate the biggest slice is obviously
+[00:17:13.160 --> 00:17:21.400]   the school tax at 57 the municipal tax which is the only tax the township controls at 18 percent
+[00:17:22.520 --> 00:17:28.760]   and as i stated the township must collect and distribute to all other agencies with 100 of
+[00:17:28.760 --> 00:17:34.040]   their respective levy amount so even if our collection rate is never a hundred percent
+[00:17:34.040 --> 00:17:41.000]   it's high it's always over 99 but those people that don't pay the township is the one that takes
+[00:17:41.000 --> 00:17:47.880]   the hit on that because we still pay every other district 100 of their levy and the tax rates that
+[00:17:47.880 --> 00:17:53.960]   are up here except for the municipal tax and the library tax all the other agencies are estimated
+[00:17:54.520 --> 00:17:59.560]   we don't receive the certified rates from the county until about the first week in july
+[00:18:02.840 --> 00:18:04.980]   2024 Municipal Budget Summary.
+[00:18:04.980 --> 00:18:14.900]   The 2024 proposed municipal budget calls for $66,557,526 in expenditures.
+[00:18:15.820 --> 00:18:29.400]   Revenues include $5,426,284 in miscellaneous revenue, $7,924 in state aid, $2,235,000 in
+[00:18:29.400 --> 00:18:36.660]   uniform construction and code enforcement fees, $375,000 in municipal court fines and costs,
+[00:18:37.380 --> 00:18:44.940]   $350,000 in interest on investments and deposits, $1 million in receipts from delinquent taxes,
+[00:18:45.660 --> 00:18:58.020]   and $37,229,758 as the amount to be raised by taxation. An anticipation of $11,500,000 from fund
+[00:18:58.020 --> 00:19:08.940]   balance will be required to bring the 2024 budget into balance. This will leave $3,752,511.46
+[00:19:08.940 --> 00:19:15.980]   in cash fund balance to help with potential emergencies for 2024 and help stabilize taxes
+[00:19:15.980 --> 00:19:25.340]   for 2025. The proposed municipal tax rate is estimated to be 1.013 in 2024, which reflects a
+[00:19:25.340 --> 00:19:37.180]   tax increase of 0.014 over 2023. For an average home in Old Bridge assessed at $156,542, the
+[00:19:37.180 --> 00:19:47.320]   proposed municipal tax increase would be $22. 2024 library budget summary. The municipal library
+[00:19:47.320 --> 00:19:52.100]   purposes expenditure category is included as an appropriation in the municipal budget.
+[00:19:52.720 --> 00:19:56.200]   However, since 2011, the amount is deducted
+[00:19:56.200 --> 00:19:59.800]   from the municipal tax levy in the calculation
+[00:19:59.800 --> 00:20:01.900]   of the amount to be raised by taxation
+[00:20:01.900 --> 00:20:04.120]   for municipal purposes.
+[00:20:04.120 --> 00:20:07.600]   The 2024 minimum state-required funding
+[00:20:07.600 --> 00:20:14.340]   for the Old Bridge Public Library is $3,604,963,
+[00:20:14.340 --> 00:20:22.680]   which reflects an increase of $240,681 over 2023.
+[00:20:22.720 --> 00:20:32.740]   The associated tax rate is estimated to be .098 in 2024, which reflects an increase of .005
+[00:20:32.740 --> 00:20:36.080]   in the tax rate over 2023.
+[00:20:36.080 --> 00:20:43.880]   For an average home in Old Bridge assessed at $156,542, the municipal library tax increase
+[00:20:43.880 --> 00:20:46.220]   would be $7.
+[00:20:46.220 --> 00:20:51.640]   Under the statute, the minimum amount required by the state cannot be decreased by the municipality
+[00:20:51.640 --> 00:20:56.440]   or the library board uh we did ask the state a couple years ago if the library agreed can we
+[00:20:56.440 --> 00:21:09.000]   reduce that no 2024 total budget summary municipal and library the total general appropriation for
+[00:21:09.000 --> 00:21:15.720]   2024 including municipal library purposes is seventy million one hundred sixty two thousand
+[00:21:15.720 --> 00:21:22.040]   four hundred eighty nine dollars compared to sixty eight million nine hundred forty three thousand
+[00:21:22.040 --> 00:21:27.560]   six hundred and twenty six dollars in the twenty twenty three budget as modified this is a total
+[00:21:27.560 --> 00:21:34.280]   budget increase of one million two hundred eighteen thousand eight hundred sixty three dollars or one
+[00:21:34.280 --> 00:21:40.760]   point seven seven percent i think it's important to note two of that increase the library accounts
+[00:21:40.760 --> 00:21:47.960]   for about 20 percent of that total increase. The proposed tax rate for both municipal and
+[00:21:47.960 --> 00:21:56.140]   municipal library purposes for 2024 is therefore estimated to be 1.111, which reflects a tax
+[00:21:56.140 --> 00:22:07.800]   increase of .019 over 2023. For an average home in Old Bridge assessed at $156,542, the proposed
+[00:22:07.800 --> 00:22:18.460]   municipal and municipal library tax increase would be $29.
+[00:22:18.460 --> 00:22:23.960]   This slide shows a breakdown of expenditures between salary and wages, other expenses and
+[00:22:23.960 --> 00:22:29.200]   the library appropriation from 2019 to 2024.
+[00:22:29.200 --> 00:22:36.240]   Other expenses is in blue, salary and wages in red, library appropriation is in green.
+[00:22:36.240 --> 00:22:42.640]   we are a service industry, obviously our labor costs are our biggest expense. However, our salary
+[00:22:42.640 --> 00:22:49.360]   costs are stable. In the last three years, we've seen major increases in salaries as we try and
+[00:22:49.360 --> 00:22:55.500]   compete with private industry and Wall Street companies. The total budget has increased by an
+[00:22:55.500 --> 00:23:06.400]   average of 3.67% over the last five years. 2024 expenditures. We're going to break down
+[00:23:06.400 --> 00:23:12.400]   each category a little bit more. The salary and wages expenditure category has increased
+[00:23:12.400 --> 00:23:24.840]   by $2,145,869, or 8.11%. In addition to contractual increases and minimum wage increases,
+[00:23:25.460 --> 00:23:30.760]   The 2024 budget includes funding for three full-time positions in the police department,
+[00:23:31.480 --> 00:23:34.340]   two full-time positions in the Department of Public Works,
+[00:23:34.940 --> 00:23:37.920]   one new full-time position in Parks and Recreation,
+[00:23:37.920 --> 00:23:41.580]   and one part-time position in the municipal court.
+[00:23:42.320 --> 00:23:47.060]   So we've added six full-time and one part-time position to this budget.
+[00:23:47.880 --> 00:23:52.840]   We feel we need to increase our staffing levels in order to meet our service demands
+[00:23:52.840 --> 00:23:57.000]   and to better assist the public, especially in a town this size.
+[00:23:58.600 --> 00:24:09.320]   The other operating expenses expenditure category has increased by $115,774, or 0.56%.
+[00:24:09.320 --> 00:24:15.940]   Major increase under this expenditure category is our joint insurance fund insurance,
+[00:24:15.940 --> 00:24:19.540]   which covers liability and workers' compensation.
+[00:24:22.840 --> 00:24:34.160]   The municipal debt service expenditure category has increased by $178,950, or 3.39%.
+[00:24:34.160 --> 00:24:43.040]   This increase is the result of the amortization of previously issued bonds and notes.
+[00:24:43.040 --> 00:24:53.600]   The statutory expenditure category has increased by $148,937 or 2.39 percent.
+[00:24:53.600 --> 00:24:58.600]   The major increase under this expenditure category is the police and fireman's retirement
+[00:24:58.600 --> 00:24:59.920]   system.
+[00:24:59.920 --> 00:25:05.680]   The increase is the result of a combination of the required contribution rate set by the
+[00:25:05.680 --> 00:25:11.840]   state, contractual increases, and additional hiring in the police department.
+[00:25:11.840 --> 00:25:21.040]   The deferred charges expenditure category has decreased by $249,360, or 96.21%.
+[00:25:21.040 --> 00:25:26.780]   The major decrease under this expenditure category is emergency appropriation.
+[00:25:26.780 --> 00:25:33.180]   If you remember in 2022, right after we adopted the budget, gasoline, diesel prices skyrocketed.
+[00:25:33.440 --> 00:25:35.120]   So we had an emergency in 22.
+[00:25:35.260 --> 00:25:36.380]   We had to raise in 23.
+[00:25:37.040 --> 00:25:41.220]   Luckily, no emergencies in 23 that we have to fund now in 24.
+[00:25:41.840 --> 00:25:52.060]   The capital improvement fund expenditure category increased by 20,000 or 2.63%.
+[00:25:52.060 --> 00:25:59.520]   The proposed capital budget for 2024 is expected to be $7,000,000 for curbing, drainage, facilities
+[00:25:59.520 --> 00:26:04.680]   and road improvements, parks and playground improvements, replacement of equipment and
+[00:26:04.680 --> 00:26:08.480]   vehicles for various departments and divisions.
+[00:26:08.480 --> 00:26:15.600]   projects will be discussed further in our capital presentation the acquisition and improvement of
+[00:26:15.600 --> 00:26:21.840]   open space and parks expenditure category has not been changed for 2024 the proposed budget
+[00:26:21.840 --> 00:26:29.360]   anticipates the same level of funding as last year which was 500 000. the reserve for uncollected
+[00:26:29.360 --> 00:26:38.840]   taxes expenditure category has decreased by 350,000 or 11.99%. This is a statutory non-spending
+[00:26:38.840 --> 00:26:48.620]   appropriation. The actual tax collection rate for 2023 was 99.73%, which I have to say is the highest
+[00:26:48.620 --> 00:26:58.040]   tax rate we've had without holding an accelerated tax sale. Very good last year. The projected tax
+[00:26:58.040 --> 00:27:05.920]   collection rate for 2024 is 98.73 percent. We always project 1 percent lower than previous
+[00:27:05.920 --> 00:27:12.460]   year just to protect against sudden drops in collection. Rating agencies and the GFOA
+[00:27:12.460 --> 00:27:19.520]   recommend 3 percent below, but that would triple that number. So for budgeting purposes, we
+[00:27:19.520 --> 00:27:29.460]   feel 1% is sufficient this is a pie chart breaking down the expenditures by
+[00:27:29.460 --> 00:27:35.660]   category the blue the biggest slice is salary and wages forty point seven nine
+[00:27:35.660 --> 00:27:42.020]   percent we're a service agency we're at service industry I'm sorry important to
+[00:27:42.020 --> 00:27:46.620]   note that employee salaries and benefits which includes Social Security pension
+[00:27:46.620 --> 00:27:57.360]   and insurance comprise 62.83% of the total expenditures in the 2024 budget our
+[00:27:57.360 --> 00:28:04.260]   next biggest is operating expenses at 29.72% and we always keep an eye on debt
+[00:28:04.260 --> 00:28:10.020]   service which is 7.78% the rating agencies like to see that number under
+[00:28:10.020 --> 00:28:18.660]   10% of your total budget this pie chart further breaks down expenditures by
+[00:28:18.660 --> 00:28:27.300]   department the largest slice is public safety which is over one quarter of the
+[00:28:27.300 --> 00:28:32.300]   budget so it shows this administration's and prior administration's investment in
+[00:28:32.300 --> 00:28:46.180]   public safety the next largest is insurance which includes health and liability 2024 revenues total
+[00:28:46.180 --> 00:28:52.260]   municipal revenue including the municipal library tax levy has increased by one million two hundred
+[00:28:52.260 --> 00:28:59.260]   eighteen thousand eight hundred sixty three dollars or one point seven seven percent the
+[00:28:59.260 --> 00:29:06.840]   The fund balance revenue category has been increased by $2 million or 21.05%.
+[00:29:06.840 --> 00:29:18.500]   The miscellaneous revenues category has been decreased by $1,760,651 or 24.50%.
+[00:29:18.500 --> 00:29:24.080]   The major decrease under this revenue category was sale of assets.
+[00:29:24.080 --> 00:29:34.220]   The state revenue category has been increased by $360,227, or 5.42%.
+[00:29:34.220 --> 00:29:39.660]   The major increase under this revenue category was municipal relief fund.
+[00:29:39.660 --> 00:29:45.820]   So as I stated before, the energy tax receipt portion, they only gave us a 0.5% increase,
+[00:29:45.820 --> 00:29:49.080]   which equates to $31,377.
+[00:29:49.080 --> 00:29:57.380]   yeah the municipal relief fund they gave it the first time in 2022 they certified our state aid
+[00:29:57.380 --> 00:30:04.800]   amount in March then when the state adopted their budget in July they gave us this municipal relief
+[00:30:04.800 --> 00:30:09.680]   fund they said reserve if you already adopted your budget reserve it for next year they gave
+[00:30:09.680 --> 00:30:17.160]   us about 326,000 which we put in 23's budget the state itself told us this is a one-time thing
+[00:30:17.160 --> 00:30:24.600]   don't expect it next year they did the same thing the following year but doubled that amount so and
+[00:30:24.600 --> 00:30:31.640]   said again in a webinar that it could be a one-time thing don't count on it but for right now that's
+[00:30:31.640 --> 00:30:44.920]   what the increase is attributable to the uniform construction and coded fees revenue category has
+[00:30:44.920 --> 00:30:51.080]   been increased by three hundred and eighty five thousand or twenty point eight one percent the
+[00:30:51.080 --> 00:30:57.640]   municipal court fines and costs revenue category has not been changed for 2024 the proposed budget
+[00:30:57.640 --> 00:31:02.680]   anticipates the same level of funding as last year which was three hundred and seventy five thousand
+[00:31:03.800 --> 00:31:10.600]   the interest on investments and deposits revenue category has been increased by 150 000 or 75
+[00:31:12.440 --> 00:31:17.560]   the receipts from delinquent taxes revenue category has not been changed for 2024
+[00:31:17.560 --> 00:31:21.160]   the proposed budget anticipates the same level of funding as last year
+[00:31:22.120 --> 00:31:26.200]   the anticipated amount is within the limit of the statutory formula
+[00:31:28.040 --> 00:31:33.640]   the amount to be raised by taxation revenue category has been increased by 1 million thirty
+[00:31:33.640 --> 00:31:41.240]   thousand six hundred ninety three dollars or 2.85 percent even though there is an increase in the
+[00:31:41.240 --> 00:31:48.440]   amount to be raised by taxation or the tax levy of two point eight five percent the tax rate increase
+[00:31:48.440 --> 00:31:54.840]   is only one point four zero due to the increased and assessed valuation throughout the township
+[00:31:58.840 --> 00:32:04.440]   this pie chart further breaks down the revenue the largest piece is obviously the amount to be
+[00:32:04.440 --> 00:32:20.400]   raised by taxation at 53.06% and the second largest is fund balance at 16.39%.
+[00:32:20.400 --> 00:32:24.400]   We're going to drill down a little further into revenues by looking back at the last
+[00:32:24.400 --> 00:32:28.320]   five years for each revenue category.
+[00:32:28.320 --> 00:32:31.540]   Municipal state aid, which we just spoke about.
+[00:32:31.540 --> 00:32:37.380]   The increase is mainly attributable to that municipal relief fund, or one time.
+[00:32:37.380 --> 00:32:49.780]   Over the past two years, otherwise, we've had a $60,000 increase, or about 0.1%.
+[00:32:49.780 --> 00:32:52.140]   Surplus anticipated from fund balance.
+[00:32:52.140 --> 00:32:55.740]   In 2019, we anticipated $7 million.
+[00:32:55.740 --> 00:33:00.460]   In 2020, we used the same amount as 2019.
+[00:33:00.460 --> 00:33:10.020]   In 2021, due to the impact of the pandemic, we decreased by $850,000 to $6,150,000.
+[00:33:10.340 --> 00:33:14.300]   This allowed us to maintain our cash fund balance for emergencies.
+[00:33:14.300 --> 00:33:26.560]   In 2022, due to most revenues being restored to pre-pandemic levels, we were able to anticipate $9,500,000 and still maintain our cash fund balance.
+[00:33:27.120 --> 00:33:34.920]   In 2023, we anticipated the same amount as 2022, while increasing our cash fund balance for emergencies.
+[00:33:35.880 --> 00:33:43.100]   In 2024, we anticipated $11,500,000, while still maintaining a good cash fund balance.
+[00:33:43.620 --> 00:33:48.600]   The next slide will show in more detail the relationship between fund balance and surplus.
+[00:33:53.620 --> 00:33:59.360]   This slide shows fund balance and surplus in the budget from 2019 to 2024.
+[00:34:00.480 --> 00:34:05.300]   The blue column represents the fund balance as of January 1st of each year.
+[00:34:06.320 --> 00:34:11.320]   The red represents the surplus amount that's in the budget from fund balance.
+[00:34:12.500 --> 00:34:15.980]   Purple represents the remaining cash balance throughout the year.
+[00:34:15.980 --> 00:34:23.480]   And green represents the fund balance as of December 31st for each year, which then carries over to the following year.
+[00:34:23.620 --> 00:34:30.820]   Due to the pandemic, our cash fund balance in 2021 dropped to the 2018 levels.
+[00:34:31.240 --> 00:34:37.200]   However, it rebounded in 2022 as most revenues were restored to their pre-pandemic amount.
+[00:34:38.260 --> 00:34:43.700]   The rating agency pays specific attention to fund balance when reviewing the rating.
+[00:34:44.820 --> 00:34:51.040]   And this is part of our long-term financial planning as it's reflected in our bond rating
+[00:34:51.040 --> 00:34:57.420]   and is an important factor in our goal to get the highest possible bond rating for future borrowing needs.
+[00:34:58.480 --> 00:35:01.160]   Did you want to chime in, Bob, on fund balance?
+[00:35:01.360 --> 00:35:01.840]   On fund balance?
+[00:35:02.780 --> 00:35:03.340]   Sure.
+[00:35:03.800 --> 00:35:05.760]   You mentioned about the rating agencies.
+[00:35:06.460 --> 00:35:14.540]   One thing the rating agencies like to see is to have healthy enough fund balance as compared to your budget.
+[00:35:14.540 --> 00:35:21.340]   So your budget's about $70 million, and your end-of-year fund balance was $15 million.
+[00:35:21.660 --> 00:35:26.820]   So that's about a 21%, as I calculate, and that's a real solid number.
+[00:35:27.180 --> 00:35:30.060]   That's what the rating agencies like to see.
+[00:35:30.680 --> 00:35:32.520]   They don't like it to drop below 15.
+[00:35:33.100 --> 00:35:38.240]   In the 2025 range is very good, especially for a town your size.
+[00:35:39.300 --> 00:35:43.700]   And that's one of the—there's, like, you know, a few different elements that rating agencies look at,
+[00:35:43.940 --> 00:35:49.940]   Aside from stable government and a good mix of ratables,
+[00:35:50.500 --> 00:35:52.980]   one thing they do look at is your surplus.
+[00:35:53.180 --> 00:35:56.680]   Do you have the ability to take a hit in a year if you have to
+[00:35:56.680 --> 00:35:58.980]   without having to really jack up taxes?
+[00:35:59.520 --> 00:36:02.020]   And you do, and that's very good.
+[00:36:04.140 --> 00:36:04.860]   Thank you.
+[00:36:08.600 --> 00:36:11.500]   Moving on to uniform construction and code fees.
+[00:36:11.820 --> 00:36:16.940]   when anticipating the revenue we look at historical trends as well as the projects
+[00:36:16.940 --> 00:36:20.380]   approved by the planning and zoning boards and the redevelopment agencies
+[00:36:23.260 --> 00:36:27.740]   this is another revenue that obviously took a little hit during covid uh bounced back up
+[00:36:28.300 --> 00:36:33.900]   you see a little dip again in 23 that was due to an ordinance change where some of our code
+[00:36:33.900 --> 00:36:40.060]   enforcement fees were no longer required but then we were able to bring back up in 2024
+[00:36:40.860 --> 00:36:48.780]   the permitting fees municipal court fines and costs our court revenues have remained steady
+[00:36:48.780 --> 00:36:54.540]   over the last four years since the pandemic i believe now they're back to doing they do zoom
+[00:36:54.540 --> 00:36:58.380]   court but they also do in-person court a couple times a month
+[00:37:06.700 --> 00:37:17.100]   Interest on investments and deposits, our interest rates took a sharp decline in 2020 due to COVID, which is reflected in our revenue projections in 21 and 22.
+[00:37:17.800 --> 00:37:30.420]   Midway through 22, the interest rates began to rise as reflected in 2023, and we were able to increase the amount anticipated in 24 due to the interest rates still remaining at a higher level.
+[00:37:33.240 --> 00:38:00.160]   Miscellaneous revenues. This category includes several things, including interest and costs on taxes, tower rental fees, interlocal service agreements, fees and permits, pilots, cable franchise licenses, cable franchise fees, licenses, the hotel tax, which was new last year, is also in this category, as well as state and federal grants.
+[00:38:00.520 --> 00:38:10.000]   And one of the reasons you see the large fluctuation in this category is the grants can vary greatly from year to year,
+[00:38:10.220 --> 00:38:14.620]   especially we've been getting a lot lately since we've been using Millennium,
+[00:38:15.200 --> 00:38:20.980]   a lot of bigger grants in the, you know, 500 to a million dollar range.
+[00:38:21.120 --> 00:38:26.960]   So if you have more one year, a little less the next year, sometimes it's just timing of when they come in.
+[00:38:30.520 --> 00:38:38.980]   Receipts from delinquent taxes, as I stated before, the amount anticipated is within the limit of the statutory formula.
+[00:38:44.840 --> 00:38:53.740]   Amount to be raised by taxation, the blue bar reflects the municipal tax, and the red bar reflects the library tax.
+[00:38:58.760 --> 00:39:07.660]   statutory caps. So there's two caps that the municipality has to stay within. The first one
+[00:39:07.660 --> 00:39:14.660]   is the cost of living cap adjustment, or COLA. It's enacted by the state. Enacted by the state
+[00:39:14.660 --> 00:39:23.120]   requires each municipality to limit any increase in said budget up to 2.5% annually set by the
+[00:39:23.120 --> 00:39:31.560]   state, so they could set it at 2.5. I've seen it as low as 0.5% is what the automatic increases,
+[00:39:31.560 --> 00:39:40.540]   unless authorized by ordinance to increase it to 3.5% over the previous year's final appropriations.
+[00:39:40.540 --> 00:39:45.240]   So on tonight's meeting, we have the COLA ordinance that we'll vote on before adoption
+[00:39:45.240 --> 00:39:52.260]   of the budget. That's what this pertains to. And looking back, the average inflation rate
+[00:39:52.260 --> 00:39:57.260]   in 2022 was 8%, and in 2023, 4.1%.
+[00:39:58.460 --> 00:40:02.180]   And to think that inflation's 8%,
+[00:40:02.180 --> 00:40:07.180]   but we have to stay within 2.5 or 3.5,
+[00:40:07.220 --> 00:40:10.340]   it's a challenge sometimes.
+[00:40:11.340 --> 00:40:12.460]   For Old Bridge Township,
+[00:40:12.460 --> 00:40:16.780]   the proposed final budget appropriation for 2024
+[00:40:16.780 --> 00:40:21.780]   is $53,992, 500, I'm sorry.
+[00:40:22.260 --> 00:40:41.020]   $53,992,591, which is $725,818.61 below the state-mandated cap base of $54,718,409.61.
+[00:40:42.140 --> 00:40:48.300]   Now, our second cap is the more well-known one, the property tax levy cap, which was
+[00:40:48.300 --> 00:40:54.720]   enacted in 2010 by the state and requires each municipality to limit the local government units
+[00:40:54.720 --> 00:41:01.620]   amount to be raised by taxation to no more than 2% over the prior year's levy. The state allows
+[00:41:01.620 --> 00:41:08.680]   specific exceptions for health benefits, pensions, length of service awards program or LOSAP for
+[00:41:08.680 --> 00:41:15.460]   volunteers, capital improvements, and debt service. For Old Bridge Township, the proposed municipal tax
+[00:41:15.460 --> 00:41:31.860]   levy for 2024 is $37,229,758, which is $310,428 below the state-mandated property tax levy cap
+[00:41:31.860 --> 00:41:42.640]   of $37,540,186. Before I turn it back over to Anna, Bob, do you have anything else you wanted
+[00:41:42.640 --> 00:41:49.240]   to add as far as the budget sure just a couple things we did talk about the fund
+[00:41:49.240 --> 00:41:53.680]   balance the other thing that the one of the thing that the radio agencies like
+[00:41:53.680 --> 00:41:59.500]   to see is is a level debt service and dawn touched on that before trying to
+[00:41:59.500 --> 00:42:04.540]   maintain that the debt service to stay within a reasonable amount and about the
+[00:42:04.540 --> 00:42:12.100]   tax cap the state also allows you to create a bank of for about four years of
+[00:42:12.100 --> 00:42:14.400]   of taxation that you don't use.
+[00:42:14.400 --> 00:42:17.740]   And I believe your bank is about $4 million, isn't it?
+[00:42:17.740 --> 00:42:21.420]   So the state actually would allow you,
+[00:42:21.420 --> 00:42:23.980]   and we just went over how tight things are
+[00:42:23.980 --> 00:42:26.100]   as far as what the state allows and doesn't allow.
+[00:42:26.100 --> 00:42:32.420]   But because of your previous budgets be very responsible,
+[00:42:32.420 --> 00:42:35.960]   you actually have an additional $4 million
+[00:42:35.960 --> 00:42:39.260]   that you could tax right now if you wanted to,
+[00:42:39.260 --> 00:42:42.900]   which is over 10 percent of what you're taxing today.
+[00:42:43.900 --> 00:42:46.040]   And I can just tell you that I have a lot of clients
+[00:42:46.040 --> 00:42:48.340]   who bump up against the tax levy cap
+[00:42:48.340 --> 00:42:51.580]   and the appropriations cap, and they have nowhere to go.
+[00:42:51.580 --> 00:42:53.980]   They have to start cutting people.
+[00:42:53.980 --> 00:42:56.880]   You, on the other hand, have been responsible
+[00:42:56.880 --> 00:43:00.980]   and actually have some cap banks in the future
+[00:43:00.980 --> 00:43:03.060]   if you ever need it.
+[00:43:03.060 --> 00:43:06.020]   And so that's actually another thing
+[00:43:06.020 --> 00:43:07.620]   that a rating agency would also look at
+[00:43:07.620 --> 00:43:11.100]   to see that you're not always straining to stay within your budget that you
+[00:43:11.100 --> 00:43:16.760]   actually can do it comfortably so I think that's you know that's kudos to
+[00:43:16.760 --> 00:43:25.200]   you guys for that all right now I'm gonna turn it back over to Anna to take
+[00:43:25.200 --> 00:43:31.620]   a look into the future thank you Dawn as I mentioned earlier when we budget for
+[00:43:31.620 --> 00:43:36.960]   the current year we also look at what potentially could be coming ahead this
+[00:43:36.960 --> 00:43:41.820]   is obviously we cannot read the future and see what's going to happen but when
+[00:43:41.820 --> 00:43:45.840]   we're planning we kind of look at things that have happened and see how we can
+[00:43:45.840 --> 00:43:52.260]   better prepare for for future events obviously we always keep in mind the
+[00:43:52.260 --> 00:43:55.980]   national state and local economic conditions how are things faring across
+[00:43:55.980 --> 00:44:01.140]   the county across the state across the country so those things are potential
+[00:44:01.140 --> 00:44:06.300]   challenges ahead whether related emergencies and related costs as you have
+[00:44:06.300 --> 00:44:13.100]   all seen um we have been getting these rainstorms that have i mean i don't recall them as bad as
+[00:44:13.100 --> 00:44:18.700]   they've been probably in the last couple years um so these are all weather related costs i think
+[00:44:18.700 --> 00:44:22.700]   you know we used to worry about snow storms we may need to start worrying a little bit more about
+[00:44:22.700 --> 00:44:29.660]   rainstorms and the cost that it's bringing on to the township um we have nine unions i believe and
+[00:44:29.660 --> 00:44:35.580]   all of them will be up uh for contract negotiations later this year so obviously as we go into 25 and
+[00:44:35.580 --> 00:44:43.260]   26 we're keeping that in mind because we may have contractual cost increases also a positive thing
+[00:44:43.260 --> 00:44:47.900]   we've had a lot of employees who have been with the township for a long long time and as they get
+[00:44:47.900 --> 00:44:54.140]   ready for retirement we will be having to pay them out their accumulated time so we also keep that in
+[00:44:54.140 --> 00:45:00.460]   mind when budgeting in order to implement a municipal wide revaluation and related costs
+[00:45:00.460 --> 00:45:06.220]   mayor and i as well as dawn have met with brian and right our tax assessor to keep us posted on
+[00:45:06.220 --> 00:45:12.140]   the revaluation and obviously we will keep you all posted as well so we already have been planning
+[00:45:12.700 --> 00:45:19.100]   for what the potential cost of that will be tax appeal refunds are challenges that we keep in mind
+[00:45:19.100 --> 00:45:25.660]   new and unfunded stat state mandates so top of my head i could think of a few related specifically
+[00:45:25.660 --> 00:45:30.860]   to police licensing that some requirements are going to be that have come down that are going to
+[00:45:30.860 --> 00:45:37.100]   require training and certifications and licensing that are not going to be funded so we will need to
+[00:45:37.100 --> 00:45:40.220]   to fund those things so this is something we're keeping in mind for the future
+[00:45:40.940 --> 00:45:47.980]   and our recycling contract with middlesex county will be up in march of 2025 so we are actively
+[00:45:47.980 --> 00:45:53.260]   already working on looking what that's going to look like obviously we don't know any numbers
+[00:45:53.260 --> 00:46:00.540]   yet but we are planning for for what that could be for next year some of our potential opportunities
+[00:46:01.260 --> 00:46:05.820]   ongoing cost containment strategies competitive contracting for services
+[00:46:06.860 --> 00:46:11.900]   co-op purchasing for goods and services these are all things that we have done and will continue
+[00:46:11.900 --> 00:46:18.220]   doing new technology related initiatives and one of the things that dawn mentioned was grants
+[00:46:18.220 --> 00:46:31.160]   Millennium Strategies has done a phenomenal job since they've come on with the township in telling us about grants, helping us apply for these grants, following up on grants, and even assisting with the reporting on these grants.
+[00:46:31.640 --> 00:46:36.640]   So they've made us a really competitive person when getting those grants.
+[00:46:36.920 --> 00:46:43.620]   We recently were awarded a grant from Senator Booker's office for police technology improvements.
+[00:46:43.960 --> 00:46:45.540]   I believe it was $1.5 million.
+[00:46:45.940 --> 00:46:54.120]   We recently applied for a $500,000 grant through Senator Booker's office for a renovation of our food bank.
+[00:46:54.840 --> 00:46:58.760]   So these grants are big opportunities and we'll keep working at getting them.
+[00:46:59.500 --> 00:47:04.800]   And additional and or enhanced shared services with Oak Ridge Public Library, Oak Ridge Public Schools,
+[00:47:04.940 --> 00:47:08.120]   Middlesex County Government, and other neighboring municipalities.
+[00:47:08.120 --> 00:47:15.660]   We will continue to work in relationship with all of these entities to keep our costs down
+[00:47:15.660 --> 00:47:18.120]   and our services up for all of our residents.
+[00:47:18.780 --> 00:47:19.240]   Thank you.
+[00:47:24.140 --> 00:47:27.400]   All right, that concludes our presentation.
+[00:47:27.920 --> 00:47:31.540]   Okay, now I'll ask if we'll open it up first
+[00:47:31.540 --> 00:47:33.420]   to the council for questions,
+[00:47:33.820 --> 00:47:36.260]   and then we'll go on to the public, okay?
+[00:47:36.380 --> 00:47:37.560]   So do them in order, Kate.
+[00:47:38.760 --> 00:47:41.020]   Yeah, this just makes it more organized.
+[00:47:43.180 --> 00:47:43.900]   No questions.
+[00:47:44.020 --> 00:47:47.120]   I just want to say just, I don't know what the gentleman's name, your name, I'm sorry?
+[00:47:47.260 --> 00:47:47.800]   Mr. Allison.
+[00:47:47.900 --> 00:47:49.940]   Thank you so much for giving kudos.
+[00:47:50.180 --> 00:47:54.740]   You know, I'm a brand new councilman and a citizen, but just a phenomenal job on the budget.
+[00:47:55.060 --> 00:47:59.180]   It's exciting to hear that as a citizen, staying within budget, we have a surplus,
+[00:47:59.480 --> 00:48:02.840]   and thank you for pointing that out, and fantastic job.
+[00:48:02.960 --> 00:48:03.740]   I mean that sincerely.
+[00:48:03.880 --> 00:48:04.240]   Thank you.
+[00:48:07.640 --> 00:48:08.640]   I have no questions.
+[00:48:08.840 --> 00:48:10.820]   I just want to say thank you guys for the work.
+[00:48:11.340 --> 00:48:13.080]   It was really a very good presentation.
+[00:48:13.300 --> 00:48:19.560]   You guys did a great job, and I know this was your -- sorry, you did a wonderful job.
+[00:48:19.560 --> 00:48:20.560]   Thank you.
+[00:48:20.560 --> 00:48:22.660]   And Dawn and Vicki, also a great job.
+[00:48:22.660 --> 00:48:23.660]   Thank you very much.
+[00:48:23.660 --> 00:48:24.660]   Thank you.
+[00:48:24.660 --> 00:48:25.660]   No questions.
+[00:48:25.660 --> 00:48:26.660]   Thank you.
+[00:48:26.660 --> 00:48:27.660]   Councilperson De Palma.
+[00:48:27.660 --> 00:48:32.860]   I think I extended all my questions, either in the budget hearings or behind the scenes,
+[00:48:32.860 --> 00:48:34.660]   having those questions especially.
+[00:48:34.660 --> 00:48:36.360]   So thank you guys very much.
+[00:48:36.360 --> 00:48:39.580]   It was shorter this time.
+[00:48:39.580 --> 00:48:40.580]   It was shorter this time.
+[00:48:40.580 --> 00:48:41.580]   Yes.
+[00:48:41.580 --> 00:48:42.580]   Thank you.
+[00:48:42.580 --> 00:48:48.000]   I think when we look at all this stuff
+[00:48:48.000 --> 00:48:50.120]   all of the expenses that
+[00:48:50.120 --> 00:48:52.020]   we're incurring, keeping it to
+[00:48:52.020 --> 00:48:54.180]   the budget that we are, being able
+[00:48:54.180 --> 00:48:55.560]   to have surplus, I think it's
+[00:48:55.560 --> 00:48:58.220]   a great thing. Just the fact that
+[00:48:58.220 --> 00:49:00.160]   we haven't had to have a run up
+[00:49:00.160 --> 00:49:01.340]   against that $4 million
+[00:49:01.340 --> 00:49:03.220]   cap that we have.
+[00:49:03.620 --> 00:49:06.060]   It's a wonderful thing. Keeping going with the
+[00:49:06.060 --> 00:49:08.020]   prior administration has done
+[00:49:08.020 --> 00:49:09.100]   being physical
+[00:49:09.100 --> 00:49:12.320]   I say it physically, it's physical, I get it
+[00:49:12.320 --> 00:49:15.900]   It's just my Brooklyn, Staten Island accent coming out.
+[00:49:17.200 --> 00:49:21.040]   Being able to be responsible with our township's money is great.
+[00:49:21.240 --> 00:49:25.080]   And thank you, Mayor Walker, for your first budget.
+[00:49:25.440 --> 00:49:27.660]   And Anna, as well as Dawn, thank you guys.
+[00:49:27.700 --> 00:49:28.700]   I know it's your first time around.
+[00:49:28.840 --> 00:49:29.220]   Great work.
+[00:49:30.220 --> 00:49:31.320]   Council Person Garcia.
+[00:49:31.740 --> 00:49:32.920]   I have no questions, thank you.
+[00:49:32.980 --> 00:49:35.280]   But I want to thank you guys for doing a great job.
+[00:49:35.360 --> 00:49:36.120]   Everybody involved.
+[00:49:36.760 --> 00:49:39.880]   Like Councilman Satooli said, you know, we have extra money.
+[00:49:39.960 --> 00:49:41.740]   That's unheard of in most towns.
+[00:49:42.320 --> 00:49:43.080]   So that's a good thing.
+[00:49:43.200 --> 00:49:46.440]   So I want to really thank you guys for the hard work you guys do.
+[00:49:47.220 --> 00:49:49.080]   And you've got four months before you start again.
+[00:49:49.880 --> 00:49:50.700]   No, they're starting tomorrow.
+[00:49:50.700 --> 00:49:52.220]   Oh, no, no, Vicki's ready.
+[00:49:52.480 --> 00:49:53.820]   Vicki's ready to roll over to Tony.
+[00:49:53.860 --> 00:49:54.100]   Okay.
+[00:49:55.780 --> 00:49:57.220]   She can't wait to get going again.
+[00:49:57.780 --> 00:49:59.540]   So, yeah, really, thank you, guys.
+[00:49:59.600 --> 00:50:00.300]   I appreciate it.
+[00:50:00.380 --> 00:50:01.100]   We all appreciate it.
+[00:50:01.240 --> 00:50:02.960]   I'm sure the town appreciates it as well.
+[00:50:03.040 --> 00:50:03.560]   So thank you.
+[00:50:03.900 --> 00:50:04.280]   Thank you.
+[00:50:04.400 --> 00:50:04.720]   Thank you.
+[00:50:05.160 --> 00:50:05.880]   Councilperson Murphy.
+[00:50:06.400 --> 00:50:06.700]   Yes.
+[00:50:09.340 --> 00:50:11.140]   I don't know if I should bring this up now,
+[00:50:11.240 --> 00:50:12.160]   But I really don't care.
+[00:50:12.220 --> 00:50:14.580]   I'm bringing it up now because I read this stuff in here.
+[00:50:16.000 --> 00:50:17.340]   It's my pet peeve.
+[00:50:17.340 --> 00:50:21.260]   I'm reading in here that eight, not that, OK.
+[00:50:22.480 --> 00:50:27.020]   The Township of Olberts, including public safety, police protection, and emergency management,
+[00:50:27.380 --> 00:50:32.740]   service parks and facilities, recreation program code enforcement, and community development
+[00:50:32.740 --> 00:50:34.520]   engineering, they take care of all that.
+[00:50:34.900 --> 00:50:37.160]   They don't mention if it's a private road, we don't.
+[00:50:37.960 --> 00:50:39.780]   And I had to refresh my memory.
+[00:50:40.320 --> 00:50:44.720]   Fifty years ago, I met Rocky Donatelli, and we had a talk.
+[00:50:45.020 --> 00:50:47.960]   I had a column to refresh my memory.
+[00:50:49.560 --> 00:50:54.260]   Mary Brown had told him at that time, it's a township road, take care of it.
+[00:50:54.720 --> 00:51:06.180]   After he left, him and the ex-executive director of the OBMUA, we took care of it too.
+[00:51:06.280 --> 00:51:09.720]   We would cut the trees, and they would grade it.
+[00:51:10.320 --> 00:51:12.280]   And they're paying taxes--
+[00:51:12.280 --> 00:51:13.500]   Mr. Murphy?
+[00:51:13.500 --> 00:51:14.040]   What?
+[00:51:14.040 --> 00:51:15.960]   I'm sorry to interrupt you.
+[00:51:15.960 --> 00:51:18.480]   And you can have your chance to speak at a later time
+[00:51:18.480 --> 00:51:19.700]   on a topic.
+[00:51:19.700 --> 00:51:21.820]   How is this impacting the budget?
+[00:51:21.820 --> 00:51:22.680]   That was the question.
+[00:51:22.680 --> 00:51:24.720]   Because they're saying they take care of everything.
+[00:51:24.720 --> 00:51:26.160]   They don't say anything about a private role
+[00:51:26.160 --> 00:51:28.380]   we don't take care of.
+[00:51:28.380 --> 00:51:30.360]   I mean, it's about time we took care of these people.
+[00:51:30.360 --> 00:51:31.560]   They're like animals.
+[00:51:31.560 --> 00:51:33.640]   I mean, that's what they treat them.
+[00:51:33.640 --> 00:51:35.640]   Maybe we should send them over to Dr. Greenberg.
+[00:51:35.640 --> 00:51:37.920]   I mean, that's what they treat it like.
+[00:51:37.920 --> 00:51:38.640]   I don't care.
+[00:51:38.640 --> 00:51:40.200]   It's horrible what they're doing.
+[00:51:40.460 --> 00:51:43.260]   They're paying as much tax as you are, and they get nothing.
+[00:51:43.660 --> 00:51:44.560]   They're paying water bills.
+[00:51:44.800 --> 00:51:45.560]   They get nothing.
+[00:51:46.220 --> 00:51:46.900]   It's horrible.
+[00:51:47.400 --> 00:51:50.780]   I think it's time we stood up and acted the right way.
+[00:51:51.260 --> 00:51:53.540]   Van Tynes Lane, I know, is a private road.
+[00:51:53.860 --> 00:51:54.780]   They stick a firehouse.
+[00:51:54.940 --> 00:51:55.740]   Now it's public.
+[00:51:56.100 --> 00:51:56.720]   I mean, come on.
+[00:51:56.760 --> 00:51:57.320]   Mr. Murphy.
+[00:51:57.380 --> 00:51:58.520]   I don't even know if it's public.
+[00:51:58.580 --> 00:51:59.060]   Mr. Murphy.
+[00:52:00.000 --> 00:52:00.360]   No, no.
+[00:52:00.920 --> 00:52:03.600]   I would never talk like that, Mr. Murphy.
+[00:52:03.600 --> 00:52:09.480]   now and if our VA would like to make a statement okay perhaps that will give a
+[00:52:09.480 --> 00:52:16.160]   little guidance okay thank you we have been aware that the residents from Joey
+[00:52:16.160 --> 00:52:19.980]   Lane have been at the last few meetings our office has received emails you all
+[00:52:19.980 --> 00:52:24.440]   have received emails since the first time that they've come though not the
+[00:52:24.440 --> 00:52:28.220]   last meeting I believe the meeting before that I've been putting together
+[00:52:28.220 --> 00:52:34.480]   documents from the history of joy Lane our history with that Lane and etc I
+[00:52:34.480 --> 00:52:38.420]   have all those documents almost ready to be distributed to council to review so
+[00:52:38.420 --> 00:52:44.420]   that an informed decision can be made so we are not ignoring them I'm you know
+[00:52:44.420 --> 00:52:47.900]   happy there to see them here again because I wanted them to hear that I've
+[00:52:47.900 --> 00:52:52.220]   been hard at work for the last month now putting this together for all of you so
+[00:52:52.220 --> 00:52:58.820]   that's where we are okay but here's the problem when I was when I went in to
+[00:52:58.820 --> 00:53:04.320]   talk to Nicole she told me she she offered them like 150 or 160,000 and she
+[00:53:04.320 --> 00:53:08.120]   would make it a public vote then I found from here you couldn't do that Mr. Murphy
+[00:53:08.120 --> 00:53:12.980]   since she got here they haven't taken care of it the engineer after Rocky took
+[00:53:12.980 --> 00:53:16.760]   care of it I just want to know why it stopped all right Mr. Murphy when you see
+[00:53:16.760 --> 00:53:23.440]   this report that, you know, the VA took a lot of time and a lot of effort. No, no, on researching
+[00:53:23.440 --> 00:53:30.060]   and making sure that everything, you know, we knew the full extent of the situation before anything
+[00:53:30.060 --> 00:53:36.200]   was done. So I think that's to her credit that she did acknowledge the residents, acknowledge that
+[00:53:36.200 --> 00:53:41.580]   they had an issue, and did her best to try to present a full picture for us. So that's where
+[00:53:41.580 --> 00:53:47.140]   we're at with that right now it's not it being ignored it's just that there had to be time to
+[00:53:47.140 --> 00:53:53.960]   take and look into everything okay yeah no no that this you are now and okay any other budgetary
+[00:53:53.960 --> 00:54:04.180]   questions do you have no okay all right okay council person paschetti um i don't have any
+[00:54:04.180 --> 00:54:10.900]   questions all my questions were answered um but i want to just congratulate you dawn as the cfo and
+[00:54:10.900 --> 00:54:16.060]   Anna is the PA and Debbie as the mayor as did a really good job and all the
+[00:54:16.060 --> 00:54:20.660]   department heads do a really good job everybody's doing well thank you very
+[00:54:20.660 --> 00:54:27.820]   much appreciate it council vice president dr. Greenberg belly yes with the budget
+[00:54:27.820 --> 00:54:33.880]   I hope that the public understands how much time goes in to preparing this
+[00:54:33.880 --> 00:54:39.220]   budget how many meetings how many hours and the back and forth but in spite of
+[00:54:39.220 --> 00:54:47.680]   that, I want them to really pay attention to the pie chart. It is only 18% of the dollars that are
+[00:54:47.680 --> 00:54:54.100]   collected that goes to the municipal. And the most important thing is public safety, and we emphasize
+[00:54:54.100 --> 00:55:00.780]   that with the police department. But in spite of that 18%, we have been able to be stable with our
+[00:55:00.780 --> 00:55:07.820]   taxes and have a fund balance in spite of the state not giving us state aid, increasing state aid,
+[00:55:07.820 --> 00:55:11.260]   but enforcing mandates that are non-funded.
+[00:55:12.980 --> 00:55:16.980]   If you take into consideration inflation, increase in wages,
+[00:55:17.680 --> 00:55:21.680]   cost of health insurance now, cost of gas, utilities,
+[00:55:22.300 --> 00:55:25.200]   I think you've all done an amazing job,
+[00:55:25.200 --> 00:55:29.120]   and I think everyone should be proud of the work that has gone into this
+[00:55:29.120 --> 00:55:30.500]   from every department head.
+[00:55:31.880 --> 00:55:36.400]   And to get an audit, and as I said, everyone should realize
+[00:55:36.400 --> 00:55:43.100]   when we have an audit, not only from our auditor, but when you have a bond agency review us and
+[00:55:43.100 --> 00:55:50.620]   they give us a AA bond rating, that's pretty phenomenal. In spite of when we've had COVID,
+[00:55:50.880 --> 00:55:56.280]   a lot of people make that excuse. So I always like to point that out. And it is unfortunate
+[00:55:56.280 --> 00:56:01.800]   that the state doesn't follow the same mandates that they put on us. When you look at the state
+[00:56:01.800 --> 00:56:07.300]   budget this year a lot of people don't pay attention to that but it is totally outrageous
+[00:56:07.300 --> 00:56:15.040]   the way they're affecting negatively our schools is horrendous to to even think that we have to be
+[00:56:15.040 --> 00:56:20.560]   in dire straits and that is what's going to happen it's going to impact the residents through that
+[00:56:20.560 --> 00:56:29.340]   i think long overdue the state has to reevaluate how they do taxation and um for the board and
+[00:56:29.340 --> 00:56:35.360]   funding for the Board of Ed. It is a boondoggle, and it has never been corrected. Everyone speaks
+[00:56:35.360 --> 00:56:39.580]   about we're going to correct it, and they can't get it together and figure it out, but it is
+[00:56:39.580 --> 00:56:45.060]   detrimental to all of us, and so when you think of that budgeting, we always get yelled at because
+[00:56:45.060 --> 00:56:50.620]   we collect the taxes, as they said, and that's an extra cost to our staff here. We're doing the
+[00:56:50.620 --> 00:56:57.600]   sending out the bills, collecting the bills, and you've heard here tonight, if we are responsible
+[00:56:57.600 --> 00:57:03.040]   for a hundred percent for everything for the library for the firehouses for the school even
+[00:57:03.040 --> 00:57:08.960]   if we don't get in that collection so it's a very complicated situation so in spite of that i just
+[00:57:08.960 --> 00:57:14.400]   have to say good job and continue with that it's a wonderful thing to see that we can have this and
+[00:57:14.400 --> 00:57:18.960]   have the budget meetings and the understanding and all the questions i think no one asked any
+[00:57:18.960 --> 00:57:22.960]   questions because we went to the budget meetings and you know we've been doing budgets for a while
+[00:57:22.960 --> 00:57:23.980]   and we understand that.
+[00:57:24.180 --> 00:57:25.260]   So thank you very much.
+[00:57:26.720 --> 00:57:28.260]   Council President Sohar.
+[00:57:28.720 --> 00:57:33.000]   Yes, I'll just conclude this by saying thank you to all of you again as well.
+[00:57:33.400 --> 00:57:37.580]   Mr. Allison included, thank you for coming and sharing your wisdom with us as well.
+[00:57:37.580 --> 00:57:41.320]   And I just want the residents to know that they're in very good hands,
+[00:57:41.980 --> 00:57:47.360]   that this administrative team really knows how to do a budget, run a budget,
+[00:57:47.560 --> 00:57:51.960]   and make sure that they keep the resident in the forefront, which you have this evening.
+[00:57:52.200 --> 00:57:56.800]   So, I really appreciate all the time that you spend, and all the ways that you try to
+[00:57:56.800 --> 00:57:59.200]   find to save and improve things.
+[00:57:59.200 --> 00:58:03.640]   So really, I just want the people of Old Bridge to know this is a great team, and you are
+[00:58:03.640 --> 00:58:05.420]   in very, very good hands.
+[00:58:05.420 --> 00:58:06.420]   Thank you all.
+[00:58:06.420 --> 00:58:11.520]   Now, I'll open it up to the public, if there's anyone in the public who wishes to be heard
+[00:58:11.520 --> 00:58:13.520]   on the budget.
+[00:58:13.520 --> 00:58:16.520]   Anyone?
+[00:58:16.520 --> 00:58:21.520]   Okay.
+[00:58:21.520 --> 00:58:42.700]   thank you good job on the continued bond rating I want to remind the council since you guys don't
+[00:58:42.700 --> 00:58:48.200]   remember it that the bond rating of a double-a has been around since when mayor Phillips the
+[00:58:48.200 --> 00:58:55.460]   Democrat was a mayor. Yes, it's right here. You can go and hope it's right here. Fitch is the bond
+[00:58:55.460 --> 00:59:01.860]   rating agency. That said, I want to ask you, when are we going to start getting money from the
+[00:59:01.860 --> 00:59:08.700]   developer, the $4 million a year for all the warehouses? You guys have the contract signed
+[00:59:08.700 --> 00:59:14.960]   two and a half years ago, and it means that we have $10 million outstanding from the developer.
+[00:59:15.380 --> 00:59:19.580]   So I'd like to see where that's in the budget and why we're not seeing that money.
+[00:59:22.900 --> 00:59:25.220]   Is there anyone else who would like to be heard?
+[00:59:25.240 --> 00:59:26.160]   Can I address some of that, Ms. Lee?
+[00:59:26.160 --> 00:59:26.660]   Oh, sure.
+[00:59:26.760 --> 00:59:27.360]   Yes, absolutely.
+[00:59:27.360 --> 00:59:32.060]   So just so the residents understand, just because you have a signed financial agreement
+[00:59:32.060 --> 00:59:34.420]   doesn't mean you start getting paid dime one.
+[00:59:36.060 --> 00:59:43.360]   Under municipal redevelopment law, the payments start when a redeveloper receives a TCO or CO
+[00:59:43.360 --> 00:59:49.220]   for the different projects no TCOs have been issued so the while the financial
+[00:59:49.220 --> 00:59:53.320]   agreements have been signed they're not required to make the payments of the
+[00:59:53.320 --> 01:00:00.460]   financial agreement that being I'm addressing it that being said they
+[01:00:00.460 --> 01:00:04.680]   continue to pay property taxes right it's been it's being taxed as it was it
+[01:00:04.680 --> 01:00:10.420]   was we've collected rollback taxes as well for some of the properties because
+[01:00:10.420 --> 01:00:15.040]   they were previously being farmed, those are some of the revenues that have been collected.
+[01:00:15.040 --> 01:00:20.020]   But as far as redevelopment, those payments don't start under the agreements, and it won't
+[01:00:20.020 --> 01:00:25.560]   be $4 million, as the resident said, I'm not sure where the number came from, is they build
+[01:00:25.560 --> 01:00:32.600]   up over time, because there are various warehouses, and the projections are made, and there's
+[01:00:32.600 --> 01:00:33.740]   a payment schedule.
+[01:00:33.740 --> 01:00:38.740]   So over time, the payments will increase as more and more warehouses come online.
+[01:00:38.740 --> 01:00:46.620]   we're not going to do a back and forth tonight no no let's let's we we have to
+[01:00:46.620 --> 01:00:51.580]   move on we can't do a back and forth yeah no I get that but she can talk in
+[01:00:51.580 --> 01:01:05.500]   the public portion then if she wants to what is it Nina you should have your
+[01:01:05.500 --> 01:01:17.860]   microphone off when you say things like that okay PTA you said that they paid
+[01:01:17.860 --> 01:01:23.200]   taxes on the on the land originally by the way it was supposed to be contracted
+[01:01:23.200 --> 01:01:30.460]   to be taxable income but you guys after I think the election in 2021 rolled it
+[01:01:30.460 --> 01:01:35.000]   into pilot money which means it's not taxable which means the money that we
+[01:01:35.000 --> 01:01:38.820]   will be losing to schools would have been part of that.
+[01:01:38.900 --> 01:01:42.200]   So the taxable income that you may be getting right now
+[01:01:42.200 --> 01:01:46.160]   for the properties, right, is not going to be taxable later
+[01:01:46.160 --> 01:01:48.360]   because you're getting pilot money.
+[01:01:48.800 --> 01:01:51.380]   And that's something you're not putting into the conversation.
+[01:01:53.340 --> 01:01:54.380]   I apologize.
+[01:01:54.660 --> 01:01:55.000]   That's okay.
+[01:01:55.220 --> 01:01:56.280]   I can address that too.
+[01:01:56.280 --> 01:02:01.460]   So actually, the same amount of taxes that are being taxed
+[01:02:01.460 --> 01:02:04.860]   will continue to be taxed after the pilot,
+[01:02:05.340 --> 01:02:06.720]   the financial agreement's not actually a pilot,
+[01:02:06.800 --> 01:02:07.980]   the financial agreement comes into effect.
+[01:02:08.560 --> 01:02:11.380]   I think what we have to understand is,
+[01:02:11.820 --> 01:02:13.660]   but for the financial agreement,
+[01:02:14.560 --> 01:02:16.180]   those sites do not get developed,
+[01:02:16.900 --> 01:02:18.660]   and you lose the control process.
+[01:02:18.760 --> 01:02:19.880]   So if they don't get developed,
+[01:02:20.580 --> 01:02:22.460]   nobody receives any money,
+[01:02:22.540 --> 01:02:24.420]   because it's going to continue to be farmland.
+[01:02:24.920 --> 01:02:26.220]   So you've got to remember,
+[01:02:26.220 --> 01:02:29.620]   the incentive for development is redevelopment.
+[01:02:29.940 --> 01:02:31.080]   Redevelopment law in New Jersey
+[01:02:31.080 --> 01:02:35.620]   have been around for a long, long time, and that's what spurs the development, but for
+[01:02:35.620 --> 01:02:41.580]   the redevelopment, those properties will continue to be farmland assessed, and nobody would
+[01:02:41.580 --> 01:02:42.960]   be receiving any funds.
+[01:02:43.200 --> 01:02:43.980]   There's no farmland.
+[01:02:43.980 --> 01:02:50.880]   So it's not fair or accurate to say that the school districts are losing money because
+[01:02:50.880 --> 01:02:53.240]   there's a financial agreement in place.
+[01:02:53.720 --> 01:02:58.120]   What you have to examine is, would the property be developed but for the redevelopment?
+[01:02:58.120 --> 01:03:05.360]   And the answer is no, because obviously the developer utilized redevelopment as its incentive
+[01:03:05.360 --> 01:03:07.120]   to develop the property.
+[01:03:07.120 --> 01:03:09.560]   So they continue to pay property taxes.
+[01:03:09.560 --> 01:03:13.360]   That becomes a credit against the financial payments that are made under the financial
+[01:03:13.360 --> 01:03:14.360]   agreement.
+[01:03:14.360 --> 01:03:20.120]   The town continues to collect the same amount of money and remits the school district's
+[01:03:20.120 --> 01:03:25.440]   third portion that they collect presently before the development occurs.
+[01:03:25.440 --> 01:03:30.360]   net net school district doesn't lose any money they continue to receive the same
+[01:03:30.360 --> 01:03:35.200]   amount of money and ultimately the property doesn't get developed but for
+[01:03:35.200 --> 01:03:39.360]   the redevelopment and financial agreement and if that were to occur if
+[01:03:39.360 --> 01:03:44.400]   they didn't develop it and the school districts or any other they're not out
+[01:03:44.400 --> 01:03:48.140]   of any money because it doesn't get out mr. result but I want to ask you you
+[01:03:48.140 --> 01:03:52.680]   just early but that's really I apologize my eyes I apologize that you think I'd
+[01:03:52.680 --> 01:03:58.860]   know that by now but sorry um you said they're getting taxes farmland but it's not farmland
+[01:03:58.860 --> 01:04:03.800]   anymore and we all know that i mean it's listen i had farmland assessment on my property and when
+[01:04:03.800 --> 01:04:10.200]   it wasn't farmland assessment so again 20 years ago so so again the way it works on the redevelopment
+[01:04:10.200 --> 01:04:15.460]   is that the land there's a portion of the land will be taxed there's a land tax that continues
+[01:04:15.460 --> 01:04:20.040]   through the duration of the redevelopment and it's going to still be farmland assessed no no
+[01:04:20.040 --> 01:04:23.640]   It's because it's not farmland anymore.
+[01:04:23.640 --> 01:04:24.920]   There's a land tax.
+[01:04:24.920 --> 01:04:32.100]   That land tax continues, and that amount, that continues during the duration.
+[01:04:32.100 --> 01:04:36.560]   The point is, is actually they'll probably be receiving more because of farmland, there
+[01:04:36.560 --> 01:04:37.560]   is no taxes.
+[01:04:37.560 --> 01:04:43.120]   What I'm saying is that the school will actually be getting more money because of the development.
+[01:04:43.120 --> 01:04:48.280]   There's just a formula in which there's a credit given to the developer under the redevelopment
+[01:04:48.280 --> 01:04:55.200]   law against the property taxes that they pay. That's reduced. That reduces the financial
+[01:04:55.200 --> 01:04:58.800]   agreement on the financial payment. But that payment stays.
+[01:04:59.040 --> 01:05:06.260]   Okay. Would it be possible next meeting that the budget office would provide the township
+[01:05:06.260 --> 01:05:11.720]   with this information and present it to us? That they would provide us the actual taxes
+[01:05:11.720 --> 01:05:17.920]   that they're paying now as compared to the former farm taxes that they're paying? And
+[01:05:17.920 --> 01:05:22.540]   how much that remittance will be and the difference and how much they'll be paying in the future
+[01:05:22.540 --> 01:05:30.200]   going forward. Would that be fair for the town? I know, I know. I see that the clerk is writing
+[01:05:30.200 --> 01:05:35.900]   this down, council president. I think that the township and all the residents would really
+[01:05:35.900 --> 01:05:40.140]   appreciate that. I mean, I'm sure a lot of people will say you've seen it on Facebook. They all love
+[01:05:40.140 --> 01:05:45.180]   the new shop, right? That's great. I'm not, you know, saying that we don't like, we like good
+[01:05:45.180 --> 01:05:49.860]   development but we want to see where the money is coming from and how much it is
+[01:05:49.860 --> 01:05:57.480]   would that be fine could you present that the office exactly I mean I'm sorry
+[01:05:57.480 --> 01:06:02.400]   what I'm requesting is a breakdown let's say they don't have to break it down by
+[01:06:02.400 --> 01:06:06.860]   space let's just say the whole piece if it's one property owner the whole place
+[01:06:06.860 --> 01:06:12.280]   but however many acres it is I don't care what they're paying in taxes if it's
+[01:06:12.280 --> 01:06:19.100]   farm if it's not farm break it down it's very simple and what they will be paying going forward
+[01:06:19.100 --> 01:06:24.540]   and when will they start paying the other money the difference because there is of course co's
+[01:06:24.540 --> 01:06:35.780]   on some of the properties there's no co on the shop right okay to cross the street where the
+[01:06:35.780 --> 01:06:42.340]   where the property is on jake brown road that was formed too right on jake brown road
+[01:06:43.940 --> 01:06:49.940]   i don't know what you're talking about all i'm saying is when it comes to redevelopment
+[01:06:49.940 --> 01:06:55.300]   i explain the process and the financial agreements are dictated by state law
+[01:06:55.300 --> 01:07:01.700]   under state law the payments commence when a tco or co is issued okay then i'll make it simpler
+[01:07:02.260 --> 01:07:12.040]   There's four million square feet of warehouse space being developed on properties, whether they're owned, whether they were woodlands, whether they were farmland, whether they were private property.
+[01:07:12.160 --> 01:07:12.960]   I don't really care.
+[01:07:13.020 --> 01:07:28.060]   Would it be possible for the township to provide us with the exact amount of money that they're paying in taxes now and what they will be paying in taxes in the future when they get the COs, the TOs, or whatever the acronym is,
+[01:07:28.440 --> 01:07:39.320]   And how that is going to be broken down for our school budget, for our township, of course, the 18 percent, as Councilwoman Belli said, and then the 20 percent that also goes to county.
+[01:07:40.920 --> 01:07:42.060]   Would that be possible?
+[01:07:42.280 --> 01:07:44.160]   I mean, it doesn't have to be two weeks from now.
+[01:07:44.420 --> 01:07:52.020]   You know, I understand that it took a few weeks to get Jake Brown Road together, Joy Lane, sorry, Joy Lane together.
+[01:07:52.400 --> 01:07:55.660]   But it would be nice to have it done and present it to us.
+[01:07:56.820 --> 01:08:00.320]   Well, the thing is this, I don't know if there are other variables.
+[01:08:00.580 --> 01:08:04.700]   I'm not that, you know, it's not being an accountant and being in the finance realm.
+[01:08:05.080 --> 01:08:10.180]   I don't know whether or not that is how things change, if it's not now, if it's later.
+[01:08:10.680 --> 01:08:11.500]   You know what I mean?
+[01:08:11.560 --> 01:08:12.640]   So I can't say to you.
+[01:08:12.760 --> 01:08:17.940]   I could do the homework and give you the property lines, okay, and then maybe that'll make it easier.
+[01:08:18.740 --> 01:08:23.060]   We could see, but as I said, as far as Joy Lane, I think she was great in two weeks.
+[01:08:23.060 --> 01:08:24.860]   Oh, no, no, I just said that.
+[01:08:24.860 --> 01:08:30.540]   I didn't believe me I didn't say that I'm happy about that believe me you heard me I didn't say
+[01:08:30.540 --> 01:08:35.520]   I just want to make sure because that was a lot of work on her part I think everybody here said
+[01:08:35.520 --> 01:08:40.100]   I said I know she did put a lot of work into it I didn't I'm not taking I was pointing out that
+[01:08:40.100 --> 01:08:44.600]   it's a lot of work I know I'm not I said I don't want to take away from the Joy Lane stuff is what
+[01:08:44.600 --> 01:08:51.080]   I said maybe I was maybe it was a little a little slip in some way but no absolutely maybe maybe you
+[01:08:51.080 --> 01:08:54.380]   could put your thoughts together in an email and then you know there'd be time
+[01:08:54.380 --> 01:08:58.400]   to look at it disseminate it and see if it's possible okay who should I send it
+[01:08:58.400 --> 01:09:03.720]   the email to the clerk yeah okay yeah to the clerk all right and then she can
+[01:09:03.720 --> 01:09:12.840]   go over it and they can discuss it and see what we can do all right okay yes
+[01:09:12.840 --> 01:09:24.900]   anyone else for hey yeah it's for the budget right near thank you hi I'm a
+[01:09:24.900 --> 01:09:29.520]   resident of Ulbridge and I just want to thank everyone who had anything to do
+[01:09:29.520 --> 01:09:35.340]   with this budget I know the work must have been astronomical kudos to you and
+[01:09:35.340 --> 01:09:40.260]   I think I speak for many people maybe not but I hope that the budget is adopted
+[01:09:40.260 --> 01:09:46.020]   thank you is there anyone else in the public who wishes to be heard on this on
+[01:09:46.020 --> 01:09:52.020]   the budget okay seeing no hands I will close the public portion and I will ask
+[01:09:52.020 --> 01:10:03.100]   for yeah next is ordinance establishing the municipal budget appropriation limits
+[01:10:03.100 --> 01:10:13.100]   and CapBank, NJSA 40A colon 4-45.14 for calendar year 2024.
+[01:10:13.100 --> 01:10:19.620]   This is the public hearing on this particular ordinance, Madam President.
+[01:10:19.620 --> 01:10:27.340]   Yeah, is there anyone in the public who wishes to be heard on the CapBank?
+[01:10:27.340 --> 01:10:32.060]   Seeing no hands, I'll close the public portion and I'll ask for counsel a motion.
+[01:10:33.100 --> 01:10:41.480]   Moved by Dr. Greenberg-Belli, seconded by Mr. Murphy.
+[01:10:41.480 --> 01:10:42.480]   Roll call.
+[01:10:42.480 --> 01:10:43.480]   Councilperson Asatouli.
+[01:10:43.480 --> 01:10:44.480]   Yes.
+[01:10:44.480 --> 01:10:45.480]   Councilperson DeCara.
+[01:10:45.480 --> 01:10:46.480]   Yes.
+[01:10:46.480 --> 01:10:47.480]   Councilperson De Palma.
+[01:10:47.480 --> 01:10:48.480]   Yes.
+[01:10:48.480 --> 01:10:49.480]   Councilperson Garcia.
+[01:10:49.480 --> 01:10:50.480]   Yes.
+[01:10:50.480 --> 01:10:51.480]   Councilperson Murphy.
+[01:10:51.480 --> 01:10:52.480]   Yes.
+[01:10:52.480 --> 01:10:53.480]   Congratulations.
+[01:10:53.480 --> 01:10:54.480]   Councilperson Pascati.
+[01:10:54.480 --> 01:10:55.480]   Yes.
+[01:10:55.480 --> 01:10:57.480]   Council Vice President Dr. Greenberg-Belli.
+[01:10:57.480 --> 01:10:58.480]   Yes.
+[01:10:58.480 --> 01:10:59.480]   Council President Sohar.
+[01:10:59.480 --> 01:11:00.480]   Yes.
+[01:11:00.480 --> 01:11:01.480]   Eight yeses.
+[01:11:01.480 --> 01:11:02.480]   Okay.
+[01:11:02.480 --> 01:11:08.900]   Next will be resolution amending the calendar year 2024 budget.
+[01:11:08.900 --> 01:11:10.620]   This is a state requirement.
+[01:11:10.620 --> 01:11:12.020]   Do I have a motion?
+[01:11:12.020 --> 01:11:13.020]   Move it.
+[01:11:13.020 --> 01:11:14.020]   Second.
+[01:11:14.020 --> 01:11:16.720]   Ms. Carrow, was the motion?
+[01:11:16.720 --> 01:11:19.020]   Second was Dr. De Palma.
+[01:11:19.020 --> 01:11:21.160]   Okay, Mr. De Palma.
+[01:11:21.160 --> 01:11:22.160]   Roll call.
+[01:11:22.160 --> 01:11:23.160]   Councilperson Asetuli?
+[01:11:23.160 --> 01:11:24.160]   Yes.
+[01:11:24.160 --> 01:11:25.160]   Councilperson DeCaro?
+[01:11:25.160 --> 01:11:26.160]   Yes.
+[01:11:26.160 --> 01:11:28.160]   Councilperson De Palma?
+[01:11:28.160 --> 01:11:29.160]   Yes.
+[01:11:29.160 --> 01:11:30.160]   Councilperson Garcia?
+[01:11:30.160 --> 01:11:31.160]   Yes.
+[01:11:31.160 --> 01:11:32.160]   Councilperson Murphy?
+[01:11:32.160 --> 01:11:33.160]   Yes.
+[01:11:33.160 --> 01:11:34.160]   Councilperson Paschetti.
+[01:11:34.160 --> 01:11:35.160]   Yes.
+[01:11:35.160 --> 01:11:37.160]   Council Vice President Dr. Greenberg-Belli.
+[01:11:37.160 --> 01:11:38.160]   Yes.
+[01:11:38.160 --> 01:11:39.160]   Council President Sohar.
+[01:11:39.160 --> 01:11:40.160]   Yes.
+[01:11:40.160 --> 01:11:41.160]   Eight yeses.
+[01:11:41.160 --> 01:11:42.160]   Okay.
+[01:11:42.160 --> 01:11:47.160]   Now the next capital is the one that's carried to April.
+[01:11:47.160 --> 01:11:48.160]   Okay.
+[01:11:48.160 --> 01:11:49.160]   These are all, okay.
+[01:11:49.160 --> 01:11:50.160]   Yes.
+[01:11:50.160 --> 01:11:54.160]   Now next will be resolution adopting the calendar year 2024 budget.
+[01:11:54.160 --> 01:11:57.160]   Can I have a motion?
+[01:11:57.160 --> 01:11:58.160]   Move it.
+[01:11:58.160 --> 01:11:59.160]   Second.
+[01:11:59.160 --> 01:12:00.160]   Okay.
+[01:12:00.160 --> 01:12:01.800]   by Mr. Asatuli.
+[01:12:01.800 --> 01:12:04.140]   - Roll call, Councilperson Asatuli?
+[01:12:04.140 --> 01:12:04.900]   - Yes.
+[01:12:04.900 --> 01:12:06.500]   - Councilperson DeCaro?
+[01:12:06.500 --> 01:12:07.340]   - Yes.
+[01:12:07.340 --> 01:12:08.900]   - Councilperson DePalma?
+[01:12:08.900 --> 01:12:09.740]   - Yes.
+[01:12:09.740 --> 01:12:10.900]   - Councilperson Garcia?
+[01:12:10.900 --> 01:12:11.740]   - Yes.
+[01:12:11.740 --> 01:12:12.900]   - Councilperson Murphy?
+[01:12:12.900 --> 01:12:13.740]   - Yes.
+[01:12:13.740 --> 01:12:14.840]   - Councilperson Paschetti?
+[01:12:14.840 --> 01:12:15.680]   - Yes.
+[01:12:15.680 --> 01:12:17.780]   - Council Vice President Dr. Greenberg-Bellai?
+[01:12:17.780 --> 01:12:18.620]   - Yes.
+[01:12:18.620 --> 01:12:20.180]   - And Council President Sohar?
+[01:12:20.180 --> 01:12:21.020]   - Yes.
+[01:12:21.020 --> 01:12:24.080]   - I just wanna read the title to the budget out loud, too.
+[01:12:24.080 --> 01:12:25.080]   - Please, yes.
+[01:12:25.080 --> 01:12:26.520]   - Resolution of the Township Council
+[01:12:26.520 --> 01:12:27.580]   of the Township of Lowbridge
+[01:12:27.580 --> 01:12:35.540]   Adopting the calendar year 2024 budget in the amount of $70,162,489.
+[01:12:38.820 --> 01:12:43.220]   We're going to move to the capital budget presentation first.
+[01:12:43.620 --> 01:12:46.440]   Okay, next will be our capital budget presentation.
+[01:12:47.160 --> 01:12:48.420]   Thank you very much, Bob.
+[01:12:48.660 --> 01:12:49.440]   Have a good evening.
+[01:12:49.860 --> 01:12:50.560]   Thanks, Bob.
+[01:12:57.580 --> 01:13:19.980]   Okay, moving on to our brief 2024 Capital Improvement Program presentation.
+[01:13:19.980 --> 01:13:22.660]   Capital Improvement Program General Overview.
+[01:13:22.660 --> 01:13:27.140]   Capital improvement program is a multi-year plan and schedule for capital projects
+[01:13:27.580 --> 01:13:32.520]   The state requires a six-year capital improvement plan to be provided in the budget
+[01:13:33.100 --> 01:13:37.700]   But realize that this is only a plan and it's always subject to change for future years
+[01:13:38.560 --> 01:13:46.260]   Municipal infrastructure needs constant attention and maintenance failure to maintain your infrastructure will put your community at risk for future years
+[01:13:47.140 --> 01:13:52.380]   By statute capital projects have a prospective useful life of five years or more
+[01:13:52.660 --> 01:14:18.560]   Capital projects may include the acquisition and or development of land, the acquisition of major equipment and personal property, the acquisition, construction, improvement, and or renovations of buildings, roads, utilities, and other structures, improvements of public works, and any matter described in NJSA 48 colon 2-22, regardless of financing sources.
+[01:14:20.720 --> 01:14:26.480]   The annual capital budget is prepared and adopted in conjunction with the annual operating budget.
+[01:14:27.440 --> 01:14:45.800]   Administrative preparation of the annual capital budget includes a thorough review of each departmental project request in terms of need, justification, scheduling, cost, effect on operating budget, method of financing, and impact on municipal debt structure.
+[01:14:45.800 --> 01:14:51.860]   the capital budget does not directly appropriate funds the appropriation of
+[01:14:51.860 --> 01:14:55.980]   funds is made part of the capital improvement section of the budget and or
+[01:14:55.980 --> 01:15:00.560]   by the adoption of a bond ordinance so on tonight's agenda is two bond
+[01:15:00.560 --> 01:15:05.900]   ordinances one for general improvements one for arena improvements and also a
+[01:15:05.900 --> 01:15:10.580]   capital ordinance for parking improvements upon completion of a
+[01:15:10.580 --> 01:15:16.160]   project any unexpended balances are canceled by council resolution which is
+[01:15:16.160 --> 01:15:23.180]   usually done at the end of year in December capital improvement planning
+[01:15:23.180 --> 01:15:28.520]   and budgeting goals continue to develop a comprehensive six-year capital program
+[01:15:28.520 --> 01:15:33.080]   on an annual basis that supports township goals and objectives for
+[01:15:33.080 --> 01:15:38.300]   equipment facilities infrastructure and technology so we don't just look at the
+[01:15:38.300 --> 01:15:43.640]   current year's needs but develop a plan over several years for replacements and
+[01:15:43.640 --> 01:15:49.940]   upgrades obviously this plan is fluid in future years but you know constantly
+[01:15:49.940 --> 01:15:55.640]   taking a look and it gives us a good starting basis it eliminates the need
+[01:15:55.640 --> 01:16:00.580]   for considering projects on an emergency basis and help schedule resources and
+[01:16:00.580 --> 01:16:06.380]   equipment to ensure maximum utilization and efficiency we continue to develop
+[01:16:06.380 --> 01:16:10.880]   and implement a management system for prioritizing tracking and reporting on
+[01:16:10.880 --> 01:16:15.440]   capital projects to ensure timely acquisition and/or completion.
+[01:16:15.440 --> 01:16:21.920]   Administration and finance hold routine capital meetings usually quarterly to
+[01:16:21.920 --> 01:16:26.780]   assess the status of projects and what may need to be canceled or funded in the
+[01:16:26.780 --> 01:16:32.660]   future. We look to maximize utilization of grants to offset capital costs and
+[01:16:32.660 --> 01:16:38.160]   related debt service Anna had touched on some in the previous presentation but
+[01:16:38.160 --> 01:16:45.260]   uh the congressional funding we received the police technology upgrades for 2023
+[01:16:45.260 --> 01:16:51.080]   that was 1.3 million and we just filed an application for an addition to the
+[01:16:51.080 --> 01:16:59.480]   food bank for about 500,000 American rescue plan or art money we've used for
+[01:16:59.480 --> 01:17:05.980]   park improvements Menino Park which is completed or almost completed and
+[01:17:05.980 --> 01:17:13.460]   planning future improvements for Geick Park utilizing that money green acres we
+[01:17:13.460 --> 01:17:17.540]   received a lot of money for green acres for control farm also Nicole gave a
+[01:17:17.540 --> 01:17:23.240]   presentation a couple meetings back regarding applications one was for
+[01:17:23.240 --> 01:17:28.120]   Tice Town Road Park synthetic soccer field and the other one Geick Park
+[01:17:28.120 --> 01:17:35.380]   inclusive playground annual DOT grants from the state in this current budget we
+[01:17:35.380 --> 01:17:40.180]   have one for Princeton Road that's about six hundred and fifty thousand and
+[01:17:40.180 --> 01:17:45.580]   community development block grant or CDBG we've used it in the past and
+[01:17:45.580 --> 01:17:51.280]   currently for road reconstruction and eligible areas equipment and facility
+[01:17:51.280 --> 01:17:56.260]   upgrades especially at the senior center and the food bank are always eligible
+[01:17:56.260 --> 01:18:03.880]   and ADA improvements to facilities within the complex and township buildings we look to minimize
+[01:18:03.880 --> 01:18:09.340]   the property tax impact of capital projects and related debt service through sound financial
+[01:18:09.340 --> 01:18:15.560]   planning and balancing debt repayment schedules which we'll discuss later in the presentation
+[01:18:15.560 --> 01:18:25.400]   we'll take a brief look back at the last five years of capital projects this is 2019 one thing
+[01:18:25.400 --> 01:18:30.380]   you will see throughout all the years we always have annual curbing drainage and
+[01:18:30.380 --> 01:18:35.300]   road improvements that make up about half of our capital each year you also
+[01:18:35.300 --> 01:18:39.200]   see vehicle and equipment replacement because again we don't want to wait till
+[01:18:39.200 --> 01:18:44.600]   these items die and it's an emergency basis so we try and anticipate and budget
+[01:18:44.600 --> 01:18:53.000]   accordingly in 2019 our total authorized was six million eighty five thousand and
+[01:18:53.000 --> 01:18:59.240]   and the current balance is $924,887.50.
+[01:19:01.700 --> 01:19:03.500]   2020 capital budget.
+[01:19:04.840 --> 01:19:11.660]   Again, one thing you see in here is larger projects sometimes are done in phases,
+[01:19:11.660 --> 01:19:14.040]   so you'll see them over a couple of years.
+[01:19:15.920 --> 01:19:21.300]   One of them, Cottrell Park, Menino Park, those were large projects,
+[01:19:21.920 --> 01:19:23.440]   you know, four or five million dollars,
+[01:19:23.440 --> 01:19:26.220]   so they're done in phases over different years.
+[01:19:29.740 --> 01:19:34.280]   In 2020, we authorized 6,185,000,
+[01:19:34.280 --> 01:19:39.280]   and the current balance is $332,879.26.
+[01:19:44.520 --> 01:19:48.480]   2021 capital budget, a couple of things to highlight.
+[01:19:48.480 --> 01:19:50.880]   We had campus security improvements,
+[01:19:50.880 --> 01:19:52.520]   which were up on our second floor
+[01:19:52.520 --> 01:19:57.080]   of our administrative side, the courtroom improvements,
+[01:19:57.080 --> 01:19:59.600]   building department renovations,
+[01:19:59.600 --> 01:20:02.720]   and this is when we started our Menino Park funding,
+[01:20:02.720 --> 01:20:04.420]   utilizing the art money.
+[01:20:07.880 --> 01:20:12.480]   In 2021, we authorized $6,650,000,
+[01:20:12.480 --> 01:20:17.480]   and the current balance is $396,759.38.
+[01:20:20.880 --> 01:20:50.860]   2022 capital. A couple things to highlight. We did purchase a brine making system, which we haven't gotten much of a chance to use. We had several park improvements. Pickleball court installation at Menino Park. Also a playground on Fifth Street. We converted the basketball court to a playground as well as replacements at Central Park and Genoa Park.
+[01:20:50.880 --> 01:20:55.740]   Park that were completed last year.
+[01:20:55.740 --> 01:21:01.960]   2022 capital authorized was $10,675,000.
+[01:21:01.960 --> 01:21:13.420]   Current balance is $2,313,092.14.
+[01:21:13.420 --> 01:21:19.040]   In 2023, as stated, we had the Menino Park improvements
+[01:21:19.040 --> 01:21:24.520]   really got underway, and they are now complete.
+[01:21:24.520 --> 01:21:29.520]   Also, NJDOT cost sharing, Throckmorton Lane phases
+[01:21:29.520 --> 01:21:32.560]   one and two were awarded recently,
+[01:21:32.560 --> 01:21:35.560]   and that construction is going to be getting underway.
+[01:21:39.620 --> 01:21:45.740]   In 2023, we authorized $14,667,000.
+[01:21:45.740 --> 01:21:59.020]   Our current balance, $9,876,738.68.
+[01:21:59.020 --> 01:22:02.600]   Moving on, 2024 capital budget.
+[01:22:02.600 --> 01:22:05.620]   For curbing improvements, we have our annual curb replacement
+[01:22:05.620 --> 01:22:08.500]   program at various locations.
+[01:22:08.500 --> 01:22:11.560]   Drainage improvements, annual drainage improvement program
+[01:22:11.560 --> 01:22:18.940]   at various locations, as well as Stevens Avenue Pipe Replacement, Phase 5.
+[01:22:18.940 --> 01:22:25.660]   Under equipment for our MIS department, Disaster Recovery Site, Document Imaging and Scanning,
+[01:22:25.660 --> 01:22:29.080]   Network Upgrades and Phone System Replacement.
+[01:22:29.080 --> 01:22:33.260]   For recreation, a Field Pro/San Pro replacement.
+[01:22:33.260 --> 01:22:39.320]   For the police department, Ballistic Vests and Carriers, Body Worn Cameras, Taser Replacement
+[01:22:39.320 --> 01:22:41.320]   and InfoCop Server.
+[01:22:41.320 --> 01:22:46.900]   For the Department of Public Works, air compressor and jackhammer, enclosed trailer, front wheel
+[01:22:46.900 --> 01:22:53.920]   loader, lawn mowers, backhoe snow pusher, mason dump snow plow and salter, switch and
+[01:22:53.920 --> 01:22:59.920]   go dump bodies, walkway salter, air compressor, and mobile columns.
+[01:22:59.920 --> 01:23:06.140]   And for our construction department, upgraded equipment for electronic plan submittal, which
+[01:23:06.140 --> 01:23:10.160]   is one of these state mandates that they're requiring and it requires I
+[01:23:10.160 --> 01:23:17.620]   believe about 35,000 to update our equipment for that. Facility improvements,
+[01:23:17.620 --> 01:23:24.240]   campus generator project that's one that's been done in phases, electric
+[01:23:24.240 --> 01:23:29.060]   locking bathroom doors at Geick, Menino and Vets Park, Veterans Park roof
+[01:23:29.060 --> 01:23:35.040]   replacement, door swipe access control system, DPW building lobby security
+[01:23:35.040 --> 01:23:41.540]   upgrades, electrical panel upgrade at the Civic Center, external door replacements throughout
+[01:23:41.540 --> 01:23:50.900]   the complex, fence installation at the recycling center, at the arena roof replacement project,
+[01:23:51.320 --> 01:23:57.760]   boiler replacement and lobby beautification, and at our commuter parking lot striping at
+[01:23:57.760 --> 01:24:04.300]   Westminster and Inverness lots. Under park improvements, Geick Park water main relocation,
+[01:24:04.300 --> 01:24:10.480]   basketball resurfacing project at genoa park gike park inclusive playground
+[01:24:10.480 --> 01:24:16.780]   which we've applied for green acres funding for menino park playground menino
+[01:24:16.780 --> 01:24:22.120]   park water main relocation sports practice wall tice town road soccer
+[01:24:22.120 --> 01:24:28.420]   complex turf project which is also applied for green acres veterans park
+[01:24:28.420 --> 01:24:35.020]   tennis court and a multi-use turf area under road improvements annual road
+[01:24:35.020 --> 01:24:41.380]   resurfacing program at various locations NJ DOT cost sharing for waterworks road
+[01:24:41.380 --> 01:24:46.120]   and Perrine Road improvements as well as County Road 516 pedestrian
+[01:24:46.120 --> 01:24:52.600]   improvements and under vehicles a mason dump truck and street sweeper for the
+[01:24:52.600 --> 01:25:00.660]   public works department for 2024 the total project cost is six million eight
+[01:25:00.660 --> 01:25:06.640]   hundred ninety five thousand section 20 costs are a hundred and ten thousand
+[01:25:06.640 --> 01:25:13.120]   which includes bonding costs preliminary engineering and architect fees for a
+[01:25:13.120 --> 01:25:19.420]   total of seven million five thousand other funding of fifty thousand which is
+[01:25:19.420 --> 01:25:27.220]   the capital ordinance for the parking commuter lots it requires a down payment
+[01:25:27.220 --> 01:25:31.960]   of three hundred forty eight thousand seven hundred dollars which is provided
+[01:25:31.960 --> 01:25:35.140]   in this budget and previous budgets through the capital improvement fund
+[01:25:35.140 --> 01:25:41.180]   appropriation which leaves a net borrowing of six million six hundred six
+[01:25:41.180 --> 01:25:52.520]   thousand three hundred dollars finally the capital funding process it begins
+[01:25:52.520 --> 01:25:57.440]   with the adoption of multi-use capital bond ordinance which authorized project
+[01:25:57.440 --> 01:26:02.360]   borrowings so as I stated on tonight's agenda there's the two bond ordinances
+[01:26:02.360 --> 01:26:08.360]   as well as the part capital ordinance for parking once the project starts we
+[01:26:08.360 --> 01:26:14.000]   issue short-term bond anticipation notes or bands these notes are limited to one
+[01:26:14.000 --> 01:26:18.620]   year expiration from the date of issue the township does not immediately borrow
+[01:26:18.620 --> 01:26:23.420]   funds once the project starts finance department reviews all the authorized
+[01:26:23.420 --> 01:26:28.240]   projects and determines the amount to borrow so short-term ban borrowing
+[01:26:28.240 --> 01:26:32.560]   happens over multiple years as the projects within the ordinance progresses
+[01:26:32.560 --> 01:26:37.080]   we renew these bands for an additional two or three years to allow the projects
+[01:26:37.080 --> 01:26:41.880]   to be completed and the final amount of borrowing to be determined some of these
+[01:26:41.880 --> 01:26:47.940]   notes are paid down each year and new monies added as we go along after a few
+[01:26:47.940 --> 01:26:55.380]   years we convert the multiple short-term bands and issue long-term bonds our
+[01:26:55.380 --> 01:26:59.640]   annual amortization for township debt is approximately seven point seven eight
+[01:26:59.640 --> 01:27:04.260]   percent of the total annual budget as we stated we try and keep this as flat as
+[01:27:04.260 --> 01:27:09.120]   possible year to year to not cause any large fluctuations in our budget and the
+[01:27:09.120 --> 01:27:13.920]   rating agency you know likes to see it under 10% so we always keep it under
+[01:27:13.920 --> 01:27:19.800]   there the townships double a one rating from Moody's investor services is the
+[01:27:19.800 --> 01:27:24.660]   second highest rating Moody's assigns the high rating has an impact on the
+[01:27:24.660 --> 01:27:29.520]   borrowing rate and the finance costs this high rating helps us you know get a
+[01:27:29.520 --> 01:27:35.280]   a reduced borrowing rate which then lower financing costs you know and it
+[01:27:35.280 --> 01:27:41.340]   goes to the taxpayers on the lower cost our method of amortization has been
+[01:27:41.340 --> 01:27:47.640]   recognized by the rating agencies as the next slide will show so this is our
+[01:27:47.640 --> 01:27:53.940]   current debt amortization it includes township issued bonds for general capital
+[01:27:53.940 --> 01:27:59.040]   and arena utility funds it also includes the environmental infrastructure trust
+[01:27:59.040 --> 01:28:04.280]   loan, which was for the Cedar Ridge property acquisition. This is the final year of payments
+[01:28:04.280 --> 01:28:12.420]   on that loan. It does not include the bands or the projects authorized, but debt was not issued.
+[01:28:13.340 --> 01:28:19.120]   The current debt amortization is 12 years. This is important because all these capital projects
+[01:28:19.120 --> 01:28:25.420]   provide long-term benefits, five years, 10 years, 20 years. So we want to pay them over the cost of
+[01:28:25.420 --> 01:28:30.580]   useful life so even if we stopped all capital projects right now you wouldn't
+[01:28:30.580 --> 01:28:36.700]   see relief for a couple years down the road we have an informal policy not to
+[01:28:36.700 --> 01:28:41.440]   borrow more than we retire and we leave room for additional borrowing so future
+[01:28:41.440 --> 01:28:47.020]   years will future bond issues will fill in those gaps and we'll probably look to
+[01:28:47.020 --> 01:28:55.220]   issue bonds either later this year or early 2025 final slide it's just a
+[01:28:55.220 --> 01:28:59.560]   graphical presentation of our outstanding debt as you can see it's
+[01:28:59.560 --> 01:29:05.960]   going down but as we issue more it'll kind of fill in to keep it level
+[01:29:07.820 --> 01:29:13.220]   finally we ask that you adopt our bond and capital ordinance while bond
+[01:29:13.220 --> 01:29:17.480]   ordinances tonight so our department heads can keep moving forward with our
+[01:29:17.480 --> 01:29:25.240]   capital improvement thank you thank you for that presentation it was very very
+[01:29:25.240 --> 01:29:29.960]   informative um does anyone from the council we'll start with mrs. DeCarroll
+[01:29:29.960 --> 01:29:38.940]   work down anyone okay mr. Murphy do you have anything on the capital budget yes I
+[01:29:38.940 --> 01:29:42.840]   I just want to say that the three of you, Dawn, Debbie, and Anna,
+[01:29:43.660 --> 01:29:47.980]   stepped right into your predecessor's boots without missing a note.
+[01:29:48.600 --> 01:29:49.340]   Great job.
+[01:29:49.680 --> 01:29:50.180]   Thank you.
+[01:29:51.300 --> 01:29:52.220]   President de Palma.
+[01:29:52.460 --> 01:29:53.340]   Great job.
+[01:29:56.020 --> 01:29:56.700]   Thank you.
+[01:29:58.820 --> 01:29:59.480]   Thank you.
+[01:29:59.560 --> 01:30:01.920]   I also think you did a great job.
+[01:30:02.740 --> 01:30:07.900]   Dawn, on the 2023 capital budget, it has facility improvement.
+[01:30:07.900 --> 01:30:09.660]   the current balance is
+[01:30:09.660 --> 01:30:12.220]   $6,942,912
+[01:30:12.220 --> 01:30:13.860]   and I was
+[01:30:13.860 --> 01:30:14.340]   wondering
+[01:30:14.340 --> 01:30:17.660]   since that was 2023 and that's
+[01:30:17.660 --> 01:30:19.800]   kind of sitting waiting for something
+[01:30:19.800 --> 01:30:20.540]   to happen, right?
+[01:30:21.340 --> 01:30:23.800]   A bulk of that is the Lawrence
+[01:30:23.800 --> 01:30:24.920]   Harbor Community Center.
+[01:30:25.420 --> 01:30:26.540]   Okay, great.
+[01:30:27.340 --> 01:30:28.740]   About $5,500,000.
+[01:30:29.740 --> 01:30:31.900]   Thank you so much. Appreciate it.
+[01:30:32.420 --> 01:30:33.300]   Councilman Garcia.
+[01:30:34.600 --> 01:30:35.540]   No questions.
+[01:30:35.620 --> 01:30:37.760]   Just thank you for your hard work as well. Thank you.
+[01:30:37.900 --> 01:30:43.700]   Councilman Asatouli. When the gentleman left like he said when it's really tough
+[01:30:43.700 --> 01:30:50.560]   times you can stay within that budget and have a surplus and when the world
+[01:30:50.560 --> 01:30:54.760]   is struggling it's just phenomenal. When you have great people that do great
+[01:30:54.760 --> 01:30:59.980]   things really care about the community sincerely really good things happen and
+[01:30:59.980 --> 01:31:06.400]   I truly want to thank you. Council Vice President Dr. Greenberg-Bella. Yes I want to thank you
+[01:31:06.400 --> 01:31:13.940]   also and it's good to see that when residents pay their taxes it goes a big percentage it goes back
+[01:31:13.940 --> 01:31:19.040]   into capital improvements so they're seeing something for their tax dollars thank you and
+[01:31:19.040 --> 01:31:24.200]   council president sohar yes i'd like to also thank all of you it was a very very good you know
+[01:31:24.200 --> 01:31:31.080]   presentation and i think the long-range planning has is showing here because we're doing different
+[01:31:31.080 --> 01:31:36.120]   areas different roads different improvements and it makes sense there's a there's a rhyme and a
+[01:31:36.120 --> 01:31:39.960]   rhythm to it, and that's a good thing. All the basketball courts, like things are being done
+[01:31:39.960 --> 01:31:44.620]   with a long-range plan in mind, and that's what I really appreciate. I think that's great,
+[01:31:44.940 --> 01:31:49.760]   and the more we can do for the residents to reinvest in the infrastructure, I think the
+[01:31:49.760 --> 01:31:55.000]   better we are, and obviously we have been, so I hope we continue on with this. It was a great
+[01:31:55.000 --> 01:32:00.220]   presentation. Thank you. I'll open it to the public. Is there anyone in the public who wishes
+[01:32:00.220 --> 01:32:03.520]   to be heard come forward for the capital budget.
+[01:32:10.580 --> 01:32:12.780]   Councilman Puschetti brought up a good point.
+[01:32:12.780 --> 01:32:14.080]   Thank you.
+[01:32:14.080 --> 01:32:18.080]   The $6 million or whatever it was in the budget that's
+[01:32:18.080 --> 01:32:23.620]   going to the Lawrence Harbor Community Center,
+[01:32:23.620 --> 01:32:26.260]   how much of that money came from Congressman Frank
+[01:32:26.260 --> 01:32:29.980]   Pallone's federal budget that he brought into the community
+[01:32:29.980 --> 01:32:34.160]   his relationship with Councilman Desai was able to bring in.
+[01:32:34.220 --> 01:32:37.720]   How much money of that came from the federal government, from the Democrat?
+[01:32:38.360 --> 01:32:40.500]   One million, two hundred and fifty thousand.
+[01:32:40.880 --> 01:32:42.440]   Wonderful. Thank you.
+[01:32:43.060 --> 01:32:46.200]   I would say that that money comes from the federal government.
+[01:32:46.360 --> 01:32:49.460]   We all pay federal taxes, so we should get some money back.
+[01:32:49.800 --> 01:32:50.280]   Thank you.
+[01:32:52.680 --> 01:32:56.000]   Is there anyone else in the public? Please come forward. Thank you.
+[01:32:56.440 --> 01:32:56.940]   Good evening.
+[01:32:59.080 --> 01:33:04.140]   to say good evening. I don't know if you would prefer me to move this to public comment or not,
+[01:33:04.180 --> 01:33:11.740]   but I have a, it's sort of a capital improvement concern. So on Maple Street, there's always sort
+[01:33:11.740 --> 01:33:19.620]   of been an issue with people walking toward where the Wawa and where the new, that new sushi place
+[01:33:19.620 --> 01:33:25.520]   and the halal spot over there. And this was never, I always sort of driving by there new to kind of
+[01:33:25.520 --> 01:33:31.980]   keep an eye out for people but recently I almost hit someone you know dressed all in black and
+[01:33:31.980 --> 01:33:38.400]   I'm worried about there's this it's this little stretch that goes between the Maple View apartments
+[01:33:38.400 --> 01:33:45.760]   and the Wawa which the sidewalk ends there and I really think it might very well be a matter of
+[01:33:45.760 --> 01:33:50.280]   time until someone does get hit because I think it's a pretty high trafficked area now the problem
+[01:33:50.280 --> 01:33:57.360]   is that's also a um you know a difficult spot to do construction in because it's it's a yeah
+[01:33:57.360 --> 01:34:02.660]   it's a tight sort of squeeze but um I mean people also walk to the county park that's down the street
+[01:34:02.660 --> 01:34:06.660]   from there too and you see people walking there and that raises the same kind of issue because
+[01:34:06.660 --> 01:34:12.100]   you have an attraction on one end and then the convenience store on the other side but um I just
+[01:34:12.100 --> 01:34:17.420]   wanted to bring that to the council's attention going forward about uh yeah yeah all right thank
+[01:34:17.420 --> 01:34:23.980]   you very much. Thank you. Thank you. Is there anyone else in the public? Okay, seeing no
+[01:34:23.980 --> 01:34:35.040]   hands, I will close the public portion. Here we go, the bond ordinance. Bond ordinance
+[01:34:35.040 --> 01:34:44.240]   providing, oh, I'm sorry, providing an appropriation of $6,680,000 for various improvements in
+[01:34:44.240 --> 01:34:48.800]   and by the Township of Old Bridge in the County of Middlesex, New Jersey,
+[01:34:49.340 --> 01:34:57.160]   and authorizing the issuance of $6,345,100 bonds or notes
+[01:34:57.160 --> 01:35:00.800]   for the Township for financing part of the appropriation.
+[01:35:01.700 --> 01:35:02.420]   Move it.
+[01:35:03.520 --> 01:35:04.120]   Second.
+[01:35:04.120 --> 01:35:06.120]   Okay, so...
+[01:35:06.120 --> 01:35:18.600]   I'm going to open it up to the public now as anyone want to be heard on this.
+[01:35:20.480 --> 01:35:23.540]   I will close the public and go to roll call.
+[01:35:24.120 --> 01:35:24.620]   Roll call.
+[01:35:24.760 --> 01:35:26.120]   Councilperson Asatouli.
+[01:35:26.220 --> 01:35:26.420]   Yes.
+[01:35:26.880 --> 01:35:28.120]   Councilperson DeCaro.
+[01:35:28.420 --> 01:35:28.700]   Yes.
+[01:35:29.000 --> 01:35:30.220]   Councilperson DePalma.
+[01:35:30.360 --> 01:35:30.640]   Yes.
+[01:35:30.900 --> 01:35:31.940]   Councilperson Garcia.
+[01:35:32.300 --> 01:35:32.520]   Yes.
+[01:35:32.740 --> 01:35:33.800]   Councilperson Murphy.
+[01:35:33.800 --> 01:35:34.240]   Yes.
+[01:35:34.500 --> 01:35:35.700]   Councilperson Paschetti.
+[01:35:35.860 --> 01:35:36.100]   Yes.
+[01:35:36.120 --> 01:35:40.720]   Council Vice President Dr. Greenberg-Belli. Yes. Council President Sohar. Yes.
+[01:35:40.820 --> 01:35:49.120]   Eight yeses. Bond ordinance providing an appropriation of $275,000 for various arena
+[01:35:49.120 --> 01:35:55.500]   utility improvements in and by the Township of Old Bridge in the County of Middlesex, New Jersey,
+[01:35:56.100 --> 01:36:05.760]   and authorizing the issuance of $261,200 in bonds or notes of the Township for financing part
+[01:36:05.760 --> 01:36:12.080]   of the appropriation i'll open it up to the public is there anyone in the public who wishes to be
+[01:36:12.080 --> 01:36:20.060]   heard seeing no hands i will close the public portion can we have a motion please move it second
+[01:36:20.060 --> 01:36:26.940]   motion by dr greenberg belli second by councilman de palma roll call councilperson asatouli yes
+[01:36:26.940 --> 01:36:33.720]   councilperson de caro yes councilperson de palma yes councilperson garcia yes councilperson murphy
+[01:36:33.720 --> 01:36:39.240]   yes councilperson paschetti yes council vice president dr greenberg belli yes council president
+[01:36:39.240 --> 01:36:47.800]   sohar yes yeses now the next one is um count uh capital ordinance providing funding for various
+[01:36:47.800 --> 01:36:53.960]   improvements to the parking utility for the township of old bridge and appropriating fifty
+[01:36:53.960 --> 01:36:59.560]   thousand dollars for such purpose this is going to be carried correct yes we need a motion to carry
+[01:36:59.560 --> 01:37:04.880]   to the April 30th meeting due to publication issues.
+[01:37:05.140 --> 01:37:05.460]   Move it.
+[01:37:05.800 --> 01:37:06.140]   Second.
+[01:37:06.580 --> 01:37:09.840]   Moved by Mr. Murphy, seconded by Dr. Greenberg-Bellai.
+[01:37:10.180 --> 01:37:10.600]   Roll call.
+[01:37:10.740 --> 01:37:12.060]   Councilperson Asatouli.
+[01:37:12.380 --> 01:37:12.620]   Yes.
+[01:37:12.920 --> 01:37:14.080]   Councilperson DeCaro.
+[01:37:14.440 --> 01:37:14.700]   Yes.
+[01:37:14.920 --> 01:37:16.100]   Councilperson DePalma.
+[01:37:16.280 --> 01:37:16.560]   Yes.
+[01:37:16.800 --> 01:37:17.860]   Councilperson Garcia.
+[01:37:18.300 --> 01:37:18.560]   Yes.
+[01:37:18.760 --> 01:37:19.820]   Councilperson Murphy.
+[01:37:20.040 --> 01:37:20.280]   Yes.
+[01:37:20.500 --> 01:37:21.660]   Councilperson Pascati.
+[01:37:21.920 --> 01:37:22.180]   Yes.
+[01:37:22.360 --> 01:37:24.500]   CouncilVicePresident Dr. Greenberg-Bellai.
+[01:37:24.660 --> 01:37:24.960]   Yes.
+[01:37:25.080 --> 01:37:26.240]   CouncilPresident Sohar.
+[01:37:26.360 --> 01:37:26.660]   Yes.
+[01:37:26.780 --> 01:37:27.220]   Eight, yes.
+[01:37:28.720 --> 01:37:35.240]   So this will conclude our budget hearing I'd like to thank everyone again for all the hard work
+[01:37:35.260 --> 01:37:39.120]   And for the residents coming out and participating. Thank you very much
+[01:37:49.240 --> 01:37:56.340]   Okay, all right. Yes now we'll go on with appointments. These are for the housing Authority. It's a
+[01:37:56.800 --> 01:38:01.520]   what do you call it, a term that will last until 5/20/29.
+[01:38:01.520 --> 01:38:13.440]   Okay, so from 6/1/20/24 start date to 5/31/20/29, there are three open seats, so we'll be taking
+[01:38:13.440 --> 01:38:15.440]   nominations for three seats.
+[01:38:15.440 --> 01:38:16.440]   Okay.
+[01:38:16.440 --> 01:38:18.920]   I nominate Talonis Piscotty, Councilman Piscotty.
+[01:38:18.920 --> 01:38:19.920]   Anybody else?
+[01:38:19.920 --> 01:38:24.280]   Anyone else have a nomination?
+[01:38:24.280 --> 01:38:25.280]   Nominated.
+[01:38:25.280 --> 01:38:26.280]   No.
+[01:38:26.280 --> 01:38:34.800]   we'll do one seat at a time oh one seat at a time okay never mind I withdraw that anybody else
+[01:38:34.800 --> 01:38:48.540]   Traci Quackenbush okay and we are I'm waiting to see if Councilperson DeCaro has a nomination
+[01:38:48.540 --> 01:38:55.660]   no I don't have a nominee other than those anybody no okay I want to make sure we recognize everybody
+[01:38:55.660 --> 01:39:14.320]   Yes, on the motion. Any more nominations? Hearing none, closing nominations, and we'll take a roll call vote on Councilman Paskitti for the appointment to the housing authority. Councilman Assetulli? Yes.
+[01:39:14.320 --> 01:39:23.380]   Councilperson DeCaro? Abstain. Councilperson De Palma? Abstain. Councilperson Garcia? Yes. Councilperson Murphy?
+[01:39:25.260 --> 01:39:25.960]   Yes.
+[01:39:26.600 --> 01:39:27.740]   Councilperson Paskitti?
+[01:39:29.040 --> 01:39:29.720]   Yes.
+[01:39:30.120 --> 01:39:32.080]   Council Vice President Dr. Greenberg-Bellai?
+[01:39:32.260 --> 01:39:32.600]   Yes.
+[01:39:32.880 --> 01:39:34.020]   Council President Sohar?
+[01:39:34.120 --> 01:39:34.400]   Yes.
+[01:39:34.980 --> 01:39:38.440]   And it will be Councilperson Paskitti for the Housing Authority seat.
+[01:39:39.200 --> 01:39:44.880]   So for the second seat, same term, 6-1-2024 to 5-31-2029.
+[01:39:46.340 --> 01:39:47.660]   Who's the nominations?
+[01:39:48.020 --> 01:39:49.740]   We had Tracy Quackenbush.
+[01:39:50.520 --> 01:39:50.740]   Okay.
+[01:39:51.780 --> 01:39:53.220]   Any other nominations?
+[01:39:55.260 --> 01:39:59.080]   Yeah, we already closed the nomination, so now we're just roll calling.
+[01:39:59.340 --> 01:39:59.540]   Okay.
+[01:40:00.120 --> 01:40:00.860]   Roll call.
+[01:40:01.000 --> 01:40:02.140]   Councilperson Asatuli?
+[01:40:02.460 --> 01:40:02.760]   Yes.
+[01:40:03.100 --> 01:40:04.160]   Councilperson DeCaro?
+[01:40:04.460 --> 01:40:04.840]   Epstein.
+[01:40:05.720 --> 01:40:06.840]   Councilperson DePalma?
+[01:40:07.040 --> 01:40:07.340]   Yes.
+[01:40:07.940 --> 01:40:08.920]   Councilperson Garcia?
+[01:40:09.400 --> 01:40:09.680]   Yes.
+[01:40:09.920 --> 01:40:10.820]   Councilperson Murphy?
+[01:40:11.100 --> 01:40:11.420]   Yes.
+[01:40:11.600 --> 01:40:12.720]   Councilperson Paschetti?
+[01:40:12.960 --> 01:40:13.240]   Yes.
+[01:40:13.380 --> 01:40:15.320]   CouncilVicePresident Dr. Greenberg-Bellay?
+[01:40:15.440 --> 01:40:15.760]   Yes.
+[01:40:15.900 --> 01:40:17.000]   CouncilPresident Sohar?
+[01:40:17.120 --> 01:40:17.380]   Yes.
+[01:40:17.680 --> 01:40:17.900]   Okay.
+[01:40:18.120 --> 01:40:24.120]   Seat goes to Tracy Quackenbush, and for the third seat, we need a nomination.
+[01:40:24.120 --> 01:40:25.740]   I nominate Denise Roviti.
+[01:40:27.560 --> 01:40:28.120]   Okay.
+[01:40:28.460 --> 01:40:30.640]   So on the nomination for Denise Roviti,
+[01:40:31.020 --> 01:40:32.260]   Councilperson Asatouli.
+[01:40:32.520 --> 01:40:32.780]   Yes.
+[01:40:33.200 --> 01:40:34.280]   Councilperson DeCaro.
+[01:40:35.040 --> 01:40:35.520]   Abstain.
+[01:40:36.020 --> 01:40:37.180]   Councilperson DePalma.
+[01:40:37.720 --> 01:40:38.040]   Yes.
+[01:40:38.440 --> 01:40:39.440]   Councilperson Garcia.
+[01:40:39.880 --> 01:40:40.120]   Yes.
+[01:40:40.340 --> 01:40:41.260]   Councilperson Murphy.
+[01:40:41.520 --> 01:40:41.800]   Yes.
+[01:40:42.160 --> 01:40:43.220]   Councilperson Pascati.
+[01:40:43.460 --> 01:40:43.760]   Yes.
+[01:40:44.000 --> 01:40:45.800]   Council Vice President Dr. Greenberg-Belli.
+[01:40:46.060 --> 01:40:46.380]   Yes.
+[01:40:46.500 --> 01:40:47.580]   Councilperson Sohar.
+[01:40:47.680 --> 01:40:47.960]   Yes.
+[01:40:48.240 --> 01:40:49.600]   Denise Roviti for the seat.
+[01:40:50.740 --> 01:40:51.340]   Next.
+[01:40:54.120 --> 01:40:55.120]   Okay.
+[01:40:55.120 --> 01:40:56.120]   You good?
+[01:40:56.120 --> 01:40:57.120]   Okay.
+[01:40:57.120 --> 01:41:01.400]   All right, next will be approval of minutes.
+[01:41:01.400 --> 01:41:02.840]   Do we have any?
+[01:41:02.840 --> 01:41:03.840]   Yep.
+[01:41:03.840 --> 01:41:11.880]   We have minutes of November 13, 2023, December 5, 2023, December 12, 2023, and January 16,
+[01:41:11.880 --> 01:41:12.880]   2024.
+[01:41:12.880 --> 01:41:13.880]   Move it.
+[01:41:13.880 --> 01:41:14.880]   Second.
+[01:41:14.880 --> 01:41:15.880]   Okay.
+[01:41:15.880 --> 01:41:16.880]   Moved by Dr. Greenberg.
+[01:41:16.880 --> 01:41:17.880]   Bell aye.
+[01:41:17.880 --> 01:41:18.880]   Second by Mr. Murphy.
+[01:41:18.880 --> 01:41:19.880]   Roll call.
+[01:41:19.880 --> 01:41:20.880]   Councilperson Asatouli.
+[01:41:20.880 --> 01:41:21.880]   Yes.
+[01:41:21.880 --> 01:41:22.880]   Councilperson DeCaro.
+[01:41:22.880 --> 01:41:23.880]   Yes.
+[01:41:23.880 --> 01:41:31.080]   councilperson de palma yes councilperson garcia yes councilperson murphy yes councilperson paschetti
+[01:41:31.080 --> 01:41:36.600]   yes council vice president dr greenberg belli yes council president sohar yes eight yeses
+[01:41:37.640 --> 01:41:48.360]   bill list mr garcia yes thank you uh bill list as of april 9 2024 accounts payable april 9 2024
+[01:41:48.360 --> 01:42:06.360]   $4,270,620.08. Payroll, March 28, 2024, $1,342,202.36. And payroll overtime, March 28, 2024,
+[01:42:06.980 --> 01:42:11.960]   $20,763.34, and that completes my report.
+[01:42:12.080 --> 01:42:12.420]   Thank you.
+[01:42:16.820 --> 01:42:19.880]   Can I have a breakdown, please, of the overtime?
+[01:42:20.600 --> 01:42:21.380]   Sure, thank you.
+[01:42:21.380 --> 01:42:24.940]   There were no major upticks in our overtime for that pay period.
+[01:42:25.940 --> 01:42:30.040]   Our sworn police overtime was $7,281.82.
+[01:42:30.740 --> 01:42:33.540]   Deduct grants, $841.90.
+[01:42:34.120 --> 01:42:40.120]   deduct eto three hundred three hundred and eighty five dollars and ninety cents for a total of three
+[01:42:40.120 --> 01:42:45.720]   thousand fifty four dollars and two cents and a total of forty nine and a half men and women hours
+[01:42:45.720 --> 01:42:51.160]   we have three officers on light duty currently thank you okay thank you very much do i have a
+[01:42:51.160 --> 01:43:01.320]   motion move it second okay moved by mr murphy second by dr greenberg bellowing yes council
+[01:43:01.320 --> 01:43:02.740]   - Councilperson Decaro?
+[01:43:02.740 --> 01:43:03.580]   - Yes.
+[01:43:03.580 --> 01:43:04.580]   - Councilperson De Palma?
+[01:43:04.580 --> 01:43:05.420]   - Yes.
+[01:43:05.420 --> 01:43:06.360]   - Councilperson Garcia?
+[01:43:06.360 --> 01:43:07.180]   - Yes.
+[01:43:07.180 --> 01:43:08.000]   - Councilperson Murphy?
+[01:43:08.000 --> 01:43:08.820]   - Yes.
+[01:43:08.820 --> 01:43:09.760]   - Councilperson Paskitti?
+[01:43:09.760 --> 01:43:10.600]   - Yes.
+[01:43:10.600 --> 01:43:12.380]   - Council Vice President Dr. Greenberg-Belli?
+[01:43:12.380 --> 01:43:13.220]   - Yes.
+[01:43:13.220 --> 01:43:14.120]   - Council President Sohar?
+[01:43:14.120 --> 01:43:14.960]   - Yes.
+[01:43:14.960 --> 01:43:15.800]   - Eight yeses.
+[01:43:15.800 --> 01:43:16.640]   - Okay.
+[01:43:16.640 --> 01:43:20.620]   Discussion ordinance, ordinance amending chapter 432
+[01:43:20.620 --> 01:43:25.020]   of the township code entitled Stormwater Quality
+[01:43:25.020 --> 01:43:29.800]   by adding a new article 10 entitled Salt Soarage,
+[01:43:29.800 --> 01:43:35.200]   privately owned. Good evening, ladies.
+[01:43:35.200 --> 01:43:40.960]   Good evening. Council, tonight I'm in front of you
+[01:43:40.960 --> 01:43:47.460]   because every year in front of NJDEP, they require us to renew an MS4 permit.
+[01:43:47.460 --> 01:43:55.320]   So MS4 means municipal, I get this wrong every time, municipal separate stormwater sewer system.
+[01:43:55.320 --> 01:43:59.760]   Because we have a stormwater system that discharges into the waterways in New Jersey,
+[01:43:59.800 --> 01:44:04.600]   want to make sure that that water that we discharge is clean so every year we
+[01:44:04.600 --> 01:44:09.700]   submit a permit to them and we have to give them some information on the
+[01:44:09.700 --> 01:44:14.780]   criteria that is required as far as that permit renewal one of the criteria is
+[01:44:14.780 --> 01:44:20.380]   that they require from us this year is that we pass an ordinance for storage of
+[01:44:20.380 --> 01:44:25.240]   salt but for privately owned places so not for the municipalities but for
+[01:44:25.240 --> 01:44:29.260]   privately owned places and that's to ensure that there's no de-icing
+[01:44:29.260 --> 01:44:34.060]   materials that enter our waterways or any salts or chemicals that enter our waterways that they're
+[01:44:34.060 --> 01:44:42.020]   not aware of. So I passed along the ordinance to our attorney and he had reviewed it, made some
+[01:44:42.020 --> 01:44:50.420]   minor changes, and that's what is in Granicus or Peak for your review for tonight's. I asked that
+[01:44:50.420 --> 01:44:56.300]   we could possibly move it up to first reading tonight because our deadline is May 1st for the
+[01:44:56.300 --> 01:45:02.960]   permit renewal and for all that information to be submitted, so certainly it doesn't have
+[01:45:02.960 --> 01:45:07.900]   to be, it needs to be introduced tonight, and then second reading at the next meeting,
+[01:45:07.900 --> 01:45:11.860]   and then ultimately they see that we're working towards getting that ordinance in place.
+[01:45:12.860 --> 01:45:13.940]   Thank you very much.
+[01:45:13.980 --> 01:45:15.960]   Does any council member have a question?
+[01:45:17.360 --> 01:45:18.380]   Mr. De Palma?
+[01:45:19.100 --> 01:45:19.240]   Oh.
+[01:45:19.840 --> 01:45:23.020]   Are you, that's right, I didn't see any hands over there.
+[01:45:24.140 --> 01:45:29.880]   Do you know, like, if you're a private company and you have salt storage,
+[01:45:30.020 --> 01:45:32.620]   do you have to get a permit from the town to have salt storage?
+[01:45:33.440 --> 01:45:35.820]   How do you know how many people have salt storage in town?
+[01:45:36.440 --> 01:45:38.640]   Well, I actually don't because I was thinking about that.
+[01:45:38.680 --> 01:45:40.120]   I don't know how many people do.
+[01:45:40.300 --> 01:45:43.580]   But, for example, if you're running a landscaping business
+[01:45:43.580 --> 01:45:46.120]   and in the winter you start plowing
+[01:45:46.120 --> 01:45:50.320]   and then you start storing salt on your property
+[01:45:50.320 --> 01:45:52.400]   because you want to do that in the winter,
+[01:45:53.080 --> 01:45:58.540]   that's where Ms. Savant gets involved, right, our township planner, or our code enforcement.
+[01:45:58.900 --> 01:46:03.420]   The neighbors say, hey, a lot of truck activity going on, and there's a lot of material that
+[01:46:03.420 --> 01:46:07.720]   they're trucking back and forth, and they're working at 6 a.m., well, for you to be able to
+[01:46:07.720 --> 01:46:12.580]   do that use on that property, you have to come in front of our planning or zoning board, and you
+[01:46:12.580 --> 01:46:18.640]   have to get those types of approval. You can't just run any kind of business like that from your
+[01:46:18.640 --> 01:46:24.780]   private property without really our planning and zoning boards knowing about it or our code
+[01:46:24.780 --> 01:46:30.040]   enforcement office knowing about it so that's sort of you know our checks and balances on that type
+[01:46:30.040 --> 01:46:36.280]   of operation the question is do you know how i don't we don't know how many i don't i would have
+[01:46:36.280 --> 01:46:46.040]   no no idea wondering how many exist or you know i i don't know because it could go as small as
+[01:46:46.040 --> 01:46:48.160]   a salt storage for like let's say
+[01:46:48.160 --> 01:46:50.260]   that landscaping business and it could be small
+[01:46:50.260 --> 01:46:52.260]   like you can't just put it under a tarp is what
+[01:46:52.260 --> 01:46:54.160]   they're saying. You can't, you have to
+[01:46:54.160 --> 01:46:56.140]   really store it in an enclosed
+[01:46:56.140 --> 01:46:58.160]   facility so that it's not running off
+[01:46:58.160 --> 01:47:00.220]   into the waterways or the grass
+[01:47:00.220 --> 01:47:01.000]   or infiltrating
+[01:47:01.000 --> 01:47:04.860]   Just if I can get some more
+[01:47:04.860 --> 01:47:07.120]   back story
+[01:47:07.120 --> 01:47:11.940]   previously up until this year
+[01:47:11.940 --> 01:47:14.420]   towns were broken up into two tiers
+[01:47:14.420 --> 01:47:15.640]   there's tier A and tier B
+[01:47:15.640 --> 01:47:24.400]   The Tier B towns were more rural towns, and while they had a permit requirement, it wasn't
+[01:47:24.400 --> 01:47:28.140]   as stringent as Tier A, Tier A being more developed.
+[01:47:28.140 --> 01:47:34.760]   The town actually has a whole section, Chapter 432, that's geared toward all the requirements
+[01:47:34.760 --> 01:47:36.880]   for this MS4 permit.
+[01:47:36.880 --> 01:47:44.760]   And just, again, this is one of those unfunded mandates that the town, that the state imposed
+[01:47:44.760 --> 01:47:46.980]   on municipalities.
+[01:47:46.980 --> 01:47:50.180]   Smaller towns, especially this year, are making it difficult because one of the requirements
+[01:47:50.180 --> 01:47:54.060]   you have, you saw a street sweeper, we have to do -- as part of our permit compliance,
+[01:47:54.060 --> 01:47:58.320]   we have to do street sweeping, and there's -- but there was a host of ordinances that
+[01:47:58.320 --> 01:48:03.580]   were adopted prior to probably all of you being on council, and this was one that they
+[01:48:03.580 --> 01:48:08.360]   added this year that wasn't previously adopted.
+[01:48:08.360 --> 01:48:16.580]   And the state or the DEP have templates, and what's being adopted are templates proffered
+[01:48:16.580 --> 01:48:22.180]   by the DEP, which represent the minimum requirements that you have to have.
+[01:48:22.180 --> 01:48:28.260]   So Dr. Greenberg-Bell, to your point, this particular template doesn't require a permitting
+[01:48:28.260 --> 01:48:33.600]   process, it's an enforcement mechanism.
+[01:48:33.600 --> 01:48:40.220]   So to the extent that, I think as Ms. Shapiro had indicated, let's say there's a landscaping
+[01:48:40.220 --> 01:48:46.880]   business that used to have a big mound of salt, and they had a tarp over it, and somebody
+[01:48:46.880 --> 01:48:50.740]   happens to notice it, calls the township, and the township zoning officer would go out
+[01:48:50.740 --> 01:48:54.760]   and say, hey, you know, we now have this ordinance that you're not allowed to do, you have to
+[01:48:54.760 --> 01:48:56.440]   put in containers.
+[01:48:56.440 --> 01:49:02.680]   So it's one of those mechanisms that don't require, you know, like for instance our tree
+[01:49:02.680 --> 01:49:10.100]   cutting ordinance, that's one of the requirements that came down as a result of this MS4 permit.
+[01:49:10.100 --> 01:49:16.040]   That's where there's a permit process, but there's actually 10 different items that are
+[01:49:16.040 --> 01:49:19.520]   in our code that are related to this MS4 permit.
+[01:49:19.520 --> 01:49:25.720]   But this particular doesn't require the town to physically enforce it, nor does it require
+[01:49:25.720 --> 01:49:30.680]   property owners to come and obtain permits, but if it's brought to the township's attention
+[01:49:30.680 --> 01:49:37.560]   that this exists, then there's an enforcement mechanism in place to protect it.
+[01:49:37.560 --> 01:49:43.100]   Thank you for explaining that, because I truly don't want extra burdens on businesses and
+[01:49:43.100 --> 01:49:47.940]   businesses that exist, and then the state change this, like, how are they going to now?
+[01:49:47.940 --> 01:49:53.620]   So I'm glad that's the case, but, you know, obviously we want clean waterways and storm
+[01:49:53.620 --> 01:49:59.780]   water match, so obviously I haven't ever had in nine years, never got a complaint, so I
+[01:49:59.780 --> 01:50:06.580]   think we're okay because i get a lot of things does anyone else have mr japama anyone how does
+[01:50:06.580 --> 01:50:13.780]   this how does this apply to residents the residential properties because there's stipulations
+[01:50:13.780 --> 01:50:22.280]   in here and resident so so for an actual house so like i have a 50 pound bag of salt no that i
+[01:50:22.280 --> 01:50:29.380]   didn't get to use so I would be asking all right I didn't get a chance I'm right so so if it's so
+[01:50:29.380 --> 01:50:35.300]   let's say you have that my sense is it's probably inside so it's not going to apply but if it's
+[01:50:35.300 --> 01:50:42.400]   outside you would simply put it in a container it's like a bucket yeah bucket yeah okay I only
+[01:50:42.400 --> 01:50:46.980]   ask just because when you start to look through this stuff there's fines involved so doesn't
+[01:50:46.980 --> 01:50:53.100]   There isn't a dissemination between property, owner, that's a resident, or a business.
+[01:50:53.920 --> 01:50:56.240]   Mr. De Palma, you leave it in a bag, don't you?
+[01:50:56.540 --> 01:50:57.620]   Like the salt when you buy it.
+[01:50:57.700 --> 01:50:58.040]   I do.
+[01:50:58.440 --> 01:50:58.560]   Yeah.
+[01:50:58.840 --> 01:50:59.020]   Right.
+[01:51:00.360 --> 01:51:05.720]   So under the ordinance, so basically what it just requires is that, and most residents,
+[01:51:05.860 --> 01:51:06.980]   I think, would have it in the bag.
+[01:51:07.220 --> 01:51:10.280]   Some of them put it in buckets, and they keep it in buckets, and it's in the container.
+[01:51:10.860 --> 01:51:15.500]   And what they don't want to do, what they want to prevent, someone putting small mounds
+[01:51:15.500 --> 01:51:21.940]   in the backyard so that when it rains it goes out and ends up into the drain.
+[01:51:21.940 --> 01:51:29.180]   This is really just for the storage of salt or chemicals or de-icing.
+[01:51:29.180 --> 01:51:33.820]   That's just the storage.
+[01:51:33.820 --> 01:51:37.500]   There's a host of all others that you're not aware if you looked at chapter 432 you'd
+[01:51:37.500 --> 01:51:38.500]   be amazed.
+[01:51:38.500 --> 01:51:43.380]   You should know when you use this, when you de-ice your, regardless of where you store
+[01:51:43.380 --> 01:51:46.560]   when you de-ice your driveway and your sidewalk is...
+[01:51:46.560 --> 01:51:47.680]   Well, exactly.
+[01:51:48.560 --> 01:51:53.440]   I mean, the same thing when they put it down in the street, right?
+[01:51:53.560 --> 01:51:56.000]   I mean, every municipality of the state does it, right?
+[01:51:56.720 --> 01:51:59.600]   I don't know if my wife wants me using the roofing board on the ice.
+[01:51:59.600 --> 01:52:03.700]   I mean, you know, when they put the brine down before it snows, it has to go somewhere.
+[01:52:05.480 --> 01:52:06.600]   All right, Mr. Fiske.
+[01:52:06.600 --> 01:52:11.900]   I mean, as part of the MS4 permit, I mean, it's almost like the budget, not as detailed,
+[01:52:11.900 --> 01:52:19.020]   but um may 1st we submit may 2nd we work on the next year's and so you know the salt does go in
+[01:52:19.020 --> 01:52:25.900]   the street it does go into our inlets and mr lenning has to track how much material he takes
+[01:52:25.900 --> 01:52:32.700]   out of those inlets and that needs to be inserted into like the permit as part of the renewal so
+[01:52:32.700 --> 01:52:33.920]   So it's that detailed.
+[01:52:34.300 --> 01:52:34.560]   Wow.
+[01:52:35.640 --> 01:52:36.460]   You had a question?
+[01:52:36.940 --> 01:52:37.220]   Yes.
+[01:52:37.860 --> 01:52:43.820]   Do you have a plan to notify the businesses in town that there's a new requirement?
+[01:52:45.480 --> 01:52:47.780]   Well, DEP does that.
+[01:52:47.940 --> 01:52:52.520]   You know, they have it on their website, you know, as there, but we don't.
+[01:52:52.520 --> 01:52:55.840]   I mean, same as the tree ordinance, we have it in our code.
+[01:52:56.400 --> 01:53:00.240]   So if somebody was concerned or they needed to know if they were taking down a tree
+[01:53:00.240 --> 01:53:01.880]   or if there was some sort of regulation,
+[01:53:02.020 --> 01:53:03.980]   they would search it on our code.
+[01:53:05.200 --> 01:53:06.660]   So there is no notification.
+[01:53:07.240 --> 01:53:07.540]   Thank you.
+[01:53:08.860 --> 01:53:10.760]   Does anyone else have a question?
+[01:53:12.680 --> 01:53:14.840]   We were asked about first reading.
+[01:53:15.040 --> 01:53:16.200]   Move it up to first reading.
+[01:53:16.700 --> 01:53:18.260]   Dr. Greenberg made a motion.
+[01:53:18.440 --> 01:53:19.680]   Second, Mr. Caro.
+[01:53:21.820 --> 01:53:22.600]   Roll call.
+[01:53:22.740 --> 01:53:24.140]   Councilperson Astatulli?
+[01:53:24.380 --> 01:53:24.640]   Yes.
+[01:53:25.040 --> 01:53:26.040]   Councilperson DeCaro?
+[01:53:26.560 --> 01:53:26.880]   Yes.
+[01:53:27.140 --> 01:53:28.340]   Councilperson DePalma?
+[01:53:28.560 --> 01:53:28.880]   Yes.
+[01:53:29.120 --> 01:53:30.600]   - Councilperson Garcia?
+[01:53:30.600 --> 01:53:31.440]   - Yes.
+[01:53:31.440 --> 01:53:32.720]   - Councilperson Murphy?
+[01:53:32.720 --> 01:53:33.560]   - Yes.
+[01:53:33.560 --> 01:53:34.640]   - Councilperson Pascati?
+[01:53:34.640 --> 01:53:35.880]   - No.
+[01:53:35.880 --> 01:53:38.580]   - Council Vice President Dr. Greenberg-Belli?
+[01:53:38.580 --> 01:53:39.420]   - Yes.
+[01:53:39.420 --> 01:53:40.720]   - Council President Sohar?
+[01:53:40.720 --> 01:53:41.560]   - Yes.
+[01:53:41.560 --> 01:53:42.400]   - Motion carries.
+[01:53:42.400 --> 01:53:46.000]   Second reading set for April 30th, 2024.
+[01:53:46.000 --> 01:53:47.560]   - Thank you, Council.
+[01:53:47.560 --> 01:53:48.400]   - You're welcome.
+[01:53:48.400 --> 01:53:50.040]   Thank you very much, ladies.
+[01:53:50.040 --> 01:53:51.420]   Okay, consent agenda.
+[01:53:51.420 --> 01:53:54.300]   I'm going to ask for a motion in a second
+[01:53:54.300 --> 01:53:57.340]   and then I'll go back for separations.
+[01:53:57.340 --> 01:53:58.340]   - Move it.
+[01:53:58.340 --> 01:54:00.280]   Moved by Dr. Greenberg-Belli, second.
+[01:54:01.100 --> 01:54:01.560]   Second.
+[01:54:01.940 --> 01:54:02.960]   By Mr. De Palma.
+[01:54:03.480 --> 01:54:05.120]   Okay, any items for separation?
+[01:54:05.340 --> 01:54:06.320]   Councilman Asatuli?
+[01:54:07.020 --> 01:54:07.540]   None.
+[01:54:08.100 --> 01:54:09.220]   Councilperson DeCaro?
+[01:54:09.600 --> 01:54:10.120]   No, thank you.
+[01:54:10.480 --> 01:54:11.600]   Councilperson De Palma?
+[01:54:11.820 --> 01:54:12.280]   C4.
+[01:54:13.020 --> 01:54:13.620]   C4.
+[01:54:14.180 --> 01:54:15.680]   Councilperson Garcia?
+[01:54:16.160 --> 01:54:16.440]   None.
+[01:54:16.720 --> 01:54:17.560]   None, thank you.
+[01:54:17.920 --> 01:54:18.860]   Councilperson Murphy?
+[01:54:19.780 --> 01:54:20.620]   Three and five.
+[01:54:21.640 --> 01:54:23.060]   C3 and C5?
+[01:54:23.500 --> 01:54:23.880]   Yes.
+[01:54:24.040 --> 01:54:24.280]   Okay.
+[01:54:24.860 --> 01:54:26.360]   Councilperson Paschetti?
+[01:54:26.520 --> 01:54:27.700]   No separations, thank you.
+[01:54:28.100 --> 01:54:29.960]   Council Vice President, Dr. Greenberg-Vele?
+[01:54:30.100 --> 01:54:30.800]   No, thank you.
+[01:54:31.020 --> 01:54:32.320]   And Council President, Sohar?
+[01:54:32.480 --> 01:54:32.720]   No.
+[01:54:33.280 --> 01:54:34.000]   No, thank you.
+[01:54:34.340 --> 01:54:40.880]   So we'll take the vote on the balance with the removal of C3, C4, and C5.
+[01:54:41.020 --> 01:54:41.240]   Correct.
+[01:54:41.720 --> 01:54:43.020]   Councilperson Asatouli?
+[01:54:43.700 --> 01:54:44.020]   Yes.
+[01:54:44.260 --> 01:54:45.380]   Councilperson DeCaro?
+[01:54:45.680 --> 01:54:45.960]   Yes.
+[01:54:46.260 --> 01:54:47.340]   Councilperson DePalma?
+[01:54:47.540 --> 01:54:47.860]   Yes.
+[01:54:48.160 --> 01:54:49.120]   Councilperson Garcia?
+[01:54:49.620 --> 01:54:49.880]   Yes.
+[01:54:50.180 --> 01:54:51.120]   Councilperson Murphy?
+[01:54:51.520 --> 01:54:51.840]   Yes.
+[01:54:51.840 --> 01:54:53.220]   Councilperson Paskitti?
+[01:54:53.440 --> 01:54:53.700]   Yes.
+[01:54:54.000 --> 01:54:55.880]   Council Vice President, Dr. Greenberg-Vele?
+[01:54:56.080 --> 01:54:56.380]   Yes.
+[01:54:56.540 --> 01:54:57.700]   Councilperson Sohar?
+[01:54:57.820 --> 01:54:58.160]   Yes.
+[01:54:58.940 --> 01:55:02.480]   Okay, next will be C3, Mr. Murphy.
+[01:55:03.680 --> 01:55:05.660]   Yes, I don't understand.
+[01:55:05.760 --> 01:55:08.700]   Was there a reason we rejected the parking lot expansion?
+[01:55:09.900 --> 01:55:12.840]   It exceeded the estimated budget.
+[01:55:13.420 --> 01:55:13.660]   Okay.
+[01:55:15.340 --> 01:55:16.360]   Anyone else?
+[01:55:17.380 --> 01:55:18.800]   Okay, then I need a motion.
+[01:55:19.480 --> 01:55:19.880]   Second.
+[01:55:19.880 --> 01:55:23.920]   Okay, moved by Dr. Greenberg-Belli, second by Mr. De Palma.
+[01:55:24.160 --> 01:55:25.880]   Call call, Councilperson Asituto.
+[01:55:26.160 --> 01:55:26.440]   Yes.
+[01:55:26.720 --> 01:55:28.220]   - Councilperson DeCaro.
+[01:55:28.220 --> 01:55:29.060]   - Yes.
+[01:55:29.060 --> 01:55:30.280]   - Councilperson De Palma.
+[01:55:30.280 --> 01:55:31.120]   - Yes.
+[01:55:31.120 --> 01:55:32.340]   - Councilperson Garcia.
+[01:55:32.340 --> 01:55:33.180]   - Yes.
+[01:55:33.180 --> 01:55:34.140]   - Councilperson Murphy.
+[01:55:34.140 --> 01:55:34.980]   - Yes.
+[01:55:34.980 --> 01:55:36.040]   - Councilperson Paschetti.
+[01:55:36.040 --> 01:55:36.880]   - Yes.
+[01:55:36.880 --> 01:55:38.680]   - Council Vice President Dr. Greenberg-Belli.
+[01:55:38.680 --> 01:55:39.520]   - Yes.
+[01:55:39.520 --> 01:55:40.360]   - Council President Sohar.
+[01:55:40.360 --> 01:55:41.200]   - Yes.
+[01:55:41.200 --> 01:55:42.040]   - Eight yeses.
+[01:55:42.040 --> 01:55:44.640]   - Okay, we have C4, Mr. De Palma.
+[01:55:44.640 --> 01:55:46.360]   - Yes, just separating it.
+[01:55:46.360 --> 01:55:48.140]   Whenever these come up, I'd like to separate this
+[01:55:48.140 --> 01:55:50.560]   just to make sure the residents understand
+[01:55:50.560 --> 01:55:52.060]   that there are programs in place
+[01:55:52.060 --> 01:55:54.000]   if you are a disabled veteran
+[01:55:54.000 --> 01:55:58.680]   that you can have your real estate taxes canceled
+[01:55:58.680 --> 01:56:00.720]   and refunded for years.
+[01:56:00.720 --> 01:56:03.560]   So if you do have questions, you do have concerns,
+[01:56:03.560 --> 01:56:05.060]   and you think that you are eligible,
+[01:56:05.060 --> 01:56:08.120]   please reach out to any of your council members up here,
+[01:56:08.120 --> 01:56:10.760]   or you can reach out to administration
+[01:56:10.760 --> 01:56:12.720]   and they'd be able to help you.
+[01:56:12.720 --> 01:56:14.600]   If no one has anything else, I'll move it.
+[01:56:14.600 --> 01:56:17.120]   - Okay, second by Mr. Assetulli.
+[01:56:17.120 --> 01:56:18.940]   - Roll call, Councilperson Assetulli.
+[01:56:18.940 --> 01:56:19.780]   - Yes.
+[01:56:19.780 --> 01:56:20.880]   - Councilperson DeCaro.
+[01:56:20.880 --> 01:56:21.720]   - Yes.
+[01:56:21.720 --> 01:56:22.660]   - Councilperson DePalma.
+[01:56:22.660 --> 01:56:23.440]   - Yes.
+[01:56:23.440 --> 01:56:24.440]   Councilperson Garcia.
+[01:56:24.440 --> 01:56:25.440]   Yes.
+[01:56:25.440 --> 01:56:26.440]   Councilperson Murphy.
+[01:56:26.440 --> 01:56:27.440]   Yes.
+[01:56:27.440 --> 01:56:28.440]   Councilperson Paschetti.
+[01:56:28.440 --> 01:56:29.440]   Yes.
+[01:56:29.440 --> 01:56:30.440]   CouncilVicePresident Dr. Greenberg-Belli.
+[01:56:30.440 --> 01:56:31.440]   Yes.
+[01:56:31.440 --> 01:56:32.440]   CouncilPresident Sohar.
+[01:56:32.440 --> 01:56:33.440]   Yes.
+[01:56:33.440 --> 01:56:34.440]   Eight yeses.
+[01:56:34.440 --> 01:56:35.440]   C5, Mr. Murphy.
+[01:56:35.440 --> 01:56:38.440]   Yeah, I'm going to remove that one.
+[01:56:38.440 --> 01:56:40.440]   I didn't realize it was under state contract and stuff.
+[01:56:40.440 --> 01:56:41.440]   Okay.
+[01:56:41.440 --> 01:56:46.080]   Just so you understand what happened was that the council actually had awarded a contract
+[01:56:46.080 --> 01:56:49.040]   to this vendor last year.
+[01:56:49.040 --> 01:56:56.180]   the vendor had been non-responsive for emergency lighting for four police vehicles.
+[01:56:56.180 --> 01:57:05.120]   And then Sergeant -- doctors, thank you very much -- had reached out, and then I followed
+[01:57:05.120 --> 01:57:07.920]   up and see where they were.
+[01:57:07.920 --> 01:57:12.000]   They had apparently run into some financial difficulties, but they effectively failed
+[01:57:12.000 --> 01:57:16.840]   to complete the resolution of the order, so the police department needs to get lighting
+[01:57:16.840 --> 01:57:18.800]   for these four vehicles.
+[01:57:18.800 --> 01:57:25.620]   What this resolution does is to rescind that previously approved resolution and cancels
+[01:57:25.620 --> 01:57:31.460]   the associated purchase order for that so that now the township can go forward with obtaining
+[01:57:31.460 --> 01:57:36.500]   quotes or bids for the emergency lighting for four vehicles since this will be canceled.
+[01:57:36.500 --> 01:57:38.840]   Do we have new bids out?
+[01:57:38.840 --> 01:57:39.840]   We do?
+[01:57:39.840 --> 01:57:43.400]   We first have to cancel this before we can do it.
+[01:57:43.400 --> 01:57:44.400]   Rebid it?
+[01:57:44.400 --> 01:57:45.400]   Okay.
+[01:57:45.400 --> 01:57:46.400]   Oh, okay.
+[01:57:46.400 --> 01:57:46.800]   Oh, okay.
+[01:57:47.600 --> 01:57:50.000]   Yes, it's another state contract, so we don't have to go out for the bill.
+[01:57:50.000 --> 01:57:52.880]   We already have the list ready at the next day line.
+[01:57:53.200 --> 01:57:55.080]   The next council meeting we'll have it?
+[01:57:55.820 --> 01:57:56.700]   We should, yes.
+[01:57:57.760 --> 01:57:58.320]   We're good.
+[01:57:58.460 --> 01:57:59.180]   We can just vote on it.
+[01:57:59.300 --> 01:58:00.200]   We'll just take a roll call.
+[01:58:00.240 --> 01:58:01.440]   All right, so roll call.
+[01:58:02.440 --> 01:58:03.520]   Motion's first, right?
+[01:58:04.640 --> 01:58:07.980]   Okay, you moved it, okay, and seconded by Mr. Palma.
+[01:58:08.240 --> 01:58:08.840]   Roll call.
+[01:58:08.960 --> 01:58:10.140]   Councilperson Asatouli.
+[01:58:10.240 --> 01:58:10.480]   Yes.
+[01:58:10.700 --> 01:58:11.800]   Councilperson DeCaro.
+[01:58:12.000 --> 01:58:12.200]   Yes.
+[01:58:12.460 --> 01:58:13.540]   Councilperson De Palma.
+[01:58:13.740 --> 01:58:14.000]   Yes.
+[01:58:14.180 --> 01:58:15.120]   Councilperson Garcia.
+[01:58:15.440 --> 01:58:15.640]   Yes.
+[01:58:15.900 --> 01:58:16.820]   Councilperson Murphy.
+[01:58:17.040 --> 01:58:17.240]   Yes.
+[01:58:17.460 --> 01:58:18.600]   Councilperson Paskitti.
+[01:58:18.760 --> 01:58:19.000]   Yes.
+[01:58:19.160 --> 01:58:21.100]   Council Vice President Dr. Greenberg-Belli.
+[01:58:21.340 --> 01:58:21.640]   Yes.
+[01:58:21.720 --> 01:58:22.860]   Council President Sohar.
+[01:58:22.960 --> 01:58:23.260]   Yes.
+[01:58:23.420 --> 01:58:24.160]   Eight yeses.
+[01:58:24.620 --> 01:58:26.040]   Reported the township clerk.
+[01:58:26.040 --> 01:58:35.380]   So I did want to mention that the primary election is rolling around and that the county will be looking for poll clerks.
+[01:58:35.500 --> 01:58:42.120]   So anybody who's interested, if they reach out to my office, we will gladly forward your information on to the county.
+[01:58:44.720 --> 01:58:46.540]   Reported the township attorney.
+[01:58:47.040 --> 01:58:48.400]   Nothing new to report, Madam President.
+[01:58:48.520 --> 01:58:48.940]   Thank you.
+[01:58:49.380 --> 01:58:51.300]   And administrative report.
+[01:58:54.240 --> 01:58:55.060]   Thank you.
+[01:58:56.200 --> 01:59:00.300]   Number one, Parks and Recreation Summer 2024 brochure and registration.
+[01:59:00.540 --> 01:59:03.440]   The Summer 2024 program brochure is now available online.
+[01:59:03.680 --> 01:59:05.500]   We have programs for the entire community.
+[01:59:06.140 --> 01:59:09.820]   Registration for residents will begin on May 1st at 6 p.m.
+[01:59:09.820 --> 01:59:14.920]   half day camp and camp robin registration will begin on may 8th at 6 p.m for residents
+[01:59:14.920 --> 01:59:21.320]   non-resident camp robin registration will be held on may 15th at 10 a.m please have your rec desk
+[01:59:21.320 --> 01:59:26.640]   account set up prior to registering and for more information you can visit our website at
+[01:59:26.640 --> 01:59:34.980]   oldbridge.com slash recreation or you could call our parks and recreation department at 732-721-5600
+[01:59:34.980 --> 01:59:43.100]   0 extension 4999. 2024 Memorial Day Parade Grand Marshall nominations. The township is already
+[01:59:43.100 --> 01:59:48.560]   getting ready for Memorial Day and to that end we are seeking nominations for the 2024 Memorial
+[01:59:48.560 --> 01:59:55.460]   Day Parade Grand Marshall. Nominations are due by April 19th. For selection criteria or to submit
+[01:59:55.460 --> 02:00:01.280]   a nomination please contact Lisa Valsera in the Parks and Recreation Department at LValsera
+[02:00:01.280 --> 02:00:13.640]   that's V-A-L-S-E-R-A at oldbridge.com, or you could call 732-721-5600 extension 4010.
+[02:00:15.840 --> 02:00:21.540]   Mayor Walker's Health and Wellness 5K Race honors hometown heroes. The Mayor's Health and Wellness
+[02:00:21.540 --> 02:00:26.920]   Council, in collaboration with All Around Old Bridge, will be hosting a 5K race and a kids dash
+[02:00:26.920 --> 02:00:32.200]   honoring our hometown heroes it will be held on saturday april 20th at the municipal complex
+[02:00:32.200 --> 02:00:38.620]   the race will start at 8 a.m the kids dash will start at 9 a.m also there will be a health and
+[02:00:38.620 --> 02:00:44.920]   wellness fair in the ice arena park and live from 8 a.m to 10 a.m please note that due to this event
+[02:00:44.920 --> 02:00:50.120]   the old bridge public library will open at 11 a.m that day for more information and to register
+[02:00:50.120 --> 02:00:58.100]   please visit oldbridge.com slash 5k. Paint and bulb day. This Saturday, April 13th, is the next
+[02:00:58.100 --> 02:01:02.880]   paint and bulb recycling day. Middlesex County residents are encouraged to bring paint cans and
+[02:01:02.880 --> 02:01:08.240]   bulbs to the Township Recycling Drop-Off Center from 8 a.m. to 12 p.m. And for more details,
+[02:01:08.340 --> 02:01:14.000]   you can visit oldbridge.com slash recycling. Finally, spring leave collection. The Department
+[02:01:14.000 --> 02:01:19.640]   of Public Works will begin spring leave collection in all wards the week of April 22nd. And for a
+[02:01:19.640 --> 02:01:23.380]   For a full schedule, please visit overage.com/recycling.
+[02:01:23.380 --> 02:01:25.020]   This concludes my report.
+[02:01:25.020 --> 02:01:26.020]   Thank you very much.
+[02:01:26.020 --> 02:01:29.800]   Does any council member have a question or comment about the report?
+[02:01:29.800 --> 02:01:32.260]   Then I'll take a motion to accept.
+[02:01:32.260 --> 02:01:33.260]   Second.
+[02:01:33.260 --> 02:01:37.140]   Okay, moved by Dr. Greenberg-Belli, seconded by Mr. Paschetti.
+[02:01:37.140 --> 02:01:39.220]   Roll call, Councilperson Assetulli.
+[02:01:39.220 --> 02:01:40.220]   Yes.
+[02:01:40.220 --> 02:01:41.220]   Councilperson DeCaro.
+[02:01:41.220 --> 02:01:42.220]   Yes.
+[02:01:42.220 --> 02:01:43.220]   Councilperson DePalma.
+[02:01:43.220 --> 02:01:44.220]   Yes.
+[02:01:44.220 --> 02:01:45.220]   Councilperson Garcia.
+[02:01:45.220 --> 02:01:46.220]   Yes.
+[02:01:46.220 --> 02:01:47.220]   Councilperson Murphy.
+[02:01:47.220 --> 02:01:48.220]   Yes.
+[02:01:48.220 --> 02:01:49.220]   Councilperson Paschetti.
+[02:01:49.220 --> 02:01:55.040]   Paskitti. Yes. Council Vice President Dr. Greenberg-Belli. Yes. Council President Sohar. Yes.
+[02:01:55.180 --> 02:02:01.100]   Eight yeses. Next will be our public comment on any subject matter for a maximum period of three
+[02:02:01.100 --> 02:02:05.600]   minutes. The public comment portion of our meeting is to allow the public to bring to the council's
+[02:02:05.600 --> 02:02:10.000]   attention their concerns or comments. This section is open for any topic or items in the consent
+[02:02:10.000 --> 02:02:15.600]   agenda. In accordance with NJSA 10 colon 4-12A and the Old Bridge Rules of Council, the council
+[02:02:15.600 --> 02:02:18.920]   ask the public to limit their comments to three minutes or less.
+[02:02:19.040 --> 02:02:22.240]   Only one member of the public shall approach to speak to council at a time.
+[02:02:22.600 --> 02:02:26.220]   The council will respect the public's time by refraining from any comment until the speaker
+[02:02:26.220 --> 02:02:27.820]   is finished with their allotted time.
+[02:02:28.220 --> 02:02:31.680]   It should be further noted that the public comment portion of our meeting is not structured
+[02:02:31.680 --> 02:02:33.320]   as a question and answer session.
+[02:02:33.800 --> 02:02:36.220]   A member of the public has questions they seek answers to.
+[02:02:36.300 --> 02:02:39.960]   An appointment can be made with the corresponding department's office during regular business
+[02:02:39.960 --> 02:02:40.320]   hours.
+[02:02:40.800 --> 02:02:43.860]   Township clerk will regulate the time during the comment portion of our meeting.
+[02:02:43.980 --> 02:02:47.600]   As you approach the microphone, please state whether you're a resident of Old Bridge.
+[02:02:47.880 --> 02:02:49.740]   Do not give your name or address.
+[02:02:50.740 --> 02:02:52.140]   Okay, thank you very much.
+[02:02:52.220 --> 02:02:55.600]   Is there anyone in the public who wishes to be heard this evening?
+[02:03:08.700 --> 02:03:13.100]   Well, there was a miscalculation in the amount of money that was given by Frank Pallone
+[02:03:13.100 --> 02:03:22.100]   for the Lawrence Harbor it was 2.5 million not 1.2 million in addition Joe Biden under ARD or the
+[02:03:22.100 --> 02:03:31.540]   American Rescue Program gave this town 6.765 million dollars and that's being used for our
+[02:03:31.540 --> 02:03:37.260]   parks and everything else that said I did want to talk about something else because I wanted to bring
+[02:03:37.260 --> 02:03:41.300]   up the money there was a mistake but everybody's kind of stressed when they're talking about money
+[02:03:41.300 --> 02:03:46.760]   budget but I wanted you to understand that two and a half million dollars was provided by Frank
+[02:03:46.760 --> 02:03:52.980]   Pallone not 1.2 million two weeks ago I ran into a resident and it was followed up by interviews
+[02:03:52.980 --> 02:03:58.780]   of several residents in Ward 5 who were irate by the work done and the subsequent damage done when
+[02:03:58.780 --> 02:04:03.980]   the curbs and sidewalks were done in Ward 5 I followed this up with walking through the
+[02:04:03.980 --> 02:04:08.500]   neighborhood and looking at some of the damaged trees the work that was done by the contractor
+[02:04:08.500 --> 02:04:15.100]   actually destroyed trees planted in the street verge or the grassy strip i know several of you
+[02:04:15.100 --> 02:04:19.580]   on the council and as well the mayor because she wasn't the mayor at the time she was council at
+[02:04:19.580 --> 02:04:26.480]   large all took a walk in the neighborhood where the trees were listing onto the power lines what
+[02:04:26.480 --> 02:04:34.640]   happened was the township had already given the bond back to the contractor before they even were
+[02:04:34.640 --> 02:04:41.340]   notified about damage done so i was told today i saw some videos of it that work is being done
+[02:04:41.340 --> 02:04:49.480]   again in ward 5 on the curbs and on the sidewalks this time i'm hoping that this council will do a
+[02:04:49.480 --> 02:04:54.940]   lot more due diligence i don't know who has to do it walking through ward 5 and making sure that
+[02:04:54.940 --> 02:05:01.240]   damages are not done to the trees and to the property owners properties as a result of the
+[02:05:01.240 --> 02:05:07.240]   work being done the property owner one of them has to pay for the removal of five trees because
+[02:05:07.240 --> 02:05:13.040]   the township won't despite the fact that it was damage was done by the developer to the tune of
+[02:05:13.040 --> 02:05:19.200]   over three thousand dollars per tree and that is and i know that paschetti was there because
+[02:05:19.200 --> 02:05:26.940]   councilman paschetti because he described you standing there and going yeah it's leaning
+[02:05:26.940 --> 02:05:34.880]   so you probably remember one of the persons that said I want to make sure that the council does
+[02:05:34.880 --> 02:05:40.300]   their due diligence and whoever it is is who's responsible for investigating before they remove
+[02:05:40.300 --> 02:05:46.600]   the bond and give it back to them that you guys do the due diligence I know Mr. De Palma is really
+[02:05:46.600 --> 02:05:52.880]   going to do it but I would really hope that you guys take the the initiative this time so you don't
+[02:05:52.880 --> 02:05:58.640]   mess up the the community in the process of trying to fix it thank you council president
+[02:05:58.640 --> 02:06:03.360]   all right thank you very much is there anyone else who wishes to be heard this evening
+[02:06:05.040 --> 02:06:08.080]   okay seeing no hands then i will close the public portion
+[02:06:12.080 --> 02:06:18.880]   council council comments council person assetooli real quick um so spring is here right
+[02:06:19.920 --> 02:06:29.600]   and it's like new beginnings right so new mayor new ba chief of police i want to give a special
+[02:06:29.600 --> 02:06:38.480]   shout out though all right to zeus the canine dog that i mean it's his first is it his first
+[02:06:38.480 --> 02:06:44.480]   official assignment how'd he do chief i saw phenomenal i
+[02:06:47.360 --> 02:06:53.680]   but he's okay just great job and and i always say like coming to old bridge 20 years ago this is the
+[02:06:53.680 --> 02:06:59.520]   fourth safest town in all of new jersey and i really really appreciate the hard work and
+[02:06:59.520 --> 02:07:05.040]   dedication you guys put in you know guys ladies all of you it's phenomenal that you can walk the
+[02:07:05.040 --> 02:07:10.240]   streets and don't have to look behind your back so special shout out to the canine unit and all
+[02:07:10.240 --> 02:07:18.240]   the work that you do appreciate you yep council person to Kara thank you I just
+[02:07:18.240 --> 02:07:23.840]   wanted to make note today's the end of Ramadan and the beginning of the
+[02:07:23.840 --> 02:07:29.620]   Eid al-Fattah I don't not saying that right so I just wanted to wish those
+[02:07:29.620 --> 02:07:39.420]   that celebrate a happy Eid and also Passover I think is going to be starting
+[02:07:39.420 --> 02:07:43.020]   before our next meeting so those that celebrate Passover I would like to wish
+[02:07:43.020 --> 02:07:51.420]   them a happy Passover I just have one question mark just any any follow-up
+[02:07:51.420 --> 02:07:58.040]   with the email that I had sent about the the Pride Month I know it might have
+[02:07:58.040 --> 02:08:03.800]   gotten lost in the pride month, the ordinance, yeah.
+[02:08:11.760 --> 02:08:17.420]   I'm trying to remember, you know, since I've been here simply resolutions, Councilwoman
+[02:08:17.420 --> 02:08:23.780]   adopt resolutions relative to different groups, so I just wanted to take a look back about
+[02:08:23.780 --> 02:08:28.260]   that those were done when there was a particular month,
+[02:08:28.260 --> 02:08:30.740]   those were done relative to proclamations,
+[02:08:30.740 --> 02:08:33.220]   but the council itself, that I recall,
+[02:08:33.220 --> 02:08:34.700]   I just wanna go back and check,
+[02:08:34.700 --> 02:08:38.920]   I don't remember them ever recognizing a particular group,
+[02:08:38.920 --> 02:08:42.540]   and the reason becomes, once you start doing it for one,
+[02:08:42.540 --> 02:08:44.120]   then you have to start doing it for others,
+[02:08:44.120 --> 02:08:47.280]   and then it becomes a question of,
+[02:08:47.280 --> 02:08:49.860]   where's that bright line drawn, if you draw a bright line,
+[02:08:49.860 --> 02:08:52.840]   so, so that's why I'm sticking with it.
+[02:08:52.840 --> 02:08:56.820]   Yeah, I'd be fine having something every month for different groups.
+[02:08:57.300 --> 02:09:01.740]   Well, then it just becomes what happens if there's a group that's especially.
+[02:09:01.860 --> 02:09:02.580]   Yeah, I understand.
+[02:09:03.260 --> 02:09:03.780]   Yeah, all right.
+[02:09:03.840 --> 02:09:07.900]   But, yeah, so I would love to sit and talk to everyone about it.
+[02:09:09.740 --> 02:09:11.260]   Councilperson De Palma.
+[02:09:12.500 --> 02:09:13.660]   Yes, thank you.
+[02:09:14.860 --> 02:09:21.420]   Also, to build off of Councilwoman De Caro, for all those celebrating Eid,
+[02:09:21.780 --> 02:09:24.960]   I just wanted to wish everyone joy, prosperity, and happy blessings.
+[02:09:26.020 --> 02:09:27.780]   You know, a lot of stuff has been happening in town.
+[02:09:27.940 --> 02:09:30.080]   We've had ShopRite opening.
+[02:09:30.340 --> 02:09:35.140]   We had the Target ribbon-cutting today as well.
+[02:09:35.340 --> 02:09:40.020]   And for those that are listening, the Target is not officially open until, I believe, Sunday.
+[02:09:40.500 --> 02:09:42.520]   So there were folks coming in and out.
+[02:09:42.520 --> 02:09:45.180]   We were able to see the new Target.
+[02:09:45.500 --> 02:09:48.100]   It was, you know, beautiful, just like the ShopRite.
+[02:09:48.560 --> 02:09:53.360]   I'm sure that parking lot is going to be a madhouse on Sunday, so use caution.
+[02:09:54.380 --> 02:09:56.460]   Also, everyone, use caution when you're shopping there.
+[02:09:56.560 --> 02:09:59.100]   I've already told my wife to stay away.
+[02:09:59.240 --> 02:10:00.360]   It's far, far away.
+[02:10:01.620 --> 02:10:05.000]   But I think it's great seeing all those new businesses open up.
+[02:10:05.440 --> 02:10:09.900]   We have the businesses that will be opening up in front of it, you know, coming up soon.
+[02:10:09.900 --> 02:10:13.300]   As you see, there's a lot of signs already coming up.
+[02:10:13.380 --> 02:10:13.780]   God bless you.
+[02:10:14.980 --> 02:10:18.280]   It's great to see, like Councilman S. Tooley said,
+[02:10:18.660 --> 02:10:21.820]   spring's new awakenings, brand new businesses coming into town.
+[02:10:21.920 --> 02:10:25.640]   It's great to see economic development happening throughout the town.
+[02:10:28.000 --> 02:10:29.600]   Recently, we've had a lot of rain.
+[02:10:29.980 --> 02:10:30.800]   Now we have earthquakes.
+[02:10:32.380 --> 02:10:34.560]   One of the things we just want to make sure is,
+[02:10:35.720 --> 02:10:40.180]   especially when it comes to some of these natural disasters that were happening,
+[02:10:40.180 --> 02:10:43.000]   the rain especially, what I've noticed,
+[02:10:43.300 --> 02:10:50.140]   And to me, having to go outside in the middle of the night when my storm drains are covered with all of the debris that's coming down,
+[02:10:50.220 --> 02:10:56.480]   just make sure that if we are having storms coming up, just check your surroundings, check your own storm drains.
+[02:10:57.020 --> 02:11:00.360]   I know on my block in particular, there's two right across from each other.
+[02:11:00.360 --> 02:11:06.140]   A lot of trees, because I live in a mature neighborhood, a lot of those branches and leaves start to come down.
+[02:11:06.240 --> 02:11:09.080]   Just make sure that we are looking at those because it does become a hazard.
+[02:11:09.660 --> 02:11:13.860]   And I've seen folks hydroplane, you know, on multiple streets throughout town.
+[02:11:14.080 --> 02:11:20.060]   So, please, as we get into it, I think we're expecting another inch of rain on the next couple days.
+[02:11:20.640 --> 02:11:23.740]   So, please, if you do see that, just take a look out during the day.
+[02:11:23.880 --> 02:11:28.740]   Just throw it up on the grass for the time being just so we don't have those hazards in town.
+[02:11:29.280 --> 02:11:31.580]   Casey and team do a great job in going around.
+[02:11:32.300 --> 02:11:35.460]   But it's a 40-square-mile town, a lot of roadways.
+[02:11:35.460 --> 02:11:40.800]   I don't even want to imagine how many roadways that we have to go through and kind of get the debris off of,
+[02:11:41.220 --> 02:11:44.680]   but just make sure that we are aware of that because safety starts at home.
+[02:11:45.460 --> 02:11:50.700]   And the better we can do in ensuring that that stuff is kind of put away to the side,
+[02:11:50.980 --> 02:11:53.700]   the better off it's going to be and it's safer for our community.
+[02:11:56.300 --> 02:11:57.660]   Council? Sorry.
+[02:11:58.220 --> 02:12:01.500]   There is two quick other things, and then I'll stop, I promise.
+[02:12:02.120 --> 02:12:08.900]   There was an incident, and Councilman Asatouli touched on it, congratulating our officer, Zeus.
+[02:12:09.760 --> 02:12:15.040]   So in one of our neighborhoods, one of our HOAs, there was an unfortunate incident that happened.
+[02:12:16.260 --> 02:12:17.300]   You know, there was a break-in.
+[02:12:18.100 --> 02:12:22.100]   We are lucky enough that we do have a phenomenal police force,
+[02:12:22.100 --> 02:12:28.560]   and I wanted to make sure that we thanked our canine officer, Zeus, and all of the officers that came out.
+[02:12:29.200 --> 02:12:33.440]   You know, this happened in, unfortunately, in our town, it happened in my neighborhood.
+[02:12:34.020 --> 02:12:38.160]   I came home to a flurry of activity going on.
+[02:12:39.880 --> 02:12:44.820]   We just need to make sure that all of our residents, if you see something in your town,
+[02:12:44.820 --> 02:12:50.600]   in your neighborhood, in your street, anywhere, that does not make sense to you to call the cops.
+[02:12:51.380 --> 02:12:56.960]   We don't know how long the perpetrators were inside the house.
+[02:12:57.200 --> 02:12:58.840]   Thankfully, no one was there.
+[02:12:59.200 --> 02:13:06.880]   It was an awkward time from my understanding for break-and-enters to happen, which was around 7.30 at night.
+[02:13:07.340 --> 02:13:15.440]   That is typically the time when most people are home, people putting their children to bed, people are having dinner, they're getting ready for bed, getting ready for work, whatever that is.
+[02:13:15.480 --> 02:13:17.180]   That's the time when most people are around.
+[02:13:18.260 --> 02:13:26.480]   So if you are seeing things around the neighborhood during the day that don't make sense, make sure that you are calling and letting folks know,
+[02:13:26.480 --> 02:13:30.100]   letting the police know so that they can send out patrols to start to look at it.
+[02:13:30.260 --> 02:13:32.240]   Our anti-crime teams are out there.
+[02:13:33.100 --> 02:13:34.340]   Like I said, it's a big town.
+[02:13:34.440 --> 02:13:35.760]   They can't be every single where.
+[02:13:35.880 --> 02:13:37.560]   We have to be part of the solution.
+[02:13:38.420 --> 02:13:44.400]   It's unfortunate that, well, fortunate enough that our police department caught those individuals.
+[02:13:45.200 --> 02:13:50.300]   It's unfortunate that our laws immediately release these folks back in.
+[02:13:52.160 --> 02:14:01.700]   Not to go into the full breadth of it, but the fact that they're in and out because of these laws are ridiculous, and things do need to change.
+[02:14:02.240 --> 02:14:06.840]   We also need to make sure that we're safe in our own neighborhoods, and we need to take responsibility for that.
+[02:14:07.200 --> 02:14:10.400]   So I ask everybody, please, do not hesitate.
+[02:14:10.400 --> 02:14:19.520]   If you see something that doesn't look right, to call, because we don't know what would have happened if there were people home at that given time.
+[02:14:19.640 --> 02:14:25.000]   So make sure that you are keeping your surroundings your neighborhood safe call our police department
+[02:14:25.000 --> 02:14:27.000]   You know, I've talked to the chief before
+[02:14:27.120 --> 02:14:32.140]   It's okay to have somebody just go they'll take a run through the neighborhood to make sure everything looks good
+[02:14:32.140 --> 02:14:36.700]   I'd please make sure that we reach out because we want to make sure that everyone is safe in their homes
+[02:14:36.700 --> 02:14:38.700]   And we keep this community as safe as possible
+[02:14:40.520 --> 02:14:45.340]   And finally just on a lighter note this past weekend a lot of sports openings
+[02:14:45.800 --> 02:14:48.520]   You know baseball at Saywood South Menino Park
+[02:14:49.040 --> 02:14:55.040]   you know, the Saywood South baseball, they were so excited with the field. Seeing all those kids,
+[02:14:55.180 --> 02:15:00.560]   we had the Saywood South, we had the Old Bridge Softball League there as well for the parade.
+[02:15:00.920 --> 02:15:06.280]   It was great to see everybody out there. We had soccer opening. Our school spring sports are
+[02:15:06.280 --> 02:15:10.800]   starting. So, you know, changes in the air. Unfortunately, I missed my daughter's first
+[02:15:10.800 --> 02:15:15.220]   lacrosse game today. She's a little upset with me, but I'll make it up to her somehow. I'm sure
+[02:15:15.220 --> 02:15:21.580]   I'll be spending money at Target fortunately for me but I think it's great that things are starting
+[02:15:21.580 --> 02:15:29.240]   to rejuvenate okay and just one other thing and I do want to just have a follow-up because I have
+[02:15:29.240 --> 02:15:34.220]   been getting a number of complaints about our newly renovated courtyard as to what we're going to be
+[02:15:34.220 --> 02:15:42.380]   able to do to hold the contractor libel or they can come back and fix because I have had a number
+[02:15:42.380 --> 02:15:47.320]   mayor we've talked about this and we've talked about this as well i actually got a phone call
+[02:15:47.320 --> 02:15:52.920]   today as it was on my way here that someone was up here to pay their taxes and they were
+[02:15:52.920 --> 02:16:00.380]   unpleasantly surprised on how that contractor left especially the concrete so can we start to
+[02:16:00.380 --> 02:16:04.800]   look at what we could do to hold them responsible for coming back and doing the fixes necessary
+[02:16:04.800 --> 02:16:13.920]   thank you that's it councilperson garcia thank you i promise i won't be that long
+[02:16:13.920 --> 02:16:17.520]   uh chief was that zeus's first arrest
+[02:16:20.240 --> 02:16:22.080]   good for him congratulations to him
+[02:16:27.520 --> 02:16:28.020]   Nice.
+[02:16:40.120 --> 02:16:45.320]   We're really lucky in town that you guys supported the K-9 program.
+[02:16:48.060 --> 02:16:50.300]   We're going to have Apollo at our next meeting.
+[02:16:50.980 --> 02:16:53.480]   I think dogs are your best partners.
+[02:16:54.420 --> 02:16:55.880]   They do what you tell them to do.
+[02:16:56.020 --> 02:16:57.380]   They follow the lead.
+[02:16:57.700 --> 02:16:58.460]   They're perfect.
+[02:16:58.660 --> 02:16:59.740]   They're better than people.
+[02:17:01.020 --> 02:17:01.620]   But good.
+[02:17:02.040 --> 02:17:04.640]   Zeus, congratulations to Zeus.
+[02:17:05.680 --> 02:17:06.280]   Woof, woof.
+[02:17:10.220 --> 02:17:11.220]   They sure did.
+[02:17:11.340 --> 02:17:12.100]   They sure did.
+[02:17:12.580 --> 02:17:13.040]   They did.
+[02:17:13.280 --> 02:17:13.940]   100%.
+[02:17:13.940 --> 02:17:18.580]   I always say, as you guys know, I'm an ex-cop.
+[02:17:18.680 --> 02:17:21.020]   And I think cops work hard.
+[02:17:21.640 --> 02:17:23.260]   They don't get the recognition they deserve.
+[02:17:23.940 --> 02:17:28.340]   They get the abuse from not just statewide, citywide, countrywide.
+[02:17:28.720 --> 02:17:31.900]   So I always look for an opportunity to congratulate the cops
+[02:17:31.900 --> 02:17:33.800]   because without the cops, we have chaos.
+[02:17:34.620 --> 02:17:37.580]   So I really thank you guys for doing the job.
+[02:17:37.640 --> 02:17:38.600]   I know it's a hard job.
+[02:17:39.420 --> 02:17:42.280]   And like Eric said, we have to change the rules.
+[02:17:43.920 --> 02:17:45.960]   I don't want to get into all that stuff.
+[02:17:46.140 --> 02:17:48.540]   But thank you again for what you guys do.
+[02:17:49.920 --> 02:17:53.420]   I went to the baseball this past Saturday.
+[02:17:53.820 --> 02:17:54.300]   Was it Saturday?
+[02:17:54.540 --> 02:17:55.380]   I think it was Saturday.
+[02:17:55.440 --> 02:17:55.940]   It was cold.
+[02:17:56.600 --> 02:17:58.040]   But I'll tell you, those fields were beautiful.
+[02:17:58.520 --> 02:18:00.480]   That's my first time being down in Menino Park.
+[02:18:00.680 --> 02:18:02.620]   The fields, they were beautiful.
+[02:18:03.720 --> 02:18:06.600]   I mean, I wouldn't want to be the third baseman playing on that field.
+[02:18:07.000 --> 02:18:08.460]   Because that's fast.
+[02:18:08.540 --> 02:18:09.520]   That ball is going to come quick.
+[02:18:09.640 --> 02:18:10.880]   But it was a beautiful field.
+[02:18:11.380 --> 02:18:12.400]   So it was great, Matt.
+[02:18:12.640 --> 02:18:13.800]   I really thought it was great.
+[02:18:14.660 --> 02:18:17.960]   I went to the grand opening today for Target.
+[02:18:18.060 --> 02:18:19.140]   So I wish I'm nothing but luck.
+[02:18:19.680 --> 02:18:20.740]   I don't shop in Target.
+[02:18:21.540 --> 02:18:23.720]   Like Eric said, I hope my wife doesn't shop in Target.
+[02:18:23.820 --> 02:18:29.500]   uh shop right as you know guys know shop right's opened up i think it's doing well
+[02:18:29.500 --> 02:18:36.040]   uh i think that's all i got so thank you guys and have a good night and have a happy passover
+[02:18:36.040 --> 02:18:41.620]   i think it does start next monday i believe 22nd i believe so happy passover it's also
+[02:18:41.620 --> 02:18:49.880]   celebrate so thank you council person murphy as you all know i don't like to speak much
+[02:18:49.880 --> 02:18:52.280]   but I think
+[02:18:52.280 --> 02:18:54.500]   I feel I've said enough
+[02:18:54.500 --> 02:18:55.560]   tonight. Thank you.
+[02:18:56.940 --> 02:18:58.500]   Council person Peskitty?
+[02:18:58.760 --> 02:19:00.580]   No comment. Thank you.
+[02:19:05.100 --> 02:19:06.380]   And council
+[02:19:06.380 --> 02:19:08.020]   vice president, Dr. Greenberg-Belli?
+[02:19:08.580 --> 02:19:10.500]   Well, it's finally nice to have a
+[02:19:10.500 --> 02:19:12.700]   warm day and some sunshine
+[02:19:12.700 --> 02:19:14.480]   but the rain
+[02:19:14.480 --> 02:19:15.480]   has been phenomenal.
+[02:19:16.280 --> 02:19:18.380]   I love spring for many reasons because it brings
+[02:19:18.380 --> 02:19:23.540]   back fond memories like they said going to the baseball field seeing the kids there my daughter
+[02:19:23.540 --> 02:19:28.620]   played at Sarahwood South and now they have Menino Park I'm sure they're very happy to have those
+[02:19:28.620 --> 02:19:35.300]   fields but also for opening day for the soccer field it's great and I really appreciate all the
+[02:19:35.300 --> 02:19:40.580]   volunteers that make these programs go people don't realize how many people it takes to stand
+[02:19:40.580 --> 02:19:46.840]   up to give of yourself and your time to do that so I want to say thank you because it's very
+[02:19:46.840 --> 02:19:51.180]   important for the community and for the kids and it's very healthy for the kids to get out there
+[02:19:51.180 --> 02:20:00.340]   and be active also at Higgins Field you know it's wonderful Karen Medeiros has just for kicks
+[02:20:00.340 --> 02:20:07.320]   it's soccer for the special needs kids and that program is phenomenal it has grown so much so
+[02:20:07.320 --> 02:20:13.560]   many different towns come here to enjoy that program and one thing when I noticed at the
+[02:20:13.560 --> 02:20:17.900]   feel that from speaking with Karen that they need more buddies for the kids.
+[02:20:18.060 --> 02:20:22.020]   They need, we have a lot of kids that volunteer in town,
+[02:20:22.540 --> 02:20:28.500]   but they need more people to step up to help the kids because you need one-on-one.
+[02:20:29.240 --> 02:20:31.820]   And so if anyone is interested in doing that,
+[02:20:31.820 --> 02:20:38.420]   please go to oldbridgesoccerobsc.com and you can sign up there.
+[02:20:38.940 --> 02:20:41.820]   Thank you very much. Enjoy the spring and happy holiday to everyone.
+[02:20:42.560 --> 02:20:43.960]   Council President Sohar.
+[02:20:44.220 --> 02:20:48.520]   Yes, I also attended all those functions for the sports, and they were just great.
+[02:20:48.600 --> 02:20:49.220]   I can't wait.
+[02:20:49.620 --> 02:20:50.960]   My grandson is going to be two.
+[02:20:51.040 --> 02:20:52.820]   I can't wait for him to get into T-ball.
+[02:20:53.220 --> 02:20:57.340]   But that being said, it was just so nice to see everybody.
+[02:20:57.340 --> 02:20:59.900]   And Karen's program, it's phenomenal.
+[02:21:00.340 --> 02:21:05.400]   And then I had the honor of being present at a court of honor for an Eagle Scout this weekend.
+[02:21:05.960 --> 02:21:09.380]   Mayor Walker was away, so she asked me to fill in for her.
+[02:21:09.880 --> 02:21:12.500]   And it was a really very, very nice day.
+[02:21:12.560 --> 02:21:18.240]   Christopher Giordano very nice young man and it's a pleasure to see that kind of
+[02:21:18.240 --> 02:21:23.160]   you know project that he made with the special the sensory touch it was just
+[02:21:23.160 --> 02:21:28.280]   phenomenal and I really enjoyed being there with the family and the rest of the
+[02:21:28.280 --> 02:21:34.000]   scouts there's such a great group troop 129 and I really think the projects they
+[02:21:34.000 --> 02:21:38.520]   do are so nice for the town they've done we have so many Eagles I was really
+[02:21:38.520 --> 02:21:44.280]   impressed with the number that we have now, so that was also a very, very nice time.
+[02:21:44.280 --> 02:21:46.020]   The fields were great.
+[02:21:46.020 --> 02:21:52.480]   The scoreboard for Zach and Jude was also a very touching moment.
+[02:21:52.480 --> 02:21:56.540]   They were just very special, and they always will be in our hearts.
+[02:21:56.540 --> 02:22:01.780]   So again, spring is here, and we're ready to just hopefully have a nice, good weather
+[02:22:01.780 --> 02:22:06.460]   for a little while and have a great time in Old Bridge, enjoy all the parks and all the
+[02:22:06.460 --> 02:22:09.840]   fields, because they really are nice and beautifully kept.
+[02:22:09.840 --> 02:22:15.000]   Thank you very much.
+[02:22:15.000 --> 02:22:19.720]   Okay, we're now going to go into an executive session.
+[02:22:19.720 --> 02:22:20.720]   Move it.
+[02:22:20.720 --> 02:22:21.720]   Motion to adjourn.
+[02:22:21.720 --> 02:22:22.720]   Motion to adjourn.
+[02:22:22.720 --> 02:22:28.840]   Motion to adjourn and enter executive section for contract negotiations and potential sale
+[02:22:28.840 --> 02:22:29.840]   of township home property.
+[02:22:29.840 --> 02:22:30.840]   You have a motion?
+[02:22:30.840 --> 02:22:31.840]   Motion, Dr. D. Murgbella.
+[02:22:31.840 --> 02:22:32.840]   Right.
+[02:22:32.840 --> 02:22:33.840]   And a second?
+[02:22:33.840 --> 02:22:34.840]   Did we get a second?
+[02:22:34.840 --> 02:22:35.840]   Second.
+[02:22:35.840 --> 02:22:36.680]   - Second.
+[02:22:36.680 --> 02:22:37.500]   - Thank you.
+[02:22:37.500 --> 02:22:38.340]   - Yep.
+[02:22:38.340 --> 02:22:40.000]   - Roll call, Councilperson Asatouli.
+[02:22:40.000 --> 02:22:40.840]   - Yes.
+[02:22:40.840 --> 02:22:41.760]   - Councilperson DeCaro.
+[02:22:41.760 --> 02:22:42.600]   - Yes.
+[02:22:42.600 --> 02:22:43.720]   - Councilperson DePalma.
+[02:22:43.720 --> 02:22:44.560]   - Yes.
+[02:22:44.560 --> 02:22:45.400]   - Councilperson Garcia.
+[02:22:45.400 --> 02:22:46.220]   - Yes.
+[02:22:46.220 --> 02:22:47.220]   - Councilperson Murphy.
+[02:22:47.220 --> 02:22:48.600]   - I have to do that second.
+[02:22:48.600 --> 02:22:50.140]   - Councilperson Paschetti.
+[02:22:50.140 --> 02:22:50.980]   - Yes.
+[02:22:50.980 --> 02:22:52.760]   - Council Vice President Dr. Greenberg-Belli.
+[02:22:52.760 --> 02:22:53.600]   - Yes.
+[02:22:53.600 --> 02:22:54.520]   - Council President Sohar.
+[02:22:54.520 --> 02:22:55.520]   - Yes.
+[02:22:55.520 --> 02:22:56.780]   Everyone have a good evening.
+[02:22:56.780 --> 02:22:58.160]   Thank you very much.
+[02:23:05.840 --> 02:23:35.820]   Thank you.
+[02:23:35.840 --> 02:24:05.820]   Thank you.
+[02:24:05.840 --> 02:24:35.820]   Thank you.
+[02:24:35.840 --> 02:25:05.820]   Thank you.
+[02:25:05.840 --> 02:25:35.820]   Thank you.
+[02:25:35.840 --> 02:25:41.470]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting April 9th, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting April 9th, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   854.56 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =  2767.00 ms
+whisper_print_timings:   sample time = 34794.73 ms / 143962 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 227536.28 ms /   319 runs (   713.28 ms per run)
+whisper_print_timings:   decode time =  1467.19 ms /   396 runs (     3.71 ms per run)
+whisper_print_timings:   batchd time = 118075.77 ms / 142928 runs (     0.83 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 386262.50 ms
+ggml_metal_free: deallocating

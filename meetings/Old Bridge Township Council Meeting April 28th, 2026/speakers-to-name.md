@@ -85,7 +85,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 27: "…ee simple so it's not like with leases they may be tied up in a lease right the bigger issue here just may be qualifying"
   - **[00:53:37]** "I mean, we have Bob Weiss from town as the state VFW liaison to make sure that they get their benefits that they deserve. So I was talking to them, you know, like they don't even notice stuff. We're sending it to the local VFW. We're sending them. Them guys got houses."
 
-## Speaker 41: Roseanne Andrews (public comment)
+## Speaker 41: Rosanne Andrews (public comment)
 2.8 min of speech, 14 paragraphs, first at 02:24:53. Name source: names.json.
 
 - just before, Speaker 6: "…Thank you. - Good evening, your name please."

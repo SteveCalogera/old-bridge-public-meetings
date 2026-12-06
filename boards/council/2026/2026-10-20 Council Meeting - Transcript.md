@@ -24,7 +24,7 @@
 - Councilman Kiran Desai (9 words)
 
 **Public comment, in speaking order.** Names are as spoken; spellings are not verified:
-- Roseanne Andrews (public comment)
+- Rosanne Andrews (public comment)
 - Ruth (public comment)
 - Joe Milo Russo (public comment)
 - Paul Moravec (public comment)
@@ -122,7 +122,7 @@
 
 **[00:31:06](https://youtu.be/kikmgNeq8tw?t=1866) Township Clerk (Kate):** Dr. Greenberg-Belli, Councilman DePalma, you had Councilman Merwin, and Councilman Razzoli?
 
-**[00:31:14](https://youtu.be/kikmgNeq8tw?t=1874) Roseanne Andrews (public comment):** No? Merwin?
+**[00:31:14](https://youtu.be/kikmgNeq8tw?t=1874) Rosanne Andrews (public comment):** No? Merwin?
 
 **[00:31:15](https://youtu.be/kikmgNeq8tw?t=1875) Council President Mary Rita Sohor:** No. DePalma and Dr. Greenberg. Right. And then Dave, and that'll be a mixed group, and that's a good thing.
 
@@ -322,7 +322,7 @@
 
 **[01:13:10](https://youtu.be/kikmgNeq8tw?t=4390) Council President Mary Rita Sohor:** okay is there anyone else in the public who wishes to be heard this evening
 
-**[01:13:30](https://youtu.be/kikmgNeq8tw?t=4410) Roseanne Andrews (public comment):** Good evening, Roseanne Andrews, tax-paying resident of Old Bridge, speaking for myself and only myself, exercising my First Amendment right of free speech. At the last meeting, it was really disrespectful. One sitting Councilman was very rude to the business administrator, another sitting Councilman insulted and was rude to the fire official and said he was being paid to be there and was probably being paid by the mayor's husband thus far insulting the mayor and her husband who has absolutely nothing to do with this council or the administration. Some months ago I started to speak and was prevented from finishing my three minutes by the attorney. I wasn't going to be negative or controversial. Why aren't these sitting council members held to the same standard that was imposed on me. I listened for months when a sitting Councilman trashed a resident, only he knows why, and there was not a peep. I wanted to speak highly of her, but was silent. That's very curious to me. Also, professionals are not here to be punching bags for frustrations that some people get because they can't hold their tempers. Thank you.
+**[01:13:30](https://youtu.be/kikmgNeq8tw?t=4410) Rosanne Andrews (public comment):** Good evening, Roseanne Andrews, tax-paying resident of Old Bridge, speaking for myself and only myself, exercising my First Amendment right of free speech. At the last meeting, it was really disrespectful. One sitting Councilman was very rude to the business administrator, another sitting Councilman insulted and was rude to the fire official and said he was being paid to be there and was probably being paid by the mayor's husband thus far insulting the mayor and her husband who has absolutely nothing to do with this council or the administration. Some months ago I started to speak and was prevented from finishing my three minutes by the attorney. I wasn't going to be negative or controversial. Why aren't these sitting council members held to the same standard that was imposed on me. I listened for months when a sitting Councilman trashed a resident, only he knows why, and there was not a peep. I wanted to speak highly of her, but was silent. That's very curious to me. Also, professionals are not here to be punching bags for frustrations that some people get because they can't hold their tempers. Thank you.
 
 **[01:14:52](https://youtu.be/kikmgNeq8tw?t=4492) Council President Mary Rita Sohor:** Is there anyone else in the public who wishes to be heard?
 

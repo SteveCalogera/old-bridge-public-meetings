@@ -145,7 +145,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 46: "…young ladies who are in medical condition. Thank you, Anna, for bringing it up."
   - **[01:20:16]** "Good evening. Dan Finney. I'm so proud of Councilwoman Greenberg for taking a stand at the last meeting. All of our towns need to do the same. Contrary to the liberal mob, nothing, she said, was hateful or wrong. I am speaking for many others when I say thank you. When I saw the protesters with thei"
 
-## Speaker 53: Roseanne Andrews (public comment)
+## Speaker 53: Rosanne Andrews (public comment)
 1.9 min of speech, 1 paragraphs, first at 01:35:06. Name source: names.json.
 
 - just before, Speaker 6: "…Okay, moving on to row seven on my left, from left to right."

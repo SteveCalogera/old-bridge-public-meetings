@@ -31,7 +31,7 @@ No speech from 01:04:00 to 02:21:45 (for example, a closed executive session).
 - Construction Official Matt McGowan (65 words)
 
 **Public comment, in speaking order.** Names are as spoken; spellings are not verified:
-- Roseanne Andrews (public comment)
+- Rosanne Andrews (public comment)
 - Former Councilwoman Jill DeCaro (public comment)
 - Carmela Spinelli (public comment)
 - Crystal Mercado (public comment)
@@ -342,59 +342,59 @@ No speech from 01:04:00 to 02:21:45 (for example, a closed executive session).
 
 **[02:24:48](https://youtu.be/8TM4OEgbmak?t=8688) Council President Mary Rita Sohor:** Thank you. - Good evening, your name please.
 
-**[02:24:53](https://youtu.be/8TM4OEgbmak?t=8693) Roseanne Andrews (public comment):** - Good evening, my name is Roseanne Andrews. I'm speaking as a citizen and a concerned resident, invoking my First Amendment right to freedom of speech, and I speak for and only for myself. For more months than I can count, Pat Testaverde has been vilified, lied about, and subject to misinformation. This is the truth. Pat Testaverde, a former decorated New York City police sergeant, is smart, knowledgeable, honest, very kind, trustworthy, with very high integrity. To prove this, I'll share this little story. Councilman Merwin, you received a variance from the zoning board, Pat and I voted for your variance. It was unanimous. Pat and I did not like you. We don't like your views, but you know what? The personal feelings did not count. We judged on the facts that were presented, and that's how honest, responsible board members behave. The woman who leads the charge against Pat hates--
+**[02:24:53](https://youtu.be/8TM4OEgbmak?t=8693) Rosanne Andrews (public comment):** - Good evening, my name is Roseanne Andrews. I'm speaking as a citizen and a concerned resident, invoking my First Amendment right to freedom of speech, and I speak for and only for myself. For more months than I can count, Pat Testaverde has been vilified, lied about, and subject to misinformation. This is the truth. Pat Testaverde, a former decorated New York City police sergeant, is smart, knowledgeable, honest, very kind, trustworthy, with very high integrity. To prove this, I'll share this little story. Councilman Merwin, you received a variance from the zoning board, Pat and I voted for your variance. It was unanimous. Pat and I did not like you. We don't like your views, but you know what? The personal feelings did not count. We judged on the facts that were presented, and that's how honest, responsible board members behave. The woman who leads the charge against Pat hates--
 
 **[02:25:57](https://youtu.be/8TM4OEgbmak?t=8757) Township Attorney (Mark):** - Okay, I don't want to go down that road.
 
-**[02:26:00](https://youtu.be/8TM4OEgbmak?t=8760) Roseanne Andrews (public comment):** I'm sorry. I'm sorry. I've listened here for months and I kept my mouth shut. And now that things have been done, I am going to speak. I'm sorry. This is my right as my freedom of speech. I understand that you're right, but you don't have to. I respect you as you're an attorney, but I'm sorry. This has to be said. I've listened to.
+**[02:26:00](https://youtu.be/8TM4OEgbmak?t=8760) Rosanne Andrews (public comment):** I'm sorry. I'm sorry. I've listened here for months and I kept my mouth shut. And now that things have been done, I am going to speak. I'm sorry. This is my right as my freedom of speech. I understand that you're right, but you don't have to. I respect you as you're an attorney, but I'm sorry. This has to be said. I've listened to.
 
 **[02:26:19](https://youtu.be/8TM4OEgbmak?t=8779) Township Attorney (Mark):** But you have to. You're a zoning board member as well.
 
-**[02:26:21](https://youtu.be/8TM4OEgbmak?t=8781) Roseanne Andrews (public comment):** I'm speaking as a private citizen.
+**[02:26:21](https://youtu.be/8TM4OEgbmak?t=8781) Rosanne Andrews (public comment):** I'm speaking as a private citizen.
 
 **[02:26:23](https://youtu.be/8TM4OEgbmak?t=8783) Township Attorney (Mark):** But you're a zoning board member.
 
-**[02:26:26](https://youtu.be/8TM4OEgbmak?t=8786) Roseanne Andrews (public comment):** That doesn't make a difference. I do not give up my right to freedom of speech because I serve on the board. I serve honestly and responsibly. Don't accuse me. I'm not accusing you.
+**[02:26:26](https://youtu.be/8TM4OEgbmak?t=8786) Rosanne Andrews (public comment):** That doesn't make a difference. I do not give up my right to freedom of speech because I serve on the board. I serve honestly and responsibly. Don't accuse me. I'm not accusing you.
 
 **[02:26:37](https://youtu.be/8TM4OEgbmak?t=8797) Township Attorney (Mark):** I know, but you don't need to fight with me.
 
-**[02:26:39](https://youtu.be/8TM4OEgbmak?t=8799) Roseanne Andrews (public comment):** You're stopping me from speaking my mind.
+**[02:26:39](https://youtu.be/8TM4OEgbmak?t=8799) Rosanne Andrews (public comment):** You're stopping me from speaking my mind.
 
 **[02:26:41](https://youtu.be/8TM4OEgbmak?t=8801) Township Attorney (Mark):** I'm not stopping your mind. You are. You don't stop being a zoning board official, even though you don't. So, you know, you don't. You'll always be a zoning board member. I don't know what you're going to talk about on the zoning board. I'm not sure what you're going to talk about. But the fact of the matter is that the actions were taken, she resigned.
 
-**[02:27:01](https://youtu.be/8TM4OEgbmak?t=8821) Roseanne Andrews (public comment):** I know, and I knew she resigned before she resigned.
+**[02:27:01](https://youtu.be/8TM4OEgbmak?t=8821) Rosanne Andrews (public comment):** I know, and I knew she resigned before she resigned.
 
 **[02:27:04](https://youtu.be/8TM4OEgbmak?t=8824) Township Attorney (Mark):** Okay, well then you knew that, and you knew before I knew, so...
 
-**[02:27:07](https://youtu.be/8TM4OEgbmak?t=8827) Roseanne Andrews (public comment):** This is the aftermath of that resignation.
+**[02:27:07](https://youtu.be/8TM4OEgbmak?t=8827) Rosanne Andrews (public comment):** This is the aftermath of that resignation.
 
 **[02:27:09](https://youtu.be/8TM4OEgbmak?t=8829) Township Attorney (Mark):** I don't know if there's any aftermath.
 
-**[02:27:11](https://youtu.be/8TM4OEgbmak?t=8831) Roseanne Andrews (public comment):** To me, there is an aftermath.
+**[02:27:11](https://youtu.be/8TM4OEgbmak?t=8831) Rosanne Andrews (public comment):** To me, there is an aftermath.
 
 **[02:27:13](https://youtu.be/8TM4OEgbmak?t=8833) Township Attorney (Mark):** You know, and I'm not sure what your discussion is. My discussion is why people hate her.
 
-**[02:27:20](https://youtu.be/8TM4OEgbmak?t=8840) Roseanne Andrews (public comment):** That's why. That's what I have to say.
+**[02:27:20](https://youtu.be/8TM4OEgbmak?t=8840) Rosanne Andrews (public comment):** That's why. That's what I have to say.
 
 **[02:27:22](https://youtu.be/8TM4OEgbmak?t=8842) Township Attorney (Mark):** I don't know if people dislike her or not dislike her.
 
-**[02:27:25](https://youtu.be/8TM4OEgbmak?t=8845) Roseanne Andrews (public comment):** Are you kidding? Have you been here at the past couple of months' meetings? I have been here, right? I'm sorry, I'm being as respectful as I can be. Well, you're not being respectful. You're denying somebody. The president of the United States has the right to freedom of speech, and he's the president. I am a zoning board member. That is not the be-all and end-all of the world.
+**[02:27:25](https://youtu.be/8TM4OEgbmak?t=8845) Rosanne Andrews (public comment):** Are you kidding? Have you been here at the past couple of months' meetings? I have been here, right? I'm sorry, I'm being as respectful as I can be. Well, you're not being respectful. You're denying somebody. The president of the United States has the right to freedom of speech, and he's the president. I am a zoning board member. That is not the be-all and end-all of the world.
 
 **[02:27:47](https://youtu.be/8TM4OEgbmak?t=8867) Township Attorney (Mark):** I'm not saying it is, but depending on what you say or may not say, I don't know what you're going to say, it may have an impact because you are a public official.
 
-**[02:27:55](https://youtu.be/8TM4OEgbmak?t=8875) Roseanne Andrews (public comment):** It won't have an impact.
+**[02:27:55](https://youtu.be/8TM4OEgbmak?t=8875) Rosanne Andrews (public comment):** It won't have an impact.
 
 **[02:27:57](https://youtu.be/8TM4OEgbmak?t=8877) Township Attorney (Mark):** I don't know.
 
-**[02:27:58](https://youtu.be/8TM4OEgbmak?t=8878) Roseanne Andrews (public comment):** Well, then listen to me, and if you think it has an impact, tell me.
+**[02:27:58](https://youtu.be/8TM4OEgbmak?t=8878) Rosanne Andrews (public comment):** Well, then listen to me, and if you think it has an impact, tell me.
 
 **[02:28:00](https://youtu.be/8TM4OEgbmak?t=8880) Township Attorney (Mark):** Well, that's why I cautioned you about what you were saying.
 
-**[02:28:05](https://youtu.be/8TM4OEgbmak?t=8885) Roseanne Andrews (public comment):** Would you like to read it? I don't want to read it. I want to bring out the point of the type of person that is on the zoning board and the type of people we are on the zoning board.
+**[02:28:05](https://youtu.be/8TM4OEgbmak?t=8885) Rosanne Andrews (public comment):** Would you like to read it? I don't want to read it. I want to bring out the point of the type of person that is on the zoning board and the type of people we are on the zoning board.
 
 **[02:28:14](https://youtu.be/8TM4OEgbmak?t=8894) Township Attorney (Mark):** If you want to talk about the type of people you're good people on the zoning board, that's fine.
 
-**[02:28:18](https://youtu.be/8TM4OEgbmak?t=8898) Roseanne Andrews (public comment):** Yes, we're responsible, honest, and trustworthy. We had to listen to someone come up here and accuse the zoning board of taking brides.
+**[02:28:18](https://youtu.be/8TM4OEgbmak?t=8898) Rosanne Andrews (public comment):** Yes, we're responsible, honest, and trustworthy. We had to listen to someone come up here and accuse the zoning board of taking brides.
 
 **[02:28:55](https://youtu.be/8TM4OEgbmak?t=8935) Councilman Mark Razzoli:** Oh, they're on now.
 

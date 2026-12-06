@@ -1,0 +1,1567 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.058 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.025 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.069 sec (max single = 0.069 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting January 16th, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting January 16th, 2024/work/audio.wav' (112175415 samples, 7011.0 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:53.180]   Good evening. I'd like to welcome everyone to the January 16th, 2024, Old Bridge Township
+[00:03:53.180 --> 00:03:57.900]   Council meeting. Please rise for the Pledge of Allegiance. Please remain standing for
+[00:03:57.900 --> 00:04:03.680]   a moment of silence and for our prayer. I pledge allegiance to the flag of the United States of
+[00:04:03.680 --> 00:04:10.880]   America and to the republic for which it stands, one nation under God, indivisible, with liberty
+[00:04:10.880 --> 00:04:16.720]   and justice for all. As customary in this chamber, we stand for a moment to remember those who are
+[00:04:16.720 --> 00:04:22.800]   protecting our freedoms, both here and abroad, for our first responders, for those who have made the
+[00:04:22.800 --> 00:04:28.260]   ultimate sacrifice, and tonight we pray for peace around the world. A moment of silence, please.
+[00:04:34.720 --> 00:04:37.000]   How a prayer, Mr. Paskitty.
+[00:04:38.760 --> 00:04:44.320]   O Lord, bless thy servants in the Ministry of Public Affairs who serve thee in this chamber.
+[00:04:44.840 --> 00:04:49.940]   Give us quiet minds and hearts that we may hear your voice. Help us to know when to speak,
+[00:04:49.940 --> 00:04:55.360]   to be silent. Give us strength to oppose the wrong and uphold the right. Grant that we have
+[00:04:55.360 --> 00:05:01.580]   a good conscience and that soul with peace with thee and with one another. Amen. Amen. Please be
+[00:05:01.580 --> 00:05:11.180]   seated. Good evening and welcome. We're going to start with the roll call. Councilperson DeCaro?
+[00:05:12.180 --> 00:05:18.740]   Here. Councilperson DePalma? Here. Let the record reflect that Councilperson Desai is absent.
+[00:05:18.980 --> 00:05:40.900]   Councilperson Garcia. Here. Councilperson Murphy. Here. Councilperson Paschetti. Present. Councilperson Dr. Greenberg-Belli. Here. And Councilpresident Sohar. Here. This meeting is being held in conformance with the Open Public Meetings Act. Notice has been given to the official newspapers of the Township on January 6th, 2023. It has been posted in public places.
+[00:05:40.900 --> 00:05:49.160]   Next open public meeting of the Township Council will be held on Tuesday, February 6th, 2024, at 7.30 p.m.
+[00:05:50.540 --> 00:05:52.220]   Okay, good evening, everyone.
+[00:05:52.340 --> 00:05:55.520]   We're going to start off with a presentation.
+[00:05:56.360 --> 00:06:02.440]   Tonight, I'm very proud to let Mayor Walker introduce our newest officer, and his name is Zeus.
+[00:06:10.900 --> 00:06:16.860]   tonight we're going to meet zeus with his handler police officer mark de mayo he was hired on
+[00:06:16.860 --> 00:06:23.260]   december 19th 2018 following completion of his field training program officer de mayo was assigned
+[00:06:23.260 --> 00:06:29.280]   to the patrol division where he has served with distinction during the summer of 2023 the police
+[00:06:29.280 --> 00:06:34.560]   department began the selection process for the township's first canine team officer de mayo was
+[00:06:34.560 --> 00:06:40.140]   selected out of a group of 11 candidates following being selected for the canine program officer de
+[00:06:40.140 --> 00:06:45.220]   Mayo was sent to the New Jersey State Police Canine Academy for dog selection. The potential
+[00:06:45.220 --> 00:06:49.320]   canines are put through rigorous testing to see if they have what it takes to become a
+[00:06:49.320 --> 00:06:55.780]   police canine. The State Police Canine Academy selected a canine for us based on their strict
+[00:06:55.780 --> 00:07:02.680]   criteria. Officer DeMayo and Zeus met on September 14th and started their training at the NJSP
+[00:07:02.680 --> 00:07:12.300]   K-9 Academy from September 18, 2023 to January 12, 2024. Upon successful completion of that
+[00:07:12.300 --> 00:07:18.200]   academy, Old Bridge Township Police Department's first K-9 team is now certified as a patrol K-9
+[00:07:18.200 --> 00:07:23.780]   team, able to assist in tracking of missing persons, suspects, searching for articles that
+[00:07:23.780 --> 00:07:29.420]   could have evidentiary value, and criminal apprehension. K-9 Zeus and Officer DeMeo will
+[00:07:29.420 --> 00:07:38.260]   return to the New Jersey SP Canine Academy from March 8, 2024 to June 14, 2024, where they will
+[00:07:38.260 --> 00:07:44.960]   complete chaining and certification and narcotics detection. I am honored to introduce Old Bridge
+[00:07:44.960 --> 00:07:51.380]   Township's first police canine team, Officer Mark DeMaio and his partner Zeus, badge number K1.
+[00:07:59.420 --> 00:08:19.220]   As long as they could see him.
+[00:08:19.220 --> 00:08:25.260]   Officer Mayo, anything to add to?
+[00:08:25.260 --> 00:08:27.260]   Did you want to say anything?
+[00:08:27.260 --> 00:08:28.260]   No.
+[00:08:28.260 --> 00:08:36.400]   I just look forward to the opportunity and serve the community with Zeus here on a day-to-day basis.
+[00:08:36.740 --> 00:08:37.800]   Has he been a good boy?
+[00:08:38.100 --> 00:08:38.460]   He has.
+[00:08:39.580 --> 00:08:40.380]   That's great.
+[00:08:40.540 --> 00:08:41.260]   That's great.
+[00:08:41.580 --> 00:08:41.840]   Yes.
+[00:08:41.920 --> 00:08:42.260]   Yes.
+[00:08:43.000 --> 00:08:45.800]   So you have a very special relationship then with him.
+[00:08:46.120 --> 00:08:46.840]   Every day together.
+[00:08:47.140 --> 00:08:47.520]   Yeah.
+[00:08:47.660 --> 00:08:48.000]   Wow.
+[00:08:48.820 --> 00:08:49.220]   Yes.
+[00:08:49.220 --> 00:08:50.820]   Really very, very nice.
+[00:08:50.940 --> 00:08:52.220]   Thank you very much for coming.
+[00:08:52.560 --> 00:08:55.380]   And thank you, Acting Chief, for sharing with us.
+[00:08:55.800 --> 00:08:56.160]   Okay.
+[00:08:57.540 --> 00:08:58.940]   Welcome Mr. Seuss.
+[00:08:59.240 --> 00:09:00.480]   Welcome to Old Bridge.
+[00:09:07.260 --> 00:09:08.640]   Oh, look.
+[00:09:08.780 --> 00:09:10.380]   Oh, what a beautiful boy.
+[00:09:14.560 --> 00:09:15.960]   What a good boy.
+[00:09:27.540 --> 00:09:34.600]   all right well thank you very much again for coming congratulations and we welcome our new
+[00:09:34.600 --> 00:09:45.780]   officer zeus very nice we're all bridge proud very nice okay thank you again next will be our
+[00:09:45.780 --> 00:09:55.620]   council appointments so um council president uh due to the vacancy in the ward two seat which was
+[00:09:55.620 --> 00:10:05.400]   created when Councilman De Palma ran and won the at-large seat. So now there is a vacancy there
+[00:10:05.400 --> 00:10:14.620]   that will be filled temporarily until the November 2024 general election. So the person that is
+[00:10:14.620 --> 00:10:25.820]   picked and appointed would serve until December 31st and I know this because I went through this
+[00:10:25.820 --> 00:10:33.320]   it's till the the election is certified on this year so it's in the November end of November okay
+[00:10:33.320 --> 00:10:44.340]   and my apologies my apologies um so uh if we can i was provided three names from the uh republican
+[00:10:44.340 --> 00:10:53.320]   chairperson and the three names were provided to counsel uh so the nominations were for
+[00:10:53.320 --> 00:11:02.760]   are Mr. Darren Asatouli, Mr. Vincent Foster, and Ms. Doreen Chevalier.
+[00:11:03.560 --> 00:11:09.400]   So when we go through, I will read your name, and you just let me know who you wish to vote for.
+[00:11:10.360 --> 00:11:10.540]   Okay?
+[00:11:10.760 --> 00:11:11.740]   Yes, thank you very much.
+[00:11:11.740 --> 00:11:17.860]   If there's any question, again, this is all statutory by virtue of, because,
+[00:11:17.860 --> 00:11:21.180]   and the reason why it's a temporary appointment is under the statute,
+[00:11:21.340 --> 00:11:25.160]   It's only when the vacancy occurs after September 1st
+[00:11:25.160 --> 00:11:26.520]   and there's only one year remaining,
+[00:11:27.060 --> 00:11:29.540]   then the individual would fill the unexpired term
+[00:11:29.540 --> 00:11:33.760]   because the Ward 2 council seat doesn't expire
+[00:11:33.760 --> 00:11:36.020]   until December 31st, 2025.
+[00:11:36.580 --> 00:11:38.100]   There's more than one year remaining.
+[00:11:38.520 --> 00:11:40.720]   So that's why it's a temporary appointment
+[00:11:40.720 --> 00:11:43.200]   pending the result of the election in November.
+[00:11:43.840 --> 00:11:46.200]   And as Mr. De Palma had said,
+[00:11:46.620 --> 00:11:47.760]   once that election is certified,
+[00:11:48.000 --> 00:11:50.400]   whoever runs for that seat gets sworn in
+[00:11:50.400 --> 00:11:56.900]   and they fill the unexpired term so again as clerk had indicated three
+[00:11:56.900 --> 00:12:04.160]   nominees were provided per state statute and because it's a party affiliation the
+[00:12:04.160 --> 00:12:09.720]   names are submitted by the over township Republican County Committee and then the
+[00:12:09.720 --> 00:12:13.380]   roll call there's no need for second those are the three nominees they that's
+[00:12:13.380 --> 00:12:16.920]   the nomination and then as your name's called you vote for one of the three
+[00:12:16.920 --> 00:12:27.420]   individuals council person to Carol so I'm sorry so I'm just naming a person
+[00:12:27.420 --> 00:12:32.900]   okay correct so I'm going to abstain on these votes I was just given these names
+[00:12:32.900 --> 00:12:37.440]   today at 1:30 and I asked for background information and I didn't receive any
+[00:12:37.440 --> 00:12:41.380]   background information so I'm abstaining on these votes I just received these
+[00:12:41.380 --> 00:12:51.140]   names today at 1:30. Okay. Councilperson De Palma. Mr. Asatulli. Councilperson Garcia. Mr. Asatulli.
+[00:12:51.780 --> 00:12:52.980]   Councilperson Murphy.
+[00:12:57.460 --> 00:13:04.980]   Either Councilperson or I'm sorry Mr. Asatulli, Mr. Foster.
+[00:13:11.380 --> 00:13:14.440]   Councilperson Paskitti.
+[00:13:14.620 --> 00:13:15.400]   Mr. Asatouli.
+[00:13:16.780 --> 00:13:18.700]   Councilperson Dr. Greenberg-Bellai.
+[00:13:19.240 --> 00:13:20.720]   Mr. Darren Asatouli.
+[00:13:21.100 --> 00:13:22.500]   And Councilpresident Sohar.
+[00:13:22.720 --> 00:13:23.740]   Mr. Asatouli.
+[00:13:24.960 --> 00:13:28.500]   Five for Mr. Asatouli.
+[00:13:28.580 --> 00:13:30.320]   Mr. Asatouli gets the nomination.
+[00:13:32.820 --> 00:13:34.020]   He's going to come up.
+[00:13:41.380 --> 00:13:53.120]   So, again, as per state statute, now that the selection has been made, Mr. Asatuli will
+[00:13:53.120 --> 00:13:57.580]   that'll be sworn in office will be able to take a seat tonight.
+[00:14:23.120 --> 00:14:24.640]   You can all stand.
+[00:14:26.700 --> 00:14:29.040]   And whoever's holding the Bible needs to be in front of them.
+[00:14:30.440 --> 00:14:35.400]   So you're going to right hand up.
+[00:14:37.300 --> 00:14:38.660]   There you go.
+[00:14:39.480 --> 00:14:41.400]   So you're going to repeat after me.
+[00:14:41.600 --> 00:14:42.480]   I, state your name.
+[00:14:43.080 --> 00:14:44.160]   I, Darren Asatouli.
+[00:14:44.420 --> 00:14:45.500]   Do solemnly swear.
+[00:14:45.620 --> 00:14:46.620]   Do solemnly swear.
+[00:14:46.740 --> 00:14:49.380]   That I will support the Constitution of the United States.
+[00:14:49.820 --> 00:14:52.160]   That I will support the Constitution of the United States.
+[00:14:52.160 --> 00:14:53.860]   And the Constitution of New Jersey.
+[00:14:54.100 --> 00:14:55.580]   And the Constitution of New Jersey.
+[00:14:55.760 --> 00:14:58.160]   That I will bear true faith and allegiance to the same.
+[00:14:58.520 --> 00:15:01.720]   And I will bear true faith and allegiance to the same.
+[00:15:01.820 --> 00:15:03.340]   And to the governments established.
+[00:15:03.460 --> 00:15:04.640]   And to the governments established.
+[00:15:04.820 --> 00:15:06.600]   In the United States and in this state.
+[00:15:06.760 --> 00:15:08.280]   In the United States and in this state.
+[00:15:08.340 --> 00:15:09.720]   Under the authority of the people.
+[00:15:10.200 --> 00:15:11.440]   Under the authority of the people.
+[00:15:11.460 --> 00:15:14.300]   That I will faithfully, impartially, and justly perform.
+[00:15:14.660 --> 00:15:18.280]   That I will faithfully, impartially, and justly perform.
+[00:15:18.440 --> 00:15:20.240]   All the duties of my position of.
+[00:15:20.460 --> 00:15:22.460]   All the duties of my position of
+[00:15:22.460 --> 00:15:25.060]   Old Bridge Township Ward 2 Council Member
+[00:15:25.060 --> 00:15:27.860]   Old Bridge Township Ward 2 Council Member
+[00:15:27.860 --> 00:15:29.060]   To the best of my ability
+[00:15:29.060 --> 00:15:30.340]   To the best of my ability
+[00:15:30.340 --> 00:15:31.060]   So help me God
+[00:15:31.060 --> 00:15:31.900]   So help me God
+[00:15:31.900 --> 00:15:33.460]   Thank you so much
+[00:15:33.460 --> 00:15:34.380]   Can you sign for me?
+[00:15:34.500 --> 00:15:35.160]   Yes I can
+[00:15:50.460 --> 00:16:19.920]   I'm not going to do this.
+[00:16:19.920 --> 00:16:20.920]   Congratulations.
+[00:16:20.920 --> 00:16:24.920]   Mr. Assetulli, welcome to the council.
+[00:16:24.920 --> 00:16:29.800]   Okay.
+[00:16:29.800 --> 00:16:35.980]   Next is resolutions appointing members to the Municipal Utilities Authority.
+[00:16:35.980 --> 00:16:42.940]   The first appointment is for a five-year term.
+[00:16:42.940 --> 00:16:46.660]   So there is a confirming resolution that was prepared.
+[00:16:46.660 --> 00:16:47.660]   I prepared it.
+[00:16:47.660 --> 00:16:53.980]   didn't know the person would be uh so at this point we'd ask for the uh motion uh to adopt
+[00:16:53.980 --> 00:17:01.420]   the resolution confirming the appointment of the new council member move it okay
+[00:17:02.300 --> 00:17:11.100]   moved by councilman de palma second i already second council person oh skiddy roll call council
+[00:17:11.100 --> 00:17:18.620]   person to caro abstain council person to palma council person garcia yes council person murphy
+[00:17:19.660 --> 00:17:25.980]   council person paschetti yes welcome darren council vice president dr greenberg belli yes
+[00:17:25.980 --> 00:17:29.420]   and council president sohar yes okay
+[00:17:32.540 --> 00:17:38.700]   so i need nominations for the full five-year seat i'm i nominate jimmy blair james blair
+[00:17:40.940 --> 00:17:48.220]   second any other nominations yes i nominate uh john murphy okay
+[00:17:50.700 --> 00:17:57.500]   anyone else okay closing the nominations again i will read your name and if you could please
+[00:17:57.500 --> 00:18:05.560]   just state who you wish to vote for. Council person Mr. Asatouli?
+[00:18:09.380 --> 00:18:13.320]   Well I don't know if you feel comfortable if you feel comfortable in
+[00:18:13.320 --> 00:18:16.700]   doing it that's fine. If not you can just abstain since you are a new
+[00:18:16.700 --> 00:18:27.020]   appointment. Okay, Councilperson DeCaro. John Murphy. Councilperson De Palma.
+[00:18:27.020 --> 00:18:35.720]   Councilperson Garcia. James Blair. Councilperson Murphy.
+[00:18:35.720 --> 00:18:40.920]   Councilperson Pasketti. James Blair. Council Vice President Dr. Greenberg-
+[00:18:40.920 --> 00:18:46.280]   Belli. James Blair. Council President Sohar. Mr. Blair. Mr. Blair it is.
+[00:18:46.280 --> 00:18:57.040]   Then we have the MUA appointment, five-year alternate, one seat, nominations please.
+[00:18:57.040 --> 00:19:00.980]   I nominate Edward Casserly.
+[00:19:00.980 --> 00:19:01.980]   Any other nominations?
+[00:19:01.980 --> 00:19:03.980]   Yes, I nominate Kevin Ahern.
+[00:19:03.980 --> 00:19:11.200]   Again, we'll go through the list and if everybody could just let me know who they wish to vote
+[00:19:11.200 --> 00:19:12.200]   for.
+[00:19:12.200 --> 00:19:13.640]   Mr. Asatouli.
+[00:19:14.580 --> 00:19:15.400]   I have to abstain.
+[00:19:16.600 --> 00:19:17.960]   Councilperson DeCaro.
+[00:19:18.560 --> 00:19:19.080]   Kevin Ahern.
+[00:19:19.700 --> 00:19:21.020]   Councilperson DePalma.
+[00:19:21.240 --> 00:19:21.900]   Mr. Cassidy.
+[00:19:22.500 --> 00:19:23.740]   Councilperson Garcia.
+[00:19:24.220 --> 00:19:24.840]   Ed Cassidy.
+[00:19:25.180 --> 00:19:26.280]   Councilperson Murphy.
+[00:19:29.600 --> 00:19:31.080]   He's already appointed.
+[00:19:40.080 --> 00:19:41.240]   Kevin Ahern.
+[00:19:41.600 --> 00:19:43.600]   Councilperson Paskitti
+[00:19:43.940 --> 00:19:45.740]   Ed Casserly
+[00:19:45.740 --> 00:19:53.620]   Council vice president dr. Greenberg Belli mr. Casserly and council president so hard mr. Castle mr. Casserly wins the appointment
+[00:19:56.860 --> 00:19:59.940]   Next resolution appointing a class a member
+[00:20:00.860 --> 00:20:05.160]   To the redevelopment commission I'd like to appoint Louis iso
+[00:20:09.720 --> 00:20:16.480]   Redevelopment agency redevelopment account. This is a council person. This is a council person. So I'd like to nominate
+[00:20:17.820 --> 00:20:20.240]   Kevin Garcia second that sorry
+[00:20:22.560 --> 00:20:26.200]   We only need we only need a motion on that on a appointment
+[00:20:27.180 --> 00:20:28.500]   roll call
+[00:20:28.500 --> 00:20:30.500]   council person Esther Tully
+[00:20:32.040 --> 00:20:33.220]   Present
+[00:20:33.220 --> 00:20:34.640]   Yes
+[00:20:34.640 --> 00:20:43.480]   council person de caro yes council person de palma yes council person garcia yes council person
+[00:20:43.480 --> 00:20:52.000]   paschetti yes council person murphy yes council vice president dr greenberg belli yes and council
+[00:20:52.000 --> 00:20:59.640]   president so far yes motion carries okay thank you kevin next is resolution appointing members
+[00:20:59.640 --> 00:21:07.020]   to the zoning board of adjustments. This is for the four-year seat from 1/1/2024 to
+[00:21:07.020 --> 00:21:16.800]   12/31/2027. Nominations please. Nominate Louis Izzo. Second. Any other
+[00:21:16.800 --> 00:21:26.660]   nominations um yeah I'm just looking yes Kevin Ahern any other nominations
+[00:21:26.660 --> 00:21:33.600]   close the nominations roll call council person to Carol as a tool as a toolie I'm
+[00:21:33.600 --> 00:21:42.920]   sorry first abstain stain council person to caro council person to palma
+[00:21:42.920 --> 00:21:50.120]   Councilperson Garcia, Louis Izzo, Councilperson Murphy, Ahern, Councilperson
+[00:21:50.120 --> 00:21:55.400]   Paskitti, Louis Izzo, Council Vice President Dr. Greenberg-Belli, Mr. Izzo, and
+[00:21:55.400 --> 00:22:04.640]   Council President Sohar, Mr. Izzo. Mr. Izzo wins the nomination and the seat. The next is a resolution
+[00:22:04.640 --> 00:22:09.300]   appointing a member to the Zoning Board of Adjustment Alternate 1 for a two-year
+[00:22:09.300 --> 00:22:15.700]   unexpired term seat from 1-1-2024 to 12-31-2025.
+[00:22:16.760 --> 00:22:17.600]   Take a nomination.
+[00:22:18.260 --> 00:22:19.220]   Michael Victoria.
+[00:22:19.840 --> 00:22:20.160]   Okay.
+[00:22:21.040 --> 00:22:22.000]   Any other nominations?
+[00:22:22.680 --> 00:22:23.240]   Kevin Ahern.
+[00:22:25.380 --> 00:22:26.520]   Any others?
+[00:22:28.100 --> 00:22:29.440]   Close the nominations.
+[00:22:30.200 --> 00:22:31.480]   Councilperson Asatouli.
+[00:22:32.400 --> 00:22:32.800]   Abstain.
+[00:22:33.680 --> 00:22:35.000]   Councilperson DeCaro.
+[00:22:35.360 --> 00:22:35.860]   Kevin Ahern.
+[00:22:36.460 --> 00:22:37.700]   Councilperson DePalma.
+[00:22:37.960 --> 00:22:38.600]   Mr. Victoria.
+[00:22:39.200 --> 00:22:40.780]   - Councilperson Garcia.
+[00:22:40.780 --> 00:22:41.920]   - Michael Victoria.
+[00:22:41.920 --> 00:22:43.500]   - Councilperson Murphy.
+[00:22:44.940 --> 00:22:46.620]   - Abstain.
+[00:22:46.620 --> 00:22:48.520]   - Councilperson Pascitti.
+[00:22:48.520 --> 00:22:50.020]   - Abstain.
+[00:22:50.020 --> 00:22:52.200]   - Councilperson Dr. Greenberg-Bellai.
+[00:22:52.200 --> 00:22:53.700]   - Mr. Victoria.
+[00:22:53.700 --> 00:22:55.300]   - And Council President Sohar.
+[00:22:55.300 --> 00:22:56.840]   - Mr. Victoria.
+[00:22:56.840 --> 00:23:00.720]   - Mr. Victoria moves to the alternate seat one.
+[00:23:02.980 --> 00:23:07.980]   He's got one, one, two, three, four.
+[00:23:09.200 --> 00:23:25.500]   He's got four.
+[00:23:25.500 --> 00:23:28.800]   If there's an issue, I could change my vote.
+[00:23:28.800 --> 00:23:29.800]   Mark.
+[00:23:29.800 --> 00:23:38.860]   You've got, you've got, you've got, you had two abstentions.
+[00:23:39.200 --> 00:23:42.380]   I'll change my vote.
+[00:23:42.380 --> 00:23:43.380]   Make it easy.
+[00:23:43.380 --> 00:23:45.880]   As for nominations again.
+[00:23:45.880 --> 00:23:52.380]   Can I have a nomination again for the alternate one, two-year-old expired seat to the zoning
+[00:23:52.380 --> 00:23:53.380]   board?
+[00:23:53.380 --> 00:23:55.800]   They didn't receive a majority.
+[00:23:55.800 --> 00:23:56.800]   Michael Victoria.
+[00:23:56.800 --> 00:23:57.800]   Okay.
+[00:23:57.800 --> 00:23:58.800]   Kevin Ahern.
+[00:23:58.800 --> 00:23:59.800]   Okay.
+[00:23:59.800 --> 00:24:00.800]   Councilperson Assetulli.
+[00:24:00.800 --> 00:24:01.800]   Abstain.
+[00:24:01.800 --> 00:24:02.800]   Councilperson DeCaro.
+[00:24:02.800 --> 00:24:03.800]   Kevin Ahern.
+[00:24:03.800 --> 00:24:04.800]   Councilperson DePama.
+[00:24:04.800 --> 00:24:05.800]   Mr. Victoria.
+[00:24:05.800 --> 00:24:06.800]   Councilperson DePama.
+[00:24:06.800 --> 00:24:07.800]   Mr. Victoria.
+[00:24:07.800 --> 00:24:22.020]   Councilperson Garcia. Michael Victoria. Councilperson Murphy. Councilperson Paschetti. Michael Victoria. Councilperson Dr. Greenberg-Belli. Mr. Victoria. And Councilpresident Sohar.
+[00:24:23.240 --> 00:24:26.720]   It's Mr. Victoria for the alternate one seat.
+[00:24:29.120 --> 00:24:38.760]   Next is for the appointment to the Zoning Board of Adjustment Alternate 2, two-year seat from 1-1-2024 to 12-31-2025.
+[00:24:39.500 --> 00:24:40.700]   Take a nomination.
+[00:24:40.980 --> 00:24:42.140]   Mr. Devinder Singh.
+[00:24:43.160 --> 00:24:44.200]   Any others?
+[00:24:49.460 --> 00:24:52.540]   Closing the nominations, Councilperson Asatouli.
+[00:24:53.580 --> 00:24:54.060]   Yes.
+[00:24:56.780 --> 00:24:57.460]   Yes.
+[00:24:57.920 --> 00:25:06.400]   nobody else okay council person to caro um i'm sorry it are we doing the planning board are we
+[00:25:06.400 --> 00:25:12.640]   on the zoning board where this is the alternate two two-year seat for the um zoning zoning board
+[00:25:12.640 --> 00:25:17.680]   i'm sorry um i'm sorry i meant to not i thought we were on the planning board i meant to nominate
+[00:25:17.680 --> 00:25:25.360]   kevin ahearn so i'm gonna just say no okay okay council person de palma mr singh council person
+[00:25:25.360 --> 00:25:31.680]   councilperson garcia davinder singh councilperson murphy yeah i couldn't hear what's the nominee
+[00:25:31.680 --> 00:25:40.880]   davinder singh yes councilperson paschetti yes councilperson dr greenberg bella yes for mr
+[00:25:40.880 --> 00:25:46.880]   defender singh council president sohar yes mr singh mr singh wins the nomination and the seat
+[00:25:50.720 --> 00:25:57.120]   next is the resolution appointing a class three member to the planning board for a term of 1-1-2024
+[00:25:57.120 --> 00:26:03.680]   through 12-31-2024 now this is a class three which is a council person i mean eric de palma
+[00:26:04.560 --> 00:26:06.960]   okay any other nominations
+[00:26:09.920 --> 00:26:19.120]   hearing none council person acetulli yes council person de caro yes council person de palma yes
+[00:26:19.120 --> 00:26:20.780]   Councilperson Garcia. Yes.
+[00:26:22.500 --> 00:26:24.060]   Councilperson Murphy. Yes.
+[00:26:24.420 --> 00:26:25.980]   Councilperson Paschetti. Yes.
+[00:26:26.540 --> 00:26:28.740]   Councilperson Dr. Greenberg-Belli. Yes.
+[00:26:28.860 --> 00:26:30.500]   And Councilpresident Sohar. Yes.
+[00:26:30.940 --> 00:26:35.660]   Mr. De Palma is the appointment for the Class 3 seat to the Planning Board.
+[00:26:35.920 --> 00:26:36.300]   Okay.
+[00:26:38.000 --> 00:26:39.460]   Next is public.
+[00:26:41.460 --> 00:26:43.780]   My wife would like to thank you all again.
+[00:26:43.780 --> 00:26:44.280]   Sure.
+[00:26:45.800 --> 00:26:46.240]   Okay.
+[00:26:47.960 --> 00:26:48.940]   Public hearing.
+[00:26:49.120 --> 00:26:56.980]   The first one is H1 Ticetown Road Park Synthetic Turf Field Public Hearing Presentation.
+[00:26:57.140 --> 00:26:59.020]   Good evening, Mrs. Shapiro.
+[00:27:01.320 --> 00:27:03.140]   Mr. Lenning.
+[00:27:06.040 --> 00:27:08.300]   Oh, I thought you were going to sit up here.
+[00:27:08.940 --> 00:27:09.660]   Listen.
+[00:27:09.660 --> 00:27:11.240]   You don't want any part of this?
+[00:27:19.120 --> 00:27:36.680]   Okay, good evening, everyone.
+[00:27:36.680 --> 00:28:06.660]   NICE TO SEE EVERYBODY.
+[00:28:06.660 --> 00:28:20.220]   Okay, thank you council. Thank you council president tonight. We're here because there's two green acre
+[00:28:21.180 --> 00:28:28.340]   Applications that we would like to submit for grant funding for two of our parks as part of NJ DEP green acres
+[00:28:28.500 --> 00:28:33.880]   They have a laundry list of requirements now for their application one being that we have a public hearing
+[00:28:34.080 --> 00:28:36.480]   So tonight we're going to talk about two parks.
+[00:28:36.880 --> 00:28:39.380]   The first one is Ticetown Road Park.
+[00:29:04.080 --> 00:29:21.580]   okay so as part of the public hearing requirement and there's there's a there's a slide up on the
+[00:29:21.580 --> 00:29:26.700]   screen I'm gonna hit every single bullet item on there because I want to make sure that we're in
+[00:29:26.700 --> 00:29:31.440]   compliance when we submit our grants application the first thing is that a public hearing be held
+[00:29:31.440 --> 00:29:36.720]   after 6:00 p.m. during the evening hours and that we publish in the newspaper 15
+[00:29:36.720 --> 00:29:41.500]   days prior to the meeting we have an affidavit from our township clerk that
+[00:29:41.500 --> 00:29:45.980]   that newspaper article has been posted for tonight's meeting and obviously
+[00:29:45.980 --> 00:29:50.120]   we're here after 6:00 p.m. there's a grant application that we put together
+[00:29:50.120 --> 00:29:56.120]   that's in Granicus and Peak that you all were able to view and that's also
+[00:29:56.120 --> 00:30:03.920]   posted on our Township project website at www.oldbridge.com/project. We need to
+[00:30:03.920 --> 00:30:07.000]   make sure that we're attended by a quorum of our governing body. Thank you
+[00:30:07.000 --> 00:30:11.900]   all for being here tonight. We need to present tonight a concept plan which we
+[00:30:11.900 --> 00:30:15.860]   are about to in a minute. We need to review the environmental impact
+[00:30:15.860 --> 00:30:20.140]   assessment and the alternatives to the proposed action. We need to open up to
+[00:30:20.140 --> 00:30:25.520]   public comments at the end. There is an NJDEP green acres enabling
+[00:30:25.520 --> 00:30:29.920]   resolution that we have placed on the consent agenda tonight should you look favorably on the
+[00:30:29.920 --> 00:30:36.140]   application submission and we're going to prepare minutes um for this meeting um and it's going to
+[00:30:36.140 --> 00:30:40.400]   be separate than our usual minutes and and i'm going to guide the clerk's office in doing that
+[00:30:40.400 --> 00:30:47.720]   and presenting that to you um on the consent agenda at the next council meeting for um for a
+[00:30:47.720 --> 00:30:56.120]   on that and then that resolution gets submitted with the application so up on
+[00:30:56.120 --> 00:31:01.040]   the screen you'll see that there's a project location map Tice Town Road Park
+[00:31:01.040 --> 00:31:04.640]   I'm sure everybody's familiar with it's about a half and a half a mile down the
+[00:31:04.640 --> 00:31:11.120]   road or east of Wesley Road here is a closer up view you could see that the
+[00:31:11.120 --> 00:31:16.640]   project straddles three different Lots but the main focus tonight is on lot 14
+[00:31:16.640 --> 00:31:21.920]   and that larger soccer field that's located to the rear or to the southern ends of the property.
+[00:31:23.100 --> 00:31:24.540]   This is the tax map.
+[00:31:24.860 --> 00:31:27.780]   These are all documents that are supposed to be with our application,
+[00:31:28.040 --> 00:31:29.700]   so we're just sharing it with you tonight.
+[00:31:30.280 --> 00:31:37.420]   And this shows you that it does straddle lot 15, lot 14, and lot 20 on block 13003.
+[00:31:39.200 --> 00:31:41.000]   This is the conceptual plan.
+[00:31:41.000 --> 00:31:45.260]   It's actually, when you print it out to scale as one of the requirements from Green Acres,
+[00:31:45.480 --> 00:31:54.320]   It shows you that really we're just taking the lawn area for the natural fields and we're just re-striping them.
+[00:31:54.320 --> 00:31:59.520]   But if you notice that darker green image, that's actually a synthetic turf field.
+[00:32:01.240 --> 00:32:08.280]   This property is actually well suited for it because it already has sports lighting on the property.
+[00:32:09.160 --> 00:32:13.400]   And so the league had come to our director of recreation
+[00:32:13.400 --> 00:32:18.860]   and asked for some support in creating a synthetic turf field.
+[00:32:19.500 --> 00:32:21.400]   Over the last couple of years,
+[00:32:21.400 --> 00:32:25.020]   we have included monies in our capital bond ordinance
+[00:32:25.020 --> 00:32:26.180]   for the construction.
+[00:32:26.460 --> 00:32:28.860]   But as we all know, construction is very expensive
+[00:32:28.860 --> 00:32:31.820]   and we always look for other means of funding.
+[00:32:35.980 --> 00:32:38.080]   This is just a cross-sectional view
+[00:32:38.080 --> 00:32:40.420]   of what the synthetic turf will look like.
+[00:32:41.000 --> 00:32:43.380]   And if anybody has kids and they play on the turf,
+[00:32:43.500 --> 00:32:45.440]   really what you're seeing is, you know,
+[00:32:45.480 --> 00:32:48.220]   the blades of grass and you're seeing the rubber infill
+[00:32:48.220 --> 00:32:50.360]   and you're seeing the sand that gets put down there.
+[00:32:50.680 --> 00:32:53.140]   I know I see it because they come home every day.
+[00:32:53.380 --> 00:32:55.300]   They practice on the field with that.
+[00:32:55.860 --> 00:32:58.340]   So this is just a cross-sectional view
+[00:32:58.340 --> 00:33:00.080]   of the drainage system that's underneath it.
+[00:33:00.080 --> 00:33:03.600]   This is what makes you able to play on the turf fields,
+[00:33:04.060 --> 00:33:05.740]   you know, right after a rainstorm event.
+[00:33:08.080 --> 00:33:27.620]   This is the cost estimate. Our grand total is $1.978 million. That includes the engineering, the permitting, the soft costs as well as the hard costs. With green acres, they only cover a percentage of your design costs and a percentage of your construction costs.
+[00:33:27.620 --> 00:33:35.500]   So you'll see the number at the end of this doesn't quite match up with this, but because there's a calculation on the application itself.
+[00:33:37.400 --> 00:33:42.720]   As far as environmental impacts, we are already on disturbed properties.
+[00:33:42.720 --> 00:33:50.060]   So as far as the environment is concerned, it's really, you know, no disturbance, no additional disturbance to whatever is already there.
+[00:33:50.560 --> 00:33:54.160]   There is a reduced maintenance cost associated with the fields
+[00:33:54.160 --> 00:33:57.940]   because now you're not cutting the grass, you know, during the summer months.
+[00:33:58.420 --> 00:34:02.840]   And when you're maintaining a turf field, you do have to rake it.
+[00:34:02.840 --> 00:34:07.780]   You do have to, over the years, you know, do some infill of the sand
+[00:34:07.780 --> 00:34:09.040]   and some infill of the rubber.
+[00:34:09.160 --> 00:34:12.000]   And I'm sure, you know, Mr. Mercurio is here
+[00:34:12.000 --> 00:34:15.080]   and he can certainly answer any questions associated with maintenance.
+[00:34:16.180 --> 00:34:18.800]   There is an increased level of safety for the players.
+[00:34:18.980 --> 00:34:21.320]   I think that's, you know, it goes either way,
+[00:34:21.440 --> 00:34:24.680]   whether you're on natural turf or synthetic turf.
+[00:34:24.900 --> 00:34:27.160]   There are some risks involved when you're playing a sport,
+[00:34:27.280 --> 00:34:30.420]   but there is a bit more safety, you know,
+[00:34:30.480 --> 00:34:35.200]   because the rubber in the sand creates some sort of buoyancy when you're playing.
+[00:34:36.240 --> 00:34:39.700]   There's an increased usage due to internal drainage system.
+[00:34:40.280 --> 00:34:42.760]   So it's nice in that we have the lights here.
+[00:34:42.760 --> 00:34:47.440]   So, you know, you could go into, you know, after dusk playing,
+[00:34:47.680 --> 00:34:52.200]   And you could certainly be on the field in the wee hours in the morning because the lights are here.
+[00:34:52.560 --> 00:34:56.200]   And what's nice is it's buffered with wooded areas surrounding the property.
+[00:34:56.440 --> 00:35:01.380]   So, you know, there's no neighbors, let's say, to disturb in this area.
+[00:35:03.560 --> 00:35:05.700]   So this is the number I was talking about.
+[00:35:05.700 --> 00:35:13.240]   The next step is approval of a resolution authorizing the mayor to sign and submit an NJDEP Green Acres application requesting grant funding.
+[00:35:13.540 --> 00:35:17.980]   you'll see that that amount is $1,400,000, $258.68,
+[00:35:18.340 --> 00:35:22.300]   and that represents 75% of that $1.8 million that's listed there.
+[00:35:22.740 --> 00:35:25.280]   And if you notice back on that cost estimate,
+[00:35:25.700 --> 00:35:28.340]   it doesn't quite match up, and that's because of that percentage.
+[00:35:28.540 --> 00:35:31.020]   It's about 13% of construction inspection
+[00:35:31.020 --> 00:35:37.520]   and 20% of design costs that are able to be recouped on that.
+[00:35:38.840 --> 00:35:42.700]   Now, I certainly would like to open it up to council,
+[00:35:43.100 --> 00:35:46.280]   But I want to make sure that we do open up to public as well.
+[00:36:01.660 --> 00:36:02.100]   Hi.
+[00:36:04.320 --> 00:36:08.520]   You know, one of the things I love about Old Bridge is we have so many parks.
+[00:36:08.520 --> 00:36:12.600]   If you look, you know, like East Brunswick, they have like two.
+[00:36:13.100 --> 00:36:16.860]   You know, so this is great. I just had a couple questions. Um
+[00:36:19.100 --> 00:36:21.100]   Is this gonna be fenced in?
+[00:36:22.200 --> 00:36:25.320]   So the whole complex now if you've ever been there it is
+[00:36:25.860 --> 00:36:32.680]   Fenced in it's split railed around the whole entire property. So that specific field is not going to be
+[00:36:33.340 --> 00:36:40.460]   Refenced let's call it. It's going to keep the existing fence. That's currently there now that surrounds that field that field that Nicole just showed up there
+[00:36:40.460 --> 00:36:47.420]   that field is currently there now it's just grass okay and how nicole had it laid out that way that
+[00:36:47.420 --> 00:36:53.220]   doesn't inhibit us from laying it out if they're if the soccer club decides to do like the three
+[00:36:53.220 --> 00:36:58.280]   small sided that are up top yeah you can put temporary lines on that lower field and do
+[00:36:58.280 --> 00:37:04.640]   six small sided so you can kind of mock it up and mimic it however you want yeah and and we've also
+[00:37:04.640 --> 00:37:09.360]   allowed the soccer clubs to do that at guide park on our lower field as well if you ever see those
+[00:37:09.360 --> 00:37:14.200]   lines that look like they go across you can create two or three fields short-sided fields
+[00:37:14.200 --> 00:37:18.920]   on that one main pitch right now this is property that's owned by the township yep
+[00:37:18.920 --> 00:37:26.120]   and um old bridge soccer league actually plays there now the so obviously recently both the
+[00:37:26.120 --> 00:37:30.500]   it used to be a boys club and a girls club two separate they have merged under one umbrella
+[00:37:30.500 --> 00:37:36.160]   over at soccer club um they utilize that um and what we do for the township we do still
+[00:37:36.160 --> 00:37:43.020]   cut and maintain that property so that savings of us sending you know our obviously our maintenance
+[00:37:43.020 --> 00:37:48.660]   crew would still go out but it's one less large field that they would have to cut right right and
+[00:37:48.660 --> 00:37:52.980]   you you were saying there'd be there's going to be lighting there they're currently already is
+[00:37:52.980 --> 00:37:59.040]   lighting which is which is why we've indicated this as being the best place for that because if
+[00:37:59.040 --> 00:38:04.740]   you were to put turf on the other complex once the sun goes down as good as turf is you can't play on
+[00:38:04.740 --> 00:38:11.700]   turf that facility that we've earmarked here already has those lights there and like nicole
+[00:38:11.700 --> 00:38:18.180]   said it has a uh a lot of um natural tree work there so the lighting isn't going to interrupt
+[00:38:18.180 --> 00:38:22.580]   when the house is right and the new lighting actually um takes away a lot of the light
+[00:38:22.580 --> 00:38:28.340]   pollution where it directs the lighting to the field if you when when monino park comes fully
+[00:38:28.340 --> 00:38:33.140]   on board if you could just look at some of the aerial views of what those two older fields that
+[00:38:33.140 --> 00:38:39.480]   we had what their overflow is based on what the three new ones is it's night and day yeah that's
+[00:38:39.480 --> 00:38:48.160]   great that's awesome now um so we we maintain the ownership of this right we're not releasing
+[00:38:48.160 --> 00:38:54.280]   the ownership it's it's you you can speak uh so we we have ownership on it but it's registered
+[00:38:54.280 --> 00:39:03.020]   open space inventory it's listed on njdep green acres great open space awesome great sometimes yes
+[00:39:03.020 --> 00:39:12.640]   um it's great sometimes um it's great in that when we we are able to apply for a grants application
+[00:39:12.640 --> 00:39:21.420]   because it's on the rossi list um i'm going to leave it at that and the uh the the uh parking
+[00:39:21.420 --> 00:39:27.300]   area this does that have to be repaved i mean certainly you know matt looks at all the capital
+[00:39:27.300 --> 00:39:32.020]   improvement projects i mean i'm only assisting matt in this grant application because there was
+[00:39:32.020 --> 00:39:35.020]   one caveat that says you have to have
+[00:39:35.020 --> 00:39:36.620]   a concept plan, it needs to be
+[00:39:36.620 --> 00:39:39.020]   to scale, and his office doesn't have that
+[00:39:39.020 --> 00:39:40.960]   capability, that's why I'm here
+[00:39:40.960 --> 00:39:42.460]   and engineering is here, but the next time
+[00:39:42.460 --> 00:39:44.520]   it's going to be him that presents to you
+[00:39:44.520 --> 00:39:46.520]   Okay, that's great, this looks awesome
+[00:39:46.520 --> 00:39:48.700]   Thank you very much, appreciate it
+[00:39:48.700 --> 00:39:51.200]   Yes
+[00:39:51.200 --> 00:39:52.800]   I know I
+[00:39:52.800 --> 00:39:54.640]   spend a lot of time in that soccer field
+[00:39:54.640 --> 00:39:56.780]   especially this year, I know the
+[00:39:56.780 --> 00:39:58.840]   the league itself is excited
+[00:39:58.840 --> 00:40:00.840]   for it, you know, the fact that we have both the
+[00:40:00.840 --> 00:40:07.500]   boys and the girls playing on here now and this year was you could attest how wet was it this year
+[00:40:07.500 --> 00:40:13.620]   that field that field took a beat and i know there was a lot of maintenance that that happened i think
+[00:40:13.620 --> 00:40:19.020]   this will help greatly in one making sure that those kids are able to play because i know there
+[00:40:19.020 --> 00:40:23.560]   were it rained in the morning you weren't able to play in the afternoon here where at least we're
+[00:40:23.560 --> 00:40:30.660]   going to be able to get those games in this year at the fall we went into middle to late November
+[00:40:30.660 --> 00:40:36.220]   on these and it was there was a couple games where it was it was cold six weeks you guys are right now
+[00:40:36.220 --> 00:40:42.000]   yes yes so I think that this is a this is a great start especially now that we have both
+[00:40:42.000 --> 00:40:47.200]   both clubs merged into one that this is truly truly like now a home field I think it's great
+[00:40:47.200 --> 00:40:51.580]   and this this did start when there was two separate soccer clubs the one club that was
+[00:40:51.580 --> 00:40:57.580]   using that had gone to the mayor at that time and said what can we do for a turf field so that's why
+[00:40:57.580 --> 00:41:03.260]   we had already put additional capital dollars in it last year and then when this you know and what
+[00:41:03.260 --> 00:41:07.540]   we were planning on doing was year by year asking for a little bit more capital dollars this
+[00:41:07.540 --> 00:41:16.060]   opportunity rose so we're taking a swing I'm very familiar with those fields for many many years
+[00:41:16.060 --> 00:41:20.440]   they're near my house and I'm always happy to go over there and see all the
+[00:41:20.440 --> 00:41:25.660]   activity it's phenomenal and you're right as far as the lights there's no
+[00:41:25.660 --> 00:41:29.320]   neighbors around there it's wooded so we don't get any complaints about the
+[00:41:29.320 --> 00:41:35.280]   lighting and I want to thank you for looking at our inventory and investing
+[00:41:35.280 --> 00:41:41.980]   the time and the desire to always constantly improve our fields and I do
+[00:41:41.980 --> 00:41:47.660]   do think it's a better use of it when it is artificial turf i just have one question about
+[00:41:47.660 --> 00:41:52.540]   the maintenance of it um because they are new that we've implemented them on other fields in
+[00:41:52.540 --> 00:41:59.180]   our town um for example um near guard gike park the field we did between the high school and gike
+[00:41:59.180 --> 00:42:05.080]   park has the man the maintenance you know with your staff the training and everything is that
+[00:42:05.080 --> 00:42:10.360]   like is like how do you go about doing so anytime or in my experience in the township i've worked
+[00:42:10.360 --> 00:42:16.260]   Anytime you get a new athletic synthetic turf field, whoever installs that, that purchase
+[00:42:16.260 --> 00:42:22.220]   also comes with a machine that you can drag behind, let's call it a golf cart type thing.
+[00:42:22.320 --> 00:42:25.960]   That's the kind of, you're putting your times through it, for lack of a better term, you
+[00:42:25.960 --> 00:42:29.440]   are fluffing it to make sure that it could pass a GMAX test.
+[00:42:29.780 --> 00:42:33.840]   Anytime anything like this is done, you get a GMAX testing.
+[00:42:33.940 --> 00:42:38.460]   That GMAX testing needs to be within certain levels for it to continue to be safe.
+[00:42:38.980 --> 00:42:44.240]   On new products like this, what we would also look to do is do a maintenance agreement,
+[00:42:44.380 --> 00:42:47.980]   similar to what the Board of Education does over on Lombardi Field.
+[00:42:48.220 --> 00:42:51.900]   They get it professionally groomed and professionally maintained.
+[00:42:52.900 --> 00:42:56.160]   Thank you, because I don't think a lot of people understand how you do that.
+[00:42:56.200 --> 00:43:02.620]   As part of that, whoever installs this, they train the maintenance guys on how to use the piece of equipment that comes with the purchase.
+[00:43:02.620 --> 00:43:10.980]   And they also always give you extra chrome rubber, which are the black pellets that you see that we keep on stand in case we have to make fixes and things like that.
+[00:43:11.100 --> 00:43:14.820]   We take some out, we put glue on it, we glue it back, we add some chrome rubber to it.
+[00:43:15.000 --> 00:43:15.560]   That's great.
+[00:43:15.800 --> 00:43:23.260]   And it's really, really nice when you go over there to see all the kids and how active it is and at so many different levels.
+[00:43:23.440 --> 00:43:24.840]   And I think it's wonderful.
+[00:43:25.440 --> 00:43:26.260]   Thank you so much.
+[00:43:26.580 --> 00:43:26.940]   You're welcome.
+[00:43:29.760 --> 00:43:33.160]   Okay, I'll just add, thank you again for a very good presentation.
+[00:43:33.620 --> 00:43:38.860]   I think it's always important for us to, you know, communicate and see what's going on,
+[00:43:38.900 --> 00:43:40.820]   and I think this is a very worthy project.
+[00:43:41.180 --> 00:43:42.280]   Thank you for all your time.
+[00:43:42.300 --> 00:43:46.480]   And I would like to thank Nicole and the engineering department for doing a lot of teaching.
+[00:43:46.480 --> 00:43:46.840]   Yeah, that's what I mean.
+[00:43:46.940 --> 00:43:52.360]   Once again, yeah, everybody came together and, yeah, and worked really well.
+[00:43:52.420 --> 00:43:56.680]   Before I open it to the public, does the mayor or the business administrator want to add anything?
+[00:43:59.760 --> 00:44:08.040]   I think it's a really good project, especially since the two soccer teams have merged together now.
+[00:44:08.360 --> 00:44:11.560]   And it's really a lot of people attending these games.
+[00:44:11.620 --> 00:44:12.580]   If you go, it's wonderful.
+[00:44:12.740 --> 00:44:14.720]   So fingers crossed that we get the grant.
+[00:44:14.960 --> 00:44:15.620]   Yeah, that's fair.
+[00:44:15.680 --> 00:44:16.680]   And again, grant money.
+[00:44:16.940 --> 00:44:20.360]   That's the hallmark of us is the grant money.
+[00:44:20.840 --> 00:44:24.840]   Okay, I'm going to open it up to the public if anyone in the public wishes to be heard.
+[00:44:25.180 --> 00:44:25.920]   Okay, Mr. Weber.
+[00:44:27.120 --> 00:44:27.560]   Okay.
+[00:44:27.560 --> 00:44:29.920]   Okay. Can he's okay?
+[00:44:31.120 --> 00:44:32.660]   All right. There we go.
+[00:44:34.280 --> 00:44:36.640]   All right. Ha, there you go. Service.
+[00:44:37.600 --> 00:44:38.100]   Thank you.
+[00:44:38.920 --> 00:44:46.440]   My oldest son started playing at Jake Brown, the field of Jake Brown.
+[00:44:47.320 --> 00:44:50.640]   The watering system there, Matt, would be great with whenever it rained.
+[00:44:50.740 --> 00:44:53.100]   We got about six inches of water that would never drain.
+[00:44:53.620 --> 00:45:00.500]   So we took a five-gallon pail, dug a hole so the water would flow into it, and then we pumped it out.
+[00:45:01.740 --> 00:45:05.660]   It took about 34 hours, but at least the next day it was planned.
+[00:45:07.420 --> 00:45:17.040]   Dicetown, I think the field was open, and it had been hydro-seeded in 1980 or 81, whichever the year it was open.
+[00:45:17.560 --> 00:45:20.920]   Problem was, there was no, it was on clay.
+[00:45:22.040 --> 00:45:24.300]   So we got there next year.
+[00:45:24.400 --> 00:45:27.060]   All we had was clay, dirt.
+[00:45:28.080 --> 00:45:32.760]   So the soccer league, and I was president for three years in 80, 81, and 84.
+[00:45:34.800 --> 00:45:39.920]   We were sitting on about $27,000 in the treasury, which belonged to the league.
+[00:45:40.580 --> 00:45:44.580]   And I asked, what do you guys want to do?
+[00:45:44.580 --> 00:45:47.120]   You know, you got $27,000 in there.
+[00:45:47.560 --> 00:45:51.420]   You want to build a clubhouse where you can have party time after?
+[00:45:52.000 --> 00:45:53.360]   Or do you want to have a field?
+[00:45:54.280 --> 00:46:00.180]   So we paid for and donated the field, the original thing to the town.
+[00:46:01.320 --> 00:46:06.460]   It's a long time coming, but congratulations.
+[00:46:06.460 --> 00:46:07.580]   Thank you.
+[00:46:17.560 --> 00:46:27.540]   so question for the team first of all have you identified what kind of contaminants are going to
+[00:46:27.540 --> 00:46:32.840]   be running off the field poisons that are going to be contaminating the woodlands that's the first
+[00:46:32.840 --> 00:46:38.060]   and the second is that you mentioned that we were going to it was going to be low maintenance but
+[00:46:38.060 --> 00:46:44.140]   now you've told me in the entire dais everybody listening that you're going to actually have to
+[00:46:44.140 --> 00:46:49.580]   maintenance on it and be trained on it and have new equipment so so in other
+[00:46:49.580 --> 00:46:54.700]   words we're not saving any maintenance time right because you're still having
+[00:46:54.700 --> 00:47:07.420]   to run maintenance right you mean you mean mowing the lawn and and what about
+[00:47:07.420 --> 00:47:12.280]   the flooding and the contamination of the turf grass the artificial turf grass
+[00:47:12.280 --> 00:47:19.660]   which is known to leach mercury and other metals I'm sorry yeah you want to
+[00:47:19.660 --> 00:47:26.440]   face me I get it he didn't know I know I apologize you know I like it so so so
+[00:47:26.440 --> 00:47:29.680]   what kind of things have you run you can direct your question to the council
+[00:47:29.680 --> 00:47:32.620]   well the council hasn't probably answered that on the last turf grass
+[00:47:32.620 --> 00:47:36.820]   thing that went up in Menino Park we talked about the fact that you're going
+[00:47:36.820 --> 00:47:41.260]   to spend four million dollars on turf grass this is a public hearing on
+[00:47:41.260 --> 00:47:47.080]   on Ticetown Road Parks. I understand but I'm just saying to you I'm pointing out a lawyer
+[00:47:47.080 --> 00:47:52.800]   Mark that that the reality is is that that was never answered before so the question to this
+[00:47:52.800 --> 00:47:59.600]   group who wants to market a new turf graph is tell us about the contamination to our community
+[00:47:59.600 --> 00:48:04.000]   because children are not supposed to be on it over 80 degrees and we know they're going to be
+[00:48:04.000 --> 00:48:11.420]   playing soccer and it's over 80 degrees as um you know frank just pointed out it's a flood plain
+[00:48:11.420 --> 00:48:16.480]   right so what are you doing to handle the flood plain and the contamination from those fields
+[00:48:16.480 --> 00:48:21.780]   so i could tell you it's not in the flood plain there's environmental areas that are south of the
+[00:48:21.780 --> 00:48:28.100]   property but it is not in an environmentally constrained area i can also i put up top there
+[00:48:28.100 --> 00:48:34.480]   if you see the infiltration system there's a geo member there's actually like a foam layer too as
+[00:48:34.480 --> 00:48:41.040]   well so when when precipitation falls from the sky it actually goes through many layers okay
+[00:48:41.040 --> 00:48:48.480]   there's cryogenic rubber that is placed in the infield with sands okay so so you have a man sorry
+[00:48:48.480 --> 00:48:52.380]   ma'am i gave you there was an opportunity for you to speak and i'm trying to answer your questions
+[00:48:52.380 --> 00:48:55.560]   but if you're going to speak over me that's going to be impossible i'm trying to answer your
+[00:48:55.560 --> 00:49:01.240]   questions you're saying that there's contaminants and mercury and i've been installing and designing
+[00:49:01.240 --> 00:49:07.320]   on the private side for 15 years synthetic turf and that i have never heard so i don't know where
+[00:49:07.320 --> 00:49:13.180]   your statement is coming from but i could tell you my own children play on synthetic turf and what i
+[00:49:13.180 --> 00:49:19.080]   do when they come home is i take off their clothes and i give them a shower the same that things that
+[00:49:19.080 --> 00:49:26.620]   I do when they play on natural grass because natural grass has contaminants just the same
+[00:49:26.620 --> 00:49:32.980]   fertilizer and chemicals to keep that grass green so there are dangers when you're talking about
+[00:49:32.980 --> 00:49:38.380]   both scenario but what I do is I take the precaution as a parent because my kids are
+[00:49:38.380 --> 00:49:45.400]   coming home from a field regardless of contaminants or not so what I'm asking you is there is no
+[00:49:45.400 --> 00:49:50.880]   there is no rubber or cryogenic rubber that gets through these layers it's actually filtrated
+[00:49:50.880 --> 00:49:56.380]   through these membranes and that's why specifically i put this cross-section up there so that the
+[00:49:56.380 --> 00:50:03.280]   public can see that so so to your point that you said that the collect it has a collection system
+[00:50:03.280 --> 00:50:07.940]   right there underneath it there's a perimeter drain system and there's laterals that run
+[00:50:07.940 --> 00:50:13.500]   underneath it they are not perforated but they collect and then they discharge at the low point
+[00:50:13.500 --> 00:50:17.260]   and the low point is south of the field.
+[00:50:18.020 --> 00:50:19.200]   Okay, thank you.
+[00:50:20.420 --> 00:50:24.380]   But you said you've never heard of any problems with synthetic turf.
+[00:50:24.380 --> 00:50:26.620]   No, I said I never heard of mercury.
+[00:50:26.960 --> 00:50:29.400]   Mercury and other metals in it.
+[00:50:30.000 --> 00:50:32.940]   So you just need to look up the Philadelphia baseball team
+[00:50:32.940 --> 00:50:35.060]   that has a bunch of people who have problems,
+[00:50:35.320 --> 00:50:38.380]   and then you can find simple things on synthetic turf.
+[00:50:38.500 --> 00:50:41.380]   But by the way, it was first created by Monsanto Corporation,
+[00:50:42.160 --> 00:50:43.060]   now part of Bayer.
+[00:50:43.500 --> 00:50:50.300]   so I know a lot about the turf too I know that there's a whole list litany of things children
+[00:50:50.300 --> 00:50:55.080]   can't be on it over the temperature of 80 degrees so I hope your kids are not playing soccer when
+[00:50:55.080 --> 00:51:00.260]   it's over 80 degrees on the grass because the grass heats up much hotter than standard the
+[00:51:00.260 --> 00:51:10.020]   turf heats up much faster than real grass right does it not is that question for council president
+[00:51:10.020 --> 00:51:14.320]   and council or is that question directed to me because I think our township attorney said that
+[00:51:14.320 --> 00:51:18.560]   your question should be directed to council. But I think council is not allowed to answer questions,
+[00:51:18.560 --> 00:51:23.020]   right? So again, it's a public hearing. In order to maintain order,
+[00:51:23.780 --> 00:51:28.620]   but if you direct a question to the council president and then so that we can have a
+[00:51:28.620 --> 00:51:34.340]   give and take, then the answers can be the questions to the extent that it can be answered
+[00:51:34.340 --> 00:51:39.700]   can be answered. Okay, sorry, council president. By the way, congratulations for your reappointment.
+[00:51:40.020 --> 00:51:43.480]   to the position, although I know you're going to miss your neighbor, but she's not too far
+[00:51:43.480 --> 00:51:49.780]   away, so, you know, right, anyway, since the questions are to you, I'm assuming you're
+[00:51:49.780 --> 00:51:53.620]   going to have to give them back to us in two weeks?
+[00:51:53.620 --> 00:51:59.440]   Again, it's a public hearing, so I'm just asking for order to direct it to the Council
+[00:51:59.440 --> 00:52:03.100]   President, and to the extent that it can be answered, Council President can direct if
+[00:52:03.100 --> 00:52:05.220]   there's somebody here who can answer the question.
+[00:52:05.220 --> 00:52:09.500]   Council President, the reason we go to the public during these hearings is because the
+[00:52:09.500 --> 00:52:13.500]   Green Acres application wants to hear what the public's concerns are.
+[00:52:13.500 --> 00:52:24.180]   So the public's concern will be documented in the meeting minutes for the application itself.
+[00:52:24.580 --> 00:52:25.500]   And part of the whole process.
+[00:52:26.240 --> 00:52:26.440]   Yes.
+[00:52:26.720 --> 00:52:33.400]   So if the council looks up the conversation that was had over Menino Park,
+[00:52:33.840 --> 00:52:38.900]   I brought up the litany of compounds that are eliminated in artificial turf.
+[00:52:39.500 --> 00:52:42.920]   So if you want to look that one up, I do have it documented.
+[00:52:43.240 --> 00:52:44.880]   I think you remember it, Council President.
+[00:52:46.500 --> 00:52:49.020]   But what I do have a problem with is, I guess,
+[00:52:49.140 --> 00:52:54.140]   it's a very true Councilperson Paschetti that we do have a lot of parks,
+[00:52:54.140 --> 00:52:59.120]   but I don't consider artificial turf to be a park-like thing.
+[00:52:59.480 --> 00:53:02.180]   I think that that's not really part of the healthy environment
+[00:53:02.180 --> 00:53:03.900]   that we seek in this town.
+[00:53:04.320 --> 00:53:08.880]   But more so, I'm concerned mostly about the children and their exposure
+[00:53:08.880 --> 00:53:12.160]   and then the downstream effects to the wildlife in our community.
+[00:53:13.000 --> 00:53:14.840]   Okay, well, your concerns have been noted.
+[00:53:14.920 --> 00:53:15.240]   Thank you.
+[00:53:15.340 --> 00:53:19.180]   And your opinion is your opinion, so he can have a different one,
+[00:53:19.340 --> 00:53:21.040]   and, you know, she'll note everything.
+[00:53:21.100 --> 00:53:22.620]   But you will look up the science, right?
+[00:53:22.820 --> 00:53:25.360]   Yes, that's part of the plan.
+[00:53:26.700 --> 00:53:30.100]   Madam President, could I just ask Nicole a few questions?
+[00:53:30.320 --> 00:53:30.540]   Sure.
+[00:53:31.680 --> 00:53:35.600]   So the application has to be submitted to Green Acres.
+[00:53:36.020 --> 00:53:36.880]   February 7th.
+[00:53:36.880 --> 00:53:39.500]   Right, Department of Environmental Protection, Green Acres.
+[00:53:39.740 --> 00:53:39.960]   Yes.
+[00:53:40.180 --> 00:53:41.080]   And they know it's synthetic.
+[00:53:41.400 --> 00:53:41.640]   Yes.
+[00:53:41.740 --> 00:53:47.400]   Is there anything in the regulations that prohibit the utilization of synthetic fields for open space?
+[00:53:47.540 --> 00:53:47.720]   No.
+[00:53:48.140 --> 00:53:57.160]   So the agency that's responsible for the environment in the state of New Jersey allows for these types of fields to be placed in open space inventory,
+[00:53:57.160 --> 00:54:02.220]   which they, under their rules and regulations, ultimately have purview and jurisdiction over, correct?
+[00:54:03.220 --> 00:54:04.140]   Just want to make sure.
+[00:54:04.740 --> 00:54:05.580]   One last thing.
+[00:54:05.760 --> 00:54:05.960]   Sure.
+[00:54:06.120 --> 00:54:09.880]   on menino park it's been addressed a couple of times that the synthetic turf fields that we're
+[00:54:09.880 --> 00:54:15.880]   constructing now that application contract plan specifications cost estimate go to green acres
+[00:54:15.880 --> 00:54:19.400]   for their review prior to us bidding out that project and awarding that was going to be one
+[00:54:19.400 --> 00:54:26.840]   of my questions if in fact it had to be submitted tv thank you for explaining yeah thanks for the
+[00:54:26.840 --> 00:54:51.740]   clarity the problem was is because it was on Ticetown field it was clay they put
+[00:54:51.740 --> 00:54:56.420]   in you know all the net the grass blanket that first year and the grass
+[00:54:56.420 --> 00:55:04.020]   was dead after that not because of bad chemicals because there was no water flooding or correct me
+[00:55:04.020 --> 00:55:13.860]   if i'm wrong eric that field does not flood does it it's wet it holds water so does my so does my
+[00:55:13.860 --> 00:55:20.420]   backyard as i can attest to over the past couple weeks with all the rain
+[00:55:22.980 --> 00:55:25.760]   And seriously, speaking of environmental issues,
+[00:55:26.260 --> 00:55:29.480]   one of the things that we always did with our four children when they played
+[00:55:29.480 --> 00:55:32.580]   was inspect them for...
+[00:55:32.580 --> 00:55:33.080]   Ticks.
+[00:55:33.520 --> 00:55:34.040]   Ticks.
+[00:55:34.360 --> 00:55:34.640]   Ticks.
+[00:55:34.800 --> 00:55:37.680]   Is there anything that can be included in this thing that,
+[00:55:38.820 --> 00:55:42.880]   in this package that is available in the marketplace now?
+[00:55:46.100 --> 00:55:47.440]   I'm sorry, for ticks?
+[00:55:48.560 --> 00:55:52.600]   I mean, I know that in my backyard I do an environmental spray,
+[00:55:52.980 --> 00:55:59.980]   um that maybe um mr mercurio can look into i don't know we we've reached out to the county many times
+[00:55:59.980 --> 00:56:05.940]   on this um and i know that you can always request even sorry even as a homeowner you can request for
+[00:56:05.940 --> 00:56:10.740]   them to come and spray for mosquitoes uh when we've spoke to their science and engineering
+[00:56:10.740 --> 00:56:15.920]   department over there they don't have anything specifically for ticks so unfortunately i mean
+[00:56:15.920 --> 00:56:20.280]   you know i know um some of the employees for parks and rec i know some of the employees for
+[00:56:20.280 --> 00:56:25.800]   up public works certain but certain times a year they have to check for ticks literally every time
+[00:56:25.800 --> 00:56:30.360]   they're getting back in the truck so it is unfortunate but i think maintenance um and
+[00:56:30.360 --> 00:56:34.440]   making sure you're checking your body your animals and your children is probably the best bet for that
+[00:56:38.440 --> 00:56:43.800]   the other thing i would want to mention is uh there was a comment made about health value in
+[00:56:43.800 --> 00:56:54.080]   this. It's over 40 years ago. That league has been in place since 1964. I think now, Eric,
+[00:56:54.260 --> 00:57:02.280]   help me, there's what, probably 1,500 or 1,600 between the boys and girls playing right now?
+[00:57:03.640 --> 00:57:09.460]   I don't think it's that much. I think it's in the 700s, 700 to 800 total.
+[00:57:09.660 --> 00:57:11.180]   See if you can find out exactly.
+[00:57:11.180 --> 00:57:14.360]   If you count the Just for Kicks, I think that's a little different.
+[00:57:14.620 --> 00:57:16.560]   Just for Kicks is a separate button.
+[00:57:16.560 --> 00:57:21.040]   I'd rather see my kids having two games a week than sitting in front of a computer.
+[00:57:25.400 --> 00:57:27.480]   People have a really good point, Frank.
+[00:57:27.560 --> 00:57:27.940]   Thank you.
+[00:57:28.920 --> 00:57:32.620]   How much money did you say it's going to cost us to replace this with artificial turf?
+[00:57:33.640 --> 00:57:38.900]   The total cost is $1.9 million, and that includes the soft cost and the hard costs
+[00:57:38.900 --> 00:57:42.840]   for engineering, construction, inspection, permitting, surveying, etc.
+[00:57:43.020 --> 00:57:46.880]   How much does it cost to have somebody mow the fields twice a week?
+[00:57:49.520 --> 00:57:53.100]   That would have to depend on who that employee is, who's cutting it,
+[00:57:53.500 --> 00:57:54.820]   how much gas they need.
+[00:57:54.900 --> 00:57:57.360]   I can come up with a number if I'm given time.
+[00:57:57.440 --> 00:57:59.160]   I can't give you that number on the spot right now.
+[00:57:59.640 --> 00:58:03.260]   In a lifetime, do you think that that's going to cost $1.9 million
+[00:58:03.260 --> 00:58:11.320]   dollars for that person to cut the field twice a week during the summertime I think the value of
+[00:58:11.320 --> 00:58:18.840]   the additional playability on the field is is something that you can't put a dollar amount to
+[00:58:18.840 --> 00:58:23.880]   and that's what we're here in front of council for it's also important to know that this is a
+[00:58:23.880 --> 00:58:29.640]   grant application and I think council knows oftentimes I come to you and I say we like to
+[00:58:29.640 --> 00:58:30.960]   find other people's money.
+[00:58:31.120 --> 00:58:37.720]   Granted, Mayor Walker always reminds me it's still our money, but it's from a bigger pot.
+[00:58:37.720 --> 00:58:42.920]   And what this administration and what our past administration has always charged us to
+[00:58:42.920 --> 00:58:46.440]   do is to try and find other people's money, and that's what we're doing tonight.
+[00:58:47.940 --> 00:58:53.360]   So in the event it's not funded by Green Acres, are you going to table this and not
+[00:58:53.360 --> 00:58:57.400]   change the turf from grass to-
+[00:58:57.400 --> 00:59:02.020]   Mrs. Jacknewitz, excuse me. This, again, is not what this was about.
+[00:59:02.020 --> 00:59:11.360]   It was a hearing of the residents. For you to speak, give your opinion, not to go on back and forth like that.
+[00:59:11.620 --> 00:59:15.980]   She will note all the opinions, right? They will be there for anyone to see in the minutes,
+[00:59:16.240 --> 00:59:18.720]   and then she will work on the concerns.
+[00:59:19.200 --> 00:59:22.460]   Okay, so then the one question is that if you don't get the Green Acres money,
+[00:59:22.560 --> 00:59:25.200]   does that mean that you guys are going to turn this down, reject this?
+[00:59:26.540 --> 00:59:27.960]   That would remain to be seen.
+[00:59:27.960 --> 00:59:30.940]   This tonight is an application for Green Acres.
+[00:59:31.460 --> 00:59:39.280]   But Matt McCurrios' past recreational requests for capital bonds
+[00:59:39.280 --> 00:59:41.760]   has included money over the years
+[00:59:41.760 --> 00:59:45.600]   so that he doesn't hit the township hard with the big dollar amount
+[00:59:45.600 --> 00:59:48.360]   but slowly grows the pot so that this can be done.
+[00:59:48.540 --> 00:59:52.500]   If the grants application comes in, and we are favored for that,
+[00:59:52.500 --> 00:59:55.620]   and I hope so, I hope we are, and we do that application
+[00:59:55.620 --> 00:59:58.960]   and we get it in under budget, we cancel that prior year capital bond
+[00:59:58.960 --> 01:00:00.500]   and it's saving the town that money.
+[01:00:00.960 --> 01:00:02.640]   And that's what he's trying to do.
+[01:00:02.980 --> 01:00:03.420]   Okay.
+[01:00:03.720 --> 01:00:04.060]   All right.
+[01:00:04.120 --> 01:00:05.100]   Thank you very much.
+[01:00:05.400 --> 01:00:08.660]   Is there anyone else in the public who wishes to be heard on this subject?
+[01:00:09.880 --> 01:00:10.280]   Okay.
+[01:00:10.420 --> 01:00:12.640]   Seeing no hands, I'll close the public portion.
+[01:00:13.440 --> 01:00:15.380]   Thank you very much for the presentation.
+[01:00:17.380 --> 01:00:18.320]   Do you want it?
+[01:00:22.840 --> 01:00:26.460]   Does that end the presentation for Tishtown Road?
+[01:00:26.860 --> 01:00:33.200]   Nicole, the council president would like to see if we can move the hearing presentation.
+[01:00:33.200 --> 01:00:39.540]   The liquor license, just because there's residents in there that are waiting to get
+[01:00:39.540 --> 01:00:40.040]   in and out.
+[01:00:40.220 --> 01:00:42.320]   Is it a fairly long presentation?
+[01:00:44.160 --> 01:00:45.580]   If you want, I can hold off.
+[01:00:45.700 --> 01:00:49.340]   If you want to save time for public comment, if there is some, we should let it out.
+[01:00:49.340 --> 01:00:54.260]   Just, you know, being that there is public here, and there is the gentleman here.
+[01:00:54.340 --> 01:00:59.360]   I don't know, you know, if maybe we could do that first, and then we'll come back to your presentation.
+[01:01:00.100 --> 01:01:01.240]   Thank you very much.
+[01:01:08.500 --> 01:01:11.380]   Mr. Alita, if you could come and approach the dais.
+[01:01:11.380 --> 01:01:26.580]   Okay. This is liquor license number 1209-33-009-003, Red Zebra, LLC. Good evening.
+[01:01:27.520 --> 01:01:28.220]   Have a seat, sir.
+[01:01:28.240 --> 01:01:29.280]   You could sit if you like.
+[01:01:30.040 --> 01:01:35.240]   This way. Either way. Just so that you sit on one side so they can sit on the other.
+[01:01:36.240 --> 01:01:36.940]   You're welcome.
+[01:01:41.380 --> 01:01:50.420]   so this liquor license is back before council because of some stipulations that were placed
+[01:01:50.420 --> 01:01:56.300]   on their license um at their last renewal um they were supposed to come back in december we had a
+[01:01:56.300 --> 01:02:02.640]   little uh miscommunication and so we brought them back the next available meeting in january
+[01:02:02.640 --> 01:02:05.740]   Okay, good evening.
+[01:02:05.740 --> 01:02:08.820]   Mr. You want to start off?
+[01:02:08.820 --> 01:02:12.180]   I just, again, as the clerk said, it's one of the conditions they're supposed to come
+[01:02:12.180 --> 01:02:18.520]   back for council, I think it was four times before the next renewal, to ensure that they're
+[01:02:18.520 --> 01:02:24.540]   complying with the license requirements and there's no additional, I'll call my words,
+[01:02:24.540 --> 01:02:29.540]   problems associated with the site, given the complaints that we had at the last renewal.
+[01:02:29.540 --> 01:02:34.800]   So we have acting chief here and the officer, if they can give us an update since last time
+[01:02:34.800 --> 01:02:39.420]   we're here relative to any complaints received or noted.
+[01:02:40.780 --> 01:02:41.980]   Maybe we can start there.
+[01:02:42.220 --> 01:02:42.900]   Yeah, good evening.
+[01:02:43.040 --> 01:02:43.980]   Thank you for being here.
+[01:02:44.800 --> 01:02:49.480]   So when we first put this into place, it went to effect July 1st prior to.
+[01:02:50.000 --> 01:02:54.000]   There was a total of 30 times in which the police department was called to the establishment
+[01:02:54.000 --> 01:02:59.060]   since November of 2022 when the establishment went under new management.
+[01:02:59.540 --> 01:03:13.140]   Since the stipulations were added to the liquor license and went to effect July 1st, there have been six calls to service at the establishment and only two since September 1st.
+[01:03:13.140 --> 01:03:16.840]   So it appears that everything is working accordingly.
+[01:03:17.840 --> 01:03:25.720]   We haven't had anything, at least on our records, since October 1st of 2023, which shows significant improvement.
+[01:03:25.720 --> 01:03:32.940]   I even spoke with our four midnight sergeants who were the ones that were facing these issues head on.
+[01:03:33.620 --> 01:03:38.160]   They advised that everything has been actually really good at the establishment.
+[01:03:38.320 --> 01:03:39.440]   They haven't had any issues.
+[01:03:40.060 --> 01:03:46.980]   I'm sure Mr. Alita can agree that there hasn't been anything that arose within the last few months since these stipulations have been put into place.
+[01:03:48.440 --> 01:03:49.580]   Thank you very much.
+[01:03:49.660 --> 01:03:51.900]   Does the council have any comments or questions?
+[01:03:52.380 --> 01:03:53.140]   I just have a comment.
+[01:03:53.440 --> 01:03:54.600]   Okay, Mrs. DiCaro?
+[01:03:54.600 --> 01:04:08.680]   Yeah. No, I'm just happy. I'm happy to hear that the stipulations have been adhered to and that the amount of calls have gone down significantly. So I'm very happy to hear that. That's all.
+[01:04:09.460 --> 01:04:11.340]   Okay. Anyone else on my left?
+[01:04:12.820 --> 01:04:15.400]   Very good, especially during the holidays, too.
+[01:04:15.400 --> 01:04:41.200]   All right, so now I'm going to open it to the public.
+[01:04:41.200 --> 01:04:45.060]   Is there anyone in the public who wishes to come up and be heard on this matter?
+[01:04:45.400 --> 01:04:50.520]   Okay, seeing no hands, I will close the public portion.
+[01:04:50.520 --> 01:04:52.520]   And now I'd like to get your --
+[01:04:52.520 --> 01:04:55.260]   One question I had.
+[01:04:55.260 --> 01:05:00.800]   Have the hours of operation -- I know the call has been down, but is there a correlation
+[01:05:00.800 --> 01:05:03.880]   because the hours of operation have changed or have they been reduced?
+[01:05:03.880 --> 01:05:14.740]   The number of hours that you're open, have they changed?
+[01:05:14.740 --> 01:05:18.500]   don't know i just want to see if there's a there's a correlation to that they did change it a little
+[01:05:18.500 --> 01:05:24.020]   bit because it's it's impossible to uh you know customers customers and that and that kind of
+[01:05:24.020 --> 01:05:29.380]   business they are late and once you don't have a late customer so throughout the week it's a little
+[01:05:29.380 --> 01:05:33.620]   bit of change okay i just want to want to see winter it's a little bit slower so it's like a
+[01:05:33.620 --> 01:05:38.180]   little bit you gotta work for them man president
+[01:05:40.900 --> 01:05:46.580]   now they have to come back again there's another uh two times i think right two more times before
+[01:05:46.580 --> 01:05:56.340]   the renewal in june thank you thank you good job
+[01:06:05.060 --> 01:06:10.340]   okay now we're ready for gike park completely inclusive playground this is the public hearing
+[01:06:10.340 --> 01:06:14.660]   for this welcome back
+[01:06:28.500 --> 01:06:33.840]   thank you council president this is similar to Tice Town and where we have
+[01:06:33.840 --> 01:06:38.540]   to meet their criteria for submitting an application and again you know the
+[01:06:38.540 --> 01:06:45.960]   first slide first slide that I have up is just the public hearing requirements
+[01:06:45.960 --> 01:06:50.180]   again you are all here tonight we're here after 6:00 p.m. we've invited the
+[01:06:50.180 --> 01:06:54.500]   public to come here by a newspaper article I've received my affidavit from
+[01:06:54.500 --> 01:07:00.500]   the clerk's office the quorum is is here a concept plan I'm going to have in the
+[01:07:00.500 --> 01:07:04.340]   next couple of slides there's an environmental impact assessment and
+[01:07:04.340 --> 01:07:08.420]   alternative analysis that we had done on the project there's a public comment
+[01:07:08.420 --> 01:07:12.740]   period that we're going to open up to at the end of this there's a green acres
+[01:07:12.740 --> 01:07:16.740]   enabling resolution that's on the consent agenda tonight and then there's
+[01:07:16.740 --> 01:07:23.520]   going to be separate minutes prepared at the end of this meeting so you could see
+[01:07:23.520 --> 01:07:32.300]   guide Park is located between and then also the high school actually abuts the
+[01:07:32.300 --> 01:07:38.020]   property line of the high school there's a playground located right across the
+[01:07:38.020 --> 01:07:43.020]   circular driveway where Camp Robin is located. There's a pavilion next to it and then there's
+[01:07:43.020 --> 01:07:49.420]   like a parking lot right beyond it. I gave you a closer image of what that playground looks like
+[01:07:49.420 --> 01:07:54.500]   and you know from afar when I went to see it I was like oh it's actually not bad you know it's
+[01:07:54.500 --> 01:08:01.900]   nice and it looks like it's ADA compliant because there are ramps but just the mulch alone doesn't
+[01:08:01.900 --> 01:08:08.420]   make it ADA compliant. And so there was a grant application and an opportunity for a completely
+[01:08:08.420 --> 01:08:15.800]   inclusive playground that the Green Acres program was offering. And one of the questions that struck
+[01:08:15.800 --> 01:08:24.760]   me in the application was, is there a completely inclusive playground in your township? And if so,
+[01:08:24.760 --> 01:08:30.420]   how many miles from this location? And when Matt answered that question, he said, no, zero.
+[01:08:31.000 --> 01:08:33.120]   And so I thought, oh, that might bring us up
+[01:08:33.120 --> 01:08:34.380]   a little bit on the application.
+[01:08:36.000 --> 01:08:37.940]   Again, we have a tax map in here.
+[01:08:37.940 --> 01:08:42.440]   We're identifying the block as block 12, 261, lot 13.
+[01:08:43.720 --> 01:08:45.960]   And then this is actually the design
+[01:08:45.960 --> 01:08:48.580]   of the completely inclusive playground
+[01:08:48.580 --> 01:08:50.440]   directly superimposed.
+[01:08:50.700 --> 01:08:53.160]   And there's some features that are in here
+[01:08:53.160 --> 01:08:55.840]   that aren't on the first iteration.
+[01:08:56.040 --> 01:08:58.780]   And I know that, you know, sometimes when somebody
+[01:08:58.780 --> 01:09:04.660]   gets frequent frequents a park you know they like some features and maybe you know I said oh well can
+[01:09:04.660 --> 01:09:10.920]   we have a rock wall there's a rock wall there but I mean when I looked at the when I looked at the
+[01:09:10.920 --> 01:09:17.320]   views of the the 3d rendering of it I mean I think there's something there for everybody and it's
+[01:09:17.320 --> 01:09:22.920]   certainly you know worth the cost because of look at the amenities I don't think that there's a park
+[01:09:22.920 --> 01:09:27.700]   anywhere you know surrounding or in the neighboring townships that look like this
+[01:09:27.700 --> 01:09:32.380]   and obviously it's for those that are disadvantaged and there's also for those
+[01:09:32.380 --> 01:09:40.420]   that are able-bodied as well you know big and small this laundry list that I'm showing you here
+[01:09:40.420 --> 01:09:45.360]   on the several slides that's the cost estimate that we were working on with the manufacturer
+[01:09:45.360 --> 01:09:52.240]   of the park equipment we did put an environmental impact assessment together and if you noticed in
+[01:09:52.240 --> 01:09:58.160]   that original concept plan where you saw the plan lay out we were staying within the area or the
+[01:09:58.160 --> 01:10:03.360]   boundaries of that rubber mulch area so there's no real environmental concerns if anything it's
+[01:10:03.360 --> 01:10:09.160]   better because that rubber mulch sort of migrates off of that area and now we're going to have a
+[01:10:09.160 --> 01:10:14.660]   port in place rubber base and that's what makes it ADA compliant because it's almost when you look
+[01:10:14.660 --> 01:10:20.580]   at it it just looks like one you know smooth area and that'll allow the wheelchairs to get by
+[01:10:20.580 --> 01:10:22.260]   without having any difficulties.
+[01:10:23.180 --> 01:10:25.100]   So the replacement of the existing playground
+[01:10:25.100 --> 01:10:29.000]   at Gregg Park will not have an environmental impact
+[01:10:29.000 --> 01:10:30.240]   to any of our resources.
+[01:10:30.900 --> 01:10:33.440]   The short-term impact might be the disruption
+[01:10:33.440 --> 01:10:35.000]   of the construction itself,
+[01:10:35.180 --> 01:10:37.360]   but really we're not looking to, you know,
+[01:10:37.400 --> 01:10:38.820]   we're looking to get in and get out.
+[01:10:39.560 --> 01:10:41.460]   The township does not anticipate
+[01:10:41.460 --> 01:10:44.400]   that the adjacent environmental features will be affected.
+[01:10:44.540 --> 01:10:45.820]   There's really, when you look at it,
+[01:10:45.900 --> 01:10:48.480]   it's in the centralized location of the park.
+[01:10:48.660 --> 01:10:51.920]   It's not by any environmentally constrained areas.
+[01:10:52.640 --> 01:11:01.120]   And once it's completed, it's anticipated that the new completely inclusive playground at Guyke Park will accommodate the needs of residents, including those with disabilities.
+[01:11:02.700 --> 01:11:08.560]   So, again, what I'm asking tonight is for authorization for us to submit a grant application to Green Acres.
+[01:11:08.560 --> 01:11:12.880]   This one's different in that the max award is $750,000.
+[01:11:13.960 --> 01:11:17.220]   And we're north of a million on this one.
+[01:11:17.280 --> 01:11:22.900]   and I have to go back to that, $1.23 million.
+[01:11:25.200 --> 01:11:27.500]   And so, but this has a max award,
+[01:11:27.620 --> 01:11:29.900]   where the other application for Ticetown Park
+[01:11:29.900 --> 01:11:32.760]   has a 25% match,
+[01:11:32.760 --> 01:11:35.320]   but Mr. Mercurio has done that already
+[01:11:35.320 --> 01:11:38.200]   by putting some money in our capital funding,
+[01:11:38.360 --> 01:11:40.240]   so we're ready, and now they know that.
+[01:11:41.220 --> 01:11:42.340]   And so this one is,
+[01:11:42.720 --> 01:11:45.020]   we're going to prepare draft public hearing minutes meetings
+[01:11:45.020 --> 01:11:46.900]   with the help of the clerk's office,
+[01:11:47.280 --> 01:11:52.000]   and then we're going to submit hopefully on the 6th we're going to have the uh resolution
+[01:11:53.040 --> 01:11:57.680]   approving the minutes and then we're going to have it um the submission on the 7th
+[01:12:01.440 --> 01:12:05.520]   thank you okay council all right we'll start on
+[01:12:07.280 --> 01:12:15.440]   hey mrs de cara yeah hi so great job thank you um i'm looking at this and i'm just wondering you
+[01:12:15.440 --> 01:12:25.240]   did mention wheelchair access and you mentioned ramps um is there uh what what are what is the
+[01:12:25.240 --> 01:12:32.580]   specific handicap accessible things uh that are in this picture it's not so if you see if you see
+[01:12:32.580 --> 01:12:37.320]   the rendering itself you can see that you can come from grade like by the swings on the right
+[01:12:37.320 --> 01:12:45.840]   side of this photo? Right. Do you see it? You see the small one without the top? You see the small
+[01:12:45.840 --> 01:12:51.480]   swings without the top? Oh, all the way over there. Okay. Yes. So your left probably. There's a ramp
+[01:12:51.480 --> 01:12:59.140]   there. So if you look at that screen, it's to the right side. Okay. It's to the right side. Okay. The
+[01:12:59.140 --> 01:13:04.020]   ramp starts there. So they could access the features on, I don't know the correct terminology,
+[01:13:04.980 --> 01:13:09.940]   the the like that play area they could they could access they could be in their wheelchair and they
+[01:13:09.940 --> 01:13:15.620]   could access that like you know the different elevations right by going up these certain ramps
+[01:13:15.620 --> 01:13:20.340]   so there's not stairs there it's just different variations of ramps that go up this grade
+[01:13:20.340 --> 01:13:25.380]   the swings if you notice the one that's covered with the canopy sure if you go if you go a little
+[01:13:25.380 --> 01:13:34.900]   bit closer on that one um there is two ada accessible swings there and then what happens
+[01:13:34.900 --> 01:13:39.700]   is it's the rubber mulch now that's down there that's currently installed there would be poured
+[01:13:39.700 --> 01:13:46.020]   in place rubber and that's another ada feature and then the surrounding areas like for example
+[01:13:46.660 --> 01:13:54.820]   the parking lot to to the playground itself doesn't meet ada compliance you need to have
+[01:13:55.380 --> 01:14:06.440]   You know, it needs to be striped correctly, the parking sizes needs to be right, the signage needs to be there, there needs to be detectable warning surface, and then you need to make sure that that grade is corrected.
+[01:14:06.620 --> 01:14:19.400]   Also, when I noticed the circular driveway that is between the Camp Robbin building and the entrance, it's almost like they do a break in the split rail fence.
+[01:14:19.400 --> 01:14:27.960]   They put another split rail fence. It's a full height curb and it's almost like you're squeezing by there and there was a ponding in that area.
+[01:14:28.120 --> 01:14:32.680]   So it's like you need to make that one firm and stable. Two, there needs to be an accessible ramp.
+[01:14:33.000 --> 01:14:36.060]   There needs to be, like, a detectable warning surface there,
+[01:14:36.180 --> 01:14:39.680]   and then you need to put a hard surface to that playground from there
+[01:14:39.680 --> 01:14:43.260]   in case a parent wants to drop their child there
+[01:14:43.260 --> 01:14:45.680]   and have them access the park that way.
+[01:14:45.900 --> 01:14:46.160]   Okay.
+[01:14:46.620 --> 01:14:50.420]   So it's not just the park itself, but it's the features that lead to the park.
+[01:14:50.420 --> 01:14:52.200]   Around the park, okay, going in.
+[01:14:52.200 --> 01:14:54.680]   And that's not noted in this, right?
+[01:14:55.220 --> 01:14:56.240]   It's in the cost estimate.
+[01:14:56.280 --> 01:14:57.320]   It's in the cost estimate, okay.
+[01:14:58.780 --> 01:15:01.320]   I want to say the cost estimate is on the higher level
+[01:15:01.320 --> 01:15:05.900]   because now a park designer is trying to estimate
+[01:15:05.900 --> 01:15:09.220]   what a site civil construction would cost.
+[01:15:10.000 --> 01:15:12.520]   You know, so it's a little bit, it's probably a little off.
+[01:15:12.600 --> 01:15:13.820]   It's probably a little higher.
+[01:15:14.020 --> 01:15:16.580]   But when we go in for a Green Acres grant application,
+[01:15:16.580 --> 01:15:20.460]   I want it as high as it can be because I'm only going to get 750.
+[01:15:20.840 --> 01:15:23.460]   And on the other application, I'm only getting 75%.
+[01:15:23.460 --> 01:15:25.820]   So the higher the number, the better it is for me.
+[01:15:26.120 --> 01:15:27.340]   Sure, sure, absolutely.
+[01:15:27.760 --> 01:15:32.760]   - Okay, so these swings are handicap accessible
+[01:15:33.120 --> 01:15:35.220]   even for wheelchairs, or?
+[01:15:35.220 --> 01:15:39.540]   - Yes, it's wider, it's actually lower,
+[01:15:39.540 --> 01:15:43.480]   there's like a special bar, if I could zoom into it.
+[01:15:43.480 --> 01:15:45.480]   - I know, I'm trying to zoom in on my head.
+[01:15:45.480 --> 01:15:49.200]   - My sense would be is that they would get out
+[01:15:49.200 --> 01:15:51.940]   of their chair and there's a way for them to sit
+[01:15:51.940 --> 01:15:56.240]   so that they're able to, it's a larger swing.
+[01:15:56.240 --> 01:15:59.860]   that's what makes it accessible, not the chair itself,
+[01:15:59.860 --> 01:16:02.240]   but someone helping it out of the chair.
+[01:16:02.240 --> 01:16:03.080]   - Okay.
+[01:16:03.080 --> 01:16:05.060]   - There's also a harness that comes down
+[01:16:05.060 --> 01:16:09.080]   and clips between your legs so that you stay in there.
+[01:16:09.080 --> 01:16:12.340]   - Okay, all right, very good, thank you.
+[01:16:12.340 --> 01:16:14.940]   - All right, anyone else on my left, Mr. De Palma.
+[01:16:14.940 --> 01:16:17.040]   - I just want to thank you guys, it's great,
+[01:16:18.780 --> 01:16:21.640]   being able to now for any resident in the town,
+[01:16:21.640 --> 01:16:26.240]   regardless of able-bodied or not, wheelchair or not,
+[01:16:26.240 --> 01:16:30.560]   um to be able to utilize the park it's great especially being right in the proximity of
+[01:16:30.560 --> 01:16:40.120]   camp robin you know i think this is you know i love it thank you anyone else on my list
+[01:16:40.120 --> 01:16:50.240]   i just think it's incredible to think about all children it's so important everybody should have
+[01:16:50.240 --> 01:16:56.100]   a place where they can just go you know and i was talking to my family maybe a year ago and i
+[01:16:56.100 --> 01:17:00.620]   thought about it because i ran for the board of ed and we have a lot of kids in town that need this
+[01:17:00.620 --> 01:17:06.540]   and old bridges and and i i spoke to anita and i look at the agenda and i say i'm finally going to
+[01:17:06.540 --> 01:17:11.160]   do it it's really exciting sometimes i know there's money and we have to do certain things but
+[01:17:11.160 --> 01:17:16.680]   the joy on these kids faces when they got someplace to go it's just priceless it's really
+[01:17:16.680 --> 01:17:20.640]   priceless so thank you so much i got goosebumps and i sincerely mean that thanks so much
+[01:17:20.640 --> 01:17:28.440]   i really appreciate it and i'm sure all the families do it's not just for the kids it's
+[01:17:28.440 --> 01:17:33.560]   for the family something to you know do and feel part of the community and be with other kids
+[01:17:33.560 --> 01:17:37.840]   together it's great and i'm glad that you pay attention to this and we're always looking for
+[01:17:37.840 --> 01:17:43.820]   things and doing grants and making the town better thank you okay thank you very much i really think
+[01:17:43.820 --> 01:17:49.240]   this is a fantastic project i think a lot of work went into a lot of thought and i think it is
+[01:17:49.240 --> 01:17:55.240]   important that we move forward with recreation for everyone and that's the goal so i really think this
+[01:17:55.240 --> 01:18:01.400]   is a very worthy project and i'm going to open it up to the public oh i'm sorry mayor yes i just
+[01:18:01.400 --> 01:18:07.160]   want to say that i've gone to the league as well as you have for a few years uh at atlantic city
+[01:18:07.160 --> 01:18:11.800]   and we've seen these playgrounds and i always envisioned one in old bridge and we talked about
+[01:18:11.800 --> 01:18:17.240]   it many times so when nicole came to me with that i was extremely excited especially since
+[01:18:17.240 --> 01:18:23.000]   the vicinities right near Camp Robin and I really hope that we get this grant and I think the town
+[01:18:23.000 --> 01:18:27.800]   really really needs that and if we don't get the grant I think we should try to put money aside to
+[01:18:27.800 --> 01:18:36.360]   do something like this. Absolutely. And I also want to thank Nicole for helping our Parks and Rec
+[01:18:36.360 --> 01:18:42.280]   Department and Matt make this vision come true. I've also attended a lot of NJRPA New Jersey
+[01:18:42.280 --> 01:18:46.840]   Parks and Recreation Association conferences at Matt and every time we see one of these we're like
+[01:18:46.840 --> 01:18:51.720]   this isn't our to-do list so thank you nicole for assisting um our department and hopefully we'll
+[01:18:51.720 --> 01:18:55.960]   be able to get this grant we want to be as inclusive and as accessible as we can to everyone
+[01:18:55.960 --> 01:19:02.040]   absolutely very thank you for all your work we really appreciate it nicole if i could just want
+[01:19:02.040 --> 01:19:06.440]   to follow up anticipating some questions maybe from the public again this is an application gets
+[01:19:06.440 --> 01:19:11.320]   submitted dep green acres they review the application and the bid the same thing they're
+[01:19:11.320 --> 01:19:17.080]   going to review the bid they have to okay the bid yes the uh the the scent the the material is being
+[01:19:17.080 --> 01:19:21.960]   used it's being implemented they've reviewed all the construction plans as well yeah okay so so they
+[01:19:21.960 --> 01:19:27.720]   sign off on it as far as the dp's concerned green acres question i had the equipment that or the the
+[01:19:27.720 --> 01:19:35.000]   toy or the the play items that are selected do you have is there flexibility in a type of things or
+[01:19:35.000 --> 01:19:43.680]   Or is that a, you know, is it an all, is it a set or different things that you can pick to complete the park?
+[01:19:44.020 --> 01:19:52.240]   Well, there was an original design to this one and Fred Kish in my office who was assisting me on the concept plan and going back and forth.
+[01:19:52.600 --> 01:19:55.640]   He actually rearranged something so it better fit.
+[01:19:55.640 --> 01:20:04.120]   Maybe a better question is the vendors that, is there a choice of vendors that you could utilize who make that type of play equipment?
+[01:20:04.200 --> 01:20:04.780]   I think so, yeah.
+[01:20:04.940 --> 01:20:10.860]   right so this is just for the cost estimates right and point and i think so with if we're lucky enough
+[01:20:10.860 --> 01:20:17.500]   to get graced with this money right then i'm positive that you could swap out certain pieces
+[01:20:17.500 --> 01:20:22.700]   right so that was my question as long as it fits in the puzzle of what that is and it's still deemed
+[01:20:22.700 --> 01:20:29.100]   by them to be so one of the questions i have and i can't tell because it's a 3d do you know if the
+[01:20:29.100 --> 01:20:34.300]   the middle section because it looks like a ramp itself does that have any access if somebody had
+[01:20:34.300 --> 01:20:36.500]   had a wheelchair, and you could push them into it.
+[01:20:36.500 --> 01:20:37.500]   Yes.
+[01:20:37.500 --> 01:20:41.000]   If you look at this, you could see the lower part --
+[01:20:41.000 --> 01:20:42.000]   Right.
+[01:20:42.000 --> 01:20:43.000]   That's what I kind of --
+[01:20:43.000 --> 01:20:44.000]   Right.
+[01:20:44.000 --> 01:20:45.000]   By the swing.
+[01:20:45.000 --> 01:20:47.000]   Yeah, that's why -- I just want to make sure, because,
+[01:20:47.000 --> 01:20:50.400]   obviously, you know, with -- children have different degrees
+[01:20:50.400 --> 01:20:53.300]   of disabilities, right, and obviously, when you're in a
+[01:20:53.300 --> 01:20:56.200]   wheelchair, you're more limited than those who have disabilities
+[01:20:56.200 --> 01:20:57.200]   who don't have a wheelchair.
+[01:20:57.200 --> 01:20:58.200]   Yes.
+[01:20:58.200 --> 01:21:00.100]   So I just want to -- I guess my point is to ensure that we
+[01:21:00.100 --> 01:21:04.200]   have equipment that can be utilized by a varying degree
+[01:21:04.200 --> 01:21:09.180]   people with disabilities right so that's what we're sure standing is from that low point to
+[01:21:09.180 --> 01:21:14.040]   the highest point you get there via ramp yeah you can get there in a wheelchair via ramp
+[01:21:14.040 --> 01:21:24.300]   i said if i think it's either door brook or home though park may have a brook does
+[01:21:24.300 --> 01:21:31.020]   like that's where you could yes it's it's a it's a slightly sloping ramp that they can actually
+[01:21:31.020 --> 01:21:40.000]   access and get to the majority of the yes of the set yes yeah just one more question um we have a
+[01:21:40.000 --> 01:21:47.840]   really strong special education community in our township um septa cpac um are you will you be
+[01:21:47.840 --> 01:21:54.640]   reaching out to them like with for any kind of uh guidance or you know hey you know this is what
+[01:21:54.640 --> 01:21:58.400]   we're doing you know what do you guys think kind of thing because they're the parents they're the
+[01:21:58.400 --> 01:22:02.020]   ones that will be very involved and they'll be the ones that are having their
+[01:22:02.020 --> 01:22:08.600]   kids come so I think it'd be great if we we got them involved. I agree 100% if we
+[01:22:08.600 --> 01:22:12.140]   are blessed with this then yeah they are they are going to be our audience who's
+[01:22:12.140 --> 01:22:17.840]   going to say I've been to a park this looks great in a 3d rendering this does
+[01:22:17.840 --> 01:22:22.100]   not look great in reality when I'm there with my son or my daughter or my brother
+[01:22:22.100 --> 01:22:27.300]   or my mom or my dad. Perfect thank you thank you very much.
+[01:22:27.300 --> 01:22:31.540]   Okay, well we're going to open it up to the public now. Is there anyone in the
+[01:22:31.540 --> 01:22:36.760]   public who wishes to be heard? Good evening. How are you?
+[01:22:43.360 --> 01:22:49.740]   Hi, Kim Fenderola. I am actually a mom of a multiply disabled son, so I am a
+[01:22:49.740 --> 01:22:52.900]   family member. I'm also the vice president of the special education PTA.
+[01:22:52.900 --> 01:22:57.060]   This is incredible, so I really just want to commend you all because we've been
+[01:22:57.060 --> 01:23:01.680]   saying for so long we really need a truly accessible playground and I love
+[01:23:01.680 --> 01:23:05.820]   the term accessible because I think it really brings in what what the true
+[01:23:05.820 --> 01:23:10.120]   meaning of it is I'm happy to hear that ramps will be accessible and not just on
+[01:23:10.120 --> 01:23:14.240]   the right side for the wheelchairs since there will be flexibility I would
+[01:23:14.240 --> 01:23:19.980]   suggest wheelchair swings not every child can be taken out of a wheelchair
+[01:23:19.980 --> 01:23:24.980]   and put into a swing unless you're having a Hoyer lift there it just truly
+[01:23:24.980 --> 01:23:31.560]   embodies everybody as an individual and what their needs are for all abilities. My son is also
+[01:23:31.560 --> 01:23:38.620]   legally blind, so I would hope that it's high contrast. And like I said, like Geik Park is
+[01:23:38.620 --> 01:23:43.380]   great. It's not accessible. There's a big hole in the middle of Geik Park. There's mulch. We just
+[01:23:43.380 --> 01:23:48.220]   really want to make sure that we're including everybody with all abilities and there's no limits
+[01:23:48.220 --> 01:23:54.960]   and you're not running after your child trying to keep them safe. Sensory panels would be
+[01:23:54.960 --> 01:24:02.580]   great. Roll up sensory panels under the pavilion tables that are handicap accessible would be a
+[01:24:02.580 --> 01:24:09.080]   great idea. I love the sunshade over the swing set for a mom with a child who can't regulate
+[01:24:09.080 --> 01:24:15.200]   their body temperature. That's amazing. But really, this is such an, we're really looking forward to
+[01:24:15.200 --> 01:24:20.120]   working with you. If we get it, we're going to just say we are going to get it because Old Bridge
+[01:24:20.120 --> 01:24:24.680]   really really needed needed this it's a good step in the right direction for our
+[01:24:24.680 --> 01:24:33.620]   community so thank you thank you is there anyone else in the public who wishes to
+[01:24:33.620 --> 01:24:42.460]   be heard hey seeing no hands oh come right up hi everybody I'm Diane Michael
+[01:24:42.460 --> 01:24:48.360]   I'm also a mom in town and I'm also the president of SEPTA our special
+[01:24:48.360 --> 01:24:53.080]   education PTA Matt I'm so happy to be working with you again because I'll be
+[01:24:53.080 --> 01:24:58.740]   calling you on this but this is such a win for our whole community and when I
+[01:24:58.740 --> 01:25:02.140]   heard about it today I was like I'll go and let me get my boots on and let me get
+[01:25:02.140 --> 01:25:05.640]   to this meeting because it's just so exciting thank you for including our
+[01:25:05.640 --> 01:25:12.000]   kids and I agree with everything that Kim said Tom's River Field of Dreams is a
+[01:25:12.000 --> 01:25:19.480]   a great park to go visit. I go there often, and they have a lot of accessible things there,
+[01:25:19.600 --> 01:25:23.460]   but I just want to thank everybody from the bottom of my heart. Thank you.
+[01:25:27.460 --> 01:25:33.700]   Is there anyone else? Okay. Seeing no hands, I will now close the public portion.
+[01:25:33.700 --> 01:25:39.400]   I would just like to again thank Nicole, Fred, their entire team, because without them,
+[01:25:39.980 --> 01:25:43.140]   This would just be in all of our heads.
+[01:25:43.140 --> 01:25:45.520]   And without their professionalism and their expertise,
+[01:25:45.520 --> 01:25:46.920]   it would have never got here.
+[01:25:46.920 --> 01:25:48.620]   And hopefully, we're thanking her and her team
+[01:25:48.620 --> 01:25:49.820]   when we get this money.
+[01:25:49.820 --> 01:25:50.220]   Absolutely.
+[01:25:54.160 --> 01:25:55.340]   Council President, I just want to say
+[01:25:55.340 --> 01:25:58.380]   that all the application materials are on our project
+[01:25:58.380 --> 01:26:02.540]   website, www.oldbridge.com/projects.
+[01:26:02.540 --> 01:26:04.560]   Once the minutes are approved by council,
+[01:26:04.560 --> 01:26:07.100]   they will also be posted on that site.
+[01:26:07.100 --> 01:26:08.700]   And then any updates to the project
+[01:26:08.700 --> 01:26:09.620]   will get posted on that.
+[01:26:09.620 --> 01:26:13.180]   And I invite anybody to take a look at the website and see what's going on in Old Bridge.
+[01:26:13.520 --> 01:26:17.480]   There's some great park projects that I've included with Matt's permission on there.
+[01:26:17.580 --> 01:26:18.900]   So it's not just engineering.
+[01:26:19.100 --> 01:26:19.900]   It's also parks.
+[01:26:20.120 --> 01:26:20.800]   Okay, great.
+[01:26:20.880 --> 01:26:21.500]   That's wonderful.
+[01:26:21.500 --> 01:26:25.800]   We need people to be able to look at it and give their opinion.
+[01:26:26.060 --> 01:26:27.300]   You know, they live it.
+[01:26:27.700 --> 01:26:29.520]   It's good to get those opinions.
+[01:26:29.700 --> 01:26:33.600]   Look, already she gave us 15 good opinions, you know, good hints.
+[01:26:33.700 --> 01:26:34.120]   No, really.
+[01:26:34.300 --> 01:26:36.700]   So that's something to be said for that.
+[01:26:37.780 --> 01:26:38.580]   You live it.
+[01:26:38.640 --> 01:26:38.940]   No, no.
+[01:26:39.060 --> 01:26:40.720]   But thank you so much, ladies, really.
+[01:26:40.860 --> 01:26:42.140]   Very nice to see you both.
+[01:26:42.320 --> 01:26:42.720]   Absolutely.
+[01:26:43.640 --> 01:26:44.420]   Anything else?
+[01:26:44.480 --> 01:26:45.180]   Are we good, Mayor?
+[01:26:45.260 --> 01:26:45.660]   You good?
+[01:26:46.240 --> 01:26:46.660]   Okay.
+[01:26:46.900 --> 01:26:47.280]   All right.
+[01:26:47.360 --> 01:26:47.820]   Thank you.
+[01:26:52.760 --> 01:26:53.380]   All right.
+[01:26:53.380 --> 01:26:55.920]   Now on to our bill list.
+[01:26:56.140 --> 01:26:56.940]   Mr. Garcia.
+[01:27:00.440 --> 01:27:01.620]   Hello and good evening.
+[01:27:02.280 --> 01:27:05.060]   Bill list as of January 16, 2024.
+[01:27:05.760 --> 01:27:08.180]   Accounts payable January 16, 2024.
+[01:27:08.820 --> 01:27:13.580]   $2,596,760.18.
+[01:27:14.520 --> 01:27:22.880]   Payroll, January 5th, 2024, $1,173,641.80.
+[01:27:23.780 --> 01:27:30.760]   Payroll overtime, January 5th, 2024, $18,828.88.
+[01:27:31.260 --> 01:27:33.060]   That is all I have. Thank you.
+[01:27:33.620 --> 01:27:35.000]   Okay. Thank you very much.
+[01:27:36.760 --> 01:27:44.140]   do you have a breakdown of the overtime? Thank you. As Councilperson Garcia mentioned, we had
+[01:27:44.140 --> 01:27:52.920]   $18,828.88 in overtime in our last pay period. There was no upticks in any of our departments
+[01:27:52.920 --> 01:28:00.100]   as far as overtime goes. That will probably change after this storm. Our police overtime,
+[01:28:00.100 --> 01:28:15.060]   swarm police overtime was $9,901.83, deduct grants $283.96, deduct ETO $513.18 for a total of $9,104.69
+[01:28:15.060 --> 01:28:25.520]   for a total of 91.5 men and women hours. There were no officers on light duty or injured on duty.
+[01:28:25.520 --> 01:28:29.060]   Thank you. Thank you very much. Okay, do I have a motion?
+[01:28:29.980 --> 01:28:34.620]   Move it. Second. Second. Okay, moved by Mr. De Palma, seconded by
+[01:28:34.620 --> 01:28:40.680]   Mr. Pescetti. Okay. We'll call on the approval of the bill list.
+[01:28:40.960 --> 01:28:46.160]   Councilperson Asatouli? Yes. Councilperson DeCaro? Yes.
+[01:28:46.640 --> 01:28:50.480]   Councilperson De Palma? Yes. Councilperson Garcia? Yes.
+[01:28:50.800 --> 01:28:54.240]   Councilperson Murphy? Yes. Councilperson Pescetti? Yes.
+[01:28:54.240 --> 01:28:56.760]   - Council Vice President, Dr. Greenberg-Bellet.
+[01:28:56.760 --> 01:28:57.680]   - Yes.
+[01:28:57.680 --> 01:28:58.520]   - Council President, Sohar.
+[01:28:58.520 --> 01:28:59.360]   - Yes.
+[01:28:59.360 --> 01:29:00.520]   - Motion carries.
+[01:29:00.520 --> 01:29:03.860]   - Consent agenda, I will ask for a motion, second,
+[01:29:03.860 --> 01:29:06.800]   and then I'll bring it back for people to separate.
+[01:29:06.800 --> 01:29:07.940]   - Move it.
+[01:29:07.940 --> 01:29:08.780]   - What?
+[01:29:08.780 --> 01:29:09.620]   What did I miss?
+[01:29:11.500 --> 01:29:12.340]   - Move it.
+[01:29:12.340 --> 01:29:14.100]   - Who said motion?
+[01:29:14.100 --> 01:29:17.100]   - They're all, I don't know, everybody's chatting tonight.
+[01:29:17.100 --> 01:29:17.940]   - Kevin.
+[01:29:19.800 --> 01:29:21.420]   - I moved it.
+[01:29:21.420 --> 01:29:23.740]   - Tony moved it, and who seconded it?
+[01:29:24.240 --> 01:29:26.240]   Okay, John Murphy
+[01:29:27.240 --> 01:29:29.240]   Who was the second is the second?
+[01:29:30.240 --> 01:29:32.240]   I'll second second
+[01:29:33.060 --> 01:29:38.460]   Hey guys, let's just keep it down so we can we can go through this. Okay. All right
+[01:29:38.460 --> 01:29:43.220]   So now we're gonna have separations any items for separation council person as the Tully
+[01:29:45.000 --> 01:29:50.340]   Council person to carry any items for separation. No, thank you. Council person to palma. Thank you
+[01:29:50.760 --> 01:29:55.680]   Council person Garcia none. Thank you. Council person Murphy five eleven and twelve
+[01:30:02.160 --> 01:30:08.040]   Council person pescetti no separations. Thank you council vice president dr. Greenberg belly no separations
+[01:30:08.040 --> 01:30:11.160]   Thank you and council president so her no no separations
+[01:30:11.340 --> 01:30:18.260]   Okay, so we will now vote on the balance of the consent agenda without C5 C11 and C12
+[01:30:20.760 --> 01:30:25.540]   Okay, roll call on the remaining balance of the consent agenda.
+[01:30:25.740 --> 01:30:26.980]   Councilperson Asatuli?
+[01:30:27.240 --> 01:30:27.540]   I'm staying.
+[01:30:28.380 --> 01:30:29.800]   Councilperson DeCaro?
+[01:30:31.580 --> 01:30:32.740]   I'm sorry, yes.
+[01:30:33.300 --> 01:30:34.620]   Councilperson DePalma?
+[01:30:34.880 --> 01:30:35.160]   Yes.
+[01:30:35.460 --> 01:30:36.440]   Councilperson Garcia?
+[01:30:36.860 --> 01:30:37.120]   Yes.
+[01:30:37.460 --> 01:30:38.420]   Councilperson Murphy?
+[01:30:38.680 --> 01:30:38.980]   Yes.
+[01:30:39.340 --> 01:30:40.460]   Councilperson Paskitti?
+[01:30:40.700 --> 01:30:40.960]   Yes.
+[01:30:41.360 --> 01:30:43.180]   Council Vice President Dr. Greenberg-Belli?
+[01:30:43.440 --> 01:30:43.760]   Yes.
+[01:30:43.900 --> 01:30:45.100]   Councilperson Sohar?
+[01:30:45.240 --> 01:30:45.560]   Yes.
+[01:30:45.840 --> 01:30:46.560]   Motion carries.
+[01:30:47.120 --> 01:30:49.200]   Okay, next will be C5, Mr. Murphy?
+[01:30:50.160 --> 01:30:56.540]   Yes, number five, because of my sickness, I missed a lot of meetings last year, so this may have already been approved.
+[01:30:57.020 --> 01:31:03.320]   The resolution for the renewal of a license at Old Bridge Waysway Park, the last I heard, we hadn't decided what we were going to do.
+[01:31:03.480 --> 01:31:05.360]   What are we doing with Waysway Park?
+[01:31:06.280 --> 01:31:07.500]   Are they going to be a junkyard?
+[01:31:07.700 --> 01:31:08.340]   What is it?
+[01:31:08.580 --> 01:31:10.240]   So they're a raceway.
+[01:31:10.800 --> 01:31:14.520]   So this is their annual renewal for operating a raceway.
+[01:31:15.800 --> 01:31:18.300]   They're not going to be a junkyard like they originally talked about.
+[01:31:18.300 --> 01:31:19.080]   They're not a junkyard.
+[01:31:19.080 --> 01:31:19.680]   They're not, right.
+[01:31:19.800 --> 01:31:28.740]   they're there there it's a raceway and this is okay I'm okay with that one okay so you're gonna
+[01:31:28.740 --> 01:31:35.280]   make a motion for that John I'll make a motion okay motion by mr. Murphy second by mr. Pasketti
+[01:31:35.280 --> 01:31:45.780]   roll call councilperson asatouli yes councilperson de caro yes councilperson de palma yes councilperson
+[01:31:45.780 --> 01:31:53.020]   garcia yes councilperson murphy yes councilperson paschetti yes council vice president dr greenberg
+[01:31:53.020 --> 01:32:02.820]   belly yes council president sohar yes motion carries next is c11 mr murphy thank you um it
+[01:32:02.820 --> 01:32:08.460]   says uh the resolution author writing the approval shared service between the township of old bridge
+[01:32:08.460 --> 01:32:15.460]   provider and multiple old bridge fire districts is that all four of them no there's four one two
+[01:32:15.460 --> 01:32:19.840]   Can I speak on that, Council President or Mark?
+[01:32:19.960 --> 01:32:20.260]   Is that okay?
+[01:32:20.600 --> 01:32:20.820]   Okay.
+[01:32:21.280 --> 01:32:27.520]   So back in October, Fire District 2 had came out, which is Cheesequake Fire Company, had
+[01:32:27.520 --> 01:32:30.220]   came out wanting to use our fuel services.
+[01:32:30.360 --> 01:32:34.460]   They were actually the only fire district currently that were not using our fuel pumps.
+[01:32:34.780 --> 01:32:38.980]   So we were closely with the fire district to get them set up with our fuel pumps.
+[01:32:39.780 --> 01:32:43.840]   When we were preparing the shared service agreement, it came to light that we actually
+[01:32:43.840 --> 01:32:46.900]   don't have anything memorialized for the rest of our fire districts that
+[01:32:46.900 --> 01:32:51.760]   currently use it so this is just a formality some housekeeping to put this
+[01:32:51.760 --> 01:32:58.240]   to paper no terms are changing the fire districts all getting the same deal same
+[01:32:58.240 --> 01:33:01.000]   thing that they've been doing for years but now we're just putting on paper just
+[01:33:01.000 --> 01:33:06.760]   so it's it's there so and we did the same thing for c12 it's just again the
+[01:33:06.760 --> 01:33:10.580]   red and white the green and white and that's it green and whites no longer
+[01:33:10.580 --> 01:33:16.400]   Green and white's no longer. So for the C-12, you're talking about red and white,
+[01:33:17.180 --> 01:33:19.980]   OB Thames, and Lawrence Harbor First Aid.
+[01:33:20.400 --> 01:33:22.500]   Okay. So OB Thames is in there too?
+[01:33:22.520 --> 01:33:23.120]   Yep. Okay.
+[01:33:23.240 --> 01:33:27.340]   So again, this is just to memorialize what they've already been doing, just on paper,
+[01:33:27.500 --> 01:33:28.680]   just to keep it all organized.
+[01:33:28.680 --> 01:33:30.480]   If we make a motion, we pass both of them.
+[01:33:30.760 --> 01:33:36.600]   Okay. So second by Dr. Greenberg-Belli. This is now for C-11, C-12.
+[01:33:37.440 --> 01:33:40.900]   Roll call for both items C11 and C12.
+[01:33:41.100 --> 01:33:42.540]   Councilperson Al-Satouli.
+[01:33:42.960 --> 01:33:43.380]   Abstain.
+[01:33:43.840 --> 01:33:45.000]   Councilperson DeCaro.
+[01:33:45.420 --> 01:33:45.700]   Yes.
+[01:33:46.000 --> 01:33:47.140]   Councilperson DePalma.
+[01:33:47.280 --> 01:33:47.560]   Yes.
+[01:33:47.780 --> 01:33:48.860]   Councilperson Garcia.
+[01:33:49.200 --> 01:33:49.400]   Yes.
+[01:33:49.740 --> 01:33:50.700]   Councilperson Murphy.
+[01:33:51.080 --> 01:33:51.300]   Yes.
+[01:33:51.440 --> 01:33:52.600]   Councilperson Paskitti.
+[01:33:52.780 --> 01:33:52.980]   Yes.
+[01:33:53.320 --> 01:33:55.260]   Council Vice President Dr. Greenberg-Bellai.
+[01:33:55.340 --> 01:33:55.620]   Yes.
+[01:33:55.740 --> 01:33:56.880]   Councilperson Sohar.
+[01:33:56.960 --> 01:33:57.200]   Yes.
+[01:33:57.540 --> 01:33:58.220]   Motion carries.
+[01:33:59.480 --> 01:34:01.180]   Report of the Township Clerk.
+[01:34:01.780 --> 01:34:03.020]   I have no report.
+[01:34:03.580 --> 01:34:05.520]   Report of the Township Attorney.
+[01:34:05.520 --> 01:34:07.160]   Nothing new to report, Madam President.
+[01:34:07.440 --> 01:34:13.840]   administrative report thank you council president first i'd like to welcome council person asituli
+[01:34:13.840 --> 01:34:22.560]   to our board to our council welcome number one first quarter tax payments the township division
+[01:34:22.560 --> 01:34:28.080]   of tax collection will be open monday through friday between the hours of 8 a.m and 5 p.m during
+[01:34:28.080 --> 01:34:33.600]   the first quarter tax collection period the tax office will be open between 9 a.m and 1 p.m on
+[01:34:33.600 --> 01:34:41.440]   Saturday, February 3rd, 2024, between the hours of 8 a.m. and 7 p.m. on Tuesday, February 13,
+[01:34:41.560 --> 01:34:48.080]   2024. Please note that the township offices will be closed on Monday, February 12th in observance
+[01:34:48.080 --> 01:34:54.240]   of Lincoln's birthday. Payments can be made in person at the tax office, at the drop box located
+[01:34:54.240 --> 01:34:59.580]   near the front doors of the Thomas J. English administration building, by mail, online through
+[01:34:59.580 --> 01:35:05.260]   online through our website and through signing up for automatic withdrawal for homeowners who are in
+[01:35:05.260 --> 01:35:10.980]   in our automatic withdrawal program your taxes will be withdrawn on or about february 6 2024
+[01:35:10.980 --> 01:35:16.240]   for additional information residents should contact the division of tax collection at 732
+[01:35:16.240 --> 01:35:28.100]   721-5600 extension 2999 number two 2023 annual curb replacement program on january 4 2024 at 1
+[01:35:28.100 --> 01:35:35.780]   pm bids were received opened and read in public for the 2023rd 2023 annual curb replacement
+[01:35:35.780 --> 01:35:43.860]   program contract number 2023-42 bids from 13 contractors were received with crossroads paving
+[01:35:43.860 --> 01:35:51.140]   being the lowest qualified bidder construction includes ada sidewalk improvements curb replacement
+[01:35:51.140 --> 01:35:57.860]   installation of new underdrain drainage system and some pump connections on anmar drive our
+[01:35:57.860 --> 01:36:03.300]   our british way sorry if i mispronounced that and wendy drive award of this contract has been
+[01:36:03.300 --> 01:36:10.100]   included on tonight's consent agenda construction is scheduled to begin in spring of 24. 2024
+[01:36:10.100 --> 01:36:16.100]   christmas tree pickup the township will continue pick up uh picking up christmas trees in all wards
+[01:36:16.100 --> 01:36:19.620]   the week of January 16th, and the week of January 22nd.
+[01:36:19.620 --> 01:36:23.780]   For the full schedule please visit obridge.com/recycling.
+[01:36:26.980 --> 01:36:31.380]   On Tuesday, January 9th was National Law Enforcement Day.
+[01:36:31.380 --> 01:36:35.700]   Law enforcement officers have chosen a profession that puts their lives on the line every day for
+[01:36:35.700 --> 01:36:40.020]   their communities. They've answered a call to public service that is demanding and often
+[01:36:40.020 --> 01:36:44.660]   unappreciated. On National Law Enforcement Day we have an opportunity to show support,
+[01:36:44.660 --> 01:36:47.860]   thank them for their service, and offer a token of respect.
+[01:36:47.860 --> 01:36:49.840]   So tonight, we would like to take this opportunity
+[01:36:49.840 --> 01:36:51.980]   to recognize and thank our officers
+[01:36:51.980 --> 01:36:53.960]   for their continued service and dedication
+[01:36:53.960 --> 01:36:55.900]   to the safety of our town and its residents.
+[01:37:01.680 --> 01:37:04.760]   And finally, as you all know, yesterday
+[01:37:04.760 --> 01:37:06.640]   was Martin Luther King Day.
+[01:37:06.640 --> 01:37:09.180]   We also would like to take a moment to recognize and honor
+[01:37:09.180 --> 01:37:11.280]   the legacy of Dr. Martin Luther King,
+[01:37:11.280 --> 01:37:13.640]   a national leader in the fight for freedom, equality,
+[01:37:13.640 --> 01:37:22.520]   and civil rights thank you does anyone have any comments or questions for Anna
+[01:37:22.520 --> 01:37:28.920]   on the administrative report okay then I'll ask for a motion but you have
+[01:37:28.920 --> 01:37:37.940]   something to say good luck good job on your first snowstorm at VA it wasn't it
+[01:37:37.940 --> 01:37:43.040]   wasn't the biggest storm but it was our first storm in a while so good job thank
+[01:37:43.040 --> 01:37:47.200]   you and on that i'd like to thank our public works department our parks and rec department
+[01:37:47.200 --> 01:37:53.360]   all of the directors that i texted at 6 a.m this morning regarding our delayed opening um council
+[01:37:53.360 --> 01:37:59.040]   for being uh available to us and and passing the word out to our residents and to mayor um walker
+[01:37:59.040 --> 01:38:05.360]   who i was also bothering at 5 30 this morning thank you okay great i make a motion second okay
+[01:38:05.360 --> 01:38:09.940]   Okay, motion by Dr. Greenberg-Belli to accept, second by Mr. Peskiddy.
+[01:38:11.260 --> 01:38:12.120]   Roll call.
+[01:38:12.280 --> 01:38:13.560]   Councilperson Asatuli?
+[01:38:15.860 --> 01:38:16.460]   Yes.
+[01:38:17.660 --> 01:38:19.100]   Councilperson DeCaro?
+[01:38:19.720 --> 01:38:20.320]   Yes.
+[01:38:20.600 --> 01:38:21.660]   Councilperson DePalma?
+[01:38:21.860 --> 01:38:22.160]   Yes.
+[01:38:22.420 --> 01:38:23.420]   Councilperson Garcia?
+[01:38:23.820 --> 01:38:24.080]   Yes.
+[01:38:24.420 --> 01:38:25.420]   Councilperson Murphy?
+[01:38:25.940 --> 01:38:26.200]   Yes.
+[01:38:27.180 --> 01:38:28.660]   Councilperson Peskiddy?
+[01:38:28.780 --> 01:38:29.060]   Yes.
+[01:38:29.480 --> 01:38:31.280]   Councilperson Dr. Greenberg-Belli?
+[01:38:31.500 --> 01:38:31.800]   Yes.
+[01:38:32.160 --> 01:38:33.460]   Councilperson Sohar?
+[01:38:33.460 --> 01:38:35.000]   Yes, and thank you again, Anna.
+[01:38:35.360 --> 01:38:41.900]   All right, now we'll go on to public comments.
+[01:38:41.900 --> 01:38:45.740]   The public comment portion of our meeting is to allow for the public to bring to council's
+[01:38:45.740 --> 01:38:48.140]   attention their concerns or comments.
+[01:38:48.140 --> 01:38:53.460]   This section is open for any topic or items on the consent agenda in accordance with NJSA
+[01:38:53.460 --> 01:38:56.960]   10:4-12A and the Old Bridge Rules of Council.
+[01:38:56.960 --> 01:39:00.640]   The council asks the public limit their comments to three minutes or less.
+[01:39:00.640 --> 01:39:04.040]   Only one member of the public shall approach to speak to council at a time.
+[01:39:04.040 --> 01:39:07.860]   The council will respect the public's time by refraining from any comment until the speaker
+[01:39:07.860 --> 01:39:09.460]   is finished with their allotted time.
+[01:39:09.460 --> 01:39:13.140]   It should be further noted that the public comment portion of our meeting is not structured
+[01:39:13.140 --> 01:39:15.300]   as a question and answer session.
+[01:39:15.300 --> 01:39:18.720]   If a member of the public has questions they seek answers to, an appointment can be made
+[01:39:18.720 --> 01:39:22.280]   with the corresponding department's office during regular business hours.
+[01:39:22.280 --> 01:39:25.960]   The township clerk will regulate the time during the comment portion of our meeting.
+[01:39:25.960 --> 01:39:26.960]   Thank you.
+[01:39:26.960 --> 01:39:31.040]   Is there anyone in the public who wishes to be heard this evening?
+[01:39:31.040 --> 01:39:32.040]   Okay.
+[01:39:32.040 --> 01:39:40.680]   just state your name please stop stating our names okay that's what I want to make sure okay
+[01:39:40.680 --> 01:39:49.140]   resident so Councilman Garcia I I'm assuming that you heard the insanity that went on in Lawrence
+[01:39:49.140 --> 01:39:58.560]   Harbor this weekend yesterday it wasn't three minutes yet it's okay time warp the the the hate
+[01:39:58.560 --> 01:40:07.460]   flyer that went out is the police are the police investigating it do you know yet
+[01:40:07.460 --> 01:40:14.040]   so if the council is not aware of it hate group pass out a flyer in Lawrence Harbor
+[01:40:14.040 --> 01:40:21.200]   to the community and considering the fact that we had a problem of a few years ago against
+[01:40:21.200 --> 01:40:27.440]   councilwoman a letter was sent to councilwoman Brown and it was really horrific that I really
+[01:40:27.440 --> 01:40:33.240]   hope that the the folks on the dais get really well educated on this subject and follow through
+[01:40:33.240 --> 01:40:39.700]   because Ulbridge you know we're as a Basketti pointed out a green community and we don't want
+[01:40:39.700 --> 01:40:45.940]   to be known as a hate community do we so if you could investigate that and get it filled out and
+[01:40:45.940 --> 01:40:51.780]   find out who did it you know who put out the flyer I mean there's enough rings in the community
+[01:40:51.780 --> 01:40:56.560]   you're an old officer that I look to you because you were a police officer right you were a detective
+[01:40:56.560 --> 01:41:03.340]   well but you know the system and so i'm i'm holding you to a higher standard babe
+[01:41:03.340 --> 01:41:13.200]   you have to talk to you on your mic he was just saying but i heard you yeah i'm sure they're
+[01:41:13.200 --> 01:41:17.420]   looking into it i was i was notified as well as the rest of the council so i'm sure everybody's
+[01:41:17.420 --> 01:41:21.440]   aware of it yeah i'm just hoping that you guys are going to really you know
+[01:41:21.440 --> 01:41:32.060]   thank you anyone else in the public wish to be heard okay seeing no hands I'll
+[01:41:32.060 --> 01:41:39.860]   close public portion we'll go to council comments council person asset to Lee I
+[01:41:39.860 --> 01:41:46.100]   just want to say um I'm honored to serve in old bridge I know I've abstained from
+[01:41:46.100 --> 01:41:50.240]   a lot of things but as I learn and I grow and work with the council I'll be
+[01:41:50.240 --> 01:41:54.380]   able to answer the questions more efficiently and effectively I think just
+[01:41:54.380 --> 01:41:58.760]   as an elected official we have one job to make old bridge citizens lives better
+[01:41:58.760 --> 01:42:05.080]   and that's what I'm here to do so thank you so much I appreciate it
+[01:42:06.700 --> 01:42:13.480]   councilperson DeCaro yes actually the only thing that I really had to say was
+[01:42:13.480 --> 01:42:19.000]   regarding the email that we had gotten today it was very disturbing to me I have
+[01:42:19.000 --> 01:42:23.320]   a picture of it and if those of you that in the public that don't know what's
+[01:42:23.320 --> 01:42:30.040]   being talked about there was a hate flyer that was distributed in Lawrence
+[01:42:30.040 --> 01:42:38.440]   Harbor and by the Aryan Aryan Freedom Network which is a white supremacy group
+[01:42:38.440 --> 01:42:47.680]   and it says white power org and the title says it's okay to be white now and
+[01:42:47.680 --> 01:42:51.640]   And also in small print it says this is not intended,
+[01:42:51.640 --> 01:42:54.320]   this does not intended with a malicious intent.
+[01:42:54.320 --> 01:42:57.460]   I'm not quite sure how that can be perceived
+[01:42:57.460 --> 01:42:59.600]   as not having malicious intent.
+[01:42:59.600 --> 01:43:04.660]   But the bottom line is this is extremely disturbing
+[01:43:04.660 --> 01:43:09.660]   coming to Old Bridge and we should be a township
+[01:43:10.160 --> 01:43:15.160]   of inclusivity as we talked today about the inclusive
+[01:43:16.100 --> 01:43:19.660]   playground for our special needs people.
+[01:43:19.660 --> 01:43:24.660]   And so just a little background on the Aryan Freedom Network,
+[01:43:24.660 --> 01:43:28.160]   it's an organized group that is spreading hatred
+[01:43:28.160 --> 01:43:30.300]   and bigotry through this country.
+[01:43:31.260 --> 01:43:33.680]   They target black,
+[01:43:34.980 --> 01:43:39.900]   Jewish people, and the LGBTQ+ groups.
+[01:43:39.900 --> 01:43:44.120]   So I really would like people to be on the lookout
+[01:43:44.120 --> 01:43:49.120]   for this and if you see something, please say something
+[01:43:49.220 --> 01:43:53.980]   because we need to have zero tolerance on this
+[01:43:53.980 --> 01:43:58.980]   and we can't let that bigotry and hatred come to Old Bridge.
+[01:44:00.540 --> 01:44:05.360]   So I really would like, I'm almost afraid to bring it up
+[01:44:05.360 --> 01:44:08.320]   because I don't want to give people any ideas,
+[01:44:08.320 --> 01:44:13.320]   but this is coming to our town and it needs to go away.
+[01:44:13.720 --> 01:44:16.780]   So, that's all I have to say about that,
+[01:44:16.780 --> 01:44:19.160]   and that's really all I have to say.
+[01:44:19.160 --> 01:44:20.000]   Thank you.
+[01:44:21.500 --> 01:44:23.320]   - Councilperson De Palma.
+[01:44:23.320 --> 01:44:24.640]   - Thank you.
+[01:44:24.640 --> 01:44:27.720]   I'm not gonna give any more time to a hate group.
+[01:44:27.720 --> 01:44:31.680]   I just ask that the police department look into it.
+[01:44:31.680 --> 01:44:35.460]   I won't give any more airplay to anyone spreading hate.
+[01:44:38.460 --> 01:44:41.780]   A couple things today, over the last couple weeks,
+[01:44:41.780 --> 01:44:43.200]   including last night and today,
+[01:44:43.200 --> 01:44:44.620]   We've had a lot of bad weather.
+[01:44:44.620 --> 01:44:49.400]   We've had, as the mayor and VA and folks know,
+[01:44:49.500 --> 01:44:52.220]   we have dealt with a number of power outages throughout town.
+[01:44:53.900 --> 01:44:58.820]   Just so the residents know, we have gotten the attention of JCP&L.
+[01:44:59.080 --> 01:45:03.540]   I spent a good four or five hours last week talking to them,
+[01:45:04.120 --> 01:45:07.540]   going through what we have to do, especially on certain parts of town.
+[01:45:07.700 --> 01:45:14.220]   Ward 2 has been hit a lot more than the rest of the township recently.
+[01:45:14.420 --> 01:45:18.960]   I think just because of the maturity of the trees and when the developments were built
+[01:45:18.960 --> 01:45:20.720]   because all the power lines are behind it.
+[01:45:21.280 --> 01:45:24.760]   So just so the residents know, we do have the ERAJCP now.
+[01:45:24.860 --> 01:45:29.240]   We are going to ask them, and I would like them to be up here within the near future
+[01:45:29.240 --> 01:45:34.180]   to talk through what they're going to do to mitigate any of these potential outages.
+[01:45:34.720 --> 01:45:36.680]   We're never going to be able to stop all outages.
+[01:45:37.040 --> 01:45:45.700]   But to be able to have them come up here, explain what they're going to do for this town and ensure that they are following through with that and know that we are going to hold them accountable.
+[01:45:46.300 --> 01:45:52.040]   I'm getting to the point that they're going to start to lose my number because I do bother them a lot when it comes to these things.
+[01:45:52.040 --> 01:45:57.960]   But I think it's important that, especially this time of year with the cold and everything like that, that they are on top of it.
+[01:45:58.380 --> 01:46:01.960]   And I understand that some power outages take priority over others.
+[01:46:02.600 --> 01:46:09.260]   But we have had residents in this town, specifically in one development, that has been hit four times in the last three months.
+[01:46:09.480 --> 01:46:13.840]   And we have to rectify that so it doesn't start to spread to other parts of it.
+[01:46:14.080 --> 01:46:15.620]   So we are going to hold them accountable.
+[01:46:15.620 --> 01:46:25.360]   We are going to get them here to have this conversation with us so that we can get a plan in place for this year to make sure that it gets done.
+[01:46:30.700 --> 01:46:32.860]   Casey and everybody, great job.
+[01:46:33.580 --> 01:46:38.520]   6.15 this morning, they were out plowing because I was out trying to dig my wife out to get in.
+[01:46:39.220 --> 01:46:42.260]   So excellent job to Public Works and everybody out there this morning,
+[01:46:42.800 --> 01:46:46.880]   to our officers and everybody else who's out there making sure that the town was safe.
+[01:46:47.100 --> 01:46:47.920]   Thank you very much.
+[01:46:49.120 --> 01:46:54.240]   With this weather, I'm going to keep this short because they say it's going to be a flash freeze tonight.
+[01:46:55.260 --> 01:46:55.980]   Drive safely.
+[01:46:56.300 --> 01:46:57.220]   It's going to be icy.
+[01:46:57.980 --> 01:46:58.620]   Drive slow.
+[01:46:58.620 --> 01:47:00.140]   Make sure the ice is off your car.
+[01:47:00.300 --> 01:47:04.980]   It is against the law to drive with snow on top of your car that's going to fly off.
+[01:47:05.500 --> 01:47:07.340]   So please make sure that all that's done.
+[01:47:07.440 --> 01:47:10.260]   It's not only for your safety, it's for the safety of everybody else on the road.
+[01:47:11.620 --> 01:47:12.500]   That's all I have.
+[01:47:12.600 --> 01:47:14.300]   Everyone here, get home safely.
+[01:47:14.440 --> 01:47:16.980]   Everyone, if you're out on the road, please get home safe tonight.
+[01:47:19.480 --> 01:47:20.780]   Councilperson Garcia.
+[01:47:22.220 --> 01:47:22.820]   Thank you.
+[01:47:23.500 --> 01:47:27.240]   First, I want to congratulate Councilman Essentuli to our team.
+[01:47:27.780 --> 01:47:28.140]   Welcome.
+[01:47:30.140 --> 01:47:31.860]   It's going to be fun having you around.
+[01:47:32.040 --> 01:47:33.160]   Just don't be so loud.
+[01:47:34.280 --> 01:47:35.240]   You did well.
+[01:47:35.420 --> 01:47:35.780]   You did good.
+[01:47:35.920 --> 01:47:36.280]   Good start.
+[01:47:37.680 --> 01:47:38.440]   No, you did well.
+[01:47:38.740 --> 01:47:39.140]   Congratulations.
+[01:47:39.440 --> 01:47:39.780]   Thank you.
+[01:47:39.880 --> 01:47:40.300]   Thank you, sir.
+[01:47:40.460 --> 01:47:40.880]   Thank you.
+[01:47:41.060 --> 01:47:45.580]   Also, as mentioned earlier, National Law Enforcement Day was January 9th.
+[01:47:46.260 --> 01:47:51.900]   I want to thank the cops, Fulbridge, me from Jersey City, and all the cops throughout the
+[01:47:51.900 --> 01:47:53.620]   state, throughout the country.
+[01:47:53.760 --> 01:47:54.820]   They do a lot for us.
+[01:47:55.160 --> 01:47:57.380]   So I really want to thank them.
+[01:47:57.380 --> 01:48:00.020]   I really appreciate them for what they do for us.
+[01:48:00.140 --> 01:48:00.980]   So thank you, guys.
+[01:48:01.800 --> 01:48:02.140]   Thank you.
+[01:48:04.500 --> 01:48:07.740]   We also had, as you guys know, I live in Cheesequake Village.
+[01:48:08.720 --> 01:48:14.300]   And about, I guess about a week and a half ago, we had a bunch of cars, the catalytic converters, taken.
+[01:48:14.780 --> 01:48:16.180]   There were six in one night.
+[01:48:17.400 --> 01:48:19.780]   And I spoke to council, I spoke to the chief.
+[01:48:20.200 --> 01:48:23.840]   And I want to thank everybody because so far, so good.
+[01:48:23.900 --> 01:48:25.300]   It's been 10 days or so.
+[01:48:25.820 --> 01:48:26.780]   They haven't come back.
+[01:48:26.780 --> 01:48:29.200]   So just to let you know, they are in Ward 1.
+[01:48:30.140 --> 01:48:41.580]   got you yeah i apologize but i i know i lost my train of thought but but really i want to thank
+[01:48:41.580 --> 01:48:48.380]   you guys and just guys in uh ward one just be aware they may be out there they're closer than
+[01:48:48.380 --> 01:48:53.900]   you think i know they're all over homedale all over over bridge but they're hitting certain
+[01:48:53.900 --> 01:48:59.580]   sections so just be just be on the lookout don't confront them call the police that's really pretty
+[01:48:59.580 --> 01:49:05.340]   much it uh as far as public works casey thank you again for your help i know you had a i know it
+[01:49:05.340 --> 01:49:12.460]   wasn't a big storm like eric said but the streets look good i came here tonight they look it looks
+[01:49:12.460 --> 01:49:16.300]   slippery but they were they were fine so everything everything was good so i want to thank you and the
+[01:49:16.300 --> 01:49:23.420]   crew for being out there so that's all i have and thank you council person murphy um yeah i have
+[01:49:23.420 --> 01:49:31.460]   have really nothing to say tonight. Thank you. Councilperson Paschetti. Yeah, I got a complaint
+[01:49:31.460 --> 01:49:38.180]   from residents saying that there was some commercial trucks running wires along Matawan
+[01:49:38.180 --> 01:49:45.460]   Road, and there was no police out there. There was, you know, it was a very unsafe condition
+[01:49:45.460 --> 01:49:50.840]   because they were running the wires across the street. It looked like either Verizon or Optum,
+[01:49:50.840 --> 01:49:58.100]   one or the other I was on Matawan Road yeah I told them you should just call
+[01:49:58.100 --> 01:50:02.520]   the police so if anybody sees that on the roads just call the police because
+[01:50:02.520 --> 01:50:08.400]   they yeah they they're supposed to have you know police officer out there on the
+[01:50:08.400 --> 01:50:14.260]   road to keep things safe and I think they were just trying to pull a fast one
+[01:50:14.260 --> 01:50:20.880]   the other thing was I forgot so I won't say anything thank you
+[01:50:20.880 --> 01:50:27.360]   council vice president dr. Greenberg belly yes fortunately I have to mention
+[01:50:27.360 --> 01:50:33.500]   this I would like to speak about a Facebook post written by Jill DeCaro
+[01:50:33.500 --> 01:50:38.220]   insinuating that council members went to a Board of Ed meeting to intimidate a
+[01:50:38.220 --> 01:50:45.760]   abortive enemy person for someone who is continuously preaching how we should work together and
+[01:50:45.760 --> 01:50:53.100]   then you write this outrageous vicious post it's quite mind-boggling there is this is why we have
+[01:50:53.100 --> 01:50:59.380]   divisiveness and when you make such serious false accusations that someone is intimidating a board
+[01:50:59.380 --> 01:51:06.060]   member there is nothing more than than these are just nasty false allegations you are acting as a
+[01:51:06.060 --> 01:51:10.280]   judge and a jury you weren't even at the board event meeting but i guess it's all right for you
+[01:51:10.280 --> 01:51:17.800]   to go to board meetings but no one else um yet is all right you know for that to occur i personally
+[01:51:17.800 --> 01:51:23.540]   along with the other members of the council went there to the board of ed to thank frank weber
+[01:51:23.540 --> 01:51:29.980]   it was his last night as a board member and we went there for to thank him for his dedicated
+[01:51:29.980 --> 01:51:35.620]   service to the community not only as a member of the board of ed he has a long history of
+[01:51:35.620 --> 01:51:41.140]   volunteering in this town and giving of his time and also of his wisdom to this town.
+[01:51:41.740 --> 01:51:47.060]   He's also served on the planning board, library board, the soccer league, which you heard tonight,
+[01:51:47.200 --> 01:51:53.140]   the recreation board, the MUA. And I wanted to simply thank a man for his many years of service
+[01:51:53.140 --> 01:51:58.980]   to the committee, and you turned it into something despicable. So Mrs. DeCaro, if you want to
+[01:51:58.980 --> 01:52:06.160]   continue with your nasty false rhetoric, go right ahead. But it is of no value, especially when your
+[01:52:06.160 --> 01:52:11.700]   comments are bereft of decency and are very dangerous. In the future, when you want to lament
+[01:52:11.700 --> 01:52:18.280]   about lack of unity, remember this post. It is you who is divisive. And I'm very sorry that I had
+[01:52:18.280 --> 01:52:24.420]   to say that, but it comes to a point. There's no reason. I've never Facebooked ever in my life and
+[01:52:24.420 --> 01:52:29.900]   wrote anything on Facebook about anyone and I'm not going to tolerate it to make accusations that
+[01:52:29.900 --> 01:52:35.520]   I went there to intimidate a board member when I went there to support a man who has many years of
+[01:52:35.520 --> 01:52:41.140]   dedicated service in this town so that is just wrong that you did that with that said I wish
+[01:52:41.140 --> 01:52:47.240]   everyone love peace good health this year and prosperity and I hope we do work in a positive
+[01:52:47.240 --> 01:52:54.920]   direction to make old bridge better non-stop thank you council am i going to be allowed to respond to
+[01:52:54.920 --> 01:53:01.320]   that no of course not of course no no one ever does respond that's not i was accused of something
+[01:53:01.320 --> 01:53:06.680]   my name was meant oh yes yes i have it too enough right here i have it too thank you
+[01:53:08.200 --> 01:53:17.900]   i know you did okay enough council president sohar yes i just also um want to thank everyone
+[01:53:17.900 --> 01:53:23.660]   tonight for the great presentations all the time it took and the effort that you work together to
+[01:53:23.660 --> 01:53:29.400]   really get this this going for us with the grant money and i think that's absolutely amazing how
+[01:53:29.400 --> 01:53:36.200]   everyone pulls together and that's what she was talking about pull together and if we're going to
+[01:53:36.200 --> 01:53:43.300]   try to do that, then we have to make sure we don't create a situation that wasn't necessary.
+[01:53:44.120 --> 01:53:50.280]   I went that evening as well. I don't go to board meetings often, as you know. I went for one
+[01:53:50.280 --> 01:53:57.360]   specific reason, Frank Weber. I can't say enough about Frank. I've known Frank, I don't even want
+[01:53:57.360 --> 01:54:03.300]   to say it, since I'm 18 years old. Oh God. But anyway, at the end of the day, that was the reason
+[01:54:03.300 --> 01:54:08.260]   to be there. There were some new members that were elected. We wanted to wish them well.
+[01:54:08.960 --> 01:54:12.700]   That were endorsed by the Republican Party, yes. We all know that.
+[01:54:12.860 --> 01:54:14.920]   Excuse me. Now, there you go again.
+[01:54:15.120 --> 01:54:16.760]   Yes, I know. I'm so divisive.
+[01:54:17.040 --> 01:54:22.040]   No, well, I let you speak. I let you have your whole full comment time. I didn't interrupt you
+[01:54:22.040 --> 01:54:28.720]   once. Now, for me to go and congratulate someone, I shouldn't be treated as if I did something
+[01:54:28.720 --> 01:54:34.600]   horrific. Why can't I go there? Why can't I thank that gentleman for all that he did for me?
+[01:54:34.880 --> 01:54:39.280]   Are you speaking to me? Can I respond? No, I'm just saying in general, why wouldn't I go?
+[01:54:39.920 --> 01:54:46.160]   This is why, though, at the end of the day, we get into these conflicts, because what was it
+[01:54:46.160 --> 01:54:49.680]   necessary to post that? Because I know for a fact that that person changed his vote.
+[01:54:50.040 --> 01:54:55.600]   You're out of, okay. You have that on the record? You got that, right? Okay. All right. My comments
+[01:54:55.600 --> 01:55:01.360]   are done as well everyone have a great evening you did put that on the record correct thank you
+[01:55:01.360 --> 01:55:08.480]   okay so i'm going to ask now for a motion to to adjourn oh yeah yeah but we're going to go for
+[01:55:08.480 --> 01:55:15.680]   executive center close right yeah yeah just make sure that can you i don't have the resolution we
+[01:55:15.680 --> 01:55:22.880]   have no we have a resolution to to go into executives um to discuss attorney client privilege uh
+[01:55:22.880 --> 01:55:24.880]   communication.
+[01:55:52.880 --> 01:56:22.860]   Thank you.
+[01:56:22.880 --> 01:56:50.960]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting January 16th, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting January 16th, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   798.33 ms
+whisper_print_timings:     fallbacks =   1 p /   0 h
+whisper_print_timings:      mel time =  2223.64 ms
+whisper_print_timings:   sample time = 29047.46 ms / 117920 runs (     0.25 ms per run)
+whisper_print_timings:   encode time = 183369.09 ms /   258 runs (   710.73 ms per run)
+whisper_print_timings:   decode time =   977.07 ms /   263 runs (     3.72 ms per run)
+whisper_print_timings:   batchd time = 97562.01 ms / 117139 runs (     0.83 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 314697.53 ms
+ggml_metal_free: deallocating
