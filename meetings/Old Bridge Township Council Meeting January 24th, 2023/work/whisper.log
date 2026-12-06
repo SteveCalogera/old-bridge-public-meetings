@@ -1,0 +1,1004 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.006 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.068 sec (max single = 0.068 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting January 24th, 2023/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting January 24th, 2023/work/audio.wav' (117829567 samples, 7364.3 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:24.840]   This meeting is being held in conformance with the Open Public Meeting Act.
+[00:07:24.840 --> 00:07:27.800]   Notice has been given to the newspaper and notice of the meeting has been posted in public
+[00:07:27.800 --> 00:07:28.800]   places.
+[00:07:28.800 --> 00:07:36.880]   public meeting of the council will be held on february 14th 2022 roll call council person de
+[00:07:36.880 --> 00:07:44.080]   caro here council person de palma here let the record reflect council person desai is absent
+[00:07:44.080 --> 00:07:49.760]   council person garcia yeah council person dr greenberg bella let the record reflect council
+[00:07:49.760 --> 00:07:56.720]   person murphy is absent council person peschetti he's on his he just texts me he's on his way okay
+[00:07:56.720 --> 00:08:01.840]   absent council person walker here and council president sohar here
+[00:08:05.440 --> 00:08:10.160]   stand the flag
+[00:08:14.080 --> 00:08:21.280]   and to the republic for which it stands one nation under god indivisible with liberty and justice for
+[00:08:26.720 --> 00:08:34.180]   so first item on the agenda is executive session we need a motion to enter into executive session
+[00:08:34.180 --> 00:08:41.040]   second okay moved by dr greenberg belli second by councilman de palma just for purpose of the
+[00:08:41.040 --> 00:08:46.780]   record we'll be uh recessing in the executive session and we will be litigation is litigation
+[00:08:46.780 --> 00:08:54.680]   matter and we will be returning yes councilperson de caro yes councilperson de palma yes councilperson
+[00:08:54.680 --> 00:08:59.600]   Garcia yes council person dr. Greenberg Bella yes council person Walker yes
+[00:08:59.600 --> 00:09:04.420]   council president sohar yes we're going into executive
+[00:09:24.680 --> 00:09:54.660]   Thank you.
+[00:09:54.680 --> 00:10:24.660]   Thank you.
+[00:10:24.680 --> 00:10:54.660]   Thank you.
+[00:10:54.680 --> 00:11:24.660]   Thank you.
+[00:11:24.680 --> 00:11:54.660]   Thank you.
+[00:11:54.680 --> 00:12:24.660]   Thank you.
+[00:12:24.680 --> 00:12:54.660]   Thank you.
+[00:12:54.680 --> 00:13:24.660]   Thank you.
+[00:13:24.680 --> 00:13:54.660]   Thank you.
+[00:13:54.680 --> 00:14:24.660]   Thank you.
+[00:14:24.680 --> 00:14:54.660]   Thank you.
+[00:14:54.680 --> 00:15:24.660]   Thank you.
+[00:15:24.680 --> 00:15:54.660]   Thank you.
+[00:15:54.680 --> 00:16:24.660]   Thank you.
+[00:16:24.680 --> 00:16:54.660]   Thank you.
+[00:16:54.680 --> 00:17:24.660]   Thank you.
+[00:17:24.680 --> 00:17:54.660]   Thank you.
+[00:17:54.680 --> 00:18:24.660]   Thank you.
+[00:18:24.680 --> 00:18:54.660]   Thank you.
+[00:18:54.680 --> 00:19:24.660]   Thank you.
+[00:19:24.680 --> 00:19:54.660]   Thank you.
+[00:19:54.680 --> 00:20:24.660]   Thank you.
+[00:20:24.680 --> 00:20:54.660]   Thank you.
+[00:20:54.680 --> 00:21:24.660]   Thank you.
+[00:21:24.680 --> 00:21:54.660]   Thank you.
+[00:21:54.680 --> 00:22:24.660]   Thank you.
+[00:22:24.680 --> 00:22:54.660]   Thank you.
+[00:22:54.680 --> 00:23:24.660]   Thank you.
+[00:23:24.680 --> 00:23:54.660]   Thank you.
+[00:23:54.680 --> 00:24:24.660]   Thank you.
+[00:24:24.680 --> 00:24:54.660]   Thank you.
+[00:24:54.680 --> 00:25:24.660]   Thank you.
+[00:25:24.680 --> 00:25:54.660]   Thank you.
+[00:25:54.680 --> 00:26:24.660]   Thank you.
+[00:26:24.680 --> 00:26:54.660]   Thank you.
+[00:26:54.680 --> 00:27:24.660]   Thank you.
+[00:27:24.680 --> 00:27:54.660]   Thank you.
+[00:27:54.680 --> 00:28:24.660]   Thank you.
+[00:28:24.680 --> 00:28:54.660]   Thank you.
+[00:28:54.680 --> 00:29:24.660]   Thank you.
+[00:29:24.680 --> 00:29:54.660]   Thank you.
+[00:29:54.680 --> 00:30:24.660]   Thank you.
+[00:30:24.680 --> 00:30:54.660]   Thank you.
+[00:30:54.680 --> 00:31:24.660]   Thank you.
+[00:31:24.680 --> 00:31:54.660]   Thank you.
+[00:31:54.680 --> 00:32:24.660]   Thank you.
+[00:32:24.680 --> 00:32:54.660]   Thank you.
+[00:32:54.680 --> 00:33:24.660]   Thank you.
+[00:33:24.680 --> 00:33:54.660]   Thank you.
+[00:33:54.680 --> 00:34:24.660]   Thank you.
+[00:34:24.680 --> 00:34:54.660]   Thank you.
+[00:34:54.680 --> 00:35:24.660]   Thank you.
+[00:35:24.680 --> 00:35:54.660]   Thank you.
+[00:35:54.680 --> 00:36:24.660]   Thank you.
+[00:36:24.680 --> 00:36:54.660]   Thank you.
+[00:36:54.680 --> 00:37:24.660]   Thank you.
+[00:37:24.680 --> 00:37:54.660]   Thank you.
+[00:37:54.680 --> 00:38:24.660]   Thank you.
+[00:38:24.680 --> 00:38:54.660]   Thank you.
+[00:38:54.680 --> 00:39:24.660]   Thank you.
+[00:39:24.680 --> 00:39:54.660]   Thank you.
+[00:39:54.680 --> 00:40:24.660]   Thank you.
+[00:40:24.680 --> 00:40:54.660]   Thank you.
+[00:40:54.680 --> 00:41:24.660]   Thank you.
+[00:41:24.680 --> 00:41:54.660]   Thank you.
+[00:41:54.680 --> 00:42:24.660]   Thank you.
+[00:42:24.680 --> 00:42:54.660]   Thank you.
+[00:42:54.680 --> 00:43:24.660]   Thank you.
+[00:43:24.680 --> 00:43:54.660]   Thank you.
+[00:43:54.680 --> 00:44:24.660]   Thank you.
+[00:44:24.680 --> 00:44:54.660]   Thank you.
+[00:44:54.680 --> 00:45:24.660]   Thank you.
+[00:45:24.680 --> 00:45:54.660]   Thank you.
+[00:45:54.680 --> 00:46:24.660]   Thank you.
+[00:46:24.680 --> 00:46:54.660]   Thank you.
+[00:46:54.680 --> 00:47:24.660]   Thank you.
+[00:47:24.680 --> 00:47:54.660]   Thank you.
+[00:47:54.680 --> 00:48:24.660]   Thank you.
+[00:48:24.680 --> 00:48:54.660]   Thank you.
+[00:48:54.680 --> 00:49:24.660]   Thank you.
+[00:49:24.680 --> 00:49:54.660]   Thank you.
+[00:49:54.680 --> 00:50:24.660]   Thank you.
+[00:50:24.680 --> 00:50:54.660]   Thank you.
+[00:50:54.680 --> 00:51:24.660]   Thank you.
+[00:51:24.680 --> 00:51:54.660]   Thank you.
+[00:51:54.680 --> 00:52:24.660]   Thank you.
+[00:52:24.680 --> 00:52:54.660]   Thank you.
+[00:52:54.680 --> 00:53:24.660]   Thank you.
+[00:53:24.680 --> 00:53:54.660]   Thank you.
+[00:53:54.680 --> 00:54:24.660]   Thank you.
+[00:54:24.680 --> 00:54:54.660]   Thank you.
+[00:54:54.680 --> 00:55:24.660]   Thank you.
+[00:55:24.680 --> 00:55:54.660]   Thank you.
+[00:55:54.680 --> 00:56:24.660]   Thank you.
+[00:56:24.680 --> 00:56:54.660]   Thank you.
+[00:56:54.680 --> 00:57:24.660]   Thank you.
+[00:57:24.680 --> 00:57:54.660]   Thank you.
+[00:57:54.680 --> 00:58:24.660]   Thank you.
+[00:58:24.680 --> 00:58:54.660]   Thank you.
+[00:58:54.680 --> 00:59:24.660]   Thank you.
+[00:59:24.680 --> 00:59:54.660]   Thank you.
+[00:59:54.680 --> 01:00:24.660]   Thank you.
+[01:00:24.680 --> 01:00:54.660]   Thank you.
+[01:00:54.680 --> 01:01:24.660]   Thank you.
+[01:01:24.680 --> 01:01:54.660]   Thank you.
+[01:01:54.680 --> 01:02:24.660]   Thank you.
+[01:02:24.680 --> 01:02:54.660]   Thank you.
+[01:02:54.680 --> 01:03:24.660]   Thank you.
+[01:03:24.680 --> 01:03:54.660]   Thank you.
+[01:03:54.680 --> 01:04:24.660]   Thank you.
+[01:04:24.680 --> 01:04:54.660]   Thank you.
+[01:04:54.680 --> 01:05:24.660]   Thank you.
+[01:05:24.680 --> 01:05:54.660]   Thank you.
+[01:05:54.680 --> 01:06:22.560]   Good evening.
+[01:06:22.560 --> 01:06:24.120]   I need a motion to reconvene
+[01:06:24.120 --> 01:06:31.320]   to open session motion second okay moved by dr greenberg belli second by mr depama
+[01:06:44.840 --> 01:06:51.800]   here okay good evening everyone and welcome to the old bridge township uh january 24th 2023
+[01:06:51.800 --> 01:06:55.960]   township meeting uh we'd like to start we'd like to begin with presentations
+[01:07:00.760 --> 01:07:03.880]   okay we did the salute to the flag when we opened our session
+[01:07:03.880 --> 01:07:17.800]   um mayor henry is here this evening to do the proclamations and certificates
+[01:07:21.800 --> 01:07:45.560]   okay thank you everyone good evening we have uh very special uh guests in our audience tonight
+[01:07:45.560 --> 01:07:54.780]   our 2022 new jersey suburban youth football eighth grade super bowl champions here in new jersey
+[01:07:54.780 --> 01:08:07.920]   you know guys i can honestly say how impressed i was when i was on the sidelines watching you play
+[01:08:07.920 --> 01:08:15.420]   and um the the professionalism at such a young age and the dedication and um
+[01:08:15.420 --> 01:08:23.980]   Your willingness to listen to your coaches and run plays almost at the high school level was very, very impressive to me.
+[01:08:24.020 --> 01:08:26.460]   And I think that says a lot about the organization.
+[01:08:27.060 --> 01:08:27.900]   It says a lot.
+[01:08:28.000 --> 01:08:42.080]   It says everything, volumes about the coaches who can teach young men to be so disciplined and to run the plays and play after play and not get down and come back from when they're losing and make amazing catches.
+[01:08:42.080 --> 01:08:46.500]   It was just truly some of the best football I have seen in a very long time.
+[01:08:47.060 --> 01:08:55.820]   So I'm first going to ask the coaches to please join me and say a few words about the team.
+[01:08:56.280 --> 01:08:58.320]   Show the trophy, the hardware, as we like to say.
+[01:08:58.380 --> 01:09:02.160]   If you want to leave it up here, up here, put it right here so everybody can see.
+[01:09:04.800 --> 01:09:07.740]   Coach, come on, if you would come up, then introduce your assistant coaches.
+[01:09:08.360 --> 01:09:08.760]   This is Sean.
+[01:09:09.060 --> 01:09:10.240]   Sean Boyhan, you're head coach?
+[01:09:10.340 --> 01:09:10.620]   Yes, sir.
+[01:09:11.000 --> 01:09:11.740]   Congratulations, coach.
+[01:09:11.740 --> 01:09:19.520]   great job i know we all say it but um you don't realize what you're doing for these
+[01:09:19.520 --> 01:09:26.360]   for these young men because as i always say when i talk about pop warner football a lot of times i
+[01:09:26.360 --> 01:09:31.640]   don't remember what i did yesterday but i can tell you every pop warner coach that i had when i was
+[01:09:31.640 --> 01:09:36.040]   growing up here in old bridge unfortunately was on the rams and the rams rebels was such a
+[01:09:36.040 --> 01:09:40.600]   competition they said there was more money bet on the rams and the rebel game than there was on the
+[01:09:40.600 --> 01:09:42.660]   Super Bowl here in Old Bridge. And it was
+[01:09:42.660 --> 01:09:44.680]   taken serious. And thank God
+[01:09:44.680 --> 01:09:46.560]   the Rebels have stood the test
+[01:09:46.560 --> 01:09:48.640]   of time. And again, that has to go because
+[01:09:48.640 --> 01:09:50.660]   of the organization and the people that are
+[01:09:50.660 --> 01:09:52.580]   willing to dedicate the time. People
+[01:09:52.580 --> 01:09:54.700]   don't realize what it takes to run an organization
+[01:09:54.700 --> 01:09:56.360]   like this and to run it well.
+[01:09:57.180 --> 01:09:58.480]   And Nick, you're in the audience,
+[01:09:58.620 --> 01:10:00.460]   thank you for what you do. Great job.
+[01:10:00.640 --> 01:10:00.960]   Thank you.
+[01:10:02.240 --> 01:10:04.800]   So coach, if you would introduce your other coaches,
+[01:10:04.920 --> 01:10:06.600]   bring them up. And guys, we're going to call
+[01:10:06.600 --> 01:10:08.100]   your name if you want to come up the ramp.
+[01:10:08.560 --> 01:10:11.100]   Get your certificate, and then join us in the front,
+[01:10:11.160 --> 01:10:12.540]   and we'll get a group picture with everybody.
+[01:10:12.960 --> 01:10:13.640]   Okay, thank you.
+[01:10:14.140 --> 01:10:14.540]   Coach?
+[01:10:14.920 --> 01:10:15.380]   Thank you.
+[01:10:16.080 --> 01:10:18.660]   My assistant coaches, we have Jeff Hemhautzer.
+[01:10:21.600 --> 01:10:22.560]   Kevin Casper.
+[01:10:24.760 --> 01:10:25.900]   Mike Karniefsky.
+[01:10:27.740 --> 01:10:28.460]   Dwayne Luke.
+[01:10:30.680 --> 01:10:31.640]   Good job, Coach.
+[01:10:31.700 --> 01:10:32.400]   Thank you so much.
+[01:10:34.660 --> 01:10:35.180]   We'll give them.
+[01:10:36.020 --> 01:10:36.760]   Yeah, we can do this.
+[01:10:37.400 --> 01:10:38.340]   Want me to call them up?
+[01:10:38.560 --> 01:10:44.680]   Number two, Preston Luke.
+[01:10:51.640 --> 01:10:53.140]   Number four, Aaron Kopp.
+[01:10:59.080 --> 01:11:01.080]   Number six, Conrad Lavocha.
+[01:11:08.560 --> 01:11:21.100]   Number seven, Kevin Casper.
+[01:11:29.940 --> 01:11:31.340]   Number eight, Joe Marchetta.
+[01:11:36.060 --> 01:11:37.520]   Number 10, Eli Soriel.
+[01:11:37.700 --> 01:11:38.460]   He's not here as well.
+[01:11:38.560 --> 01:11:45.920]   number 11 Tim Deschenko
+[01:11:45.920 --> 01:11:47.020]   couldn't be here
+[01:11:47.020 --> 01:11:50.040]   a couple of kids have basketball tonight
+[01:11:50.040 --> 01:11:52.060]   number 12 Alex K
+[01:11:52.060 --> 01:12:06.340]   number 13 Kevin Lopez
+[01:12:08.560 --> 01:12:14.240]   15, Devin Morris
+[01:12:14.240 --> 01:12:21.000]   Number 16, Justin Barchese
+[01:12:21.000 --> 01:12:31.520]   Number 17, Liam Schechter
+[01:12:38.560 --> 01:12:44.460]   Number 18, Matt Bentley.
+[01:12:44.460 --> 01:12:50.840]   Number 20, Luke Mersel.
+[01:12:55.740 --> 01:12:57.620]   Number 21, Calvin James.
+[01:13:01.260 --> 01:13:03.080]   Number 23, Griffin Nugent.
+[01:13:08.560 --> 01:13:12.820]   Number 28, Ramazan Blanca.
+[01:13:19.320 --> 01:13:21.120]   Number 30, Cairo Johnson.
+[01:13:25.140 --> 01:13:26.740]   31, Cam Olaventia.
+[01:13:29.560 --> 01:13:31.160]   32, Max Acasio.
+[01:13:34.460 --> 01:13:35.860]   33, Chase Rizzo.
+[01:13:38.560 --> 01:13:49.180]   Number 34, Thomas Boyan.
+[01:13:49.180 --> 01:13:58.720]   Number 55, Connor Long.
+[01:14:06.660 --> 01:14:07.980]   Don't break the stage.
+[01:14:08.560 --> 01:14:15.660]   Number 66, Hunter Erickson.
+[01:14:22.840 --> 01:14:26.540]   Number 72, Matt Karinevsky.
+[01:14:34.820 --> 01:14:36.780]   Number three, Liam Burke.
+[01:14:38.560 --> 01:14:50.300]   84, Tyler Grippe.
+[01:15:02.440 --> 01:15:05.160]   Number 85, Tomas Santos.
+[01:15:08.560 --> 01:15:20.820]   Number 97, Tristan Golan.
+[01:15:20.820 --> 01:15:31.940]   Number 99, Joe Amadeo.
+[01:15:38.560 --> 01:16:08.540]   Thank you.
+[01:16:08.560 --> 01:16:38.540]   Slide in, slide in, get in here.
+[01:16:38.560 --> 01:17:08.540]   Thank you.
+[01:17:08.560 --> 01:17:38.540]   Thank you.
+[01:17:38.560 --> 01:18:08.540]   Thank you.
+[01:18:08.560 --> 01:18:35.940]   Good night, everyone.
+[01:18:35.940 --> 01:18:38.380]   Thank you very much for coming, and congratulations.
+[01:18:38.560 --> 01:18:51.280]   again thank you so much good night
+[01:19:08.080 --> 01:19:14.480]   all right next will be our liquor licenses resolution renewing plenary retail consumption
+[01:19:14.480 --> 01:19:30.480]   license for old bridge entertainment llc license number 1209-33-025-008 in the township of old bridge
+[01:19:30.480 --> 01:19:41.600]   for licensing year 2021-2022. Move it. Good evening.
+[01:19:48.400 --> 01:19:52.800]   Good evening. Can you just state your name? Yes, Matthew Borowski, Old Virgin Entertainment, LLC.
+[01:19:53.440 --> 01:19:58.960]   Okay. So, um, Council President, we have received all the required paperwork for, uh,
+[01:19:58.960 --> 01:20:05.280]   mr broderick and and porno and old bridge entertainment uh to renew their 2021-22
+[01:20:05.280 --> 01:20:13.120]   license they had needed a um special ruling a 12 12 18 ruling and a 12 39 ruling which are rulings
+[01:20:13.120 --> 01:20:19.280]   for inactive licenses um and he met all the requirements for his publication notice and his
+[01:20:19.280 --> 01:20:27.680]   tax clearance is good so i recommend that we uh approve his 2021-2022 uh license okay thank you
+[01:20:27.680 --> 01:20:28.680]   Thank you very much.
+[01:20:28.680 --> 01:20:29.680]   Do I have a motion?
+[01:20:29.680 --> 01:20:30.680]   Move it.
+[01:20:30.680 --> 01:20:31.680]   Second.
+[01:20:31.680 --> 01:20:32.680]   Okay.
+[01:20:32.680 --> 01:20:33.680]   Moved by Dr. Greenberg-Belli.
+[01:20:33.680 --> 01:20:34.680]   Second by Mrs. Walker.
+[01:20:34.680 --> 01:20:35.680]   Roll call.
+[01:20:35.680 --> 01:20:36.680]   Councilperson DeCaro.
+[01:20:36.680 --> 01:20:37.680]   Yes.
+[01:20:37.680 --> 01:20:38.680]   Councilperson De Palma.
+[01:20:38.680 --> 01:20:39.680]   Yes.
+[01:20:39.680 --> 01:20:40.680]   Councilperson Garcia.
+[01:20:40.680 --> 01:20:41.680]   Yes.
+[01:20:41.680 --> 01:20:42.680]   Councilperson Dr. Greenberg-Belli.
+[01:20:42.680 --> 01:20:43.680]   Yes.
+[01:20:43.680 --> 01:20:44.680]   Councilperson Paschetti.
+[01:20:44.680 --> 01:20:45.680]   Yes.
+[01:20:45.680 --> 01:20:46.680]   Councilperson Walker.
+[01:20:46.680 --> 01:20:47.680]   Yes.
+[01:20:47.680 --> 01:20:48.680]   And Council President Sohar.
+[01:20:48.680 --> 01:20:49.680]   Yes.
+[01:20:49.680 --> 01:20:50.680]   Seven yeses.
+[01:20:50.680 --> 01:20:51.680]   You expect the date to open.
+[01:20:51.680 --> 01:20:53.680]   Next to be resolution renewing.
+[01:20:53.680 --> 01:20:54.680]   Open soon?
+[01:20:54.680 --> 01:21:00.080]   we hopefully plan on opening eight months you know it's been a sour subject
+[01:21:00.080 --> 01:21:04.580]   for the town and us everybody's dying yeah everyone's kind of beating us apart
+[01:21:04.580 --> 01:21:09.620]   so right now we have a Google rating of 1.3 which is not bad yeah we have a 5
+[01:21:09.620 --> 01:21:15.020]   one-star reviews so it's a if anyone knows my restaurant 618 and freehold you
+[01:21:15.020 --> 01:21:21.620]   know it's just gonna be something awesome it's just there it's great I'll let
+[01:21:21.620 --> 01:21:27.860]   know it's not going to be forno though it's going to be called mezcal mezcal is a form of tequila
+[01:21:27.860 --> 01:21:32.740]   so it's going to be a modern mexican steakhouse and the decor and stuff it's just it's world
+[01:21:32.740 --> 01:21:37.220]   class so it's something that's going to be a destination and that sore looking building will
+[01:21:37.220 --> 01:21:43.780]   not be looking like that anymore looking better yeah every day so we're excited to uh you know
+[01:21:43.780 --> 01:21:48.820]   come into the town and feel free to stop by in the next couple months as you see see us come to
+[01:21:48.820 --> 01:21:54.260]   light the decorator is just in you know she's the best of the best and we can't wait so we're excited
+[01:21:54.260 --> 01:21:58.580]   good luck with everything yeah we're very happy make sure you when you're ready to open you come
+[01:21:58.580 --> 01:22:04.260]   back in to see us make your license um an active license and change with your name change yeah yeah
+[01:22:04.260 --> 01:22:09.700]   we're starting that you'll you'll see that next uh okay yeah and you've been so helpful uh thank
+[01:22:09.700 --> 01:22:13.540]   you so much oh you're welcome appreciate it thank you have a great night good night oh wait you have
+[01:22:13.540 --> 01:22:19.780]   one more that's why i was trying to do that first but we got a little sidetracked there
+[01:22:19.780 --> 01:22:25.780]   okay resolution renewing plenary retail consumption license for old bridge entertainment llc
+[01:22:26.420 --> 01:22:41.220]   license number 1209-33-025-008 in the township of old bridge for licensing year 2022-2023
+[01:22:42.180 --> 01:22:49.300]   do i have a motion second okay moved by dr greenberg belli second by mrs walker roll call
+[01:22:49.300 --> 01:22:55.860]   council person to caro yes council person de palma yes council person garcia yes council person dr
+[01:22:55.860 --> 01:23:01.620]   greenberg belly yes council person pescetti yes council person walker yes council president sohar
+[01:23:01.620 --> 01:23:07.380]   yes seven yeses thank you thank you very much you have a great night good luck we look forward to
+[01:23:07.380 --> 01:23:22.260]   seeing you. Our bill list, Mrs. Walker. Accounts payable January 24, 2023, $11,088,008.56. Payroll
+[01:23:22.260 --> 01:23:36.980]   January 6, 2023, $1,043,329.51. Payroll overtime January 6, 2023, $25,369.20.
+[01:23:37.380 --> 01:23:44.520]   that concludes thank you do I have a motion second second motion by dr.
+[01:23:44.520 --> 01:23:49.480]   Greenberg Bella I second by mr. De Palma mr. shock we have a breakdown of the
+[01:23:49.480 --> 01:24:07.520]   overtime please there was no uptake in any other department for the police
+[01:24:07.520 --> 01:24:14.260]   department the total overtime for a sworn officer was twelve thousand one
+[01:24:14.260 --> 01:24:19.920]   hundred ten dollars and sixty seven cents there is no deduction for grants or
+[01:24:19.920 --> 01:24:26.680]   eto accreditation related overtime four hundred thirteen dollars and sixty eight
+[01:24:26.680 --> 01:24:31.940]   cents representing eleven thousand six hundred ninety six dollars and ninety
+[01:24:31.940 --> 01:24:38.860]   nine cents total overtime representing hundred sixty nine point five men and
+[01:24:38.860 --> 01:24:47.620]   women hours there were three officers injured on duty or light duty towards my report thank you very
+[01:24:47.620 --> 01:24:54.980]   much roll call please councilperson Decaro yes councilperson De Palma yes councilperson Garcia
+[01:24:54.980 --> 01:25:00.760]   yes councilperson Dr. Greenberg Belli yes councilperson Pasketti yes councilperson Walker yes
+[01:25:00.760 --> 01:25:08.040]   council president Sohar yes seven yeses we'll have some appointments now the first will be mayor
+[01:25:08.040 --> 01:25:18.320]   with council concurrence for the library board okay now we appointed them this is just right
+[01:25:18.320 --> 01:25:25.880]   this is concurrence okay move it all right so the two the two individuals are s.d spiegel
+[01:25:25.880 --> 01:25:34.840]   mayor's designee and rosemary rivoli mayor the trustee so do i have a motion to move it okay
+[01:25:34.840 --> 01:25:41.400]   Do I have a second second a move by dr. Greenberg Bell I second by mr. De Palma
+[01:25:42.380 --> 01:25:49.980]   Also person to Carol. Yes. Also person De Palma. Yes. Council person Garcia. Yes. Council person dr. Greenberg Bell I
+[01:25:50.920 --> 01:25:56.600]   Council person Pascati. Yes. Council person Walker. Yes. Council President Sohar. Yes seven yes
+[01:25:58.960 --> 01:26:05.940]   Next next will be council appointments and the first one is resolution appointing member to housing authority
+[01:26:06.700 --> 01:26:08.700]   Do I have a nomination?
+[01:26:12.640 --> 01:26:17.040]   Have another any other nomination I nominate Lance Helfman
+[01:26:18.060 --> 01:26:20.060]   so we have
+[01:26:22.140 --> 01:26:32.300]   quackenbush okay so again when i when i call your name if you could just let me know who you would
+[01:26:32.300 --> 01:26:37.500]   prefer to be appointed to the board council person to caro lance hilfman
+[01:26:39.020 --> 01:26:45.660]   council person depama mrs quackenbush council person garcia mrs quackenbush council person
+[01:26:45.660 --> 01:26:52.780]   dr greenberg belli miss quackenbush council person paschetti tracy quackenbush council person walker
+[01:26:52.780 --> 01:26:59.820]   tracy quackenbush and council president sohar tracy quackenbush so it's uh six for council
+[01:27:00.700 --> 01:27:08.460]   i'm sorry tracy quackenbush next will be our rent stabilization board resolution appointing members
+[01:27:08.460 --> 01:27:19.100]   to the board do i have a nomination for a homeowner leon scogno okay that's right that's a um
+[01:27:19.100 --> 01:27:25.020]   nomination for a homeowner is this the alternate the alternate homeowner no this is a regular
+[01:27:25.020 --> 01:27:32.520]   homeowner okay I nominate Kevin Ahern okay so we have Leon Skogno and Kevin
+[01:27:32.520 --> 01:27:48.080]   Ahern so mr. Skogno would be the term starts 1 1 23 or mr. Ahern ends 12 31
+[01:27:48.080 --> 01:27:56.800]   2025. Okay, Councilperson DeCaro. Kevin Ahern. Councilperson De Palma. Mr. Scogno.
+[01:27:57.460 --> 01:28:03.000]   Councilperson Garcia. Leon Scogno. Councilperson Dr. Greenberg-Belli. Leon Scogno.
+[01:28:03.200 --> 01:28:08.660]   Councilperson Peskiti. Leon Scogno. Councilperson Walker. Leon Scogno. Councilperson
+[01:28:08.660 --> 01:28:16.960]   Sohar. Leon Scogno. Six yeses for Mr. Leon Scogno. Next will be for a tenant,
+[01:28:16.960 --> 01:28:27.140]   And the term is January 1st, I don't know if it's working the mic, 2022, till December 31st, 2024.
+[01:28:27.800 --> 01:28:32.180]   I'd like to nominate Glenda Page for tenant.
+[01:28:32.320 --> 01:28:33.200]   Anyone else for?
+[01:28:33.340 --> 01:28:35.160]   I'd like to nominate Rhea Arbial.
+[01:28:35.680 --> 01:28:36.160]   Okay.
+[01:28:36.340 --> 01:28:39.800]   So we have Glenda Page and Rhea Arbial.
+[01:28:40.440 --> 01:28:40.640]   Okay.
+[01:28:40.800 --> 01:28:41.980]   Councilperson DeCaro.
+[01:28:42.560 --> 01:28:43.240]   Rhea Arbial.
+[01:28:44.060 --> 01:28:45.300]   Councilperson DePama.
+[01:28:46.960 --> 01:29:04.080]   Mrs. Paige. Councilperson Garcia. Glenda Paige. Councilperson Dr. Greenberg. Glenda Paige. Councilperson Pasketti. Glenda Paige. Councilperson Walker. Glenda Paige. Councilperson Sohar. Glenda Paige. Six yays for Mrs. Glenda Paige for the tenant position.
+[01:29:04.080 --> 01:29:16.740]   Okay. Next will be for an alternate homeowner on the rent board. The term is January 1st, 2023, till December 31st, 2025.
+[01:29:17.380 --> 01:29:20.660]   I'd like to nominate Mary Ann Sweet. Anyone else?
+[01:29:20.680 --> 01:29:22.060]   I'd like to nominate Kevin Ahern.
+[01:29:22.360 --> 01:29:25.760]   Okay. So Mary Ann Sweet, Kevin Ahern.
+[01:29:26.760 --> 01:29:28.420]   Roll call. Councilperson DeCaro.
+[01:29:28.920 --> 01:29:29.500]   Kevin Ahern.
+[01:29:30.200 --> 01:29:31.440]   Councilperson DePalma.
+[01:29:31.620 --> 01:29:32.180]   Mrs. Sweet.
+[01:29:32.780 --> 01:29:38.140]   council person garcia marianne sweet council person dr greenberg belly and sweet council
+[01:29:38.140 --> 01:29:43.420]   person paschetti marianne sweet council person walker marianne sweet council president sohar
+[01:29:43.420 --> 01:29:50.300]   marianne sweet six yeses for miss marianne sweet okay next will be the rent stabilization alternate
+[01:29:50.300 --> 01:29:59.980]   tenant term is january 1st 2022 till december 31st 2024. and i can nominate the elements over
+[01:30:01.900 --> 01:30:03.520]   I'd like to nominate Rhea Arbiol.
+[01:30:05.880 --> 01:30:06.440]   Okay.
+[01:30:06.920 --> 01:30:08.180]   So, Ellen and Ray.
+[01:30:08.500 --> 01:30:09.200]   Roll call.
+[01:30:09.320 --> 01:30:10.420]   Councilperson DeCaro.
+[01:30:11.460 --> 01:30:12.380]   Rhea Arbiol.
+[01:30:12.820 --> 01:30:13.040]   Okay.
+[01:30:13.180 --> 01:30:14.380]   Councilperson DePalma.
+[01:30:15.000 --> 01:30:15.540]   Ms. Stover.
+[01:30:16.720 --> 01:30:18.140]   Councilperson Garcia.
+[01:30:18.940 --> 01:30:19.620]   Ellen Stover.
+[01:30:20.100 --> 01:30:21.700]   Councilperson Dr. Greenberg-Belli.
+[01:30:21.960 --> 01:30:22.700]   Ellen Stover.
+[01:30:22.940 --> 01:30:24.080]   Councilperson Paschetti.
+[01:30:24.260 --> 01:30:24.920]   Ellen Stover.
+[01:30:25.200 --> 01:30:26.140]   Councilperson Walker.
+[01:30:26.340 --> 01:30:26.980]   Ellen Stover.
+[01:30:27.200 --> 01:30:28.260]   Councilpresident Sohar.
+[01:30:28.400 --> 01:30:29.080]   Ellen Stover.
+[01:30:29.140 --> 01:30:30.960]   Six yeses for Ms. Ellen Stover.
+[01:30:31.620 --> 01:30:33.660]   Next will be our open space committee.
+[01:30:33.660 --> 01:30:43.520]   The first one is an employee, and the term is January 1st, 2023, to December 31st, 2023.
+[01:30:44.380 --> 01:30:46.020]   I nominate Venus Swatt.
+[01:30:48.540 --> 01:30:49.760]   Anybody else?
+[01:30:50.920 --> 01:30:51.600]   Okay.
+[01:30:52.720 --> 01:30:53.180]   Roll call.
+[01:30:53.300 --> 01:30:54.400]   Councilperson DeCaro.
+[01:30:54.780 --> 01:30:55.080]   Yes.
+[01:30:55.340 --> 01:30:56.520]   Councilperson DePalma.
+[01:30:56.640 --> 01:30:56.920]   Yes.
+[01:30:57.220 --> 01:30:58.220]   Councilperson Garcia.
+[01:30:58.580 --> 01:30:58.820]   Yes.
+[01:30:59.020 --> 01:31:00.740]   Councilperson Dr. Greenberg-Bellai.
+[01:31:01.100 --> 01:31:01.340]   Yes.
+[01:31:01.620 --> 01:31:02.780]   Councilperson Paskitti.
+[01:31:02.940 --> 01:31:03.180]   Yes.
+[01:31:03.540 --> 01:31:04.400]   Councilperson Walker.
+[01:31:04.740 --> 01:31:04.980]   Yes.
+[01:31:05.120 --> 01:31:06.240]   Councilpresident Sohar.
+[01:31:06.340 --> 01:31:06.640]   Yes.
+[01:31:06.900 --> 01:31:08.700]   Seven yeses for Ms. Vina Swan.
+[01:31:09.040 --> 01:31:11.340]   Okay, and that is our employee designate.
+[01:31:11.340 --> 01:31:15.280]   Next will be another position for open space.
+[01:31:15.440 --> 01:31:21.300]   The term is January 1st, 2022 to December 31st, 2024.
+[01:31:21.940 --> 01:31:23.720]   I'd like to nominate Sophie Monchick.
+[01:31:24.900 --> 01:31:27.780]   I'd like to nominate Jeanette McGuire.
+[01:31:30.820 --> 01:31:58.640]   Jeanette McGuire? MC, right? MAC. MAC, okay. G-W-Y-R-E. Roll call. Councilperson DeCaro? Jeanette McGuire? Councilperson De Palma? Ms. Monchak? Councilperson Garcia? Sophia Monchak. Councilperson Dr. Greenberg-Bellay? Sophie Monchak. Councilperson Peskitty? Sophia Monchak. Councilperson Walker? Sophie Monchak. Councilperson Walker? Sophie Monchak. Councilperson Sohar? Sophie Monchak. Six yeses for Ms. Sophie Monchak.
+[01:31:58.640 --> 01:32:07.300]   Okay, next will be a position on open space term January 1st, 2023, till December 31st,
+[01:32:07.460 --> 01:32:08.380]   2025.
+[01:32:09.200 --> 01:32:10.420]   Nominate Kathy Bourne.
+[01:32:11.900 --> 01:32:13.380]   Nominate James Nolan.
+[01:32:15.780 --> 01:32:17.760]   Roll call, Councilperson DeCaro.
+[01:32:18.120 --> 01:32:18.680]   James Nolan.
+[01:32:19.360 --> 01:32:20.540]   Councilperson DePalma.
+[01:32:21.360 --> 01:32:22.000]   You can abstain.
+[01:32:22.740 --> 01:32:24.420]   Councilperson Garcia.
+[01:32:25.020 --> 01:32:25.860]   I vote James Nolan.
+[01:32:27.540 --> 01:32:29.820]   Councilperson Dr. Greenberg-Bellai.
+[01:32:30.040 --> 01:32:30.680]   Kathy Bourne.
+[01:32:31.420 --> 01:32:32.660]   Councilperson Pascati.
+[01:32:32.880 --> 01:32:33.500]   Kathy Bourne.
+[01:32:33.840 --> 01:32:34.820]   Councilperson Walker.
+[01:32:35.240 --> 01:32:35.920]   Kathy Bourne.
+[01:32:36.080 --> 01:32:37.280]   Councilpresident Sohar.
+[01:32:37.460 --> 01:32:38.120]   Kathy Bourne.
+[01:32:38.440 --> 01:32:40.520]   Five yeses for Ms. Kathy Bourne.
+[01:32:41.660 --> 01:32:49.580]   Next will be open space position January 1, 2023, till December 31, 2025.
+[01:32:50.580 --> 01:32:52.060]   I nominate Colleen Mulving.
+[01:32:52.960 --> 01:32:54.620]   I nominate Louis D'Amelio.
+[01:32:57.540 --> 01:32:58.540]   Okay.
+[01:32:58.540 --> 01:32:59.540]   Roll call.
+[01:32:59.540 --> 01:33:00.540]   Councilperson DeCaro.
+[01:33:00.540 --> 01:33:01.540]   Luis D'Amelio.
+[01:33:01.540 --> 01:33:03.540]   Councilperson De Palma.
+[01:33:03.540 --> 01:33:05.540]   Ms. Mulvey.
+[01:33:05.540 --> 01:33:06.540]   Councilperson Garcia.
+[01:33:06.540 --> 01:33:07.540]   Colleen Mulvey.
+[01:33:07.540 --> 01:33:09.540]   Councilperson Dr. Greenberg-Belli.
+[01:33:09.540 --> 01:33:10.540]   Colleen Mulvey.
+[01:33:10.540 --> 01:33:12.540]   Councilperson Paschetti.
+[01:33:12.540 --> 01:33:13.540]   Colleen Mulvey.
+[01:33:13.540 --> 01:33:14.540]   Councilperson Walker.
+[01:33:14.540 --> 01:33:15.540]   Colleen Mulvey.
+[01:33:15.540 --> 01:33:16.540]   Council President Sohar.
+[01:33:16.540 --> 01:33:17.540]   Colleen Mulvey.
+[01:33:17.540 --> 01:33:20.540]   Six yeses for Ms. Colleen Mulvey.
+[01:33:20.540 --> 01:33:25.540]   Next will be resolution appointing member to the Zoning Board of Adjustments.
+[01:33:25.540 --> 01:33:27.440]   I nominate Theresa Barron.
+[01:33:27.960 --> 01:33:29.520]   I nominate Jeanette McGuire.
+[01:33:32.460 --> 01:33:33.700]   Okay, roll call.
+[01:33:33.860 --> 01:33:34.940]   Councilperson DeCaro.
+[01:33:35.280 --> 01:33:35.980]   Jeanette McGuire.
+[01:33:36.240 --> 01:33:40.780]   Oh, it's from 1-1-2022 to 12-31-2023.
+[01:33:41.680 --> 01:33:43.620]   I'm sorry, Ms. DeCaro.
+[01:33:44.340 --> 01:33:45.040]   Jeanette McGuire.
+[01:33:46.740 --> 01:33:47.900]   Mr. DePalma.
+[01:33:48.560 --> 01:33:49.400]   Ms. Barron.
+[01:33:50.240 --> 01:33:51.400]   Mr. Garcia.
+[01:33:52.160 --> 01:33:52.780]   Debbie Barron.
+[01:33:53.900 --> 01:33:55.300]   Dr. Greenberg-Bellet.
+[01:33:55.540 --> 01:33:56.600]   Teresa Barron.
+[01:33:57.520 --> 01:33:58.720]   Councilperson Pascati.
+[01:33:59.240 --> 01:33:59.820]   Terry Barron.
+[01:34:00.040 --> 01:34:00.900]   Councilperson Walker.
+[01:34:01.140 --> 01:34:01.680]   Terry Barron.
+[01:34:01.940 --> 01:34:03.060]   Councilpresident Sohar.
+[01:34:03.180 --> 01:34:03.740]   Terry Barron.
+[01:34:03.940 --> 01:34:05.640]   Six yeses for Ms. Terry Barron.
+[01:34:07.140 --> 01:34:09.020]   Following is our consent agenda.
+[01:34:09.240 --> 01:34:12.960]   I'd like to ask for a motion and a second, and then we'll go for separation.
+[01:34:13.360 --> 01:34:13.760]   Move it.
+[01:34:14.220 --> 01:34:14.600]   Second.
+[01:34:15.080 --> 01:34:19.200]   Okay, moved by Dr. Greenberg-Belli, seconded by Mr. DePama.
+[01:34:19.840 --> 01:34:22.020]   And if you could go for separations, please.
+[01:34:22.020 --> 01:34:24.740]   Councilperson DeCaro, anything for separation?
+[01:34:25.240 --> 01:34:37.980]   um yeah just c12 for discussion c12 12 council person depama c11 c11 council person garcia
+[01:34:37.980 --> 01:34:43.860]   none thank you council person dr greenberg belly at this time thank you council person
+[01:34:43.860 --> 01:34:49.260]   paschetti no separation thank you council person walker no thank you council president sohar no
+[01:34:49.260 --> 01:34:53.900]   thank you. Okay, so the first one will be C-11, Mr. DePama.
+[01:34:56.180 --> 01:35:00.200]   So I guess it's customary every time something like this comes up. I'm separating on the consent
+[01:35:00.200 --> 01:35:06.840]   agenda, but just again, you know, for folks that are 100% disabled veterans, there are programs out
+[01:35:06.840 --> 01:35:14.880]   there to get your property tax refund from the township. So you can please look into that if you
+[01:35:14.880 --> 01:35:20.800]   do qualify it's a great thing as you see here in this particular resident going back from 2020 all
+[01:35:20.800 --> 01:35:27.360]   way up to 2023 so it could help out those folks that need it so please if you have questions or
+[01:35:27.360 --> 01:35:30.960]   concerns or if you want to look into this reach out to one of your council members or the
+[01:35:30.960 --> 01:35:34.560]   administration they'll be able to help if no one has anything else i'll move it
+[01:35:36.160 --> 01:35:42.720]   they move by mr de palma and second by dr greenberg billi roll call council person de caro
+[01:35:42.720 --> 01:35:48.960]   yes councilperson de palma yes councilperson garcia yes councilperson dr greenberg belli yes
+[01:35:48.960 --> 01:35:54.560]   councilperson paschetti yes councilperson walker yes council president sohar yes seven yeses
+[01:35:55.440 --> 01:36:01.600]   next will be c12 mrs de caro yes i just wanted to bring this up you know just to make the public
+[01:36:01.600 --> 01:36:06.000]   aware a little bit further that we did get a federal grant award for the safe and secure
+[01:36:06.000 --> 01:36:11.760]   communities grant program continuation funding and um you know i'm always happy when we get these
+[01:36:11.760 --> 01:36:18.520]   grants for you know for the any kind of safety safe and security I see that it
+[01:36:18.520 --> 01:36:28.560]   is going to two officers two members of the personnel and I was just wondering I
+[01:36:28.560 --> 01:36:34.140]   don't see any one here from the police force so I was just wondering if you can
+[01:36:34.140 --> 01:36:38.520]   tell me what those grants are force being used for specifically I'm thinking
+[01:36:38.520 --> 01:36:45.000]   the DARE program is that what that would be for something like that or the grant
+[01:36:45.000 --> 01:36:52.760]   was created by the federal government to allow municipality to hire additional
+[01:36:52.760 --> 01:37:00.000]   police officer it wasn't specifically targeted for their or specific things
+[01:37:00.000 --> 01:37:04.560]   but in order to hire more police officers they started a grant program
+[01:37:04.560 --> 01:37:10.500]   and as you can see we're only getting small portion now used to be fully fun
+[01:37:10.500 --> 01:37:16.740]   and eventually it might just drop completely out but it helped us hire more
+[01:37:16.740 --> 01:37:22.380]   police officers okay so it goes towards I get it okay not nothing specific just
+[01:37:22.380 --> 01:37:27.720]   hiring to us okay very good thank you did you want to make a motion yes I'm
+[01:37:27.720 --> 01:37:34.300]   sorry I motion to move C 12 all right we have a second second okay so motion by
+[01:37:34.300 --> 01:37:41.060]   Mrs. DeCaro, second by Mr. DePama. Roll call. Councilperson DeCaro. Yes. Councilperson DePama.
+[01:37:41.260 --> 01:37:47.000]   Yes. Councilperson Garcia. Yes. Councilperson Dr. Greenberg-Belle. Yes. Councilperson Paschetti. Yes.
+[01:37:47.260 --> 01:37:53.300]   Councilperson Walker. Yes. Councilperson Sohar. Yes. Seven yeses. Ordinances for first reading.
+[01:37:53.300 --> 01:38:00.460]   F.R. 1, Ordinance Abending Section 527-5 of Chapter 527,
+[01:38:00.800 --> 01:38:04.920]   Wreckers and Towing, the General Code of the Township of Old Bridge.
+[01:38:05.040 --> 01:38:05.920]   Do I have a motion?
+[01:38:06.080 --> 01:38:06.480]   Move it.
+[01:38:07.800 --> 01:38:08.400]   Second.
+[01:38:08.820 --> 01:38:12.600]   Okay, moved by Dr. Greenberg-Belli, seconded by Mrs. DeCaro.
+[01:38:13.740 --> 01:38:15.700]   Roll call, Councilperson DeCaro.
+[01:38:16.380 --> 01:38:16.680]   Yes.
+[01:38:16.920 --> 01:38:17.960]   Councilperson DePalma.
+[01:38:18.140 --> 01:38:18.420]   Yes.
+[01:38:18.600 --> 01:38:19.500]   Councilperson Garcia.
+[01:38:19.840 --> 01:38:20.100]   Yes.
+[01:38:20.340 --> 01:38:21.860]   Councilperson Dr. Greenberg-Belli.
+[01:38:21.860 --> 01:38:22.480]   Yes.
+[01:38:22.640 --> 01:38:23.600]   Councilperson Paskitti.
+[01:38:23.800 --> 01:38:24.060]   Yes.
+[01:38:24.220 --> 01:38:25.020]   Councilperson Walker.
+[01:38:25.280 --> 01:38:25.540]   Yes.
+[01:38:25.700 --> 01:38:26.800]   Councilpresident Sohar.
+[01:38:26.960 --> 01:38:27.260]   Yes.
+[01:38:27.400 --> 01:38:30.700]   Seven yeses, public hearing set for February 14th, 2023.
+[01:38:32.240 --> 01:38:33.840]   Ordinance at bar two,
+[01:38:34.280 --> 01:38:36.120]   Ordinance of the Township of Old Bridge,
+[01:38:36.360 --> 01:38:38.960]   County of Middlesex, State of New Jersey,
+[01:38:39.380 --> 01:38:42.360]   reestablishing a golf utility fund.
+[01:38:42.580 --> 01:38:43.740]   Do I have a motion?
+[01:38:43.740 --> 01:38:50.700]   Council President, we want to bring you why this is.
+[01:38:50.700 --> 01:38:52.500]   I don't think it's necessary.
+[01:38:52.640 --> 01:38:59.460]   right somebody up at the dca thinks it is since we already exist so for the life of me i can't
+[01:38:59.460 --> 01:39:04.660]   understand why we have to readopt an ordinance establishing a golf authority when we have an
+[01:39:04.660 --> 01:39:11.460]   ordinance that we adopted i don't know 10 years ago longer than that um so it was there anyway
+[01:39:11.460 --> 01:39:20.440]   may i have this person that they're justified so so the you know we have the golf course coming
+[01:39:20.440 --> 01:39:27.640]   we need to create the utility we reached out to state because this utility is
+[01:39:27.640 --> 01:39:33.100]   been dormant for almost 25 years back when we had adopted an ordinance for
+[01:39:33.100 --> 01:39:38.440]   approval state would like us to re-establish the utility Mark's opinion
+[01:39:38.440 --> 01:39:43.300]   is that we don't need to and I somewhat agree with him but I need to get the
+[01:39:43.300 --> 01:39:47.800]   budget done budget approval and so henceforth I'm asking council to just
+[01:39:47.800 --> 01:39:52.540]   readopt the same ordinance we'll have that presented next meeting the next
+[01:39:52.540 --> 01:39:56.680]   meeting what we'll do is we're gonna rescind and replace what's already there
+[01:39:56.680 --> 01:40:09.760]   correct so we need a motion we don't need it we'll bring it up on the again
+[01:40:09.760 --> 01:40:18.880]   next meeting we'll bring it up chance for me getting a soapbox reported the
+[01:40:18.880 --> 01:40:23.920]   township clerk so mayor council president I just wanted to reiterate
+[01:40:23.920 --> 01:40:29.620]   that we are going through and with all the appointments everybody needs to do
+[01:40:29.620 --> 01:40:34.180]   an oath and oath of office if you were appointed to a board and committee
+[01:40:34.180 --> 01:40:39.280]   please reach out to my office to schedule an appointment or oath of office
+[01:40:39.280 --> 01:40:44.460]   to be administered. Sometimes if you just show up, we're not ready and we don't have anything
+[01:40:44.460 --> 01:40:49.640]   set for you. So if you could just please give us a phone call and we'll set you a date to come in
+[01:40:49.640 --> 01:40:56.800]   to do your oath of office. Okay. Anything else? Okay. Yeah. Just be sure you reach out first. It
+[01:40:56.800 --> 01:41:01.820]   just, it's a little hectic in that office and this way they can give you, you know, the attention
+[01:41:01.820 --> 01:41:09.200]   that you need and get you in and out as fast as possible. Thank you. Next report of the township
+[01:41:09.200 --> 01:41:11.100]   I'll turn a report, Madam President, thank you.
+[01:41:12.020 --> 01:41:13.860]   Administrative report, Mr. Shah.
+[01:41:21.120 --> 01:41:22.580]   Thank you, Council President.
+[01:41:22.840 --> 01:41:25.820]   Administrative report for January 24, 2023.
+[01:41:26.360 --> 01:41:32.420]   Item 1, Christmas tree pickup is ongoing through the month of January.
+[01:41:32.420 --> 01:41:37.800]   Please visit oldbridge.com slash recycling for full schedule.
+[01:41:38.340 --> 01:42:01.260]   Item 2, Paint Day. The next county paint day is scheduled for Saturday, February 11. Residents from Middlesex County are welcome to drop-up paint as well as fluorescent bulb from 8 a.m. to 12 p.m. at the Recycling Drop-Up Center. For more detail, visit oldbridge.com slash recycling.
+[01:42:02.060 --> 01:42:05.240]   Item number three, first quarter tax payment.
+[01:42:05.460 --> 01:42:09.340]   The Township Division of Tax Collection will be open Monday through Friday
+[01:42:09.340 --> 01:42:15.500]   between the hours of 8 a.m. and 5 p.m. during the first quarter tax collection period.
+[01:42:16.020 --> 01:42:21.780]   They will also be open between 9 a.m. and 1 p.m. on Saturday, February 4th
+[01:42:21.780 --> 01:42:27.580]   and between hours of 8 a.m. and 7 p.m. on Friday, February 10th
+[01:42:27.980 --> 01:42:37.300]   In order to accommodate residents for their tax payment, we have a Saturday date, and we have also extended hours on Friday.
+[01:42:39.220 --> 01:42:53.400]   Payments can be made in person at the tax office at the drop box located near the front doors of the Thomas J. English Administration Building by mail, online through our website, and through signing up for automatic withdrawal.
+[01:42:53.400 --> 01:43:01.520]   For homeowners who are in our automatic withdrawal program, your taxes will be withdrawn on or about February 3rd.
+[01:43:01.820 --> 01:43:12.320]   For additional information, residents should contact the Division of Tax Collection at 732-721-5600, extension 2999.
+[01:43:13.300 --> 01:43:20.380]   Important thing is that the tax is due on February 1st, and you have until February 10th to pay the taxes.
+[01:43:21.400 --> 01:43:28.280]   Item number four, anchor program. Beginning in 2022, the homestead rebate program has been replaced
+[01:43:28.280 --> 01:43:33.540]   by the anchor program. The state of New Jersey began mailing out application for the anchor
+[01:43:33.540 --> 01:43:40.960]   program the last week of September 2022. To qualify, applicants must have owned and occupied
+[01:43:40.960 --> 01:43:49.580]   their primary residence in New Jersey on October 1st, 2019, or have been New Jersey residents who
+[01:43:49.580 --> 01:43:58.380]   rented and occupied an apartment for or residence in New Jersey on October 1st 2019 the deadline to
+[01:43:58.380 --> 01:44:06.620]   file application is extended to Tuesday February 28th 2023 all payments will be issued in in the
+[01:44:06.620 --> 01:44:13.700]   form of check or direct deposit beginning in late spring 2023 for a full list of qualification and
+[01:44:13.700 --> 01:44:23.960]   details on how to apply, please visit state.nj.us slash treasury taxation slash anchor slash index
+[01:44:23.960 --> 01:44:32.880]   dot shtml. Item number five, DPW men's and women locker room and restroom rehabilitation.
+[01:44:35.380 --> 01:44:42.840]   On November 30, 2022, bids were received open and read in public for the DPW men's and women
+[01:44:42.840 --> 01:44:50.520]   locker room and restroom rehabilitation bids from 17 contractors received with the two lowest bids
+[01:44:50.520 --> 01:45:02.640]   begin from being two lowest bid being incomplete the third lowest bidder j&m quality contracting
+[01:45:02.640 --> 01:45:10.200]   is the lowest qualified bidder with the base bid in the amount of 272,000 the scope of work for
+[01:45:10.200 --> 01:45:16.380]   this project includes the renovations of existing facility and addition of a woman's locker room.
+[01:45:17.220 --> 01:45:21.980]   Award of this contract has been included on tonight's consent agenda with the construction
+[01:45:21.980 --> 01:45:31.600]   anticipated to start in the winter of 2023. Item number six, 2022 CDBG Road Reconstruction.
+[01:45:31.600 --> 01:45:39.700]   On December 15, 2022, bids were received from the 2022 Community Development Block Ground Road
+[01:45:39.700 --> 01:45:46.240]   reconstruction project. Bids from 14 contractors were received with Macco Inc. as the lowest
+[01:45:46.240 --> 01:45:55.640]   qualified bidder with a base bid in the amount of $153,093.50. The scope of work for this project
+[01:45:55.640 --> 01:46:01.880]   include resurfacing of Stephen Avenue and Brindley Road. A word of this contract has been included
+[01:46:01.880 --> 01:46:07.920]   on tonight's consent agenda with the construction anticipated to start in the spring of 2023.
+[01:46:09.700 --> 01:46:15.160]   Item number seven, public hearing notice CDBG 2023 program year.
+[01:46:16.000 --> 01:46:23.920]   The Township of Old Bridge will hold a public hearing to discuss and consider the Township CDBG 2023 annual action plan.
+[01:46:23.920 --> 01:46:32.440]   The CDBG allocation for fiscal year 2023 is estimated to be $278,823.
+[01:46:33.240 --> 01:46:49.480]   A public hearing will be held on February 16, 2023, at 2 p.m. in Old Bridge Township Administration Building, located at 1 Old Bridge Plaza, Old Bridge, New Jersey, second floor, Conference Room 217.
+[01:46:50.480 --> 01:46:53.680]   Item number eight, Old Bridge Home Improvement Program.
+[01:46:53.860 --> 01:47:03.060]   If you live in Old Bridge, own your home, and your total gross annual household income falls below the income limit for your household size,
+[01:47:03.060 --> 01:47:08.440]   you may qualify to participate in Old Bridge Home Improvement Program.
+[01:47:09.080 --> 01:47:10.360]   There is no cost to apply.
+[01:47:10.860 --> 01:47:14.880]   Funds are provided as a no-interest deferred loan.
+[01:47:15.440 --> 01:47:16.660]   There are no monthly payment.
+[01:47:17.020 --> 01:47:24.620]   Professional inspector oversees your project, and the loan is not due payable until sales or transfer of title.
+[01:47:24.620 --> 01:47:29.620]   For more information and for income limits, visit oldbridge.com.
+[01:47:30.540 --> 01:47:35.240]   Item number nine, New Jersey Natural Gas Main Replacement Project.
+[01:47:36.180 --> 01:47:45.800]   New Jersey Natural Gas contractor Gary Supply Corporation began gas main replacement project in Lawrence Harbor around January 19, 2023.
+[01:47:46.660 --> 01:47:50.040]   The work will include replacing gas mains
+[01:47:50.040 --> 01:47:52.780]   and service on Cleveland Avenue, Garfield Avenue,
+[01:47:52.780 --> 01:47:56.060]   Jefferson Avenue, Madison Avenue, Monroe Avenue,
+[01:47:56.060 --> 01:47:58.500]   Harding Road, Bayview Drive.
+[01:47:58.500 --> 01:48:01.340]   The work is anticipated to take three to four months
+[01:48:01.340 --> 01:48:02.600]   to complete.
+[01:48:02.600 --> 01:48:06.780]   A representative from Gary Supply or NJNG
+[01:48:06.780 --> 01:48:10.300]   will contact residents in advance of your service
+[01:48:10.300 --> 01:48:13.500]   being interrupted and turned back on.
+[01:48:13.500 --> 01:48:15.220]   The roadway within the work zone
+[01:48:15.220 --> 01:48:21.380]   be temporarily restricted to through traffic except for residents, school buses, trash haulers,
+[01:48:21.380 --> 01:48:27.060]   mail carriers, and emergency vehicles during the construction activity. Every effort will
+[01:48:27.060 --> 01:48:32.100]   be made to accommodate the residents and business owners during construction. Should residents have
+[01:48:32.100 --> 01:48:41.300]   a question, they may contact Pete McCary, Gary Supply Corporation at 973-768-3280.
+[01:48:42.500 --> 01:48:49.780]   item number 10 affordable rentals in old bridge oak tree apartments six new affordable apartments
+[01:48:49.780 --> 01:48:57.060]   will be available in spring 2023 submit a preliminary application at www.affordable
+[01:48:57.700 --> 01:49:05.060]   homes new jersey.com and join the old bridge rental waiting list by february 7 2023 to be
+[01:49:05.060 --> 01:49:11.860]   included in a random lottery drawing to determine priority order if you do not have any and
+[01:49:12.500 --> 01:49:17.260]   Email address, call 609-664-2769.
+[01:49:17.260 --> 01:49:24.080]   For more information to see if your income qualifies, visit oldbridge.com slash news.
+[01:49:24.920 --> 01:49:27.140]   That concludes my report, Council President.
+[01:49:27.520 --> 01:49:28.580]   Thank you very much.
+[01:49:28.640 --> 01:49:32.640]   Does any council member have a question or a comment for Mr. Shah?
+[01:49:34.400 --> 01:49:35.480]   Mr. Peskin.
+[01:49:36.700 --> 01:49:38.220]   Yes, thank you for the report.
+[01:49:38.780 --> 01:49:40.140]   I have two questions.
+[01:49:40.280 --> 01:49:42.620]   One is on the tax payments.
+[01:49:42.780 --> 01:49:46.100]   I know I asked this once before, but I'm not really clear.
+[01:49:46.720 --> 01:49:50.360]   I know that the quarterly payment is due on the 1st of February,
+[01:49:50.580 --> 01:49:53.720]   and you accept payments up to February 10th.
+[01:49:54.200 --> 01:49:58.040]   So how come my automatic deduction,
+[01:49:59.160 --> 01:50:00.780]   how come I don't get the grace period,
+[01:50:01.240 --> 01:50:04.200]   and you take the tax payment out on the 10th?
+[01:50:04.560 --> 01:50:07.220]   Well, I think the, I mean,
+[01:50:07.280 --> 01:50:09.580]   Dawn can correct me if I'm saying something wrong,
+[01:50:09.700 --> 01:50:13.580]   but I think that the reason we are processing
+[01:50:13.580 --> 01:50:18.020]   at certain date is because the date falls,
+[01:50:18.020 --> 01:50:19.520]   you know, there are two grades,
+[01:50:19.520 --> 01:50:22.780]   Saturday or Sunday, bank doesn't process the payment.
+[01:50:22.780 --> 01:50:27.780]   So we want to make sure that we do receive in time
+[01:50:28.060 --> 01:50:31.440]   for us to credit your account because under the statute,
+[01:50:31.440 --> 01:50:34.680]   once past 10th, for whatever reasons delay,
+[01:50:34.680 --> 01:50:38.680]   we are subject, you know, the property owner subject to.
+[01:50:38.680 --> 01:50:40.540]   The reason we do allow, you know,
+[01:50:40.540 --> 01:50:42.380]   we have offered this automatic payment
+[01:50:42.380 --> 01:50:44.120]   and it's been working very good.
+[01:50:44.120 --> 01:50:46.800]   We have a large contingent of residents registered with it
+[01:50:46.800 --> 01:50:51.560]   is because it then avoids residents to worry about it.
+[01:50:51.560 --> 01:50:54.200]   At this time, it's February 3rd.
+[01:50:54.200 --> 01:50:56.620]   There are other times we have done, you know,
+[01:50:56.620 --> 01:50:58.920]   as late as April 5th or 6th,
+[01:50:58.920 --> 01:51:03.040]   but we need about two or three working business day
+[01:51:03.040 --> 01:51:05.520]   for the bank actually to process that,
+[01:51:05.520 --> 01:51:07.000]   transfer money to us,
+[01:51:07.000 --> 01:51:13.540]   And if the date is going to fall within Friday or Saturday or Saturday or Sunday, there is no processing.
+[01:51:14.040 --> 01:51:17.840]   We don't want to have a situation where the payments are late.
+[01:51:18.080 --> 01:51:18.960]   Okay, thank you.
+[01:51:19.320 --> 01:51:20.160]   That was my first question.
+[01:51:20.540 --> 01:51:25.920]   My second question is on the number 10 item, portable rental units.
+[01:51:27.000 --> 01:51:30.880]   What is the Old Bridge rental waiting list?
+[01:51:31.080 --> 01:51:31.560]   What is that?
+[01:51:34.160 --> 01:51:38.360]   The, the, I think that we have more application
+[01:51:38.360 --> 01:51:42.980]   for affordable homes than we actually have available.
+[01:51:42.980 --> 01:51:43.820]   Nicole, am I right?
+[01:51:43.820 --> 01:51:45.760]   - You're talking about the housing authority, right?
+[01:51:45.760 --> 01:51:48.440]   - No, this is not a housing authority.
+[01:51:48.440 --> 01:51:49.520]   Affordable rent.
+[01:51:49.520 --> 01:51:50.360]   - Okay.
+[01:51:50.360 --> 01:51:51.780]   - Okay?
+[01:51:51.780 --> 01:51:54.160]   - So, yeah, I just wanted to know where that list is.
+[01:51:54.160 --> 01:51:58.520]   - The list is maintained, and then there is a lottery system
+[01:51:58.520 --> 01:52:02.900]   that administered by the Sill on affordable housing.
+[01:52:02.900 --> 01:52:03.680]   - Oh, I see.
+[01:52:03.680 --> 01:52:04.820]   Okay, so they have the list.
+[01:52:05.600 --> 01:52:07.340]   It's a list maintained by the township
+[01:52:07.340 --> 01:52:08.620]   based upon people who apply,
+[01:52:08.740 --> 01:52:10.400]   administrative agent administers.
+[01:52:10.660 --> 01:52:12.860]   But the resident that wants to go on that list,
+[01:52:13.100 --> 01:52:16.080]   they go to the affordable housing website.
+[01:52:16.380 --> 01:52:18.140]   They go online on our township website,
+[01:52:18.340 --> 01:52:20.600]   and there's information with respect to applying
+[01:52:20.600 --> 01:52:22.620]   for the housing units.
+[01:52:23.020 --> 01:52:24.020]   That information is on our website.
+[01:52:24.020 --> 01:52:24.900]   I've never seen that.
+[01:52:25.160 --> 01:52:26.700]   You're telling me it's on our website?
+[01:52:27.120 --> 01:52:27.320]   Yep.
+[01:52:27.740 --> 01:52:27.980]   Okay.
+[01:52:28.120 --> 01:52:32.540]   And then it's administered and kept by our administrative agent,
+[01:52:32.900 --> 01:52:34.500]   which is Community Grants and Planning.
+[01:52:34.500 --> 01:52:35.700]   - Great, thank you very much.
+[01:52:35.700 --> 01:52:36.760]   It's on our website.
+[01:52:37.760 --> 01:52:40.240]   - Anyone else have a question or a comment?
+[01:52:40.240 --> 01:52:42.500]   And I'll ask for a motion to approve.
+[01:52:42.500 --> 01:52:43.340]   - Second.
+[01:52:43.340 --> 01:52:45.460]   - Okay, moved by Dr. Greenberg-Bellay,
+[01:52:45.460 --> 01:52:47.340]   second by Mr. Paschetti.
+[01:52:49.160 --> 01:52:51.100]   - Roll call, Councilperson DeCaro.
+[01:52:51.100 --> 01:52:51.940]   - Yes.
+[01:52:51.940 --> 01:52:52.780]   - Councilperson DePama.
+[01:52:52.780 --> 01:52:53.620]   - Yes.
+[01:52:53.620 --> 01:52:54.460]   - Councilperson Garcia.
+[01:52:54.460 --> 01:52:55.300]   - Yes.
+[01:52:55.300 --> 01:52:56.280]   - Councilperson Dr. Greenberg-Bellay.
+[01:52:56.280 --> 01:52:57.120]   - Yes.
+[01:52:57.120 --> 01:52:57.940]   - Councilperson Paschetti.
+[01:52:57.940 --> 01:52:58.780]   - Yes.
+[01:52:58.780 --> 01:52:59.540]   - Councilperson Walker.
+[01:52:59.540 --> 01:53:00.380]   - Yes.
+[01:53:00.380 --> 01:53:01.220]   - Councilpresident Sohar.
+[01:53:01.220 --> 01:53:02.140]   - Yes.
+[01:53:02.140 --> 01:53:04.840]   Okay, before we continue on, there is a housekeeping item.
+[01:53:05.300 --> 01:53:08.560]   When we did our consent agenda, we did the separations,
+[01:53:08.700 --> 01:53:11.680]   but we didn't vote on the balance of the consent agenda.
+[01:53:12.600 --> 01:53:16.120]   And I didn't have a cocktail, so let's see if I need a motion.
+[01:53:16.820 --> 01:53:17.380]   Move it.
+[01:53:18.380 --> 01:53:19.120]   All right, so.
+[01:53:19.220 --> 01:53:19.820]   Dr. Greenberg-Belli.
+[01:53:20.360 --> 01:53:21.420]   Mr. Peschetti.
+[01:53:21.560 --> 01:53:21.880]   Peschetti.
+[01:53:22.940 --> 01:53:25.220]   And roll call, Councilperson DeCaro.
+[01:53:25.680 --> 01:53:25.920]   Yes.
+[01:53:26.100 --> 01:53:27.240]   Councilperson DePalma.
+[01:53:27.380 --> 01:53:27.680]   Yes.
+[01:53:27.840 --> 01:53:28.820]   Councilperson Garcia.
+[01:53:29.100 --> 01:53:29.320]   Yes.
+[01:53:29.560 --> 01:53:31.060]   Councilperson Dr. Greenberg-Belli.
+[01:53:31.240 --> 01:53:31.520]   Yes.
+[01:53:31.520 --> 01:53:32.860]   Councilperson Pest Giddey.
+[01:53:32.980 --> 01:53:33.160]   Yes.
+[01:53:33.560 --> 01:53:34.260]   Councilperson Walker.
+[01:53:34.520 --> 01:53:34.760]   Yes.
+[01:53:34.900 --> 01:53:35.960]   Councilpresident Sohar.
+[01:53:36.280 --> 01:53:36.560]   Yes.
+[01:53:36.740 --> 01:53:37.400]   Seven yeses.
+[01:53:37.500 --> 01:53:38.580]   Consent agenda passes.
+[01:53:38.680 --> 01:53:38.980]   Okay.
+[01:53:39.100 --> 01:53:40.100]   Thank you very much.
+[01:53:41.060 --> 01:53:45.740]   Public comment on any subject matter for a maximum period of three minutes?
+[01:53:48.180 --> 01:53:49.920]   Would anybody wish to be heard?
+[01:53:50.820 --> 01:53:51.380]   I'm just going to read.
+[01:53:51.740 --> 01:53:56.600]   The public comment portion of our meeting is to allow the public to bring to the council's attention their concerns or comments.
+[01:53:56.760 --> 01:54:00.260]   This section is open for any topic or items in the Consent Agenda.
+[01:54:00.260 --> 01:54:04.760]   In accordance with NJSA 10:4-12a and the Old Bridge Rules of Council, the Council asks
+[01:54:04.760 --> 01:54:07.520]   the public to limit their comments to three minutes or less.
+[01:54:07.520 --> 01:54:11.140]   Only one member of the public should approach to speak to Council at a time.
+[01:54:11.140 --> 01:54:14.860]   The Council will respect the public's time by refraining any comment until the speaker
+[01:54:14.860 --> 01:54:16.280]   is finished with their allotted time.
+[01:54:16.280 --> 01:54:19.760]   It should be further noted that public comment portion of our meeting is not structured as
+[01:54:19.760 --> 01:54:21.120]   a question and answer session.
+[01:54:21.120 --> 01:54:24.760]   If a member of the public has questions, they seek answers to, an appointment can be made
+[01:54:24.760 --> 01:54:26.240]   with the corresponding department's office
+[01:54:26.240 --> 01:54:27.420]   during regular business hours.
+[01:54:27.540 --> 01:54:28.980]   The township clerk will regulate the time
+[01:54:28.980 --> 01:54:30.500]   during the comment portion of our meeting.
+[01:54:31.740 --> 01:54:32.260]   Anybody?
+[01:54:33.000 --> 01:54:35.040]   Is there anyone here who would like to be heard
+[01:54:35.040 --> 01:54:35.740]   from the public?
+[01:54:36.360 --> 01:54:37.480]   No? Okay.
+[01:54:37.680 --> 01:54:40.260]   Seeing no hands, I will close the public portion
+[01:54:40.260 --> 01:54:42.980]   and I will open it to council comments.
+[01:54:43.540 --> 01:54:44.600]   Councilperson DeCaro.
+[01:54:45.120 --> 01:54:45.920]   Yes, thank you.
+[01:54:47.380 --> 01:54:51.180]   First, I'd like to congratulate the Old Bridge Rebels
+[01:54:51.180 --> 01:54:52.800]   on their Super Bowl win.
+[01:54:53.520 --> 01:54:56.520]   I know firsthand how hard these guys work.
+[01:54:56.600 --> 01:54:57.520]   I'm a football mom.
+[01:54:57.520 --> 01:55:02.700]   My kids played for the Sayrewood South Rebels before they were Old Bridge Rebels.
+[01:55:02.940 --> 01:55:08.380]   So, you know, I understand the work and the dedication that they put in.
+[01:55:09.500 --> 01:55:14.880]   Congratulations to all the coaches and also congratulations to all the parents
+[01:55:14.880 --> 01:55:19.520]   because I know that it not only is a commitment for your children,
+[01:55:19.720 --> 01:55:21.700]   but it's a commitment for you as well.
+[01:55:22.440 --> 01:55:28.640]   I remember sitting out there in the rain and in all kinds of inclement weather, and it's
+[01:55:28.640 --> 01:55:30.460]   a huge commitment for the entire family.
+[01:55:30.640 --> 01:55:32.720]   So congratulations to all of the rebels.
+[01:55:34.760 --> 01:55:42.620]   Secondly, I would like to thank all of the people that submitted their name in on the
+[01:55:42.620 --> 01:55:43.880]   citizen leadership forms.
+[01:55:44.520 --> 01:55:50.180]   I think we had a lot of people that showed interest in a lot of different committees.
+[01:55:51.140 --> 01:55:54.720]   And so I wanted to thank them for their applications.
+[01:55:55.460 --> 01:56:08.520]   And my question is, you know, do those applications stay on file in case another seat opens up?
+[01:56:08.560 --> 01:56:10.000]   And are they notified?
+[01:56:11.940 --> 01:56:12.840]   On file.
+[01:56:12.840 --> 01:56:17.840]   And these people will be notified if a seat opens when you...
+[01:56:17.840 --> 01:56:18.900]   She'll explain.
+[01:56:21.140 --> 01:56:32.100]   And then once we tell Council that there's an open seat, I can go back into the citizen
+[01:56:32.100 --> 01:56:37.480]   leadership applications that we receive throughout the year and say, all right, this is who we
+[01:56:37.480 --> 01:56:39.080]   had that applied earlier.
+[01:56:39.340 --> 01:56:43.660]   We normally like to make people do it every year, though, to make sure everybody's still
+[01:56:43.660 --> 01:56:48.860]   interested because, you know, if you apply in January and we want to appoint you in November,
+[01:56:48.860 --> 01:56:52.740]   you may not be interested anymore in commitments to other things.
+[01:56:53.080 --> 01:56:53.200]   Sure.
+[01:56:53.520 --> 01:56:53.740]   Okay.
+[01:56:54.060 --> 01:56:55.240]   Thank you very much.
+[01:56:55.340 --> 01:56:59.980]   And we do also, she sends out emails letting people know that their terms are expiring.
+[01:57:00.120 --> 01:57:00.340]   Yes.
+[01:57:00.480 --> 01:57:02.340]   You know, whether or not they're interested again.
+[01:57:02.460 --> 01:57:05.360]   You know, because sometimes things change or you forget.
+[01:57:05.520 --> 01:57:06.240]   I mean, you're busy.
+[01:57:06.780 --> 01:57:08.980]   Volunteering is something that we really appreciate.
+[01:57:09.300 --> 01:57:12.760]   So she makes sure that everyone knows, okay, if you're interested,
+[01:57:13.360 --> 01:57:15.620]   this is your term is, you know, coming to an end.
+[01:57:15.660 --> 01:57:18.200]   So she really went way, way out of the way.
+[01:57:18.200 --> 01:57:23.300]   does a great job yep she really does okay okay i was just curious with that oh no that's fine
+[01:57:23.300 --> 01:57:30.100]   much and that's it that's all i have council person de palma so congratulations again just as uh
+[01:57:30.100 --> 01:57:37.740]   mr caro said to the eighth grade rebel boys um i watched that championship games live casted um
+[01:57:37.740 --> 01:57:43.360]   on tv it was great to see them out there playing to be honest i wish some of them
+[01:57:43.360 --> 01:57:49.340]   The fine gentlemen were on my team when I was younger because, good Lord, some of them
+[01:57:49.340 --> 01:57:49.960]   were big boys.
+[01:57:50.780 --> 01:57:53.980]   Some of those young men I know personally, one of them lives across the street from me.
+[01:57:54.360 --> 01:57:58.720]   I know the hard work and dedication they put in, and even the parents as well.
+[01:57:59.000 --> 01:58:00.200]   It's a lot of work on parents.
+[01:58:00.320 --> 01:58:04.200]   I remember my parents dragging me back and forth between football, baseball, hockey, and
+[01:58:04.200 --> 01:58:05.120]   all these other sports.
+[01:58:05.940 --> 01:58:07.140]   So it is a big commitment.
+[01:58:07.760 --> 01:58:11.920]   I look forward to seeing all those young men on the field next year at Old Bridge High
+[01:58:11.920 --> 01:58:14.000]   school. As Coach Lanza
+[01:58:14.000 --> 01:58:15.640]   Farmer used to say, he's been giving out
+[01:58:15.640 --> 01:58:17.480]   full scholarships every year.
+[01:58:18.300 --> 01:58:19.980]   And I'm sure Coach Dottie will say
+[01:58:19.980 --> 01:58:21.900]   the same thing. They can get a full ride
+[01:58:21.900 --> 01:58:23.420]   to Old Bridge High School whenever they want.
+[01:58:24.220 --> 01:58:25.900]   So congratulations again to
+[01:58:25.900 --> 01:58:27.700]   those young men. And finally,
+[01:58:28.200 --> 01:58:29.820]   I think as always, please everyone
+[01:58:29.820 --> 01:58:31.740]   as you're out there on the roads, please drive safely.
+[01:58:32.460 --> 01:58:33.860]   The roads are starting to get more
+[01:58:33.860 --> 01:58:35.720]   packed. More people are going back into the office,
+[01:58:35.720 --> 01:58:37.180]   whether it's rush hour or not.
+[01:58:37.640 --> 01:58:39.420]   So please, while you're out there,
+[01:58:39.980 --> 01:58:41.720]   let's not hear about more accidents
+[01:58:41.720 --> 01:58:46.600]   on route 9 or anything like that so please when you're out there be safe get home safe make sure
+[01:58:46.600 --> 01:58:58.040]   not only you but the people around your home as well thank you okay council person garcia yes thank
+[01:58:58.040 --> 01:59:03.800]   you congratulations to the rebels thank you have a good night all thank you council person dr greenberg
+[01:59:03.800 --> 01:59:11.160]   belly once again congratulations to the rebels made old bridge proud and also i want to thank
+[01:59:11.160 --> 01:59:16.860]   the Cultural Arts Committee for presenting the Caligum Musicum New New
+[01:59:16.860 --> 01:59:25.840]   Jersey for their presentation amazing performance incredibly touching at this
+[01:59:25.840 --> 01:59:32.580]   congregation Beth or this past Sunday and I want to especially thank Alex
+[01:59:32.580 --> 01:59:43.240]   he was amazing and really that he is um his passion is incredible to hear him you you just
+[01:59:43.240 --> 01:59:48.880]   when you listen to him play that violin i could cry every time and old bridge he makes old bridge
+[01:59:48.880 --> 01:59:55.920]   proud every time and to think um how he does everything he does um working in town and the
+[01:59:55.920 --> 02:00:01.260]   performances that i've been to many of them and i look forward to more of them i just want to thank
+[02:00:01.260 --> 02:00:06.140]   them from the bottom of my heart for that performance. Thank you. Councilperson Peskitty.
+[02:00:09.120 --> 02:00:15.720]   Congratulations to the rebels. That's all. Good night. Councilperson Walker. Yes, also,
+[02:00:15.900 --> 02:00:20.760]   congratulations to the rebels. Great job. And I just want to thank all our volunteers that submitted
+[02:00:20.760 --> 02:00:25.140]   the forms. And I want to thank all the volunteers in our town for always stepping forward because
+[02:00:25.140 --> 02:00:29.580]   it seems like it's harder and harder to get volunteers to do things now. And I'm just very
+[02:00:29.580 --> 02:00:34.920]   thankful. So so many people have stepped up. Thank you. And Council President Sohar. Well,
+[02:00:35.020 --> 02:00:40.500]   in closing, congrats to the rebels. It was a really great season for them, and we are so
+[02:00:40.500 --> 02:00:47.600]   all bridge proud. And I also attended the event at Beth War, and it was very moving. And I'd like
+[02:00:47.600 --> 02:00:54.160]   to thank the cultural arts, the whole, you know, committee for their dedication and thoughtfulness
+[02:00:54.160 --> 02:00:59.360]   in the different programs that they present. So please keep aware they're, you know, they're on
+[02:00:59.360 --> 02:01:06.120]   our website and it really is worth going to some of these all of them they just really they do such
+[02:01:06.120 --> 02:01:12.860]   a great job i am i really enjoyed it alex was amazing as always and it's just the town really
+[02:01:12.860 --> 02:01:18.680]   has a lot to offer in terms of these programs so please come out and take advantage of the good
+[02:01:18.680 --> 02:01:24.100]   things that are happening in old bridge i'd like to take a motion to adjourn
+[02:01:24.100 --> 02:01:25.100]   Move it.
+[02:01:25.100 --> 02:01:26.100]   Second.
+[02:01:26.100 --> 02:01:27.100]   Roll call.
+[02:01:27.100 --> 02:01:28.100]   Councilperson DeCaro?
+[02:01:28.100 --> 02:01:29.100]   Yes.
+[02:01:29.100 --> 02:01:30.100]   Councilperson DePalma?
+[02:01:30.100 --> 02:01:31.100]   Yes.
+[02:01:31.100 --> 02:01:32.100]   Councilperson Garcia?
+[02:01:32.100 --> 02:01:33.100]   Yes.
+[02:01:33.100 --> 02:01:34.100]   Councilperson Dr. Greenberg-Belli?
+[02:01:34.100 --> 02:01:35.100]   Yes.
+[02:01:35.100 --> 02:01:36.100]   Councilperson Paschitti?
+[02:01:36.100 --> 02:01:37.100]   Yes.
+[02:01:37.100 --> 02:01:38.100]   Councilperson Walker?
+[02:01:38.100 --> 02:01:39.100]   Yes.
+[02:01:39.100 --> 02:01:40.100]   Councilperson Sohar?
+[02:01:40.100 --> 02:01:41.100]   Yes.
+[02:01:41.100 --> 02:01:43.100]   Adjourn at 8:26 PM.
+[02:01:43.100 --> 02:01:46.100]   Everyone have a good evening.
+[02:01:54.100 --> 02:02:24.080]   Thank you.
+[02:02:24.100 --> 02:02:44.340]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting January 24th, 2023/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting January 24th, 2023/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   841.33 ms
+whisper_print_timings:     fallbacks =   1 p /   3 h
+whisper_print_timings:      mel time =  2175.75 ms
+whisper_print_timings:   sample time = 14266.86 ms / 57153 runs (     0.25 ms per run)
+whisper_print_timings:   encode time = 174692.52 ms /   256 runs (   682.39 ms per run)
+whisper_print_timings:   decode time =  2463.60 ms /   684 runs (     3.60 ms per run)
+whisper_print_timings:   batchd time = 46940.96 ms / 55955 runs (     0.84 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 242039.30 ms
+ggml_metal_free: deallocating

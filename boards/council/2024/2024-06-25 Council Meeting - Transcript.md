@@ -22,7 +22,7 @@
 - Barat Katia (guest) (36 words)
 - Councilman John Murphy (33 words)
 - Jersey Girls licensee representative (guest) (32 words)
-- Lawrence Rosenberg (guest) (16 words)
+- Laurence Rosenberg (guest) (16 words)
 
 **Public comment, in speaking order.** Names are as spoken; spellings are not verified:
 - Public speaker 1 (name not stated)
@@ -146,7 +146,7 @@
 
 **[00:24:20](https://youtu.be/v-e10-JfccI?t=1460) Council President Mary Rita Sohor:** Okay, and there's someone here from Red Zebra. Come forward, please. And then who's representing for the police? Yes, Kathy. Okay.
 
-**[00:24:30](https://youtu.be/v-e10-JfccI?t=1470) Lawrence Rosenberg (guest):** Good evening. Lawrence Rosenberg, manager of Red Zebra. Good evening. The owner is here as well.
+**[00:24:30](https://youtu.be/v-e10-JfccI?t=1470) Laurence Rosenberg (guest):** Good evening. Lawrence Rosenberg, manager of Red Zebra. Good evening. The owner is here as well.
 
 **[00:24:37](https://youtu.be/v-e10-JfccI?t=1477) Council President Mary Rita Sohor:** So you've gone through this with the clerk as far as what the restrictions are, and you understand fully what it is, and you agree with the restrictions? Okay, we just want to make sure for the record that you...
 

@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2023-08-08
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/80dba8fa-4db3-4ca0-95cf-a44bb0504861/Minutes_August_8__2024.pdf?disposition=inline) (16 pages)
+- **Video transcript of this meeting:** [2023-08-08 Council Meeting - Transcript](2023-08-08%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

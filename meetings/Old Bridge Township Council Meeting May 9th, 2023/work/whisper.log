@@ -1,0 +1,1777 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.090 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.088 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.087 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.079 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.075 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.075 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.090 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.088 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.075 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.071 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.047 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.091 sec (max single = 0.090 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting May 9th, 2023/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting May 9th, 2023/work/audio.wav' (143026376 samples, 8939.1 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:13.820]   Good evening, I'd like to call to order the May 9th, 2023 Old Bridge Township Council
+[00:05:13.820 --> 00:05:14.820]   meeting.
+[00:05:14.820 --> 00:05:19.520]   Please rise for a Pledge of Allegiance and please remain standing for a moment of silence
+[00:05:19.520 --> 00:05:20.520]   in our prayer.
+[00:05:20.520 --> 00:05:26.280]   I pledge allegiance to the flag of the United States of America and to the republic for
+[00:05:26.280 --> 00:05:32.340]   which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:05:32.880 --> 00:05:36.980]   As customary in this chamber, we stand for a moment to remember those who are protecting
+[00:05:36.980 --> 00:05:42.940]   our freedoms, both here and abroad, for our first responders, for those who made the ultimate
+[00:05:42.940 --> 00:05:46.640]   sacrifice, and tonight for those who were killed in the mass shooting.
+[00:05:47.360 --> 00:05:48.800]   A moment of silence, please.
+[00:05:55.160 --> 00:05:57.240]   Our prayer, Mr. Paschetti.
+[00:05:58.380 --> 00:06:01.140]   Oh, Lord, bless the servants in the Ministry of Public Affairs
+[00:06:01.140 --> 00:06:02.380]   who serve thee in this chamber.
+[00:06:02.580 --> 00:06:05.000]   Give us quiet minds and hearts when we hear your voice.
+[00:06:05.420 --> 00:06:07.240]   Help us to know when to speak, when to be silent.
+[00:06:07.740 --> 00:06:09.120]   Give us strength to oppose the wrong,
+[00:06:09.640 --> 00:06:11.820]   to oppose the right, and grant that we have a good conscience
+[00:06:11.820 --> 00:06:13.940]   and soul of peace with thee and with one another.
+[00:06:14.200 --> 00:06:14.400]   Amen.
+[00:06:14.780 --> 00:06:15.140]   Amen.
+[00:06:15.440 --> 00:06:15.800]   Thank you.
+[00:06:15.860 --> 00:06:16.620]   Please be seated.
+[00:06:23.000 --> 00:06:26.100]   This meeting is being held in conformance with the Open Public Meetings Act.
+[00:06:26.220 --> 00:06:30.280]   Notice has been given to the official newspapers of the Township on January 6, 2023,
+[00:06:30.580 --> 00:06:32.160]   and has been posted in public places.
+[00:06:32.300 --> 00:06:39.000]   Next open public meeting of the Township Council will be held on Tuesday, June 13, 2023, at 7.30 p.m.
+[00:06:40.360 --> 00:06:41.460]   Roll call, Council President.
+[00:06:41.700 --> 00:06:41.980]   Please.
+[00:06:42.840 --> 00:06:46.060]   Let the record reflect that Councilperson DeCaro is absent.
+[00:06:46.680 --> 00:06:47.880]   Councilperson DePalma.
+[00:06:48.060 --> 00:06:48.360]   Here.
+[00:06:48.920 --> 00:06:50.220]   Councilperson Desai.
+[00:06:50.440 --> 00:06:50.740]   Here.
+[00:06:51.560 --> 00:06:57.220]   Councilperson Garcia. Here. Councilperson Dr. Greenberg-Velei. Here. Let the record reflect
+[00:06:57.220 --> 00:07:02.640]   Councilperson Murphy is absent. Councilperson Paskitti. Here. Councilperson Walker. Here.
+[00:07:02.920 --> 00:07:04.520]   Councilpresident Sohar. Here.
+[00:07:11.080 --> 00:07:15.560]   Okay. All right. Thank you very much, Kate. Okay. Good evening, everyone. Welcome to the meeting.
+[00:07:15.560 --> 00:07:22.600]   our first thing will be proclamations uh proclamation declaring may older americans month mayor henry
+[00:07:26.280 --> 00:07:28.360]   good evening everyone thank you council president
+[00:07:29.560 --> 00:07:38.760]   um established in 1963 older americans month is celebrated every may led by the administration
+[00:07:38.760 --> 00:07:45.080]   for community living older americans month is a time for us to acknowledge the contributions
+[00:07:45.080 --> 00:07:51.920]   achievements of older Americans. Highlight important trends and strengths
+[00:07:51.920 --> 00:07:58.640]   and strengthen our commitment to honoring our older citizens. This year's
+[00:07:58.640 --> 00:08:05.060]   theme, Aging Unbound, offers an opportunity to explore a wide range of
+[00:08:05.060 --> 00:08:11.460]   aging experiences and to promote the importance of enjoying independence and
+[00:08:11.460 --> 00:08:18.340]   fulfillment by paving our own paths as we age. We have some ways we can all
+[00:08:18.340 --> 00:08:26.100]   participate in aging unbound. Embrace the opportunity to change, find a new passion,
+[00:08:26.100 --> 00:08:32.280]   go on an adventure, and push boundaries by not letting age define your limits.
+[00:08:32.280 --> 00:08:38.100]   Invite creativity and purpose to your life by trying new activities in your
+[00:08:38.100 --> 00:08:44.440]   community to bring in more growth, joy and energy.
+[00:08:44.440 --> 00:08:50.180]   Explore the rewards of growing older. With age comes knowledge, which provides
+[00:08:50.180 --> 00:08:56.020]   insight and confidence to understand and experience the world more deeply.
+[00:08:56.020 --> 00:09:03.140]   Continue to grow that knowledge through reading, listening, classes and creative
+[00:09:03.140 --> 00:09:10.580]   activities stay engaged in your community everyone benefits when everyone is connected and involved
+[00:09:11.140 --> 00:09:18.660]   stay active by volunteering working mentoring participating in social clubs taking part in
+[00:09:18.660 --> 00:09:26.820]   activities at your local senior center or elsewhere in the community this may join us as we recognize
+[00:09:26.820 --> 00:09:34.880]   60-year anniversary of Older Americans Month and challenged a narrative, and I'll say growing
+[00:09:34.880 --> 00:09:42.280]   here in Old Bridge. So tonight's proclamation I have for Older Americans Month, whereas Old Bridge
+[00:09:42.280 --> 00:09:48.020]   Township includes a growing number of older Americans who contribute their time, wisdom,
+[00:09:48.020 --> 00:09:54.140]   and experience to our community. Communities benefit when people of all ages, abilities,
+[00:09:54.360 --> 00:09:57.600]   and backgrounds have the opportunity to participate
+[00:09:57.600 --> 00:09:59.900]   and live independently.
+[00:09:59.900 --> 00:10:02.420]   Old Bridge Township recognizes the need
+[00:10:02.420 --> 00:10:05.780]   to create a community that offers the services
+[00:10:05.780 --> 00:10:09.380]   and support older adults may need to make choices
+[00:10:09.380 --> 00:10:11.260]   about how they age.
+[00:10:11.260 --> 00:10:12.980]   Old Bridge Township can work to build
+[00:10:12.980 --> 00:10:16.620]   an even better community for our older residents by,
+[00:10:16.620 --> 00:10:19.220]   not limiting our thinking about aging,
+[00:10:19.220 --> 00:10:22.220]   exploring and combating stereotypes,
+[00:10:22.220 --> 00:10:25.780]   emphasizing the many positive aspects of aging,
+[00:10:25.780 --> 00:10:30.060]   inspire older adults to push past traditional boundaries
+[00:10:30.060 --> 00:10:33.200]   and embracing our community's diversity.
+[00:10:33.200 --> 00:10:35.080]   Now, therefore, I, Owen Henry,
+[00:10:35.080 --> 00:10:37.060]   mayor of the township of Old Bridge,
+[00:10:37.060 --> 00:10:41.800]   do hereby proclaim May 2023 to be Older Americans Month.
+[00:10:41.800 --> 00:10:45.760]   I urge every resident to celebrate our older citizens,
+[00:10:45.760 --> 00:10:48.340]   help create an inclusive society,
+[00:10:48.340 --> 00:10:51.760]   and accept the challenge of flexible thinking
+[00:10:51.760 --> 00:11:05.860]   aging thank you everyone thank you excuse me thank you very much mayor our
+[00:11:05.860 --> 00:11:13.120]   bill list mrs. Walker accounts payable May 9th 2023 16 million sixty eight
+[00:11:13.120 --> 00:11:17.840]   thousand nine hundred ninety four dollars and three cents payroll April
+[00:11:17.840 --> 00:11:22.840]   April 28, 2023, $1,224,204.15.
+[00:11:25.200 --> 00:11:30.200]   Payroll overtime, April 28, 2023, $21,537.77.
+[00:11:34.180 --> 00:11:36.580]   - Thank you. Do I have a motion?
+[00:11:36.580 --> 00:11:37.420]   - Move it.
+[00:11:37.420 --> 00:11:38.260]   - Second.
+[00:11:38.260 --> 00:11:40.520]   - Okay, moved by Dr. Greenberg-Belli,
+[00:11:40.520 --> 00:11:43.800]   second by Mr. De Palma, and Mr. Shaw,
+[00:11:43.800 --> 00:11:46.800]   can we have a breakdown of the overtime, please?
+[00:11:47.840 --> 00:11:53.780]   Thank you, Council President. As Councilwoman Walker indicated, total overtime
+[00:11:53.780 --> 00:12:06.800]   for this pay period was $21,537.77. There is an uptick in silver lining for
+[00:12:06.800 --> 00:12:15.800]   disco night on April 21st. It was a good event and it was worth spent. For the
+[00:12:15.800 --> 00:12:31.400]   police officer, the sworn officer overtime was $10,665.26, deduct grant $1,489.52, deduct
+[00:12:31.400 --> 00:12:48.420]   ETO $2,841.75, deduct accreditation cost $859.13. The net overtime is $5,474.86, representing
+[00:12:48.420 --> 00:12:55.920]   100 men and women hours. There were two officers injured on duty or on light duty. That concludes
+[00:12:55.920 --> 00:13:00.920]   my report. Okay thank you Mr. Shah.
+[00:13:00.920 --> 00:13:07.800]   Will call. Councilperson De Palma. Yes. Councilperson Desai. Yes. Councilperson
+[00:13:07.800 --> 00:13:11.880]   Garcia. Yes. Councilperson Dr. Greenberg-Bellay. Yes. Councilperson
+[00:13:11.880 --> 00:13:18.320]   Paskitti. Yes. Councilperson Walker. Yes. Council President Sohar. Yes. Seven yeses.
+[00:13:18.320 --> 00:13:24.660]   Public hearing adoption ordinance for second reading. H1 ordinance of the
+[00:13:24.660 --> 00:13:30.720]   Township of Old Bridge to rezone certain property to be included in the R120
+[00:13:30.720 --> 00:13:38.160]   zoning district and to amend the Township zoning map accordingly. Good
+[00:13:38.160 --> 00:13:42.540]   evening. I'm going to open it up to the public and I'm going to have Ms. Vaughn
+[00:13:42.540 --> 00:13:49.960]   to do first a little presentation with the Mayor. Good evening.
+[00:13:49.960 --> 00:14:07.860]   good evening Council, as you know we are here for H2, the ordinance of the Township of Old
+[00:14:07.860 --> 00:14:13.720]   Bridge to rezone certain property to be included in the R120 zoning district and to amend the
+[00:14:13.720 --> 00:14:19.080]   Township zoning map accordingly. As you know Council, that is a function that you serve
+[00:14:19.080 --> 00:14:24.000]   as council you set the zoning here in town you are the ones who create the
+[00:14:24.000 --> 00:14:29.340]   zoning map so we are here tonight Vena is going to make a presentation about a
+[00:14:29.340 --> 00:14:36.240]   change we would like to see mark if you want to chip in and I I think at this
+[00:14:36.240 --> 00:14:43.320]   point before go to public just have as the Vena go through a report she
+[00:14:43.320 --> 00:14:47.820]   prepared in support of the zone change and then then we'll go to public comment
+[00:14:47.820 --> 00:14:51.160]   Good evening, Council.
+[00:14:52.160 --> 00:15:02.840]   Tonight, we are here for rezoning of the property, also known as Block 23001, Lot 9.11.
+[00:15:03.620 --> 00:15:07.460]   And as you may recall, last year, around the same time of the year,
+[00:15:07.460 --> 00:15:14.720]   the administration had directed me to look at other areas within the township
+[00:15:14.720 --> 00:15:19.120]   to see which ones have potential for redevelopment
+[00:15:19.120 --> 00:15:21.920]   or if there are underutilized parcels
+[00:15:21.920 --> 00:15:26.660]   within the township that need some sort of planning attention.
+[00:15:26.660 --> 00:15:31.220]   So at that time, we went and updated our master plan
+[00:15:31.220 --> 00:15:32.580]   re-examination report.
+[00:15:32.580 --> 00:15:34.400]   There were numerous recommendations
+[00:15:34.400 --> 00:15:38.920]   added, including considering redevelopment of landfill
+[00:15:38.920 --> 00:15:39.320]   sites.
+[00:15:39.320 --> 00:15:40.720]   We have the global landfill.
+[00:15:40.720 --> 00:15:42.920]   We have summer site.
+[00:15:42.920 --> 00:15:50.840]   There was Route 35 corridor, and then there was a large underutilized parcel such as the subject property.
+[00:15:50.840 --> 00:16:04.060]   So I'll just begin with just giving you a little background zoning-wise, the history of the property, what I reviewed in terms of infrastructure and why we came to this conclusion.
+[00:16:04.700 --> 00:16:10.080]   So to begin with, the subject property contains a single lot
+[00:16:10.080 --> 00:16:16.160]   and is approximately 280 acres, and this is one parcel.
+[00:16:16.160 --> 00:16:22.080]   It's currently zoned as SD5, a special development district,
+[00:16:22.560 --> 00:16:24.160]   and it has an overlay.
+[00:16:24.920 --> 00:16:28.220]   Almost 50% of the property has an, as you all know,
+[00:16:28.280 --> 00:16:29.540]   there's an airport on the site.
+[00:16:29.920 --> 00:16:33.360]   It has the airport hazard area overlay.
+[00:16:34.120 --> 00:16:39.100]   And the property surrounding this property on all sides
+[00:16:39.100 --> 00:16:45.220]   is R120 residential, except for one parcel
+[00:16:45.220 --> 00:16:47.440]   that is located to the northeast side, which
+[00:16:47.440 --> 00:16:49.120]   is the township-owned parcel.
+[00:16:49.120 --> 00:16:51.580]   And that is zoned as ER.
+[00:16:51.580 --> 00:16:54.160]   It has significant environmental constraints
+[00:16:54.160 --> 00:16:58.080]   and has been zoned like that.
+[00:16:58.080 --> 00:17:02.740]   Next, I want to talk about the history of this property.
+[00:17:02.740 --> 00:17:07.160]   So I started, obviously, by looking at historic areas
+[00:17:07.160 --> 00:17:09.420]   to see how the property was developed.
+[00:17:09.420 --> 00:17:14.020]   And it appears that prior to the mid '60s,
+[00:17:14.020 --> 00:17:18.560]   this whole area was farmland and woodland.
+[00:17:18.560 --> 00:17:21.340]   The property, actually, a portion of it
+[00:17:21.340 --> 00:17:24.980]   was developed in the mid-1960s,
+[00:17:24.980 --> 00:17:29.240]   but surrounding that was all residential zone.
+[00:17:29.240 --> 00:17:33.780]   It was at that time it was zoned R80, the surrounding properties.
+[00:17:34.360 --> 00:17:38.700]   This property was zoned as M1 industrial zone.
+[00:17:38.700 --> 00:17:41.700]   Now, that raises some concern.
+[00:17:41.880 --> 00:17:50.120]   I don't know, I mean, I'm curious, or rather I can say that probably at that time it was spot zoned.
+[00:17:50.560 --> 00:17:58.040]   And I say that because if you look at the 1970s zoning map, which was the first Madison
+[00:17:58.040 --> 00:18:03.680]   Township zoning map, the M1 zone, there used to be an SD zone at that time too.
+[00:18:03.680 --> 00:18:12.440]   But M1 zone and SD zone, if you look at the zoning map, was all laid around Route 9 and
+[00:18:12.440 --> 00:18:15.180]   along Cheesequake, Bordentown area.
+[00:18:15.860 --> 00:18:19.560]   This was the only zone that was, you know,
+[00:18:19.560 --> 00:18:22.280]   kind of separate and for the subject,
+[00:18:22.280 --> 00:18:24.280]   created for the subject property.
+[00:18:24.280 --> 00:18:28.960]   Later on, in 1976, the zoning map was updated.
+[00:18:28.960 --> 00:18:31.480]   It was, the classification was changed
+[00:18:31.480 --> 00:18:36.100]   from M1 industrial to special development SD5.
+[00:18:36.100 --> 00:18:41.100]   Again, most of the SD zones were located along Route 9,
+[00:18:42.620 --> 00:18:48.180]   and in the currently Runyan area and nowhere else.
+[00:18:48.180 --> 00:18:56.360]   So I'm certain that it was probably spot zoned at that time.
+[00:18:56.360 --> 00:19:01.640]   In the report, you will see that I have included the 1970 zoning map
+[00:19:01.640 --> 00:19:05.840]   and the 1976 zoning map to give you an idea.
+[00:19:05.840 --> 00:19:12.860]   So now, this property has been zoned as SD5 for the last 50 years.
+[00:19:13.220 --> 00:19:17.900]   However, the surrounding land use patterns have changed dramatically.
+[00:19:17.900 --> 00:19:25.760]   What used to be woodlands before now have slowly evolved to be residential properties.
+[00:19:26.220 --> 00:19:30.960]   Around this property on Pension Road, there are residential uses.
+[00:19:31.340 --> 00:19:35.780]   A few scattered commercial uses, which are existing non-conformities.
+[00:19:35.840 --> 00:19:48.440]   And then along Old Bridge English Town Road, or CR 527, which is a county road, you see pockets of commercial uses which are in the current EDO1 zone.
+[00:19:48.700 --> 00:19:51.340]   But surrounding this property is all residential.
+[00:19:51.960 --> 00:19:57.620]   Now, this property also abuts Manalapun-Old Bridge Municipal Boundary.
+[00:19:57.620 --> 00:20:06.740]   If you look at the other side, on Manalapun's side, again, before the mid-90s, it used to be all woodland.
+[00:20:07.400 --> 00:20:21.180]   Later on, consistent with our zoning and consistent with the airport hazard area zone, which also prevails in Manalapun, the properties there were developed with three-acre minimum.
+[00:20:21.480 --> 00:20:31.140]   So in Manalapin, the current zoning is R40, R20, where 40,000 square feet of minimum lot area is required.
+[00:20:31.420 --> 00:20:37.680]   But however, if you opt for cluster zoning, you could have 20,000 square feet of lot size.
+[00:20:37.900 --> 00:20:45.160]   But when this area was developed, the one that directly abuts the subject property, that area was developed.
+[00:20:45.160 --> 00:20:52.060]   It was developed based on the airport hazard area zone, because both in Old Bridge and in
+[00:20:52.060 --> 00:20:59.860]   Manalapin, the airport hazard area allows single-family homes, provided they are zoned with a minimum
+[00:20:59.860 --> 00:21:01.760]   three-acre lot size.
+[00:21:02.140 --> 00:21:09.080]   So Manalapin has developed their portion with the three-acre minimum, which is kind of consistent
+[00:21:09.080 --> 00:21:17.980]   with what we are proposing tonight to rezone the SD5 property into the three acre minimum.
+[00:21:18.720 --> 00:21:27.980]   Now, if you look at the current bulk standards for an SD5 zone, based on the allowed floor area ratio,
+[00:21:28.480 --> 00:21:34.840]   this property can be developed with roughly 3 million square feet of warehousing.
+[00:21:35.200 --> 00:21:39.500]   Yes, you heard it right, 3 million square feet of warehousing.
+[00:21:39.680 --> 00:21:45.140]   So I think it was important for me to look at the existing roadway and the infrastructure.
+[00:21:45.980 --> 00:21:50.040]   So the property directly abuts Pension Road.
+[00:21:50.700 --> 00:21:53.220]   Pension Road is a very narrow road.
+[00:21:53.480 --> 00:21:58.320]   The cartway width is somewhere between 20 to 25 feet.
+[00:21:59.920 --> 00:22:06.520]   so there are two there are that it is a single lane in either direction with the
+[00:22:06.520 --> 00:22:12.880]   lane size somewhere between 11 to 12 feet which cannot really support heavy
+[00:22:12.880 --> 00:22:20.860]   trucks or trailers currently this subject property a portion of it is used
+[00:22:20.860 --> 00:22:27.040]   for long-term auto storage so the roadway is overburdened to begin with because
+[00:22:27.040 --> 00:22:33.920]   it's an 11-foot wide lane and you have trucks and car carrier trucks
+[00:22:33.920 --> 00:22:39.160]   traversing through this roadway. The other is English Town Old Bridge
+[00:22:39.160 --> 00:22:44.440]   English Town Road through which you can get on to Pension Road. Now Old Bridge
+[00:22:44.440 --> 00:22:51.540]   English Town Road the cartway width varies but in most instances it is
+[00:22:51.540 --> 00:23:00.420]   somewhere between 30 to 40 feet except for when old bridging old bridge English
+[00:23:00.420 --> 00:23:06.600]   down road meets Texas Road or it means John Wall Road where they have the
+[00:23:06.600 --> 00:23:12.700]   central turning lane and we're there the cartway with the somewhere between 45 to
+[00:23:12.700 --> 00:23:20.780]   55 feet now old bridge English down road is also constrained with wetlands in
+[00:23:20.780 --> 00:23:28.780]   certain sections so roadway widening is not an option in many of the instances so even if we
+[00:23:28.780 --> 00:23:38.620]   had to widen because based on our 2009 circulation plan so our trans a traffic and circulation uh
+[00:23:38.620 --> 00:23:46.540]   element of the master plan had uh 2000 had a circulation plan year 2025 map in there
+[00:23:46.540 --> 00:23:51.340]   wherein Pension Road was supposed to have a right-of-way
+[00:23:51.340 --> 00:23:55.580]   width of 50 feet, whereas Old Bridge English Town Road
+[00:23:55.580 --> 00:23:58.960]   was supposed to have a right-of-way width of 80 feet.
+[00:23:58.960 --> 00:24:01.360]   But that 80 feet may not be possible.
+[00:24:01.360 --> 00:24:04.260]   Pension Road definitely 50 feet is tough,
+[00:24:04.260 --> 00:24:06.760]   because you already have residential properties.
+[00:24:06.760 --> 00:24:10.520]   So roadway widening is going to be challenging
+[00:24:10.520 --> 00:24:14.680]   if this property were to be developed with the permitted
+[00:24:14.680 --> 00:24:16.060]   uses.
+[00:24:16.060 --> 00:24:22.380]   The one more thing I noticed is the intersection of Pension Road and English Town Road.
+[00:24:23.580 --> 00:24:29.760]   If you visualize it, Pension Road meets English Town Road at a very acute angle.
+[00:24:30.460 --> 00:24:36.940]   Typically, trans-traffic experts want to see a T-intersection to have safe maneuvering of vehicles,
+[00:24:36.940 --> 00:24:40.240]   especially when you're designing for larger vehicles such as this.
+[00:24:40.720 --> 00:24:43.140]   But there, it is an acute angle.
+[00:24:43.580 --> 00:24:50.420]   English Town Road there is no turning lane central turning lane for trucks to
+[00:24:50.420 --> 00:24:56.200]   make a left turn onto Pension Road many a times the Department of Community
+[00:24:56.200 --> 00:25:00.620]   Development has received complaints from residents that you know there are
+[00:25:00.620 --> 00:25:05.300]   tracks of trucks traveling at a fast speed on English Town Road or there are
+[00:25:05.300 --> 00:25:11.600]   trucks that are taking longer than usual to make a turn from Texas Road on to
+[00:25:11.600 --> 00:25:16.340]   English Town Road I had a resident who had actually taken and this was like a
+[00:25:16.340 --> 00:25:21.860]   few years ago taken a picture where the car carrier truck was stuck at that
+[00:25:21.860 --> 00:25:26.540]   intersection and part of the reason is because the curb radii at the
+[00:25:26.540 --> 00:25:31.320]   intersection of Texas Road and English Town Road is not wide enough to support
+[00:25:31.320 --> 00:25:40.700]   these type of truck movements and so if this property was to be developed with
+[00:25:40.700 --> 00:25:46.660]   current SD 5 zone standards and the permitted uses are warehousing, light
+[00:25:46.660 --> 00:25:52.160]   industrial, commercial use. Obviously it would have truck traffic. Most of the
+[00:25:52.160 --> 00:25:57.420]   trucks that are ingressing or egressing from this site would be traveling or
+[00:25:57.420 --> 00:26:02.060]   wanting to join New Jersey Turnpike. So what are their travel options, right? You
+[00:26:02.060 --> 00:26:07.640]   go northbound on English Town Road, you either continue on English Town Road to
+[00:26:07.640 --> 00:26:15.700]   to meet Route 18, or you make a right turn and then travel eastbound on Texas Road to join on
+[00:26:15.700 --> 00:26:21.460]   to 9 and then go on to 18. The other option is when you come out of Pension Road on English Town
+[00:26:21.460 --> 00:26:27.520]   Road, you make a left turn, which is southbound. You travel southbound on English Town Road,
+[00:26:27.520 --> 00:26:34.020]   but then you're entering Manalapan and you're traversing along Union Hill Road, which is
+[00:26:34.020 --> 00:26:35.960]   predominantly residential.
+[00:26:35.960 --> 00:26:39.120]   It's fully developed with residential single-family
+[00:26:39.120 --> 00:26:41.400]   homes on either side.
+[00:26:41.400 --> 00:26:48.180]   So I think this all warrants us to revisit
+[00:26:48.180 --> 00:26:52.660]   and take a re-look at this area and the zoning
+[00:26:52.660 --> 00:26:54.500]   for this property.
+[00:26:58.740 --> 00:27:00.260]   I'm not missing anything more, right?
+[00:27:04.020 --> 00:27:15.300]   Now, in the past years, most of the municipalities in New Jersey, including Old Bridge, has seen a high influx of warehousing.
+[00:27:15.300 --> 00:27:23.500]   There has been significant pressure from developers to build warehousing, and I think Old Bridge has been proactive,
+[00:27:23.880 --> 00:27:33.400]   and through some planning and redevelopment, we have ensured that most of these warehousing projects are located on Route 9,
+[00:27:33.540 --> 00:27:37.680]   which is like a highly traversed corridor connecting to regional centers.
+[00:27:37.900 --> 00:27:43.920]   Or we have the already designated Runyon redevelopment area,
+[00:27:43.920 --> 00:27:49.980]   which used to be our SD3, or where we had most of the industrial uses that were located.
+[00:27:50.160 --> 00:27:54.800]   So if you may recall, we adopted the BH Manzo site.
+[00:27:54.940 --> 00:27:58.680]   There are a couple of redevelopment plans that are in making,
+[00:27:58.820 --> 00:28:03.460]   but they are all concentrated either within the Runyon redevelopment area
+[00:28:03.460 --> 00:28:08.580]   or at the intersection of Jade Brown Road and US-9.
+[00:28:10.260 --> 00:28:13.540]   That's all what we have developed in terms of warehousing.
+[00:28:13.680 --> 00:28:18.320]   We have centralized them or we have localized them in those areas itself.
+[00:28:18.320 --> 00:28:25.240]   With Runyon redevelopment area, I think the best part was that our plan is consistent
+[00:28:25.240 --> 00:28:32.340]   with the neighboring municipalities plan too because Saraville has its journey mill redevelopment area,
+[00:28:32.500 --> 00:28:40.420]   hercules redevelopment area within the same area so our redevelopment efforts really match up with
+[00:28:40.420 --> 00:28:49.940]   the redevelopment efforts in the neighboring town now on september 7 2022 new jersey state planning
+[00:28:49.940 --> 00:28:56.500]   commission office of planning and advocacy adopted distribution warehousing and goods movement
+[00:28:56.500 --> 00:29:02.500]   guidelines this was a tool for proactive planning and helping
+[00:29:02.500 --> 00:29:08.620]   municipalities to you know plan for this warehouse development and one of the
+[00:29:08.620 --> 00:29:14.620]   things that struck me was right on the first page of this document it says that
+[00:29:14.620 --> 00:29:20.640]   the guidance this guidance aims at to facilitate a proactive rather than
+[00:29:20.640 --> 00:29:26.520]   reactive approach which old bridge is adopting provide municipal factors to
+[00:29:26.520 --> 00:29:31.860]   consider and balance when developing or adopting a master plan and reviewing
+[00:29:31.860 --> 00:29:37.680]   applications land use and development regulations and third encourage a
+[00:29:37.680 --> 00:29:43.260]   regional approach to planning and citing of these facilities I think we are
+[00:29:43.260 --> 00:29:48.760]   advancing many of the state Planning Commission's policies by considering
+[00:29:48.760 --> 00:29:56.380]   rezoning for this property. Again, Old Bridge has strategically placed its potential warehouse
+[00:29:56.380 --> 00:30:02.380]   development projects within redevelopment areas that are away from residential areas,
+[00:30:02.540 --> 00:30:10.560]   have existing adequate infrastructure, or have the room to absorb additional infrastructure
+[00:30:10.560 --> 00:30:16.080]   improvements like we did with our redevelopment plan at the intersection of Jake Brown Road and
+[00:30:16.080 --> 00:30:22.040]   U.S. 9 and Jake Brown Road and White Oak Lane extension where the areas abut neighboring
+[00:30:22.040 --> 00:30:27.820]   municipalities the township has ensured that the proposed warehousing development is consistent
+[00:30:27.820 --> 00:30:33.100]   with the land use patterns within the neighboring municipality and that's where I was talking about
+[00:30:33.100 --> 00:30:40.540]   Journey Mill Road redevelopment area and Hercules. Most importantly the existing zoning designation
+[00:30:40.540 --> 00:30:44.040]   for block 23001, lot 9.11,
+[00:30:44.600 --> 00:30:48.140]   contradicts two of the main purposes
+[00:30:48.140 --> 00:30:49.820]   of municipal land use law.
+[00:30:50.280 --> 00:30:52.840]   Purpose A, which relates to promoting
+[00:30:52.840 --> 00:30:56.260]   of public health, safety, and general welfare,
+[00:30:56.960 --> 00:31:02.600]   and purpose D, which relates to developing properties
+[00:31:02.600 --> 00:31:04.840]   consistently with what exists
+[00:31:04.840 --> 00:31:06.660]   on the neighboring properties
+[00:31:06.660 --> 00:31:08.480]   within other municipalities.
+[00:31:09.740 --> 00:31:16.140]   These two inconsistencies further warrant reconsideration of the current zoning.
+[00:31:16.600 --> 00:31:25.180]   Conversely, the change of the zoning classification to an R-120 zone advances these two purposes.
+[00:31:26.680 --> 00:31:36.060]   Interestingly enough, I was going through the Cox book, and I came across this case, Riggs versus Long Beach Township,
+[00:31:36.060 --> 00:31:41.360]   A zoning which set four criteria for a zoning ordinance to be validated.
+[00:31:41.860 --> 00:31:52.080]   One of them was the ordinance must advance the municipal land use law declared purpose of promoting public health, safety, morals, and general welfare.
+[00:31:52.820 --> 00:31:58.140]   Substantially, the ordinance must substantially be consistent with the master plan.
+[00:31:58.620 --> 00:32:04.060]   The third one is the ordinance must comport with constitutional constraints on the zoning part.
+[00:32:04.320 --> 00:32:09.540]   the last ordinance must be adopted in accordance with the statutory and the
+[00:32:09.540 --> 00:32:17.640]   municipal procedural requirements the proposed ordinance to rezone the subject
+[00:32:17.640 --> 00:32:23.660]   property advances the purposes of promoting public health safety models
+[00:32:23.660 --> 00:32:29.320]   and general welfare because as discussed earlier the existing infrastructure
+[00:32:29.320 --> 00:32:33.420]   within the neighboring area is inadequate to support
+[00:32:33.420 --> 00:32:36.540]   uses that are permitted by the current zoning.
+[00:32:36.980 --> 00:32:40.740]   The existing roadway alignments and the vital intersections
+[00:32:40.740 --> 00:32:46.360]   are currently unsafe, dangerous, and inadequate.
+[00:32:46.920 --> 00:32:48.040]   Do you want me to pause?
+[00:32:53.560 --> 00:32:56.980]   Based on the preliminary traffic study conducted,
+[00:32:58.520 --> 00:33:11.640]   For a 4 million square feet of warehousing, on a daily basis, there would be 6,366 daily weekday trips.
+[00:33:12.220 --> 00:33:20.640]   So if the property was to be developed, that would be the number of truck traffic or passenger cars that we would be experiencing.
+[00:33:20.640 --> 00:33:31.640]   The existing roadway infrastructure is not even adequate to support the current operations of IAAI, which came in as a temporary facility.
+[00:33:32.340 --> 00:33:44.720]   And I want to talk a little bit about this because the subject property was primarily used as recreational type of use since the mid-1960s.
+[00:33:44.720 --> 00:34:02.180]   In 2013, the property owner came in front of the planning board, and what he testified was post Superstorm Sandy, there was a demand from insurance companies to store disabled vehicles on the property.
+[00:34:02.180 --> 00:34:17.240]   And since the use of the property was recreational and limited to certain months, they wanted to use the property during those months when the business slows down otherwise.
+[00:34:17.800 --> 00:34:27.880]   So the planning board granted an approval so that there would be long-term storage of vehicles on the property between October to April.
+[00:34:27.880 --> 00:34:34.220]   But post-2013, the property has gone through significant changes.
+[00:34:34.600 --> 00:34:44.860]   They have been in front of the plan, a planning board, at informal discussions, and there have been conditions of approval that have altered.
+[00:34:45.460 --> 00:34:52.180]   Originally, this site used to conduct racing and entertainment uses.
+[00:34:52.180 --> 00:34:58.900]   however in the past 10 years the summer national events have been discontinued drag racing and
+[00:34:58.900 --> 00:35:05.320]   similar activities have been continued discontinued and the property is now predominantly used for
+[00:35:05.320 --> 00:35:11.780]   long-term storage of motor vehicles and drift track and motocross track which only accounts
+[00:35:11.780 --> 00:35:18.120]   for 30 percent so the property is kind of underutilized the most intense use presently
+[00:35:18.120 --> 00:35:24.860]   is the operation of IAAI to store vehicles in large outdoor parking areas.
+[00:35:24.860 --> 00:35:31.640]   The creeping nature of the revisions and the clarifications for this property
+[00:35:31.640 --> 00:35:38.260]   have fundamentally changed how the property is and will be utilized for foreseeable future.
+[00:35:38.600 --> 00:35:43.420]   The proposed change is therefore consistent with the master plan
+[00:35:43.420 --> 00:35:52.960]   and reflects the recent changes in the parcels operation apart from the purpose a and d the
+[00:35:52.960 --> 00:36:00.320]   following purposes of the municipal land use law are advanced by the proposed ordinance that's
+[00:36:00.320 --> 00:36:06.080]   purpose e to promote the establishment of appropriate population densities and concentrations
+[00:36:06.080 --> 00:36:11.580]   that will contribute to the well-being of persons neighborhood communities and region
+[00:36:11.580 --> 00:36:18.220]   and preservation of environment purpose h to encourage the location and design of transportation
+[00:36:18.220 --> 00:36:24.840]   routes which will promote the free flow of traffic while discouraging location of such facilities
+[00:36:24.840 --> 00:36:32.040]   and routes which result in congestion or plight purpose j to promote the conservation of historic
+[00:36:32.040 --> 00:36:39.360]   sites and districts open space energy resources and valuable natural resources in the state and
+[00:36:39.360 --> 00:36:44.300]   to prevent urban spawn and degradation of environment
+[00:36:44.300 --> 00:36:46.240]   through improper use of land.
+[00:36:46.240 --> 00:36:50.320]   The township has followed all requisite procedures
+[00:36:50.320 --> 00:36:53.060]   pursuant to statutory and municipal procedural
+[00:36:53.060 --> 00:36:56.700]   requirements for the adoption of the proposed ordinance.
+[00:36:56.700 --> 00:36:58.040]   I'll take any questions.
+[00:37:01.160 --> 00:37:04.260]   Can council ask questions at this point before we open?
+[00:37:04.260 --> 00:37:05.280]   OK.
+[00:37:05.280 --> 00:37:09.340]   Does anybody on my left side have a question for Veena?
+[00:37:09.360 --> 00:37:21.460]   anyone on my right mr peschetti good evening can you tell me when the last
+[00:37:21.460 --> 00:37:30.080]   time the recirculation plan was updated for old bridge I believe it was 2009 so
+[00:37:30.080 --> 00:37:38.960]   in 2009 did you discover that the pension road had an issue there for
+[00:37:38.960 --> 00:37:45.420]   handling truck traffic? I don't believe so. I mean, I wasn't there at that time, but from what I
+[00:37:45.420 --> 00:37:51.800]   understand and researching is the actual change in the use on the property started occurring only
+[00:37:51.800 --> 00:38:00.080]   after 2013, which was after 2009, the adoption of the circulation plan. The circulation plan does
+[00:38:00.080 --> 00:38:07.760]   call for right-of-way width of pension road to be 50 feet, and it has existed in the manner it is
+[00:38:07.760 --> 00:38:15.000]   existing now for the longest time. So the owner of that property came before the planning board,
+[00:38:15.080 --> 00:38:23.700]   you said? Yes, in 2013. And that was to change the use of the property? To temporarily store
+[00:38:23.700 --> 00:38:32.500]   vehicles on the site. And those were disabled vehicles after Supersom Sandy. Okay, so the
+[00:38:32.500 --> 00:38:40.260]   the movement of those uh vehicles are done by truck to trailer i believe yes okay so was that
+[00:38:40.260 --> 00:38:49.580]   addressed at that time i am still investigating on that because um obviously it was my predecessors
+[00:38:49.580 --> 00:38:58.840]   we were trying to dig into information to um to find out what really happened the resolution is
+[00:38:58.840 --> 00:39:04.060]   not that helpful so I'd really have to dig through files to see what was
+[00:39:04.060 --> 00:39:10.600]   presented to the Planning Board but Mark can actually I think I could say is
+[00:39:10.600 --> 00:39:15.620]   that my understanding was that the initial application was for temporary
+[00:39:15.620 --> 00:39:21.640]   storage after after the storm somehow that was supposed to be for a limited
+[00:39:21.640 --> 00:39:28.600]   basis that has evolved over time to a more permanent nature and at one point
+[00:39:28.600 --> 00:39:32.360]   the property owner was conducting an auto auction which is clearly not a
+[00:39:32.360 --> 00:39:39.340]   permanent use and and what we can tell from these resolutions from minutes from
+[00:39:39.340 --> 00:39:43.660]   Planning Board was that these items would be discussed as discussion items
+[00:39:43.660 --> 00:39:47.140]   there would be no notice of any type of amendment for slave plan or anything
+[00:39:47.140 --> 00:39:53.380]   like that and then for whatever reason resolutions were adopted I'm not sure
+[00:39:53.380 --> 00:39:57.600]   how that it was or why that was because there was no formal application
+[00:39:57.600 --> 00:39:58.600]   submitted.
+[00:39:58.600 --> 00:40:05.400]   There was no notice provided, but out of some of these meetings, resolutions were generated
+[00:40:05.400 --> 00:40:07.980]   and adopted.
+[00:40:07.980 --> 00:40:13.740]   But I think what we do know, though, is the initial application was to be for a temporary
+[00:40:13.740 --> 00:40:17.240]   storage of the vehicles in light of superstorm standing.
+[00:40:17.240 --> 00:40:23.080]   So I think from that perspective, no one had anticipated that it would be something that
+[00:40:23.080 --> 00:40:24.080]   would be long-term.
+[00:40:24.080 --> 00:40:30.160]   If you go out there now, if you look at pictures, I mean, there's thousands and thousands of cars that are stored there.
+[00:40:30.160 --> 00:40:35.880]   And I'm not sure, you know, how frequently car carriers come in and out.
+[00:40:36.680 --> 00:40:44.060]   But my sense would be it's probably not the same as if, in fact, it was fully developed for warehousing, right, or distribution center.
+[00:40:44.520 --> 00:40:45.500]   But they're there.
+[00:40:46.060 --> 00:40:52.200]   And that's something that when Vena was going through this and looking at the zone change
+[00:40:52.200 --> 00:40:55.400]   and going back historically and looking at what had happened to the planning board,
+[00:40:55.800 --> 00:41:00.260]   this is when we discovered these resolutions, but no formal applications.
+[00:41:01.340 --> 00:41:06.640]   Okay, so when you were reviewing the parcels in Old Bridge,
+[00:41:06.640 --> 00:41:13.060]   how many different parcels did you actually target for zone change?
+[00:41:14.280 --> 00:41:20.840]   I mean, when we did the master plan re-exam, it was overall the entire township, right?
+[00:41:20.900 --> 00:41:23.200]   So we identified Route 35 corridor,
+[00:41:23.200 --> 00:41:26.480]   we identified global landfill site,
+[00:41:26.480 --> 00:41:28.700]   we identified the Summers property,
+[00:41:28.700 --> 00:41:30.080]   but then with Summers property,
+[00:41:30.080 --> 00:41:33.620]   we had to include other parcels too
+[00:41:33.620 --> 00:41:35.900]   that are surrounded because they are vacant
+[00:41:35.900 --> 00:41:37.640]   and they are not developed.
+[00:41:37.640 --> 00:41:42.000]   So there were many properties that were identified,
+[00:41:42.000 --> 00:41:45.440]   numerous recommendations that were added last year,
+[00:41:45.440 --> 00:41:50.440]   and the recommendation was to look at these areas
+[00:41:50.780 --> 00:41:53.180]   or underutilized parcels to see
+[00:41:53.180 --> 00:41:55.080]   if they can be either rezoned
+[00:41:55.080 --> 00:41:58.600]   or if they can go the redevelopment route.
+[00:42:00.500 --> 00:42:02.500]   - Okay, so none of those properties
+[00:42:02.500 --> 00:42:04.140]   came before the council as far as I--
+[00:42:04.140 --> 00:42:09.080]   - No, that's not true because we already adopted
+[00:42:09.080 --> 00:42:12.160]   the global landfill redevelopment plan.
+[00:42:15.000 --> 00:42:17.160]   I went through area investigation study
+[00:42:17.160 --> 00:42:18.720]   for the summer site.
+[00:42:18.720 --> 00:42:22.280]   The planning board had a hearing at the last meeting.
+[00:42:22.280 --> 00:42:26.300]   Tonight, you have a resolution from the planning board
+[00:42:26.300 --> 00:42:30.000]   recommending that the council designate that area
+[00:42:30.000 --> 00:42:31.600]   as in need of redevelopment.
+[00:42:31.600 --> 00:42:33.380]   I was already in front of the planning board
+[00:42:33.380 --> 00:42:35.760]   for the Route 35 corridor.
+[00:42:35.760 --> 00:42:39.220]   So we have been, in fact, this is probably
+[00:42:39.220 --> 00:42:44.260]   the last one on the list because we addressed
+[00:42:44.260 --> 00:42:46.620]   global landfill, summer, Route 35.
+[00:42:46.620 --> 00:42:54.740]   yes probably this is the last one and this being a larger property and in the past working with the
+[00:42:54.740 --> 00:43:01.000]   zoning office and seeing the resolutions because when i joined old bridge in 2018 there was a
+[00:43:01.000 --> 00:43:08.020]   there was a request made by the property owner for auction sales and i had done an extensive
+[00:43:08.020 --> 00:43:15.980]   research on the resolutions prior to me uh nicole who was the acting planner at that time had also
+[00:43:15.980 --> 00:43:22.300]   done her part of research. So knowing that this property is, in fact, the whole property is roughly
+[00:43:22.300 --> 00:43:31.120]   400 some acres, just the SD5 portion is 280 acres, and that's why it called for attention.
+[00:43:33.580 --> 00:43:39.360]   And the R120 is three acre minimum? Yes, roughly, yep.
+[00:43:43.020 --> 00:43:49.200]   And the intersection of Englishtown Road and Texas Road has just been redone.
+[00:43:49.420 --> 00:43:49.680]   Correct.
+[00:43:50.040 --> 00:43:56.840]   So I guess you weren't here for that either.
+[00:43:57.380 --> 00:43:58.340]   No, I wasn't there.
+[00:43:58.340 --> 00:44:07.640]   But what I know, because I know recently there was an application in front of the planning board for a flex space on Texas Road.
+[00:44:07.760 --> 00:44:09.400]   And we went through the public hearing.
+[00:44:09.760 --> 00:44:12.820]   At that time, there were a lot of questions and concerns.
+[00:44:13.020 --> 00:44:18.000]   and Mr. DePama can attest to that, questions regarding trucks entering that site.
+[00:44:18.080 --> 00:44:28.180]   But flex space does not generate the type of truck traffic a warehouse or a distribution center would create, right?
+[00:44:28.480 --> 00:44:35.460]   But at that time, too, we are still having conversations with the county, because, again, Texas Road is a county road.
+[00:44:35.540 --> 00:44:37.260]   We don't have jurisdiction over it.
+[00:44:37.260 --> 00:44:41.980]   There was discussions about widening of Texas Road or why it was not done.
+[00:44:42.120 --> 00:44:54.320]   And it was explained at that time by the applicant because most of the improvements on Texas Road were done by Woodhaven because Woodhaven, it affected, Texas Road was affected by Woodhaven development the most.
+[00:44:54.840 --> 00:45:00.420]   And apparently there are environmental constraints where widening is just not possible.
+[00:45:00.420 --> 00:45:11.760]   So now with the flex space project, we had to reduce the lanes and create a central turning lane so that the trucks could go into the site.
+[00:45:11.880 --> 00:45:16.000]   but the planning board had serious concerns because, I mean,
+[00:45:16.200 --> 00:45:21.880]   I have myself seen a picture where a car carrier truck was kind of stuck
+[00:45:21.880 --> 00:45:27.620]   for like almost 10 minutes making a left turn or going southbound on English Town Road.
+[00:45:27.620 --> 00:45:35.520]   In fact, when I was researching on this project, there was a Google Earth imagery,
+[00:45:35.720 --> 00:45:36.700]   which I hate to use.
+[00:45:36.760 --> 00:45:38.160]   I like taking personal pictures.
+[00:45:38.640 --> 00:45:48.540]   But there was a Google Earth imagery where a truck is, a car carrier truck is seen entering Raceway Park's property on Pension Road,
+[00:45:48.540 --> 00:45:57.040]   but the carrier truck is half into the adjacent lane, so there isn't room for them to even make that turn.
+[00:45:57.320 --> 00:45:58.380]   Right, right.
+[00:46:02.680 --> 00:46:11.440]   Okay, and the intersection between Pension and English Town Road, is there currently any development plans for any of that property in that immediate area?
+[00:46:11.940 --> 00:46:24.540]   I believe that the property at the corner, which is not developed right now, one of them is Township-owned parcel, but the adjacent one has preliminary approvals.
+[00:46:25.360 --> 00:46:30.280]   Woodhaven Estate 2, I believe, is the approval, but it's under the GDP.
+[00:46:30.520 --> 00:46:33.200]   They have preliminary approval for single-family homes.
+[00:46:37.140 --> 00:46:38.360]   Okay, thank you.
+[00:46:40.660 --> 00:46:41.620]   Yes, I am.
+[00:46:42.520 --> 00:46:45.740]   Anyone else on my right for a question or a comment?
+[00:46:46.040 --> 00:46:46.700]   No? Okay.
+[00:46:47.140 --> 00:46:48.300]   Thank you very much.
+[00:46:48.760 --> 00:46:50.900]   Seeing no hands, I'll open it now to the public.
+[00:46:50.900 --> 00:46:53.920]   If anyone from the public wishes to be heard, please come forth.
+[00:46:55.360 --> 00:47:20.980]   Do you remember Mr. Noto, the Marine who taught us defensive driving in the simulator?
+[00:47:20.980 --> 00:47:22.440]   Did you have that?
+[00:47:22.440 --> 00:47:27.240]   We had that at Madison Township High School.
+[00:47:27.240 --> 00:47:31.340]   My son's 23 years old, and he is a truck driver.
+[00:47:31.340 --> 00:47:35.380]   You ever see one of those people driving with the big loads with the government vehicle
+[00:47:35.380 --> 00:47:38.540]   in front and the government vehicle behind?
+[00:47:38.540 --> 00:47:44.980]   Should you have to do any development, reconstruction, and you need to get heavy machinery in for
+[00:47:44.980 --> 00:47:51.420]   any reason, remediation or building, you got to think, okay?
+[00:47:51.420 --> 00:47:53.940]   So truck drivers do not have an easy job.
+[00:47:54.480 --> 00:47:59.020]   Now you know why you talk like a truck driver when you're driving down the road.
+[00:47:59.480 --> 00:48:01.060]   And you have to have respect.
+[00:48:01.880 --> 00:48:09.620]   And I do drive from here down 35 to Madison, Middletown High School South.
+[00:48:10.120 --> 00:48:11.180]   And this is a nightmare.
+[00:48:11.180 --> 00:48:16.780]   So should there be any remediation projects or things like that, you have to think,
+[00:48:16.860 --> 00:48:20.460]   especially considering the – well, we're only talking about that.
+[00:48:20.580 --> 00:48:29.460]   talk about it. Thank you. Thank you very much. Madam President, do the public identify themselves?
+[00:48:31.460 --> 00:48:40.180]   Not anymore. No. They can, right, the problem becomes under Daniel's law to the extent that
+[00:48:42.580 --> 00:48:48.340]   let's say a person identifies themselves and then later on they register for Daniel's law.
+[00:48:48.340 --> 00:48:55.460]   now you have to go back and then redact those minutes and creates a lot of issues relative to
+[00:48:55.460 --> 00:49:01.780]   having to post those minutes redacting the minutes uh so the better the better course is to uh an
+[00:49:01.780 --> 00:49:09.220]   individual can say where they're from but without saying who they are resident right right right
+[00:49:09.220 --> 00:49:16.980]   and then i'm right right exactly that's that's the that's as a result of uh dennis law resident of
+[00:49:16.980 --> 00:49:22.440]   Middlesex County is that good brilliant okay Vena I do have a question for you
+[00:49:22.440 --> 00:49:26.640]   first of all we had a form we have nearly four million square feet of
+[00:49:26.640 --> 00:49:30.360]   warehouse space being going put up on route 9 correct the question to the
+[00:49:30.360 --> 00:49:34.260]   count okay to the council so just so you guys think about this when you guys
+[00:49:34.260 --> 00:49:38.580]   approved the four million square feet it was supposed to be three million but
+[00:49:38.580 --> 00:49:43.200]   now it's up to four million square feet of warehouse space between Trell Jackson
+[00:49:43.200 --> 00:49:50.100]   old Jake Road whatever that that warehouse space it was estimated there would be 90 tractor trailers
+[00:49:50.100 --> 00:49:57.380]   per hour which comes to I don't know what is that about a little under 2400 per day I mean 20 I don't
+[00:49:57.380 --> 00:50:02.760]   know the math you're a mathematician so you may be able to do that faster that said Vena discussed
+[00:50:02.760 --> 00:50:09.840]   just tonight the same size square footage warehouse space to be put right off of English Town Road
+[00:50:09.840 --> 00:50:14.380]   with more than 6,600 tractor trailers.
+[00:50:14.520 --> 00:50:15.620]   Now, I'm kind of confused.
+[00:50:15.720 --> 00:50:19.460]   That's 277 tractor trailers per hour
+[00:50:19.460 --> 00:50:21.520]   that would be traveling down English Town Road,
+[00:50:21.680 --> 00:50:25.460]   Pension Road, Union Hill Road, all of these roads.
+[00:50:25.540 --> 00:50:27.460]   And now I know that you guys have not agreed
+[00:50:27.460 --> 00:50:29.800]   to have this become a warehouse.
+[00:50:29.940 --> 00:50:31.440]   What I'm concerned about is two things.
+[00:50:31.440 --> 00:50:35.200]   First of all, who made the traffic plan
+[00:50:35.200 --> 00:50:38.180]   that gave us 90 for the same square footage
+[00:50:38.180 --> 00:50:42.820]   that now we're coming you got the the um gentlemen i'm not sure where the the traffic
+[00:50:42.820 --> 00:50:51.520]   traffic plan came from this time i didn't catch it but it's you know three times right three times
+[00:50:51.520 --> 00:51:00.820]   nine it is what is that 27 270 right 27 90 i don't know i'm just trying to understand this
+[00:51:00.820 --> 00:51:07.240]   so while you're think sitting here discussing another warehouse in this town doubling the
+[00:51:07.240 --> 00:51:13.200]   square footage of space where Mon Road just next door next to Route 9 has
+[00:51:13.200 --> 00:51:18.220]   warehouses that are empty just consider how many tractor trailers are going to
+[00:51:18.220 --> 00:51:22.920]   be going down English Town Road I'm sorry does that confuse you
+[00:51:30.440 --> 00:51:37.620]   that was that was that confusing the numbers game okay it's a shame guys by
+[00:51:37.620 --> 00:51:40.460]   the way that you guys don't have comments you should go to spots with
+[00:51:40.460 --> 00:51:47.060]   council meeting they actually engage with the public interesting okay thank
+[00:51:47.060 --> 00:51:53.260]   you very much is there anyone else from the public who wishes to be heard tonight
+[00:51:58.120 --> 00:52:05.480]   Good evening. I'm Frank Wisniewski, and I had sent a letter. Is that part of the record?
+[00:52:06.600 --> 00:52:07.020]   Yes, sir.
+[00:52:07.700 --> 00:52:17.900]   It was received, Mr. Wisniewski. It's dated May 4, 2023, and council was provided with a copy of the letter.
+[00:52:18.620 --> 00:52:19.640]   Okay, so it's part of the record.
+[00:52:20.640 --> 00:52:29.520]   Well, you submitted it, and it was received, so to the extent that it was received, and council has it.
+[00:52:30.140 --> 00:52:36.100]   Well, it's part of the record because it significantly impacts the hearing.
+[00:52:37.360 --> 00:52:39.380]   Right. We'll address it at the appropriate time.
+[00:52:41.220 --> 00:52:48.020]   What's the concern with having it as part of the record? I don't understand the objection.
+[00:52:48.020 --> 00:52:50.500]   Again, there's no official record.
+[00:52:50.720 --> 00:52:53.520]   I mean, to the extent that there's minutes and you've submitted it,
+[00:52:53.580 --> 00:52:56.980]   obviously it's something for council to consider
+[00:52:56.980 --> 00:53:02.900]   because they acknowledge the receipt of your May 4th, 2023 protest letter.
+[00:53:03.060 --> 00:53:05.500]   So we have it, and they're aware of it.
+[00:53:06.200 --> 00:53:08.660]   Have you informed them of what that means legally?
+[00:53:08.980 --> 00:53:09.700]   I have.
+[00:53:10.120 --> 00:53:11.200]   And what did you inform them?
+[00:53:12.240 --> 00:53:15.920]   You can do your presentation, and at the appropriate time, they'll deal with it.
+[00:53:16.700 --> 00:53:18.560]   I'm sorry, I don't understand why.
+[00:53:18.740 --> 00:53:21.540]   It's, again, it's public hearing, so the council comment.
+[00:53:22.180 --> 00:53:24.020]   The council has received your letter.
+[00:53:24.440 --> 00:53:25.600]   The protest is noted.
+[00:53:26.060 --> 00:53:33.400]   And you want to do your comments so they're aware of the code section, the statute section, and what the statute requires.
+[00:53:34.740 --> 00:53:35.000]   Okay.
+[00:53:35.860 --> 00:53:37.500]   I have one general concern.
+[00:53:37.680 --> 00:53:42.120]   I would note, though, if you want to get into it, the statute actually requires that the owners submit.
+[00:53:42.800 --> 00:53:43.980]   I'm the attorney for the owners.
+[00:53:43.980 --> 00:53:49.100]   I know, but the statute says, and you know this, you know what the statute says.
+[00:53:49.560 --> 00:53:51.580]   I know also what the law says.
+[00:53:51.720 --> 00:53:57.640]   An attorney is the alter ego of their client on behalf of the client.
+[00:53:57.640 --> 00:53:59.280]   I just want to say what the statute says.
+[00:53:59.420 --> 00:54:02.900]   But that being said, counsel was advised of the protest.
+[00:54:03.000 --> 00:54:04.680]   They're aware of it and what it means.
+[00:54:05.360 --> 00:54:10.520]   So you're telling me that because they didn't sign the letter, the owners, it's not a valid protest?
+[00:54:10.580 --> 00:54:11.340]   I didn't say that.
+[00:54:12.060 --> 00:54:15.340]   I'm just noting it with what was received, that's all.
+[00:54:16.460 --> 00:54:21.180]   Okay, well, do you want me to have the clients sign the letter also,
+[00:54:21.320 --> 00:54:25.280]   or are you saying it's an invalid protest because it wasn't signed by the owners?
+[00:54:25.900 --> 00:54:28.620]   All I'm saying is I noted what the statute says.
+[00:54:28.740 --> 00:54:31.280]   I noted that you submitted the letter, right?
+[00:54:31.460 --> 00:54:33.820]   So it may or may not be an issue, right?
+[00:54:33.820 --> 00:54:38.260]   If six votes are recorded, then it's not an issue, right?
+[00:54:38.520 --> 00:54:42.640]   If six votes are not recorded, then it may be an issue.
+[00:54:45.440 --> 00:54:48.200]   I'm having a difficult time understanding this discussion.
+[00:54:49.080 --> 00:54:56.780]   Are you telling me an attorney at law is not considered the equivalent of the client when submitting documents to any organization?
+[00:54:56.960 --> 00:55:00.640]   No, again, all I'm saying is that I know what the statute states,
+[00:55:00.640 --> 00:55:06.640]   and I also acknowledge that you submitted your protest letter and the council has received it.
+[00:55:07.180 --> 00:55:07.800]   That's all I'm saying.
+[00:55:08.520 --> 00:55:13.960]   You're also saying that it wasn't signed by the property owners, it was signed by their attorneys,
+[00:55:14.080 --> 00:55:17.780]   and I'm asking what difference that makes with respect to this particular hearing.
+[00:55:17.960 --> 00:55:20.320]   I didn't opine either way on that.
+[00:55:20.500 --> 00:55:23.040]   I just, all I'm noting are facts, that's all.
+[00:55:26.180 --> 00:55:30.340]   Well, what about the fact that an attorney is the alter ego of their client,
+[00:55:30.340 --> 00:55:38.120]   and whatever the attorney does is the equivalent of the client, or the owner in this instance?
+[00:55:38.520 --> 00:55:45.460]   Your position's duly noted.
+[00:55:45.460 --> 00:55:54.720]   Just an overall comment, we're dealing with a significant issue for my clients.
+[00:55:54.720 --> 00:56:00.380]   This ordinance is looking to rob them of their use of that property, and basically zone it
+[00:56:00.380 --> 00:56:01.380]   into disuse.
+[00:56:01.380 --> 00:56:06.660]   Yet, what we hear are comments from the attorney, we hear comments from your planner that we
+[00:56:06.660 --> 00:56:12.900]   really don't know what the facts are. We think it may be this. We've heard this. We're not sure.
+[00:56:14.660 --> 00:56:22.100]   I think that is entirely wrong. I'd like to ask your planner, did you ever talk to the owners of
+[00:56:22.100 --> 00:56:28.740]   the property to get their view on what the uses have been, what the history is, what's actually
+[00:56:28.740 --> 00:56:35.780]   going on there? Again, I would direct the questions. It's not a planning board hearing,
+[00:56:35.780 --> 00:56:39.780]   so the appropriate protocol is to direct your question to the council president
+[00:56:40.980 --> 00:56:45.540]   so i need to ask her a question then she asks the planner again yeah it gets directed to the
+[00:56:45.540 --> 00:56:51.460]   council president uh because the council president it's a council meeting uh that that's the protocol
+[00:56:51.460 --> 00:56:57.060]   that we've adopted that we've utilized uh for anyone who comes up for comment but this is a
+[00:56:57.060 --> 00:57:04.260]   public hearing on an ordinance where you have a presentation by one party and i'm not allowed to
+[00:57:04.260 --> 00:57:11.060]   ask questions? I didn't say that. Again, it's directed to the Council President, right? You want
+[00:57:11.060 --> 00:57:16.020]   to ask a question. The Council President is the one who runs the meeting, and the Council President
+[00:57:16.020 --> 00:57:21.300]   is the one who determines whether or not she'll direct a question directly to the planner to
+[00:57:21.300 --> 00:57:29.060]   answer it. That's the process that we follow. Madam Chairman, can I ask questions directly
+[00:57:29.060 --> 00:57:33.060]   to the planner? Otherwise, we're going to be here for five hours. Well, the thing is this. I think
+[00:57:33.060 --> 00:57:36.720]   what he's trying to establish is what the protocol is if you have multiple
+[00:57:36.720 --> 00:57:40.980]   questions let's start with your first one and move forward I will bring it to
+[00:57:40.980 --> 00:57:45.540]   our planner but I think it's done for a specific legal reason so I have to
+[00:57:45.540 --> 00:57:50.520]   adhere to what our attorney tells us he's our so I'll go to okay so I can
+[00:57:50.520 --> 00:57:54.000]   response and the legal and I'm not trying to bring no no no no I've got it
+[00:57:54.000 --> 00:57:58.620]   we've got a serious issue here and yeah a lot of comments were made we don't know
+[00:57:58.620 --> 00:58:04.560]   why we look at this but we do take it very seriously absolutely and it has nothing to do
+[00:58:04.560 --> 00:58:10.100]   has nothing to do with you it's protocol and we're trying to establish a decorum in our meetings
+[00:58:10.100 --> 00:58:16.000]   and we just want to keep that because we've had situations okay asked where when it wasn't done
+[00:58:16.000 --> 00:58:20.540]   that way things could tend to get out of hand not saying that you're going to do it it's just
+[00:58:20.540 --> 00:58:25.220]   the protocol that we follow well it does impact me and it impacts my client you're up there making
+[00:58:25.220 --> 00:58:29.920]   statements that my client never made an application and never got an approval, resolutions appeared
+[00:58:29.920 --> 00:58:35.640]   out of the air. That is a serious, serious charge, and that didn't happen. My client got actual
+[00:58:35.640 --> 00:58:42.460]   approval to put that insurance card on there. Okay, so you can, again, you can ask the questions,
+[00:58:42.800 --> 00:58:47.220]   direct to the council president, and then she can direct the planner to respond. Okay.
+[00:58:47.220 --> 00:58:54.440]   Just so that it's... Could you ask the planner whether the planner ever talked to the owners of
+[00:58:54.440 --> 00:58:59.600]   property when the time she started to think about a rezoning we're looking at
+[00:58:59.600 --> 00:59:08.680]   this property and declaring it an area in need of or under utilization I have
+[00:59:08.680 --> 00:59:12.560]   not okay can you listen a little louder because they can't hear you I have not
+[00:59:12.560 --> 00:59:17.560]   okay so you did not thank you would you ask the planner if she ever heard of the
+[00:59:17.560 --> 00:59:24.700]   phrase throwing the baby out with the bath water I have have you heard that
+[00:59:24.700 --> 00:59:32.080]   expression okay you have and do you consider basing all of your reports and
+[00:59:32.080 --> 00:59:41.620]   everything on the fact this is going to be a huge warehouse facility no that's
+[00:59:41.620 --> 00:59:47.100]   that's a question again I'm sorry yeah what was the question again I don't
+[00:59:47.100 --> 01:00:02.460]   The question is, is my understanding of what I heard, basically, her main premise is she's scared to death that there's going to be thousands and thousands of square foot of warehousing on this property.
+[01:00:02.460 --> 01:00:13.040]   And that's why she's moving forward to have this ordinance passed to change the zoning and rob my clients of their use of the property.
+[01:00:14.600 --> 01:00:15.920]   Do you understand the question?
+[01:00:17.100 --> 01:00:17.860]   I did.
+[01:00:19.500 --> 01:00:24.100]   I don't think so.
+[01:00:24.100 --> 01:00:45.160]   I don't believe so, because I think the concern is whether, you know, the existing zoning is appropriate for the location with the drastic changes that have happened over the years in the land use patterns surrounding the area.
+[01:00:45.160 --> 01:01:10.340]   It has not so much to do with the current use of the property, but I think my testament presentation talked about the history of the property, the land use surrounding the property, the zoning surrounding the property, and how the land use patterns within Old Bridge, as well as the neighboring town, have changed.
+[01:01:10.340 --> 01:01:29.500]   And how the reasoning is kind of because of the concerns of, you know, this property being changed or the change of use to what is permitted by the SD5 zone currently.
+[01:01:32.760 --> 01:01:36.260]   Are there tractor trailer uses on that property now?
+[01:01:37.120 --> 01:01:45.800]   There's long-term order storage, so there are carrier car trucks coming in currently.
+[01:01:47.240 --> 01:01:59.500]   Did you review the records of the planning board relative to whether the owners of the property got the approval of the township to have the storage on there by IAA?
+[01:02:00.320 --> 01:02:01.200]   Yes, I have.
+[01:02:01.920 --> 01:02:04.980]   And the township limited that storage to 100 acres?
+[01:02:04.980 --> 01:02:06.100]   That is correct.
+[01:02:06.760 --> 01:02:15.100]   Could you tell me what your definition of underutilized is relative to lot 9.11?
+[01:02:15.740 --> 01:02:22.380]   So when I say underutilization, it pertains to the remainder of the property.
+[01:02:22.380 --> 01:02:27.760]   I'm not saying that the one covered by IAA is underutilized.
+[01:02:28.320 --> 01:02:35.660]   But originally, when IAAI came in, it was to store vehicles on the entire property.
+[01:02:36.040 --> 01:02:39.040]   Over the course of time, when they came in front of the ...
+[01:02:40.040 --> 01:02:41.040]   What's wrong with that microphone?
+[01:02:41.040 --> 01:02:42.040]   Gosh.
+[01:02:46.040 --> 01:02:47.040]   Switch them.
+[01:02:49.040 --> 01:02:50.040]   Yeah.
+[01:02:53.040 --> 01:02:58.040]   There were conditions from the original resolution of approval
+[01:02:58.040 --> 01:03:02.040]   that were changed or eliminated, and at one point,
+[01:03:02.040 --> 01:03:14.000]   I believe it was in 2016 or 2017 when the applicant came back in front of the planning board and the planning board restricted the use to be only on 100 acres of the parcel.
+[01:03:14.740 --> 01:03:26.300]   Now, did you take into consideration when you made your determination that's underutilized that the township prevented the client, the owner of that property, from using the balance of it for the IA use?
+[01:03:27.360 --> 01:03:28.440]   Can you repeat the question?
+[01:03:29.640 --> 01:03:34.160]   Did you take into consideration that this property is underutilized
+[01:03:34.160 --> 01:03:41.880]   because the planning board prevented IAA from using the other 100 acres of the property for the permitted use?
+[01:03:42.740 --> 01:03:53.200]   No, because at that time when the planning board limited the IAAI use to 100 acres,
+[01:03:53.200 --> 01:04:02.220]   The presumption was that the remaining 180 acres would continue to be the entertainment facility.
+[01:04:02.400 --> 01:04:07.120]   They would continue with the recreation use as before.
+[01:04:07.400 --> 01:04:15.960]   It restricted it to 100 acres to ensure that when there are events, there is adequate parking on site.
+[01:04:17.020 --> 01:04:30.140]   But over the course of time, there have been uses on the recreational component which have been terminated or are no longer used.
+[01:04:30.960 --> 01:04:40.320]   So the zoning would allow IAA to use the balance of the property if zoning board eliminates that restriction, correct?
+[01:04:40.320 --> 01:04:43.440]   I mean, you would have to go back to the board.
+[01:04:43.700 --> 01:04:51.920]   You have to provide testimony related to the traffic and the use of the property,
+[01:04:52.180 --> 01:04:56.340]   and it would be up to the board to approve or deny it.
+[01:04:56.440 --> 01:04:57.600]   But it's a permitted use, correct?
+[01:04:57.620 --> 01:05:00.900]   It is a permitted use, yes, under the current zoning.
+[01:05:01.480 --> 01:05:01.740]   Correct.
+[01:05:03.880 --> 01:05:09.980]   And that would eliminate your conclusion that the property is underutilized, correct?
+[01:05:10.280 --> 01:05:13.020]   If they started to use those additional 100 acres?
+[01:05:13.700 --> 01:05:25.480]   So, and warehousing isn't the only use permitted for that property, correct?
+[01:05:25.480 --> 01:05:27.320]   That is correct.
+[01:05:27.320 --> 01:05:34.980]   And light industrial uses such as small storage spaces and so forth would not have the same
+[01:05:34.980 --> 01:05:39.380]   traffic issues that you're concerned about if it were built for huge warehouses, correct?
+[01:05:39.380 --> 01:05:43.300]   I mean, I would have to review that application to make that determination.
+[01:05:43.300 --> 01:05:50.900]   But when you made your determination that the property was underutilized, you didn't
+[01:05:50.900 --> 01:05:56.900]   take into consideration the permitted uses under the SD-5 that could be put on there
+[01:05:56.900 --> 01:06:03.520]   and would not harm your or support your concern that there's going to be huge traffic and
+[01:06:03.520 --> 01:06:08.240]   tons of tractor trailers coming to the property, correct?
+[01:06:08.240 --> 01:06:09.240]   Yes.
+[01:06:09.240 --> 01:06:17.240]   What other uses are permitted in the SD-5 that wouldn't result in tons of tractor-trailer traffic coming in?
+[01:06:17.240 --> 01:06:20.240]   I would have to look at the ordinance.
+[01:06:20.240 --> 01:06:25.240]   But you didn't consider that when you came to the conclusion that this ordinance should be passed
+[01:06:25.240 --> 01:06:31.240]   to prevent my client from using the property that they've been using all these years, correct?
+[01:06:31.240 --> 01:06:37.240]   You didn't analyze other uses and the impact of other permitted uses before you came to a conclusion
+[01:06:37.240 --> 01:06:39.360]   that the property is underutilized
+[01:06:39.360 --> 01:06:40.920]   and the zoning had to be changed
+[01:06:40.920 --> 01:06:42.060]   to prevent truck traffic.
+[01:06:43.560 --> 01:06:46.300]   When you formulated the decision
+[01:06:46.300 --> 01:06:47.500]   to do the zone change,
+[01:06:48.260 --> 01:06:50.720]   SD-5 has more than warehousing use.
+[01:06:52.080 --> 01:06:53.700]   And coming to the conclusion
+[01:06:53.700 --> 01:06:55.780]   that changing to the R-120
+[01:06:55.780 --> 01:06:57.460]   would be appropriate,
+[01:06:57.880 --> 01:06:58.880]   were those other uses
+[01:06:58.880 --> 01:07:00.860]   that are permitted under the SD-5,
+[01:07:01.320 --> 01:07:03.280]   did you consider those as well
+[01:07:03.280 --> 01:07:04.820]   in addition to the warehousing?
+[01:07:05.020 --> 01:07:05.440]   Right.
+[01:07:05.760 --> 01:07:06.580]   Correct, Mr. Wisniewski.
+[01:07:06.580 --> 01:07:07.400]   Is that your question?
+[01:07:07.940 --> 01:07:08.320]   Pardon me?
+[01:07:08.360 --> 01:07:09.100]   That's your question?
+[01:07:09.640 --> 01:07:09.740]   Yes.
+[01:07:10.380 --> 01:07:10.800]   I did.
+[01:07:10.880 --> 01:07:21.020]   And as far as I remember, SD5 allows more industrial type of uses, which I fear would have some sort of truck traffic.
+[01:07:21.020 --> 01:07:27.320]   And now you are surrounded by residential properties and residential land uses surrounding it.
+[01:07:27.640 --> 01:07:32.980]   So it just doesn't seem to be sound planning to even continue using that property with SD5.
+[01:07:33.300 --> 01:07:37.640]   And also, remember, when it was recreational use,
+[01:07:37.760 --> 01:07:40.620]   it was a different use in the property.
+[01:07:40.780 --> 01:07:42.340]   It has a different character nature.
+[01:07:42.880 --> 01:07:44.400]   It has different impact.
+[01:07:45.020 --> 01:07:51.480]   When IAAI came and continued to stay there long-term,
+[01:07:51.480 --> 01:07:56.080]   it kind of changed the use more to do with industrial type of use.
+[01:07:56.200 --> 01:07:58.220]   So the use has been changing.
+[01:07:59.920 --> 01:08:01.540]   What was there first?
+[01:08:02.460 --> 01:08:05.380]   The airport or the housing in Manalapun?
+[01:08:05.880 --> 01:08:06.840]   The airport.
+[01:08:08.040 --> 01:08:11.000]   And housing in Manalapun came around 1995.
+[01:08:12.220 --> 01:08:18.500]   And I don't know, any members of the township council here around when that happened
+[01:08:18.500 --> 01:08:22.380]   and all the flack you took because residences were built next to the airport?
+[01:08:24.640 --> 01:08:25.320]   Pardon me?
+[01:08:25.920 --> 01:08:26.880]   It's not our town.
+[01:08:27.400 --> 01:08:28.180]   I understand that.
+[01:08:28.460 --> 01:08:31.660]   But my understanding is they still came here because the airport was here
+[01:08:31.660 --> 01:08:39.620]   And I understand maybe I'm wrong, but there was even litigation by those residents against this township because of the airport.
+[01:08:40.460 --> 01:08:41.800]   Is that not accurate?
+[01:08:42.780 --> 01:08:43.640]   Was it before your time?
+[01:08:44.340 --> 01:08:44.540]   Okay.
+[01:08:45.460 --> 01:08:46.220]   All right.
+[01:08:46.600 --> 01:08:46.900]   Okay.
+[01:08:47.000 --> 01:08:47.780]   Just a little.
+[01:08:48.220 --> 01:08:48.940]   Okay, fine.
+[01:08:49.200 --> 01:08:49.380]   Okay.
+[01:08:50.760 --> 01:08:51.480]   All right.
+[01:08:52.180 --> 01:08:53.840]   Back to my first question.
+[01:08:53.840 --> 01:09:01.780]   What definition of underutilized was used to analyze Lot 9.11?
+[01:09:04.000 --> 01:09:10.400]   I didn't really go by a definition because, I mean, out of the 280 acres,
+[01:09:10.600 --> 01:09:16.840]   if 100 acres is occupied by IAAI, so roughly 25 to 30 percent is used,
+[01:09:16.840 --> 01:09:27.060]   and the remainder. I know that the drag racing and summer national events and many activities
+[01:09:27.060 --> 01:09:33.100]   have been terminated. There is clear underutilization and especially because even the
+[01:09:33.100 --> 01:09:42.000]   ones that are operated are seasonal. So you have roughly 200 acres that is not utilized as much.
+[01:09:42.000 --> 01:09:50.060]   as much. What's the definite of underutilized? That's a statement in your report. It is part
+[01:09:50.060 --> 01:09:55.820]   of the municipal land use law. It is part of the redevelopment law. How do you define underutilized
+[01:09:55.820 --> 01:10:01.960]   and how did you use that definition in saying lot 9.11 is underutilized? I don't have it in
+[01:10:01.960 --> 01:10:08.220]   front of me. Pardon me? You don't have a definition? Yep. Okay. What studies and criteria were used
+[01:10:08.220 --> 01:10:12.600]   and what facts were used to determine that lot 9.1 is underutilized?
+[01:10:13.500 --> 01:10:14.700]   I don't have that.
+[01:10:15.480 --> 01:10:19.320]   I think where I'm getting a little confused,
+[01:10:19.420 --> 01:10:21.340]   and I need directions from our attorney,
+[01:10:21.880 --> 01:10:28.220]   is I don't think the basis of rezoning was purely underutilization.
+[01:10:28.980 --> 01:10:34.680]   And my presentation did mention that the site is underutilized
+[01:10:34.680 --> 01:10:36.040]   and the use has changed,
+[01:10:36.040 --> 01:10:56.200]   But the basis of rezoning was that this location, it could be any property, but this area does not have the infrastructure to support industrial type of uses or the uses that are permitted by SD5 zone.
+[01:10:56.200 --> 01:11:06.480]   and this area has always been residential or farmland and when it was a recreation use it was
+[01:11:06.480 --> 01:11:12.300]   different but when there have been discussions I know the property owner has reached out to the
+[01:11:12.300 --> 01:11:18.420]   zoning office officer asking for what can be done on the property he has asked about warehousing
+[01:11:18.420 --> 01:11:25.260]   clearly there are signs that there is some sort of vision or in the property owner's mind to
+[01:11:25.260 --> 01:11:33.900]   change the use and you know warehousing industrial commercial heavy commercial uses uh the
+[01:11:33.900 --> 01:11:40.940]   infrastructure isn't there to support it and especially with environmental constraints it is
+[01:11:40.940 --> 01:11:46.380]   difficult to even add on to the infrastructure because when we wrote other redevelopment plans
+[01:11:46.380 --> 01:11:52.220]   there wasn't adequate infrastructure would be ensured that there was or the developer was
+[01:11:52.220 --> 01:11:58.260]   committed to adding those improvements here there is no room for such
+[01:11:58.260 --> 01:12:02.540]   improvements what improvements are you talking about that there's no room for
+[01:12:02.540 --> 01:12:07.460]   Joe would be widening improvements roadway widening improvements like I said
+[01:12:07.460 --> 01:12:15.680]   before in my presentation the vision or the master plan had recommended that
+[01:12:15.680 --> 01:12:21.900]   English Town Road be 80 feet wide right now it's somewhere between 30 to 40
+[01:12:21.900 --> 01:12:28.300]   feet. We did have some preliminary discussions with the county where the county had, because
+[01:12:28.300 --> 01:12:35.580]   obviously Old Bridge English Town Road is a county road, so the county did mention that there are
+[01:12:35.580 --> 01:12:44.680]   constraints and widening may be difficult. Difficult? Yes. But not impossible? In certain instances,
+[01:12:44.860 --> 01:12:50.120]   it would be impossible if there are constraints. If there are constraints. Yes, which there are.
+[01:12:50.120 --> 01:12:53.180]   Report that you were reading from, when was that prepared?
+[01:12:56.360 --> 01:12:57.060]   This one?
+[01:12:57.900 --> 01:12:59.220]   Whatever you were referring to.
+[01:12:59.360 --> 01:12:59.960]   Yes, today.
+[01:13:00.380 --> 01:13:00.620]   Today?
+[01:13:00.900 --> 01:13:01.160]   Yes.
+[01:13:01.940 --> 01:13:05.460]   So when was that information given to the planning board?
+[01:13:05.560 --> 01:13:07.860]   All the information you put in your report today,
+[01:13:08.240 --> 01:13:09.980]   when was that given to the planning board
+[01:13:09.980 --> 01:13:14.980]   so that they could then evaluate the re-examination?
+[01:13:15.580 --> 01:13:17.400]   Did they have all those facts in front of them then?
+[01:13:18.060 --> 01:13:20.960]   I made a presentation in front of the planning board.
+[01:13:21.260 --> 01:13:22.660]   About the re-examination?
+[01:13:22.940 --> 01:13:24.280]   About the re-examination.
+[01:13:25.700 --> 01:13:30.840]   And all those facts that you have in your written report today, you gave to them verbally?
+[01:13:31.260 --> 01:13:31.600]   Yes.
+[01:13:32.080 --> 01:13:35.900]   And why weren't that reflected in any of the minutes of the planning board?
+[01:13:39.980 --> 01:13:43.240]   We don't have a court reporter when I make presentations.
+[01:13:43.240 --> 01:13:44.480]   I mean
+[01:13:44.480 --> 01:13:49.080]   I don't know
+[01:13:49.080 --> 01:13:50.360]   I don't know
+[01:13:50.360 --> 01:13:52.540]   but we have our meetings on YouTube
+[01:13:52.540 --> 01:13:54.260]   so there is record
+[01:13:54.260 --> 01:13:56.360]   and did you
+[01:13:56.360 --> 01:13:58.660]   you said you never talked to the owners of the property
+[01:13:58.660 --> 01:14:00.720]   about any of this over the last couple years
+[01:14:00.720 --> 01:14:02.400]   at least since you've been a planner
+[01:14:02.400 --> 01:14:04.940]   about their current uses, the past uses
+[01:14:04.940 --> 01:14:06.320]   or the future uses
+[01:14:06.320 --> 01:14:08.660]   so I take it you never told them
+[01:14:08.660 --> 01:14:10.620]   that you were going to be talking about their property
+[01:14:10.620 --> 01:14:11.660]   before the planning board
+[01:14:11.660 --> 01:14:13.160]   I have not
+[01:14:13.160 --> 01:14:17.920]   Nor is it required, pursuant to Ms. Volanis.
+[01:14:17.920 --> 01:14:22.440]   I understand that, but if you're looking to do good planning, you normally, especially
+[01:14:22.440 --> 01:14:25.480]   So, you made the point, it's not required, so I
+[01:14:25.480 --> 01:14:27.120]   I understand that, but I want to respond to
+[01:14:27.120 --> 01:14:30.240]   Your inference is, is that it's required, but it's not required.
+[01:14:30.240 --> 01:14:31.880]   No, I agree, it's not required.
+[01:14:31.880 --> 01:14:38.720]   And frankly, in many times, in most instances, when municipalities do master plan, re-exam,
+[01:14:38.720 --> 01:14:43.600]   reviews or updated uh they don't speak to the property owners because it's the township's
+[01:14:43.600 --> 01:14:48.880]   vision it's the township's goals what the township wants to do right i understand that is your
+[01:14:48.880 --> 01:14:54.880]   position no that's that's my experience you tell your no that's experience because most of the time
+[01:14:54.880 --> 01:15:00.480]   if you i mean you reach out to a property owner right property owner you know may not like what
+[01:15:00.480 --> 01:15:04.640]   you're going to do so you know you're looking at the overall plan i mean you know master plans are
+[01:15:04.640 --> 01:15:10.520]   goals and objectives, you set it up. So it's not unusual that a planner, a municipal
+[01:15:10.520 --> 01:15:15.080]   planner, not contact property owners when they do re-exams or, you know, updates
+[01:15:15.080 --> 01:15:18.440]   the master plans. I understand that. My experience is completely contrary. I've been
+[01:15:18.440 --> 01:15:22.100]   practicing law for 57 years. I probably look like I've been doing it longer, but
+[01:15:22.100 --> 01:15:26.060]   in any event, my experience is government's a lot more friendly to their
+[01:15:26.060 --> 01:15:30.860]   taxpayers and property owners, and especially when you're talking, and Ms.
+[01:15:30.860 --> 01:15:39.000]   salon the property is 255 acres not 280 acres you're relying on a bad tax record but it's only
+[01:15:39.000 --> 01:15:45.400]   255 acres of their zoned sd5 but normally there's an engagement with someone that has that much
+[01:15:45.400 --> 01:15:51.480]   property uh in the whole process to get the facts right and to talk about what their vision is for
+[01:15:51.480 --> 01:15:56.540]   the use and so forth instead of just throwing it out all your and i'm saying throwing out the baby
+[01:15:56.540 --> 01:15:59.840]   with the bath water because you're afraid of warehouses you're throwing out the whole zone
+[01:15:59.840 --> 01:16:03.280]   taking all my client's property rights away
+[01:16:03.280 --> 01:16:05.380]   without even engaging and talking with them.
+[01:16:06.360 --> 01:16:09.820]   It just doesn't make any sense from a good government standpoint,
+[01:16:10.080 --> 01:16:11.680]   even from a compassionate standpoint.
+[01:16:12.340 --> 01:16:14.740]   And here we're getting a lot of facts that aren't true
+[01:16:14.740 --> 01:16:19.520]   and a lot of scare tactics out there on those things,
+[01:16:19.580 --> 01:16:21.020]   and the board still controls it.
+[01:16:21.720 --> 01:16:23.220]   Let me ask Ms. Juan.
+[01:16:23.820 --> 01:16:26.960]   How many site plan have you been through
+[01:16:26.960 --> 01:16:33.740]   where the developer of the property as part of their site plan on the big things puts in the
+[01:16:33.740 --> 01:16:43.860]   infrastructure that's needed and does road widening if it's needed. And also maybe I don't know how
+[01:16:43.860 --> 01:16:51.340]   much later but and also under the law you can't deny an application because of traffic and the
+[01:16:51.340 --> 01:16:56.580]   road system's not sufficient. It's up to government to provide the road systems but you know
+[01:16:56.580 --> 01:17:01.380]   municipalities now sort of twist the arm of the developer to do it and to pay for it,
+[01:17:01.380 --> 01:17:07.060]   but the fact that there's the road doesn't exist today and development comes along, I mean this,
+[01:17:07.940 --> 01:17:15.460]   who developed this building? Who developed these parking lots? I know I think, I think there's an
+[01:17:15.460 --> 01:17:21.220]   acknowledgement of that, but again I think the the gist of the of the presentation and
+[01:17:21.220 --> 01:17:28.100]   and the justification is again it's looking at the existing land uses uh that exists what's there
+[01:17:28.100 --> 01:17:33.780]   now uh what could be built there in the future and the compatibility of that use in that location
+[01:17:33.780 --> 01:17:38.900]   the infrastructure sure look uh i think uh you know vena can confirm that
+[01:17:40.020 --> 01:17:46.420]   off-site improvements are done all the time right uh but um i think the point is is that when
+[01:17:46.420 --> 01:17:53.500]   Knowing the history of those roads, what's there, and, again, knowing what could be built,
+[01:17:54.420 --> 01:17:55.920]   you know, you have to think ahead.
+[01:17:56.080 --> 01:18:00.840]   And I think you plan and anticipate that while there might be some improvements made,
+[01:18:01.240 --> 01:18:04.540]   there are others that could not be made or would not be made,
+[01:18:04.940 --> 01:18:09.840]   and then you have to make your, you know, your best estimate based upon the information you have.
+[01:18:09.840 --> 01:18:15.460]   But you didn't have sufficient information because there was no dialogue to find out what the property owner
+[01:18:15.460 --> 01:18:17.480]   could do with the property, how they could
+[01:18:17.480 --> 01:18:18.920]   handle these problems after a diet.
+[01:18:19.520 --> 01:18:21.540]   We'd all be living in teepees if we had
+[01:18:21.540 --> 01:18:22.480]   government. I don't think
+[01:18:22.480 --> 01:18:25.420]   the property owner even knows what
+[01:18:25.420 --> 01:18:26.820]   the extent of those would be, right?
+[01:18:27.040 --> 01:18:29.320]   It wouldn't be fair to the property owner.
+[01:18:29.620 --> 01:18:31.500]   They wouldn't know what would be required or not
+[01:18:31.500 --> 01:18:33.020]   required. Certainly could.
+[01:18:33.560 --> 01:18:35.660]   This property owner had it under agreement
+[01:18:35.660 --> 01:18:37.440]   with somebody to
+[01:18:37.440 --> 01:18:39.480]   use it for warehouses. Relative to
+[01:18:39.480 --> 01:18:41.440]   all site improvements, they wouldn't know what those
+[01:18:41.440 --> 01:18:43.420]   were. Yes, but you
+[01:18:43.420 --> 01:18:45.440]   hire professionals
+[01:18:45.440 --> 01:18:52.360]   I understand that, but again, so let's just stick to the ordinance and the question relative
+[01:18:52.360 --> 01:18:53.360]   to the ordinance.
+[01:18:53.360 --> 01:18:54.360]   I am sticking to the ordinance.
+[01:18:54.360 --> 01:18:58.920]   I'm sticking to the fact that an ordinance has been introduced without sufficient investigation,
+[01:18:58.920 --> 01:19:04.020]   without sufficient study based upon one individual, and then you're also saying we don't know
+[01:19:04.020 --> 01:19:05.020]   what happened.
+[01:19:05.020 --> 01:19:06.020]   They're doing things illegally.
+[01:19:06.020 --> 01:19:08.840]   They get resolutions that pop out of the sky.
+[01:19:08.840 --> 01:19:10.940]   I didn't say they're doing things illegally.
+[01:19:10.940 --> 01:19:16.260]   I'm saying from what was presented to me, there were resolutions that were apparently
+[01:19:16.260 --> 01:19:21.080]   adopted, and there did not appear to be that they were discussion items on the planning
+[01:19:21.080 --> 01:19:25.480]   board, and there did not appear to be notice provided.
+[01:19:25.480 --> 01:19:26.480]   That's all I'm saying.
+[01:19:26.480 --> 01:19:32.700]   What notice would have needed if it's a permitted use and there's no variances, you don't necessarily
+[01:19:32.700 --> 01:19:34.080]   need to have notice?
+[01:19:34.080 --> 01:19:40.260]   Again, I'm just citing facts that I know that were provided to me.
+[01:19:40.260 --> 01:19:44.340]   the Planning Board Attorney, right? All I'm just saying is that's something that
+[01:19:44.340 --> 01:19:48.660]   happened in the past. Everyone knows what the use is there now and it's been
+[01:19:48.660 --> 01:19:52.920]   stored that for long for the storage and that went through an approval process.
+[01:19:52.920 --> 01:19:56.580]   There are other things that happened subsequent to that I was relaying that.
+[01:19:56.580 --> 01:20:02.040]   That has nothing to do relative to the presentation by the planner and the
+[01:20:02.040 --> 01:20:06.360]   reason for the the rezoning. I think it does because she's using the term
+[01:20:06.360 --> 01:20:10.080]   underutilized and that's why she started the whole process. She came to that
+[01:20:10.080 --> 01:20:14.220]   conclusion and it's underutilized. Yeah, it could be utilized for another hundred
+[01:20:14.220 --> 01:20:20.400]   acres. Mark, I just have a question. We're talking 255 acres. Did I hear Mr.
+[01:20:20.400 --> 01:20:26.100]   Wisniewski saying that there was the property owner had a contract with a
+[01:20:26.100 --> 01:20:31.500]   developer for warehousing? Did I hear that? That's what he said. At one point in
+[01:20:31.500 --> 01:20:36.060]   time they were looking at that so that developer did the whole study. I don't
+[01:20:36.060 --> 01:20:40.200]   know why it didn't go through, but that developer did a study of what
+[01:20:40.200 --> 01:20:43.320]   infrastructure would be needed, would they have to do where, and so forth. No, it
+[01:20:43.320 --> 01:20:46.620]   never, I understand it never got to the township, but I'm just responding to your
+[01:20:46.620 --> 01:20:53.040]   question. Yes, the property owner does know, and most property owners that are
+[01:20:53.040 --> 01:21:01.720]   developing their property, other than housing on three acres, let's get to that.
+[01:21:01.720 --> 01:21:07.220]   what studies were so so right relative to that potential contract or
+[01:21:07.220 --> 01:21:11.480]   development that the township was contacted by the county on that by the
+[01:21:11.480 --> 01:21:16.000]   county the county notify contacted the township so there was information
+[01:21:16.000 --> 01:21:20.500]   provided to the township relative to that and concerns expressed by the
+[01:21:20.500 --> 01:21:25.920]   county on the county roads we can talk to that but it wasn't again this wasn't
+[01:21:25.920 --> 01:21:31.000]   done in a vacuum so obviously a development of that magnitude you're
+[01:21:31.000 --> 01:21:35.060]   using utilizing county roads the county did notify the township pay this is out
+[01:21:35.060 --> 01:21:38.860]   there right and I'm just responding your thing that developer operator wouldn't
+[01:21:38.860 --> 01:21:41.140]   know whether they had to put an improvement so I was just responding
+[01:21:41.140 --> 01:21:46.260]   absolutely they do and and I was part of those meetings I did hear the
+[01:21:46.260 --> 01:21:50.500]   county's concerns I did hear the improvements they were asking for and
+[01:21:50.500 --> 01:21:55.800]   their emphasis on road widening it ended at a point where the developer was
+[01:21:55.800 --> 01:22:02.560]   supposed to go back and investigate and see if road widening was even an option
+[01:22:02.560 --> 01:22:07.240]   at that meeting itself the county had mentioned about the constraints on
+[01:22:07.240 --> 01:22:13.180]   English Town Road the constraints on Texas Road and that Texas Road widening
+[01:22:13.180 --> 01:22:18.480]   not being a viable option with English Town Road too they had serious concerns
+[01:22:18.480 --> 01:22:22.920]   because of the constraints especially where improvements were being suggested
+[01:22:22.920 --> 01:22:33.900]   so I was a part of this that was the proposal that was put forward I
+[01:22:33.900 --> 01:22:36.820]   understand that but I'm just saying there's more uses that can be put on
+[01:22:36.820 --> 01:22:41.100]   there that don't involve all of that but the prop owner did not come with those
+[01:22:41.100 --> 01:22:51.780]   uses the ask was for which was later reduced to 1.5 million square feet what
+[01:22:51.780 --> 01:22:58.740]   with AIIA to remain on the site I understand that but I'm just saying so
+[01:22:58.740 --> 01:23:01.560]   now you're taking the zoning away because there was going to be big
+[01:23:01.560 --> 01:23:06.020]   warehouses and trucks and now was even pared back let me ask this question what
+[01:23:06.020 --> 01:23:13.320]   studies were conducted and who was consulted on the liability of our 120
+[01:23:13.320 --> 01:23:20.220]   uses you're rezoning this 255 acres to but that it's going to get developed at
+[01:23:20.220 --> 01:23:27.720]   are 120. These 255 acres now will get developed as one house every three acres. Let me ask this also
+[01:23:27.720 --> 01:23:32.620]   at the same time. Who in their right mind would want to put up a house next to the airport? So again,
+[01:23:32.720 --> 01:23:37.960]   you can ask a question, but you don't have to be derogatory in your question, right? So, so I, you
+[01:23:37.960 --> 01:23:42.020]   know. Okay, I'm sorry, I didn't mean. That's not appropriate. I mean, you have a question, it's a
+[01:23:42.020 --> 01:23:46.500]   public hearing. You want to ask a question, that's fine. There's no need to be derogatory. I didn't,
+[01:23:46.500 --> 01:23:51.060]   i didn't think i was being derogatory i was asking the question so so it's a simple question
+[01:23:52.740 --> 01:23:57.700]   and mr wiskunowski i know that when you had called me you had asked me the same question
+[01:23:58.340 --> 01:24:05.300]   but again the property 50 of the property already is covered by the airport hazard area zone
+[01:24:05.940 --> 01:24:14.500]   the only residential use permitted is has a three acre minimum lot size the same airport hazard area
+[01:24:14.500 --> 01:24:21.620]   zone overlay is also on Manalapun's side of the property. Manalapun has developed their area,
+[01:24:21.720 --> 01:24:30.860]   although it allows 40,000 square feet as a minimum lot size, and if a developer opts for a cluster
+[01:24:30.860 --> 01:24:38.420]   zoning option, you could develop 20,000 minimum lot size. They did proceed with the airport hazard
+[01:24:38.420 --> 01:24:45.380]   area overlay zone standards, which was 3 million square feet. So I know you had asked me that who
+[01:24:45.380 --> 01:24:51.980]   in the right mind would rezone the property to 3 million square feet, but you have a property that
+[01:24:51.980 --> 01:25:00.200]   has an overlay that restricts you to residential use with a minimum of 3 acres. I think it's a
+[01:25:00.200 --> 01:25:06.740]   no-brainer there. No, that's not accurate. You're surrounded by R12. I have so many reasons. Your
+[01:25:06.740 --> 01:25:14.120]   properties surrounded by our 120 zone you have 50% of the properties covered by
+[01:25:14.120 --> 01:25:20.480]   airport hazard area overlay that again limits it to three acre minimum only for
+[01:25:20.480 --> 01:25:25.220]   residential you can do commercial and that's what I'm saying you're taking
+[01:25:25.220 --> 01:25:32.240]   away this property owners right to put commercial on the balance of that 255
+[01:25:32.240 --> 01:25:36.580]   acres that's what you're stealing from my client the right to put commercial on
+[01:25:36.580 --> 01:25:41.700]   that is all right so again we understand that so it's not a debate so we just it is a big debate i
+[01:25:41.700 --> 01:25:46.100]   understand but now it's not the time to have the debate oh it is no no you're having you want to
+[01:25:46.100 --> 01:25:50.660]   ask questions you can ask the question it's a public hearing other people may need want to
+[01:25:50.660 --> 01:25:55.620]   want to ask questions for a public hearing we can't be here all night so just and just present
+[01:25:55.620 --> 01:26:05.940]   your your question no i i respectfully disagree the fact that she said it's restricted to
+[01:26:05.940 --> 01:26:11.220]   to residential because it's next to an airport, and it has to be one through three acres.
+[01:26:11.220 --> 01:26:13.520]   That is not a fact.
+[01:26:13.520 --> 01:26:19.500]   The law is that you can have, as long as you're not in the overlay zone of the airport, you
+[01:26:19.500 --> 01:26:21.040]   can have commercial uses.
+[01:26:21.040 --> 01:26:25.380]   If you're going to have residential uses, yes, then it's restricted to one every three
+[01:26:25.380 --> 01:26:26.380]   acres.
+[01:26:26.380 --> 01:26:27.380]   Right, and that's what the zoning says.
+[01:26:27.380 --> 01:26:33.880]   Okay, and my question is, who in the right mind will buy a house next to the airport,
+[01:26:33.880 --> 01:26:41.640]   And especially a three-acre lot and spend, you know, three-acre lot, you've got to put bigger houses on it and so forth.
+[01:26:41.900 --> 01:26:42.780]   Who's going to do that?
+[01:26:45.120 --> 01:26:46.420]   Okay, let me ask this question.
+[01:26:46.420 --> 01:26:47.880]   It's a hypothetical.
+[01:26:48.060 --> 01:26:49.140]   No, it isn't a hypothetical.
+[01:26:49.380 --> 01:26:52.320]   I'm asking her what studies she did.
+[01:26:52.320 --> 01:26:53.260]   That's a different question.
+[01:26:53.500 --> 01:27:04.320]   What studies did she do to confirm the viability of using the rest of this land for R-120 housing?
+[01:27:04.440 --> 01:27:09.660]   What studies, and to come to the conclusion that R-120 is the most appropriate use for that property?
+[01:27:15.560 --> 01:27:16.520]   Answer that, Avina.
+[01:27:17.940 --> 01:27:19.060]   I missed that.
+[01:27:19.500 --> 01:27:21.040]   Yeah, he's reiterating his question.
+[01:27:21.180 --> 01:27:24.960]   Did you perform any studies independent of your review
+[01:27:24.960 --> 01:27:29.040]   and in the report to indicate that the R-120 was appropriate?
+[01:27:29.300 --> 01:27:30.380]   How did you come to that conclusion?
+[01:27:30.840 --> 01:27:31.640]   No, I haven't.
+[01:27:32.480 --> 01:27:34.420]   I just wanted to bring one point,
+[01:27:34.600 --> 01:27:36.520]   and I did briefly talk about it.
+[01:27:36.820 --> 01:27:39.540]   When I joined in in 2018,
+[01:27:39.540 --> 01:27:42.000]   there was a request for auction sales,
+[01:27:42.220 --> 01:27:48.860]   and I had done a memo which was copied to Mr. Stake at that time,
+[01:27:48.940 --> 01:27:50.260]   Peter Stake, who was the planner.
+[01:27:51.180 --> 01:27:58.480]   think representing the Knapp brothers and also prior to me Nicole had done a
+[01:27:58.480 --> 01:28:05.940]   detailed study beginning of 2018 which which had enumerated what happened
+[01:28:05.940 --> 01:28:11.860]   actually it Nicole's memo had details on what really happened at the planning
+[01:28:11.860 --> 01:28:17.140]   board that there were no notices sent out the property owner was notified of
+[01:28:17.140 --> 01:28:24.520]   of what went on. And there was a lot of back and forth on the auction sales itself. And eventually
+[01:28:24.520 --> 01:28:30.300]   it faded out. I didn't hear after my letter went out. I didn't hear back for the longest time. And
+[01:28:30.300 --> 01:28:37.360]   then we found out later that they were conducting auctions, auction sales at the site. So it's not
+[01:28:37.360 --> 01:28:43.100]   true that the property owner was not informed that we were investigating and we were trying to
+[01:28:43.100 --> 01:28:46.680]   find out more information on the current use of the property.
+[01:28:48.060 --> 01:28:49.100]   When was this?
+[01:28:49.960 --> 01:28:50.480]   2018.
+[01:28:51.840 --> 01:28:54.780]   We're talking about a master plan re-examination
+[01:28:54.780 --> 01:28:57.440]   made in April 2022.
+[01:28:57.760 --> 01:29:02.280]   You're talking about a letter that went to the property owner in 2018
+[01:29:02.280 --> 01:29:05.820]   based on the use that is currently existing on the site.
+[01:29:06.700 --> 01:29:11.820]   IAAI came in for informal, or the property owner came in for informal discussions
+[01:29:12.420 --> 01:29:16.320]   in front of the planning board for a temporary use that came in 2013.
+[01:29:17.040 --> 01:29:22.780]   Subsequent to that, there were two other hearings in front of, informal hearings in front of it.
+[01:29:23.100 --> 01:29:26.560]   This was a temporary condition that has been expanded on the site.
+[01:29:27.040 --> 01:29:33.700]   A letter went out in 2018 detailing all the events that had occurred since 2013 by myself.
+[01:29:34.600 --> 01:29:40.500]   Later on, a planner from either IAAI or the property owner,
+[01:29:40.500 --> 01:29:43.800]   both of which have been copied along with their engineer,
+[01:29:44.560 --> 01:29:47.540]   that their use is expanding, that it is not what was approved,
+[01:29:47.620 --> 01:29:49.880]   that they need to come in for a D1 use variance.
+[01:29:50.260 --> 01:29:53.720]   After Vina came, she used her expertise as a planner
+[01:29:53.720 --> 01:29:57.920]   to write to the planner for the property owner
+[01:29:57.920 --> 01:30:01.080]   indicating the same, agreeing with my assumptions.
+[01:30:01.740 --> 01:30:05.020]   So the fact that the property owner did not know
+[01:30:05.020 --> 01:30:09.040]   that IAAI was an issue on site is not a true statement.
+[01:30:09.040 --> 01:30:19.180]   In addition, the traffic that comes off of IAAI is not what was depicted or expressed in front of the planning board.
+[01:30:19.920 --> 01:30:21.380]   I was not there for all the meetings.
+[01:30:21.880 --> 01:30:25.560]   These informal discussions happened before my time with the township,
+[01:30:25.700 --> 01:30:28.400]   but when they continued as informal discussions,
+[01:30:28.600 --> 01:30:33.080]   they were here under the auspice of our township planner, Sam Rizzo, at the time,
+[01:30:33.540 --> 01:30:35.500]   and he had expressed concerns.
+[01:30:35.500 --> 01:30:40.800]   our township assistant township engineer Pinder Small had sent letters so
+[01:30:40.800 --> 01:30:46.300]   certainly I believe that probably the applicant the property owner has not
+[01:30:46.300 --> 01:30:49.960]   shared these documents with more than happy to if you call me tomorrow I will
+[01:30:49.960 --> 01:30:59.560]   share the information with you sure I apologize Nicole Shapiro director of
+[01:30:59.560 --> 01:31:06.120]   community development and township engineer again so again get me I just
+[01:31:06.120 --> 01:31:10.120]   want to add one more thing that when going through the resolutions I had also
+[01:31:10.120 --> 01:31:14.920]   verified there was no traffic expert there was no traffic testimony that was
+[01:31:14.920 --> 01:31:20.320]   provided because in 2013 when they came in front of the board it was only for
+[01:31:20.320 --> 01:31:27.120]   temporary use and it was post the excuse was that insurance companies needed a
+[01:31:27.120 --> 01:31:32.560]   place to store damaged vehicles post Superstorm Sandy. So there was no
+[01:31:32.560 --> 01:31:38.180]   traffic expert who presented any traffic data at that hearing.
+[01:31:38.180 --> 01:31:45.540]   Subsequent to that, the property owner and IAA came in and got the
+[01:31:45.540 --> 01:31:51.600]   approval of the Planning Board to use it. And 12 months a year, the
+[01:31:51.600 --> 01:31:56.460]   resolution will authorize 12 months a year, but it was restricted to 100 acres.
+[01:31:56.460 --> 01:32:00.860]   I mean correct that is correct, but I'm not sure if that is
+[01:32:01.980 --> 01:32:06.960]   That's a question for mark because none of these presentations were noticed
+[01:32:07.280 --> 01:32:10.520]   They came in for an informal discussion
+[01:32:10.520 --> 01:32:16.460]   There was a presentation made at the planning board for it to be a legal action
+[01:32:16.900 --> 01:32:20.980]   It has to be noticed none of these changes were
+[01:32:21.620 --> 01:32:24.620]   Legally presented in my opinion, but I would leave it to mark
+[01:32:25.140 --> 01:32:28.380]   Why would they have to be noticed if it's a permitted use?
+[01:32:29.640 --> 01:32:37.820]   You're changing the resolution of approval. You're changing the conditions of approval on an approved resolution.
+[01:32:37.820 --> 01:32:43.860]   Why would you not come back? You are changing the site plan. Why would you not come back?
+[01:32:44.260 --> 01:32:50.800]   I'm saying why do you need notice? You don't need notice if it's an amended site plan. You need to notice it.
+[01:32:51.180 --> 01:32:53.080]   It's an amended site plan.
+[01:32:53.080 --> 01:32:54.800]   Right, so let's get back to the ordinance, right?
+[01:32:54.800 --> 01:32:56.100]   This is a public hearing, the ordinance.
+[01:32:56.100 --> 01:32:57.100]   All right.
+[01:32:57.100 --> 01:32:58.600]   Do you have any more questions relative to the ordinance?
+[01:32:58.600 --> 01:32:59.600]   Yes.
+[01:32:59.600 --> 01:33:00.600]   All right.
+[01:33:00.600 --> 01:33:01.600]   We have to move on.
+[01:33:01.600 --> 01:33:02.600]   Okay.
+[01:33:02.600 --> 01:33:08.980]   So your testimony was you did not do any studies to determine whether R 120 would be viable
+[01:33:08.980 --> 01:33:10.860]   on this land, correct?
+[01:33:10.860 --> 01:33:13.860]   That is correct.
+[01:33:13.860 --> 01:33:25.960]   Did you do any studies why the existing 133 to 140 acres of R120 around this property is not used?
+[01:33:27.400 --> 01:33:28.000]   Nope.
+[01:33:28.540 --> 01:33:33.480]   So you're basing your testimony that it's consistent with the land uses around.
+[01:33:34.560 --> 01:33:42.240]   It really should be it's consistent with the zoning because there are no residential land uses except an isolated house here and there, correct?
+[01:33:42.240 --> 01:33:42.920]   That's not true.
+[01:33:43.020 --> 01:33:45.000]   There are residences on Pension Road.
+[01:33:45.140 --> 01:33:47.180]   There are residences on English Town Road.
+[01:33:47.940 --> 01:33:53.100]   We do have a pending application for one of the neighboring properties.
+[01:33:53.280 --> 01:33:54.400]   If not, they have filed it.
+[01:33:54.480 --> 01:34:00.200]   They have come in for a residential neighboring property.
+[01:34:01.060 --> 01:34:01.620]   So there are.
+[01:34:02.680 --> 01:34:03.760]   So you disagree.
+[01:34:03.760 --> 01:34:11.180]   How far away are those residentials from the R-120 lands owned by the NAP entities?
+[01:34:13.020 --> 01:34:15.020]   For me
+[01:34:16.800 --> 01:34:23.960]   It's right next to the property how many houses would be built right next to the SD 5 lands I
+[01:34:25.860 --> 01:34:27.860]   Haven't calculated that
+[01:34:28.140 --> 01:34:33.280]   None of these houses you're talking about are abutting the SD 5 lands, correct
+[01:34:35.020 --> 01:34:38.640]   They are they are there is our 120
+[01:34:39.600 --> 01:34:45.080]   Surrounding the property there are a few properties. I know I'm aware that there are a few properties
+[01:34:45.500 --> 01:34:52.100]   Owned by the same property owner which are in the R20 zone or 120 or 120 zone. Sorry
+[01:34:52.100 --> 01:34:54.100]   And are those property owners the NAPS?
+[01:34:56.100 --> 01:35:02.180]   Do you know what they then are the property owners the NAPS? Yes, they are. Okay some of them and they're not used
+[01:35:02.280 --> 01:35:09.220]   There's what three houses on those hundred and forty acres. They are not used because they were used for staging and parking
+[01:35:09.220 --> 01:35:14.660]   trucks at one point there was a notice of violation that was issued by the zoning office
+[01:35:16.020 --> 01:35:23.860]   are you aware that representatives of the township told the naps they are the township doesn't want
+[01:35:23.860 --> 01:35:28.900]   residential on this property and i think some people in this room told the naps that that there
+[01:35:28.900 --> 01:35:33.700]   was not going to be residential on that property the town's saving it for commercial and that's why
+[01:35:33.700 --> 01:35:39.140]   the naps didn't pursue residential no I'm not aware of that no not aware of that okay
+[01:35:47.460 --> 01:35:55.860]   so no study was done to determine whether the R120 lands surrounding this lot 911
+[01:35:57.060 --> 01:36:02.180]   are underutilized or utilized correct that is correct right pardon me I was going to say no
+[01:36:02.180 --> 01:36:07.920]   No separate study was done.
+[01:36:07.920 --> 01:36:13.540]   And were any studies done on why most of the R-20 lands in this whole area --
+[01:36:13.540 --> 01:36:14.540]   R-120.
+[01:36:14.540 --> 01:36:17.180]   R-120 are not utilized?
+[01:36:17.180 --> 01:36:19.180]   No.
+[01:36:19.180 --> 01:36:24.100]   Okay.
+[01:36:24.100 --> 01:36:32.120]   What studies were done to determine the township needs were one R120 lands zoned?
+[01:36:32.120 --> 01:36:36.280]   None.
+[01:36:36.280 --> 01:36:50.200]   How does this proposed zoning change address the criteria from the reexamination report
+[01:36:50.200 --> 01:36:55.200]   that the town's looking for more balanced jobs to housing.
+[01:37:05.020 --> 01:37:06.820]   In another way, you're taking jobs away
+[01:37:06.820 --> 01:37:08.640]   and saying that housing should go up.
+[01:37:10.100 --> 01:37:12.460]   What studies were done to see whether
+[01:37:12.460 --> 01:37:16.480]   this particular ordinance meets that objective
+[01:37:16.480 --> 01:37:18.240]   of the re-examination report?
+[01:37:18.240 --> 01:37:23.460]   I don't agree. I don't agree with that statement that we're taking the jobs away. All we're
+[01:37:23.460 --> 01:37:30.960]   doing is we are concentrating non-residential developments in the areas that support regional
+[01:37:30.960 --> 01:37:38.260]   traffic or in areas where there is adequate infrastructure. I don't think we're taking
+[01:37:38.260 --> 01:37:39.160]   away jobs.
+[01:37:40.740 --> 01:37:44.340]   You're preventing the use of the property. You're making, you say they can't use it for
+[01:37:44.340 --> 01:37:45.340]   what it's zoned for today.
+[01:37:45.420 --> 01:37:47.820]   Now they've got to only use residential,
+[01:37:48.160 --> 01:37:50.500]   which is not going to happen next to the airport.
+[01:37:51.200 --> 01:37:53.560]   So what have those other hundred and some acres?
+[01:37:54.460 --> 01:37:57.240]   Well, that's a conclusion that you reached.
+[01:37:57.480 --> 01:37:59.160]   So you're drawing conclusions.
+[01:37:59.760 --> 01:38:02.780]   So again, and I understand you want to ask questions, fine.
+[01:38:02.840 --> 01:38:03.660]   You've asked questions.
+[01:38:03.660 --> 01:38:06.600]   But as part of your analysis on the R-120
+[01:38:06.600 --> 01:38:10.620]   and the conclusion with respect to the, if I may,
+[01:38:11.060 --> 01:38:13.840]   re-exam on the balance of housing and jobs,
+[01:38:14.340 --> 01:38:18.100]   in considering it did you consider the types of housing that the township
+[01:38:18.820 --> 01:38:23.860]   is looking to bring to the municipality given what has happened transpired over the last
+[01:38:23.860 --> 01:38:31.460]   i would say five to seven years yes yes and and that's where like large lot zoning or
+[01:38:31.460 --> 01:38:36.980]   you know larger lots especially in that area where it was predominantly r120 zone
+[01:38:36.980 --> 01:38:42.580]   is appropriate and have we have you received any or contacted by any developers who've indicated an
+[01:38:42.580 --> 01:38:47.380]   interest in developing R120 zones with larger lot sizes? Yes. And are the
+[01:38:47.380 --> 01:38:51.820]   national developers? Yes, they are. National builders? Yes, they are. In fact, did that one of the
+[01:38:51.820 --> 01:38:56.200]   builders contact the property owner previously? Yes. So we know that there's
+[01:38:56.200 --> 01:39:00.880]   an interest in building houses on that side? That is correct. And were you also
+[01:39:00.880 --> 01:39:08.340]   aware, Mr. Roselli or Ms. Awan, that the township representatives, I understand
+[01:39:08.340 --> 01:39:12.040]   maybe some sitting in this room, told the NAPS we don't want housing on there and
+[01:39:12.040 --> 01:39:15.600]   AND SO THE NAPS TURNED AWAY THOSE NATIONAL DEVELOPERS FOR THAT PROPERTY?
+[01:39:15.600 --> 01:39:17.600]   I WOULDN'T KNOW THAT.
+[01:39:17.600 --> 01:39:18.600]   OKAY.
+[01:39:18.600 --> 01:39:19.600]   YOU DON'T KNOW THAT.
+[01:39:19.600 --> 01:39:30.000]   I DON'T HAVE ANY INFORMATION EITHER.
+[01:39:30.000 --> 01:39:37.540]   WHAT DOCUMENTS DID THE PLANNING BOARD AND YOU REFER TO IN DETERMINING THIS ORDINANCE
+[01:39:37.540 --> 01:39:41.540]   IS CONSISTENT?
+[01:39:42.040 --> 01:39:48.200]   The master plan re-examination report, the zoning map.
+[01:39:48.200 --> 01:39:55.760]   Are you familiar with the requirements of the consistency determination are?
+[01:39:55.760 --> 01:39:56.760]   Yes.
+[01:39:56.760 --> 01:39:57.760]   Pardon me?
+[01:39:57.760 --> 01:39:58.760]   Yes.
+[01:39:58.760 --> 01:40:01.760]   And what is that?
+[01:40:01.760 --> 01:40:02.760]   I mean, I --
+[01:40:02.760 --> 01:40:05.320]   If you don't remember, if you don't recall, you say you don't recall.
+[01:40:05.320 --> 01:40:06.320]   I don't recall.
+[01:40:06.320 --> 01:40:09.280]   So you want me to show you admissible land lease law?
+[01:40:09.280 --> 01:40:13.660]   Just ask a question. I understand it. Do you recall what the requirements are?
+[01:40:14.440 --> 01:40:14.980]   I don't.
+[01:40:15.880 --> 01:40:20.660]   Isn't the determination to be, you said it was consistent with the re-examination report.
+[01:40:21.380 --> 01:40:31.220]   Doesn't the municipal land use law require the planning board to make a determination whether it's consistent with the master plan, not the re-examination report?
+[01:40:31.220 --> 01:40:38.500]   That is correct. However, the master plan was written almost 30 years ago.
+[01:40:39.280 --> 01:40:47.480]   and the master plan re-examination report was more recent in 2017 for municipal land use law?
+[01:40:50.060 --> 01:40:56.060]   Just for purposes, the planning board's consistency determination is invalid,
+[01:40:56.680 --> 01:41:01.480]   and this council cannot act on the ordinance because there was not a determination
+[01:41:01.480 --> 01:41:04.520]   that this ordinance is consistent with the master plan.
+[01:41:05.720 --> 01:41:07.720]   That's what you're arguing.
+[01:41:08.720 --> 01:41:10.720]   You want me to show you the ordinance?
+[01:41:10.720 --> 01:41:11.720]   I know the ordinance.
+[01:41:11.720 --> 01:41:12.720]   The statute?
+[01:41:12.720 --> 01:41:13.720]   I know what the statute says.
+[01:41:13.720 --> 01:41:16.720]   A master plan re-exams can act as an amendment to a master plan as well.
+[01:41:16.720 --> 01:41:19.720]   No, it can't.
+[01:41:19.720 --> 01:41:23.720]   I don't see anything in the municipal land use law that says that.
+[01:41:23.720 --> 01:41:24.720]   Okay.
+[01:41:24.720 --> 01:41:25.720]   And --
+[01:41:25.720 --> 01:41:26.720]   So you have another question?
+[01:41:26.720 --> 01:41:27.720]   Yeah, okay.
+[01:41:27.720 --> 01:41:45.660]   What references are in, let's say, the reexamination report, since you feel that that's proper and your attorney feels it's proper.
+[01:41:45.660 --> 01:41:56.740]   What references are there in the reexamination report relative to this property that leads to the introduction of this ordinance?
+[01:41:57.720 --> 01:42:14.780]   just give me one second
+[01:42:14.780 --> 01:42:24.960]   so there is language in the re-examination report adapted
+[01:42:24.960 --> 01:42:34.000]   September 22nd 2017 last revised April 28 2022 which includes recommendation that states that
+[01:42:34.000 --> 01:42:40.380]   large underutilized properties within the township such as Raceway Park the former
+[01:42:40.380 --> 01:42:47.980]   Lowe's property etc and the area along Lawrence Harbor waterfront should be re-examined for future
+[01:42:47.980 --> 01:42:50.740]   redevelopment potential or rezoning?
+[01:42:53.760 --> 01:42:55.560]   There's nothing else in that.
+[01:42:55.880 --> 01:42:57.800]   If it's an amendment to the master plan,
+[01:42:58.440 --> 01:43:02.540]   there's nothing in there saying what land use element needs to be changed,
+[01:43:03.440 --> 01:43:06.320]   what the planning standards are, and so forth.
+[01:43:06.860 --> 01:43:08.440]   If you're going to rely on the reexamination,
+[01:43:08.560 --> 01:43:10.140]   there's one isolated statement that says
+[01:43:10.140 --> 01:43:15.300]   somebody ought to look at the zoning of this particular piece of property.
+[01:43:15.840 --> 01:43:21.500]   That's a lot different than a master plan setting forth what the land use elements are and so forth.
+[01:43:22.220 --> 01:43:30.280]   I did look at that aspect, and the attorney and I had a conversation on that as well.
+[01:43:30.760 --> 01:43:37.680]   The land use element of the master plan was only adopted in 2009.
+[01:43:38.460 --> 01:43:41.020]   It was long back.
+[01:43:41.600 --> 01:43:45.960]   It hasn't been revised or revisited since then.
+[01:43:46.540 --> 01:43:55.100]   The changes in the use of the property have happened much later after that 2009 land use element.
+[01:43:57.300 --> 01:44:03.980]   I'm not sure I have to say much more because she's even saying it's illegal because they did not amend the master plan.
+[01:44:04.120 --> 01:44:06.340]   It's old and maybe it should have been amended.
+[01:44:06.340 --> 01:44:13.000]   But that is why the township adopted the master plan re-examination report.
+[01:44:13.240 --> 01:44:25.300]   Most of the elements of the master plan are old, but we have been updating sections through either redevelopment planning efforts or through the master plan re-examination report.
+[01:44:26.200 --> 01:44:33.940]   I understand that, but the master plan still does not comport with what you're asking this council to do.
+[01:44:34.180 --> 01:44:34.800]   That is correct.
+[01:44:35.480 --> 01:44:37.740]   So I don't see how the council can vote.
+[01:44:37.980 --> 01:44:40.980]   But the master plan re-examination report does.
+[01:44:41.400 --> 01:44:42.160]   I understand that.
+[01:44:42.240 --> 01:44:43.960]   So ask the next question.
+[01:44:45.900 --> 01:44:50.360]   It's this position that the master plan wasn't amended by virtue of the adoption of the re-exam report.
+[01:44:51.380 --> 01:44:51.620]   Yes.
+[01:44:52.080 --> 01:44:56.900]   And so this ordinance is invalid because it's not pursuant to the master plan.
+[01:44:57.340 --> 01:44:58.780]   And that's what was presented to you.
+[01:44:58.820 --> 01:45:00.940]   But I think we've shown tonight that that's inaccurate.
+[01:45:01.560 --> 01:45:04.040]   It wasn't adopted pursuant to the master plan.
+[01:45:04.040 --> 01:45:11.280]   And already the planning board consistency determination's invalid, and this council can't act on this ordinance on the base of that either.
+[01:45:11.840 --> 01:45:12.420]   Next question.
+[01:45:13.120 --> 01:45:15.020]   Just one more comment, please.
+[01:45:17.160 --> 01:45:18.900]   Can you talk to me real quick?
+[01:45:19.120 --> 01:45:19.340]   No.
+[01:45:19.600 --> 01:45:19.760]   No.
+[01:45:20.500 --> 01:45:20.760]   No.
+[01:45:21.980 --> 01:45:23.980]   You already talked once again.
+[01:45:25.460 --> 01:45:26.340]   Thank you.
+[01:45:28.440 --> 01:45:34.080]   My last comment is in addition to what I pointed out that this ordinance cannot be adopted,
+[01:45:34.620 --> 01:45:35.940]   it would be an illegal ordinance.
+[01:45:36.340 --> 01:45:39.780]   In addition, the ordinance is illegal on its face
+[01:45:39.780 --> 01:45:46.340]   because the manly municipal land use law and the Department of Transportation regulations
+[01:45:46.340 --> 01:45:53.420]   prohibit a municipality from creating or zoning an airport into a non-conforming use.
+[01:45:53.420 --> 01:45:57.580]   And that's what this ordinance does, so it's invalid on its face also.
+[01:45:58.440 --> 01:46:02.280]   i don't have any further comments okay thank you okay
+[01:46:03.960 --> 01:46:09.080]   is there anyone else in the public who has not spoken yet wish to come up and speak
+[01:46:12.200 --> 01:46:19.800]   seeing no hands i will close the public portion and go to council roll call on adoption of the
+[01:46:21.080 --> 01:46:29.080]   ordinance 2023-10 council person de palma there you go i'm sorry just want to point out uh i mean
+[01:46:29.080 --> 01:46:35.080]   you had indicated relative the uh the airport zone it acts as an overlay uh and the in the
+[01:46:35.080 --> 01:46:45.880]   municipal in our in our ordinance right that is great right and and so uh relative to that airport
+[01:46:45.880 --> 01:46:52.840]   zone that that overlay continues because it's the way it's set up and you can explain the
+[01:46:52.840 --> 01:46:59.240]   way it's set up in the in the code yes it is set up as a separate zone and if there is a separate
+[01:46:59.240 --> 01:47:06.440]   section that dictates it but although the ordinance is doesn't clearly identify it as an overlay zone
+[01:47:06.440 --> 01:47:11.800]   it has always acted as an overlay zone and it still remains that it remains untouched
+[01:47:12.680 --> 01:47:13.640]   I just want to make that clear.
+[01:47:17.920 --> 01:47:26.820]   The airport hazard area zone is a zone that is codified in the zoning ordinance.
+[01:47:27.340 --> 01:47:32.900]   Although the ordinance doesn't specifically call it out as an overlay zone,
+[01:47:32.900 --> 01:47:36.660]   it has always been treated and acted upon the same way.
+[01:47:37.060 --> 01:47:40.180]   We are not changing anything to that classification.
+[01:47:40.840 --> 01:47:42.580]   So the overlay still remains.
+[01:47:42.580 --> 01:47:45.380]   The airport hazard area overlay still remains.
+[01:47:54.780 --> 01:47:55.280]   Sorry.
+[01:47:55.280 --> 01:47:58.200]   I'm just wanting to understand that it's just been historically
+[01:47:58.200 --> 01:47:59.800]   treated as an over--
+[01:47:59.800 --> 01:48:00.780]   We got it.
+[01:48:00.780 --> 01:48:03.100]   I think they understand that.
+[01:48:03.100 --> 01:48:04.140]   Well, if it's not on the record,
+[01:48:04.140 --> 01:48:07.440]   I want to make sure it's on the record.
+[01:48:07.440 --> 01:48:08.240]   We understand.
+[01:48:08.240 --> 01:48:20.620]   but it is codified as we have a motion
+[01:48:20.620 --> 01:48:32.260]   oh i thought you did i'm sorry i just want to repeat um mr uh was newsky did submit his protest
+[01:48:32.260 --> 01:48:40.900]   relative to NJSA 40:55D-63, and as part of that ordinance, I mean statute
+[01:48:40.900 --> 01:48:48.040]   rather, the requirement is that in order for, or because of that provision, that in
+[01:48:48.040 --> 01:48:54.760]   order for the zoning ordinance to be adopted, you need two-thirds votes, two
+[01:48:54.760 --> 01:48:59.860]   thirds of the governing body to vote in the affirmative. So in this instance, since
+[01:48:59.860 --> 01:49:07.920]   we have nine members you would require six votes can we get a motion please
+[01:49:07.920 --> 01:49:17.020]   move it council person Walker second council person De Palma roll call vote
+[01:49:17.020 --> 01:49:20.880]   this is for I'm sorry this is for adoption like correct
+[01:49:20.880 --> 01:49:32.140]   adoption of the ordinance councilperson de palma councilperson desai i think no but i want to make
+[01:49:32.140 --> 01:49:42.100]   a statement what i found from our planners report two things one thing that landowner
+[01:49:42.100 --> 01:49:48.580]   Knapp brothers already are abusing the previous approval of the parking.
+[01:49:49.540 --> 01:49:52.940]   So I think my suggestion to township administration
+[01:49:52.940 --> 01:49:56.640]   that we should issue them violation summons.
+[01:49:57.380 --> 01:50:02.960]   And I know Knapp brothers from my involvement in previous time.
+[01:50:03.300 --> 01:50:06.100]   So they will ignore it.
+[01:50:06.400 --> 01:50:11.760]   But we still, if they are violating the terms of approval,
+[01:50:12.100 --> 01:50:18.400]   we should send a violation and make them appear in a court.
+[01:50:18.400 --> 01:50:21.360]   I think that's the first thing.
+[01:50:21.360 --> 01:50:26.740]   My vote no, based upon Township Planner's report
+[01:50:26.740 --> 01:50:31.960]   of trip generation, my proposed four million square feet
+[01:50:31.960 --> 01:50:32.400]   warehouse.
+[01:50:35.700 --> 01:50:36.940]   It's right there.
+[01:50:36.940 --> 01:50:40.260]   Ms. Greenberg, when you speak, I never interfere.
+[01:50:42.100 --> 01:50:51.100]   speak. So this report is printed and I have in my hand which says proposed trip generation total
+[01:50:51.100 --> 01:51:03.220]   of 6,366 per day. If that is going to happen, we are changing the whole south whole bridge
+[01:51:03.220 --> 01:51:08.820]   because the traffic will use the various artery
+[01:51:08.820 --> 01:51:14.300]   to go to the state highway or federal highway.
+[01:51:15.220 --> 01:51:17.700]   And I think that will be a nightmare.
+[01:51:18.180 --> 01:51:20.600]   You are waiting for accident to happen.
+[01:51:21.320 --> 01:51:24.400]   Based on that statement, I am voting no.
+[01:51:24.400 --> 01:51:24.760]   Okay.
+[01:51:26.660 --> 01:51:30.240]   Mr. Desai, do you want...
+[01:51:30.240 --> 01:51:33.940]   I think she needs to speak to this for you.
+[01:51:34.260 --> 01:51:37.300]   Okay, Veena, can you explain again to Mr. Dersai, please?
+[01:51:37.580 --> 01:51:40.680]   Yes, Mr. Dersai, I think you misunderstood.
+[01:51:41.280 --> 01:51:46.320]   We are not rezoning it to allow a 4 million square feet warehouse.
+[01:51:47.440 --> 01:51:56.720]   The data that was presented is saying that under the current zoning, which is SD5,
+[01:51:56.720 --> 01:52:01.720]   you could have 3 million or 4 million square feet warehouse.
+[01:52:02.500 --> 01:52:06.120]   There was a study done by a developer
+[01:52:06.120 --> 01:52:11.120]   who was interested in developing the site with warehousing
+[01:52:11.440 --> 01:52:15.260]   and his preliminary traffic study indicated
+[01:52:15.260 --> 01:52:20.260]   that there would be 6,366 daily weekday trips.
+[01:52:21.960 --> 01:52:26.540]   We are not proposing to allow that type of a warehouse.
+[01:52:26.540 --> 01:52:29.200]   The ordinance which is in front of you
+[01:52:29.200 --> 01:52:31.840]   is to rezone the subject property
+[01:52:31.840 --> 01:52:36.480]   so that we disallow that type of warehousing.
+[01:52:36.480 --> 01:52:39.660]   - So I would request the administration
+[01:52:39.660 --> 01:52:43.540]   and you, Ms. Savant, give us that new
+[01:52:43.540 --> 01:52:48.540]   what is right now we are thinking that will come there.
+[01:52:48.900 --> 01:52:52.780]   If four million square feet warehouse, I don't want it.
+[01:52:52.780 --> 01:52:54.840]   - Can I try again?
+[01:52:54.840 --> 01:52:56.220]   - So we can wait.
+[01:52:56.220 --> 01:53:01.020]   So can I re-try?
+[01:53:01.020 --> 01:53:06.720]   By voting no, you are allowing the warehouse use,
+[01:53:06.720 --> 01:53:10.620]   potential warehouse or non-residential use.
+[01:53:10.620 --> 01:53:13.280]   The ordinance that is in front of you
+[01:53:13.280 --> 01:53:20.280]   is to rezone it for three-acre single-family homes.
+[01:53:20.280 --> 01:53:24.900]   The current ordinance allows you to put that huge warehouse
+[01:53:24.900 --> 01:53:30.840]   non-residential use didn't you are proposing R 120 yes that is correct which
+[01:53:30.840 --> 01:53:38.460]   will disallow though that type of use yeah if you are proposing R 120 I think
+[01:53:38.460 --> 01:53:44.700]   I would yes that's thank you thank you thank you mr. just I are changing your
+[01:53:44.700 --> 01:53:53.040]   vote no to yes council person Garcia yes council person dr. Greenberg Belli yes
+[01:53:53.040 --> 01:54:00.720]   Councilperson Peskiddy. This land was changed, the use was changed. It used to be Raceway Park,
+[01:54:00.820 --> 01:54:05.740]   and I think if it was still Raceway Park, we wouldn't have this issue. Okay, so things have
+[01:54:05.740 --> 01:54:14.180]   changed, the land all around it has changed, and we need to rezone, so I vote yes. Councilperson
+[01:54:14.180 --> 01:54:22.340]   Walker. Yes. And Council President Sohar. Yes. That is seven yeses. Okay, thank you very much.
+[01:54:23.040 --> 01:54:40.620]   h2 h2 ordinance amending chapter 10 traffic section 10-19 7b of the code of the township of
+[01:54:40.620 --> 01:54:55.260]   old rich well wait no no just wait okay all right well okay is there anyone here for this reading
+[01:54:55.260 --> 01:54:59.980]   of the second ordinance for ordinance for second reading did you open a public comment
+[01:55:01.500 --> 01:55:05.900]   did you open the public no i'm going to do that now yeah yes there anyone here who wants to be
+[01:55:05.900 --> 01:55:21.180]   heard on h2 seeing no hands i will close seeing no hands i will close the public portion go to
+[01:55:21.180 --> 01:55:29.180]   council anyone does anybody have any comments any comments no okay someone want to make a motion
+[01:55:30.220 --> 01:55:38.300]   second okay moved by dr greenberg belli second by mr de palma roll call council person de palma
+[01:55:38.300 --> 01:55:44.380]   yes council person desai yes council person garcia yes council person dr greenberg belli
+[01:55:44.380 --> 01:55:51.180]   yes council person paschetti yes council person walker yes council president sohar yes seven yeses
+[01:55:51.180 --> 01:55:57.100]   ordinances for first reading fr1 ordinance adopting the waterworks road
+[01:55:57.100 --> 01:56:08.220]   2 plan for the two parcels block 6303 lots 9 and 10 located within the runyon study area
+[01:56:09.020 --> 01:56:10.140]   do i have a motion
+[01:56:15.100 --> 01:56:25.740]   second second depama roll call council person depama yes council person decide no one
+[01:56:26.940 --> 01:56:36.300]   no abstain abstain councilperson garcia yes councilperson dr greenberg belli yes councilperson
+[01:56:36.300 --> 01:56:43.660]   paschetti yes for the investigation councilperson walker yes council president sohar yes six yeses
+[01:56:43.660 --> 01:56:46.620]   one abstention public hearing set for
+[01:56:49.100 --> 01:56:58.140]   june june 13th 2023. fr2 ordinance amending old bridge township yes
+[01:56:59.900 --> 01:57:09.020]   ordinance amending old bridge township code chapter 250-50 entitled accessory buildings
+[01:57:09.020 --> 01:57:13.500]   of the land development ordinance do i have a motion move it
+[01:57:14.780 --> 01:57:15.260]   Second.
+[01:57:15.620 --> 01:57:19.700]   Moved by Mr. Paschetti, second by Dr. Greenberg-Bellai.
+[01:57:20.560 --> 01:57:22.500]   Roll call, Councilperson De Palma.
+[01:57:22.720 --> 01:57:23.000]   Yes.
+[01:57:23.220 --> 01:57:24.560]   Councilperson Desai.
+[01:57:24.780 --> 01:57:25.140]   Yes.
+[01:57:25.500 --> 01:57:26.580]   Councilperson Garcia.
+[01:57:27.100 --> 01:57:27.380]   Yes.
+[01:57:28.280 --> 01:57:30.100]   Councilperson Dr. Greenberg-Bellai.
+[01:57:30.200 --> 01:57:30.500]   Yes.
+[01:57:30.640 --> 01:57:31.880]   Councilperson Paschetti.
+[01:57:31.980 --> 01:57:32.240]   Yes.
+[01:57:32.400 --> 01:57:33.360]   Councilperson Walker.
+[01:57:33.520 --> 01:57:33.780]   Yes.
+[01:57:33.940 --> 01:57:35.120]   Councilperson Sohar.
+[01:57:35.280 --> 01:57:35.620]   Yes.
+[01:57:35.940 --> 01:57:40.460]   That is seven yeses, public hearing set for June 13th.
+[01:57:41.360 --> 01:57:48.720]   fr3 ordinance of the township of old bridge amending chapter 250 of the code of the township
+[01:57:48.720 --> 01:57:56.080]   of old bridge entitled old bridge township land development ordinance by amending 394
+[01:57:56.960 --> 01:58:05.760]   entitled sales holiday christmas tree sales do i have a motion i'll move second okay moved by mr
+[01:58:05.760 --> 01:58:12.960]   Desai. Second by Dr. Greenberg Belli. Roll call. Councilperson De Palma. Yes. Councilperson Desai.
+[01:58:13.240 --> 01:58:20.180]   Yes. Councilperson Garcia. Yes. Councilperson Dr. Greenberg Belli. Yes. Councilperson Paschetti. Yes.
+[01:58:20.360 --> 01:58:25.480]   Councilperson Walker. Yes. Councilperson Sohar. Yes. Seven yeses. Public hearing set for
+[01:58:25.480 --> 01:58:30.420]   june 13th next will be our consent agenda
+[01:58:30.420 --> 01:58:41.420]   that's okay next will be our consent agenda i'd like a motion to move and second and then i will
+[01:58:41.420 --> 01:58:43.560]   ask for separations move it
+[01:58:43.560 --> 01:58:52.020]   just one moment we just want to see
+[01:58:52.020 --> 01:58:52.420]   or something.
+[01:59:22.020 --> 01:59:52.000]   Thank you.
+[01:59:52.020 --> 01:59:54.180]   It's the
+[01:59:54.180 --> 02:00:00.300]   I'm showing the roads.
+[02:00:24.180 --> 02:00:26.140]   This was on Friday.
+[02:00:54.180 --> 02:01:24.160]   Thank you.
+[02:01:24.180 --> 02:01:53.900]   Madam President, on the last -- I just noticed on the last ordinance there
+[02:01:53.900 --> 02:01:58.420]   There was a version that I had amended that apparently did not make it into the packet.
+[02:01:58.420 --> 02:01:59.420]   Okay.
+[02:01:59.420 --> 02:02:05.560]   And those amendments were discussed with the planner and our zoning officer.
+[02:02:05.560 --> 02:02:10.080]   They're not made up more concise.
+[02:02:10.080 --> 02:02:17.620]   So this particular one would not be the correct version that was just introduced.
+[02:02:17.620 --> 02:02:23.900]   What we may want to do is do a motion to rescind the introduction of this particular ordinance.
+[02:02:23.900 --> 02:02:25.720]   It's FR, which one FR?
+[02:02:25.720 --> 02:02:28.720]   FR-3.
+[02:02:28.720 --> 02:02:34.400]   Okay, I just want to make sure, so the public's listening FR-3.
+[02:02:34.400 --> 02:02:43.440]   And then what I would do is we can move to introduce the FR-3 as amended.
+[02:02:43.440 --> 02:02:46.120]   Okay, all right, so a motion to--
+[02:02:46.120 --> 02:02:48.220]   I'll make a motion to rescind FR-3.
+[02:02:48.220 --> 02:02:49.220]   Second.
+[02:02:49.220 --> 02:02:54.100]   okay motion by mrs walker second by dr greenberg belly
+[02:03:01.140 --> 02:03:07.940]   roll call council person de palma yes council person desai council person garcia yes council
+[02:03:07.940 --> 02:03:13.700]   person dr greenberg belly yes council person paschetti yes council person walker yes council
+[02:03:13.700 --> 02:03:18.740]   president sohar yes so here are the amendments if you go to if you look at paragraph g
+[02:03:19.220 --> 02:03:24.140]   written it says that the amendment was except that any existing location that
+[02:03:24.140 --> 02:03:28.340]   has been previously permitted in the past five years may continue to operate
+[02:03:28.340 --> 02:03:34.520]   and discussing that with and discussing that with a zoning officer and our
+[02:03:34.520 --> 02:03:39.980]   planner just seemed to be too long of a period so what we did was we reduced it
+[02:03:39.980 --> 02:03:45.180]   to we reduced that to two years from the effective date of the ordinance right
+[02:03:45.180 --> 02:03:49.500]   and that and the reason why it's two years is that let's say there's a year
+[02:03:49.500 --> 02:03:55.200]   there was a year that I know somebody had a problem and I don't think they were
+[02:03:55.200 --> 02:03:58.820]   they were sick or they're missing or something so it gives them a freebie year
+[02:03:58.820 --> 02:04:10.620]   but they still have but but so it's two years and and then and then they also it
+[02:04:10.620 --> 02:04:15.640]   has to be so long as the location it continues to be approved then does not
+[02:04:15.640 --> 02:04:20.280]   lapse for more than two consecutive years. So it went from past five years to
+[02:04:20.280 --> 02:04:24.800]   two years and the other change was
+[02:04:35.300 --> 02:04:39.300]   in paragraph L
+[02:04:40.620 --> 02:04:58.520]   After the word "plants," the following was included, "shall be," in paragraph L, "shall
+[02:04:58.520 --> 02:05:03.160]   be permitted to be offered for sale."
+[02:05:03.160 --> 02:05:20.880]   Then in section 394-2, paragraph G, after the term tree blankets, the filing was inserted
+[02:05:20.880 --> 02:05:23.960]   shall be permitted to be offered for sale.
+[02:05:23.960 --> 02:05:38.560]   And then 394-2P, it reads 30 days prior to, it had the language said to the occurrence
+[02:05:38.560 --> 02:05:44.060]   of the national religious holiday, since the sale of Christmas trees, I tied it to December
+[02:05:44.060 --> 02:05:45.060]   25th.
+[02:05:45.060 --> 02:05:49.200]   So it reads 30 days prior to December 25th of each year.
+[02:05:49.200 --> 02:05:52.680]   So those were the amendments that were made.
+[02:05:52.680 --> 02:05:59.080]   So I think at this point, Madam President, if you would make a motion to introduce the
+[02:05:59.080 --> 02:06:00.080]   ordinance.
+[02:06:00.080 --> 02:06:02.080]   As amended?
+[02:06:02.080 --> 02:06:03.080]   As amended.
+[02:06:03.080 --> 02:06:04.080]   Okay, yes.
+[02:06:04.080 --> 02:06:08.680]   Okay, so we need now a motion for FR3 as amended.
+[02:06:08.680 --> 02:06:09.680]   Madam President.
+[02:06:09.680 --> 02:06:10.680]   I'll make a motion.
+[02:06:10.680 --> 02:06:11.680]   Okay.
+[02:06:11.680 --> 02:06:12.680]   So motion was made.
+[02:06:12.680 --> 02:06:13.680]   Mr. Preschetti.
+[02:06:13.680 --> 02:06:14.680]   Can I ask a question?
+[02:06:14.680 --> 02:06:15.680]   Can I ask a question?
+[02:06:15.680 --> 02:06:16.680]   Before we go.
+[02:06:16.680 --> 02:06:17.680]   First reading.
+[02:06:17.680 --> 02:06:18.680]   Oh.
+[02:06:18.680 --> 02:06:20.680]   Mr. Preschetti, and second.
+[02:06:20.680 --> 02:06:28.760]   second no mrs. Walker made the motion second and second was mr. Pasketti okay there we go
+[02:06:29.800 --> 02:06:35.960]   roll call vote uh council person De Palma yes council person Desai yes council person Garcia
+[02:06:35.960 --> 02:06:41.800]   yes council person Dr. Greenberg Belli council person Paskitti yes council person Walker yes
+[02:06:41.800 --> 02:06:48.440]   council president Soho yes okay next will be our consent agenda I'd like a motion and a second to
+[02:06:48.440 --> 02:06:55.720]   bring it forward and then i'll ask for separations okay moved by dr greenberg belli second by mrs
+[02:06:55.720 --> 02:07:01.640]   walker and now we'll go for separations council person depalma any items for separation no thank
+[02:07:01.640 --> 02:07:09.800]   you council person decide council person garcia none thank you council person dr greenberg belly
+[02:07:10.680 --> 02:07:15.240]   council person paschetti no separations thank you council person walker no thank you council
+[02:07:15.240 --> 02:07:22.620]   President Sohar. No, thank you. So we are taking a vote on the entire consent agenda. Right, right,
+[02:07:22.800 --> 02:07:30.600]   C1 through C6, please. Roll call for the entire consent agenda, Councilperson De Palma. Councilperson
+[02:07:30.600 --> 02:07:36.620]   Desai. Yes. Councilperson Garcia. Yes. Councilperson Dr. Greenberg-Belli. Yes. Councilperson
+[02:07:36.620 --> 02:07:43.440]   Paschitti. Yes. Councilperson Walker. Yes. Councilperson Sohar. Yes. Seven yeses. Discussion,
+[02:07:43.440 --> 02:07:55.500]   transportation pro rata share good evening mrs. Shapiro thank you council
+[02:07:55.500 --> 02:08:02.220]   president council unfortunately I was supposed to be here tonight with the the
+[02:08:02.220 --> 02:08:06.840]   new transportation pro rata ordinance there was a document that was prepared
+[02:08:06.840 --> 02:08:17.640]   in 1980 um which um stipulated a calculation for developers to contribute to transportation
+[02:08:17.640 --> 02:08:22.920]   and drainage prorata um on proposed developments that come in front of our planning and zoning
+[02:08:22.920 --> 02:08:28.920]   board so if a developer was to propose something and um they needed to do off-site improvements
+[02:08:29.640 --> 02:08:35.480]   but they couldn't for whatever reason um there would be a document that that gave us permission
+[02:08:35.480 --> 02:08:39.980]   to assess a fee for transportation
+[02:08:39.980 --> 02:08:43.540]   or for traffic improvements and for drainage.
+[02:08:43.540 --> 02:08:46.620]   The drainage pro rata actually goes away
+[02:08:46.620 --> 02:08:49.280]   because of stormwater management regulations
+[02:08:49.280 --> 02:08:51.640]   that NJDEP has put forth.
+[02:08:51.640 --> 02:08:53.320]   We've adopted a stormwater ordinance,
+[02:08:53.320 --> 02:08:57.680]   so your net increase in stormwater runoff
+[02:08:57.680 --> 02:09:00.420]   that comes off your property post-development
+[02:09:00.420 --> 02:09:01.720]   is supposed to be reduced
+[02:09:01.720 --> 02:09:04.120]   by the stormwater management criteria
+[02:09:04.120 --> 02:09:07.620]   that DEP requires on every property greater than an acre
+[02:09:07.620 --> 02:09:09.920]   or an increase in pervious cover of 0.25.
+[02:09:10.380 --> 02:09:14.280]   So that's why the transportation pro rata ordinance
+[02:09:14.280 --> 02:09:16.800]   that we're going to put forward to you at the next meeting
+[02:09:16.800 --> 02:09:20.880]   is only stated as transportation and not transportation and drainage.
+[02:09:22.340 --> 02:09:25.460]   I would be remiss if I didn't thank Vina Savant
+[02:09:25.460 --> 02:09:29.300]   for reviewing the entire document for working endless hours
+[02:09:29.300 --> 02:09:32.060]   between our consultant environmental resolution
+[02:09:32.060 --> 02:09:35.360]   and really pushing the document forward.
+[02:09:35.500 --> 02:09:37.980]   Without her, I wouldn't be sitting in front of you.
+[02:09:37.980 --> 02:09:43.660]   So it's a big monumental task to look at the entire town,
+[02:09:43.800 --> 02:09:45.980]   to look at the zoning, to look at the land use,
+[02:09:46.080 --> 02:09:47.400]   to look at the total build-out
+[02:09:47.400 --> 02:09:51.720]   and come up on what improvements are necessary for our infrastructure,
+[02:09:52.020 --> 02:09:55.340]   not just for the zoning that's, you know, in South Oldbridge
+[02:09:55.340 --> 02:09:56.760]   that we were just talking about previous,
+[02:09:56.980 --> 02:09:59.340]   but for the entire town-wide look.
+[02:09:59.800 --> 02:10:03.040]   So to take that picture and to develop a formula for that.
+[02:10:03.440 --> 02:10:05.840]   So she was working with Environmental Resolution,
+[02:10:06.000 --> 02:10:09.580]   who was our consultant, our traffic consultant, TPD,
+[02:10:09.960 --> 02:10:12.780]   and they had come up with a really good document.
+[02:10:13.100 --> 02:10:15.560]   I'd like a chance to review that document.
+[02:10:15.680 --> 02:10:17.380]   That's why I'm asking you for another month.
+[02:10:17.660 --> 02:10:20.080]   But I just wanted to bring that conversation to you.
+[02:10:20.140 --> 02:10:22.020]   I didn't want to blindside you with a first reading
+[02:10:22.020 --> 02:10:24.480]   at the next meeting, but just so you were aware.
+[02:10:24.960 --> 02:10:27.600]   I think you should rest assured that Veena and I,
+[02:10:27.680 --> 02:10:32.320]   we're reviewing applications in front of our planning and zoning board do not rely on the
+[02:10:32.320 --> 02:10:39.520]   calculation from 1980 we strongly encourage our developers to do the off-site improvements because
+[02:10:39.520 --> 02:10:46.480]   that document calculates something to the year 2025 so that dollar amount that's calculated in
+[02:10:46.480 --> 02:10:51.520]   there is not enough to get that you know off-site improvement constructed so what we do is we
+[02:10:51.520 --> 02:10:56.800]   encourage our developers to do the off-site improvements in lieu of contributing a dollar
+[02:10:56.800 --> 02:11:01.300]   amount and so we've been very fortunate that our developers in town have really
+[02:11:01.300 --> 02:11:04.940]   worked with the township and have put forward the infrastructure improvement
+[02:11:04.940 --> 02:11:10.360]   with that said if there's any other questions any questions I'll take we'll
+[02:11:10.360 --> 02:11:15.880]   be bringing ordinance next meeting yes thank you for bringing that and thank
+[02:11:15.880 --> 02:11:22.060]   you you know and that was good before - you guys are doing great appreciate
+[02:11:22.060 --> 02:11:28.420]   both of you. Thank you. Anybody else? Well, thank you. Thank you, Nicole. Thank you, ladies, both,
+[02:11:28.600 --> 02:11:42.420]   really. Report of the township clerk. I just wanted to make a statement that we are still
+[02:11:42.420 --> 02:11:49.040]   looking for poll clerks for the upcoming primary election. Anybody who is interested can reach out
+[02:11:49.040 --> 02:11:55.920]   to the township clerk's office and you'll be directed to the appropriate party any anything
+[02:11:55.920 --> 02:12:07.520]   else you're good okay okay so i need a motion to accept her report second a move by dr greenberg
+[02:12:07.520 --> 02:12:17.520]   Belli second by Mr. Peskett yeah all in favor aye any nays
+[02:12:37.520 --> 02:12:50.620]   report of the attorney yep report attorney under report madam president
+[02:12:50.620 --> 02:12:58.800]   administrative report mr shah thank you council president administrative report for may 9 2023
+[02:12:58.800 --> 02:13:05.340]   item number one and this is an important one cutrell road utility work from phillips drive
+[02:13:05.340 --> 02:13:08.140]   to Spring Hill Road nighttime operations.
+[02:13:08.720 --> 02:13:12.920]   Utility relocation work associated with the Cottrell Road Improvement Project
+[02:13:12.920 --> 02:13:17.820]   between Phillips Drive and Spring Hill Road will continue at night
+[02:13:17.820 --> 02:13:22.580]   from 7 p.m. to 6 a.m. beginning on Monday, May 8, 2023.
+[02:13:23.500 --> 02:13:25.500]   Weather permitting for three weeks.
+[02:13:26.040 --> 02:13:27.860]   Traffic will be open on both directions.
+[02:13:28.140 --> 02:13:29.640]   Alternate the traffic flow.
+[02:13:30.560 --> 02:13:33.100]   Expect delays and plan alternate route.
+[02:13:33.100 --> 02:13:48.820]   Please direct questions to Middlesex County Residence Engineer at 732-887-9683 or Middlesex County Office of Engineering at 732-745-3283.
+[02:13:49.400 --> 02:13:54.960]   Council and Residence, please note this is a Middlesex County road.
+[02:13:55.180 --> 02:13:58.600]   It's a project by Middlesex County, not by Township.
+[02:13:58.600 --> 02:14:02.300]   So that's why we are asking you to call county offices.
+[02:14:03.100 --> 02:14:09.340]   item number two second quarter tax payment tomorrow Wednesday May 10th 2023 the tax office
+[02:14:09.340 --> 02:14:16.640]   will be open from 8 a.m to 7 p.m because it is the last day to pay taxes without interest or penalty
+[02:14:16.640 --> 02:14:22.540]   payment received after May 10th will accrue interest back to the statutory due date of May
+[02:14:22.540 --> 02:14:30.180]   1st item number three automatic career day the public works department attended automatic career
+[02:14:30.180 --> 02:14:38.180]   day at old bridge high school on april 26 2023 public works employee met with nearly 200 students
+[02:14:38.180 --> 02:14:45.860]   interested in pursuing a career in the automotive industry it is it was a highly successful event
+[02:14:45.860 --> 02:14:53.620]   and we look forward to attending future endeavors we were invited i think council uh councilman
+[02:14:53.620 --> 02:15:00.900]   department had sent me an email we immediately took it upon ourselves communicated with the school
+[02:15:01.460 --> 02:15:08.420]   and our head mechanic attended with a gift everybody was interested so it was a good event
+[02:15:09.300 --> 02:15:14.660]   item number four spring lip collection spring lip collection concluded in all words on may 5
+[02:15:15.300 --> 02:15:22.020]   may 5 2023 if you leaves were not picked up please contact the recycling department by
+[02:15:22.020 --> 02:15:33.640]   emailing recycling at oldbridge.com or calling 732-721-5600 extension 6107. Item number five,
+[02:15:33.800 --> 02:15:39.300]   Earth Day Cleanup. Mayor Henry's clean team would like to thank our volunteers from Earth Day Cleanup
+[02:15:39.300 --> 02:15:47.960]   on Saturday, April 2023. Together they cleaned up over 175 bags of garbage and bulk items from
+[02:15:47.960 --> 02:15:53.340]   over roadways and parks thank you to the following group for making it a great earth day
+[02:15:53.340 --> 02:16:02.360]   with k kids and ymca of old bridge medicine park school pta old bridge high school german honor
+[02:16:02.360 --> 02:16:12.080]   society gullscout troop 82114 movement dance center parents association item number six
+[02:16:12.080 --> 02:16:16.880]   parks and recreation summer program the parks and recreation summer program brochure is now
+[02:16:16.880 --> 02:16:23.200]   available online registration for summer classes as well as half day summer camp and camp robin
+[02:16:23.200 --> 02:16:30.340]   summer camp will start tomorrow may 10th at 6 p.m for more information please visit oldbridge.com
+[02:16:30.340 --> 02:16:41.380]   slash recreation or call 732-721-5600 extension 4999 item number seven old bridge soccer league
+[02:16:41.380 --> 02:16:46.740]   and old bridge girls soccer league merger old bridge soccer league and old bridge girls soccer
+[02:16:46.740 --> 02:16:52.420]   league will merge into one league that accepts both girls and boys it will have a new name and
+[02:16:52.420 --> 02:16:57.920]   will create new bylaws both league will make an announcement to their current participation about
+[02:16:57.920 --> 02:17:08.000]   the merger to expedite the process item number eight memorial day parade on monday may 29 2023
+[02:17:08.000 --> 02:17:13.880]   Old Bridge Township will host its annual Memorial Day Parade and Ceremony.
+[02:17:13.880 --> 02:17:20.840]   The parade will kick off at 9 a.m. from Memorial Elementary School, proceed down Lawrence Parkway
+[02:17:20.840 --> 02:17:26.600]   towards the waterfront, cross over Route 35 and loop around Shoreline Circle before ending
+[02:17:26.600 --> 02:17:31.860]   at Memorial Park in front of the Lawrence Harbour Fire Company where the ceremony will
+[02:17:31.860 --> 02:17:33.340]   take place.
+[02:17:33.340 --> 02:17:38.220]   freshman will be served. After the ceremony, we are excited to announce that this year's
+[02:17:38.220 --> 02:17:47.280]   Grand Marshal is Corporal Armando Sasso, who served in the United States Infantry as a
+[02:17:47.280 --> 02:17:56.640]   medic in World War II from 1943 to 1946. In addition to being Grand Marshal, Armando
+[02:17:56.640 --> 02:18:04.720]   will be turning 100 years old this august we congratulate him i'm number nine old bridge
+[02:18:04.720 --> 02:18:11.360]   acknowledged telecommunication dispatcher our old bridge township 911 telecommunication dispatchers
+[02:18:13.200 --> 02:18:21.920]   first point of contact for the first responder often they are calm during a storm tonight we
+[02:18:21.920 --> 02:18:27.080]   acknowledge them for the following best response practices and correctly
+[02:18:27.080 --> 02:18:33.260]   prioritizing emergency situation during the year. We thank them for their
+[02:18:33.260 --> 02:18:39.480]   commitment and service. Item number 10, and this is another important one, new
+[02:18:39.480 --> 02:18:44.600]   polling location for 2023 election cycle. A new polling location has been
+[02:18:44.600 --> 02:18:54.080]   approved for Ward 2 District 7 for the 2023 election cycle. It is located at the Plaza Grande
+[02:18:54.080 --> 02:19:01.920]   1200 Falston Circle in the main ballroom. Letters will be sent to all households that have registered
+[02:19:01.920 --> 02:19:08.280]   or registered voters in that ward and district. If you have any questions, please call Township
+[02:19:08.280 --> 02:19:15.680]   clerk's office at 732-721-5600, extension 2200.
+[02:19:15.680 --> 02:19:18.020]   That concludes my report, Council President.
+[02:19:18.020 --> 02:19:18.820]   OK, thank you.
+[02:19:18.820 --> 02:19:24.100]   Does anyone have any questions or comments for Mr. Shah?
+[02:19:24.100 --> 02:19:28.020]   OK, seeing no hands, I'll ask for a motion to accept.
+[02:19:28.020 --> 02:19:28.520]   Move it.
+[02:19:28.520 --> 02:19:29.120]   Second.
+[02:19:29.120 --> 02:19:35.280]   Moved by Mr. Paschetti, seconded by Dr. Greenberg-Belli.
+[02:19:35.280 --> 02:19:37.100]   Roll call, Councilperson De Palma.
+[02:19:37.100 --> 02:19:37.560]   Yes.
+[02:19:37.560 --> 02:19:39.280]   Councilperson Desai? Yes.
+[02:19:39.280 --> 02:19:41.080]   Councilperson Garcia? Yes.
+[02:19:41.080 --> 02:19:43.200]   Councilperson Dr. Greenberg-Belli? Yes.
+[02:19:43.200 --> 02:19:45.020]   Councilperson Paschetti? Yes.
+[02:19:45.020 --> 02:19:46.580]   Councilperson Walker? Yes.
+[02:19:46.580 --> 02:19:48.180]   Councilperson Sohar? Yes.
+[02:19:48.180 --> 02:19:51.060]   Seven yeses.
+[02:19:51.060 --> 02:19:53.200]   Public comment on any subject matter
+[02:19:53.200 --> 02:19:56.180]   for a maximum period of three minutes.
+[02:20:04.340 --> 02:20:05.740]   Hold on one moment.
+[02:20:05.740 --> 02:20:07.320]   The public comment portion of our meeting
+[02:20:07.320 --> 02:20:09.460]   is to allow the public to bring to Council's attention
+[02:20:09.460 --> 02:20:10.640]   their concerns or comments.
+[02:20:10.640 --> 02:20:12.740]   This section is open for any topic or items
+[02:20:12.740 --> 02:20:13.900]   in the consent agenda.
+[02:20:13.900 --> 02:20:16.920]   In accordance with NJSA 10:4-12A
+[02:20:16.920 --> 02:20:18.280]   and the Old Bridge Rules of Council,
+[02:20:18.280 --> 02:20:20.260]   the Council asks the public to limit their comments
+[02:20:20.260 --> 02:20:21.600]   to three minutes or less.
+[02:20:21.600 --> 02:20:23.940]   Only one member of the public shall approach
+[02:20:23.940 --> 02:20:25.220]   to speak to Council at a time.
+[02:20:25.220 --> 02:20:26.740]   The Council will respect the public's time
+[02:20:26.740 --> 02:20:28.100]   by reframing from any comment
+[02:20:28.100 --> 02:20:30.380]   until the speaker has finished with their allotted time.
+[02:20:30.380 --> 02:20:32.580]   Should be further noted that the public comment portion
+[02:20:32.580 --> 02:20:33.840]   of our meeting is not structured
+[02:20:33.840 --> 02:20:35.440]   as a question and answer session.
+[02:20:35.440 --> 02:20:37.080]   If a member of the public has questions,
+[02:20:37.080 --> 02:20:41.020]   they seek answers to an appointment can be made with the corresponding department's office
+[02:20:41.020 --> 02:20:45.040]   during regular business hours. Township Clerk will regulate the time during the comment portion
+[02:20:45.040 --> 02:20:51.980]   of our meeting. Okay. Thank you. Good evening. I'd like to preface my remarks by mentioning a
+[02:20:51.980 --> 02:20:56.680]   few of the organizations I've been involved with over the course of a lifetime. The Schiller
+[02:20:56.680 --> 02:21:04.960]   Institute, the LaRouche Organization, the American Society of Mechanical Engineers, and many other
+[02:21:04.960 --> 02:21:12.340]   various volunteer organizations we here in ware town have effectively turned our
+[02:21:12.340 --> 02:21:18.380]   weapons into plowshares by the redevelopment of the Nike base in that
+[02:21:18.380 --> 02:21:30.040]   vein I am see asking you to support I have a copy of resolution HR 2014 I think
+[02:21:30.040 --> 02:21:56.220]   It is called, the act may be cited as the Return to Prudent Banking Act of 2023, introduced by Honorable Marcy Kaptur, Republican, Bonnie Watson Coleman, the Honorable Bonnie Watson Coleman is a co-signer of the bill.
+[02:21:56.220 --> 02:22:11.920]   So I have, and effectively, what this would do is separate banking, and it would be, if
+[02:22:11.920 --> 02:22:20.520]   this passes, we could find the money, the trickle-down effect for what we need to do
+[02:22:20.520 --> 02:22:22.300]   for infrastructure in this country.
+[02:22:26.220 --> 02:22:35.540]   So, I'm going to put it before you, people can educate themselves.
+[02:22:35.540 --> 02:22:42.380]   I'd also like to mention my oldest friend that I knew, Amelia Robinson, the first one
+[02:22:42.380 --> 02:22:53.700]   over the bridge in Selma, Alabama.
+[02:22:53.700 --> 02:22:57.460]   And she supported this bill over the course of a lifetime.
+[02:22:57.460 --> 02:23:02.420]   She lived to 111 or so.
+[02:23:02.420 --> 02:23:11.380]   And I would like you to consider the effects that this would have on the economy.
+[02:23:11.380 --> 02:23:14.380]   There have been various resolutions passed over the years.
+[02:23:14.380 --> 02:23:20.160]   Different towns, county governments, yada, yada, yada.
+[02:23:20.160 --> 02:23:21.940]   So I believe you're all intelligent enough.
+[02:23:21.940 --> 02:23:23.380]   I'd like to put this forward to you.
+[02:23:23.380 --> 02:23:29.820]   I would like to ask the council to pass a resolution, perhaps.
+[02:23:29.820 --> 02:23:31.640]   This is a copy I'd like to give you.
+[02:23:42.000 --> 02:23:49.820]   And perhaps with this, we can go up the chain to force our leaders to...
+[02:23:49.820 --> 02:23:52.900]   Sorry, ma'am, it's your time.
+[02:23:53.380 --> 02:24:05.240]   yeah you got it you know then we can you know force our leaders to come to a peace negotiation
+[02:24:05.240 --> 02:24:09.320]   between the ukraines and the russians get it on the get it on the table
+[02:24:09.320 --> 02:24:10.320]   yeah
+[02:24:10.320 --> 02:24:11.320]   pardon
+[02:24:11.320 --> 02:24:21.400]   pardon
+[02:24:23.380 --> 02:24:39.480]   good evening thank you for allowing me to speak good evening everybody several months
+[02:24:39.480 --> 02:24:43.940]   ago I'm not sure exactly the date I didn't check back I asked you guys to bring forward
+[02:24:43.940 --> 02:24:48.780]   a resolution discussing against the power plant that's about to that's being planned
+[02:24:48.780 --> 02:24:54.380]   to go up in Keensby. I know a copy was sent to the township clerk, and it was distributed.
+[02:24:54.840 --> 02:25:00.300]   I'm sure she's nodding, so it gets distributed to the team. What I'm really hoping that you guys
+[02:25:00.300 --> 02:25:07.080]   are going to do is actually read the resolution and bring it forward for discussion publicly
+[02:25:07.080 --> 02:25:14.380]   and perhaps even pass it, because what this is doing, this new power plant, the plan is to double
+[02:25:14.380 --> 02:25:20.860]   the amount of pollution that will be entering the atmosphere in the surrounding 10 20 30 40 miles
+[02:25:20.860 --> 02:25:28.220]   you know just however it flies that is going to doubled it's doubled from the five other power
+[02:25:28.220 --> 02:25:34.860]   plants that are in the area so one power plant is going to be five times as dirty basically
+[02:25:35.580 --> 02:25:40.860]   now i'm not really asking for much it's really right now middlesex county has a d rating it was
+[02:25:40.860 --> 02:25:46.780]   an f rating i'm not sure why i went to a d rating by the american lung association but again i really
+[02:25:46.780 --> 02:25:53.740]   really hope you'd bring this resolution forward council president it's in your hands too i hope
+[02:25:53.740 --> 02:26:00.300]   you consider it thank you have a great evening council i just wanted to let you know that that
+[02:26:00.300 --> 02:26:06.140]   resolution that um miss jocknowitz is talking about we received on june 9th and i forwarded it
+[02:26:06.140 --> 02:26:11.820]   out to all the council members for anybody who is interested in going back to research or if
+[02:26:11.820 --> 02:26:16.860]   you need another copy i do have it i'll send it forward yeah i didn't realize it was that long
+[02:26:16.860 --> 02:26:22.620]   ago wow it's time flies when we're having fun there you go please please read the resolution
+[02:26:22.620 --> 02:26:30.380]   and consider bringing it forward for discussion public otherwise thank you
+[02:26:36.140 --> 02:26:45.080]   We could, anyone else in the public wish to be heard this evening?
+[02:26:45.080 --> 02:26:50.940]   Seeing no hands, then I'll close the public portion and ask for a motion to adjourn.
+[02:26:50.940 --> 02:26:51.940]   No.
+[02:26:51.940 --> 02:26:54.580]   Do we need to go into executive session?
+[02:26:54.580 --> 02:27:00.900]   You need a motion, you have resolution to adjourn into executive session, discuss personnel
+[02:27:00.900 --> 02:27:01.900]   manner.
+[02:27:01.900 --> 02:27:02.900]   Make a motion to executive session.
+[02:27:02.900 --> 02:27:08.340]   to go to executive session is there yes to uh discuss the person are we returning no we're not
+[02:27:10.340 --> 02:27:12.580]   right just want to make it clear to the public
+[02:27:15.700 --> 02:27:22.740]   no council council comments no council comments tonight do you want council comments no not
+[02:27:22.740 --> 02:27:32.100]   particularly i think we're good all right then let then everybody have only if you ask my opinion
+[02:27:32.100 --> 02:27:42.580]   sure why not okay all right so make a move to adjourn and go into an executive session and
+[02:27:42.580 --> 02:27:44.180]   and forego the council.
+[02:27:44.180 --> 02:27:45.420]   - Councilperson Paskitti.
+[02:27:45.420 --> 02:27:47.580]   - Yes. - Second.
+[02:27:47.580 --> 02:27:48.980]   - Second.
+[02:27:48.980 --> 02:27:51.500]   - Councilperson Walker.
+[02:27:51.500 --> 02:27:52.340]   - Roll call.
+[02:27:52.340 --> 02:27:53.820]   Councilperson Dacama.
+[02:27:53.820 --> 02:27:54.660]   - Yes.
+[02:27:54.660 --> 02:27:56.140]   - Councilperson Desai.
+[02:27:56.140 --> 02:27:57.420]   - Councilperson Garcia.
+[02:27:57.420 --> 02:27:58.260]   - Yes.
+[02:27:58.260 --> 02:27:59.980]   - Councilperson Dr. Greenberg-Bellet.
+[02:27:59.980 --> 02:28:00.820]   - Yes.
+[02:28:00.820 --> 02:28:01.660]   - Councilperson Paskitti.
+[02:28:01.660 --> 02:28:02.500]   - Yes.
+[02:28:02.500 --> 02:28:03.340]   - Councilperson Walker.
+[02:28:03.340 --> 02:28:04.180]   - Yes.
+[02:28:04.180 --> 02:28:05.020]   - Councilpresident Sohar.
+[02:28:05.020 --> 02:28:05.860]   - Yes.
+[02:28:12.580 --> 02:28:42.560]   Thank you.
+[02:28:42.580 --> 02:28:59.140]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting May 9th, 2023/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting May 9th, 2023/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   860.33 ms
+whisper_print_timings:     fallbacks =   2 p /   2 h
+whisper_print_timings:      mel time =  2698.34 ms
+whisper_print_timings:   sample time = 31287.41 ms / 131296 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 223363.28 ms /   332 runs (   672.78 ms per run)
+whisper_print_timings:   decode time =  1679.71 ms /   461 runs (     3.64 ms per run)
+whisper_print_timings:   batchd time = 106641.34 ms / 130167 runs (     0.82 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 367362.34 ms
+ggml_metal_free: deallocating

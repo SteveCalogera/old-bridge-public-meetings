@@ -138,6 +138,15 @@ def same_meeting(docs, date, kind):
     return docs[on_day[0]] if len(on_day) == 1 else {}
 
 
+def records_of(docs, date, kind):
+    """A transcript's official records: same date and type, or else the only meeting of that date
+    that has records but no transcript of its own (the township labelled it differently)."""
+    if set(docs.get((date, kind), {})) - {"Transcript"}:
+        return docs[(date, kind)]
+    on_day = [k for k in docs if k[0] == date and k[1] != kind and "Transcript" not in docs[k]]
+    return docs[on_day[0]] if len(on_day) == 1 else {}
+
+
 def doc_order(name):
     return (DOC_ORDER.index(name) if name in DOC_ORDER else len(DOC_ORDER), name)
 
@@ -206,7 +215,7 @@ def main():
         out_dir = LIB / board["folder"] / date[:4]
         out_dir.mkdir(parents=True, exist_ok=True)
         name = f"{date} {kind} - Transcript.md"
-        official = {doc: f for doc, f in same_meeting(documents(LIB / board["folder"]), date, kind).items()
+        official = {doc: f for doc, f in records_of(documents(LIB / board["folder"]), date, kind).items()
                     if doc != "Transcript"}
         if official:
             links = " · ".join(f"[{doc}]({url(f.relative_to(out_dir) if f.parent == out_dir else Path('..') / f.parent.name / f.name)})"

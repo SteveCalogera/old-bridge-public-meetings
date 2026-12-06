@@ -1,0 +1,2168 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.011 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.069 sec (max single = 0.069 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Special Council Meeting June 27th, 2023/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Special Council Meeting June 27th, 2023/work/audio.wav' (184262415 samples, 11516.4 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:51.660]   Good evening. I'd like to call to order this special June 27, 2023, Old Bridge Township
+[00:05:51.660 --> 00:05:56.360]   Council meeting. Will everyone please rise? We'll do a Pledge of Allegiance and then please
+[00:05:56.360 --> 00:05:59.420]   remain standing for a moment of silence and a prayer.
+[00:06:00.040 --> 00:06:05.760]   I pray the region, to the flag of the United States of America, and to the republic for
+[00:06:05.760 --> 00:06:12.100]   which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:06:12.620 --> 00:06:17.280]   It's customary in this chamber, we stand for a moment to remember those who are protecting
+[00:06:17.280 --> 00:06:19.180]   our freedoms, both here and abroad.
+[00:06:19.820 --> 00:06:25.700]   For our first responders, for those who have made the ultimate sacrifice, a moment of silence,
+[00:06:25.860 --> 00:06:26.100]   please.
+[00:06:26.360 --> 00:06:39.840]   mr paschetti our prayer your lord bless thy servants in the ministry of public affairs
+[00:06:39.840 --> 00:06:44.880]   who serve thee in this chamber give us quiet minds and hearts that we may hear your voice
+[00:06:44.880 --> 00:06:50.120]   help us to know when to speak when to be silent give us strength to oppose the wrong
+[00:06:50.120 --> 00:06:54.100]   and uphold the right and grant that we have a good conscience that soul
+[00:06:54.100 --> 00:06:56.580]   at peace with thee and with one another.
+[00:06:56.780 --> 00:06:56.980]   Amen.
+[00:06:57.440 --> 00:06:57.740]   Amen.
+[00:06:58.360 --> 00:06:59.420]   Please be seated.
+[00:07:02.920 --> 00:07:03.800]   Roll call.
+[00:07:04.140 --> 00:07:05.200]   Councilperson DeCaro?
+[00:07:06.240 --> 00:07:06.480]   Here.
+[00:07:07.020 --> 00:07:08.300]   Councilperson DePalma?
+[00:07:08.540 --> 00:07:08.780]   Here.
+[00:07:09.360 --> 00:07:10.540]   Councilperson Desai?
+[00:07:10.860 --> 00:07:11.120]   Here.
+[00:07:11.460 --> 00:07:12.500]   Councilperson Garcia?
+[00:07:12.900 --> 00:07:13.100]   Here.
+[00:07:13.480 --> 00:07:15.240]   Councilperson Dr. Greenberg-Bellai?
+[00:07:15.540 --> 00:07:15.780]   Here.
+[00:07:15.780 --> 00:07:18.840]   Let the record reflect that Councilperson Murphy is absent.
+[00:07:19.420 --> 00:07:20.500]   Councilperson Paskitti?
+[00:07:20.780 --> 00:07:20.900]   Here.
+[00:07:21.620 --> 00:07:24.040]   Council Vice President Walker?
+[00:07:24.100 --> 00:07:29.540]   here and council president sohar here thank you good evening everyone this meeting's being held
+[00:07:29.540 --> 00:07:33.320]   in conformance with the open public meetings act notice has been given to the official newspapers
+[00:07:33.320 --> 00:07:39.760]   of the township on june 23rd 2023 and has been posted in public places next open public meeting
+[00:07:39.760 --> 00:07:45.660]   of the township council will be held on tuesday july 11 2023 at 7 30 p.m take notice that this
+[00:07:45.660 --> 00:07:49.700]   special meeting of the township council of the township of old bridge will be held in the old
+[00:07:49.700 --> 00:07:54.360]   Bridge Municipal Complex, 1 Old Bridge Plaza, Old Bridge, New Jersey at 6 o'clock p.m. and is open
+[00:07:54.360 --> 00:07:59.400]   to the public. Formal action may be taken on the agenda items listed or any other matters as may
+[00:07:59.400 --> 00:08:10.140]   come before the Township Council. Okay, thank you very much. Okay, so first item is the block party.
+[00:08:11.740 --> 00:08:19.280]   Okay. So, Council President, this is a block party request for 40 Southwood Drive to be held
+[00:08:19.280 --> 00:08:27.460]   on July 4th, 2023, from 2 p.m. to 10 p.m., and we have Councilman Paschetti, who is here
+[00:08:27.460 --> 00:08:29.060]   to speak on his block party.
+[00:08:29.540 --> 00:08:30.360]   Okay, good evening.
+[00:08:30.620 --> 00:08:31.460]   Good evening.
+[00:08:31.580 --> 00:08:33.760]   Tony Paschetti for the Southwood Drive.
+[00:08:35.040 --> 00:08:43.020]   My kids have always had a barbecue with the neighbors every 4th of July, and it usually
+[00:08:43.020 --> 00:08:48.840]   turns out to be really good, and this year they wanted to have a block party.
+[00:08:49.280 --> 00:08:55.200]   and it's just cutting off sunrise just two driveways it's a small area
+[00:08:56.480 --> 00:09:03.440]   just so they can play in the street and stuff so that's about it and so um we did receive
+[00:09:03.440 --> 00:09:09.840]   all the proper um requirements set forth that they have been met we've received confirmation
+[00:09:09.840 --> 00:09:17.520]   from the chief of police from our oem and from our fire marshal so everything's set and i believe
+[00:09:18.240 --> 00:09:24.840]   Everything is in order for the block party to take place. Okay, so you're good to go. Okay. I appreciate your vote of yes
+[00:09:24.840 --> 00:09:27.860]   Okay, thank you. So we're gonna take a roll call
+[00:09:28.860 --> 00:09:30.860]   Council person. Oh, do you want to open to the public?
+[00:09:30.860 --> 00:09:33.000]   Yeah, you know I have to open to the public first
+[00:09:33.000 --> 00:09:36.860]   Is there anyone in the public who would like to be heard on this block party?
+[00:09:37.680 --> 00:09:42.720]   Anybody want to come? No teased. Okay. See you. No hands. I'm sorry
+[00:09:43.380 --> 00:09:48.220]   Just keep cooking. I see you. No hands. I will close the public and now go to a roll call
+[00:09:48.240 --> 00:09:49.340]   from the council, please.
+[00:09:50.060 --> 00:09:51.220]   Councilperson DeCaro.
+[00:09:51.580 --> 00:09:52.020]   Yes.
+[00:09:52.280 --> 00:09:53.360]   Councilperson DePama.
+[00:09:53.640 --> 00:09:53.940]   Yes.
+[00:09:54.280 --> 00:09:55.520]   Councilperson Desai.
+[00:09:55.820 --> 00:09:56.160]   Yes.
+[00:09:56.480 --> 00:09:57.460]   Councilperson Garcia.
+[00:09:58.020 --> 00:09:58.280]   Yes.
+[00:09:58.480 --> 00:10:00.040]   Councilperson Dr. Greenberg-Belli.
+[00:10:00.280 --> 00:10:00.580]   Yes.
+[00:10:00.820 --> 00:10:01.940]   Councilperson Pascitti.
+[00:10:02.380 --> 00:10:03.120]   Yes, thank you.
+[00:10:03.320 --> 00:10:04.660]   Council Vice President Walker.
+[00:10:04.900 --> 00:10:05.160]   Yes.
+[00:10:05.340 --> 00:10:06.680]   And Council President Sohar.
+[00:10:06.780 --> 00:10:07.060]   Yes.
+[00:10:07.500 --> 00:10:08.660]   Okay, Tony, enjoy.
+[00:10:09.520 --> 00:10:16.920]   So we do need to take a motion and a second for a recess for about 15 minutes while we
+[00:10:16.920 --> 00:10:21.540]   wait for our Township Council to appear for our public hearings on our liquor
+[00:10:21.540 --> 00:10:28.580]   licenses. So may I get a motion? Motion. Second. Dr. Greenberg? Bell, aye. Who seconded? I did.
+[00:10:29.480 --> 00:10:35.360]   Councilperson Peskiddy? Right. We need to wait a few minutes. Our attorney is, he should, yeah,
+[00:10:35.460 --> 00:10:41.660]   he should be here momentarily, but we can proceed with this, with these proceedings without our
+[00:10:41.660 --> 00:10:46.700]   attorney. So it just will be hopefully a few minutes. He had told me maybe 10 after six. So
+[00:10:46.700 --> 00:10:51.840]   we're hoping for you know quick resolution to this i apologize but traffic is a little crazy
+[00:10:51.840 --> 00:10:57.680]   at this hour so we're going to take a roll call on the motion to take a recess council person to
+[00:10:57.680 --> 00:11:04.880]   caro yes council person to palma yes council person to sigh council person garcia yes council
+[00:11:04.880 --> 00:11:10.760]   person dr greenberg belli yes council person paschetti yes council vice president walker yes
+[00:11:10.760 --> 00:11:17.800]   Council President Sohar? Yes. Eight yeses, so we will come back into adjournment around 6:20.
+[00:11:19.320 --> 00:11:23.080]   Okay. Would you bring the gentleman up to speed? We are on a recess. We're
+[00:11:23.080 --> 00:11:30.040]   waiting for our attorney. He was caught in traffic. He will be here momentarily.
+[00:11:40.760 --> 00:12:10.740]   Thank you.
+[00:12:10.760 --> 00:12:40.740]   Thank you.
+[00:12:40.760 --> 00:13:10.740]   Thank you.
+[00:13:10.760 --> 00:13:40.740]   Thank you.
+[00:13:40.760 --> 00:14:10.740]   Thank you.
+[00:14:10.760 --> 00:14:26.780]   Would we like to take a motion to re-enter open?
+[00:14:26.780 --> 00:14:27.780]   Please.
+[00:14:27.780 --> 00:14:28.780]   Move it.
+[00:14:28.780 --> 00:14:29.780]   Okay.
+[00:14:29.780 --> 00:14:34.780]   So it's moved by Mr. De Palma and second by Dr. Greenberg-Belli.
+[00:14:34.780 --> 00:14:37.780]   And roll call, Councilperson DeCaro?
+[00:14:37.780 --> 00:14:38.780]   Yes.
+[00:14:38.780 --> 00:14:39.780]   Councilperson De Palma?
+[00:14:39.780 --> 00:14:40.760]   Yes.
+[00:14:40.760 --> 00:14:41.820]   Councilperson Desai.
+[00:14:42.140 --> 00:14:42.360]   Yes.
+[00:14:42.580 --> 00:14:43.600]   Councilperson Garcia.
+[00:14:44.040 --> 00:14:44.280]   Yes.
+[00:14:44.480 --> 00:14:46.140]   Councilperson Dr. Greenberg-Bellai.
+[00:14:46.220 --> 00:14:46.520]   Yes.
+[00:14:46.740 --> 00:14:47.880]   Councilperson Paskitti.
+[00:14:48.020 --> 00:14:48.280]   Yes.
+[00:14:48.660 --> 00:14:49.940]   Council Vice President Walker.
+[00:14:50.140 --> 00:14:50.400]   Yes.
+[00:14:50.560 --> 00:14:51.740]   And Council President Sohar.
+[00:14:51.860 --> 00:14:52.160]   Yes.
+[00:14:52.400 --> 00:14:53.080]   Eight yeses.
+[00:14:53.200 --> 00:14:56.220]   We are re-entering open session at 6-11.
+[00:14:56.600 --> 00:14:56.960]   Okay.
+[00:14:57.060 --> 00:14:57.940]   Good evening, everyone.
+[00:14:58.060 --> 00:14:59.580]   And now we'll proceed with the meeting.
+[00:14:59.680 --> 00:15:00.940]   And thank you for your patience.
+[00:15:01.120 --> 00:15:02.240]   It was very appreciated.
+[00:15:02.960 --> 00:15:03.080]   Okay.
+[00:15:03.080 --> 00:15:04.080]   The first one will be...
+[00:15:04.920 --> 00:15:05.340]   Are we good?
+[00:15:05.900 --> 00:15:06.140]   Guys?
+[00:15:10.760 --> 00:15:24.920]   Okay, all right, H2 Resolution Granting Application for Plenary Retail Consumption License Renewal
+[00:15:24.920 --> 00:15:40.360]   for Route 35 Associates, license number 1209-33-035-008 for the 2023-2024 license
+[00:15:40.360 --> 00:15:44.860]   term with conditions. Good evening. Good evening. Anthony Sparrow representing
+[00:15:44.860 --> 00:15:55.280]   Route 35 Associates, LLC. Are we good, Kate? I'm sorry. Everything in order? Yes, this
+[00:15:55.280 --> 00:16:05.980]   is for Route 35 Associates for, it's Jersey Girls. Yes. And they have met all of the requirements
+[00:16:05.980 --> 00:16:15.460]   to renew, there were some stipulations on their license which would continue. So, you
+[00:16:15.460 --> 00:16:20.300]   are in agreement with the stipulations placed on your license? Yes, I agree to all the conditions
+[00:16:20.300 --> 00:16:28.400]   on the license. Does anyone from the Council have questions? Seeing no hands, I will open
+[00:16:28.400 --> 00:16:35.800]   it to the public. Is there anyone in the public who wishes to be heard on this matter? Seeing
+[00:16:35.800 --> 00:16:45.240]   no hands I will close the public and I will ask for a motion do I have a motion move it
+[00:16:45.240 --> 00:16:54.840]   do I have a second second okay so moved by Dr. Greenberg Belli second by Mr. Garcia
+[00:16:54.840 --> 00:17:02.100]   roll call councilperson Decaro yes councilperson De Palma yes councilperson Desai
+[00:17:02.100 --> 00:17:09.040]   yes councilperson garcia yes councilperson dr greenberg belli yes councilperson paschetti yes
+[00:17:09.040 --> 00:17:14.520]   councilperson walker yes council president sohar yes eight yes thank you have a good evening
+[00:17:14.520 --> 00:17:22.460]   h3 resolution granting application for plenary retail consumption license renewal
+[00:17:22.460 --> 00:17:39.800]   for Sideline Lounge, Incorporated, Club 516, license number 1209-33-004-002 for the 2023-2024
+[00:17:39.800 --> 00:17:42.280]   license term with conditions.
+[00:17:42.780 --> 00:17:43.220]   Good evening.
+[00:17:45.340 --> 00:17:52.440]   So, yes, this gentleman from, I'm sorry, Sideline Lounge, Club 516, has met all the
+[00:17:52.440 --> 00:17:59.440]   requirements set forth by ABC guidelines, their tax clearance has been paid to date,
+[00:17:59.440 --> 00:18:07.440]   and they are ready to renew with the outstanding conditions of...
+[00:18:07.440 --> 00:18:11.380]   On Friday and Saturdays from 6:00 PM to closing, the licensee will have someone on duty at
+[00:18:11.380 --> 00:18:17.540]   the door to check IDs in the parking lot to be patrolled to make sure people are not gathering.
+[00:18:17.540 --> 00:18:20.860]   Okay, so you're good with the terms, correct?
+[00:18:21.820 --> 00:18:24.480]   Okay, anyone on council have a question for the gentleman?
+[00:18:25.960 --> 00:18:27.600]   Okay, I'll open it to the public.
+[00:18:27.740 --> 00:18:31.040]   Is there anyone here on the public who wishes to be heard on this matter?
+[00:18:32.480 --> 00:18:36.180]   Seeing no hands, I'll close the public portion, and I'll ask for a motion.
+[00:18:38.840 --> 00:18:39.560]   Move it.
+[00:18:41.100 --> 00:18:42.540]   Council, Vice President Walker.
+[00:18:42.540 --> 00:18:45.280]   Yep, Walker, second by Mr. De Palma.
+[00:18:45.400 --> 00:18:45.600]   Second.
+[00:18:45.700 --> 00:18:46.040]   Okay.
+[00:18:46.920 --> 00:18:52.680]   roll call councilperson de caro yes councilperson de palma yes councilperson desai
+[00:18:53.640 --> 00:18:59.800]   councilperson garcia yes councilperson dr greenberg belli yes councilperson paschetti yes
+[00:18:59.800 --> 00:19:06.600]   councilperson walker yes council president sohar yes eight yeses thank you very much have a good
+[00:19:06.600 --> 00:19:15.320]   evening 43 years thanks okay thank you all right have a good night h4 resolution renewing plenary
+[00:19:15.320 --> 00:19:28.540]   Retail Consumption License for Sarthi Corporation 1209-33-019-007 in the Township of Oldbridge
+[00:19:28.540 --> 00:19:29.540]   with conditions.
+[00:19:29.800 --> 00:19:30.320]   Good evening.
+[00:19:32.000 --> 00:19:33.160]   Yes, hi.
+[00:19:33.160 --> 00:19:39.980]   This is for Liquor License 1209-33-019-007 for Sarthi Corporation.
+[00:19:40.660 --> 00:19:45.940]   They have also come in compliance and had no tax clearance issues.
+[00:19:46.320 --> 00:19:51.120]   They just are looking to be renewed with the current outstanding restrictions of.
+[00:19:51.640 --> 00:19:54.800]   Digital surveillance to continue for seven days of recording.
+[00:19:55.360 --> 00:19:56.400]   Are you in agreement?
+[00:19:56.460 --> 00:19:56.660]   Yes.
+[00:19:57.020 --> 00:19:57.440]   Okay.
+[00:19:57.800 --> 00:20:00.640]   Does anyone on the council have a question for the gentleman?
+[00:20:02.020 --> 00:20:03.380]   Mr. Paschetti.
+[00:20:03.680 --> 00:20:04.760]   Where's the location?
+[00:20:04.760 --> 00:20:09.660]   It's right behind Walgreens, right on Madison Road.
+[00:20:10.660 --> 00:20:10.940]   Okay.
+[00:20:12.460 --> 00:20:14.140]   Anyone else for the gentleman?
+[00:20:14.920 --> 00:20:16.380]   I'll open it to the public.
+[00:20:16.380 --> 00:20:19.920]   Is there anyone here in the public who wishes to be heard on this matter?
+[00:20:20.640 --> 00:20:24.640]   Seeing no hands, I'll close public portion and ask for a motion.
+[00:20:25.320 --> 00:20:25.820]   Move it.
+[00:20:26.300 --> 00:20:30.140]   Okay, move Mr. Desai, seconded by Dr. Greenberg-Belli.
+[00:20:33.100 --> 00:20:33.980]   Roll call.
+[00:20:34.480 --> 00:20:35.700]   Councilperson DeCaro?
+[00:20:36.040 --> 00:20:36.360]   Yes.
+[00:20:36.800 --> 00:20:38.080]   Councilperson DePalma?
+[00:20:38.320 --> 00:20:38.680]   Yes.
+[00:20:38.860 --> 00:20:40.060]   Councilperson Desai?
+[00:20:40.180 --> 00:20:40.580]   Yes.
+[00:20:40.660 --> 00:20:47.060]   councilperson garcia yes councilperson dr greenberg belli yes councilperson paschetti yes council
+[00:20:47.060 --> 00:20:53.220]   vice president walker yes council president sohar yes eight yeses thank you very much have a good
+[00:20:53.220 --> 00:21:04.740]   evening h5 resolution renewing plenary retail consumption license renewal for red zebra llc
+[00:21:05.300 --> 00:21:20.820]   a gentleman's club license number 1209-33-009-003 for the 2023-2024 license term with conditions
+[00:21:23.700 --> 00:21:28.580]   madam president uh this one's a little unique um in that the township
+[00:21:28.580 --> 00:21:35.540]   The clerk received an objection to the renewal that was filed.
+[00:21:35.540 --> 00:21:45.160]   Timely notice of the objection was provided to the hearing, a notice of the hearing regarding
+[00:21:45.160 --> 00:21:52.480]   the renewal was provided to the applicant, applicant's counsel, as well as the representative
+[00:21:52.480 --> 00:21:56.460]   of the objectors as well.
+[00:21:56.460 --> 00:22:04.140]   So we note that, that being said, this one's going to take a little bit longer.
+[00:22:04.140 --> 00:22:05.140]   Okay.
+[00:22:05.140 --> 00:22:08.140]   Is there council representation for Red Zebra?
+[00:22:08.140 --> 00:22:09.140]   Okay.
+[00:22:09.140 --> 00:22:10.140]   Come on up.
+[00:22:10.140 --> 00:22:11.140]   Good evening.
+[00:22:11.140 --> 00:22:17.140]   State your name for the record, please.
+[00:22:17.140 --> 00:22:23.980]   So, as Mr. Roselli said, Red Zebra did have their tax clearance taken care of and they
+[00:22:23.980 --> 00:22:33.660]   They did file a petition in a timely fashion, but that we did receive a complaint as far
+[00:22:33.660 --> 00:22:39.420]   as an objection to renewing the license for this license term.
+[00:22:40.140 --> 00:22:42.440]   I believe there's a representative from the objectors.
+[00:22:43.200 --> 00:22:43.500]   Yes.
+[00:22:44.140 --> 00:22:45.520]   You can just give your name for the record.
+[00:22:48.460 --> 00:22:53.500]   James Sullivan, president and resident of Farrington Ridge Home Energy Association.
+[00:22:53.980 --> 00:22:55.980]   Thank you, Sullivan.
+[00:23:23.980 --> 00:23:53.960]   Thank you very much.
+[00:23:53.980 --> 00:24:18.300]   Well, I guess initially, Mr. Nolen, Mr. Nolen, I communicated to the extent I had given him
+[00:24:18.300 --> 00:24:19.300]   information.
+[00:24:19.300 --> 00:24:20.300]   I gave him some information.
+[00:24:20.300 --> 00:24:23.460]   I believe the objector had -- he handed me a packet.
+[00:24:23.460 --> 00:24:26.380]   I haven't had a chance to renew it.
+[00:24:26.380 --> 00:24:29.600]   But basically, there's a series of things.
+[00:24:29.600 --> 00:24:34.100]   I think as part of the investigation, the police department also had recommended additional
+[00:24:34.100 --> 00:24:38.240]   conditions to be imposed on the applicant for the renewal of the license.
+[00:24:38.240 --> 00:24:45.140]   That was based upon investigations conducted by the police department in a series of complaints
+[00:24:45.140 --> 00:24:50.620]   that were filed with the police department.
+[00:24:50.620 --> 00:25:06.520]   Those conditions include -- the police department is recommending six special conditions that
+[00:25:06.520 --> 00:25:10.540]   the chief has also concurred with.
+[00:25:10.540 --> 00:25:17.320]   Those conditions that the red zebras not to create any excessive noise or play music between
+[00:25:17.320 --> 00:25:23.680]   the hours of 11:30 p.m. and 7:00 a.m. Monday through Friday, except for Saturday, Sunday,
+[00:25:23.680 --> 00:25:31.320]   and New Year's Day, when the hours shall be between 12:30 a.m. and 7:00 a.m. The Red
+[00:25:31.320 --> 00:25:37.520]   Zebra is to close its establishment at 12:00 a.m. midnight, Monday through Friday, except
+[00:25:37.520 --> 00:25:44.320]   for Saturday, Sunday, and New Year's Day, when the hours shall be to 1:00 a.m. There
+[00:25:44.320 --> 00:25:51.860]   There shall be no loitering of any such in the rear parking lot of the establishment.
+[00:25:51.860 --> 00:25:57.080]   All exterior doors to the Red Zebra must be closed at all times while the establishment
+[00:25:57.080 --> 00:26:01.960]   is open for business and music is played.
+[00:26:01.960 --> 00:26:08.280]   A smoking area must be designated in the front of the business, the Route 34 side, which
+[00:26:08.280 --> 00:26:13.440]   is to be monitored by personnel of the Red Zebra to ensure no loitering occurring or
+[00:26:13.440 --> 00:26:16.480]   excessive noisemaking.
+[00:26:16.480 --> 00:26:22.220]   The Old Bridge Police Department is to be granted authorization to install a community
+[00:26:22.220 --> 00:26:30.400]   crime camera on the outside of the building with Red Zebra providing power and the internet
+[00:26:30.400 --> 00:26:34.920]   if the police department feels it is required.
+[00:26:34.920 --> 00:26:42.100]   The police department will supply the camera wiring and install the camera, and the police
+[00:26:42.100 --> 00:26:47.920]   Department will coordinate with Red Zebra if they decide to proceed with that
+[00:26:47.920 --> 00:26:56.160]   particular condition. Some of the events that led to this, there were a series of
+[00:26:56.160 --> 00:27:03.440]   complaints over the past year, which were responded to by our police department.
+[00:27:03.440 --> 00:27:08.700]   Is there someone from the department present? Were you the investigator? And you
+[00:27:08.700 --> 00:27:12.860]   prepare the report? Maybe it would be better if you come forward and you can, if you have
+[00:27:12.860 --> 00:27:24.180]   a copy, you can provide it. Detective Caffey, is that how you say that? I'm sorry. Detective
+[00:27:24.180 --> 00:27:30.280]   Jessica Caffey and Detective Caffey actually, I apologize, Detective, I should ask if you're
+[00:27:30.280 --> 00:27:37.520]   present first. If she conducted the investigation, is that correct? Yes, that's correct. All
+[00:27:37.520 --> 00:27:45.460]   And the investigation, as I mentioned, you had suggested six conditions be included to the liquor license, is that correct?
+[00:27:45.700 --> 00:27:46.100]   That's correct.
+[00:27:46.180 --> 00:27:55.720]   And the conditions that I had read, those are the six conditions that you had suggested be included for the renewal of the license?
+[00:27:56.060 --> 00:27:56.500]   That's correct.
+[00:27:56.760 --> 00:28:00.560]   And you presented that to the chief, and the chief concurred with that recommendation?
+[00:28:00.920 --> 00:28:01.340]   That's correct.
+[00:28:01.340 --> 00:28:14.880]   Again, if you could provide to counsel and the applicant and also the public the investigation that was conducted and the results of the investigation, which led to your recommending these conditions be imposed.
+[00:28:14.880 --> 00:28:22.320]   Sure. So this department was basically notified back in November of 2022 that the Red Zebra was under a new management.
+[00:28:22.980 --> 00:28:27.020]   And since then, the call volume significantly increased.
+[00:28:28.740 --> 00:28:34.740]   And we've been there a total of 30 times since that, you know, new management came into place.
+[00:28:35.260 --> 00:28:39.920]   And there's been Old Bridge Township ordinance violations.
+[00:28:39.920 --> 00:28:50.520]   I believe there's three of them that were issued for the establishment staying open later than the ordinance states, which is 30-9.
+[00:28:50.800 --> 00:28:57.180]   We've also had several assault calls, aggravated assault, dispute, noise complaints, loud music.
+[00:28:57.860 --> 00:29:07.620]   And just for this memo, I referred a few that kind of support the conditions that I had asked to be in place,
+[00:29:08.220 --> 00:29:11.960]   which include just recently, June 4th of this year,
+[00:29:12.420 --> 00:29:15.180]   we had an aggravated assault at the establishment.
+[00:29:15.180 --> 00:29:23.140]   And that was in the early morning hours around 3.57 a.m.
+[00:29:23.680 --> 00:29:25.860]   But there's a slew of other.
+[00:29:26.380 --> 00:29:32.760]   We've had multiple noise complaints May 20th of 2023, 2 a.m., loud music.
+[00:29:33.560 --> 00:29:37.680]   For instance, for reference, Patrol,
+[00:29:37.680 --> 00:29:40.180]   they observed that the exterior door of the business
+[00:29:40.180 --> 00:29:42.800]   was ajar, which causes the music to be heard
+[00:29:42.800 --> 00:29:46.740]   by the surrounding residents.
+[00:29:46.740 --> 00:29:49.220]   But once the door was secured and closed,
+[00:29:49.220 --> 00:29:53.600]   the music had diminished, and it wasn't as loud.
+[00:29:53.600 --> 00:29:57.540]   In addition, when the establishment
+[00:29:57.540 --> 00:30:04.620]   closing for the for the evening patrol responded to the establishment in the
+[00:30:04.620 --> 00:30:08.460]   rear parking lot there was a gathering of people leaving for the evening and
+[00:30:08.460 --> 00:30:18.660]   causing excessive noise as well also we've had a couple of salts disputes some
+[00:30:18.660 --> 00:30:23.460]   occur inside some occur outside so this has been reoccurring we've been going to
+[00:30:23.460 --> 00:30:29.400]   the establishment several times a week, sometimes even more, but it's always during the early
+[00:30:29.400 --> 00:30:30.260]   morning hours.
+[00:30:33.160 --> 00:30:41.120]   Ms. Caffey, I noted you in your report, you had highlighted five incidences, but in another
+[00:30:41.120 --> 00:30:53.600]   report um based upon um an investigation from january 22 is that january of 2022 or january
+[00:30:53.600 --> 00:30:59.360]   22nd of this year you had there's a list of uh oh are you talking about the yearly inspection
+[00:30:59.360 --> 00:31:06.640]   correct right okay yeah so that is from january of 2022 to i mean i'm sorry june of 2022 to june
+[00:31:06.640 --> 00:31:12.640]   of 2023 and that's for all the establishments so that's just the yearly report all right um this
+[00:31:12.640 --> 00:31:19.140]   memo is just from november of 2022 establishing the new management that the business has been under
+[00:31:19.140 --> 00:31:26.440]   right so so during for the annual report you had noted a series of these were complaints
+[00:31:26.440 --> 00:31:34.320]   investigations as well yes uh that are numbered a through x so i guess that's 24 i didn't remember
+[00:31:34.320 --> 00:31:40.340]   my alphabet, right? Twenty-four other complaints, and are the five that you highlighted in addition
+[00:31:40.340 --> 00:31:47.540]   to the 24 previous? They're included, okay. Yes. And again, those included the loud music as you
+[00:31:47.540 --> 00:31:53.920]   indicated. There are multiple loud music complaints, noise complaints, the assault
+[00:31:53.920 --> 00:32:03.400]   complaint, township ordinance violations, and there's harassment as well. Again, the township
+[00:32:03.400 --> 00:32:10.900]   ordinance violation, that is in reference to opening up, being open after hours?
+[00:32:11.320 --> 00:32:11.780]   That's correct.
+[00:32:12.120 --> 00:32:15.780]   Now, in those instances for the ordinance violations, were summons issued?
+[00:32:16.160 --> 00:32:16.460]   Yes.
+[00:32:16.880 --> 00:32:20.140]   And do you know the dispositions of those summonses?
+[00:32:20.260 --> 00:32:20.580]   I don't.
+[00:32:25.460 --> 00:32:28.240]   Do you have anything else to add, Detective?
+[00:32:28.720 --> 00:32:29.140]   Nope, sorry.
+[00:32:29.140 --> 00:32:30.220]   Thank you.
+[00:32:30.220 --> 00:32:38.600]   If we can hear from Mr. Nolan in regards to the complaint raised by the police department and the additional conditions
+[00:32:44.920 --> 00:32:49.080]   You're good. Yeah, you know, I mean I don't have to stand on my account
+[00:32:51.480 --> 00:32:53.480]   First I want to clarify that
+[00:32:54.340 --> 00:32:58.840]   When we're talking about complaints, we're talking about police calls. They're not complaints. They're not
+[00:32:59.840 --> 00:33:06.640]   Criminal complaints signed on every case when when we're speaking about how many complaints to word that those are police calls
+[00:33:06.640 --> 00:33:12.080]   They are not signed complaints. They're not charging documents as to what formerly is a complaint
+[00:33:13.520 --> 00:33:15.520]   So that's we're talking about
+[00:33:15.980 --> 00:33:23.040]   Not that that's okay, but and my understanding is that none of these matters have been adjudicated. I there's another attorney that's handling
+[00:33:23.660 --> 00:33:28.940]   the matters in municipal court and my understanding is that those those matters are pending
+[00:33:29.840 --> 00:33:32.700]   AND SO THERE ARE NO, TO MY UNDERSTANDING,
+[00:33:32.700 --> 00:33:35.420]   THERE ARE NO ADJUDICATIONS, AND I CAN BE CORRECTED,
+[00:33:35.420 --> 00:33:36.820]   BUT MY UNDERSTANDING IS THAT THERE ARE NO
+[00:33:36.820 --> 00:33:43.020]   ADJUDICATIONS YET ON ANY OF THESE MATTERS.
+[00:33:43.020 --> 00:33:46.520]   THIS, AND CERTAINLY THE OFFICER IS CORRECT
+[00:33:46.520 --> 00:33:52.760]   THAT THESE RASH OF CALLS ARE A PRODUCT
+[00:33:52.760 --> 00:33:58.140]   OF THE MANAGEMENT THAT TOOK OVER IN NOVEMBER.
+[00:33:58.140 --> 00:34:03.880]   THE ORIGINAL OWNERS WISH TO COME BACK
+[00:34:03.880 --> 00:34:06.740]   AND TAKE OVER CONTROL
+[00:34:06.740 --> 00:34:08.720]   AND ELIMINATE THOSE,
+[00:34:08.720 --> 00:34:11.260]   THE PEOPLE THAT HAVE BEEN
+[00:34:11.260 --> 00:34:13.920]   IN THE MANAGEMENT SINCE NOVEMBER.
+[00:34:13.920 --> 00:34:16.300]   AND I THINK EVEN IF ASKED,
+[00:34:16.300 --> 00:34:18.560]   DETECTIVE CAFFEE WOULD CONFIRM
+[00:34:18.560 --> 00:34:20.000]   THAT AND HAS ALREADY SAID,
+[00:34:20.000 --> 00:34:21.000]   ACTUALLY, THAT THESE PROBLEMS
+[00:34:21.000 --> 00:34:22.240]   HAVE REALLY ORIGINATED
+[00:34:22.240 --> 00:34:23.360]   SINCE NOVEMBER.
+[00:34:23.360 --> 00:34:25.460]   SO WHAT WE'RE REALLY LOOKING FOR
+[00:34:25.460 --> 00:34:28.000]   IS A CHANCE TO COME BACK IN
+[00:34:28.000 --> 00:34:33.400]   and take over. The conditions that are proposed right now are extremely
+[00:34:33.400 --> 00:34:40.820]   onerous and would make business nearly impossible. This is a dance club, as you
+[00:34:40.820 --> 00:34:46.120]   know, to require them to turn off the music while they're opened would
+[00:34:46.120 --> 00:34:50.680]   essentially put them out of business. They have no objection to all the other
+[00:34:50.680 --> 00:34:58.780]   CONDITIONS, THEY SEEK TO OR REQUEST NOT TO RESTRICT THE
+[00:34:58.780 --> 00:35:06.020]   HOURS, BUT INSTEAD TO ALLOW THE OLD MANAGEMENT TO COME BACK IN.
+[00:35:06.020 --> 00:35:11.240]   LARRY, THIS IS LARRY ROSENBERG, WHO WAS THE OLD MANAGEMENT SINCE
+[00:35:11.240 --> 00:35:12.240]   WHAT?
+[00:35:12.240 --> 00:35:13.240]   2018?
+[00:35:13.240 --> 00:35:15.540]   I OPENED IT IN 2018 FOR MS.
+[00:35:15.540 --> 00:35:20.620]   THE LEADER, AND I'VE BEEN IN THE BUSINESS SINCE 1988,
+[00:35:20.620 --> 00:35:25.520]   AND I RAN A VERY CLEAN DETECTIVE CAFE,
+[00:35:25.520 --> 00:35:28.420]   AND I'VE BEEN RENEWING THE LICENSE YEAR AFTER YEAR.
+[00:35:28.420 --> 00:35:30.860]   I'VE HAD NO PROBLEMS, NO COMPLAINTS.
+[00:35:30.860 --> 00:35:32.700]   I HAD A DECIMAL METER IN THERE.
+[00:35:32.700 --> 00:35:35.020]   I'M WILLING -- IF YOU'LL WORK WITH ME,
+[00:35:35.020 --> 00:35:36.800]   THEY'RE GOING TO HAVE -- I TOOK SOME TIME OFF
+[00:35:36.800 --> 00:35:38.800]   BECAUSE I WAS GOING TO GET MY KNEES DONE,
+[00:35:38.800 --> 00:35:43.440]   BUT I'M FINE, AND I'M WILLING TO GO BACK AND FIX IT.
+[00:35:43.440 --> 00:35:46.620]   I just want to clarify, Ms. Roth, again, you indicate new management.
+[00:35:47.140 --> 00:35:53.100]   So it's the same owner, they just have somebody come in and operate the facility on behalf of the owner?
+[00:35:53.540 --> 00:35:59.400]   Yes, with a lot of leeway, a lot of discretion.
+[00:36:00.180 --> 00:36:06.920]   So, you know, the owner was not present as much as he should have been.
+[00:36:07.640 --> 00:36:10.520]   And so it changed everything.
+[00:36:10.660 --> 00:36:12.000]   It changed the dynamics of the club.
+[00:36:13.000 --> 00:36:24.160]   It changed a lot of things, and we would like the opportunity to turn that around, correct it, and clean it up and be a better neighbor.
+[00:36:26.300 --> 00:36:29.140]   I don't want to get into all these things one by one.
+[00:36:29.360 --> 00:36:39.980]   You can see them, and some of them are related to patrons in the parking lot and other things that weren't necessarily caused by the club itself.
+[00:36:40.800 --> 00:36:43.840]   They're closed by patrons mostly, but either way.
+[00:36:44.060 --> 00:36:46.060]   Which frequent the facility?
+[00:36:46.400 --> 00:36:46.680]   Yes.
+[00:36:46.820 --> 00:36:54.780]   I mean, so obviously, I think you would agree that once the patron leaves the door and is in the parking lot,
+[00:36:54.780 --> 00:37:00.680]   I think there's still an obligation of the establishment to control that activity as well.
+[00:37:00.900 --> 00:37:03.600]   There is, but certainly there's a limited amount of control, but yes, there is.
+[00:37:04.000 --> 00:37:13.000]   AND I'VE READ THROUGH ALL THE POLICE REPORTS AND IN MANY OF THEM, THEY ACKNOWLEDGE THE COOPERATION
+[00:37:13.000 --> 00:37:17.180]   OF THE STAFF THAT WAS THERE IN HELPING TO GET PEOPLE OUT AND TO QUIET PEOPLE DOWN, THINGS
+[00:37:17.180 --> 00:37:18.540]   OF THAT NATURE.
+[00:37:18.540 --> 00:37:23.280]   BUT REGARDLESS, THE ISSUE HERE IS THE MANAGEMENT.
+[00:37:23.280 --> 00:37:29.760]   CLEARLY, THE HISTORY WAS GOOD BEFORE NOVEMBER AND IT GOT A LOT WORSE.
+[00:37:29.760 --> 00:37:34.420]   - When did the management, this current management,
+[00:37:34.420 --> 00:37:35.880]   when did they take over?
+[00:37:35.880 --> 00:37:37.500]   - My understanding is November of '22?
+[00:37:37.500 --> 00:37:39.080]   - Yeah, November of '22.
+[00:37:39.080 --> 00:37:41.380]   - And I think Detective Caffey will tell you
+[00:37:41.380 --> 00:37:45.220]   that there was a serious spike in police calls after that,
+[00:37:45.220 --> 00:37:46.060]   since then.
+[00:37:46.060 --> 00:37:47.540]   All right.
+[00:37:47.540 --> 00:37:48.700]   - Are you finished, at least for now?
+[00:37:48.700 --> 00:37:50.920]   I just wanted to let council hear
+[00:37:50.920 --> 00:37:53.440]   from representative of the objector.
+[00:37:55.260 --> 00:37:59.400]   If you could, or if you would, I should say.
+[00:37:59.400 --> 00:38:01.960]   - Thank you, Madam President.
+[00:38:01.960 --> 00:38:05.480]   I have prepared a packet for each and every one
+[00:38:05.480 --> 00:38:07.480]   of the council members that I would like to hand out.
+[00:38:07.480 --> 00:38:11.820]   I have one for council as well, if that's to your liking.
+[00:38:11.820 --> 00:38:13.960]   It's all business records from the township.
+[00:38:13.960 --> 00:38:16.380]   There's two pictures from a GIS of the property
+[00:38:16.380 --> 00:38:19.020]   that I'd like just to walk the council around
+[00:38:19.020 --> 00:38:21.520]   so they get a better understanding of what's going on.
+[00:38:29.400 --> 00:38:39.400]   I'll hand the map for you one minute.
+[00:38:39.400 --> 00:38:40.380]   You didn't have to.
+[00:39:09.400 --> 00:39:15.640]   Madam, Council President, so are all members of the Council.
+[00:39:15.640 --> 00:39:21.020]   Madam Clerk Hutchinson, Township Attorney Roselli, and the mayor is now on the dais as well.
+[00:39:21.020 --> 00:39:26.700]   As spokesmen for our community, we come before the Council as an objector to the unrestricted
+[00:39:26.700 --> 00:39:32.440]   renewal of the liquor license issued to premises doing business as Red Zebra Gentleman's Club.
+[00:39:32.440 --> 00:39:37.240]   The physical address is 238 Highway 34, Matawan.
+[00:39:37.240 --> 00:39:43.900]   The Farrington Ridge community is comprised of 25 townhomes built on one oval-shaped roadway
+[00:39:43.900 --> 00:39:47.020]   with ingress and egress from Route 34.
+[00:39:47.020 --> 00:39:51.560]   Our street is just east of Bramble and west of Farrington Road.
+[00:39:51.560 --> 00:39:55.800]   Our population is 55 adults and seven minors.
+[00:39:55.800 --> 00:39:59.280]   Some of our residents are here this evening, and they all may wish to share their personal
+[00:39:59.280 --> 00:40:03.200]   stories supporting restrictions.
+[00:40:03.200 --> 00:40:07.720]   If you look on page number one, that's the view of the outside.
+[00:40:07.720 --> 00:40:13.620]   It's a Google map picture of the premises.
+[00:40:13.620 --> 00:40:15.260]   On page two, it's a GIS.
+[00:40:15.260 --> 00:40:19.440]   It's Geographical Imaging Systems Mapping.
+[00:40:19.440 --> 00:40:22.560]   This is taken from the Township website.
+[00:40:22.560 --> 00:40:27.960]   What you see on the right-hand side in a trapezoid-type fashion
+[00:40:27.960 --> 00:40:33.100]   is the property in question 238, Highway 18, the licensed premise.
+[00:40:33.100 --> 00:40:37.540]   To your left, as you look, due north is right to the top of the page.
+[00:40:37.680 --> 00:40:43.100]   Although 34 is north and south, in this area, due north would be above us.
+[00:40:43.480 --> 00:40:47.200]   So it's east to the right, west to the left.
+[00:40:47.240 --> 00:40:51.380]   So we sit just west, and you can see the entranceway to Barrington Ridge.
+[00:40:51.380 --> 00:40:58.380]   The next page gives you a better picture of the community in relationship to the licensed premise.
+[00:41:00.480 --> 00:41:05.140]   Our home, our community homes were completely occupied by 2005.
+[00:41:05.680 --> 00:41:14.520]   We are all well aware of the fact that a license at 238 Highway 34 has been in existence long before our community was even a thought.
+[00:41:15.380 --> 00:41:29.040]   I'm personally aware that it was there in the mid-70s under a different name, later becoming Tommy's Angels, then the Marley Bone Pub, and most recently, the two different operators as the Red Zebra.
+[00:41:30.060 --> 00:41:35.180]   Farrington Ridge Homes are located within block 10252.25, lot 26.
+[00:41:36.080 --> 00:41:42.620]   The licensed premises are located on block 10252.25, lot 38, and it's east of the community.
+[00:41:43.200 --> 00:41:49.400]   Our lot lines, as you can see, abut each other for the entire depth of the bar's western end of their property.
+[00:41:50.680 --> 00:41:56.820]   The Red Zebra advertises its hours on signage on the western side of the building as being open daily, 1 p.m. to 3 a.m.
+[00:41:57.660 --> 00:42:03.940]   A primary feature of the licensed premise is live entertainment in the form of go-go dancing.
+[00:42:04.620 --> 00:42:09.300]   Normally, go-go type dancing is done with a DJ or recorded music is played.
+[00:42:10.080 --> 00:42:13.000]   The music is the reason we appear before you tonight.
+[00:42:13.880 --> 00:42:18.380]   What used to be back in the day, this type of live entertainment was performed to a jukebox,
+[00:42:18.880 --> 00:42:22.680]   usually playing top 40s or in a reel-to-reel tape recorder.
+[00:42:23.720 --> 00:42:30.080]   Modern Times has brought us live DJ playing what is termed dance music or techno or techno pop.
+[00:42:31.420 --> 00:42:32.960]   It's a dominant feature of music.
+[00:42:32.960 --> 00:42:37.140]   The dominant feature of the music is a constant rhythmic beat from subwoofers.
+[00:42:38.260 --> 00:42:44.000]   I'm sure we've all experienced being in our cars or our homes when this extremely loud subwoofer bass music
+[00:42:44.000 --> 00:42:46.340]   can be heard approaching from afar in an automobile.
+[00:42:47.200 --> 00:42:50.880]   As it gets closer, it can literally rattle the windows in your home.
+[00:42:53.720 --> 00:42:58.820]   On a regular basis, when the Red Zebra is open for business, this is the same type of
+[00:42:58.820 --> 00:43:05.180]   bass sounds that roll across our property lines at times when the average working class
+[00:43:05.180 --> 00:43:06.380]   person is trying to sleep.
+[00:43:07.660 --> 00:43:13.600]   All two of our townhouses have working families, with those two owned by retirees who also
+[00:43:13.600 --> 00:43:14.800]   cannot sleep due to the noise.
+[00:43:16.600 --> 00:43:21.300]   I'm showing you the GIS picture, so you had a relative position on that.
+[00:43:21.300 --> 00:43:23.980]   Page four is just a matter of record
+[00:43:23.980 --> 00:43:26.580]   that comes with the GIS picture.
+[00:43:27.600 --> 00:43:31.120]   And it just denotes a sale,
+[00:43:31.220 --> 00:43:35.160]   a sale back in July 13th of 2011 on this property.
+[00:43:35.700 --> 00:43:38.360]   And it gives an owner an address below.
+[00:43:39.000 --> 00:43:41.300]   It shows the properties as 0.49 acres.
+[00:43:41.420 --> 00:43:42.680]   It's just under a half acre.
+[00:43:43.280 --> 00:43:45.920]   As you go through the packet,
+[00:43:45.920 --> 00:43:51.120]   the next thing would be chapter 300 of the noise ordinance.
+[00:43:51.300 --> 00:44:05.040]   In particular, I'd point out in the definitions on page number six, multi-dwelling unit buildings, multi-use properties, noise disturbance, plainly audible, and real property line.
+[00:44:05.840 --> 00:44:13.080]   It continues on on section A, on number seven, to commercial facilities, and then B, multi-dwelling units.
+[00:44:16.460 --> 00:44:27.100]   Page 8, I've highlighted Section I under 300-4, and that speaks with reference to music, amplification, or reproduction equipment.
+[00:44:27.780 --> 00:44:30.580]   The highlight didn't come through.
+[00:44:31.580 --> 00:44:32.540]   I didn't highlight yours.
+[00:44:32.540 --> 00:44:34.000]   It was just from my reference.
+[00:44:35.720 --> 00:44:39.640]   But it is Section I, so that's on page 8 that I'm referring to.
+[00:44:43.260 --> 00:44:48.320]   Lastly, it's on section L on the next page, it's prohibited to willfully make or cause
+[00:44:48.320 --> 00:44:53.920]   to be made any audible noise which is deemed objectionable because of voice frequency or
+[00:44:53.920 --> 00:44:55.940]   beat or which creates a noise disturbance.
+[00:44:56.640 --> 00:45:01.900]   Interesting enough, I point out on the very next page 10, another ordinance of the township.
+[00:45:02.940 --> 00:45:11.060]   This ordinance was put into effect, adopted on 828-95 by ordinance number 40-95.
+[00:45:11.060 --> 00:45:14.440]   And it's entitled, Adult Entertainment.
+[00:45:15.320 --> 00:45:18.700]   The purpose of the ordinance speaks for itself.
+[00:45:19.440 --> 00:45:25.100]   The purpose of this article is to eliminate live entertainment, adult entertainment, commonly known as go-go,
+[00:45:25.220 --> 00:45:29.600]   from premises licensed to sell alcoholic beverages within the township of Ulbridge.
+[00:45:30.140 --> 00:45:34.260]   Premises which presently conduct such entertainment are temporarily exempted from this article.
+[00:45:34.260 --> 00:45:39.460]   In the event of a license of any such premises is transferred person to person,
+[00:45:40.260 --> 00:45:42.920]   The provisions of this article shall apply.
+[00:45:42.920 --> 00:45:44.340]   And then it goes through the definitions.
+[00:45:44.340 --> 00:45:48.900]   And in essence, what happened back then
+[00:45:48.900 --> 00:45:50.860]   was the town wanted to get rid of go-go dancing.
+[00:45:50.860 --> 00:45:53.000]   And there were several of them in the town.
+[00:45:53.000 --> 00:45:54.980]   So slowly, they wanted to phase them out.
+[00:45:54.980 --> 00:46:00.000]   And that was what this particular ordinance spoke to.
+[00:46:03.400 --> 00:46:04.680]   I'll get back to that in a minute.
+[00:46:04.680 --> 00:46:09.620]   When the bar changed to the Red Zebra,
+[00:46:09.620 --> 00:46:15.600]   The facade was changed as well, and they kind of moved, I think, what used to be an apartment
+[00:46:15.600 --> 00:46:20.260]   or a townhouse on the top floor where the previous owner lived and moved it over to
+[00:46:20.260 --> 00:46:21.180]   the other side.
+[00:46:21.740 --> 00:46:26.980]   Not that that's important, but while they did that, I believe, the main entrance and
+[00:46:26.980 --> 00:46:33.340]   one ramp door for ADA compliance is now in the back of the building, where entrance used
+[00:46:33.340 --> 00:46:35.800]   to be in the front side of the building facing Route 34.
+[00:46:38.160 --> 00:46:40.880]   Apparently, both doors open directly into the bar room.
+[00:46:40.980 --> 00:46:46.980]   I can't say I've been inside, but without an interior vestibule to aid in buffering of the sound.
+[00:46:47.680 --> 00:46:52.860]   So every time someone comes in, that sound increases and rolls across the property line.
+[00:46:53.380 --> 00:46:58.440]   I would guess that the building itself probably dates back to the mid-1900s
+[00:46:58.440 --> 00:47:01.640]   when insulation was rare and heating products were rather cheap.
+[00:47:02.660 --> 00:47:06.160]   I would attribute the lack of buffering or soundproofing in the interior
+[00:47:06.160 --> 00:47:08.900]   that allows the loud music to bleed through the walls
+[00:47:08.900 --> 00:47:11.860]   and across the lot line of the properties.
+[00:47:12.620 --> 00:47:15.160]   So as a result of the internal complaints from our homeowners,
+[00:47:15.540 --> 00:47:18.400]   I filed a number of OPA requests from the township clerk,
+[00:47:18.840 --> 00:47:21.180]   and I received them all back in timely fashion,
+[00:47:21.860 --> 00:47:24.600]   and not to go through each and every one,
+[00:47:25.120 --> 00:47:29.520]   but very similar to what Detective Kathy said,
+[00:47:29.980 --> 00:47:33.280]   there was a total of, that I received back,
+[00:47:33.900 --> 00:47:43.960]   There was a total of 19 calls for police, and 16 of those, 19, were noise.
+[00:47:45.180 --> 00:47:54.120]   What you see in the packet is my requests, probably on page 12, 13, 14, 15.
+[00:47:54.120 --> 00:48:02.280]   And then the Vaughan Index, and for those, the Vaughan Index merely is why they have to redact certain matters
+[00:48:02.280 --> 00:48:06.360]   from the complaints that the public can receive in an Oprah request.
+[00:48:06.700 --> 00:48:07.260]   And they did.
+[00:48:07.380 --> 00:48:14.920]   And then the names and, I should say, addresses, important dates of birth, et cetera, they're redacted.
+[00:48:14.920 --> 00:48:22.040]   Other than that, the following package from 19 through almost to the end of the pack
+[00:48:22.040 --> 00:48:28.400]   contains all of those complaints that I received.
+[00:48:29.980 --> 00:48:54.200]   Now, what's interesting, I'll circle back to the article on live entertainment, and while that was enacted in 1999, back in, excuse me for one minute, October, excuse me, August 18 of 2010,
+[00:48:54.200 --> 00:49:00.380]   There was an application made, and the application was made to purchase the liquor license of
+[00:49:00.380 --> 00:49:05.520]   then the Marleybone, which did business, and it was incorporated as Country Hearth, Inc.
+[00:49:06.740 --> 00:49:12.020]   And the transfer was to go to Red Zebra, LLC, for a consumption license.
+[00:49:13.560 --> 00:49:18.040]   That application was filled out, and it's a matter of public record.
+[00:49:19.340 --> 00:49:23.040]   And Mr. Lita, who you've heard his name mentioned tonight, was the purchaser.
+[00:49:23.460 --> 00:49:29.600]   So therefore there was an actual person-to-person transfer back in 2010 and in fact council
+[00:49:30.840 --> 00:49:35.960]   Approved that on December 13th of 2010 the transfer of the license
+[00:49:37.020 --> 00:49:42.740]   However, I don't think that it somehow didn't trigger the ordinance to come into effect
+[00:49:43.620 --> 00:49:45.620]   Now one of the things that
+[00:49:46.980 --> 00:49:48.980]   Dress yeah, I can address that. Oh
+[00:49:49.560 --> 00:49:50.960]   Okay
+[00:49:50.960 --> 00:49:52.960]   Actually, apparently
+[00:49:53.460 --> 00:49:59.840]   It was litigation that had ensued by Country Hearth, and they sued the township.
+[00:50:00.480 --> 00:50:10.680]   A consent order was entered back in October 14th, 2010, in Millsex County, and it was
+[00:50:10.680 --> 00:50:17.820]   entered October 4th, and I think there was an issue dealing with the transfer from Marley
+[00:50:17.820 --> 00:50:27.160]   Bones Pub to the Red Zebra, and the court had ordered, and I'll just, it's six paragraphs.
+[00:50:27.160 --> 00:50:32.380]   The court acknowledged that the plaintiff has a valid nonconforming use as a go-go bar
+[00:50:32.380 --> 00:50:36.700]   that predates the township ordinance.
+[00:50:36.700 --> 00:50:38.840]   Chapter 14.
+[00:50:38.840 --> 00:50:46.440]   The court permitted the plaintiff, which was Marley, Country Hearth Inc., which I think
+[00:50:46.440 --> 00:50:52.560]   its trade name was Marley Bones Pub, was permitted to transfer its liquor license with its existing
+[00:50:52.560 --> 00:50:56.100]   nonconforming use to a prospective buyer.
+[00:50:56.100 --> 00:51:00.440]   The buyer passes all their state and municipal requirements to obtain the liquor license
+[00:51:00.440 --> 00:51:05.440]   without complying with Chapter 14.
+[00:51:05.440 --> 00:51:12.820]   The court also indicated that Chapter 14 would not be applicable to plaintiff's liquor license
+[00:51:12.820 --> 00:51:18.280]   or to the transferee, and the transferee would have the right to the non-conforming use as
+[00:51:18.280 --> 00:51:24.000]   the plaintiff had, and then also included any existing conditions attached to the aforesaid
+[00:51:24.000 --> 00:51:30.540]   license would remain in effect, and no new conditions would be attached to the license
+[00:51:30.540 --> 00:51:36.820]   as part of the transfer process, and in all other respects, Chapter 14 would remain full
+[00:51:36.820 --> 00:51:37.820]   force in effect.
+[00:51:37.820 --> 00:51:44.260]   It was a consent order entered by Judge Happis at the time and signed by the attorney for
+[00:51:44.260 --> 00:51:49.940]   the plaintiff, who was Lawrence Cantor and Jerome Convery on behalf of the township.
+[00:51:50.300 --> 00:51:51.980]   I wasn't aware that there was a court order.
+[00:51:51.980 --> 00:51:58.020]   I know what the court order stemmed from, but I didn't know that that overtook the ordinance
+[00:51:58.020 --> 00:51:59.160]   and that was allowed.
+[00:51:59.580 --> 00:52:01.400]   So I take no issue with that then.
+[00:52:03.260 --> 00:52:04.160]   I didn't know either.
+[00:52:04.240 --> 00:52:04.820]   I just found out.
+[00:52:04.820 --> 00:52:05.120]   Okay.
+[00:52:07.120 --> 00:52:16.440]   I do say that it is readily known, however, at the last meeting of the council on the 13th of this month
+[00:52:16.440 --> 00:52:21.920]   that it was announced on a personal transfer that no go-go could take place.
+[00:52:22.180 --> 00:52:26.340]   It was the grill stone on 516 and the person-to-person transfer.
+[00:52:26.640 --> 00:52:32.920]   So I know that was mentioned as part of the record, so I would hope that that continues forward.
+[00:52:33.440 --> 00:52:35.180]   I know it won't be applicable to this license.
+[00:52:35.180 --> 00:52:38.500]   Troy, I don't know the basis of the lawsuit, obviously.
+[00:52:38.920 --> 00:52:46.200]   I think the fact that the business existed previous to the adoption of the ordinance
+[00:52:46.200 --> 00:52:50.360]   I think is probably the basis in which the court allowed the transfer to occur
+[00:52:50.360 --> 00:52:54.400]   and not to impose the restriction that was intended by Chapter 14.
+[00:52:55.560 --> 00:52:56.600]   Without knowing the complaint.
+[00:52:56.600 --> 00:52:57.520]   I read the court case.
+[00:52:57.700 --> 00:52:59.780]   I didn't know it took that.
+[00:53:00.620 --> 00:53:01.980]   That's my guess.
+[00:53:02.160 --> 00:53:04.160]   The details of that really have nothing to do with this.
+[00:53:05.180 --> 00:53:06.180]   And I understand that.
+[00:53:07.500 --> 00:53:12.140]   So to close, I would just state that owning a liquor license in this state is a privilege
+[00:53:12.140 --> 00:53:12.760]   and not a right.
+[00:53:13.500 --> 00:53:15.540]   With ownership comes responsibilities.
+[00:53:16.260 --> 00:53:21.120]   Responsibilities as specified in Title 33 of the state statutes, along with the rules
+[00:53:21.120 --> 00:53:25.520]   and regulations as set forth by the New Jersey Division of Alcoholic Beverage Control.
+[00:53:26.520 --> 00:53:32.120]   Additionally, as licensing is done by the municipal ordinance, owners and their employees
+[00:53:32.120 --> 00:53:35.600]   are equally responsible for adherence to those ordinances
+[00:53:35.600 --> 00:53:39.000]   and the conduct of their patrons both inside their building
+[00:53:39.000 --> 00:53:41.120]   and outside in their parking areas.
+[00:53:42.160 --> 00:53:44.140]   Moreover, as a business operation,
+[00:53:44.640 --> 00:53:48.080]   they have a responsibility to consider the effects of their business on their neighbors.
+[00:53:49.460 --> 00:53:54.600]   At the end of the night, the owner, the employees, the patrons all go home
+[00:53:54.600 --> 00:53:56.600]   after their day of work or entertainment
+[00:53:56.600 --> 00:53:59.440]   and look forward to the peace and quiet of their own homes.
+[00:54:00.300 --> 00:54:04.940]   They would likely be the same people who would demand serenity from any disturbances
+[00:54:05.800 --> 00:54:12.640]   Our community expects nothing less our investments are in our home. We can't go home. We're already there
+[00:54:14.340 --> 00:54:18.460]   Respectfully as the council for consideration. We thank you for your time this evening
+[00:54:20.400 --> 00:54:22.400]   Thank you very much
+[00:54:30.300 --> 00:54:36.980]   I don't, you know, I guess at this point, being that the hearing has been open, there's
+[00:54:36.980 --> 00:54:42.400]   other members of the public present who may want to speak in reference to the, this particular
+[00:54:42.400 --> 00:54:43.400]   hearing.
+[00:54:43.400 --> 00:54:44.400]   They can come forward.
+[00:54:44.400 --> 00:54:50.460]   Do they wish to be heard on this?
+[00:54:50.460 --> 00:54:58.360]   You can just indicate whether you're a resident or non-resident of the township.
+[00:54:58.360 --> 00:55:00.640]   Yes, I am a resident of Farrington Ridge.
+[00:55:00.840 --> 00:55:01.200]   Thank you.
+[00:55:01.280 --> 00:55:03.860]   I've been a resident there for about 18 years.
+[00:55:04.380 --> 00:55:09.360]   And I just want to bring to the attention of, as it was said before,
+[00:55:09.480 --> 00:55:14.260]   there were other establishments there prior to this one where we really didn't have a problem.
+[00:55:14.920 --> 00:55:17.360]   Yes, there were some noise complaints here and there,
+[00:55:17.480 --> 00:55:21.440]   but nothing as we've seen since this new management took over.
+[00:55:22.060 --> 00:55:28.080]   There are nights that I'm laying in my bed and I hear the bass of the constant music at 12 a.m.,
+[00:55:28.080 --> 00:55:35.040]   1:00 a.m., 2:00 a.m. We've called and it's just again a respect thing if I were
+[00:55:35.040 --> 00:55:39.200]   in my backyard playing that music loudly I'm sure someone would call the
+[00:55:39.200 --> 00:55:43.080]   neighbors on me and they would come to my home and tell me to you know tone it
+[00:55:43.080 --> 00:55:48.300]   down and shut my music off so we just ask the same respect so that we could
+[00:55:48.300 --> 00:55:56.100]   enjoy and you know it seems like there's some kind of a different clientele as
+[00:55:56.100 --> 00:56:03.480]   well since like the officer said there's been assaults complaints of assaults we
+[00:56:03.480 --> 00:56:07.980]   had a cab of an 18-wheeler come into our development and park the cab there and
+[00:56:07.980 --> 00:56:14.880]   then walk over to the establishment it just seems that there's something
+[00:56:14.880 --> 00:56:20.040]   changed with this new management company and it's been downhill ever since then
+[00:56:20.040 --> 00:56:25.600]   and I have two young girls sometimes it's safety that's an issue with me I'm
+[00:56:25.600 --> 00:56:31.180]   being open that late with alcohol involved. 34 right there I hear the
+[00:56:31.180 --> 00:56:35.620]   revving of cars you know all hours of them of the night motorcycles all hours
+[00:56:35.620 --> 00:56:40.360]   of the night. When the door is open yes you tend to hear the music more but also
+[00:56:40.360 --> 00:56:44.740]   when the door is shut you hear that bass pounding you know at all hours of the
+[00:56:44.740 --> 00:56:50.920]   night so it's it's it's a nuisance it's annoying and I just want to be you know
+[00:56:50.920 --> 00:56:57.920]   at peace again. So I just wanted to come forth and say that. Thank you very much. What are the
+[00:56:57.920 --> 00:57:08.640]   hours of operation? I know currently. Currently they're open till 2 and they've been they're open
+[00:57:08.640 --> 00:57:15.240]   they can be open during the day they've been opening up at 6 o'clock. 6 8 6 p.m. 6 a.m. 6 p.m.
+[00:57:15.240 --> 00:57:16.400]   Yeah, I opened up for lunch.
+[00:57:17.340 --> 00:57:20.000]   So currently they're open 6 p.m. to 2 a.m.?
+[00:57:20.000 --> 00:57:21.660]   I think they're three, aren't they, three?
+[00:57:24.700 --> 00:57:25.340]   Which one?
+[00:57:29.280 --> 00:57:32.360]   Mr. Rosselli, they're three on Friday and Saturday.
+[00:57:32.940 --> 00:57:37.960]   It has been three on Friday and Saturday.
+[00:57:37.960 --> 00:57:42.940]   The ordinance says Saturday, Sunday, because it's rolling over from the night before.
+[00:57:43.540 --> 00:57:48.100]   So they were allowed to be open until 3:00, so typically it would be, I think, 3:00 on
+[00:57:48.100 --> 00:57:55.600]   Saturday and Sunday, meaning Friday night and Saturday night.
+[00:57:55.600 --> 00:58:02.080]   Would you like to come forward and speak?
+[00:58:02.080 --> 00:58:03.540]   Good evening.
+[00:58:03.540 --> 00:58:08.340]   My name is Leo Gartsman, I'm a resident.
+[00:58:08.340 --> 00:58:11.440]   My property is right across the fence, okay?
+[00:58:11.440 --> 00:58:20.080]   bedroom window is overlooking the parking lot. Now the music inside of the place is the
+[00:58:20.080 --> 00:58:25.920]   least of my worries. It's the people outside of the place, okay? First of all, people coming
+[00:58:25.920 --> 00:58:31.240]   in and out, you can hear the cars because there's no pavement, it's just gravel. You
+[00:58:31.240 --> 00:58:39.680]   can hear cars coming in and out. Then people come out, you name it, yelling, screaming,
+[00:58:39.680 --> 00:58:46.580]   Laughter. I don't mind people having a good time, but, you know, a little regard to the neighborhood would be nice.
+[00:58:48.280 --> 00:58:54.000]   People on motorcycles, people driving engines for no purpose, for no reason whatsoever.
+[00:58:56.000 --> 00:58:58.180]   Playing music in the cars, in the parking lot.
+[00:58:59.460 --> 00:59:04.100]   Three o'clock in the morning, it's my usual night. I can't sleep.
+[00:59:06.080 --> 00:59:08.660]   That's it. Complete disregard to the neighborhood. Complete.
+[00:59:09.680 --> 00:59:13.020]   If I may make a suggestion, okay?
+[00:59:13.760 --> 00:59:16.540]   You have a record of the phone calls to the police, right?
+[00:59:17.680 --> 00:59:18.640]   You have timestamps.
+[00:59:19.720 --> 00:59:20.820]   They have cameras outside.
+[00:59:22.200 --> 00:59:28.280]   Maybe you can subpoena the video footage so you can correspond the phone calls to what's going on in the parking lot.
+[00:59:28.760 --> 00:59:29.380]   See for yourself.
+[00:59:31.080 --> 00:59:32.300]   Get the video footage.
+[00:59:38.060 --> 00:59:40.280]   I hate calling the police, but I have to.
+[00:59:41.060 --> 00:59:44.680]   You know, it's wasting the city resources and taxpayers' money.
+[00:59:45.680 --> 00:59:46.760]   There's no choice.
+[00:59:47.440 --> 00:59:48.480]   People can sleep.
+[00:59:49.860 --> 00:59:54.260]   My bedroom window is literally across the fence, overlooking the parking lot.
+[00:59:56.140 --> 00:59:56.980]   See the video.
+[00:59:59.740 --> 01:00:10.440]   I could. Now, did you notice an increase of complaints since this new management, so-called new management?
+[01:00:10.660 --> 01:00:18.540]   First of all, this gentleman here, he said that the phone calls, the volume increased since November, right?
+[01:00:19.080 --> 01:00:22.320]   Before November, the place was shut down. It didn't work.
+[01:00:23.100 --> 01:00:27.240]   There was nobody there. So there is no phone calls, nothing to complain about.
+[01:00:27.520 --> 01:00:34.520]   They opened back up in November and since November is just unbearable. I'm sorry. So was it closed part? It was closed
+[01:00:35.380 --> 01:00:39.440]   There was no phone calls. Obviously, there was no complaints because there's nothing to complain about
+[01:00:39.440 --> 01:00:44.400]   So let me see can I ask you a question? Well, how were the how long has it been closed from when to when?
+[01:00:46.900 --> 01:00:51.520]   From five months was it it was closed for a couple years. It was quiet
+[01:00:55.360 --> 01:01:01.780]   All right, so was it open at all besides from November 2022?
+[01:01:04.000 --> 01:01:07.360]   No, it wasn't from November 2022.
+[01:01:07.740 --> 01:01:07.980]   Right.
+[01:01:08.260 --> 01:01:10.360]   They put the new management there.
+[01:01:10.380 --> 01:01:10.860]   I get that.
+[01:01:11.160 --> 01:01:11.420]   Okay.
+[01:01:11.980 --> 01:01:15.460]   I had closed down probably about five to six months before that.
+[01:01:15.760 --> 01:01:16.360]   All right, so.
+[01:01:16.640 --> 01:01:17.900]   I thought I was going to get my knees done.
+[01:01:17.900 --> 01:01:24.020]   Okay, so at some point in 2022, which five months would give you to, what, June?
+[01:01:25.360 --> 01:01:38.300]   So, approximately June of 2022 you closed, now was it open from January to June of 2022?
+[01:01:38.300 --> 01:01:42.220]   The record is clear that the license was renewed each year.
+[01:01:42.220 --> 01:01:43.220]   It was.
+[01:01:43.220 --> 01:01:49.160]   There were conditions except there was a, it's not for last year, but, and then how
+[01:01:49.160 --> 01:01:50.160]   about in 2021?
+[01:01:50.160 --> 01:01:51.160]   We were open.
+[01:01:51.160 --> 01:01:52.160]   Okay.
+[01:01:52.160 --> 01:01:53.160]   And then 2020.
+[01:01:53.160 --> 01:01:59.140]   I was there from May 15th of 2018, right till around COVID.
+[01:01:59.520 --> 01:01:59.760]   Okay.
+[01:02:00.400 --> 01:02:03.000]   I had decimal meters inside.
+[01:02:03.420 --> 01:02:04.020]   Well, I know.
+[01:02:04.140 --> 01:02:04.720]   I'll get to it.
+[01:02:04.800 --> 01:02:10.820]   I'm just trying to, I am trying to determine when it was open, when it wasn't open, when
+[01:02:10.820 --> 01:02:18.900]   the noise complaints increased, because obviously, quote, unquote, COVID, you know, COVID has
+[01:02:18.900 --> 01:02:19.700]   this long life.
+[01:02:20.440 --> 01:02:22.220]   It seems to be going longer and longer.
+[01:02:22.640 --> 01:02:29.420]   So it seems, so I would take it at some point in 2020, you closed because of COVID.
+[01:02:29.960 --> 01:02:36.000]   I closed for about two months, and then I came back and reopened because they had all kinds of restrictions.
+[01:02:36.000 --> 01:02:43.600]   I actually had permits from the town to put it outside, and because it was so costly to put up tents and everything,
+[01:02:44.140 --> 01:02:46.420]   and they would really be screaming at me.
+[01:02:46.900 --> 01:02:48.360]   We decided not to.
+[01:02:48.640 --> 01:02:52.860]   Okay. So basically, for all of 2020, you were operating?
+[01:02:53.380 --> 01:02:57.660]   I was operating. I wasn't doing Sunday, Monday.
+[01:02:58.440 --> 01:03:01.360]   Or Tuesday, I was doing Wednesday, Thursday, Friday, Saturday.
+[01:03:02.020 --> 01:03:04.900]   And I would imagine the volume of...
+[01:03:04.900 --> 01:03:05.400]   Sorry.
+[01:03:06.240 --> 01:03:10.700]   The volume of, quote-unquote, clientele wasn't as great.
+[01:03:11.000 --> 01:03:12.380]   No, absolutely not.
+[01:03:12.380 --> 01:03:15.940]   I would imagine that continued probably even into 2021.
+[01:03:16.820 --> 01:03:21.060]   There was, you know, business was not, and that was with all the businesses.
+[01:03:21.340 --> 01:03:24.520]   So, right, that's why I get that, and especially your business.
+[01:03:24.620 --> 01:03:25.860]   I guess that really had an impact.
+[01:03:26.040 --> 01:03:31.820]   So that being said, that could account for the number of, quote-unquote, calls where they were reduced
+[01:03:31.820 --> 01:03:37.240]   because the sheer number of people weren't there, and the time that was open was different.
+[01:03:39.100 --> 01:03:41.780]   How long have you been living in the development?
+[01:03:42.600 --> 01:03:43.560]   Since 2010.
+[01:03:43.920 --> 01:03:44.920]   Oh, 2022, okay.
+[01:03:45.880 --> 01:03:55.320]   when did development open 2004 2004 completed in five okay so so how about prior to um let's
+[01:03:56.120 --> 01:04:06.040]   you know prior to um 2019 right when quote-unquote covet hit what what what what was the tenor that
+[01:04:06.600 --> 01:04:10.440]   because i don't i mean i was here a number of years before the name change or after the name
+[01:04:11.400 --> 01:04:19.560]   well 2019 was still red zebra wasn't it the woman who got up is a original resident of the community
+[01:04:19.560 --> 01:04:27.720]   i'm also a resident the marleybone pub uh name was on it and had been closed for years right
+[01:04:29.960 --> 01:04:38.760]   the i'm assuming the owner they're speaking about transferred this license in 10 right and reopened
+[01:04:38.760 --> 01:04:41.800]   Right. So when it reopened, do you remember when that was approximately?
+[01:04:43.000 --> 01:04:45.100]   10, the end of 10, the beginning of 11.
+[01:04:45.100 --> 01:04:54.900]   Okay. So I've been here since, I guess, 2011? Well, 2012, and I know there's been conditions.
+[01:04:55.460 --> 01:05:00.980]   I don't remember, I don't recall there being, obviously, these objections. So I'm trying to
+[01:05:00.980 --> 01:05:07.200]   get a gauge from, let's say, that timeframe up until, you know, COVID, where the number of,
+[01:05:07.420 --> 01:05:08.360]   Was it as loud?
+[01:05:08.480 --> 01:05:09.360]   Was it as boisterous?
+[01:05:09.440 --> 01:05:10.700]   Was it as problematic?
+[01:05:12.440 --> 01:05:16.540]   Again, what went back as to the noise,
+[01:05:17.320 --> 01:05:22.180]   the restrictions that I remember that were placed on the Marley bone
+[01:05:22.180 --> 01:05:26.360]   was that they wanted the cameras, surveillance,
+[01:05:26.360 --> 01:05:28.920]   and that they wanted a security person.
+[01:05:30.880 --> 01:05:34.740]   Those are the only two that I recall at that time when it happened.
+[01:05:34.860 --> 01:05:35.100]   Right.
+[01:05:35.300 --> 01:05:38.680]   They were surveillance, digital surveillance inside the bar on the exterior of the parking
+[01:05:38.680 --> 01:05:42.240]   lots, and then they had to comply with the Board of Health.
+[01:05:42.240 --> 01:05:44.120]   But the problem is it was never operated out of the back.
+[01:05:44.720 --> 01:05:51.380]   They operated out of the front, and in truthfulness, I think it might be in their best interest
+[01:05:51.380 --> 01:05:54.020]   to consider having people go through the front door.
+[01:05:54.060 --> 01:06:00.300]   So how about as far as the parking lot and all that, like we just heard here, the noise,
+[01:06:00.300 --> 01:06:04.560]   the people hanging out in the parking lot, I'll call it loitering, that's my word, was
+[01:06:04.560 --> 01:06:11.480]   it as prevalent? No, it wasn't because it closed up. And then when they opened back up, they did a
+[01:06:11.480 --> 01:06:18.580]   lot of work. And it was probably a year or two before they actually reopened. And they put a
+[01:06:18.580 --> 01:06:24.340]   nice facade on it. And there was a closure for COVID. And then one of the reasons I asked for
+[01:06:24.340 --> 01:06:32.640]   November was because I think it was November 21st or 22nd of 22 when the reopen. Of course,
+[01:06:32.800 --> 01:06:35.220]   It was a new thing, I get it, that it reopened,
+[01:06:35.820 --> 01:06:38.980]   and it was a quick attraction to people.
+[01:06:39.100 --> 01:06:40.360]   It faded a little bit.
+[01:06:40.420 --> 01:06:44.020]   So I'm just, again, I'm trying to understand from 2010 up until 2019.
+[01:06:44.480 --> 01:06:45.440]   Well, it was closed for a number of years.
+[01:06:45.560 --> 01:06:46.400]   There was no business.
+[01:06:46.900 --> 01:06:47.180]   All right.
+[01:06:47.500 --> 01:06:50.300]   But at some point, it was open?
+[01:06:50.720 --> 01:06:51.620]   Or in that time frame?
+[01:06:51.620 --> 01:06:52.680]   From 5 to 10.
+[01:06:53.740 --> 01:06:55.260]   I'm only interested in after 2010.
+[01:06:55.600 --> 01:06:56.500]   What do you want to do, 18?
+[01:06:56.720 --> 01:06:56.980]   Go ahead.
+[01:06:57.800 --> 01:06:58.720]   After 2010.
+[01:06:59.540 --> 01:07:04.500]   I opened May of 15th of 2018.
+[01:07:05.160 --> 01:07:05.400]   Okay.
+[01:07:05.620 --> 01:07:05.960]   Okay.
+[01:07:06.100 --> 01:07:08.560]   I closed for a couple of months during COVID.
+[01:07:09.220 --> 01:07:12.400]   I opened up just Wednesday, Thursday, Friday, Saturday
+[01:07:12.400 --> 01:07:13.620]   because of all the restrictions.
+[01:07:13.620 --> 01:07:19.280]   So from 2010 up until 2018, it wasn't really operating.
+[01:07:23.200 --> 01:07:25.680]   So then 2018 is a renewal.
+[01:07:26.180 --> 01:07:28.300]   Hence the volume of phone calls to the police.
+[01:07:28.960 --> 01:07:30.440]   That explains the phone calls to the police.
+[01:07:31.300 --> 01:07:35.700]   Yeah, I'm just trying to get engaged at the activity before or after that's all,
+[01:07:35.840 --> 01:07:39.120]   so the council has a clear understanding of that.
+[01:07:40.180 --> 01:07:41.140]   That's all. Thank you.
+[01:07:41.360 --> 01:07:41.820]   Appreciate it.
+[01:07:43.060 --> 01:07:44.940]   Is there anyone else in the public?
+[01:07:44.940 --> 01:07:45.820]   Good evening.
+[01:07:48.200 --> 01:07:50.160]   Mitchell Zahn, Zahn Trucking.
+[01:07:50.740 --> 01:07:54.440]   We've been at our location since 1968.
+[01:07:55.100 --> 01:07:58.100]   I'm a lifelong resident, as are my parents.
+[01:07:58.960 --> 01:08:06.000]   and my grandparents. They were closed for a number of years. All these good people are
+[01:08:06.000 --> 01:08:14.640]   correct and being annoyed. They reopened before COVID. Really was not a problem.
+[01:08:14.640 --> 01:08:20.640]   They closed for about two months for COVID, possibly three months, and reopened.
+[01:08:21.680 --> 01:08:29.200]   and yes business was not what it is now it was much much less people coming and going
+[01:08:30.320 --> 01:08:35.280]   but since november it's escalated and i can't blame anybody for being upset
+[01:08:35.920 --> 01:08:41.360]   we try very very hard to get along with our neighbors and be respectful of our neighbors
+[01:08:42.720 --> 01:08:50.720]   and i show up at 1 a.m in the morning to start my day and on the first day i could hear the noise
+[01:08:51.680 --> 01:08:57.920]   The base pounding, and I knew something changed, and Larry was always very respectful,
+[01:08:58.060 --> 01:08:58.720]   so I called him.
+[01:08:58.780 --> 01:09:05.060]   He says, yes, I'm no longer the manager, and from that time on, it has escalated, but when
+[01:09:05.060 --> 01:09:12.300]   Larry was there, there was very little issue, and us being there with trucks, we've had
+[01:09:12.300 --> 01:09:19.160]   trucks park on our property recently to go in there, and we don't tolerate it because
+[01:09:19.160 --> 01:09:25.180]   Because we would not want any of the neighbors to think it was us.
+[01:09:25.180 --> 01:09:31.460]   And I just want to say that, in my opinion, if the old management was back in charge,
+[01:09:31.460 --> 01:09:34.760]   a lot of this would go away.
+[01:09:34.760 --> 01:09:37.400]   Your business is in close proximity to the subject?
+[01:09:37.400 --> 01:09:44.660]   Our property joins the bar and also the homeowners association.
+[01:09:44.660 --> 01:09:47.000]   We own around their property.
+[01:09:47.000 --> 01:09:48.480]   You're the donut.
+[01:09:48.480 --> 01:09:49.120]   Correct.
+[01:09:50.320 --> 01:09:56.180]   So we, like I say, we try our very best to get along with all the neighbors.
+[01:09:56.640 --> 01:10:02.840]   We've had many neighbors stop and compliment us on trying to keep the place clean and quiet.
+[01:10:03.840 --> 01:10:05.400]   And we understand that.
+[01:10:07.060 --> 01:10:07.860]   Thank you.
+[01:10:07.860 --> 01:10:08.440]   You done?
+[01:10:08.540 --> 01:10:08.820]   I'm sorry.
+[01:10:08.960 --> 01:10:09.720]   I'll cut you short.
+[01:10:10.300 --> 01:10:11.460]   I just had a question for Mr. Sullivan.
+[01:10:11.780 --> 01:10:12.460]   I just had a question.
+[01:10:12.800 --> 01:10:13.020]   Sure.
+[01:10:13.580 --> 01:10:14.140]   Not for you.
+[01:10:14.300 --> 01:10:15.020]   Oh, I'm sorry.
+[01:10:16.500 --> 01:10:18.120]   Do you have anything else to add?
+[01:10:18.140 --> 01:10:18.740]   No, that's it.
+[01:10:19.100 --> 01:10:20.060]   Okay, thank you.
+[01:10:20.220 --> 01:10:21.020]   Thank you so much.
+[01:10:21.520 --> 01:10:26.260]   Has there been any incidence of property damage in your development?
+[01:10:26.480 --> 01:10:28.420]   I can't say that there was any property damage.
+[01:10:29.140 --> 01:10:31.140]   You know, there's the occasional beer bottle here and there.
+[01:10:31.140 --> 01:10:33.180]   I can't attest that it goes from them.
+[01:10:33.280 --> 01:10:34.620]   It could be anybody driving through.
+[01:10:34.840 --> 01:10:36.320]   But I would say no, no damage.
+[01:10:37.100 --> 01:10:40.820]   Is there anyone else in the public who wishes to come up and be heard?
+[01:10:42.520 --> 01:10:48.000]   For the record, Mr. Zahn's trucking, if you look at page three, he's right below the trapezoid.
+[01:10:48.140 --> 01:10:49.640]   So that's his property.
+[01:10:49.960 --> 01:10:50.160]   All right.
+[01:10:51.080 --> 01:10:53.880]   He runs a trucking outfit, and it's a very nice, clean business.
+[01:11:00.460 --> 01:11:02.440]   He actually goes to Farrington Road.
+[01:11:04.160 --> 01:11:05.600]   What's below his property?
+[01:11:07.220 --> 01:11:07.740]   Homes.
+[01:11:07.740 --> 01:11:08.720]   Homes below there.
+[01:11:12.560 --> 01:11:13.700]   That's Farrington Road.
+[01:11:18.140 --> 01:11:36.280]   Is there any more, I don't know if anybody in front of public members?
+[01:11:36.280 --> 01:11:39.900]   Yes, you can come forward, please.
+[01:11:39.900 --> 01:11:40.900]   Good evening.
+[01:11:40.900 --> 01:11:41.900]   Good evening.
+[01:11:41.900 --> 01:11:48.520]   Good evening. I am Julie. I live on Russell Court, which is a, I'm a resident for seven years,
+[01:11:48.520 --> 01:11:57.060]   since 2017. Like Leo, my house backs, my bedroom backs directly to the club.
+[01:11:58.100 --> 01:12:04.420]   Sad to say, there are times where I'm in my bed at night and I don't feel safe. The screaming is
+[01:12:04.420 --> 01:12:14.280]   very loud. I've had to call the police. I am scared. There could be an incident happen. There
+[01:12:14.280 --> 01:12:21.560]   is fighting. Now I learned that there's official assault cases. Like they said, it was not like
+[01:12:21.560 --> 01:12:29.420]   this when I lived there prior. Really ranked up the activity in November. So not sure if management
+[01:12:29.420 --> 01:12:34.320]   would be able to enforce a change in the hangout outside. They don't seem to do anything.
+[01:12:34.420 --> 01:12:38.720]   now. It's very loud. I don't know if there's security at the back gate or they enforce
+[01:12:38.720 --> 01:12:42.960]   people to encourage them to go home after hours. It seems that everyone seems to hang
+[01:12:42.960 --> 01:12:51.300]   out in the back lot.
+[01:12:51.300 --> 01:12:56.140]   Thank you very much. We appreciate you sharing. Anyone else there would like to come up and
+[01:12:56.140 --> 01:13:04.000]   be heard? Okay. Seeing no hands, then we'll close the public portion.
+[01:13:04.420 --> 01:13:07.560]   And you may want to open up the council if the council has questions.
+[01:13:08.160 --> 01:13:08.980]   Exactly, yeah.
+[01:13:09.160 --> 01:13:12.020]   I'd like anyone on the council have a question?
+[01:13:13.160 --> 01:13:13.540]   Yes.
+[01:13:13.600 --> 01:13:14.020]   Mr. Caro?
+[01:13:14.560 --> 01:13:18.960]   Yeah, I just, I have a few, just some clarification items.
+[01:13:21.780 --> 01:13:27.640]   When does the new management plan to take over, or have you done that already?
+[01:13:28.000 --> 01:13:29.980]   I can start tomorrow.
+[01:13:30.920 --> 01:13:31.200]   Okay.
+[01:13:31.820 --> 01:13:34.400]   And the base can be turned.
+[01:13:34.420 --> 01:13:40.220]   down I know that's a big issue when I was there before I had decimal meters if you don't know what
+[01:13:40.220 --> 01:13:45.640]   a decimal meter it's on the wall so the DJ could see it so it can't go past a certain number so it
+[01:13:45.640 --> 01:13:52.060]   doesn't drive everybody crazy we do have a vestibule from the back there's two doors there's a door
+[01:13:52.060 --> 01:13:56.700]   and there's a hallway and there's another door and that door was the inside door is always closed
+[01:13:56.700 --> 01:14:02.440]   so if you went out you the noise got closed and you went out the back so I didn't have I didn't
+[01:14:02.440 --> 01:14:10.000]   have these problems and how long has the owner known about these problems that have been occurring
+[01:14:10.000 --> 01:14:17.680]   since uh approximately november of 2022 so this is what concerns me you know it's is the only re
+[01:14:17.680 --> 01:14:24.880]   you know you're you're taking over but only because this is happening right now um you know
+[01:14:24.880 --> 01:14:30.980]   why hasn't this why hasn't this been addressed prior to that i was getting my news oh yeah right
+[01:14:30.980 --> 01:14:40.100]   okay right very good thank you um okay uh and i don't um mr sally or somebody if you can explain
+[01:14:40.100 --> 01:14:48.740]   to me this person-to-person transfer again and how i was listening to you but the the whole how the
+[01:14:49.860 --> 01:14:58.340]   ordinance doesn't apply to this person-to-person transfers this this present application is a
+[01:14:58.340 --> 01:15:06.840]   a renewal so it's not a trend okay but but back prior so so this goes back to 2010 I only have a
+[01:15:06.840 --> 01:15:18.440]   consent order so the owner at that point wanted to transfer it to Red Zebra since the former owner
+[01:15:18.440 --> 01:15:25.360]   filed the complaint I don't have any documents or recall saying documents as to what occurred it
+[01:15:25.360 --> 01:15:32.340]   may be that they tried to utilize that particular Chapter 14 of the Township Code to say no,
+[01:15:32.340 --> 01:15:35.280]   they couldn't transfer it.
+[01:15:35.280 --> 01:15:42.160]   But the consent order was entered by the Township and the former owner that the court signed
+[01:15:42.160 --> 01:15:43.460]   that allowed the transfer.
+[01:15:43.460 --> 01:15:46.600]   And again, I only have the term to the consent order.
+[01:15:46.600 --> 01:15:54.700]   The only thing I could -- from what I read, when I read, my sense is that because the business
+[01:15:54.700 --> 01:15:59.980]   was there long before the town adopted its ordinance, it was a preexisting use.
+[01:15:59.980 --> 01:16:06.320]   The fact is that the court probably didn't feel it was appropriate to apply the provisions
+[01:16:06.320 --> 01:16:12.320]   of Chapter 14 that would prohibit the transfer of this license to a new entity, given that
+[01:16:12.320 --> 01:16:16.960]   that they're going to continue the same operations.
+[01:16:16.960 --> 01:16:18.320]   But again, I wasn't here to do that.
+[01:16:18.320 --> 01:16:19.320]   No, no.
+[01:16:19.320 --> 01:16:20.320]   I understand.
+[01:16:20.320 --> 01:16:21.320]   So, all right.
+[01:16:21.320 --> 01:16:22.700]   Well, there's nothing we can do about that now.
+[01:16:22.700 --> 01:16:27.880]   I think that I just disagree with what was done in 2010.
+[01:16:27.880 --> 01:16:30.000]   There's obviously nothing that can be done about that.
+[01:16:30.000 --> 01:16:34.320]   And just to note, it was a consent order, so both parties had to sign off on it.
+[01:16:34.320 --> 01:16:35.320]   Okay.
+[01:16:35.320 --> 01:16:42.200]   And just a point of clarification, is it true that you mentioned you were
+[01:16:42.200 --> 01:16:44.420]   were granted a permit to hold outside activities
+[01:16:44.420 --> 01:16:45.500]   during COVID?
+[01:16:45.500 --> 01:16:46.660]   - Yes.
+[01:16:46.660 --> 01:16:48.180]   - How would that have looked?
+[01:16:48.180 --> 01:16:48.980]   Like, what--
+[01:16:48.980 --> 01:16:50.760]   - Well, that's what they gave--
+[01:16:50.760 --> 01:16:52.160]   - I mean, who?
+[01:16:52.160 --> 01:16:53.880]   The town granted a permit?
+[01:16:53.880 --> 01:16:54.800]   - I don't think--
+[01:16:54.800 --> 01:16:56.480]   - I know that that's not relevant right now.
+[01:16:56.480 --> 01:16:57.320]   I just want to bring it up.
+[01:16:57.320 --> 01:16:59.520]   - But the permits were not issued--
+[01:16:59.520 --> 01:17:00.720]   - This is what I want to know.
+[01:17:00.720 --> 01:17:01.960]   - From the ABC.
+[01:17:01.960 --> 01:17:04.720]   - Well, two things.
+[01:17:04.720 --> 01:17:08.980]   We didn't control what the ABC allowed, right?
+[01:17:08.980 --> 01:17:10.640]   - So the ABC granted a permit?
+[01:17:10.640 --> 01:17:11.320]   - Right.
+[01:17:11.320 --> 01:17:16.940]   The only thing the township did was for eating establishments when restaurants were closed.
+[01:17:17.220 --> 01:17:17.440]   Okay.
+[01:17:17.600 --> 01:17:18.180]   They'll allow that.
+[01:17:18.400 --> 01:17:20.540]   I just wanted clarification on that because that sounded...
+[01:17:20.540 --> 01:17:23.000]   There were a lot of different rules that popped up during that time.
+[01:17:23.020 --> 01:17:23.300]   That's strange.
+[01:17:24.700 --> 01:17:30.240]   And I didn't get the outlet because there was a bit of controversy as to the hours.
+[01:17:30.300 --> 01:17:32.300]   If you can just mention your hours again.
+[01:17:32.600 --> 01:17:39.240]   When I was there, I was open on the weekends until 3 o'clock, which I believe is Friday, Saturday.
+[01:17:40.320 --> 01:17:46.620]   I tried Sunday during the day, but that was because I had the sports package, and that was just a waste.
+[01:17:47.940 --> 01:17:52.340]   I opened for lunch originally, and then we just opened up at 4 o'clock in the afternoon,
+[01:17:52.540 --> 01:17:56.160]   kept it open until 2 o'clock, 3 o'clock on the weekends.
+[01:17:57.000 --> 01:17:57.400]   Okay.
+[01:17:57.880 --> 01:18:02.980]   Just so you know, I do have, besides, the reason that we don't use the front entrance
+[01:18:02.980 --> 01:18:08.400]   is because it's considered a fire lane, so they don't let people park there.
+[01:18:08.400 --> 01:18:13.980]   So even if I let them out the front, they'd still walk around the back to get to their cars.
+[01:18:14.700 --> 01:18:14.920]   Okay.
+[01:18:15.360 --> 01:18:23.240]   And are you all objecting to all six of these conditions or just some of them?
+[01:18:23.380 --> 01:18:25.980]   Or what specifically are you objecting to?
+[01:18:26.340 --> 01:18:31.120]   I know you were talking one about the hours for the noise.
+[01:18:32.060 --> 01:18:33.660]   The first two are the tough ones.
+[01:18:33.660 --> 01:18:35.580]   The rest we're okay with.
+[01:18:35.820 --> 01:18:43.580]   if you want to add language about parking lot security or buffering around the on the side of
+[01:18:43.580 --> 01:18:51.660]   the condos we would be happy to add that as well so you're mostly concerned with one and two
+[01:18:54.540 --> 01:18:57.580]   okay thank you that's it
+[01:19:00.700 --> 01:19:06.460]   yes anyone left have a question or a comment mr desai
+[01:19:15.020 --> 01:19:17.820]   you just said you agree only on two conditions
+[01:19:20.140 --> 01:19:26.060]   we agree with numbers three through six we're okay with and we would be willing to add
+[01:19:26.940 --> 01:19:34.060]   parking lot security and buffering, noise buffering facing the condos.
+[01:19:38.860 --> 01:19:44.540]   I know this establishment since early 1980s when I moved in this town.
+[01:19:46.780 --> 01:19:55.340]   I think in the beginning in the 80s, I didn't see much problem. There may be a few calls,
+[01:19:56.220 --> 01:20:08.580]   But I heard since 1990, it was increasing because I live just maybe less than two miles away on Route 34, off Route 34.
+[01:20:10.020 --> 01:20:22.200]   So my, and this particular development on Farrington Road, there are lots of young kids to my understanding.
+[01:20:23.340 --> 01:20:40.460]   And I think this kind of an establishment and I'm appealing to our council that this kind of establishment is not good for the quality of life and what we are showing it to our children.
+[01:20:40.460 --> 01:20:44.080]   And my issue is only children.
+[01:20:44.340 --> 01:20:52.260]   I'm not saying that this kind of establishment should not have there or anywhere
+[01:20:52.260 --> 01:20:55.280]   because they have a right to develop their property.
+[01:20:56.920 --> 01:21:02.620]   But at the same time, you should listen to the neighbors.
+[01:21:04.240 --> 01:21:08.780]   As they say, one insurance company, good neighbors.
+[01:21:10.460 --> 01:21:13.040]   So that I used to say all the time,
+[01:21:14.180 --> 01:21:16.020]   that please work with the neighbor.
+[01:21:16.380 --> 01:21:19.100]   If neighbor has something reasonable,
+[01:21:20.180 --> 01:21:21.720]   let's work with that.
+[01:21:22.780 --> 01:21:26.220]   This condition is official condition by our officer
+[01:21:26.220 --> 01:21:31.240]   who has observed many phone calls came in
+[01:21:31.240 --> 01:21:33.700]   in the Old Bridge Police Department
+[01:21:33.700 --> 01:21:36.560]   and she started investigating.
+[01:21:37.880 --> 01:21:45.380]   So this is only, I would say, maybe a 10-person problem of the total problem.
+[01:21:46.320 --> 01:21:50.980]   Because total problem only knows the neighbors.
+[01:21:51.500 --> 01:21:58.580]   And Mr. Han, that establishment is there from years as I drive by that thing.
+[01:21:59.360 --> 01:22:04.200]   Clean facility in front of Route 34.
+[01:22:05.220 --> 01:22:10.600]   So their establishment is there since early morning and in the late night.
+[01:22:10.700 --> 01:22:16.480]   So they can say what is going on in this particular establishment.
+[01:22:17.100 --> 01:22:24.980]   If I have to vote on this motion, I don't think I can support this renewal.
+[01:22:26.080 --> 01:22:28.460]   Because there were conditions before.
+[01:22:29.100 --> 01:22:36.860]   I'm not sure what was conditioned before when they transferred from person to person to Ray Zebra.
+[01:22:36.860 --> 01:22:52.240]   That's only clerk or counsel can say if there was any and did there any violation from that condition to now.
+[01:22:52.240 --> 01:23:00.340]   what's that I'm sorry we as far as what I'm trying when this license was
+[01:23:00.340 --> 01:23:06.520]   transferred from old owner to Red Zebra was there any yeah I don't we don't have
+[01:23:06.520 --> 01:23:13.180]   any record of that the most recent renewal the most recent renewal the
+[01:23:13.180 --> 01:23:17.680]   only condition that was included yeah had to do with the and this goes back to
+[01:23:17.680 --> 01:23:24.860]   2018 they they had to continued which it says continue so my guess is is that
+[01:23:24.860 --> 01:23:29.120]   that was a condition before active use of digital surveillance system from
+[01:23:29.120 --> 01:23:33.040]   inside the bar and the exterior the and the exterior parking lots and then there
+[01:23:33.040 --> 01:23:36.340]   was some deferred maintenance from health department report that was
+[01:23:36.340 --> 01:23:39.880]   supposed to be included
+[01:23:41.400 --> 01:23:45.480]   THOSE CONDITION WAS LAST APPROVAL?
+[01:23:45.480 --> 01:23:48.940]   YEAH, THOSE WERE IMPOSED ON RED SEVER.
+[01:23:48.940 --> 01:23:55.940]   DID THERE ANY VIOLATIONS REPORTED FROM THOSE CONDITIONS BY OUR OFFICER?
+[01:23:55.940 --> 01:24:00.280]   NOT THAT I KNOWED BECAUSE IT'S AN INTERIOR SURVEILLANCE, SO I WOULD IMAGINE --
+[01:24:00.280 --> 01:24:05.160]   It was there, and it was provided to the police for some of the cases they were investigating.
+[01:24:05.420 --> 01:24:06.900]   So it was provided to the police department.
+[01:24:11.580 --> 01:24:12.020]   Right.
+[01:24:12.180 --> 01:24:19.860]   And now we're going, we have actually, the clerk has handed me a license from 2017 where they didn't have that condition.
+[01:24:20.300 --> 01:24:26.760]   So it looks like that condition for the digital surveillance was imposed in the Renault for 2018.
+[01:24:30.280 --> 01:24:42.920]   Mr. Jassai, are you through or do you, are you through?
+[01:24:42.920 --> 01:24:54.420]   I think I'm not clear what was the condition established at the time, and there is no violation
+[01:24:54.420 --> 01:25:07.420]   of those conditions. Correct. I still believe that this establishment, after reviewing the
+[01:25:07.420 --> 01:25:19.460]   memo from Detective Cafe, I personally think this is not a good application to approve.
+[01:25:19.460 --> 01:25:25.820]   you okay so I just want to be clear you're saying you're against approval of
+[01:25:25.820 --> 01:25:32.500]   the application of renewal okay even with this with just entirely okay I just
+[01:25:32.500 --> 01:25:36.860]   want to make sure I understand you okay thank you anyone else on this side mr.
+[01:25:36.860 --> 01:25:42.380]   de palma I have a question so obviously a lot of complaints have happened since
+[01:25:42.380 --> 01:25:46.580]   November what steps has the owners or the management taken from November till
+[01:25:46.580 --> 01:25:53.200]   today to rectify any of it? Because it sounds like nothing has been done besides bringing in
+[01:25:53.200 --> 01:25:59.280]   the old manager who has not taken over yet, who will take over tomorrow, allegedly, or whenever,
+[01:25:59.620 --> 01:26:05.760]   based off if we approve or not. What steps have been taken to rectify all the issues that have
+[01:26:05.760 --> 01:26:13.140]   happened? Well, I've been working with the detectives because Mr. Leader, who has the
+[01:26:13.140 --> 01:26:18.400]   license when I worked from before, so I've come down to the club. I've met the detectives. Anything
+[01:26:18.400 --> 01:26:23.520]   that they need, we've supplied them anything they wanted. As I said, I was getting my knees done, so
+[01:26:23.520 --> 01:26:30.240]   I'm cleared I can go back to work. As far as the music being too loud, you know, the bass, I know
+[01:26:30.240 --> 01:26:35.160]   is an issue. It just has to be turned down. The amps, you turn them down. Put the decimal meters
+[01:26:35.160 --> 01:26:41.000]   back on. I had security before. The security will be back. I had an outside company. I didn't have
+[01:26:41.000 --> 01:26:49.340]   these problems so when did you get re-involved in in everything i've always been involved because
+[01:26:49.340 --> 01:26:54.280]   i was always helping them obviously not not since november but i wasn't i wasn't going i
+[01:26:54.280 --> 01:26:58.340]   couldn't go to the club no no i understand the second floor i just the office the cameras upstairs
+[01:26:58.340 --> 01:27:05.180]   i just couldn't do the steps no because well understand if you will it this didn't all happen
+[01:27:05.180 --> 01:27:11.820]   you know, at one time, and it's not, it's more than certainly a numbers game. So, you know,
+[01:27:11.880 --> 01:27:17.200]   we say there's 19 calls, or it was said there was 19 calls and 16 were noise, but when you look at
+[01:27:17.200 --> 01:27:23.300]   every single report, they're not all founded. So, you know, there were, and they weren't
+[01:27:23.300 --> 01:27:28.380]   litigated, they weren't adjudicated by a court. There's, I don't believe there's a single conviction
+[01:27:28.380 --> 01:27:33.360]   for anything, and I think that stuff is still pending. So, and you read these reports, even
+[01:27:33.360 --> 01:27:38.400]   reports that are referred to in your report you know it talks about the officer says i i and i'm
+[01:27:38.400 --> 01:27:45.680]   gonna i'm gonna read it this is one of the reports that was cited this is the report for 5 20 uh at
+[01:27:46.320 --> 01:27:51.520]   2 a.m this is the officer says upon my arrival i checked the parking lot and no one was playing
+[01:27:51.520 --> 01:27:56.000]   loud music as patrons were entering or leaving the business i was able to hear loud music coming
+[01:27:56.000 --> 01:28:01.200]   from the side but when the door was closed you were not able to hear the music so it's not black
+[01:28:01.200 --> 01:28:06.700]   and white. There's 19 calls and 16 sound complaints and the 16 of those sound
+[01:28:06.700 --> 01:28:09.840]   complaints were founded. They weren't. But I'm sure if we asked the residents, they
+[01:28:09.840 --> 01:28:12.960]   probably could have called the cops every single night you were open as well and
+[01:28:12.960 --> 01:28:17.340]   our cops would have been there every single night. They're just getting to the
+[01:28:17.340 --> 01:28:24.720]   breaking point, that's when they call the police. It may be conjecture,
+[01:28:24.720 --> 01:28:28.260]   but I know I've driven past there at night and I and I heard it when my my
+[01:28:28.260 --> 01:28:33.060]   windows closed I've heard the base and felt the base from my car going down
+[01:28:33.060 --> 01:28:53.040]   route 34 at 40 miles an hour no I understand that sorry I'm not aware of a
+[01:28:53.040 --> 01:28:56.460]   single adjudication by the court that's not to say there isn't a lot of
+[01:28:56.460 --> 01:29:00.780]   improvement to be had here absolutely there is and we are here willing to do
+[01:29:00.780 --> 01:29:06.600]   it happy to do it but it didn't happen it wasn't like you know alarm bells went
+[01:29:06.600 --> 01:29:11.780]   off on November 10th to warn people some of this stuff they didn't know about
+[01:29:11.780 --> 01:29:15.120]   some of it was not founded there was a lot of these reports weren't founded
+[01:29:15.120 --> 01:29:19.260]   again it's not to say there wasn't not they weren't found because by the time
+[01:29:19.260 --> 01:29:23.220]   the officer got there the door was closed the music was off and you're gonna base
+[01:29:23.220 --> 01:29:28.760]   They came there. I base my decisions and my conversations off of what my residents say.
+[01:29:30.380 --> 01:29:30.900]   Yes.
+[01:29:30.900 --> 01:29:39.680]   Just for the record, I'm sorry, I actually had the pleasure of meeting Mr. Lita back in January when I met with his management.
+[01:29:41.160 --> 01:29:47.480]   When I met with his management as well, that was back in January when we all met along with the ABC,
+[01:29:48.300 --> 01:29:51.220]   where we went over these issues that were arising
+[01:29:51.220 --> 01:29:54.880]   within the approximate month and a half to two months
+[01:29:54.880 --> 01:29:56.980]   that you were reopened under the new management.
+[01:29:56.980 --> 01:29:59.140]   So you guys were well aware of the issues
+[01:29:59.140 --> 01:30:00.140]   that are occurring at that point.
+[01:30:00.140 --> 01:30:03.460]   You have already received township ordinance violations
+[01:30:03.460 --> 01:30:08.240]   for being open past the allotted time.
+[01:30:09.200 --> 01:30:12.900]   And they were well aware of the noise complaints, et cetera.
+[01:30:12.900 --> 01:30:15.920]   And it's been how many months since then?
+[01:30:15.920 --> 01:30:20.360]   And instead of that subsiding, it's taken a height.
+[01:30:20.880 --> 01:30:23.300]   So they were well aware of that as well.
+[01:30:26.220 --> 01:30:28.240]   Okay, Mr. De Palma, anything else?
+[01:30:28.340 --> 01:30:28.960]   No, that's all.
+[01:30:29.060 --> 01:30:30.500]   All right, now I'll go to my right.
+[01:30:31.300 --> 01:30:32.620]   I'll start with Mr. Garcia.
+[01:30:34.580 --> 01:30:35.140]   Thank you.
+[01:30:35.740 --> 01:30:39.260]   First of all, I want to thank the public for coming out and speaking on this.
+[01:30:39.440 --> 01:30:44.300]   I'm the councilman for your ward, so I take this stuff seriously.
+[01:30:45.500 --> 01:30:49.240]   And I also want to thank Detective Caffey for putting this report together.
+[01:30:49.920 --> 01:30:51.580]   I spoke to Mr. Sullivan last week.
+[01:30:51.640 --> 01:30:53.580]   He advised me of all the issues going on.
+[01:30:53.820 --> 01:30:56.560]   So I thank you as well for bringing it to my attention.
+[01:30:57.620 --> 01:31:02.120]   Now, as a former police officer, I went to a lot of calls.
+[01:31:02.980 --> 01:31:06.080]   And like I said, you go to a call, somebody complains.
+[01:31:06.140 --> 01:31:07.780]   I'm sure you guys have all legitimate complaints.
+[01:31:07.800 --> 01:31:09.120]   You're not calling for the sake of calling.
+[01:31:09.180 --> 01:31:09.960]   I get all that.
+[01:31:10.380 --> 01:31:15.240]   But sometimes when you go to these places, the noise, it just goes away.
+[01:31:15.500 --> 01:31:16.440]   They close the door.
+[01:31:16.820 --> 01:31:18.780]   And I believe you all have value.
+[01:31:18.840 --> 01:31:21.020]   You're not just calling for the sake of calling, let's face it.
+[01:31:21.500 --> 01:31:22.940]   You're calling because you all have valid complaints.
+[01:31:23.060 --> 01:31:24.280]   And I agree with that.
+[01:31:24.920 --> 01:31:30.640]   So, I mean, based on the recommendations from Detective Caffey,
+[01:31:31.260 --> 01:31:34.720]   I think if you can't agree to all six recommendations,
+[01:31:34.720 --> 01:31:37.620]   I certainly can't go ahead with the proven myself.
+[01:31:38.120 --> 01:31:39.340]   There's no possible way.
+[01:31:40.400 --> 01:31:43.140]   And as far as what Mr. Desai, Councilman Desai said,
+[01:31:43.820 --> 01:31:50.040]   I get it, the business was here long before your buildings were there, and I don't like
+[01:31:50.040 --> 01:31:54.460]   the idea of having that kind of establishment around kids as well.
+[01:31:55.140 --> 01:31:59.380]   I'm not sure what we can do with that, because that was before the establishment, so that's
+[01:31:59.380 --> 01:32:00.060]   a sticking point.
+[01:32:00.720 --> 01:32:06.200]   As far as the noise is concerned, like the Councilman Department said, you guys had six
+[01:32:06.200 --> 01:32:07.020]   months to fix it.
+[01:32:07.140 --> 01:32:09.500]   Detective Caffey says nothing's been done since January.
+[01:32:09.620 --> 01:32:10.400]   It's getting worse.
+[01:32:11.300 --> 01:32:14.900]   So with these recommendations, I don't see how it could get better.
+[01:32:14.960 --> 01:32:16.060]   I don't think it's going to get better.
+[01:32:16.460 --> 01:32:17.660]   You said you could start tomorrow.
+[01:32:17.840 --> 01:32:20.460]   Does that mean you're going to start tomorrow, or you could start?
+[01:32:20.520 --> 01:32:21.580]   I don't know what that means.
+[01:32:21.660 --> 01:32:22.380]   I'll start tomorrow.
+[01:32:23.660 --> 01:32:27.380]   I also got an email just actually a little while ago, about two hours ago.
+[01:32:27.420 --> 01:32:28.480]   I can read to you real quick.
+[01:32:28.780 --> 01:32:33.720]   The latest issue is the garbage bags piling up behind their buildings
+[01:32:33.720 --> 01:32:38.620]   since they no longer have a dumpster that was getting emptied regularly.
+[01:32:39.700 --> 01:32:46.400]   I am not only concerned about the smell, but also with rats and raccoons, this garbage might attract.
+[01:32:47.460 --> 01:32:52.320]   So that's a new issue we have besides the noise and all the other stuff.
+[01:32:52.680 --> 01:32:54.400]   So we're getting more of issues.
+[01:32:54.400 --> 01:32:58.440]   I was here today before I came here because I was in New York and I've had a change.
+[01:32:59.120 --> 01:33:02.460]   And I took a picture to show Mr. Leader.
+[01:33:03.280 --> 01:33:05.780]   The garbage company will be back there tomorrow.
+[01:33:08.000 --> 01:33:08.920]   It's not acceptable.
+[01:33:08.960 --> 01:33:09.660]   That was my latest.
+[01:33:09.820 --> 01:33:11.720]   I wouldn't want to live next to that.
+[01:33:12.060 --> 01:33:13.080]   I wouldn't want to smell it.
+[01:33:13.080 --> 01:33:14.580]   I wouldn't want those organs coming to my house.
+[01:33:14.720 --> 01:33:17.700]   I just, no, it's just totally disgusting.
+[01:33:18.560 --> 01:33:21.400]   I mean, I ran it very clean, pretty quiet.
+[01:33:21.680 --> 01:33:23.040]   You know, I turned the base down.
+[01:33:23.560 --> 01:33:30.360]   I had security at the door, so when somebody left, before they went out, the door was closed, so they shouldn't hear the noise.
+[01:33:30.360 --> 01:33:33.100]   You know, people start their cars.
+[01:33:33.520 --> 01:33:37.360]   It's really tough, you know, to somebody that's on a motorcycle.
+[01:33:37.920 --> 01:33:40.920]   I don't think the biggest complaint is so much the cause.
+[01:33:41.020 --> 01:33:43.000]   I think it's just the noise coming from the building.
+[01:33:43.540 --> 01:33:44.880]   That's the biggest issue we're having.
+[01:33:45.200 --> 01:33:46.900]   The decimal meters will be back up.
+[01:33:47.260 --> 01:33:48.540]   The bass will be turned down.
+[01:33:48.980 --> 01:33:51.100]   I have no problem turning the music down.
+[01:33:52.020 --> 01:33:54.860]   I personally, when I drive my car, I don't listen to it.
+[01:33:54.860 --> 01:33:55.600]   Boom, boom, boom.
+[01:33:55.900 --> 01:33:56.740]   I can't stand it.
+[01:33:56.740 --> 01:33:57.980]   I'm 70 years old.
+[01:33:58.700 --> 01:33:59.600]   I don't want to hear it.
+[01:34:01.280 --> 01:34:04.560]   I've been in the business since 88,
+[01:34:05.160 --> 01:34:07.440]   and I don't run my business like that.
+[01:34:07.660 --> 01:34:11.000]   And I didn't know Mr. Lita's business like that.
+[01:34:11.260 --> 01:34:18.100]   I just don't think it's, like, as you know, it's been happening since November, January,
+[01:34:18.540 --> 01:34:20.680]   and the detective said it's only gotten worse.
+[01:34:21.180 --> 01:34:22.980]   I don't know how you guys can fix it.
+[01:34:23.260 --> 01:34:28.620]   As of now, if we don't agree to those six recommendations, I personally can't approve of it going forward.
+[01:34:29.440 --> 01:34:30.140]   That's all I have.
+[01:34:30.200 --> 01:34:30.500]   Thank you.
+[01:34:30.620 --> 01:34:36.340]   And, guys, real quick, if you guys need me, kgarcia at oldbridge.com, please let me know.
+[01:34:37.220 --> 01:34:37.880]   Thank you.
+[01:34:38.780 --> 01:34:39.680]   Mrs. Walker.
+[01:34:41.120 --> 01:34:42.960]   Yes, I have a problem with that.
+[01:34:42.960 --> 01:34:46.400]   This started in November, now it's June, license up for renewal.
+[01:34:46.720 --> 01:34:49.800]   All of a sudden, things are going to be fixed, and I believe the residents.
+[01:34:49.940 --> 01:34:53.940]   I want to thank Mr. Sullivan for coming with this great report to fill us in.
+[01:34:54.520 --> 01:34:56.240]   I live not very far from there.
+[01:34:56.300 --> 01:35:00.840]   I live about a half a mile from there, and I pass it quite often, and it was closed for quite a few years.
+[01:35:01.840 --> 01:35:07.200]   As my recollection, it hasn't been open that long, and you people should not have to suffer like this.
+[01:35:07.220 --> 01:35:12.000]   I agree with that. And the biggest problem I find is, let me read condition number one,
+[01:35:12.460 --> 01:35:18.240]   that they do not want to agree to. The Red Zebra shall not create any excessive noise or play music
+[01:35:18.240 --> 01:35:23.780]   between the hours of 11.30 p.m. and 7 a.m. Monday through Friday, except for Saturday and Sunday,
+[01:35:24.160 --> 01:35:30.800]   Nearest date, wherein the hours shall be between 12.30 a.m. and 7 a.m. I don't see how they could
+[01:35:30.800 --> 01:35:35.860]   say no to that. You should not be subjected to noise at this hour of night. It's not right.
+[01:35:36.220 --> 01:35:41.420]   and if they cannot accept these conditions it's excessive noise or play music we're not we're
+[01:35:41.420 --> 01:35:49.260]   okay with excessive noise it says excessive noise or music so we're okay to do music and not be
+[01:35:49.260 --> 01:35:54.380]   excessive but well your idea is excessive might be different than what it is to the residents that
+[01:35:54.380 --> 01:35:58.780]   live there with the boom i know what they're talking about that constant booming they should
+[01:35:58.780 --> 01:36:05.020]   not be have subjected to that and all the others i understand that but why from november to now
+[01:36:06.380 --> 01:36:11.900]   now and another thing if we were to approve this there's one year that they have that liquor license
+[01:36:11.900 --> 01:36:16.860]   for and they can what if they continue to have violations we don't have any recourse right
+[01:36:17.500 --> 01:36:22.060]   we don't have any recourse the court has it the police have recourse the court has recourse i'm
+[01:36:22.060 --> 01:36:23.660]   I'm speaking to our attorney.
+[01:36:23.660 --> 01:36:24.800]   Sorry.
+[01:36:24.800 --> 01:36:28.000]   I mean, to the extent that you have conditions, right,
+[01:36:28.000 --> 01:36:29.500]   and they violate the conditions,
+[01:36:29.500 --> 01:36:32.040]   you can enforce the conditions for sure, right?
+[01:36:32.040 --> 01:36:34.480]   And then ultimately, you know,
+[01:36:34.480 --> 01:36:36.680]   that would be your enforcement mechanism.
+[01:36:36.680 --> 01:36:40.620]   I don't think the council and even the applicant agree
+[01:36:40.620 --> 01:36:43.140]   that it's going to be renewed without conditions.
+[01:36:43.140 --> 01:36:45.820]   I think that's clear.
+[01:36:45.820 --> 01:36:48.820]   I think the question is what the conditions are.
+[01:36:48.820 --> 01:36:51.960]   And then ultimately, that's the enforcement mechanism.
+[01:36:51.960 --> 01:36:57.320]   enforcement of the conditions and the courts were the one who when we had the person-to-person
+[01:36:57.320 --> 01:37:03.320]   transport said that we had to continue on with this type of place even though we didn't want it
+[01:37:03.320 --> 01:37:12.040]   in our town anything else okay anyone else want to speak mr paschetti
+[01:37:14.760 --> 01:37:24.140]   Yeah, I have a problem with you not accepting the, you know, the rules that you want to set forth.
+[01:37:24.920 --> 01:37:33.080]   And, you know, to me, if I lived around there and I was hearing that boom, boom, boom all night, it would be aggravating to me, too.
+[01:37:33.420 --> 01:37:44.080]   I mean, you know, we have a noise ordinance in Old Bridge, 10 p.m., and I know that, you know, your establishment is a different thing.
+[01:37:44.760 --> 01:37:53.160]   than just regular noise but I mean if I'm standing across the street in a house and I can hear the
+[01:37:53.160 --> 01:37:59.260]   bass coming from your establishment I think that's wrong I think it's wrong you know
+[01:37:59.260 --> 01:38:07.080]   well I can't support the way it is thank you okay thank you Mr. Preskitti anyone else Dr. Greenberg
+[01:38:07.080 --> 01:38:13.380]   I always think it's good to be good neighbors and you have less problems what I heard from
+[01:38:13.380 --> 01:38:19.320]   I, from the residence, from Mr. Zahn, who has his business next door, Mr. Sullivan, who
+[01:38:19.320 --> 01:38:25.600]   gave excellent testimony and provided us with this information, which I appreciate it very
+[01:38:25.600 --> 01:38:32.000]   much, and who lives there, said, I heard it, and maybe I was wrong, everything was fine
+[01:38:32.000 --> 01:38:33.760]   until this past November.
+[01:38:34.520 --> 01:38:35.040]   Is that correct?
+[01:38:35.720 --> 01:38:35.960]   Okay.
+[01:38:36.600 --> 01:38:44.060]   So what is disturbing to me when I heard that nothing was rectified in that amount of time
+[01:38:44.060 --> 01:38:51.620]   in spite of all those complaints, then also that I heard that you had, you've been working
+[01:38:51.620 --> 01:38:56.140]   and communicating with the police department since January.
+[01:38:57.040 --> 01:38:57.300]   Okay.
+[01:38:57.780 --> 01:39:04.400]   So I'm not sure when the police department came up with these six items that they wish
+[01:39:04.400 --> 01:39:05.640]   you to comply with.
+[01:39:06.000 --> 01:39:15.460]   But if you were negotiating with them, and they said this is in January or February or March, whenever they said this, there had to be some discussion.
+[01:39:15.460 --> 01:39:18.360]   I'm sorry. We got this today at 4.15.
+[01:39:19.040 --> 01:39:22.780]   I've asked the detective, I've asked the town.
+[01:39:23.600 --> 01:39:29.220]   But wasn't there any conversation or consensus how we can improve things and what we need to do?
+[01:39:30.980 --> 01:39:35.040]   In further discussion with my client, they would accept all of the restrictions.
+[01:39:35.600 --> 01:39:49.200]   they will accept everything sorry okay yes um i'm gonna get now and i'm sorry uh council and then
+[01:39:49.200 --> 01:39:52.400]   the one thing that's not in this that would be a continuation of the
+[01:39:53.040 --> 01:39:59.600]   prior condition which was the use of the digital surveillance system as well
+[01:40:03.920 --> 01:40:11.040]   we give you the footage when you ask for it and there's going to be um the parking lot monitor
+[01:40:11.600 --> 01:40:14.560]   also in the dumpster or garbage pickup
+[01:40:18.640 --> 01:40:25.680]   okay um i'm just gonna also just make one fast comment here um just the email that mr
+[01:40:25.680 --> 01:40:33.760]   garcia received how long ago kevin right okay so we've obviously there's been problems
+[01:40:33.760 --> 01:40:37.460]   here I mean for the number of calls and thank you by the way for all the
+[01:40:37.460 --> 01:40:41.380]   documentation thank you for the presentation but there's this has been
+[01:40:41.380 --> 01:40:47.380]   ongoing now again you know that these residents have been so put out they
+[01:40:47.380 --> 01:40:52.300]   don't sleep they hear noise there's fighting they're afraid I mean you heard
+[01:40:52.300 --> 01:40:58.060]   them all come up and now in addition to that you don't even have a dumpster to
+[01:40:58.060 --> 01:41:03.460]   put your go to put the garbage in is how do you how do you justify that to these
+[01:41:03.460 --> 01:41:08.060]   people it shows to me that really you're not you're not trying to be the good
+[01:41:08.060 --> 01:41:12.040]   neighbor that you know that should be going on why should they have to have
+[01:41:12.040 --> 01:41:17.380]   garbage in the back like that it just to me this shows a lack of communication
+[01:41:17.380 --> 01:41:23.440]   entirely and that that's really that's really not a good thing at all and I
+[01:41:23.440 --> 01:41:28.220]   I don't see any movement towards rectifying the problems for these.
+[01:41:28.560 --> 01:41:31.020]   I'm just thinking to myself, would I want to be there at night?
+[01:41:31.260 --> 01:41:31.820]   And no.
+[01:41:32.520 --> 01:41:34.940]   And I'm not being, you know, but it's the truth.
+[01:41:35.600 --> 01:41:38.240]   And this is a very tough, tough situation.
+[01:41:38.920 --> 01:41:40.720]   Mayor, you wanted to speak as well?
+[01:41:41.160 --> 01:41:42.060]   Thank you, counsel.
+[01:41:43.580 --> 01:41:46.800]   I'd just like to ask the owner or the person, the responsible person,
+[01:41:46.800 --> 01:41:48.500]   do you remotely monitor your site?
+[01:41:49.140 --> 01:41:52.040]   I know most business establishments, they know what's going on.
+[01:41:52.100 --> 01:41:52.880]   They can see everything.
+[01:41:53.100 --> 01:41:53.780]   Do you do that?
+[01:41:54.400 --> 01:41:55.640]   Yes, I have it on my phone.
+[01:41:55.820 --> 01:41:56.220]   You do?
+[01:41:56.320 --> 01:41:59.580]   So you knew there was people in your building at 4 o'clock in the morning?
+[01:42:02.020 --> 01:42:03.460]   I have not been there.
+[01:42:03.820 --> 01:42:04.600]   No, remotely.
+[01:42:04.600 --> 01:42:06.180]   You just said you'd do it on your phone.
+[01:42:06.340 --> 01:42:08.360]   When I was there, I would see it.
+[01:42:08.360 --> 01:42:09.900]   Why would you need your phone if you were there?
+[01:42:10.160 --> 01:42:10.400]   What?
+[01:42:11.140 --> 01:42:12.420]   You're making no sense, sir.
+[01:42:12.420 --> 01:42:14.540]   When he was managing there.
+[01:42:14.800 --> 01:42:15.600]   When I was managing.
+[01:42:16.300 --> 01:42:17.540]   What's your role now?
+[01:42:18.480 --> 01:42:20.140]   Who's the person in charge?
+[01:42:20.400 --> 01:42:21.320]   Who's responsible?
+[01:42:21.880 --> 01:42:28.780]   There was a manager now, there was a gentleman named Michael that they got rid of, and there's a gentleman named-
+[01:42:28.780 --> 01:42:30.400]   Whose building is it? Is it your building?
+[01:42:31.260 --> 01:42:32.240]   It's Mr. Leader's.
+[01:42:32.400 --> 01:42:37.140]   Do you monitor remotely what's going on in your building at all times of the day?
+[01:42:38.140 --> 01:42:38.820]   No. Why?
+[01:42:39.900 --> 01:42:43.480]   You don't want to know there's people in your building at 4 o'clock in the morning.
+[01:42:44.540 --> 01:42:51.260]   You don't want to know there's a fight going on at 3.30 in the morning in your building, which you're responsible for, right?
+[01:42:51.260 --> 01:42:59.580]   you you liability lies with you wouldn't you want to know what's going on at your site
+[01:43:06.220 --> 01:43:12.780]   council these are excuses unacceptable unacceptable excuses we all work long hours but if i had a
+[01:43:12.780 --> 01:43:18.460]   business i do have a business and i know what's going on in it 24 hours a day seven days a week
+[01:43:18.460 --> 01:43:25.660]   especially when police are called you're i don't i'm not getting it so council i would just i don't
+[01:43:25.660 --> 01:43:30.780]   want to go on and on with this but council i would ask at a minimum at a minimum you impose these
+[01:43:30.780 --> 01:43:35.420]   conditions you support the police department and i'll be on the phone tomorrow with the health
+[01:43:35.420 --> 01:43:41.580]   department we had another establishing in town similar they came they documented the sound they
+[01:43:41.580 --> 01:43:47.180]   came to court they were issued and everything was scientifically proven that the sound was traveling
+[01:43:47.180 --> 01:43:52.620]   to the neighbors that establishment no longer exists so the health department will be monitoring
+[01:43:52.620 --> 01:43:58.780]   the site now and we won't have to worry about phone calls they'll be go they'll go across and
+[01:43:58.780 --> 01:44:06.620]   shut it down they'll pull the plug on your stereo system so i just can't believe that you're that
+[01:44:06.620 --> 01:44:17.660]   irresponsible and we'll make sure that that's the key but you're going to agree to all these six i
+[01:44:17.660 --> 01:44:23.660]   would please council minimum and if behavior changes maybe you can relax some of the conditions
+[01:44:23.660 --> 01:44:31.420]   but i would be even more more with the times of the day and the noise after 10 o'clock i wouldn't
+[01:44:31.420 --> 01:44:35.980]   want to hear anything coming out of that building you have a trucking company right behind you that
+[01:44:35.980 --> 01:44:43.380]   a noise doesn't come out of. It's a trucking company. I don't think you're being responsible
+[01:44:43.380 --> 01:44:55.520]   owners at this point. Thank you. Kevin. Yes, thank you again. My concern is if we
+[01:44:55.520 --> 01:45:00.140]   agree to go to hell with this, you guys agree to all the six recommendations. My concern
+[01:45:00.140 --> 01:45:05.020]   is what recourse do we have going forward? I know the gentleman said we can go to court.
+[01:45:05.020 --> 01:45:07.480]   That's all fine and good, but how long will it go to court?
+[01:45:07.480 --> 01:45:09.260]   How long will it get held up in court?
+[01:45:09.260 --> 01:45:12.700]   In the meantime, will they still be open for six more months and neighbors dealing with
+[01:45:12.700 --> 01:45:13.820]   this nonsense?
+[01:45:13.820 --> 01:45:15.700]   That's my concern.
+[01:45:15.700 --> 01:45:21.500]   So I'm happy you're agreeing to the six, but I don't know what recourse we have.
+[01:45:21.500 --> 01:45:22.720]   What recourse do they have?
+[01:45:22.720 --> 01:45:23.720]   That's my concern.
+[01:45:23.720 --> 01:45:28.220]   If I knew I went to court like a week later and it was hurried within a week, then I'm
+[01:45:28.220 --> 01:45:29.220]   fine with that.
+[01:45:29.220 --> 01:45:30.460]   But courts take forever.
+[01:45:30.460 --> 01:45:31.460]   You know that.
+[01:45:31.460 --> 01:45:35.980]   another six months before it's heard and they have to deal with the complaints and it's not going to
+[01:45:35.980 --> 01:45:43.940]   stop. So thank you. I'm sorry. Madam Councilor President, could I speak? In no way is the
+[01:45:43.940 --> 01:45:50.520]   community looking to rid the business or eradicate the business. The business has been there a long
+[01:45:50.520 --> 01:45:57.500]   time. The liquor license, if you probably shut him down, he'll sell it and another establishment
+[01:45:57.500 --> 01:46:02.780]   will come in. We understand that. We're just looking, as the term was used, good neighbors.
+[01:46:03.980 --> 01:46:11.500]   The recommendations made by the police department are strong, and I, as a spokesman for the community,
+[01:46:11.500 --> 01:46:18.620]   and I don't see anybody arguing, I think they're very good. It was their responsibility to take
+[01:46:18.620 --> 01:46:22.700]   care of these issues. They did not. We're not looking to close them down. Small business is
+[01:46:22.700 --> 01:46:24.720]   This is obviously the backbone of the economy.
+[01:46:25.240 --> 01:46:29.580]   We look forward to that continuing, but in a quiet way.
+[01:46:30.020 --> 01:46:31.940]   They can contain their noise in the building.
+[01:46:32.440 --> 01:46:34.560]   As I said, they want to put buffering of,
+[01:46:35.080 --> 01:46:37.840]   offer to buffering of shrubbery.
+[01:46:38.020 --> 01:46:38.740]   There's no need for that.
+[01:46:38.880 --> 01:46:39.840]   Put the buffering inside.
+[01:46:40.180 --> 01:46:42.960]   Put some noise control within the building itself
+[01:46:42.960 --> 01:46:44.980]   so you can keep the noise inside.
+[01:46:45.320 --> 01:46:47.340]   There's a six-foot fence, plastic fence.
+[01:46:47.580 --> 01:46:48.640]   There's no room for buffering.
+[01:46:48.640 --> 01:46:49.380]   I like the offer.
+[01:46:49.700 --> 01:46:52.300]   We don't need that either on our side or theirs.
+[01:46:52.480 --> 01:46:54.160]   I wouldn't put that onus on them.
+[01:46:54.220 --> 01:46:55.100]   Wouldn't do anything anyway.
+[01:46:55.360 --> 01:46:55.980]   No, of course not.
+[01:46:56.480 --> 01:46:58.300]   But it was a nice offer.
+[01:46:58.500 --> 01:47:00.780]   But we're not looking to put them out of business.
+[01:47:01.040 --> 01:47:03.280]   Certainly the council's decision of what to do with the license.
+[01:47:03.640 --> 01:47:06.480]   But we really do want them to try and be good neighbors.
+[01:47:07.240 --> 01:47:08.040]   That's all we're asking.
+[01:47:08.400 --> 01:47:09.760]   We'd like to sleep at night.
+[01:47:10.840 --> 01:47:11.340]   Thank you.
+[01:47:11.340 --> 01:47:12.560]   Thank you for your comments.
+[01:47:14.040 --> 01:47:15.700]   One last call.
+[01:47:15.880 --> 01:47:16.780]   He invited the apple.
+[01:47:17.380 --> 01:47:17.620]   Anybody?
+[01:47:18.020 --> 01:47:18.300]   Okay.
+[01:47:19.640 --> 01:47:20.400]   I'm sorry.
+[01:47:20.760 --> 01:47:23.740]   Did we get an answer as to the recourse?
+[01:47:24.180 --> 01:47:28.620]   It can go, if they don't comply, it can be dealt with in the courts?
+[01:47:28.940 --> 01:47:33.000]   It can, and plus, look, you're right, nothing happens overnight, right?
+[01:47:33.020 --> 01:47:34.440]   That's just the judicial system.
+[01:47:35.480 --> 01:47:38.160]   You know, again, including we have the noise ordinance.
+[01:47:38.680 --> 01:47:45.540]   We view, as the mayor had referred to, we used the noise ordinance previously with respect
+[01:47:45.540 --> 01:47:53.460]   to another establishment in which noise complaints were received by the township, you know, the
+[01:47:53.460 --> 01:47:59.940]   town took the necessary action and to justify and prove that the decimal levels, you know,
+[01:47:59.940 --> 01:48:07.060]   violated the requirements. So, right, it's not without recourse. Certainly, I would think that
+[01:48:07.060 --> 01:48:12.660]   to the extent that it continues after these conditions are imposed next year, and even though
+[01:48:12.660 --> 01:48:18.020]   enforce it the likelihood of getting a renewal gets even less and I don't think that's in their
+[01:48:18.020 --> 01:48:25.120]   best interest as well right I'm just again also concerned you know as I had mentioned in the
+[01:48:25.120 --> 01:48:29.880]   beginning you know when my first comment you know you've known about these problems since November
+[01:48:29.880 --> 01:48:38.120]   and now we're here in July and that's my concern it wasn't taken seriously and I'm concerned that
+[01:48:38.120 --> 01:48:45.280]   it won't be taken seriously moving forward you know lots and lots of complaints that were not
+[01:48:45.280 --> 01:48:53.380]   acknowledged and i know sir that you are unable to get there but i think i believe the owner should
+[01:48:53.380 --> 01:48:59.080]   have stepped up and done something more it's not it's not on you you weren't there um the owner
+[01:48:59.080 --> 01:49:02.860]   should have stepped up and done something more and it shows like you know definitely a lack of
+[01:49:02.860 --> 01:49:08.720]   responsibility. I have no problem fixing it immediately, 100%. But you did say that you had
+[01:49:08.720 --> 01:49:14.920]   been working with, you know, and you've been trying to, but I don't see, according to the
+[01:49:14.920 --> 01:49:22.020]   residents, nothing has been done. So that's my concern. Okay, thank you. Mrs. Walker? I just have
+[01:49:22.020 --> 01:49:30.080]   a question for Mark. This 11.30 p.m. conflicts with our 10 p.m. noise ordinance, so how are they
+[01:49:30.080 --> 01:49:32.000]   allowed to make noise between 10 and
+[01:49:32.000 --> 01:49:34.120]   1130? The question is
+[01:49:34.120 --> 01:49:36.220]   the violation of the ordinance of whether it's excessive
+[01:49:36.220 --> 01:49:37.500]   or not, right? So it's not
+[01:49:37.500 --> 01:49:39.380]   you can't make any noise.
+[01:49:40.040 --> 01:49:41.920]   If it's excessive, then you
+[01:49:41.920 --> 01:49:43.200]   have to prove it's excessive.
+[01:49:44.000 --> 01:49:46.080]   That's how you have to take those
+[01:49:46.080 --> 01:49:48.100]   steps. That seems kind of
+[01:49:48.100 --> 01:49:50.040]   a long time between 10 and 1130
+[01:49:50.040 --> 01:49:51.660]   to be making noise.
+[01:49:53.180 --> 01:49:54.200]   If I lived around
+[01:49:54.200 --> 01:49:55.720]   But it's not that you can't.
+[01:49:55.720 --> 01:49:56.960]   No, I know you can't.
+[01:49:57.300 --> 01:49:59.540]   The question is whether or not it's excessive or not.
+[01:50:00.080 --> 01:50:05.560]   And so then, the question, that's where the enforcement mechanism comes out.
+[01:50:05.560 --> 01:50:11.520]   Otherwise, everybody makes noise at some point, right, I mean, you know, so the application
+[01:50:11.520 --> 01:50:17.000]   of the ordinance has to be based in connection with, you know, what's occurring, events,
+[01:50:17.000 --> 01:50:19.560]   and whether or not, you know, it's sustained or not.
+[01:50:19.560 --> 01:50:24.740]   So you can't look at, I can't, I don't think you can look at it myopically, the fact that
+[01:50:24.740 --> 01:50:26.480]   there's music being played.
+[01:50:26.480 --> 01:50:29.040]   The question is, when the music's played,
+[01:50:29.040 --> 01:50:31.820]   is it excessive so that it's disturbing everybody?
+[01:50:31.820 --> 01:50:33.100]   When it gets to that point,
+[01:50:33.100 --> 01:50:35.480]   that's when we take the action that we need to take
+[01:50:35.480 --> 01:50:37.600]   and we take the steps that we need to,
+[01:50:37.600 --> 01:50:40.860]   the step to take in order to cite them.
+[01:50:40.860 --> 01:50:42.680]   - I wish we could do something conditional
+[01:50:42.680 --> 01:50:44.160]   so they'd come back like in a month or two
+[01:50:44.160 --> 01:50:45.500]   and we could see if things improve
+[01:50:45.500 --> 01:50:47.480]   'cause I hate to have to wait another year
+[01:50:47.480 --> 01:50:49.240]   and these people have to suffer for another year.
+[01:50:49.240 --> 01:50:51.540]   That's what's worrying me.
+[01:50:54.580 --> 01:50:56.100]   Is there something like that?
+[01:50:56.100 --> 01:50:57.260]   Well, I mean, you could, I mean,
+[01:50:57.260 --> 01:51:00.160]   to send anyone to condition that, you know,
+[01:51:00.160 --> 01:51:02.580]   from a perspective of, you know,
+[01:51:02.580 --> 01:51:05.900]   for, you're gonna look at it.
+[01:51:25.860 --> 01:51:29.400]   I'm just trying to think of how you would characterize that.
+[01:51:30.960 --> 01:51:31.500]   Probation.
+[01:51:39.220 --> 01:51:40.080]   I don't know.
+[01:51:55.860 --> 01:52:19.980]   I don't know what the amount of time they would look, you know, look to because, obviously,
+[01:52:19.980 --> 01:52:25.260]   if you look at, say, in a month, my perspective, a month wouldn't be enough of a time period
+[01:52:25.260 --> 01:52:28.020]   to see if it -- if they're working or not, right?
+[01:52:28.020 --> 01:52:32.260]   Because, you know, looking at it from a longer perspective,
+[01:52:32.260 --> 01:52:35.000]   right, to see from -- from that perspective,
+[01:52:35.000 --> 01:52:36.580]   you would need a longer amount of time
+[01:52:36.580 --> 01:52:39.040]   to ensure that they're complying with the conditions.
+[01:52:42.640 --> 01:52:43.980]   You're going to approve it for 90 days?
+[01:52:55.260 --> 01:53:24.740]   WOULD THE APPLICAN CONSIDER, YOU KNOW, INTERIM TYPE OF APPROVAL, SO THAT --
+[01:53:25.260 --> 01:53:55.240]   Thank you.
+[01:53:55.260 --> 01:54:25.240]   Thank you.
+[01:54:25.260 --> 01:54:50.040]   So, Mr. Ruzzelli, the answer is, yes, they would consent to a 90-day probationary period,
+[01:54:50.040 --> 01:54:51.460]   however you want to term it.
+[01:54:53.200 --> 01:54:53.740]   That's fine.
+[01:54:53.820 --> 01:55:03.280]   I think the -- I mean, look, if I recall, there's a interim license that you can receive.
+[01:55:03.280 --> 01:55:08.560]   I believe the way it is, it's every -- it's 30 days.
+[01:55:08.560 --> 01:55:16.860]   It's an ad interim, and you have to make application, so that it lasts for 30 days, and then you
+[01:55:16.860 --> 01:55:19.540]   make another ad interim application.
+[01:55:19.540 --> 01:55:21.860]   I think it's a $70 filing fee.
+[01:55:21.860 --> 01:55:22.860]   $5 a day.
+[01:55:22.860 --> 01:55:30.320]   Right, exactly, and I think that if that is something that would be acceptable, that
+[01:55:30.320 --> 01:55:38.560]   would get you at least the 90 days on an interim basis with these conditions being included
+[01:55:38.560 --> 01:55:45.360]   as far as part of, you know, you're complying with those conditions on an interim basis.
+[01:55:45.360 --> 01:55:54.360]   Yeah, it might need some guidance to Ms. Hutchinson on that, but if we can get it done, because
+[01:55:54.360 --> 01:55:57.360]   I think, don't we have to be in by the end of the month?
+[01:55:57.620 --> 01:55:57.980]   Yes.
+[01:55:58.420 --> 01:56:00.780]   And the application is to the state.
+[01:56:01.020 --> 01:56:02.140]   It's not to me.
+[01:56:02.200 --> 01:56:04.060]   I don't grant an ad interim permit.
+[01:56:04.660 --> 01:56:10.100]   So the fee, all the fees go to the state of New Jersey, the ABC, the alcohol and beverage
+[01:56:10.100 --> 01:56:10.580]   control.
+[01:56:12.220 --> 01:56:20.240]   I'm just not positive for the reasons that if we're what they can get an ad interim permit
+[01:56:20.240 --> 01:56:21.240]   for.
+[01:56:21.240 --> 01:56:25.900]   If we don't renew them, they can operate.
+[01:56:25.900 --> 01:56:31.720]   If we don't renew them, they can't operate until there's an appeal, they file an appeal.
+[01:56:31.720 --> 01:56:39.220]   I don't think we could accomplish that by the end of the month.
+[01:56:39.220 --> 01:56:43.440]   I believe it's something that can be taken care of in two, three days.
+[01:56:44.020 --> 01:56:51.520]   If you apply to the state, you speak to the state, it's not like a lengthy process.
+[01:56:52.020 --> 01:56:56.280]   As far as I know, I mean, I've never, we don't, as the township, of course, we don't need them.
+[01:56:56.580 --> 01:57:00.460]   But applicants I know before have applied for them.
+[01:57:00.580 --> 01:57:02.920]   And I don't want to say it takes weeks and weeks.
+[01:57:04.520 --> 01:57:06.780]   It's going to be, it's just going to be very tight.
+[01:57:07.480 --> 01:57:11.680]   You may have to make a visit to ABC.
+[01:57:28.700 --> 01:57:30.260]   The only thing I was thinking, though,
+[01:57:30.260 --> 01:57:37.480]   is that if you approve the renewal with the conditions
+[01:57:37.480 --> 01:57:43.040]   that they approve, that it would be on the condition
+[01:57:43.040 --> 01:57:50.920]   that the applicant would agree if, in fact,
+[01:57:50.920 --> 01:57:53.800]   after we investigate that there's any violations
+[01:57:53.800 --> 01:57:57.120]   or additional complaints, that they would come back
+[01:57:57.120 --> 01:58:02.540]   in front of counsel to the extent that for the purposes
+[01:58:02.540 --> 01:58:05.280]   of reviewing the conditions.
+[01:58:05.280 --> 01:58:07.740]   And it's going to be -- you know, it would have to be embodied
+[01:58:07.740 --> 01:58:11.660]   that, if necessary, additional conditions would be imposed
+[01:58:11.660 --> 01:58:16.120]   as well if we find that these conditions are not acceptable
+[01:58:16.120 --> 01:58:17.620]   or are not working.
+[01:58:17.620 --> 01:58:21.460]   You know, it's -- from what I can tell, there's no --
+[01:58:21.460 --> 01:58:24.660]   other than these interim renewals,
+[01:58:24.660 --> 01:58:27.800]   there doesn't seem to be a situation
+[01:58:27.800 --> 01:58:30.980]   where you have necessarily a six-month renewal, right?
+[01:58:30.980 --> 01:58:33.240]   You can -- it's just a matter of imposing conditions
+[01:58:33.240 --> 01:58:35.100]   on the renewal.
+[01:58:35.100 --> 01:58:43.620]   And so, I'm not -- again, I don't know, they may not have sufficient time for the interim.
+[01:58:43.620 --> 01:58:49.860]   They can always -- we still have -- I think ultimately the town has 90 days ultimately
+[01:58:49.860 --> 01:58:55.460]   to make a decision one way or another once the application is filed or else it would
+[01:58:55.460 --> 01:58:58.680]   be deemed denied.
+[01:58:58.680 --> 01:59:05.720]   So we'd be within that 90-day timeframe as well.
+[01:59:05.720 --> 01:59:10.120]   So I'm just not sure that particular process, if that would work.
+[01:59:10.120 --> 01:59:15.180]   If we didn't approve it, have the applicant go back for an interim, you know, they would
+[01:59:15.180 --> 01:59:17.240]   have to do it three times.
+[01:59:17.240 --> 01:59:21.980]   And then at that point, that would give the council enough time, possibly the applicant
+[01:59:21.980 --> 01:59:25.040]   enough time to see how it's operating.
+[01:59:25.040 --> 01:59:31.660]   And then the town ultimately adopts a resolution with the conditions that were recommended by
+[01:59:31.660 --> 01:59:33.620]   the police department.
+[01:59:33.620 --> 01:59:34.940]   We could try it on that basis.
+[01:59:34.940 --> 01:59:41.860]   I think it would be a lot safer from our perspective, certainly, to do it through the township rather
+[01:59:41.860 --> 01:59:43.460]   than through the state.
+[01:59:43.460 --> 01:59:44.460]   Yeah.
+[01:59:44.460 --> 01:59:46.140]   I have much more faith.
+[01:59:46.140 --> 01:59:47.140]   Yeah.
+[01:59:47.140 --> 01:59:48.140]   I understand that.
+[01:59:48.140 --> 01:59:49.140]   All right.
+[01:59:49.140 --> 01:59:51.140]   I understand that from that perspective.
+[01:59:51.140 --> 02:00:05.040]   Then how about as far as the applicant agreeing indicated that they would agree to a review
+[02:00:05.040 --> 02:00:17.900]   every 90 days on the conditions, a review every 90 days, and then to the extent that
+[02:00:17.900 --> 02:00:27.500]   the violations are violations, their conditions are being violated, the applicant would agree
+[02:00:27.500 --> 02:00:34.160]   to close operations until the conditions are rectified to the satisfaction of the township?
+[02:00:36.540 --> 02:00:37.640]   How's that, counsel?
+[02:00:38.840 --> 02:00:41.220]   We're able to enforce that after 90 days, then?
+[02:00:41.380 --> 02:00:41.760]   What's that?
+[02:00:41.940 --> 02:00:43.000]   We're able to enforce that?
+[02:00:43.080 --> 02:00:46.880]   Yeah, I think, again, there's a good faith here, right?
+[02:00:46.920 --> 02:00:49.260]   So the applicant said they're going to do what they're going to do.
+[02:00:49.560 --> 02:00:50.880]   They're going to accept the conditions.
+[02:00:51.400 --> 02:00:52.220]   We review it.
+[02:00:52.700 --> 02:00:55.100]   Police department can review it, look at every 90 days,
+[02:00:55.660 --> 02:00:58.560]   see if the violations increase,
+[02:00:59.140 --> 02:01:02.620]   then they'll be required to come back in front of counsel.
+[02:01:03.300 --> 02:01:04.920]   And then the counsel at that point,
+[02:01:05.040 --> 02:01:07.380]   to the extent that we show the violations,
+[02:01:07.860 --> 02:01:09.100]   that the applicant then,
+[02:01:09.580 --> 02:01:12.220]   if we see that they're violating their conditions,
+[02:01:12.600 --> 02:01:15.800]   that the applicant will agree to close operations
+[02:01:15.800 --> 02:01:20.140]   until such time as they put adequate safeguards in place
+[02:01:20.140 --> 02:01:23.100]   to address the noise complaints and the violations.
+[02:01:24.420 --> 02:01:28.260]   And then that's, again, part of what they'll agree to do.
+[02:01:28.460 --> 02:01:30.240]   And then once the township's satisfied,
+[02:01:30.600 --> 02:01:32.480]   that would be permit them to reopen.
+[02:01:33.300 --> 02:01:37.660]   What is considered now as far as complaints are concerned?
+[02:01:37.900 --> 02:01:41.700]   How do you determine how many complaints?
+[02:01:41.840 --> 02:01:42.560]   Well, I think...
+[02:01:42.560 --> 02:01:43.800]   No, no, I'm just trying to...
+[02:01:43.800 --> 02:01:44.920]   I don't mean to be...
+[02:01:44.920 --> 02:01:46.940]   Look, it's not a perfect science, right?
+[02:01:47.260 --> 02:01:49.720]   No, I get that, but I don't know how.
+[02:01:49.720 --> 02:01:54.680]   So I think from a perspective of, you know, is one, probably not.
+[02:01:54.760 --> 02:02:01.500]   I think you have to use, you know, you have to use the objective as to what's going on
+[02:02:01.500 --> 02:02:07.060]   and the amount of time that the police department, if they, you know, can you go down there?
+[02:02:07.180 --> 02:02:09.000]   I mean, I think that's the obvious part.
+[02:02:09.940 --> 02:02:14.860]   But I don't know other than renewing with the conditions or just denying it.
+[02:02:14.920 --> 02:02:26.660]   Having this interim is a solution where, again, based upon even what Mr. Sullivan said, the residents aren't looking to close them down.
+[02:02:27.000 --> 02:02:34.160]   So we're trying to devise a term, a way for them to continue to operate, but to put reasonable conditions so they can continue to operate.
+[02:02:34.700 --> 02:02:40.820]   I just wanted to make sure that, you know, the residents are at the forefront as far as what the complaints are concerned.
+[02:02:40.820 --> 02:02:42.240]   Because, you know, again.
+[02:02:43.100 --> 02:02:45.760]   I think both the residents and our police department, right?
+[02:02:45.860 --> 02:02:51.640]   I mean, look, to the extent that we need to, if the chief finds that the police department
+[02:02:51.640 --> 02:02:56.020]   spends a lot of time down there and too much time, I mean, I don't think there's an exact
+[02:02:56.020 --> 02:02:56.400]   sign.
+[02:02:56.520 --> 02:03:01.420]   I think, you know, it's one of those things where prior to this year, we didn't have those
+[02:03:01.420 --> 02:03:01.900]   complaints.
+[02:03:02.420 --> 02:03:03.620]   Now we just do.
+[02:03:04.680 --> 02:03:07.340]   I mean, so just trying to come up with a...
+[02:03:07.340 --> 02:03:12.720]   When the police go down there and they either see that the complaint is valid or not,
+[02:03:12.980 --> 02:03:14.120]   they're going to put it in their report.
+[02:03:14.680 --> 02:03:16.480]   So when we're evaluating complaints,
+[02:03:16.740 --> 02:03:19.440]   we would make sure that those are valid complaints.
+[02:03:19.500 --> 02:03:25.220]   Yeah, I think when you read some of the reports
+[02:03:25.220 --> 02:03:27.160]   that were filed at the incident reports,
+[02:03:27.780 --> 02:03:29.940]   I think a lot of the times what happens is
+[02:03:29.940 --> 02:03:31.060]   since they were open so late,
+[02:03:31.580 --> 02:03:34.380]   by the time the department, somebody responded,
+[02:03:35.240 --> 02:03:36.460]   the condition no longer existed
+[02:03:36.460 --> 02:03:40.020]   because it looked as if a lot of those occurred after 3 a.m., right?
+[02:03:40.340 --> 02:03:42.000]   So as business was winding down.
+[02:03:42.440 --> 02:03:46.200]   So, you know, you've reduced the hours tremendously.
+[02:03:46.520 --> 02:03:51.900]   So I think, you know, that looks as if that's when a lot of those incidents were occurring.
+[02:03:52.120 --> 02:03:54.240]   We're in a 2 to 3 a.m. hour.
+[02:03:54.820 --> 02:04:07.560]   You know, when you're talking about closing, you know, stopping at 11.30 p.m. and 12.30 a.m., even with lead time, you're not at 3 a.m. in the morning.
+[02:04:09.400 --> 02:04:15.740]   Madam President, I'd be more than willing to come back in support of them if they comply and they act as good neighbors
+[02:04:15.740 --> 02:04:18.520]   I'll be the first one to come in here and say that they have complied
+[02:04:21.460 --> 02:04:27.120]   Are we going to regroup after three months and come back and then maybe mr. Sullivan can report to us gladly come back
+[02:04:27.120 --> 02:04:33.100]   That would be perfect. I will support them. I want their business to succeed just not at our expense of the sound
+[02:04:34.060 --> 02:04:36.940]   Understood. None of us are anti at all.
+[02:04:37.380 --> 02:04:42.600]   We just, you know, like I said, when we hear these things and, you know, people are not sleeping and people are afraid,
+[02:04:42.760 --> 02:04:45.500]   you know, you want to make sure that the message is clear.
+[02:04:45.660 --> 02:04:50.220]   We'll work together, but they have to be really put to the forefront first.
+[02:04:50.580 --> 02:04:52.500]   Absolutely. And if I'm notified, I'll gladly come back.
+[02:04:52.680 --> 02:04:54.120]   Okay. Thank you very much.
+[02:04:54.460 --> 02:04:57.500]   I don't know that we have to have a review every 90 days.
+[02:04:57.500 --> 02:05:01.840]   I think we internally, from the township's perspective, you know.
+[02:05:02.460 --> 02:05:03.180]   Should there be one?
+[02:05:03.360 --> 02:05:04.420]   Right, exactly, right.
+[02:05:04.640 --> 02:05:08.560]   Look at it every 90 days and see what's going on there, right,
+[02:05:08.600 --> 02:05:15.180]   and then track it, right, so that they're going to stay on the radar, right.
+[02:05:15.280 --> 02:05:16.560]   And I would say this.
+[02:05:16.720 --> 02:05:21.440]   I would caution is that, look, if there's a violation,
+[02:05:22.020 --> 02:05:26.340]   but I would say if there's a violation of any of the seven conditions,
+[02:05:26.340 --> 02:05:28.040]   because there's a six and seven, right,
+[02:05:28.680 --> 02:05:34.640]   then that's a basis for the town for them to require
+[02:05:34.640 --> 02:05:39.380]   to stop operating until such time as they comply,
+[02:05:40.540 --> 02:05:44.140]   take steps to ensure that they'll continue to comply.
+[02:05:45.300 --> 02:05:47.660]   Mr. Desai, I believe you had your hand up.
+[02:05:47.660 --> 02:05:52.640]   I like the idea Mr. Counsel has thrown to us.
+[02:05:53.560 --> 02:05:56.260]   But again, I question everyone.
+[02:05:57.380 --> 02:06:04.620]   I'm looking at Officer Kaifi's memo, second page.
+[02:06:04.620 --> 02:06:09.880]   From February to June, in five months, there is five citations.
+[02:06:09.880 --> 02:06:14.040]   And three citations are repeated loud music.
+[02:06:14.040 --> 02:06:17.840]   So I don't trust this particular establishment.
+[02:06:17.840 --> 02:06:20.180]   Because there was a citation.
+[02:06:20.180 --> 02:06:23.140]   Why they didn't do something?
+[02:06:23.140 --> 02:06:29.200]   Every month, see February, citation at 1:00 AM for assault.
+[02:06:29.200 --> 02:06:36.960]   March 13, loud music at 2:03 AM.
+[02:06:36.960 --> 02:06:41.900]   April 16, 3:39, loud music again.
+[02:06:41.900 --> 02:06:46.540]   May 28, 2:00 AM, loud music again.
+[02:06:46.540 --> 02:06:51.340]   June 4, 3:57, aggravated assault.
+[02:06:51.340 --> 02:06:57.280]   So when the first citation was issued, they did not care.
+[02:06:57.380 --> 02:06:58.500]   They said, who cares?
+[02:06:58.620 --> 02:07:01.320]   Police department can issue the citation.
+[02:07:01.540 --> 02:07:02.540]   We'll pay the fine.
+[02:07:02.540 --> 02:07:07.560]   So they don't have respect for the established laws
+[02:07:07.560 --> 02:07:09.920]   and the rules of the township.
+[02:07:11.200 --> 02:07:14.240]   And second thing, they have no concern
+[02:07:14.240 --> 02:07:17.500]   about neighborhood quality of life
+[02:07:17.500 --> 02:07:20.140]   and young children's well-being.
+[02:07:21.020 --> 02:07:27.920]   So I'm still worried and not fully on the board,
+[02:07:27.920 --> 02:07:32.960]   but the idea which our counsel, Mr. Razzoli,
+[02:07:32.960 --> 02:07:34.880]   throw it to us.
+[02:07:34.880 --> 02:07:38.540]   But then we have to support our police department.
+[02:07:38.540 --> 02:07:42.500]   One violation, law.
+[02:07:42.500 --> 02:07:46.060]   I think that is a problem we may be lacking.
+[02:07:46.060 --> 02:07:50.420]   As mayor said, we have to support our police officer.
+[02:07:51.020 --> 02:07:53.660]   They are doing their job, but we are not supporting.
+[02:07:55.280 --> 02:07:57.340]   I'm not saying we are not supporting.
+[02:07:57.520 --> 02:08:00.440]   We are not supporting on this particular case.
+[02:08:00.600 --> 02:08:03.080]   So we should support them fully.
+[02:08:03.240 --> 02:08:04.400]   They have full authority.
+[02:08:04.400 --> 02:08:08.780]   If there is a violation, just let them go to court.
+[02:08:10.700 --> 02:08:11.480]   Thank you.
+[02:08:13.060 --> 02:08:14.140]   Anyone else?
+[02:08:15.200 --> 02:08:16.340]   Dr. Greenberg?
+[02:08:16.620 --> 02:08:18.800]   I just want to be clear with Mr. Sullivan.
+[02:08:19.040 --> 02:08:24.780]   You're representing development there, so you're speaking on behalf of the people there.
+[02:08:24.780 --> 02:08:27.800]   Yeah, and many of them are here.
+[02:08:27.800 --> 02:08:28.800]   Okay.
+[02:08:28.800 --> 02:08:34.180]   And a few people have come up, and they've complained, once again, it was from November
+[02:08:34.180 --> 02:08:35.800]   till now.
+[02:08:35.800 --> 02:08:43.000]   You're stating that as long as they follow these seven conditions, and that there's seven,
+[02:08:43.000 --> 02:08:44.400]   they added one.
+[02:08:44.400 --> 02:08:45.940]   Plus the original one.
+[02:08:45.940 --> 02:08:46.940]   Added one.
+[02:08:46.940 --> 02:08:47.940]   About surveillance.
+[02:08:47.940 --> 02:08:48.940]   Okay.
+[02:08:48.940 --> 02:08:57.260]   they comply with that and they don't have any for you're okay with with this business conducting
+[02:08:57.260 --> 02:09:03.820]   their noise in their building we're good okay okay okay
+[02:09:07.580 --> 02:09:17.100]   well it's the whole premises okay anyone else on council no okay all right
+[02:09:18.060 --> 02:09:20.460]   Can I just clarify one thing?
+[02:09:20.880 --> 02:09:27.000]   So are we about to take a vote on what Mr. Roselli proposed?
+[02:09:27.740 --> 02:09:33.740]   So what we need to do, actually, is the statute requires that a resolution be adopted.
+[02:09:33.740 --> 02:09:42.080]   So we're going to have to, at some point, recess, go back and draft a resolution to include all the conditions,
+[02:09:42.540 --> 02:09:48.860]   included conditions of review every 90 days by the Township Police Department to ensure
+[02:09:48.860 --> 02:09:50.200]   compliance of the conditions.
+[02:09:50.200 --> 02:09:56.220]   And as I said, and I would agree, and to the applicant, the only way to really put pressure
+[02:09:56.220 --> 02:10:02.120]   is that if the Township Police Department determines that there is a violation of any
+[02:10:02.120 --> 02:10:09.300]   one of the conditions, then that would be a basis for which you would have to cease operation
+[02:10:09.300 --> 02:10:13.180]   until you rectify the violation or condition
+[02:10:13.180 --> 02:10:15.240]   to the satisfaction of the police department.
+[02:10:15.240 --> 02:10:16.240]   Agreeable?
+[02:10:16.240 --> 02:10:17.580]   - Yes, sir. - Thank you.
+[02:10:19.620 --> 02:10:21.180]   Okay. - So?
+[02:10:21.180 --> 02:10:23.680]   - I personally would like to see them come back.
+[02:10:23.680 --> 02:10:26.760]   I know you talked about a review.
+[02:10:26.760 --> 02:10:30.260]   - Well, I don't, I mean, if there's not a reason
+[02:10:30.260 --> 02:10:31.260]   for them to have to come back,
+[02:10:31.260 --> 02:10:33.120]   that's the only thing I'm saying is.
+[02:10:33.120 --> 02:10:36.400]   - Well, I mean, a lot of people come back without,
+[02:10:36.400 --> 02:10:38.540]   you know, to get the renewed and there's no,
+[02:10:38.540 --> 02:10:43.880]   A lot of the liquor licenses, you know, that get renewed didn't have any issues, but they come in.
+[02:10:44.260 --> 02:10:51.280]   I would like to see them, you know, in front of us personally every three months, regardless, just so we can touch base.
+[02:10:51.740 --> 02:10:52.560]   I mean, that's up to you.
+[02:10:52.660 --> 02:10:53.500]   I mean, that's just.
+[02:10:54.100 --> 02:10:55.960]   Do you have any objection to have a representative?
+[02:10:58.500 --> 02:10:59.860]   If that's what's required?
+[02:11:02.460 --> 02:11:04.340]   Well, then there's a review.
+[02:11:07.340 --> 02:11:15.640]   I'd like to hear if the three months have the residents, if they feel it's cleaned up.
+[02:11:15.640 --> 02:11:20.940]   Give them the opportunity.
+[02:11:20.940 --> 02:11:35.720]   No, we're going to have to, I mean, we're going to come back and adopt the resolution.
+[02:11:35.720 --> 02:11:38.540]   I think, why don't you finish the other items, the consent agenda?
+[02:11:45.640 --> 02:11:53.000]   Next will be our consent agenda, and I will ask for a motion and a second, and then bring
+[02:11:53.000 --> 02:11:54.120]   it out for separation.
+[02:11:54.500 --> 02:11:54.900]   Move it.
+[02:11:55.160 --> 02:11:55.420]   Second.
+[02:11:55.640 --> 02:12:01.620]   Okay, moved by Mrs. Walker, second by Dr. Greenberg-Belli, and now I will ask for council
+[02:12:01.620 --> 02:12:02.680]   separations.
+[02:12:03.240 --> 02:12:06.420]   - Councilperson DeCaro, any items for separation?
+[02:12:06.420 --> 02:12:07.260]   - None.
+[02:12:07.260 --> 02:12:08.640]   - Councilperson De Palma?
+[02:12:08.640 --> 02:12:09.560]   - No, thank you.
+[02:12:09.560 --> 02:12:11.020]   - Councilperson Desai?
+[02:12:11.020 --> 02:12:11.860]   - No.
+[02:12:11.860 --> 02:12:13.480]   - Councilperson Garcia?
+[02:12:13.480 --> 02:12:14.400]   - None, thank you.
+[02:12:14.400 --> 02:12:16.160]   - Councilperson Dr. Greenberg-Bella?
+[02:12:16.160 --> 02:12:17.040]   - No, thank you.
+[02:12:17.040 --> 02:12:18.500]   - Councilperson Pascati?
+[02:12:19.420 --> 02:12:20.600]   - No separation, thank you.
+[02:12:20.600 --> 02:12:22.440]   - Council Vice President Walker?
+[02:12:22.440 --> 02:12:23.280]   - No, thank you.
+[02:12:23.280 --> 02:12:24.500]   - Council President Sohar?
+[02:12:24.500 --> 02:12:25.500]   - No, thank you.
+[02:12:25.500 --> 02:12:28.140]   Okay, so now roll call, please.
+[02:12:28.140 --> 02:12:30.240]   - Roll call for the full consent agenda.
+[02:12:30.240 --> 02:12:31.740]   Councilperson DeCaro?
+[02:12:33.240 --> 02:12:38.440]   Yes, Councilperson De Palma. Yes. Councilperson Desai. One second.
+[02:13:00.600 --> 02:13:02.440]   Okay, there's no ready to break.
+[02:13:03.240 --> 02:13:12.340]   okay yes all right thank you council person garcia council person dr greenberg bella council person
+[02:13:12.340 --> 02:13:19.060]   paschetti separation oh yes this was separate no this is no we're voting for those yeah it is
+[02:13:19.060 --> 02:13:25.640]   separations voting we're voting yes yes council person paschetti said yes council vice president
+[02:13:25.640 --> 02:13:34.600]   Walker? Yes. Council President Sohar. Yes. Eight yeses. As for another thing, I'm like. Okay, so
+[02:13:35.560 --> 02:13:41.160]   next will be public comment on any subject matter for a maximum period of three minutes.
+[02:13:47.240 --> 02:13:50.920]   Okay, she'll be right with you. She just has to read something into the record.
+[02:13:55.640 --> 02:14:01.220]   the public comment portion of our meeting is to allow the public to bring to the council's
+[02:14:01.220 --> 02:14:05.660]   attention their concerns or comments this section is open for any topic or items in the consent
+[02:14:05.660 --> 02:14:11.240]   agenda in accordance with njsa 10 colon 4-12a and the old bridge rules of council council asked the
+[02:14:11.240 --> 02:14:15.300]   public to limit their comments to three minutes or less only one member of the public should
+[02:14:15.300 --> 02:14:20.360]   shall approach to speak to council at the time the council respect the public's time by refraining
+[02:14:20.360 --> 02:14:24.920]   from any comment until the speaker has finished with their allotted time should be further noted
+[02:14:24.920 --> 02:14:29.040]   that the public comment portion of our meeting is not structured as a question and answer session
+[02:14:29.040 --> 02:14:33.320]   the member of the public has questions they seek answers to an appointment can be made with the
+[02:14:33.320 --> 02:14:37.840]   corresponding department's office during regular business hours township clerk will regulate the
+[02:14:37.840 --> 02:14:46.060]   time okay just just whether or not you're a resident please yes i'm a resident okay like
+[02:14:46.060 --> 02:14:51.120]   my name is jack masterson i live on pendleton place in spring hill village and that's what
+[02:14:51.120 --> 02:14:54.680]   brings me here is we received notice of Spring Hill Village. I'm also vice
+[02:14:54.680 --> 02:14:58.860]   president of the Association. We received notice that we had to take our speed
+[02:14:58.860 --> 02:15:04.200]   humps out on Pendleton Place for fire reasons. We had those put in legally
+[02:15:04.200 --> 02:15:09.480]   years ago and when we repaved a couple years ago we installed them again. And
+[02:15:09.480 --> 02:15:14.500]   there are speed humps not speed bumps. Which there was a big, when we had them
+[02:15:14.500 --> 02:15:19.920]   built there was a big difference implied. Speed bumps are those high short, those
+[02:15:19.920 --> 02:15:24.420]   high very narrow things that you have to stop that almost to get over. These
+[02:15:24.420 --> 02:15:30.720]   were had to be designed so wide and so broad on the road and only so high just
+[02:15:30.720 --> 02:15:35.760]   to slow traffic down not to completely stop it. And then all of a sudden the
+[02:15:35.760 --> 02:15:39.580]   township came around and said they have now have to be removed and it's quite
+[02:15:39.580 --> 02:15:43.620]   an expense it's six to ten thousand dollars we're getting prices to remove
+[02:15:43.620 --> 02:15:48.540]   it. Well in the meantime about a month ago the township installed speed humps
+[02:15:48.540 --> 02:15:50.740]   over at the middle school.
+[02:15:51.620 --> 02:15:53.740]   The same type of speed humps we have
+[02:15:53.740 --> 02:15:55.820]   and it's marked in a fire lane.
+[02:15:56.300 --> 02:15:57.780]   And the reason that they were coming out
+[02:15:57.780 --> 02:15:59.180]   was because of the fire trucks.
+[02:15:59.740 --> 02:16:02.480]   So I have to bring your attention to the fact
+[02:16:02.480 --> 02:16:05.080]   that you're asking residents to take out speed humps
+[02:16:05.080 --> 02:16:07.360]   while you're installing them yourselves
+[02:16:07.360 --> 02:16:08.980]   in a fire lane.
+[02:16:09.780 --> 02:16:11.580]   And this is a great expense to us.
+[02:16:11.640 --> 02:16:14.580]   This is $6,000 to $10,000 for 145 homes
+[02:16:14.580 --> 02:16:18.140]   and that's above our allotment to spend
+[02:16:18.140 --> 02:16:24.580]   without it in the budget, so we have to get a special assessment for that, and that's why I'm
+[02:16:24.580 --> 02:16:30.300]   bringing it to your attention. But what entity gave you direction in this? The fire marshal.
+[02:16:30.800 --> 02:16:37.120]   Okay, so that's, okay, the fire is different than the township. They're a separate entity.
+[02:16:37.460 --> 02:16:44.280]   Right. Okay, so we have to. It's the fire district that enforces that it's not the township,
+[02:16:44.700 --> 02:16:47.100]   And when you're speaking of that next Humpter board, Ed?
+[02:16:47.100 --> 02:16:54.240]   Well, the fire marshal told me it was that the township council is the one who made the decision to enforce this.
+[02:16:57.040 --> 02:16:58.660]   Enforce not having them to have you.
+[02:16:58.660 --> 02:16:58.920]   I spoke to the fire marshal.
+[02:16:59.060 --> 02:17:00.440]   So to have us remove them.
+[02:17:00.440 --> 02:17:00.800]   Move them.
+[02:17:01.120 --> 02:17:04.320]   Yes, he got permission from the town council to have us remove them.
+[02:17:04.600 --> 02:17:05.380]   That's why I'm here.
+[02:17:05.420 --> 02:17:05.560]   Okay.
+[02:17:06.760 --> 02:17:07.180]   All right.
+[02:17:08.100 --> 02:17:08.620]   Go ahead.
+[02:17:09.260 --> 02:17:09.620]   All right.
+[02:17:12.080 --> 02:17:13.500]   Our manager spoke with him.
+[02:17:13.580 --> 02:17:16.460]   I spoke with him personally on a couple occasions.
+[02:17:16.760 --> 02:17:22.060]   Okay, well, we will reach out and see, you know, communicate as to what's going on with it.
+[02:17:22.320 --> 02:17:22.580]   Okay.
+[02:17:22.760 --> 02:17:23.100]   All right?
+[02:17:23.240 --> 02:17:23.600]   Thank you.
+[02:17:23.680 --> 02:17:24.760]   Yeah, thank you very much.
+[02:17:24.940 --> 02:17:25.360]   Thank you.
+[02:17:25.360 --> 02:17:26.240]   Madam President?
+[02:17:26.460 --> 02:17:27.700]   Yes, Mr. Desai.
+[02:17:27.820 --> 02:17:37.200]   I candidly remember the fire marshal of all districts came here and made a presentation to us.
+[02:17:37.700 --> 02:17:40.720]   Even that time, I had argued the same case.
+[02:17:41.620 --> 02:17:47.080]   and Spring Hill Village, that this is unfair.
+[02:17:47.080 --> 02:17:51.640]   But as Mr. Masterson said, before coming to meeting,
+[02:17:51.640 --> 02:17:55.240]   I went to Sandburg Middle School.
+[02:17:55.240 --> 02:18:00.940]   And in the front parking lot of the front door,
+[02:18:00.940 --> 02:18:04.460]   there are two speed hums and in a fire lane.
+[02:18:04.460 --> 02:18:06.700]   So why we have two separate rules
+[02:18:06.700 --> 02:18:15.420]   for private entities and public entities if safety are concerned at the sandberg middle school
+[02:18:15.420 --> 02:18:24.300]   for the student and the teacher then we have the same issue one of the speed hump we have
+[02:18:24.300 --> 02:18:31.580]   in spring hill village there is a children's playground and that's why we need that so i
+[02:18:31.580 --> 02:18:38.100]   The reason we put them in is because Pendleton Place connects Route 34 to Route 9, and people cut through a lot.
+[02:18:38.520 --> 02:18:40.260]   So we were years trying to get them in.
+[02:18:40.340 --> 02:18:44.240]   Even at the beginning, I moved in there 39 years ago, we tried to put them in, and we could not.
+[02:18:44.620 --> 02:18:48.940]   There came a point in time when we got permission to put them in, about, must be 15 years ago now.
+[02:18:48.940 --> 02:18:53.180]   Everybody from Route 516 and Keegan's Road come here.
+[02:18:53.700 --> 02:18:59.180]   Do you have private roads? Are they private roads, or are they turned over to the town?
+[02:18:59.180 --> 02:19:06.140]   the main road main road place has been dedicated right years ago so okay all right well thank you
+[02:19:06.140 --> 02:19:20.620]   we will we will be in touch thanks anybody else from the is there anyone else in the public
+[02:19:22.300 --> 02:19:25.260]   okay seeing no hands we will close the public portion
+[02:19:26.700 --> 02:19:34.540]   and we'll go to council member comments council person to carol any comments i i didn't really
+[02:19:34.540 --> 02:19:43.500]   have too much to say you know um other than you know i i do you know i do want you guys to succeed
+[02:19:43.500 --> 02:19:51.580]   and i really truly hope that this probate this three-month probational time for you all is
+[02:19:51.580 --> 02:19:57.340]   something that you know where now you're going to be taking over and you know and this way
+[02:19:57.340 --> 02:20:04.340]   i think it's up to us to do our due diligence with this with the three months and we're all
+[02:20:04.340 --> 02:20:13.200]   working together making sure that the the residents are you know okay and happy and um you know
+[02:20:13.200 --> 02:20:19.320]   everyone is playing nice in the sandbox you know so and i think that it's i i definitely am happy
+[02:20:19.320 --> 02:20:24.780]   with the three-month probationary thing and and having you guys come and I truly
+[02:20:24.780 --> 02:20:28.620]   you know wish you guys success and I hope that you you know take this
+[02:20:28.620 --> 02:20:34.080]   seriously as I think you do so you know I just wanted to say that so you know
+[02:20:34.080 --> 02:20:38.760]   everybody is gonna be happy and you know I'm hoping that our residents are happy
+[02:20:38.760 --> 02:20:45.560]   with that as far as mr. Masterson is concerned it's funny you know when I
+[02:20:45.560 --> 02:20:51.080]   first got on the council i talked about speed bumps you know on phillips drive and you know
+[02:20:51.080 --> 02:20:58.040]   here we are talking about speed bumps again and i specifically pointed out um that that development
+[02:20:58.040 --> 02:21:03.160]   and you know oh it's a private those that's a private development that's why you know it's okay
+[02:21:03.160 --> 02:21:09.160]   for them and now here we are a few months later they're being told to take their speed bumps out
+[02:21:09.160 --> 02:21:16.840]   but well but i was told you know i was told it was regardless it doesn't matter um you know
+[02:21:16.840 --> 02:21:24.200]   it's not private and the road that i wanted the speed bumps on were not private not huge
+[02:21:24.200 --> 02:21:32.440]   speed bumps but speed humps and um you know sandberg has speed bumps we have speed humps
+[02:21:32.440 --> 02:21:39.000]   right here in the municipal thing on the way out so you know i i think we all need to you know get
+[02:21:39.160 --> 02:21:45.140]   get on board with exactly what we're approving and what we're not approving and you know i understand
+[02:21:45.140 --> 02:21:52.040]   this is the fire department fire marshal but you know we all do work together and you know for
+[02:21:52.040 --> 02:21:59.460]   everyone so we can't you know have two separate entities not connecting with each other so other
+[02:21:59.460 --> 02:22:04.000]   than that um i've got nothing else to say i haven't you know congratulations to the high school
+[02:22:04.000 --> 02:22:14.160]   graduates um and um and that's it thank you councilperson de palma only thing i hope everyone
+[02:22:14.160 --> 02:22:20.400]   has a wonderful summer and i know over the past couple days um especially i think it was two nights
+[02:22:20.400 --> 02:22:27.280]   ago we had a car stolen um just a reminder to folks it's not your fault but please make sure
+[02:22:27.280 --> 02:22:32.800]   that you are locking your car keeping keeping your key fobs far away from your car far away from your
+[02:22:32.800 --> 02:22:40.420]   house unfortunately we are living in a in a time where our criminals are not
+[02:22:40.420 --> 02:22:43.900]   afraid because of some of the mandates that have come down that have kind of
+[02:22:43.900 --> 02:22:49.120]   handcuffed our police so we have to all be diligent ourselves so please for the
+[02:22:49.120 --> 02:22:52.600]   safety of yourself your family and your belongings please make sure that you're
+[02:22:52.600 --> 02:22:57.020]   locking your cars and keeping all of those electronic devices that can open
+[02:22:57.020 --> 02:23:00.700]   your car away from it especially when you're when you're asleep at night thank
+[02:23:00.700 --> 02:23:11.120]   you. Councilperson Desai. I think today's discussion about this renewal of liquor license
+[02:23:11.120 --> 02:23:22.440]   was good discussion and I think very active participation from Mr. Sullivan, good presentation
+[02:23:22.440 --> 02:23:28.320]   and also the neighbors on Farrington Court, all those neighbors.
+[02:23:29.320 --> 02:23:35.220]   See, if neighbors and public participate in any kind of a discussion,
+[02:23:36.020 --> 02:23:40.800]   that gives us a second look so we understand what's going on.
+[02:23:40.800 --> 02:23:47.300]   Because sometimes we just rely on an applicant or our professional.
+[02:23:48.460 --> 02:23:50.960]   But you are there every day and night.
+[02:23:51.400 --> 02:23:56.500]   So when you come and say something, we see something different.
+[02:23:57.280 --> 02:23:59.960]   So I thank you for your participation.
+[02:24:00.840 --> 02:24:04.620]   And this issue is still going to continue.
+[02:24:05.340 --> 02:24:12.320]   And hopefully, it will come to the good conclusion for everybody's betterment.
+[02:24:12.500 --> 02:24:13.000]   Thank you.
+[02:24:16.200 --> 02:24:16.960]   Thank you.
+[02:24:17.180 --> 02:24:18.320]   Councilperson Garcia.
+[02:24:18.620 --> 02:24:19.340]   Yes, thank you.
+[02:24:19.720 --> 02:24:21.920]   I also want to thank the residents for coming out tonight.
+[02:24:22.780 --> 02:24:25.200]   You know, you guys let us know what's going on.
+[02:24:26.180 --> 02:24:27.300]   We're here to help you guys.
+[02:24:27.400 --> 02:24:30.800]   We're here to help all of Old Bridge, not just Ward 1, all of Old Bridge.
+[02:24:31.260 --> 02:24:35.560]   So without your participation, we don't really have – not that we don't have an idea,
+[02:24:35.680 --> 02:24:38.600]   but it just helps when you guys come out, bring us to our attention.
+[02:24:38.900 --> 02:24:40.460]   Because like I said, we are here to help you all.
+[02:24:40.900 --> 02:24:42.040]   And I hope as well.
+[02:24:42.040 --> 02:24:43.600]   I hope it works out for both parties.
+[02:24:44.260 --> 02:24:46.560]   You know, I think it's going to.
+[02:24:47.140 --> 02:24:49.060]   I think tonight's meeting was positive.
+[02:24:49.720 --> 02:24:51.360]   And I really hope it does work out.
+[02:24:51.840 --> 02:24:54.580]   And with that, everybody have a happy 4th of July.
+[02:24:55.380 --> 02:24:56.800]   And enjoy the rest of your summer.
+[02:24:56.900 --> 02:24:57.240]   Thank you.
+[02:24:57.740 --> 02:25:00.100]   And any questions, get a hold of me.
+[02:25:00.300 --> 02:25:00.700]   Thank you.
+[02:25:02.200 --> 02:25:03.480]   Dr. Greenberg-Bellay.
+[02:25:03.900 --> 02:25:06.340]   Yes, I just want to say happy Independence Day.
+[02:25:06.480 --> 02:25:08.840]   Be safe, enjoy, and God bless America.
+[02:25:13.360 --> 02:25:14.720]   Councilperson Pisciti.
+[02:25:16.320 --> 02:25:18.260]   Yes, happy Independence Day to everybody.
+[02:25:18.980 --> 02:25:26.140]   In regards to the speed bumps, that was an ordinance passed many, many years ago before my time.
+[02:25:26.400 --> 02:25:35.400]   So when the fire department decided that it was not in their interest to have speed bumps throughout the town, the ordinance was passed.
+[02:25:36.000 --> 02:25:43.800]   Now, if you look closely, there's no, you know, hypocrisy, okay?
+[02:25:43.900 --> 02:25:48.640]   There are no speed bumps around the municipal building as far as I know.
+[02:25:48.980 --> 02:25:53.640]   and the Pendleton Drive was a private road,
+[02:25:53.800 --> 02:25:56.560]   and that's when they installed the speed bumps,
+[02:25:56.660 --> 02:25:57.400]   when it's private.
+[02:25:57.920 --> 02:25:58.660]   It's their road.
+[02:25:58.740 --> 02:25:59.700]   They can do what they want.
+[02:26:00.120 --> 02:26:02.260]   Then they dedicated the road to the town,
+[02:26:02.820 --> 02:26:04.100]   became the town's property.
+[02:26:04.780 --> 02:26:06.140]   Now it's against town ordinance.
+[02:26:06.580 --> 02:26:07.860]   That's why they have to remove it.
+[02:26:08.920 --> 02:26:10.600]   Not saying whether it's right or wrong,
+[02:26:11.020 --> 02:26:12.400]   just that's what it is.
+[02:26:15.140 --> 02:26:18.620]   The school, the school's land is private.
+[02:26:18.980 --> 02:26:20.980]   It's owned by them
+[02:26:21.920 --> 02:26:23.920]   They can do what they want to their roads
+[02:26:24.500 --> 02:26:26.500]   So that's the school board
+[02:26:29.360 --> 02:26:31.360]   That's all I have to say thank you
+[02:26:35.980 --> 02:26:40.420]   Council vice president Walker, yes, I want to wish everyone a happy healthy 4th of July
+[02:26:40.420 --> 02:26:46.620]   And I want to thank the residents for coming out tonight to keep us informed and also you can reach me at d walker tillbridge calm
+[02:26:46.620 --> 02:26:48.620]   I'd like you to keep me updated on
+[02:26:48.980 --> 02:26:51.740]   how the noise is going there, I'd appreciate that.
+[02:26:52.220 --> 02:26:56.020]   And I'd like to address the speed bumps again for hopefully the last time.
+[02:26:56.740 --> 02:27:00.120]   My husband's been a volunteer for 37 years on Cheesequake Fire,
+[02:27:00.580 --> 02:27:03.080]   and so I've known why speed bumps are not allowed.
+[02:27:03.080 --> 02:27:07.580]   And we had an extensive presentation here from First Aid, Ambulance, and Fire Department
+[02:27:07.580 --> 02:27:11.220]   explaining why the speed humps are bad for the town.
+[02:27:12.160 --> 02:27:14.900]   Pentland Road was private. It's public now.
+[02:27:15.380 --> 02:27:18.120]   And that's why, like Mr. Piscetti said about the Board of Ed.
+[02:27:18.740 --> 02:27:21.880]   So if you need the fire company to explain again to you
+[02:27:21.880 --> 02:27:24.140]   why the speed humps are no good,
+[02:27:24.220 --> 02:27:25.360]   we could have them come again.
+[02:27:25.980 --> 02:27:26.440]   Thank you.
+[02:27:27.440 --> 02:27:29.200]   And Council President Sohar.
+[02:27:29.560 --> 02:27:32.620]   Yes, I also naturally happy and healthy 4th of July.
+[02:27:33.300 --> 02:27:37.060]   And I do, the residents spoke and we listened and we heard you.
+[02:27:37.200 --> 02:27:39.240]   So I think it was a good exchange.
+[02:27:39.780 --> 02:27:42.960]   I'm glad you came and you let us know what was going on
+[02:27:42.960 --> 02:27:44.580]   and, you know, from your perspective,
+[02:27:44.580 --> 02:27:47.560]   because you are our priority in some ways
+[02:27:47.560 --> 02:27:50.320]   when it comes to quality of life, you're our priority.
+[02:27:50.920 --> 02:27:55.520]   And we want a business to thrive, but it has to be balanced.
+[02:27:56.020 --> 02:27:58.220]   And this is not, obviously, this was not balanced.
+[02:27:58.420 --> 02:28:00.980]   So hopefully in the future, it will be.
+[02:28:01.160 --> 02:28:06.180]   And we do have a short window of time so that if there is, you know, something going on,
+[02:28:06.280 --> 02:28:09.740]   you do have a place to come to and to speak to it.
+[02:28:09.800 --> 02:28:11.120]   So that I'm very glad about.
+[02:28:11.440 --> 02:28:15.960]   As far as humps and bumps are concerned, again, I live in a private development,
+[02:28:15.960 --> 02:28:21.620]   and I have speed bumps so we're not we're not allowed you know we don't have to take them out
+[02:28:21.620 --> 02:28:27.320]   however we are doing a lot of other things to try to curb the speeding aside from just
+[02:28:27.320 --> 02:28:35.100]   the hump and bump we have solar signs now on a lot of the streets there's Oakland and there's
+[02:28:35.100 --> 02:28:41.980]   Valley Vale and Morganville and so on Phillips Drive where they they are you know solar they tell
+[02:28:41.980 --> 02:28:47.900]   you how fast you're going. They tell you to slow down. I'm hoping that they will have a positive
+[02:28:47.900 --> 02:28:59.060]   effect. I don't know. Do you think you've seen any good things from this? Well, that's what I mean.
+[02:28:59.060 --> 02:29:08.340]   No, but seriously. Right. Chief. Okay. Yes. Acting chief, can you just? Yeah, please. Thank you.
+[02:29:08.760 --> 02:29:16.860]   thank you very much well thank you very much because as I said we have been
+[02:29:16.860 --> 02:29:22.920]   definitely trying to find other means not you know just the the humps and bumps
+[02:29:22.920 --> 02:29:27.960]   and I'm hoping that we see something positive from these signs and then
+[02:29:27.960 --> 02:29:34.680]   there's other things that we're also looking into trying to do I have to we'd
+[02:29:34.680 --> 02:29:38.600]   We'd have to pull the data to see before and after the installation of the signs
+[02:29:38.600 --> 02:29:42.660]   to actually have a hard, factual basis.
+[02:29:42.840 --> 02:29:44.840]   I mean, I've got good feedback from the residents.
+[02:29:45.080 --> 02:29:47.560]   They told me they've seen some positive on this street.
+[02:29:47.980 --> 02:29:50.340]   So I'm hoping, you know, that this continues.
+[02:29:50.700 --> 02:29:51.480]   Yeah, it definitely does.
+[02:29:51.540 --> 02:29:52.660]   I think everybody's aware of it.
+[02:29:52.960 --> 02:29:55.320]   We get a lot of phone calls about speeding vehicles.
+[02:29:55.440 --> 02:29:56.620]   We send traffic safety out.
+[02:29:57.020 --> 02:29:57.840]   They do their analysis.
+[02:29:57.840 --> 02:30:02.320]   We sit there in unmarked cars, send a lot of marked cars down the road,
+[02:30:02.400 --> 02:30:03.340]   making our presence known.
+[02:30:03.500 --> 02:30:05.160]   So we're seeing an impact.
+[02:30:06.600 --> 02:30:10.060]   Like everything else, you know, we'll move on to another street where there's a problem,
+[02:30:10.160 --> 02:30:12.940]   and then the street that was no longer a problem becomes a problem again.
+[02:30:13.260 --> 02:30:15.120]   So we're everywhere, but yeah.
+[02:30:15.240 --> 02:30:18.740]   Yeah, and people have asked about them, you know, getting them for their area.
+[02:30:19.240 --> 02:30:24.500]   So I think people are, you know, positive about it, think that it's going to be a help.
+[02:30:24.840 --> 02:30:29.880]   So I'm just hoping that, you know, this and other things that are being put in motion
+[02:30:29.880 --> 02:30:32.480]   really help people just slow down.
+[02:30:32.480 --> 02:30:37.840]   but you know it's not an easy thing to achieve at all okay well thank you very much for your
+[02:30:37.840 --> 02:30:46.240]   input okay thank you um and have a good evening um i'll ask now for a recess okay yeah we're coming
+[02:30:46.240 --> 02:30:53.120]   back correct yes okay so we need a motion for a recess second okay moved by dr greenberg belli
+[02:30:53.120 --> 02:30:58.800]   second by Mrs. Walker roll call council person to Carol yes council person to
+[02:30:58.800 --> 02:31:04.100]   Pama council person decide council person Garcia yes council person Dr.
+[02:31:04.100 --> 02:31:08.640]   Greenberg Bella council person Pascati yes council vice president Walker yes
+[02:31:08.640 --> 02:31:16.320]   council president yes thank you very much
+[02:31:23.120 --> 02:31:53.100]   Thank you.
+[02:31:53.120 --> 02:32:23.100]   Thank you.
+[02:32:23.120 --> 02:32:53.100]   Thank you.
+[02:32:53.120 --> 02:33:23.100]   Thank you.
+[02:33:23.120 --> 02:33:53.100]   Thank you.
+[02:33:53.120 --> 02:34:23.100]   Thank you.
+[02:34:23.120 --> 02:34:53.100]   Thank you.
+[02:34:53.120 --> 02:35:23.100]   Thank you.
+[02:35:23.120 --> 02:35:53.100]   Thank you.
+[02:35:53.120 --> 02:36:23.100]   Thank you.
+[02:36:23.120 --> 02:36:53.100]   Thank you.
+[02:36:53.120 --> 02:37:23.100]   Thank you.
+[02:37:23.120 --> 02:37:53.100]   Thank you.
+[02:37:53.120 --> 02:38:23.100]   Thank you.
+[02:38:23.120 --> 02:38:53.100]   Thank you.
+[02:38:53.120 --> 02:39:23.100]   Thank you.
+[02:39:23.120 --> 02:39:53.100]   Thank you.
+[02:39:53.120 --> 02:40:23.100]   Thank you.
+[02:40:23.120 --> 02:40:53.100]   Thank you.
+[02:40:53.120 --> 02:41:23.100]   Thank you.
+[02:41:23.120 --> 02:41:53.100]   Thank you.
+[02:41:53.120 --> 02:42:23.100]   Thank you.
+[02:42:23.120 --> 02:42:53.100]   Thank you.
+[02:42:53.120 --> 02:43:23.100]   Thank you.
+[02:43:23.120 --> 02:43:53.100]   Thank you.
+[02:43:53.120 --> 02:44:23.100]   Thank you.
+[02:44:23.120 --> 02:44:53.100]   Thank you.
+[02:44:53.120 --> 02:45:23.100]   Thank you.
+[02:45:23.120 --> 02:45:53.100]   Thank you.
+[02:45:53.120 --> 02:46:23.100]   Thank you.
+[02:46:23.120 --> 02:46:53.100]   Thank you.
+[02:46:53.120 --> 02:47:23.100]   Thank you.
+[02:47:23.120 --> 02:47:53.100]   Thank you.
+[02:47:53.120 --> 02:48:23.100]   Thank you.
+[02:48:23.120 --> 02:48:53.100]   Thank you.
+[02:48:53.120 --> 02:49:23.100]   Thank you.
+[02:49:23.120 --> 02:49:53.100]   Thank you.
+[02:49:53.120 --> 02:50:23.100]   Thank you.
+[02:50:23.120 --> 02:50:53.100]   Thank you.
+[02:50:53.120 --> 02:51:23.100]   Thank you.
+[02:51:23.120 --> 02:51:53.100]   Thank you.
+[02:51:53.120 --> 02:52:23.100]   Thank you.
+[02:52:23.120 --> 02:52:53.100]   Thank you.
+[02:52:53.120 --> 02:53:23.100]   Thank you.
+[02:53:23.120 --> 02:53:53.100]   Thank you.
+[02:53:53.120 --> 02:54:23.100]   Thank you.
+[02:54:23.120 --> 02:54:53.100]   Thank you.
+[02:54:53.120 --> 02:55:23.100]   Thank you.
+[02:55:23.120 --> 02:55:53.100]   Thank you.
+[02:55:53.120 --> 02:56:23.100]   Thank you.
+[02:56:23.120 --> 02:56:53.100]   Thank you.
+[02:56:53.120 --> 02:57:23.100]   Thank you.
+[02:57:23.120 --> 02:57:53.100]   Thank you.
+[02:57:53.120 --> 02:58:23.100]   Thank you.
+[02:58:23.120 --> 02:58:53.100]   Thank you.
+[02:58:53.120 --> 02:59:23.100]   Thank you.
+[02:59:23.120 --> 02:59:53.100]   Thank you.
+[02:59:53.120 --> 03:00:23.100]   Thank you.
+[03:00:23.120 --> 03:00:53.100]   Thank you.
+[03:00:53.120 --> 03:01:23.100]   Thank you.
+[03:01:23.120 --> 03:01:53.100]   Thank you.
+[03:01:53.120 --> 03:02:23.100]   Thank you.
+[03:02:23.120 --> 03:02:53.100]   Thank you.
+[03:02:53.120 --> 03:03:23.100]   Thank you.
+[03:03:23.120 --> 03:03:53.100]   Thank you.
+[03:03:53.120 --> 03:04:23.100]   Okay, I'd like to take a motion to come back into
+[03:04:23.100 --> 03:04:28.540]   session? Move it. Second. Okay, moved by Mrs. Walker, seconded by Dr. Greenberg-Belli.
+[03:04:29.500 --> 03:04:35.820]   Roll call. Councilperson DeCaro. Yes. Councilperson DePalma. Yes. Councilperson Desai. Yes.
+[03:04:37.100 --> 03:04:44.140]   Councilperson Garcia. Yes. Councilperson Dr. Greenberg-Belli. Yes. Councilperson Pascati. Yes.
+[03:04:44.140 --> 03:04:50.460]   Council Vice President Walker. Yes. Council President Sohar. Yes. Are you adjourned at 8:59?
+[03:04:52.780 --> 03:05:00.780]   yes. Madam President, we have a resolution for the renewal of the Red Zebra license.
+[03:05:00.780 --> 03:05:06.620]   Just for the record, I'll read it. Resolution granting application for plenary retail consumption
+[03:05:06.620 --> 03:05:18.540]   license renewal for Red Zebra LLC. Gentleman's Club license number 1209-33-009-003 for the 2023-2024
+[03:05:18.540 --> 03:05:21.100]   license term with conditions.
+[03:05:21.100 --> 03:05:31.980]   Whereas the applicant below, listed below, has applied -- which one is it?
+[03:05:31.980 --> 03:05:35.340]   Whereas the applicant below has applied to the township of Old Bridge in the county of
+[03:05:35.340 --> 03:05:39.820]   Middlesex, state of New Jersey for the renewal of their plenary retail consumption license.
+[03:05:39.820 --> 03:05:43.620]   And whereas they have complied with the rules governing the renewal of alcohol beverage
+[03:05:43.620 --> 03:05:52.860]   consumption license paid the fee and no -- well, and objections -- that's not true -- and objections
+[03:05:52.860 --> 03:05:56.960]   having been received to the renewal of the license.
+[03:05:56.960 --> 03:06:02.020]   Now therefore be it resolved that the Clark of the Township of Volbridge be this hereby
+[03:06:02.020 --> 03:06:07.460]   authorize to issue the applicant a renewal of their plenary consumption license with
+[03:06:07.460 --> 03:06:17.060]   conditions period January 1, 2023 to January 30th, 2024 effective date July 1, 2023 licensees Red
+[03:06:17.060 --> 03:06:28.260]   Zebra LLC a gentleman's club 238 Highway 34 Matawan, New Jersey 07747 license number 120933-001-003
+[03:06:30.180 --> 03:06:34.980]   conditions continued active use of the digital surveillance system from inside the bar and
+[03:06:34.980 --> 03:06:40.860]   in the exterior parking lots, deferred maintenance as outlined by the Health Department must
+[03:06:40.860 --> 03:06:46.140]   be abated and must abide by all regulations of temperature 27, sanitation and retail food
+[03:06:46.140 --> 03:06:51.860]   establishment and food and beverage vending machines dated February 2, 2007.
+[03:06:51.860 --> 03:06:57.780]   Red Zebra shall not create any excessive noise, play music between the hours of 11:30 p.m.
+[03:06:57.780 --> 03:07:03.000]   and 7:00 a.m. Monday through Friday, except for Saturday, Sunday and New Year's Day, when
+[03:07:03.000 --> 03:07:09.480]   hour shall be between 12 30 a.m and 7 a.m for the red zebra shall close its establishment at 12 a.m
+[03:07:09.480 --> 03:07:15.320]   midnight monday through friday except for saturday sunday and new year's day wherein the establishment
+[03:07:15.320 --> 03:07:22.680]   shall close at 1 a.m number five there shall be no loitering of any of any such there should be
+[03:07:22.680 --> 03:07:31.800]   no loiter loitering um in the rear parking lot of the establishment number six all exterior doors
+[03:07:31.800 --> 03:07:37.160]   the Red Zebra must be closed at all times, while the establishment is open for business
+[03:07:37.160 --> 03:07:42.520]   and music is playing. Number seven, the smoking area must be designated in the front of the
+[03:07:42.520 --> 03:07:47.880]   business, Route 34 side, which shall be monitored by the personnel of the Red Zebra to ensure
+[03:07:47.880 --> 03:07:54.920]   there is no loitering occurring or excessive noise making. Number eight, the Old Bridge Police
+[03:07:54.920 --> 03:08:01.400]   department has been granted authorization to install a community crime crime crime camera
+[03:08:01.400 --> 03:08:07.480]   outside on the building with the red zebra providing power and internet if obd feels
+[03:08:07.480 --> 03:08:14.520]   that you need to do so obd will supply the camera all wiring and install the camera obd will coordinate
+[03:08:14.520 --> 03:08:19.320]   with the red zebra if they decide to proceed number nine a designated representative of the
+[03:08:19.320 --> 03:08:24.280]   licensee upon notice from the township shall appear before the township council at council
+[03:08:24.280 --> 03:08:32.580]   meetings in October 2023, December 2023, March 2024, and June 2024 for purposes of reviewing
+[03:08:32.580 --> 03:08:36.580]   the renewal of this license and to ensure that the licensee is in compliance with all
+[03:08:36.580 --> 03:08:41.260]   the conditions set forth herein in the event the Township's Police Department determines
+[03:08:41.260 --> 03:08:45.860]   after an appropriate investigation that the licensee has violated any of the conditions
+[03:08:45.860 --> 03:08:50.980]   set forth herein or if a representative of the licensee fails to appear at a council
+[03:08:50.980 --> 03:08:56.880]   meeting as required herein, the licensee shall immediately close its operations until such
+[03:08:56.880 --> 03:09:02.360]   time as the licensee addresses/remediates the violation to the satisfaction of the Township
+[03:09:02.360 --> 03:09:05.340]   Police Department and Township Council.
+[03:09:05.340 --> 03:09:06.340]   Questions?
+[03:09:06.340 --> 03:09:13.200]   I have a question for Mr. Rosselli, Mr. Piscitti.
+[03:09:13.200 --> 03:09:23.120]   Yes, if there is any situation where we need to view the video, would we be able to do
+[03:09:23.120 --> 03:09:24.120]   that?
+[03:09:24.120 --> 03:09:29.120]   They have that right now, the video.
+[03:09:29.120 --> 03:09:30.120]   We can view it?
+[03:09:30.120 --> 03:09:31.840]   Well, I don't know about that.
+[03:09:31.840 --> 03:09:34.080]   I think it has to go through the Tanta Police Department first.
+[03:09:34.080 --> 03:09:38.320]   I wouldn't say a council would have, depending on what's on it, like anything else.
+[03:09:38.320 --> 03:09:39.320]   Right.
+[03:09:39.320 --> 03:09:40.320]   Okay.
+[03:09:40.320 --> 03:09:41.320]   Thank you.
+[03:09:41.320 --> 03:09:42.320]   Anything else?
+[03:09:42.320 --> 03:09:49.580]   the applicant agree to the conditions as stated the record yes counsel for the
+[03:09:49.580 --> 03:10:03.000]   applicant indicates yes move it no second so it's moved by mr. De Palma
+[03:10:03.000 --> 03:10:08.600]   second by mr. Garcia roll call council person to Carol yes
+[03:10:08.600 --> 03:10:17.300]   councilperson De Palma yes councilperson Desai no councilperson Garcia yes councilperson Dr.
+[03:10:17.300 --> 03:10:23.500]   Greenberg Belli yes councilperson Paskitti yes council vice president Walker yes council
+[03:10:23.500 --> 03:10:35.940]   president Sohar seven yeses and one no all right thank you very much have a good evening thank you
+[03:10:35.940 --> 03:10:46.420]   everybody. I'll take them. Okay. Have a good night. Have a good night. Okay. I'll make a motion. Ask for a
+[03:10:46.420 --> 03:10:54.100]   motion to adjourn. Move it. Second. Okay. Moved by Mrs. Walker. Second by Mr. De Palma. Roll call for
+[03:10:54.100 --> 03:11:00.720]   adjournment. Councilperson DeCaro. Yes. Councilperson De Palma. Yes. Councilperson Desai. Yes. Councilperson
+[03:11:00.720 --> 03:11:01.720]   Councilperson Garcia.
+[03:11:01.720 --> 03:11:02.720]   Yes.
+[03:11:02.720 --> 03:11:03.720]   Councilperson Dr. Greenberg-Belli.
+[03:11:03.720 --> 03:11:04.720]   Yes.
+[03:11:04.720 --> 03:11:05.720]   Councilperson Pascitti.
+[03:11:05.720 --> 03:11:06.720]   Yes.
+[03:11:06.720 --> 03:11:07.720]   Council Vice President Walker.
+[03:11:07.720 --> 03:11:08.720]   Yes.
+[03:11:08.720 --> 03:11:09.720]   Council President Sohar.
+[03:11:09.720 --> 03:11:10.720]   Yes.
+[03:11:10.720 --> 03:11:11.720]   Thank you very much.
+[03:11:11.720 --> 03:11:12.720]   He adjourned set 907.
+[03:11:12.720 --> 03:11:13.720]   Okay.
+[03:11:13.720 --> 03:11:13.720]   Good night.
+[03:11:30.720 --> 03:11:56.400]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Special Council Meeting June 27th, 2023/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Special Council Meeting June 27th, 2023/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1060.91 ms
+whisper_print_timings:     fallbacks =   0 p /   1 h
+whisper_print_timings:      mel time =  3790.35 ms
+whisper_print_timings:   sample time = 164593.81 ms / 155756 runs (     1.06 ms per run)
+whisper_print_timings:   encode time = 732971.94 ms /   412 runs (  1779.06 ms per run)
+whisper_print_timings:   decode time =  5373.17 ms /   698 runs (     7.70 ms per run)
+whisper_print_timings:   batchd time = 395318.66 ms / 154236 runs (     2.56 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 1305095.88 ms
+ggml_metal_free: deallocating

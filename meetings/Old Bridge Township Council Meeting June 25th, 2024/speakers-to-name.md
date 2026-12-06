@@ -177,7 +177,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 2: "…Councilman Murphy."
   - **[01:10:53]** "just want to wish everybody a happy fourth of july uh school's out now so everybody please drive carefully and i want to congratulate everybody from any school that graduated thank you that's"
 
-## Speaker 13: Lawrence Rosenberg (guest)
+## Speaker 13: Laurence Rosenberg (guest)
 0.2 min of speech, 1 paragraphs, first at 00:24:30. Name source: names.json.
 
 - just before, Speaker 1: "…there's someone here from Red Zebra. Come forward, please. And then who's representing for the police? Yes, Kathy. Okay."
