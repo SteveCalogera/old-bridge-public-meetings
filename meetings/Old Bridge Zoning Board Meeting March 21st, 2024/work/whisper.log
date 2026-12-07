@@ -1,0 +1,964 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.088 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.086 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.092 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.084 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.081 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.081 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.084 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.013 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.092 sec (max single = 0.092 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Zoning Board Meeting March 21st, 2024/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Zoning Board Meeting March 21st, 2024/work/audio.wav' (61500186 samples, 3843.8 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   I'm going to go to the next video. I'll see you next time.
+[00:00:30.000 --> 00:00:43.780]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:50.240]   Welcome to the Township of Old Bridge Zoning Board of Adjustment meeting, March 21, 2024.
+[00:04:51.300 --> 00:04:54.580]   Adequate notice of this meeting of the Old Bridge Township Zoning Board of Adjustment
+[00:04:54.580 --> 00:04:57.580]   has been provided in accordance with the Open Public Meetings Act.
+[00:04:58.220 --> 00:05:01.320]   at least 48 hours prior to the commencement of this meeting,
+[00:05:01.320 --> 00:05:03.660]   by prominently posting in the municipal complex
+[00:05:03.660 --> 00:05:05.880]   an announcement giving the time, the date,
+[00:05:05.880 --> 00:05:08.140]   the location, and the agenda of this meeting.
+[00:05:08.140 --> 00:05:09.820]   Also by mailing such announcement
+[00:05:09.820 --> 00:05:11.700]   to the Home News and Tribune,
+[00:05:11.700 --> 00:05:13.360]   filing a copy of such announcement
+[00:05:13.360 --> 00:05:14.780]   with the municipal clerk,
+[00:05:14.780 --> 00:05:17.820]   posting the agenda on the municipal website.
+[00:05:17.820 --> 00:05:19.560]   Ms. Bertelli, could we have a roll call please?
+[00:05:19.560 --> 00:05:20.780]   - Certainly.
+[00:05:20.780 --> 00:05:22.120]   Ms. Andrews? - Yes.
+[00:05:22.120 --> 00:05:23.600]   - Ms. Chevalier? - Here.
+[00:05:23.600 --> 00:05:24.840]   - Mr. Izzard? - Here.
+[00:05:24.840 --> 00:05:26.340]   - Mr. Scogno? - Present.
+[00:05:26.340 --> 00:05:27.780]   - Mr. Stoner? - Here.
+[00:05:27.780 --> 00:05:28.480]   Ms. Testaverde?
+[00:05:28.720 --> 00:05:28.920]   Here.
+[00:05:29.100 --> 00:05:29.680]   Chairman Sullivan?
+[00:05:29.980 --> 00:05:30.160]   Here.
+[00:05:32.660 --> 00:05:37.640]   As a matter of housekeeping, if you have a phone, I would please ask you to silence it at this point
+[00:05:37.640 --> 00:05:39.540]   so it doesn't interrupt any of the testimony.
+[00:05:40.460 --> 00:05:40.800]   I'm sorry?
+[00:05:44.800 --> 00:05:45.680]   Oh, she did.
+[00:05:47.520 --> 00:05:48.240]   Excuse us.
+[00:05:48.240 --> 00:05:55.220]   We also are being televised live on the local cable, Channel 15, as well as YouTube Live.
+[00:05:55.620 --> 00:05:58.660]   If you want to see the meeting again, you can always go back there and look it up.
+[00:05:59.460 --> 00:06:05.260]   We have probably a shorter than usual meeting tonight because we have an adjournment.
+[00:06:05.420 --> 00:06:10.680]   I'm going to call that first one in, and I know the attorney is here representing the applicant.
+[00:06:11.000 --> 00:06:14.560]   79-2023Z, Barbara Robinson Ramirez.
+[00:06:15.080 --> 00:06:19.700]   It's block 12283, lot 85, the physical locations, 85 Bennett Road.
+[00:06:20.500 --> 00:06:22.100]   We're requesting a C variance.
+[00:06:22.420 --> 00:06:23.760]   Jared Pape representing the applicant.
+[00:06:23.880 --> 00:06:24.300]   Mr. Pape.
+[00:06:25.620 --> 00:06:41.100]   Good evening, Mr. Chair, board members.
+[00:06:41.320 --> 00:06:43.640]   Jared Pape on behalf of the applicant.
+[00:06:44.360 --> 00:06:48.580]   Based on our office's conversation with Ms. Sawant earlier today,
+[00:06:48.580 --> 00:06:52.640]   we are requesting that this application be adjourned to, I believe,
+[00:06:52.740 --> 00:07:00.460]   April 8 April 18th meeting with no further notice requirement understood we
+[00:07:00.460 --> 00:07:04.320]   have we did receive notice of that thank you for your representation and for
+[00:07:04.320 --> 00:07:08.100]   those here what that means is if you're interested in that matter it's not going
+[00:07:08.100 --> 00:07:11.400]   to be heard this evening and if you were watching at home that matter will be
+[00:07:11.400 --> 00:07:16.320]   rescheduled for the April 18th 2024 agenda once again thank you mr. paper
+[00:07:16.320 --> 00:07:22.680]   thank you I'll move us to the first application for the evening now
+[00:07:22.680 --> 00:07:25.700]   Oh, I'm sorry, I passed right over those, didn't I?
+[00:07:26.360 --> 00:07:27.480]   Let's go back to resolutions.
+[00:07:27.760 --> 00:07:31.880]   69-2023Z, Candido Carrasco, design waiver.
+[00:07:32.000 --> 00:07:32.500]   Mr. Clancy.
+[00:07:33.500 --> 00:07:36.640]   Yes, this was a design waiver.
+[00:07:37.200 --> 00:07:38.600]   Oops, is that the right one in front of me?
+[00:07:38.700 --> 00:07:40.220]   No, no, yeah, I got it here.
+[00:07:41.660 --> 00:07:41.900]   Nice.
+[00:07:42.900 --> 00:07:47.660]   This was a design waiver that was requested for 214 Cindy Street.
+[00:07:48.500 --> 00:07:57.220]   this was um a uh a driveway application that we heard back on um january 18th and march 7th um
+[00:07:58.100 --> 00:08:03.140]   the uh five foot five foot setback requirement the waiver was to have it go to zero
+[00:08:03.700 --> 00:08:08.740]   um and that matter was approved the design waiver was approved by the board
+[00:08:09.220 --> 00:08:15.060]   um no specific conditions or anything along those lines um mr chairman it's on for tonight
+[00:08:15.060 --> 00:08:18.500]   for memorialization thank you mr clancy someone want to move that for memorialization
+[00:08:19.540 --> 00:08:28.180]   andrews move it is there a second second iso roll call please miss andrews yes miss chevalier
+[00:08:28.180 --> 00:08:37.220]   yes mr iso yes mr scogno yes mr stoner miss testaverti yes chairman sullivan yes uh the next
+[00:08:37.220 --> 00:08:45.460]   Next one is 52-2023Z Extra Space Management Major Preliminary and Final Site Plan with C&D variances.
+[00:08:45.900 --> 00:08:46.380]   Mr. Clancy.
+[00:08:47.020 --> 00:08:54.500]   Yes, this is the Extra Space Application, Block 4185, Lot 1, known as 1001 U.S. Route 9 in Old Bridge.
+[00:08:54.500 --> 00:09:01.720]   We heard this was on for several D variances, D2, D3, D4, D6 use variances,
+[00:09:01.720 --> 00:09:06.560]   and there were also a number of bulk variances that were heard along with it.
+[00:09:06.940 --> 00:09:11.260]   We had public hearings on this on February 1st and March 2nd.
+[00:09:11.740 --> 00:09:14.820]   It was approved at the March 2nd meeting.
+[00:09:14.920 --> 00:09:16.860]   The resolution has been provided to the board.
+[00:09:18.320 --> 00:09:22.540]   The conditions are listed here on pages 8 and 9.
+[00:09:23.200 --> 00:09:26.480]   And this is on for approval tonight for memorialization.
+[00:09:27.540 --> 00:09:29.560]   Thank you, Mr. Clancy, board members.
+[00:09:29.560 --> 00:09:34.240]   someone move that for a document? Move it, Scogno. Is there a second? Izzo. Roll call, please.
+[00:09:35.520 --> 00:09:43.200]   Ms. Andrews? Yes. Ms. Chevalier? Yes. Mr. Izzo? Yes. Mr. Scogno? Yes. Mr. Stoner? Yes. Ms. Testaverde? Yes.
+[00:09:43.340 --> 00:09:50.480]   Chairman Sullivan? Yes. Thank you. Thank you, Mr. Clancy. Now we will go. 78-20-23-Z,
+[00:09:51.140 --> 00:09:58.740]   Vita de Lisi. This is medium high density zone R5. This is block 8, lot 1, 8 Cliffwood Way,
+[00:09:58.740 --> 00:10:04.220]   Old Bridge, new single-family home requiring C-variance. Applicant proposes to demolish an
+[00:10:04.220 --> 00:10:10.440]   existing single-family dwelling and construct a new single-family dwelling. Joseph Coronado,
+[00:10:10.440 --> 00:10:12.700]   Esquire, representing, sir. Thank you.
+[00:10:28.740 --> 00:10:29.440]   I've got to give you one more.
+[00:10:33.920 --> 00:10:34.840]   Thank you, Mr. Chairman.
+[00:10:34.940 --> 00:10:37.020]   Joe Coronado, Jr., on behalf of the applicant.
+[00:10:39.520 --> 00:10:39.880]   Sorry.
+[00:10:40.020 --> 00:10:41.600]   Joe Coronado, Jr., on behalf of the applicant.
+[00:10:42.420 --> 00:10:48.160]   Plural, Vida, and Fernando, who are here behind me today in the purple and purplish-colored shirts.
+[00:10:49.600 --> 00:10:51.840]   Appreciate you guys taking the time to hear the application tonight.
+[00:10:52.420 --> 00:10:55.800]   I also have with me to my left, Mr. Mark Rohmeyer, who's going to be our engineer.
+[00:10:56.740 --> 00:11:01.460]   just a quick in front of you what you have marked as this has been pre-marked in front of us here
+[00:11:01.460 --> 00:11:09.700]   this is a an updated plan as a1 the black and white photo of the house which i apologize for
+[00:11:10.340 --> 00:11:19.540]   my color printer decided to go kaput when i was printing out what is a3 an aerial photo of the
+[00:11:19.540 --> 00:11:25.760]   the surrounding area from Google, A2 being an architectural printout of what the house
+[00:11:25.760 --> 00:11:26.400]   will look like.
+[00:11:27.400 --> 00:11:29.240]   We're asking for a couple of variances here tonight.
+[00:11:30.480 --> 00:11:36.500]   The object is the house will be eventually torn down and rebuilt by statewide modular.
+[00:11:37.160 --> 00:11:39.360]   It'll be raised so that it's compliant with FEMA.
+[00:11:40.460 --> 00:11:46.460]   It'll be basically a brand new home, and we're trying the best as we possibly can to bring
+[00:11:46.460 --> 00:11:52.360]   it into compliance given the size of the property and yeah I'll let mr.
+[00:11:52.360 --> 00:11:57.620]   Romeyer introduce himself his qualifications and get going on it so we
+[00:11:57.620 --> 00:12:04.880]   can be completely quick thank you you just you solemnly swear any testimony
+[00:12:04.880 --> 00:12:07.820]   you provide before this board will be the truth in the whole truth I do and
+[00:12:07.820 --> 00:12:12.200]   just state your name for the record please mark Romeyer spell your last
+[00:12:12.200 --> 00:12:20.800]   name, please? R-O-H-M-E-Y-E-R. Thank you, sir. Regarding my qualifications, I have graduated
+[00:12:20.800 --> 00:12:26.800]   from Rutgers University in 2012 with a bachelor's degree in civil engineering. I am a professional
+[00:12:26.800 --> 00:12:31.540]   engineer and professional planner in good standing within the state of New Jersey since
+[00:12:31.540 --> 00:12:38.900]   2018 and 2019, respectively, and I've appeared before and also am appointed as board engineer
+[00:12:38.900 --> 00:12:42.240]   to dozens of municipalities throughout the state of New Jersey.
+[00:12:43.060 --> 00:12:44.120]   We'll accept his credentials.
+[00:12:44.760 --> 00:12:45.160]   Thank you.
+[00:12:45.980 --> 00:12:50.340]   Mark, if you could just take us quickly through some of the variances that we're requesting.
+[00:12:50.860 --> 00:12:51.180]   Sure.
+[00:12:51.180 --> 00:12:53.260]   I did print out a display board.
+[00:12:54.320 --> 00:12:59.580]   This has a revision date of 11-22-2023.
+[00:13:00.140 --> 00:13:04.160]   I believe it's one revision newer than the one that's up on the screen.
+[00:13:04.860 --> 00:13:12.100]   The only updates have been per the architectural plans, and the footprint of the deck is shown, and some notes have been updated.
+[00:13:12.360 --> 00:13:13.700]   You want to mark that as A1, counsel?
+[00:13:13.960 --> 00:13:15.380]   Yes, we pre-marked it as A1.
+[00:13:15.540 --> 00:13:16.920]   Okay, and that's plot plan, right?
+[00:13:16.940 --> 00:13:17.180]   Plot plan.
+[00:13:19.060 --> 00:13:23.440]   So I did not personally prepare the plans or survey, but I am familiar with the application.
+[00:13:23.440 --> 00:13:28.080]   I find it to accurately represent the existing and proposed conditions.
+[00:13:28.780 --> 00:13:35.360]   The subject property has an address of 8 Cliffwood Way in Old Bridge, New Jersey, also known as Block 8, Lot 1.
+[00:13:36.180 --> 00:13:44.060]   The existing conditions include a one-story single-frame dwelling, a wood deck, a paver driveway and patio, and wood shed.
+[00:13:44.060 --> 00:13:58.320]   There are six existing non-conforming conditions, which include the minimum lot area where 5,000 square feet is required and 2,850 square feet exist.
+[00:13:58.780 --> 00:14:04.600]   The second is for minimum lot width where 50 feet is required and 30 feet exists
+[00:14:05.080 --> 00:14:11.360]   The third is for minimum front setback where 20 feet is required and 18.5 feet exist
+[00:14:11.860 --> 00:14:18.180]   The fourth is for minimum side setback where nine feet is required and two feet exists on the left side
+[00:14:18.780 --> 00:14:24.960]   The fifth is for minimum landscape area ratio where 0.45 is required and
+[00:14:26.080 --> 00:14:35.440]   09 exists and the sixth is for max dwellings per gross area where seven is permitted and 15.38 exists
+[00:14:39.440 --> 00:14:44.080]   so that brings me to the proposed improvements the applicant is seeking
+[00:14:44.080 --> 00:14:48.960]   bulk variance approval to remove the existing dwelling and construct a new dwelling
+[00:14:50.080 --> 00:14:55.760]   there are two existing non-conformities that will be eliminated or made better
+[00:14:55.760 --> 00:15:02.320]   the first is where the minimum front setback 20 feet is required 18.5 feet exists we are now
+[00:15:02.320 --> 00:15:09.920]   proposing 20 feet which conforms and the second is for the minimum landscape area ratio where 0.45
+[00:15:09.920 --> 00:15:18.320]   is required 0.9 excuse me 0.09 exists and we are improving this to 0.42 to almost meet the requirement
+[00:15:19.680 --> 00:15:26.080]   there are seven proposed variances with this application the first is for minimum principle
+[00:15:26.080 --> 00:15:32.000]   side setback where nine feet is required four feet is proposed on the left side the second
+[00:15:32.000 --> 00:15:38.480]   is for minimum principle side setback where nine feet is required 3.4 feet is proposed on the right
+[00:15:38.480 --> 00:15:45.200]   side the third variance is for minimum principle combined side setback where 15 feet is required
+[00:15:45.200 --> 00:15:52.880]   7.4 feet is proposed the fourth is for minimum accessory side setback where 23 feet is required
+[00:15:52.880 --> 00:15:58.800]   3.9 feet is proposed on the left side to the deck the fifth variance is for minimum
+[00:15:58.800 --> 00:16:03.520]   accessory side setback where 23 feet is required four feet is proposed on the right side of the
+[00:16:03.520 --> 00:16:10.400]   deck the sixth variance is for minimum accessory rear setback where 23 feet is required 18 feet
+[00:16:10.400 --> 00:16:16.960]   is proposed to the deck and the seventh is for the minimum landscape area ratio where 0.45 feet
+[00:16:16.960 --> 00:16:26.000]   excuse me 0.45 is required and 0.09 exists and is proposed regarding stormwater runoff we have
+[00:16:26.000 --> 00:16:31.200]   addressed any concerns through a combination of notes on the plan directing any roof runoff to
+[00:16:31.200 --> 00:16:36.800]   be directed to the street and the grading of the yard and also providing additional landscaping
+[00:16:36.800 --> 00:16:41.120]   area therefore it's my engineering opinion that there will be no negative impact to the neighboring
+[00:16:41.120 --> 00:16:46.560]   properties from a stormwater runoff standpoint regarding parking which is governed by the new
+[00:16:46.560 --> 00:16:50.400]   jersey residential site improvement standards we meet the required off-street parking spaces
+[00:16:50.400 --> 00:16:55.200]   through the driveway and garage the property is located within the flood zone and therefore
+[00:16:55.200 --> 00:17:00.480]   is required to be elevated above the flood zone where the fema map preliminary firm indicates a
+[00:17:00.480 --> 00:17:06.800]   flood elevation of elevation 13 the dwelling's first floor is proposed at elevation 15.6 which
+[00:17:06.800 --> 00:17:11.200]   allows for approximately nine feet height of the first floor for garage and storage within the flood
+[00:17:11.200 --> 00:17:18.000]   zone finally we have architectural renderings which illustrate the proposed home it includes
+[00:17:18.000 --> 00:17:24.240]   a garage and storage on the first floor and a one bedroom dwelling and living area and deck on the
+[00:17:24.240 --> 00:17:27.700]   THE SECOND FLOOR.
+[00:17:27.700 --> 00:17:31.800]   IF THE BOARD HAS ANY ENGINEERING QUESTIONS, I'D BE HAPPY TO TAKE THEM AT THIS TIME, AND
+[00:17:31.800 --> 00:17:35.120]   THEN AFTER THAT, I HAVE SOME PLANNING TESTIMONY.
+[00:17:35.120 --> 00:17:44.060]   MR. HOLLAND, QUESTIONS FOR THE -- I HAVE NO QUESTIONS AT THIS TIME, CHAIRMAN.
+[00:17:44.060 --> 00:17:54.140]   BOARD MEMBERS ON MY LEFT, ON MY RIGHT, WHEN YOU'RE -- ARE YOU USING THE SAME FOOTPRINT
+[00:17:54.240 --> 00:17:56.260]   Or once you're knocking this down, you're extending out, right?
+[00:17:56.540 --> 00:17:57.200]   A little bit.
+[00:17:57.680 --> 00:17:59.700]   Well, it won't be quite the same footprint.
+[00:18:00.560 --> 00:18:03.820]   I think, Mark, you might be able to address this a little bit better,
+[00:18:03.880 --> 00:18:06.480]   but I think we were 4.7 feet before,
+[00:18:06.660 --> 00:18:09.820]   and now we're going to be about 5.6 feet maybe.
+[00:18:10.120 --> 00:18:10.800]   Does that make sense?
+[00:18:11.000 --> 00:18:11.800]   Yeah, can I just see this?
+[00:18:11.980 --> 00:18:12.140]   Yeah.
+[00:18:14.120 --> 00:18:17.460]   We're trying to bring it more into compliance is the basic idea.
+[00:18:18.700 --> 00:18:20.340]   If you guys went out to the property,
+[00:18:20.340 --> 00:18:22.860]   you'll see that it's literally almost right on the property line.
+[00:18:24.000 --> 00:18:35.020]   There were similar builds over there, very similar to what you're putting up, right, in nature, elevated because of flood zone?
+[00:18:35.220 --> 00:18:46.540]   Right. If you look at what I think we have marked as A3, you guys can see that the properties on either across the street or adjacent are on similar-sized lots.
+[00:18:47.680 --> 00:18:52.240]   And I'm not going to say that they're modular homes, but they look pretty close to it.
+[00:18:52.720 --> 00:18:58.960]   I'm trying to look for that this is uh that's the it's in the packet so it's part of the plot plan
+[00:18:58.960 --> 00:19:03.840]   it's the uh it's towards the top center of the plot plan it's called location map that's the
+[00:19:03.840 --> 00:19:07.720]   aerial and it does show dwellings with the approximate same footprint
+[00:19:07.720 --> 00:19:17.820]   and then I will point out the proposed dwelling is slightly larger in its footprint however we are
+[00:19:17.820 --> 00:19:22.400]   reducing the impervious coverage of the lot currently there's the majority of the lot is
+[00:19:22.400 --> 00:19:28.080]   covered in pavers, and we're reducing that just to the driveway, where we had an existing
+[00:19:28.080 --> 00:19:33.980]   91% of the lot was covered in impervious, and we're now proposing 58%, which is a significant
+[00:19:33.980 --> 00:19:34.440]   reduction.
+[00:19:38.140 --> 00:19:38.580]   Okay.
+[00:19:39.240 --> 00:19:40.500]   Mr. Clancy, do you have any questions?
+[00:19:43.260 --> 00:19:46.520]   I don't have anything in front of me that actually lists out the variances, and I know
+[00:19:46.520 --> 00:19:47.160]   you went through them.
+[00:19:47.160 --> 00:19:52.800]   So I know there's the two side setbacks, there's the combined side setback, there's
+[00:19:52.800 --> 00:19:59.640]   the landscape area ratio, and I believe the remaining three were for accessory uses, right?
+[00:19:59.780 --> 00:20:00.460]   Accessory structure.
+[00:20:00.520 --> 00:20:03.840]   There was two for the accessory structure, which is the deck.
+[00:20:05.040 --> 00:20:07.820]   And can you just read out what they are one more time, if you'd be so kind?
+[00:20:08.620 --> 00:20:08.820]   Yeah.
+[00:20:09.580 --> 00:20:14.520]   The first was for minimum principal side setback, nine feet is required, four feet is proposed
+[00:20:14.520 --> 00:20:15.380]   on the left side.
+[00:20:16.220 --> 00:20:22.660]   The second was minimum principal side setback, 9 feet is required, 3.4 feet is proposed on the right side for the dwelling.
+[00:20:23.500 --> 00:20:29.880]   The third is the minimum principal combined side setback, where 15 feet is required, 7.4 feet is proposed.
+[00:20:30.800 --> 00:20:41.500]   The next three are for the accessory side setback, which is the deck, where 23 feet is required for a side, 3.9 feet is proposed on the left, 4 feet is proposed on the right.
+[00:20:42.480 --> 00:20:48.720]   The minimum accessory rear setback, 23 feet is required, 18 feet is proposed to the deck.
+[00:20:49.440 --> 00:20:58.500]   And then the last one is the minimum landscape area ratio, 0.45 is required, 0.09 exists.
+[00:20:59.100 --> 00:21:01.080]   And, excuse me, I didn't write down what was proposed.
+[00:21:02.080 --> 00:21:05.660]   0.42 is proposed, which almost meets the requirement.
+[00:21:06.020 --> 00:21:06.780]   Excellent, I have it.
+[00:21:06.960 --> 00:21:07.220]   Thank you.
+[00:21:07.700 --> 00:21:08.740]   Total is seven, right?
+[00:21:09.160 --> 00:21:09.340]   Yeah.
+[00:21:09.340 --> 00:21:15.780]   Yeah, yeah, if you count the two side setbacks as separate variances, which I can continue to because each one's not conforming, so.
+[00:21:16.280 --> 00:21:18.100]   They are also listed on the plot plan.
+[00:21:19.120 --> 00:21:20.020]   Got it. Thank you.
+[00:21:21.480 --> 00:21:22.560]   All right, you're going to change hats now?
+[00:21:23.080 --> 00:21:23.380]   Yes.
+[00:21:23.620 --> 00:21:23.920]   Okay.
+[00:21:24.320 --> 00:21:26.360]   From a planning standpoint, I think this is—
+[00:21:26.360 --> 00:21:28.040]   You can qualify yourself as a planner, right?
+[00:21:28.480 --> 00:21:28.720]   Yeah.
+[00:21:28.820 --> 00:21:29.740]   Okay, on the record as well.
+[00:21:30.380 --> 00:21:33.900]   So the subject property is located within the R5 zoning district.
+[00:21:34.020 --> 00:21:38.940]   The existing and proposed use of single-family residential dwelling is permitted within the zone.
+[00:21:39.340 --> 00:21:45.660]   THE AREA IN GENERAL IS COMPRISED OF THE SAME SINGLE FAMILY RESIDENTIAL USE AND ALSO WOODED
+[00:21:45.660 --> 00:21:50.800]   TO THE REAR.
+[00:21:50.800 --> 00:21:54.940]   THE PURPOSE OF THE ZONING BOARD IS TO CONSIDER THE INDIVIDUAL APPLICATION AND DECIDE WHETHER
+[00:21:54.940 --> 00:22:00.740]   IT'S APPROPRIATE TO STRAY AWAY FROM THE MUNICIPALITY'S ORDINANCE REQUIREMENTS.
+[00:22:00.740 --> 00:22:09.580]   So as a planner, it's my opinion that we can use the C1 criteria to grant the variance
+[00:22:09.580 --> 00:22:15.380]   for the reason of exceptional narrowness, shallowness, or shape of a specific piece
+[00:22:15.380 --> 00:22:20.680]   of property which would result in practical difficulties and undue hardship to develop.
+[00:22:20.680 --> 00:22:24.980]   In other words, the proposed dwelling, in my opinion, is appropriately sized and situated.
+[00:22:24.980 --> 00:22:29.160]   However, there's a hardship for anyone to develop this property due to its physical
+[00:22:29.160 --> 00:22:35.940]   size and layout. And should the application be denied, it would effectively zone the lot into
+[00:22:35.940 --> 00:22:41.640]   in utility. Regarding the negative criteria, it's my opinion that the relief can be granted
+[00:22:41.640 --> 00:22:47.160]   since the proposed single-family dwelling is appropriate in its use, location, and size.
+[00:22:47.600 --> 00:22:52.620]   Therefore, I see no substantial detriment to the public good and will not substantially impair the
+[00:22:52.620 --> 00:22:58.160]   intent or purpose of the zoning plan or zoning ordinance. And further, I believe the argument
+[00:22:58.160 --> 00:23:02.880]   could also be made for the C2 criteria to advance the purposes of the New Jersey Municipal Land
+[00:23:02.880 --> 00:23:07.900]   Use Law, Goals A, B, and I, and outweigh any detriments, which I feel would be none.
+[00:23:09.600 --> 00:23:15.900]   That's it. Thank you. Yeah. Any questions, guys? I'll go to my left again. I'll answer the planning
+[00:23:15.900 --> 00:23:25.340]   testimony. None? Nothing. Am I right? And Mr. Clancy. Mr. Holland? That's it? That's it. I mean,
+[00:23:25.860 --> 00:23:27.560]   I'll summarize real quick.
+[00:23:27.800 --> 00:23:28.600]   Let's go to the public portion.
+[00:23:28.880 --> 00:23:29.160]   Yeah, sure.
+[00:23:29.340 --> 00:23:29.560]   Go ahead.
+[00:23:31.420 --> 00:23:34.380]   Once again, this is matter 78-2023Z.
+[00:23:34.540 --> 00:23:37.900]   The location physically is 8 Cliffwood Way in Ulbridge.
+[00:23:38.020 --> 00:23:39.480]   It's block 8, lot 1.
+[00:23:40.340 --> 00:23:45.200]   Anyone want to make comments or have questions on this particular matter?
+[00:23:45.540 --> 00:23:46.500]   Please raise your hand or stand.
+[00:23:49.040 --> 00:23:52.000]   No one in the courtroom for the record has stood or raised their hand.
+[00:23:52.040 --> 00:23:53.040]   I'll close the public portion.
+[00:23:53.900 --> 00:23:54.780]   Thank you, Mr. Chairman.
+[00:23:55.200 --> 00:24:01.440]   Just really briefly, I've gotten to know Vita and Fernando pretty good here over the past couple months.
+[00:24:01.440 --> 00:24:10.260]   I know this has been their goal to bring this property into a better condition than what it currently is for a very long period of time now.
+[00:24:10.340 --> 00:24:11.760]   I know it was damaged by Sandy.
+[00:24:13.420 --> 00:24:15.740]   They've made substantial efforts.
+[00:24:16.020 --> 00:24:17.680]   It's going to be a beautiful home.
+[00:24:17.820 --> 00:24:18.760]   It fits in with the neighborhood.
+[00:24:19.440 --> 00:24:21.980]   You heard Mr. Romire's testimony about the surrounding houses.
+[00:24:23.280 --> 00:24:31.280]   And I look forward to it, to going to see it when it's a finished product to hopefully be in better fit with your, you know, your shore community here.
+[00:24:31.280 --> 00:24:37.580]   So with that being said, we'd like to have a motion to approve.
+[00:24:38.360 --> 00:24:47.540]   Yeah, I would agree with you that certainly the township would rather see properties used and used properly and used in good standing.
+[00:24:48.060 --> 00:24:51.200]   And a new home is exactly what probably is needed there.
+[00:24:52.580 --> 00:24:58.520]   I did see others that were down there that had been built in the last couple years that had come before the board as well.
+[00:24:59.180 --> 00:25:00.360]   They worked out fine.
+[00:25:01.720 --> 00:25:07.080]   I'm hoping if the board votes in favor that the same thing is going to happen to this piece of property.
+[00:25:07.580 --> 00:25:18.100]   Mr. Hollihan, would you say that in your opinion that everything that's been stated is true and that would fit?
+[00:25:18.940 --> 00:25:19.540]   Yes, absolutely.
+[00:25:20.660 --> 00:25:25.300]   Yeah, I mean, this is definitely part of the shore community that was heavily damaged by Sandy,
+[00:25:25.420 --> 00:25:29.620]   and a lot of the homes need to be either, you know, rebuilt, reconstructed, however.
+[00:25:29.920 --> 00:25:34.020]   So, yeah, I think it's a great application that, you know,
+[00:25:35.180 --> 00:25:37.420]   they're proposing a home that's going to fit within the community.
+[00:25:38.040 --> 00:25:39.080]   Thank you for your comments.
+[00:25:39.920 --> 00:25:42.740]   And I would agree with you that that property is a C1.
+[00:25:42.760 --> 00:25:43.780]   I think it's a hardship there.
+[00:25:44.360 --> 00:25:46.940]   It is an unusual, those lots of there are very unusual,
+[00:25:47.220 --> 00:25:52.300]   In particular, anywhere almost in the harbor down there that many, many, we see applications
+[00:25:52.300 --> 00:25:56.820]   many times that we just can't do anything without, you know, getting relief.
+[00:25:57.200 --> 00:26:01.420]   So I wish you well on that, if the board would vote in your favor.
+[00:26:01.740 --> 00:26:02.440]   Thank you, Mr. Chairman.
+[00:26:02.580 --> 00:26:03.660]   Would you like me to call for a vote?
+[00:26:04.080 --> 00:26:04.440]   Absolutely.
+[00:26:04.840 --> 00:26:05.040]   All right.
+[00:26:05.120 --> 00:26:09.460]   Board members, absent any comment, I'm going to call for a vote, and no one has raised their
+[00:26:09.460 --> 00:26:09.580]   hand.
+[00:26:09.860 --> 00:26:10.760]   Would someone be in favor?
+[00:26:10.860 --> 00:26:14.660]   This would be, there's seven bulk variances related to this.
+[00:26:14.740 --> 00:26:17.520]   They've already been aforementioned on the record.
+[00:26:18.420 --> 00:26:21.160]   If someone, we could take them as a group, Mr. Clancy?
+[00:26:21.820 --> 00:26:25.700]   Yeah, as the bulk of our, as have been placed into the record.
+[00:26:25.820 --> 00:26:26.080]   Okay.
+[00:26:26.840 --> 00:26:29.740]   And if someone care to move them for approval?
+[00:26:30.700 --> 00:26:31.140]   Testaverde.
+[00:26:31.800 --> 00:26:33.440]   Ms. Chevalier has moved it.
+[00:26:34.200 --> 00:26:35.600]   Ms. Testaverde has seconded.
+[00:26:35.940 --> 00:26:37.260]   Roll call, please, Ms. Percelli.
+[00:26:37.400 --> 00:26:38.160]   Ms. Andrews?
+[00:26:39.420 --> 00:26:39.860]   Yes.
+[00:26:40.080 --> 00:26:40.880]   Ms. Chevalier?
+[00:26:41.080 --> 00:26:41.340]   Yes.
+[00:26:41.460 --> 00:26:41.980]   Mr. Izzo?
+[00:26:42.240 --> 00:26:42.500]   Yes.
+[00:26:42.620 --> 00:26:43.280]   Mr. Scogno?
+[00:26:43.280 --> 00:26:43.600]   Yes.
+[00:26:43.720 --> 00:26:44.360]   Mr. Stoner?
+[00:26:44.740 --> 00:27:00.200]   Yes. Ms. Testaverde. Yes. Chairman Sullivan. Yes. It's going to be a great home for someone with a nice view, too. Great. Thank you guys very much. Appreciate the opportunity tonight. Thank you. We'll have a resolution by the next meeting. Thank you for your appearance, Council, and...
+[00:27:08.200 --> 00:27:10.380]   You're welcome, sir. You're going to make me cry.
+[00:27:14.740 --> 00:27:20.820]   best of luck thanks for staying in Oldbridge and not building somewhere
+[00:27:20.820 --> 00:27:31.260]   else thank you sir right take it easy
+[00:27:32.680 --> 00:27:38.760]   all right second matter on the agenda this evening is 81-2023 Z it's Marina
+[00:27:38.760 --> 00:27:44.040]   Pellegrino this is the medium high density zone or six block one five five
+[00:27:44.040 --> 00:27:52.440]   584 lot 598 physical locations 218 Cindy Street and this is for jacuzzi shed and bar applicant
+[00:27:52.440 --> 00:28:02.840]   seeks to legitimize a 7.5 by 7.5 jacuzzi 5 by 11 bar and a 16 by 18 shed or requiring suit
+[00:28:02.840 --> 00:28:10.520]   variance ma'am i assume you are marina pellegrino board attorney will swear you in you're gonna be
+[00:28:10.520 --> 00:28:15.560]   only one to testify this evening is that light it's not green there's a little button in front
+[00:28:15.560 --> 00:28:20.200]   it'll turn green when you push it if you push it hard and long enough i guess hey yeah if you'd move
+[00:28:20.200 --> 00:28:24.440]   that mic just a little bit closer it's a direction that's perfect could you just raise your right
+[00:28:24.440 --> 00:28:28.200]   hand for me you solemnly swear any testimony you provide before the board will be the truth and
+[00:28:28.200 --> 00:28:33.160]   the whole truth yes okay you can put your hand down and um state your name for the record marina
+[00:28:33.160 --> 00:29:03.140]   Pellegrino. Okay, that's P-E-L-L-E-G-R-I-N-O, correct? Yes. Thank you. Ms. Pellegrino, when applicants come in as homeowners versus commercial entities, they're normally representing themselves, whereas bigger projects would use attorneys and professionals. Obviously, what happened here is you have some things there that need to be legitimized that were done. What the board needs to do, this is a quasi-judicial
+[00:29:03.160 --> 00:29:06.200]   Hearing so there are certain things that need to go on the wreck
+[00:29:07.280 --> 00:29:11.400]   The board attorney may may try and pry them out if you or help you a little bit need be
+[00:29:11.980 --> 00:29:17.340]   Really only we want you to do is tell you who the who what why and where's you know, why did it happen?
+[00:29:17.340 --> 00:29:18.920]   What are you gonna do?
+[00:29:18.920 --> 00:29:20.920]   How's it gonna work out?
+[00:29:21.040 --> 00:29:25.800]   Tell us about your neighbors, etc. Where you live in your own words, and you can go at your own pace
+[00:29:25.800 --> 00:29:31.040]   Of course. Thank you so much for having me here and the opportunity for me to speak on behalf of my property
+[00:29:31.760 --> 00:29:35.140]   So we have moved into our home of May of 2019.
+[00:29:35.460 --> 00:29:43.540]   When we first purchased the home, it was very much needed a lot of help and support and some TLC.
+[00:29:44.320 --> 00:29:46.600]   The backyard was a complete swamp.
+[00:29:46.880 --> 00:29:50.220]   There was termites, the whole front, shingles, roof.
+[00:29:50.620 --> 00:29:55.800]   So we thought that this would be an opportunity to be able to, one, be closer to our family,
+[00:29:56.020 --> 00:29:58.180]   and then, two, to be able to start our own family.
+[00:29:58.800 --> 00:30:03.500]   So we took the opportunity, and then eight months later, COVID hit, so we started doing some work.
+[00:30:03.960 --> 00:30:08.380]   We also had a child, so therefore, we needed to get an outlet,
+[00:30:08.380 --> 00:30:12.420]   and the outlet was to try and do better for our home and for our baby.
+[00:30:13.120 --> 00:30:16.440]   So we added some stuff to our home.
+[00:30:16.540 --> 00:30:20.060]   I do have some paperwork just to show a bit of before and after.
+[00:30:20.220 --> 00:30:24.880]   I'm unsure of what the protocol is, if I could bring it up to the front just for just visibility.
+[00:30:25.080 --> 00:30:25.740]   Yeah, we'll pass them around.
+[00:30:26.020 --> 00:30:26.220]   Okay.
+[00:30:28.800 --> 00:30:41.280]   these the same packets yeah so as you could see the front of the home needed a
+[00:30:41.280 --> 00:30:46.440]   lot of work we did receive feedback that there was improper grading around and
+[00:30:46.440 --> 00:30:50.820]   dwelling in the yard was a huge concern there was excessive water on the
+[00:30:50.820 --> 00:30:55.680]   property it started to cause damage our inspector also indicated to seek expert
+[00:30:55.680 --> 00:31:02.040]   advice for proper grading solutions the driveway had a widespread settlement cracks which had
+[00:31:02.040 --> 00:31:08.300]   developed throughout the driveway for numerous for the four or five years additionally to add
+[00:31:08.300 --> 00:31:14.640]   on to that our neighbors are a bit older so it was never our intention to call a township but
+[00:31:14.640 --> 00:31:20.820]   they've been having a broken sub pump for the past four or five years so their clay you can
+[00:31:20.820 --> 00:31:29.560]   see on the second page um and rust has started coming onto our property so we uh sought to build
+[00:31:29.560 --> 00:31:37.720]   a bit of a driveway um that would help uh it started becoming a mud patch so we just decided
+[00:31:37.720 --> 00:31:42.700]   to extend the driveway i am completely sorry i was unaware that there needed to be permits pulled
+[00:31:42.700 --> 00:31:47.380]   for this i just thought that it was just going to be an improvement and we were making it a better
+[00:31:47.380 --> 00:31:55.740]   place as far as the backyard we included a shed just to add some extra space again we use
+[00:31:55.740 --> 00:32:03.840]   contractors from old bridge so we asked in regards to permits and nothing was told in regards to the
+[00:32:03.840 --> 00:32:09.600]   spacing of the shed being close to the home there's still a bit of a gap but i understand there needs
+[00:32:09.600 --> 00:32:14.840]   to be a certain requirement which we learned when we started to pull the permits in addition to that
+[00:32:14.840 --> 00:32:19.220]   there's the concrete slab that we built in the backyard, which is too close to the property line
+[00:32:19.220 --> 00:32:24.520]   of our neighbors. Our neighbors and I are very close with one another. They had no issues with
+[00:32:24.520 --> 00:32:28.680]   this. They actually wanted to appear here today, but I'd let them know that it's a little bit too
+[00:32:28.680 --> 00:32:34.980]   late and they have children, so pleased to stay home. So overall, my story is that we really are
+[00:32:34.980 --> 00:32:38.720]   just trying to improve our property. We're trying to make this a better place for our family,
+[00:32:39.380 --> 00:32:44.580]   and I would really hope that you all see that we've made improvements to the home,
+[00:32:44.580 --> 00:32:49.440]   and we love old bridge we don't want to leave and i would hope that you all just take this into
+[00:32:49.440 --> 00:32:57.160]   consideration and see that this is just improvements that we've made thank you uh that did happen a lot
+[00:32:57.160 --> 00:33:02.320]   during covid i would agree with you and the board's familiar with a lot of these situations that did
+[00:33:02.320 --> 00:33:08.980]   happen when people had nowhere to go and they wanted to have their entertain their family and
+[00:33:08.980 --> 00:33:13.280]   friends in a safe environment so we're familiar with that let me go to the professional and see
+[00:33:13.280 --> 00:33:17.600]   what he says what's going on on the property okay mr holland thank you
+[00:33:17.600 --> 00:33:21.560]   chairman um yeah as as I say they are requesting a couple of variances for a
+[00:33:21.560 --> 00:33:28.160]   couple structures that were built probably around 2021 one specifically
+[00:33:28.160 --> 00:33:38.780]   for the the shed the gazebo and the the bar that's attached to the shed the
+[00:33:38.780 --> 00:33:45.480]   The variance is that they are requesting for the shed because it's over the 150 square
+[00:33:45.480 --> 00:33:46.480]   foot mark.
+[00:33:46.480 --> 00:33:47.480]   The setback is --
+[00:33:47.480 --> 00:33:48.480]   I apologize to interrupt.
+[00:33:48.480 --> 00:33:52.780]   Is that the correct one or is that -- because we don't have a bar attached to the shed.
+[00:33:52.780 --> 00:33:55.780]   So I just want to --
+[00:33:55.780 --> 00:33:58.780]   That's the next application.
+[00:33:58.780 --> 00:33:59.780]   I'm sure.
+[00:33:59.780 --> 00:34:00.780]   We'll get the next one.
+[00:34:00.780 --> 00:34:01.780]   I apologize to interrupt.
+[00:34:01.780 --> 00:34:02.780]   That's okay.
+[00:34:02.780 --> 00:34:03.780]   I thought something seemed --
+[00:34:03.780 --> 00:34:04.780]   Thank you.
+[00:34:04.780 --> 00:34:05.780]   Got you.
+[00:34:05.780 --> 00:34:06.780]   Okay.
+[00:34:06.780 --> 00:34:16.380]   got you got you yep yeah so this one was a covered bar with the concrete pad that
+[00:34:16.380 --> 00:34:19.860]   was installed 28 inches from the side yard property line where three feet is
+[00:34:19.860 --> 00:34:24.020]   required the jacuzzi with the concrete pad 16 inches from the side yard where
+[00:34:24.020 --> 00:34:28.800]   three feet is required and the 6 by 18 shed that was installed zero feet from
+[00:34:28.800 --> 00:34:36.720]   the dwelling where at least three feet is required not really many comments that
+[00:34:36.720 --> 00:34:49.840]   I have to make on this application… Did you take any note of the drainage there?
+[00:34:49.840 --> 00:34:58.760]   So when I was out there, I think August of 2023, I did notice walking up the left side
+[00:34:58.760 --> 00:35:02.320]   of the property it was a little soggy. I was probably there I think about two or three
+[00:35:02.320 --> 00:35:04.640]   days after rain.
+[00:35:04.640 --> 00:35:13.440]   It definitely was a little bit more wet, pretty comparable to the pictures that they had shown.
+[00:35:13.440 --> 00:35:21.680]   These structures, although constructed, were constructed obviously without prior approval
+[00:35:21.680 --> 00:35:26.680]   from my office and the construction office, so the applicant wasn't aware of any setback
+[00:35:26.680 --> 00:35:31.000]   requirements when those structures were built.
+[00:35:32.320 --> 00:35:38.500]   Anything that they put in didn't really affect drainage going off their own property.
+[00:35:38.500 --> 00:35:41.400]   Not that I know, Chairman, no.
+[00:35:41.400 --> 00:35:48.120]   Where's the shed located on the plan?
+[00:35:48.120 --> 00:35:59.920]   It's the left side of the property line.
+[00:35:59.920 --> 00:36:02.420]   - I think there's a separate, Mr. Clancy.
+[00:36:06.580 --> 00:36:11.580]   - Okay, all right, just a little unclear on the survey.
+[00:36:12.000 --> 00:36:15.800]   And the roof is like pitched up
+[00:36:15.800 --> 00:36:17.540]   to the side of the house, correct?
+[00:36:17.540 --> 00:36:18.380]   - Correct.
+[00:36:20.300 --> 00:36:22.740]   - And the entire backyard is fenced?
+[00:36:22.740 --> 00:36:23.580]   - Correct.
+[00:36:23.580 --> 00:36:24.420]   - Okay.
+[00:36:28.160 --> 00:36:30.460]   - Yeah, Chairman, the only comment that I do wanna make,
+[00:36:30.460 --> 00:36:32.040]   specifically with the shed,
+[00:36:32.040 --> 00:36:34.800]   the zoning office requires a three-foot setback
+[00:36:34.800 --> 00:36:38.580]   from the house to realistically prevent
+[00:36:38.580 --> 00:36:40.280]   from it becoming part of the main dwelling
+[00:36:40.280 --> 00:36:43.280]   and creating a doorway between those two structures
+[00:36:43.280 --> 00:36:44.600]   to use it as living space.
+[00:36:46.080 --> 00:36:47.880]   The building department and construction office
+[00:36:47.880 --> 00:36:51.920]   require a five-foot setback for fire requirements
+[00:36:51.920 --> 00:36:53.680]   and fire safety.
+[00:36:55.420 --> 00:37:06.180]   This shed, 6 by 18, that one, it wouldn't require a construction permit, so the minimum
+[00:37:06.180 --> 00:37:09.020]   required setback would be three feet instead of five feet.
+[00:37:10.960 --> 00:37:15.760]   Are you planning on using the shed for any kind of living space at any time?
+[00:37:15.980 --> 00:37:16.720]   Absolutely not.
+[00:37:16.720 --> 00:37:21.060]   It's storing all of my daughter's bikes and trampolines and everything else.
+[00:37:21.280 --> 00:37:26.800]   So it may be helpful for the board in making a decision if you would agree ahead of time
+[00:37:26.800 --> 00:37:32.940]   that as a condition of approval, that we would actually list in the approval
+[00:37:32.940 --> 00:37:35.660]   that you would agree that you're not going to use it as living space.
+[00:37:35.720 --> 00:37:36.840]   Is that something you would be interested to do?
+[00:37:36.840 --> 00:37:37.100]   Of course.
+[00:37:37.300 --> 00:37:41.020]   Anything the board needs, I'm happy to adhere to.
+[00:37:42.500 --> 00:37:43.980]   Is there electric in it now?
+[00:37:44.140 --> 00:37:44.400]   No.
+[00:37:45.040 --> 00:37:46.460]   Are you planning on putting electric in it?
+[00:37:47.060 --> 00:37:48.860]   If it's illegal, then no.
+[00:37:50.060 --> 00:37:56.960]   it's not illegal anything I don't want to come back here I apologize I don't know what else to
+[00:37:56.960 --> 00:38:07.140]   do we want you to we would be happy if you agree that it would is not now or going to be in the
+[00:38:07.140 --> 00:38:12.580]   future a living space to the house so that it wouldn't be as a mini addition to the house
+[00:38:12.580 --> 00:38:18.440]   yes it will never be official saying that when it's right up against the house you could put
+[00:38:18.440 --> 00:38:26.960]   doors right it's interesting I mean there is a bit of a gap in between so yeah you're under oath
+[00:38:26.960 --> 00:38:31.060]   we want you we just want you to put that in the room I whatever needs to get done chairman I'm
+[00:38:31.060 --> 00:38:39.780]   happy to do thank you very much again I think so and it looks to me like there's there's three
+[00:38:39.780 --> 00:38:47.400]   variances needed it's an accessory setback for the bar and the pad 28 inches is what's proposed
+[00:38:47.400 --> 00:38:51.240]   three feet is what's required then we have a second variance for also for an
+[00:38:51.240 --> 00:38:55.980]   accessory side setback the jacuzzi which is also those are both on concrete pads
+[00:38:55.980 --> 00:39:02.460]   correct concrete pads 18 16 inches is what is proposed three feet is what's
+[00:39:02.460 --> 00:39:07.440]   required there and then the final one would be for the for the shed and that's
+[00:39:07.440 --> 00:39:11.640]   the accessory a distance from the principal structure or an accessory
+[00:39:11.640 --> 00:39:18.420]   structure three feet is what's proposed there's effectively zero feet or zero feet is what is
+[00:39:18.420 --> 00:39:23.540]   proposed and three feet is what is required there that sound like the three things that need to be
+[00:39:23.540 --> 00:39:28.640]   corrected and then in addition to that would be the driveway okay tell us tell us a little bit
+[00:39:28.640 --> 00:39:35.240]   about the driveway the driveway was just expanded just given that there's a bit of clay coming out
+[00:39:35.240 --> 00:39:42.000]   of my neighbor's backyard and sub pump um so we tried to eliminate that and avoid that so we
+[00:39:42.000 --> 00:39:47.860]   as you can see in the last picture um we put a pile of rocks which i was unaware is actually
+[00:39:47.860 --> 00:39:52.900]   considered part of a driveway i just thought that it could be a decor or a design and obviously i
+[00:39:52.900 --> 00:39:57.700]   was completely wrong so i apologize there um so we just extended it a bit and then there was a dirt
+[00:39:57.700 --> 00:40:03.600]   patch that used to be there so we eliminated that because the dirt patch then started building up
+[00:40:03.600 --> 00:40:09.960]   all the clay from our neighbor's property i don't see it called out at all in the um in the denial
+[00:40:09.960 --> 00:40:15.320]   letter um dan do you know if there's an issue with the with the driveway as far as the um
+[00:40:15.320 --> 00:40:21.640]   if it needs if it needs variance relief so yeah mr clancy um i don't think at first the driveway
+[00:40:21.640 --> 00:40:27.980]   was made part of their application i think it came up after um where during my review i although
+[00:40:27.980 --> 00:40:33.980]   i didn't note it on the denial i did note that it eventually will require variants um based on the
+[00:40:33.980 --> 00:40:40.300]   survey they provided it looks like it's relatively on the proper no one plus or minus um about a half
+[00:40:40.300 --> 00:40:48.220]   a foot or so so that would require separate variants for the driveway setback i think that's
+[00:40:48.220 --> 00:40:56.140]   actually last time i think that was a week yeah we did it as a design right yes yeah so um if it's
+[00:40:56.140 --> 00:41:00.220]   It's not in compliance and you're already here and you're under oath, is that something
+[00:41:00.220 --> 00:41:03.800]   you'd want to add on to bring it up to the board if you can bring that into compliance?
+[00:41:03.800 --> 00:41:04.800]   Yes, please.
+[00:41:04.800 --> 00:41:12.780]   Yeah, so for design waiver for driveway, minimum should be five feet, I think, there.
+[00:41:12.780 --> 00:41:16.680]   Presently five, yeah.
+[00:41:16.680 --> 00:41:18.760]   It's about, what did you say it was?
+[00:41:18.760 --> 00:41:21.380]   It's basically on the line, right?
+[00:41:21.380 --> 00:41:27.200]   Yeah, just for the board's kind of information, the driveway that existed, kind of going back
+[00:41:27.200 --> 00:41:31.420]   through aerial images in 2014, was relatively the same size.
+[00:41:31.540 --> 00:41:33.920]   It was just extended more towards the right inside of the property.
+[00:41:35.540 --> 00:41:41.380]   But I think while the applicant is here, they should probably also seek that variance for
+[00:41:41.380 --> 00:41:43.240]   the side yard setback for the driveway.
+[00:41:43.740 --> 00:41:46.340]   Do we know about what the distance from the line is?
+[00:41:47.040 --> 00:41:50.940]   I would say zero feet, maybe six inches, but zero feet to be.
+[00:41:51.380 --> 00:42:02.060]   Okay. For purposes of what's being asked, it would be a design waiver five foot from the property line where zero is basically proposed.
+[00:42:02.260 --> 00:42:02.480]   Yes.
+[00:42:03.380 --> 00:42:06.380]   I don't see the property line anywhere near it.
+[00:42:10.380 --> 00:42:14.980]   Chairman, there's a second survey, I believe, in the packet, one that highlights the improvements.
+[00:42:16.180 --> 00:42:19.220]   I think they went over where it says wouldn't tie.
+[00:42:19.340 --> 00:42:19.800]   I got it.
+[00:42:19.840 --> 00:42:21.040]   You know what I'm looking at?
+[00:42:21.140 --> 00:42:25.880]   oh the original survey yeah which is up there yes this thing so if you look if
+[00:42:25.880 --> 00:42:29.040]   you're look if you're able to look up at the board you'll see on the bottom left
+[00:42:29.040 --> 00:42:33.740]   it says like wood tie there's like a little box there that's since it's been
+[00:42:33.740 --> 00:42:38.820]   expanded over that correct okay so that's that's where the confusion was so
+[00:42:38.820 --> 00:42:43.760]   we're at zero on that mr. Holland yes you're gonna ask for a design waiver on
+[00:42:43.760 --> 00:42:50.120]   that yes please mr. Holland anything else you want tell the board I know
+[00:42:50.120 --> 00:42:54.920]   chairman having been there I'm assuming you have been there right yes yes I was
+[00:42:54.920 --> 00:43:04.040]   there once does it seem to work the items that they put back there I mean I
+[00:43:04.040 --> 00:43:08.900]   know that they're too close to the fence but it doesn't you say it doesn't seem
+[00:43:08.900 --> 00:43:14.540]   to be it doesn't a water there's not going to be any runoff onto the other
+[00:43:14.540 --> 00:43:20.860]   property no it doesn't appear so it's i'm from what i recall there's a heavy amount of trees in
+[00:43:20.860 --> 00:43:25.900]   between the the property lines that could provide some relief for any drainage concern should they
+[00:43:25.900 --> 00:43:31.820]   occur um i mean should the board act favorably possibly any condition that should any drainage
+[00:43:32.380 --> 00:43:38.780]   concerns occur maybe it should be you know um the property owner's responsibility to mitigate any of
+[00:43:38.780 --> 00:43:48.800]   of those concerns that should arise would agree that if that does absolutely does cause a problem
+[00:43:48.800 --> 00:43:53.500]   it's something that you have to deal with no not your neighbors correct thank you let me see if
+[00:43:53.500 --> 00:44:00.060]   there's any questions from the board I'll go to my left shed was a nice shed the shed conformed to
+[00:44:00.060 --> 00:44:07.080]   that deciding of the house thank you so much anybody else it kind of goes into a
+[00:44:07.080 --> 00:44:16.980]   PVC pipe where does that drink now interesting question I am unsure so I
+[00:44:16.980 --> 00:44:21.340]   cannot answer that but I can get back to this board on that
+[00:44:22.920 --> 00:44:25.060]   Anything else, Mr. Scott? No, thank you.
+[00:44:25.620 --> 00:44:27.800]   I'd just like to put it on, no electric on the side.
+[00:44:28.220 --> 00:44:28.440]   Okay.
+[00:44:30.560 --> 00:44:31.220]   How am I right?
+[00:44:31.800 --> 00:44:31.960]   Yeah.
+[00:44:32.820 --> 00:44:33.520]   Ms. Andrews.
+[00:44:33.840 --> 00:44:36.740]   Yeah, I've noticed you closed off the garage.
+[00:44:36.860 --> 00:44:37.940]   There is no longer a garage.
+[00:44:38.180 --> 00:44:39.660]   Correct, but we pulled the permit for that,
+[00:44:39.720 --> 00:44:41.580]   and that was approved, and that's closed out already.
+[00:44:41.780 --> 00:44:42.900]   Okay, thank you.
+[00:44:43.660 --> 00:44:44.480]   Ms. Testaverde.
+[00:44:44.840 --> 00:44:46.280]   I would just make a comment,
+[00:44:46.500 --> 00:44:48.360]   because this happened to me right now.
+[00:44:48.660 --> 00:44:52.000]   I have a permit for pavers, and this does happen.
+[00:44:52.720 --> 00:44:57.000]   The people that I got to install the papers said I didn't need a permit.
+[00:44:57.340 --> 00:44:57.860]   Correct.
+[00:44:58.340 --> 00:44:59.880]   So it's good to know, you know.
+[00:44:59.940 --> 00:45:00.760]   You knew better, however.
+[00:45:00.800 --> 00:45:01.360]   I knew better.
+[00:45:02.780 --> 00:45:04.340]   That was my issue as well.
+[00:45:04.520 --> 00:45:10.520]   So it was a bit disheartening, but I'm here now and just trying to make my property a better place.
+[00:45:11.440 --> 00:45:11.880]   All right.
+[00:45:15.040 --> 00:45:16.560]   Any other direct testimony?
+[00:45:17.180 --> 00:45:17.460]   No.
+[00:45:17.920 --> 00:45:18.400]   Thank you.
+[00:45:18.400 --> 00:45:19.040]   I'm going to go to public.
+[00:45:19.280 --> 00:45:20.020]   Go ahead, Mr. Clark.
+[00:45:20.020 --> 00:45:28.960]   I was just going to say, for purposes of the record, is it fair to say that if you were forced to bring this into compliance, it would constitute a hardship?
+[00:45:29.200 --> 00:45:29.940]   Does that sound right?
+[00:45:30.000 --> 00:45:30.300]   Absolutely.
+[00:45:30.640 --> 00:45:36.500]   Because both the accessory structures in the rear of the yard are on concrete.
+[00:45:37.040 --> 00:45:40.060]   It would have to be busted up, moved over, re-poured.
+[00:45:41.180 --> 00:45:43.220]   Is the shed on concrete as well?
+[00:45:43.300 --> 00:45:44.280]   It's got a little slab underneath it?
+[00:45:44.280 --> 00:45:45.460]   There's no slab there.
+[00:45:45.680 --> 00:45:45.940]   Okay.
+[00:45:45.940 --> 00:45:50.600]   It would still be a hardship because we'd have to shift everything over
+[00:45:50.600 --> 00:45:54.140]   and then redo the flooring and the landscaping.
+[00:45:55.140 --> 00:45:56.280]   Same thing with the driveway.
+[00:45:56.380 --> 00:45:57.740]   You have to bust up the driveway as well.
+[00:45:57.960 --> 00:45:59.420]   I would cry a little bit, but.
+[00:45:59.920 --> 00:46:01.960]   So it sounds like hardship variance is what.
+[00:46:02.020 --> 00:46:03.400]   A very hardship in my heart.
+[00:46:03.660 --> 00:46:03.860]   Okay.
+[00:46:04.900 --> 00:46:05.320]   All right.
+[00:46:05.360 --> 00:46:08.780]   Any other direct testimony before I have to open up a public portion on this matter?
+[00:46:09.100 --> 00:46:09.240]   Okay.
+[00:46:09.240 --> 00:46:11.560]   This is 81-2023Z.
+[00:46:12.380 --> 00:46:14.800]   The location is 218 Cindy Street.
+[00:46:15.140 --> 00:46:22.360]   This is legitimizing a jacuzzi shed and bar for setback issues.
+[00:46:22.700 --> 00:46:26.120]   If anyone wants to be heard in this matter, please stand or raise your hand at this point.
+[00:46:28.200 --> 00:46:31.740]   For the record, there's only two people in the courtroom and neither one has raised their hand.
+[00:46:31.800 --> 00:46:32.860]   I'll close the public portion.
+[00:46:33.940 --> 00:46:35.500]   Any final comments from you, ma'am?
+[00:46:35.800 --> 00:46:36.800]   No, sir. Thank you.
+[00:46:36.840 --> 00:46:37.480]   Let me just check.
+[00:46:37.880 --> 00:46:40.880]   Board members, any final questions or comments before we're going to go?
+[00:46:41.540 --> 00:46:43.800]   Nothing on Mr. Clancy, nothing.
+[00:46:43.800 --> 00:46:53.760]   it seems that you've uh established uh all the right uh explanations and what you did and why
+[00:46:53.760 --> 00:46:59.240]   i agree that it would be a hardship probably for you to do this so uh we'll see how the board uh
+[00:46:59.240 --> 00:47:05.240]   votes in favor or not would you like me to take a vote yes please okay uh board members this is uh
+[00:47:05.240 --> 00:47:12.380]   there are one two there are three c's and a design waiver so we can do them all in one right yes
+[00:47:12.380 --> 00:47:16.500]   We would vote on them as a bulk pack.
+[00:47:17.080 --> 00:47:21.120]   If someone is interested in moving this in favor of it, please do so now.
+[00:47:21.480 --> 00:47:21.700]   Izzo.
+[00:47:22.120 --> 00:47:23.060]   Izzo, beat you.
+[00:47:24.260 --> 00:47:25.900]   Testaverde is still second.
+[00:47:27.360 --> 00:47:28.460]   Roll call, please.
+[00:47:29.160 --> 00:47:29.960]   Ms. Andrews?
+[00:47:30.020 --> 00:47:30.300]   Yes.
+[00:47:30.420 --> 00:47:30.980]   Ms. Chevalier?
+[00:47:31.160 --> 00:47:31.420]   Yes.
+[00:47:31.560 --> 00:47:32.040]   Mr. Izzo?
+[00:47:32.340 --> 00:47:32.620]   Yes.
+[00:47:32.740 --> 00:47:33.380]   Mr. Scogno?
+[00:47:33.580 --> 00:47:33.860]   Yes.
+[00:47:33.960 --> 00:47:34.600]   Mr. Stoner?
+[00:47:35.260 --> 00:47:35.600]   Yes.
+[00:47:35.800 --> 00:47:36.480]   Ms. Testaverde?
+[00:47:36.880 --> 00:47:37.180]   Yes.
+[00:47:37.320 --> 00:47:37.880]   Chairman Sullivan?
+[00:47:38.460 --> 00:47:38.740]   Yes.
+[00:47:38.740 --> 00:47:44.160]   Yes, and as I said earlier on, a lot of people did these things when COVID happened.
+[00:47:44.360 --> 00:47:49.720]   They were ill-informed or non-informed, and as a result wound up coming back here.
+[00:47:50.140 --> 00:47:52.520]   But obviously you made your home livable for you and your family.
+[00:47:52.940 --> 00:47:56.260]   That's great, and any improvement to homes is better.
+[00:47:56.700 --> 00:47:58.080]   It improves your home, it improves the community.
+[00:47:58.820 --> 00:47:59.460]   Thank you.
+[00:48:00.020 --> 00:48:01.120]   Thank you so much.
+[00:48:01.120 --> 00:48:03.380]   It will be a resolution for this by our next meeting.
+[00:48:03.520 --> 00:48:04.220]   Thank you so much.
+[00:48:04.220 --> 00:48:07.960]   I appreciate the time and for all of you listening to me, and thank you again.
+[00:48:08.160 --> 00:48:12.000]   You sound like you work, and it's not your first time testifying before a board.
+[00:48:12.320 --> 00:48:18.180]   It is absolutely the first time, and I've been petrified and building out talking points since a month ago.
+[00:48:19.040 --> 00:48:20.720]   Well, you did a great job.
+[00:48:20.860 --> 00:48:21.380]   Thank you.
+[00:48:21.420 --> 00:48:25.780]   I'm a little crackly still, but I very much appreciate the time and for the consideration,
+[00:48:26.020 --> 00:48:27.260]   and hopefully everything gets approved.
+[00:48:27.580 --> 00:48:29.780]   And again, a huge thanks to all of you here.
+[00:48:29.940 --> 00:48:30.660]   Best of luck to you.
+[00:48:30.740 --> 00:48:31.140]   Thank you for appearing.
+[00:48:31.140 --> 00:48:31.540]   Thank you.
+[00:48:33.440 --> 00:48:35.260]   All right, we're going to go to the last one of the evening.
+[00:48:35.460 --> 00:48:36.540]   Nobody needs a break, right?
+[00:48:36.600 --> 00:48:37.400]   We're going to move right through.
+[00:48:38.160 --> 00:48:48.740]   80-2023Z, Michael Scarpa, this is the medium-high-density residential zone, R7, block 26028, lot 53.
+[00:48:49.100 --> 00:48:52.420]   The physical location is 177 Park Avenue in Ulbridge.
+[00:48:53.600 --> 00:49:01.040]   Applicant seeks to legitimize a 10 by 23 shed with an attached bar that was installed two foot from the rear property line where 10 is required,
+[00:49:01.220 --> 00:49:06.240]   as well as a three foot from the side yard property line where 10 is required.
+[00:49:06.360 --> 00:49:10.800]   The applicant also seeks to legitimize a 10 by 12 gazebo that was installed two foot
+[00:49:10.800 --> 00:49:13.340]   from the side property line where three is required.
+[00:49:13.660 --> 00:49:14.120]   Mr. Scarpa?
+[00:49:14.200 --> 00:49:14.500]   Yes, sir.
+[00:49:14.820 --> 00:49:15.760]   Board attorney, I'll swear you in.
+[00:49:16.860 --> 00:49:17.220]   That's it.
+[00:49:17.260 --> 00:49:17.940]   Raise your right hand.
+[00:49:18.460 --> 00:49:21.120]   Do you solemnly swear any testimony you provide before the board will be the truth and the
+[00:49:21.120 --> 00:49:21.520]   whole truth?
+[00:49:22.280 --> 00:49:22.640]   Excellent.
+[00:49:22.760 --> 00:49:25.100]   You can put your hand down and state your name for the record.
+[00:49:25.380 --> 00:49:26.000]   Michael Scarpa.
+[00:49:26.640 --> 00:49:28.100]   Okay, that's S-C-A-R-P-A.
+[00:49:28.200 --> 00:49:28.420]   Correct.
+[00:49:28.660 --> 00:49:28.960]   Thank you.
+[00:49:29.120 --> 00:49:31.740]   Mr. Scarpa, anyone else going to be testifying tonight with you?
+[00:49:31.820 --> 00:49:32.000]   No.
+[00:49:32.340 --> 00:49:32.660]   No.
+[00:49:33.660 --> 00:49:37.000]   Obviously, you just watched the previous application.
+[00:49:37.420 --> 00:49:37.720]   Yes.
+[00:49:37.820 --> 00:49:39.060]   It's somewhat similar to yours.
+[00:49:40.200 --> 00:49:41.380]   Pretty much spot on, yeah.
+[00:49:42.480 --> 00:49:43.940]   Thank you for raising your hand.
+[00:49:44.120 --> 00:49:44.360]   Yeah.
+[00:49:44.680 --> 00:49:45.220]   It's you.
+[00:49:46.740 --> 00:49:49.880]   We're going to ask you to do the same thing, to tell us the who, what, why's.
+[00:49:49.880 --> 00:49:50.280]   Okay.
+[00:49:50.720 --> 00:49:56.760]   So, from the neighborhood, been here 43 years in April, my whole life.
+[00:49:58.420 --> 00:50:05.880]   around the corner ended up around the corner from where I grew up um so um lifetime and old bridge
+[00:50:05.880 --> 00:50:14.940]   and um uh we bought the house in 16 no garage no basement so within a couple years you can imagine
+[00:50:14.940 --> 00:50:20.660]   you know I'm uh I do uh highways and bridges construction so I have a lot of tools so
+[00:50:20.660 --> 00:50:28.280]   that kind of adds up we end up getting the shed when COVID hit and uh I was working um
+[00:50:28.280 --> 00:50:34.640]   on the approach to the Holland Tunnel 14A B and C uh and there was 70 percent less cars on the road
+[00:50:34.640 --> 00:50:40.720]   on the turnpike and we were going non-stop and uh over time over time and making a lot of money
+[00:50:40.720 --> 00:50:47.360]   and uh and then you start reading like uh kids getting like depressed and like missing stuff and
+[00:50:47.360 --> 00:50:54.400]   i kind of seen it in my oldest stepdaughter and and i was like you know let's let's um build like
+[00:50:54.400 --> 00:50:59.840]   an outdoor we could watch tv outside we don't got to sit in the house we'll get some couches
+[00:51:00.480 --> 00:51:06.880]   and then it just kind of snowballed and everything was during covid and um um
+[00:51:08.080 --> 00:51:16.560]   it was it was a 10 by 16 with an attached roof and um we did the work and then the gazebo came
+[00:51:17.360 --> 00:51:23.840]   I did kind of like an outdoor kitchen without, you know, you could probably spend 150 grand on an outdoor kitchen.
+[00:51:24.800 --> 00:51:33.080]   Mine was a makeshift, you know, my immersion, and it was one foot too close to the fence.
+[00:51:33.140 --> 00:51:33.840]   I think it has to be three.
+[00:51:33.920 --> 00:51:34.340]   I was two.
+[00:51:35.100 --> 00:51:39.080]   And, of course, the shed is more than the 100 square feet.
+[00:51:39.080 --> 00:51:44.700]   So, you know, I'm asking for you guys for the variance for that as well.
+[00:51:45.480 --> 00:51:54.260]   But everything was done, you know, in that stretch of COVID where it was crazy, you know, in this country.
+[00:51:54.260 --> 00:51:57.380]   And people didn't know, you know, people wouldn't leave their house, you know.
+[00:51:58.960 --> 00:52:00.360]   We fully understand that.
+[00:52:00.400 --> 00:52:01.560]   You heard me say that before.
+[00:52:01.680 --> 00:52:01.880]   Yeah.
+[00:52:01.900 --> 00:52:07.800]   It's not the first time, you know, people have come in after that, which was, I agree with you, a very scary time.
+[00:52:07.980 --> 00:52:08.320]   Right, yeah.
+[00:52:08.340 --> 00:52:09.840]   And people were pretty much.
+[00:52:10.060 --> 00:52:11.460]   It hit my family hard as well.
+[00:52:11.580 --> 00:52:11.880]   I'm sure.
+[00:52:12.100 --> 00:52:12.280]   Yeah.
+[00:52:12.580 --> 00:52:16.760]   And they were, you know, sheltered in their home and afraid to come out.
+[00:52:17.100 --> 00:52:18.960]   So we do understand that.
+[00:52:18.960 --> 00:52:25.420]   We do have to, however, as I explained, put things on the record to justify how you did that.
+[00:52:25.640 --> 00:52:29.900]   And then we'll see if the board is in favor.
+[00:52:30.240 --> 00:52:31.780]   We need to talk to Mr. Hollihan first.
+[00:52:32.040 --> 00:52:32.220]   Okay.
+[00:52:32.400 --> 00:52:32.600]   Dan.
+[00:52:33.920 --> 00:52:34.680]   Thank you, Chairman.
+[00:52:35.380 --> 00:52:41.120]   Yeah, so the applicant is here seeking a couple of variances for structures that were previously constructed,
+[00:52:41.800 --> 00:52:50.320]   One being a gazebo 10 by 12 that was installed 2 feet from the
+[00:52:50.320 --> 00:52:54.040]   side yard property line where 3 feet is required.
+[00:52:54.040 --> 00:52:58.860]   A 10 by 23 shed with an attached bar, 2 feet from the side yard
+[00:52:58.860 --> 00:53:01.400]   property line where 10 feet is required.
+[00:53:01.400 --> 00:53:05.080]   And 3 feet from the side yard property where 10 feet is also
+[00:53:05.080 --> 00:53:06.080]   required.
+[00:53:06.080 --> 00:53:10.140]   I'll kind of let the board discuss before I make any additional
+[00:53:10.140 --> 00:53:11.520]   comments at this point.
+[00:53:11.800 --> 00:53:20.980]   um i i do maybe want to add mr um scarpa um i think the previous conversation we had when i
+[00:53:20.980 --> 00:53:26.780]   had first reviewed this i had pointed out the rear yard deck um was a construction parent ever
+[00:53:26.780 --> 00:53:38.700]   pulled for that deck no uh that was also done um i didn't i i was under the assumption and and
+[00:53:38.700 --> 00:53:45.980]   and obviously i'm wrong um but um that the the permits didn't need to be pulled for the deck
+[00:53:45.980 --> 00:53:50.300]   because it doesn't attach to the house is that is that true or false no that is well that i'm
+[00:53:50.300 --> 00:53:55.580]   going to go through all the right steps to um to make everything okay you know um just kind of for
+[00:53:55.580 --> 00:53:59.420]   the board's information although he didn't include the deck as part of the application
+[00:54:00.460 --> 00:54:07.500]   kind of based off the survey that was provided um i'm not sure the exact variance that's required
+[00:54:08.300 --> 00:54:12.220]   but i do know that there's at least a minimum seven foot required from that side yard property
+[00:54:12.220 --> 00:54:19.580]   line um where it appears to be probably somewhere around a foot so i don't know if it's maybe at
+[00:54:19.580 --> 00:54:26.300]   at this point if we want to include that in the application and this is for the deck yes the deck
+[00:54:26.300 --> 00:54:34.300]   on the right side yeah well the issue that we run into with decks is there's also a height uh
+[00:54:34.300 --> 00:54:39.900]   issue which is correct a little bit of a math problem when you uh when you're uh when you're
+[00:54:39.900 --> 00:54:44.380]   close to the side depending upon how high it is it actually dictates what the setback is if we don't
+[00:54:44.380 --> 00:54:48.780]   know exactly what that is at this point yep i don't know that it would be appropriate because
+[00:54:48.780 --> 00:54:55.420]   i just don't think we can put the correct proofs onto the record to to get there i agree so i would
+[00:54:55.420 --> 00:54:59.340]   recommend you know that it sounds like the applicant's willing to follow up with construction
+[00:54:59.340 --> 00:55:03.900]   obviously the township's aware of it you think it would be appropriate to just at this point you
+[00:55:03.900 --> 00:55:08.780]   know let him do obviously he has this application here we can certainly hear what's been proposed
+[00:55:08.780 --> 00:55:15.100]   but just direct them back maybe to construction have them tell him exactly you know what's right
+[00:55:15.100 --> 00:55:20.540]   and what's wrong and then if he needs to come back one more time to uh legitimize that if that's what
+[00:55:20.540 --> 00:55:25.740]   he wants to do i'm okay with that right yeah yeah mr scarper you understand yeah i understand if it
+[00:55:25.740 --> 00:55:32.380]   was requirements the higher they go the the it's pretty low it's one step yeah well uh again we
+[00:55:32.380 --> 00:55:37.260]   And we don't have the exact figures, so we couldn't say exactly what it would be.
+[00:55:37.800 --> 00:55:44.280]   But you would probably want to – we would put that in the record that, obviously, you're going to handle that matter.
+[00:55:44.580 --> 00:55:48.100]   I will go through every correct procedure you need me to go to and make it legitimized.
+[00:55:48.100 --> 00:55:53.640]   You're going to have to see the construction building department to figure out what you need to do, get the proper permits.
+[00:55:55.060 --> 00:55:58.360]   And we'll deal with the other matters tonight.
+[00:55:58.780 --> 00:56:01.320]   I'm assuming you're going to ask me for a vote tonight, right, on these other matters?
+[00:56:01.440 --> 00:56:02.060]   I would appreciate it.
+[00:56:02.060 --> 00:56:08.220]   okay uh so one thing at a time but okay you will we will put you on the record to say you are going
+[00:56:08.220 --> 00:56:14.700]   to handle that deck full approval but i will address it absolutely full compliance yeah all
+[00:56:14.700 --> 00:56:20.540]   right um mr uh did you have anything else mr clancy um the only thing other things i was going
+[00:56:20.540 --> 00:56:27.260]   to put as far as questions relating the proofs obviously this is a 10 by 12 gazebo is a pretty
+[00:56:27.260 --> 00:56:33.260]   good size is it on a concrete um base or is it just right on the ground right so i actually um
+[00:56:33.980 --> 00:56:38.620]   built it into the frame of the deck on one side and then footing on the other side okay so there's
+[00:56:38.620 --> 00:56:43.900]   a footing and it's also attached right so it's not it would be a hardship if if you were required
+[00:56:43.900 --> 00:56:49.580]   to remove that and relocate it to bring it into compliance if i need to move it i can move it i
+[00:56:49.580 --> 00:56:53.740]   just gotta right but it would be a hardship because you'd have to deal with a footing that
+[00:56:53.740 --> 00:56:57.840]   that you're relocating and it's attached to a deck so correct it would be a project if you were
+[00:56:57.840 --> 00:57:01.900]   trying to bring it into compliance that's what it would take right it would be difficult yeah right
+[00:57:01.900 --> 00:57:11.400]   and then um regarding the shed is that on anything it's on six uh eight footings it's on footings as
+[00:57:11.400 --> 00:57:15.800]   well right so again we're kind of in the same realm if you were forced to bring it into compliance
+[00:57:15.800 --> 00:57:20.780]   you have to dig up footings and replay it would be yeah substantial i'd pretty much have to take
+[00:57:20.780 --> 00:57:27.140]   it down all right so it sounds like c2 variants is what they'd be asking for let me see with the
+[00:57:27.140 --> 00:57:34.160]   board members have comments yes sir I'm gonna start on my left mr. Singh mr. is a good stoner
+[00:57:34.160 --> 00:57:39.740]   I have a question for you you say you in construction correct right and you're not
+[00:57:39.740 --> 00:57:49.460]   familiar with permits at all in your field of work so I built highways and bridges I'm familiar with
+[00:57:49.460 --> 00:57:59.040]   permits um it was during covid and i'm not going to lie to you like so i know things have to get
+[00:57:59.040 --> 00:58:04.760]   done a certain way and um i you know pretty much we were a part where everything was shut down
+[00:58:04.760 --> 00:58:10.360]   and i thought i could dress either dress at a later date or catch up to me and i'm sitting in
+[00:58:10.360 --> 00:58:15.880]   front of you today i'm not going to sit here and tell you i'm a 43 year old man and i'm blind to
+[00:58:15.880 --> 00:58:25.480]   world because i'd be lying to you right but i'm here now so yeah that answers your question yeah
+[00:58:25.480 --> 00:58:27.440]   - Yeah, I appreciate your honesty.
+[00:58:27.440 --> 00:58:28.280]   Thank you.
+[00:58:28.280 --> 00:58:29.260]   - Do you have anything?
+[00:58:29.260 --> 00:58:30.340]   - No question.
+[00:58:30.340 --> 00:58:31.180]   - Mr. Chevrolet?
+[00:58:31.180 --> 00:58:32.340]   - No.
+[00:58:32.340 --> 00:58:33.400]   - Mr. Sanchez.
+[00:58:33.400 --> 00:58:34.340]   - Mr. Pestaverde.
+[00:58:37.340 --> 00:58:38.300]   Anything else you want me to hear?
+[00:58:38.300 --> 00:58:39.140]   - No, sir.
+[00:58:39.140 --> 00:58:40.640]   - I have to open up a public portion of it.
+[00:58:40.640 --> 00:58:41.780]   - Okay.
+[00:58:41.780 --> 00:58:45.420]   - This is Matter 80-2023Z.
+[00:58:45.420 --> 00:58:49.400]   Location is 177 Park Avenue.
+[00:58:49.400 --> 00:58:53.340]   This is for legitimizing a gazebo, a shed,
+[00:58:53.340 --> 00:58:58.700]   a deck that's going to be handled in the near future absolutely legitimize that it's not being
+[00:58:58.700 --> 00:59:04.860]   legitimized by this action can i say something um say whatever you want yeah actually so the um
+[00:59:05.900 --> 00:59:10.700]   building department knows about the deck and they i've already had conversations with kevin
+[00:59:10.700 --> 00:59:13.900]   and he's going to go through it and if i'm out of compliance he either gets fixed or gets ripped out
+[00:59:13.900 --> 00:59:18.380]   so yeah thank you for putting that on the record yeah i'm glad that you've already undertaken that
+[00:59:19.820 --> 00:59:26.060]   okay um public anyone in the public want to be heard in this matter
+[00:59:28.060 --> 00:59:30.940]   okay there's only one person in the room other than the applicant and
+[00:59:31.980 --> 00:59:38.540]   they have not come forward i'll close close thank you i'll close the public portion
+[00:59:43.100 --> 00:59:44.760]   $10 I gave her before we really paid her.
+[00:59:47.260 --> 00:59:47.840]   All right.
+[00:59:48.000 --> 00:59:49.520]   Final comments from the board or questions?
+[00:59:50.060 --> 00:59:50.380]   Yes, sir.
+[00:59:50.520 --> 00:59:50.740]   All right.
+[00:59:50.740 --> 00:59:55.420]   This would be a C2 hardship for the gazebo, the shed, and just the gazebo and the shed.
+[00:59:56.140 --> 00:59:56.940]   Am I correct?
+[00:59:57.720 --> 00:59:57.920]   Yeah.
+[00:59:58.340 --> 00:59:58.700]   Yeah.
+[00:59:58.820 --> 00:59:59.900]   And there's three variances.
+[01:00:00.240 --> 01:00:04.560]   There's the – on the shed, there's two of them because we also have a rear.
+[01:00:04.680 --> 01:00:05.500]   So side setback.
+[01:00:05.520 --> 01:00:06.000]   Rear and side.
+[01:00:06.000 --> 01:00:06.360]   Yeah.
+[01:00:06.560 --> 01:00:07.760]   Ten feet on each.
+[01:00:07.880 --> 01:00:09.260]   Two foot proposed for the side.
+[01:00:09.640 --> 01:00:11.580]   Three foot proposed for the rear.
+[01:00:12.000 --> 01:00:14.180]   And the gazebo only has the one variance.
+[01:00:14.360 --> 01:00:15.420]   Three foot is what's required there.
+[01:00:15.480 --> 01:00:16.040]   He's a little short.
+[01:00:16.400 --> 01:00:17.300]   Two foot is what's proposed.
+[01:00:18.860 --> 01:00:20.200]   Board members, you've heard that.
+[01:00:20.360 --> 01:00:21.360]   Is someone interested in moving?
+[01:00:21.420 --> 01:00:22.780]   Motion to approve, Scogno.
+[01:00:23.360 --> 01:00:24.420]   Second, Testaverde.
+[01:00:24.800 --> 01:00:25.580]   Still second.
+[01:00:25.880 --> 01:00:26.960]   Yeah, that's life.
+[01:00:28.220 --> 01:00:29.240]   Roll call, please.
+[01:00:30.260 --> 01:00:31.260]   Ms. Andrews?
+[01:00:31.660 --> 01:00:31.980]   Yes.
+[01:00:32.080 --> 01:00:32.640]   Ms. Chevalier?
+[01:00:32.940 --> 01:00:33.160]   Yes.
+[01:00:33.420 --> 01:00:33.940]   Mr. Izzo?
+[01:00:34.280 --> 01:00:34.540]   Yes.
+[01:00:34.680 --> 01:00:35.320]   Mr. Scogno?
+[01:00:35.380 --> 01:00:35.640]   Yes.
+[01:00:35.800 --> 01:00:36.400]   Mr. Stoner?
+[01:00:37.060 --> 01:00:38.340]   So, Mr. Scarborough, right here.
+[01:00:38.520 --> 01:00:38.880]   That's right.
+[01:00:38.880 --> 01:00:41.180]   You know, it's easy to ask for permission.
+[01:00:41.740 --> 01:00:42.700]   and ask for forgiveness.
+[01:00:43.480 --> 01:00:45.700]   But since you're being honest, my answer is yes.
+[01:00:45.900 --> 01:00:46.400]   Thank you, sir.
+[01:00:47.820 --> 01:00:48.740]   Ms. Testaverde?
+[01:00:49.520 --> 01:00:49.960]   Yes.
+[01:00:50.200 --> 01:00:50.780]   Chairman Sullivan?
+[01:00:51.420 --> 01:00:51.740]   Yes.
+[01:00:52.280 --> 01:00:58.260]   Again, we heard many of these, and people tried to do the best for their families they could
+[01:00:58.260 --> 01:00:59.400]   at that particular time.
+[01:01:00.440 --> 01:01:02.920]   Whether or not they thought about permits at the time, they probably didn't.
+[01:01:02.980 --> 01:01:04.440]   They probably had a lot of other things on their mind.
+[01:01:04.440 --> 01:01:10.300]   But I'm glad you came forward, and make sure you get the deck matter and all your permits.
+[01:01:10.600 --> 01:01:11.000]   Absolutely.
+[01:01:11.480 --> 01:01:15.080]   and best of luck thank you so much thank you to everybody on the board i really appreciate you
+[01:01:15.080 --> 01:01:20.360]   guys thank you all right there'll be a resolution by the next meeting i'm sorry the resolution will
+[01:01:20.360 --> 01:01:26.760]   be drawn up by the next meeting which authorizes it gotcha okay mr escarpa when you get that
+[01:01:26.760 --> 01:01:31.320]   resolution keep in mind you have to refile zoning permits for the construction office so
+[01:01:31.880 --> 01:01:35.880]   if you come in the office and pick up a copy of it come step by my office we'll talk
+[01:01:35.880 --> 01:01:39.800]   appreciate it okay once again thank you very much thank you so much i appreciate it good night
+[01:01:41.480 --> 01:01:50.300]   general public comments uh other than if you're going to say anything we don't have any tonight
+[01:01:50.300 --> 01:02:02.420]   right okay okay people here that's okay we like an audience okay all right so there are there is
+[01:02:02.420 --> 01:02:06.460]   no one here in the public tonight for any general public comments i would ask attorney anything you
+[01:02:06.460 --> 01:02:10.100]   want to advise the board of at this point no we'll have resolutions for the next meeting for the
+[01:02:10.100 --> 01:02:16.080]   applications for tonight. Okay Maureen our next application our next meeting is? Our next meeting is
+[01:02:16.080 --> 01:02:25.560]   what month are we in March? April 8th. April 8th that's and I believe that's a Monday correct?
+[01:02:26.380 --> 01:02:32.100]   Yes it is. Okay so it will not be the first Thursday it will be the I guess that's the
+[01:02:32.100 --> 01:02:46.100]   second Monday. April 8th. April 8th. Monday evening. Yes. All right. Any other comments from the board? Anybody want to put anything on the record? Okay. I'll ask for an adjournment. Someone want to move it?
+[01:02:48.100 --> 01:02:58.100]   That's the very second. Second again. All in favor signify by saying aye. Aye. Any opposed? We stand adjourned.
+[01:03:02.100 --> 01:03:32.080]   Thank you.
+[01:03:32.100 --> 01:04:02.080]   Thank you.
+[01:04:02.100 --> 01:04:03.760]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Zoning Board Meeting March 21st, 2024/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Zoning Board Meeting March 21st, 2024/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   907.85 ms
+whisper_print_timings:     fallbacks =   2 p /   5 h
+whisper_print_timings:      mel time =  1218.17 ms
+whisper_print_timings:   sample time = 18091.22 ms / 68864 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 98589.48 ms /   141 runs (   699.22 ms per run)
+whisper_print_timings:   decode time =   749.56 ms /   195 runs (     3.84 ms per run)
+whisper_print_timings:   batchd time = 58489.37 ms / 68383 runs (     0.86 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 178455.92 ms
+ggml_metal_free: deallocating

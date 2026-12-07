@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Minutes, Zoning Board Meeting of 2024-01-18
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/30c84b1d-8cca-4adf-a58d-a68d08c8917f/2024-01-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline) (5 pages)
+- **Video transcript of this meeting:** [2024-01-18 Zoning Board Meeting - Transcript](2024-01-18%20Zoning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
