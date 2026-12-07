@@ -1,6 +1,7 @@
 # Planning Board: Minutes, Planning Board Meeting of 2023-07-27
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/45e90ef4-43f3-43ae-9953-b9e9cd772bf0/2023-07-27_Planning_Board_Meeting_Minutes.pdf?disposition=inline) (3 pages)
+- **Video transcript of this meeting:** [2023-07-27 Planning Board Meeting - Transcript](2023-07-27%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

@@ -195,14 +195,16 @@ Mentioned at 3 meetings.
 - **2024-01-25** [Planning Board Reorganization Meeting](2024/2024-01-25%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:28:23](https://youtu.be/2nUbiBZIssw?t=1703), Planning Board Chair Barbara Cannon: "…Okay. Okay, now we have application 49-2023P, Kennedy International, HHFT, Urban Renewal, LLC, for major preliminary and final site plan. Good evening.…"
 
 ## #45-2023P
-Mentioned at 1 meeting.
+Mentioned at 2 meetings.
 
 - **2024-04-25** [Planning Board Meeting](2024/2024-04-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:19](https://youtu.be/fRmELYjgt4Q?t=319), Planning Board Chair Barbara Cannon: "…Yes. Resolution 45-2023-P, St. Mary and Archangel Raphael Coptic Orthodox Church Preliminary and Final Major Site Plan. Do I have a motion?…"
+- **2023-12-14** [Planning Board Meeting](2023/2023-12-14%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:11:31](https://youtu.be/aez8zqga67A?t=691), Planning Board Chair Barbara Cannon: "…- Okay, so we're onto our one and only application, 45-2023P, St. Mary and Archangel Raphael Coptic Orthodox Church. Major preliminary and final site plan with D-variance.…"
 
 ## #35-2023P
-Mentioned at 1 meeting.
+Mentioned at 2 meetings.
 
 - **2024-04-25** [Planning Board Meeting](2024/2024-04-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:50](https://youtu.be/fRmELYjgt4Q?t=350), Planning Board Chair Barbara Cannon: "…Yes. Okay, under applications, 35-2023 PLE Development Group LLC has been adjourned to date to be announced with further notice.…"
+- **2023-09-28** [Planning Board Meeting](2023/2023-09-28%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:56](https://youtu.be/F3KSxyGVDD4?t=356), Planning Board Chairman Dean Marucci: "…things, but the first thing on the agenda is a completeness waiver, and that is number 35-2023-P for LE Development Group, LLC, and it's a major preliminary and final site plan with c variances…"
 
 ## #32-2023P
 Mentioned at 1 meeting.
@@ -210,24 +212,81 @@ Mentioned at 1 meeting.
 - **2025-04-24** [Planning Board Meeting](2025/2025-04-24%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:04:43](https://youtu.be/KrjNEeXlI2M?t=283), Planning Board Chairman Edward Lauer: "…Okay, next we have resolutions. Resolution 32-2023P, Stanton Construction Corporation. We have any questions about that?…"
 
 ## #20-2023P
-Mentioned at 1 meeting.
+Mentioned at 4 meetings.
 
 - **2024-01-25** [Planning Board Reorganization Meeting](2024/2024-01-25%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:21:43](https://youtu.be/2nUbiBZIssw?t=1303), Planning Board Chair Barbara Cannon: "…And Chairwoman Kenton? Yes. Okay. And we have resolutions, 20-2023P 341 Route 34 LLC, Preliminary and Final Major Site Plan.…"
+- **2023-10-26** [Planning Board Meeting](2023/2023-10-26%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:34:15](https://youtu.be/wfGukLK_4gE?t=2055), Planning Board Chair Barbara Cannon: "…Okay, the next application is 20-2023P 341 Route 34 LLC Centerstone, major preliminary THE FINAL SITE PLAN WITH SEA VARIANCES.…"
+- **2023-09-28** [Planning Board Meeting](2023/2023-09-28%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:13:59](https://youtu.be/F3KSxyGVDD4?t=839), Planning Board Attorney Joseph Sordillo: "…s on that application but I do have to legally make an announcement that on the application number 20-2023p the 341 route 34 LLC centerstone application that is being adjourned this evening is being rescheduled to the October 2…"
+- **2023-08-24** [Planning Board Meeting](2023/2023-08-24%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:08:19](https://youtu.be/xcLXpG-_bKw?t=499), Planning Board Chairman Dean Marucci: "…and that's application 20-2023p 341 route 34 llc center stone and it's a major preliminary final site plan with c variants attorney so we have an attor…"
+
+## #17-2023P
+Mentioned at 1 meeting.
+
+- **2023-12-14** [Planning Board Meeting](2023/2023-12-14%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:10:00](https://youtu.be/aez8zqga67A?t=600), Planning Board Chair Barbara Cannon: "…All right. The next is a completeness waiver. This is for 17-2023P, Northwood Manor of Old Bridge, LLC. And so what is this involved?…"
+
+## #13-2023P
+Mentioned at 4 meetings.
+
+- **2023-09-28** [Planning Board Meeting](2023/2023-09-28%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:11:39](https://youtu.be/F3KSxyGVDD4?t=699), Planning Board Attorney Joseph Sordillo: "…t year, we adopted a resolution on the Seaman Brothers Marketplace application, application number 13-2023P. this was the application for allowing a restaurant in the existing retail structure there in that resolution there was…"
+- **2023-07-27** [Planning Board Meeting](2023/2023-07-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:07:08](https://youtu.be/BZAbe7wFsfY?t=428), Planning Board Member Edward Lauer: "…Second resolution, 13-2023P, Seaman Brothers Major Preliminary and Final Site Plan with a C variance. Do I have a motion?…"
+- **2023-05-25** [Planning Board Meeting](2023/2023-05-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:17:03](https://youtu.be/T5xwhMImj0o?t=1023) (+1 more mention), Planning Board Chairman Dean Marucci: "…up and we'll move on to our first and only application of the evening which is 13-2023P seaman brothers marketplace and that is a major i'm sorry sorry ah jumping ahead thank you so we move on to the complet…"
+- **2023-03-23** [Planning Board Meeting](2023/2023-03-23%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:15:01](https://youtu.be/0zRv2WaPzoY?t=901), Planning Board Chairman Dean Marucci: "…nal housekeeping um we're going to move on to uh a completeness waiver which is application 13-2023p semen brothers and it's the marketplace major preliminary final site plan with c variances good evening Yes. They could…"
+
+## #4-2023P
+Mentioned at 2 meetings.
+
+- **2023-08-24** [Planning Board Meeting](2023/2023-08-24%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:13:25](https://youtu.be/xcLXpG-_bKw?t=805), Planning Board Chairman Dean Marucci: "…ove on to our first and only application on the agenda this evening and that is 04-2023p for elite marble and tiles llc and it's a major preliminary final site…"
+- **2023-07-27** [Planning Board Meeting](2023/2023-07-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:10:33](https://youtu.be/BZAbe7wFsfY?t=633), Planning Board Member Edward Lauer: "…Okay, the second application is 04-2023P, Elite, Marble, and Tiles, LLC, Major Preliminary and Final Site Plan with C-Variance. This will be continued until Aug…"
+
+## #56-2022P
+Mentioned at 1 meeting.
+
+- **2023-01-26** [Planning Board Reorganization Meeting](2023/2023-01-26%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:40:34](https://youtu.be/vZfxEwAAp0o?t=2434), Zoning Officer Daniel Holihan: "…. Mr. McIsaac? Yes. Mr. Brennan? Yes. And Ms. Cannon? Yes. And this last one is 56-2022P SIGMI ABM. Do you have a motion? I'll move it. Second? I'll second it. Second. Low call, please.…"
+
+## #48-2022P
+Mentioned at 1 meeting.
+
+- **2023-03-23** [Planning Board Meeting](2023/2023-03-23%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:14:31](https://youtu.be/0zRv2WaPzoY?t=871), Planning Board Chairman Dean Marucci: "…Mr. Petty? Yes. Chair Marucci? Yes. And the second resolution of application is application 48-2022P, Mars Habitat for Humanity, Major Preliminary and Final Subdivision, and Major Preliminary and Final Site Plan. I'll mo…"
+
+## #47-2022P
+Mentioned at 2 meetings.
+
+- **2023-07-27** [Planning Board Meeting](2023/2023-07-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:28](https://youtu.be/BZAbe7wFsfY?t=388), Planning Board Member Edward Lauer: "…McIsaac? Yes. Chairman Lauer? Okay. We have two resolutions. First resolution, 47-2022P, new private restaurant properties LLC, major preliminary and final site plan with C variants. Do I have a motion? Move…"
+- **2023-04-27** [Planning Board Meeting](2023/2023-04-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:40:13](https://youtu.be/ujEJtuaL2ok?t=2413), Planning Board Chairman Dean Marucci: "…e agenda, we move on to our first and only application this evening. And that's 47-2022P, New Private Restaurant Properties, LLC. And it's the Outback. And it's for major preliminary and final site plans with…"
+
+## #37-2022P
+Mentioned at 1 meeting.
+
+- **2023-01-26** [Planning Board Reorganization Meeting](2023/2023-01-26%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:40:08](https://youtu.be/vZfxEwAAp0o?t=2408), Planning Board Vice Chair Barbara Cannon: "…abstain. I don't think I was at that meeting. Okay, and then the second one is 37-2022P Segme range. Do we have a motion from someone that was there? Move it.…"
 
 ## #13-2022P
-Mentioned at 3 meetings.
+Mentioned at 4 meetings.
 
 - **2025-07-24** [Planning Board Meeting](2025/2025-07-24%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:28](https://youtu.be/hJYJdYt3EPk?t=388), Planning Board Chairman Edward Lauer: "…Yes. Okay. We have resolutions. The first one is 13-2022P. MBM at Olbridge SPE Phase 1, LLC. Can I get a motion?…"
 - **2025-04-29** [Special Planning Board Meeting](2025/2025-04-29%20Special%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:04:28](https://youtu.be/xak_dPz0txQ?t=268), Planning Board Chairman Edward Lauer: "…Application 13-2022P, MBM at Old Bridge SBE, Phase 1, LLC, Amended General Development Plan, represented by Irina Elgart. Hi. Good evening.…"
 - **2025-03-27** [Planning Board Meeting](2025/2025-03-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:13:00](https://youtu.be/dfExU3VEqFA?t=780), Planning Board Chairman Edward Lauer: "…Chairman Lauer. Yes. Okay. Next, we have applications 13-2022P. MBM at Old Bridge is asking for a continuance tonight to a new date, which we haven't established yet.…"
+- **2023-07-27** [Planning Board Meeting](2023/2023-07-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:09:42](https://youtu.be/BZAbe7wFsfY?t=582), Planning Board Member Edward Lauer: "…Okay, we have two applications that looks like they won't be heard tonight application 13-2022 P MBM at old bridge SPE phase 1 LLC amended general development plan will be adjourned till September 28-23…"
 
 ## #12-2022P
-Mentioned at 4 meetings.
+Mentioned at 6 meetings.
 
 - **2025-07-24** [Planning Board Meeting](2025/2025-07-24%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:58](https://youtu.be/hJYJdYt3EPk?t=418), Planning Board Chairman Edward Lauer: "…yes mr ferrara yes and chairman lauer yes okay number two uh 12-2022p alferi at old bridge second…"
 - **2025-05-19** [Planning Board Meeting](2025/2025-05-19%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:24:41](https://youtu.be/sodaokoqR_4?t=1481), Planning Board Chairman Edward Lauer: "…Okay, next, we have an application tonight, 12-2022P, Alferi O'Bridge Associates, LLC, Major Preliminary Subdivision, Major Preliminary Site Plan with a C Variance, represe…"
 - **2025-01-23** [Planning Board Meeting](2025/2025-01-23%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:20:34](https://youtu.be/fclqlYvKAc8?t=1234), Planning Board Attorney Joseph Sordillo: "…mr chairman if i may uh the next thing on the uh agenda is the applications The application number 12-2022P, Alferi-Old Bridge Associates, LLC. I will note that the application has been filed. This is in connection with the set…"
 - **2024-11-14** [Planning Board Meeting](2024/2024-11-14%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:20:43](https://youtu.be/ab4aNkt5Jd0?t=1243), Planning Board Vice Chairman Edward Lauer: "…Okay, next for discussion is 12-2022P Alferi Old Bridge Association LLC Application Scheduling.…"
+- **2023-04-27** [Planning Board Meeting](2023/2023-04-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:07:52](https://youtu.be/ujEJtuaL2ok?t=472), Zoning Officer Daniel Holihan: "…. Mr. Petty? Yes. Ms. Macella? Yes. And Chair Marucci? Yes. And number three is number 12-2022P, Alferi, Old Bridge Associates, LLC, Legal Counsel for Appeal. Can I get a motion? I move it by Mr. Lenning and a secon…"
+- **2023-01-26** [Planning Board Reorganization Meeting](2023/2023-01-26%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:39:09](https://youtu.be/vZfxEwAAp0o?t=2349), Planning Board Vice Chair Barbara Cannon: "…So we have these resolutions. The first one is 12-2022P Alferi, and these are the resolutions installed on the action taken by the Planning Board.…"
+
+## #44-2021P
+Mentioned at 1 meeting.
+
+- **2023-10-26** [Planning Board Meeting](2023/2023-10-26%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:09:26](https://youtu.be/wfGukLK_4gE?t=566), Planning Board Chair Barbara Cannon: "…s on tonight, and I'm going to switch the order because we're going to take the application 44-2021P, BOE Route 9, Land, LLC, Segby, Old Ridge, DC, LLC, because this is an application that's been approved, but it's just…"
+
+## #43-2021P
+Mentioned at 2 meetings.
+
+- **2023-03-23** [Planning Board Meeting](2023/2023-03-23%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:14:03](https://youtu.be/0zRv2WaPzoY?t=843), Planning Board Chairman Dean Marucci: "…Okay, then we move on to resolutions of applications. and the first is 43-2021p and it's woodhaven village inc major preliminary and final site plan and do I have a motion for that I'll move it I'll…"
+- **2023-01-26** [Planning Board Reorganization Meeting](2023/2023-01-26%20Planning%20Board%20Reorganization%20Meeting%20-%20Transcript.md) at [00:42:53](https://youtu.be/vZfxEwAAp0o?t=2573), Planning Board Vice Chair Barbara Cannon: "…Okay, we have application. You ready? application 43-2021 p woodhaven village incorporated for major preliminary site plan certified complete 217-2021 expiration date 3-31-2023…"
 
 ## #42-2021P
 Mentioned at 2 meetings.
@@ -235,10 +294,22 @@ Mentioned at 2 meetings.
 - **2024-05-23** [Virtual Planning Board Meeting](2024/2024-05-23%20Virtual%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:02](https://youtu.be/P1H_lRF5Qz0?t=362), Planning Board Chair Barbara Cannon: "…- Okay, we have, we had a roll call, right? Okay, the first, we have Resolution 42-2021P, Segme, Fairway Lane Property, LLC, Amended Preliminary, and Final Major Site Plan, 77-2023P, Woodhaven, oh, we're goin…"
 - **2024-04-25** [Planning Board Meeting](2024/2024-04-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:06:39](https://youtu.be/fRmELYjgt4Q?t=399), Planning Board Chair Barbara Cannon: "…Yes. Okay, and the application on for tonight is 42-2021 PA, Segme, LLC, Glenwood Country Club, amended major preliminary and final site plan, certified complete 4-5-24, and the e…"
 
+## #35-2021P
+Mentioned at 2 meetings.
+
+- **2023-04-27** [Planning Board Meeting](2023/2023-04-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:07:43](https://youtu.be/ujEJtuaL2ok?t=463), Planning Board Chairman Dean Marucci: "…Okay, number two is number 35-2021P G&A Investments, LLC, with a minor subdivision with a C variance. And if I can get a motion.…"
+- **2023-03-23** [Planning Board Meeting](2023/2023-03-23%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:20:14](https://youtu.be/0zRv2WaPzoY?t=1214), Planning Board Chairman Dean Marucci: "…on for this evening, and the first was adjourned. So the second application is 35-2021P, GNA Investments, LLC, for a minor subdivision with C variances.…"
+
 ## #69-2020P
-Mentioned at 1 meeting.
+Mentioned at 2 meetings.
 
 - **2024-06-27** [Planning Board Meeting](2024/2024-06-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:05:32](https://youtu.be/nGZjv_Fs05A?t=332), Planning Board Chair Barbara Cannon: "…Under resolutions, we have 69-2020P Oak 18 LLC, extension of time.…"
+- **2023-04-27** [Planning Board Meeting](2023/2023-04-27%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:07:16](https://youtu.be/ujEJtuaL2ok?t=436), Planning Board Chairman Dean Marucci: "…Okay, first is Resolution 69-2020P, Oak 18, LLC, for an extension of time. And if I could get a motion on that. I'll move it.…"
+
+## #23-2019P
+Mentioned at 1 meeting.
+
+- **2023-05-25** [Planning Board Meeting](2023/2023-05-25%20Planning%20Board%20Meeting%20-%20Transcript.md) at [00:07:20](https://youtu.be/T5xwhMImj0o?t=440), Planning Board Chairman Dean Marucci: "…Yes. Okay, now we move on to resolution number 23-2019P, Vista at Old Bridge, LP, extension of approval. And if I could ask for a motion on that.…"
 
 ## #37-2004P
 Mentioned at 1 meeting.

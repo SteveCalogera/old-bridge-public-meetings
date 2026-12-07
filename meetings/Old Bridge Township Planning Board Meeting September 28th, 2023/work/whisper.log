@@ -1,0 +1,377 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.058 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.013 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.068 sec (max single = 0.068 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Planning Board Meeting September 28th, 2023/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Planning Board Meeting September 28th, 2023/work/audio.wav' (23743054 samples, 1483.9 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.720]   Okay, everybody, it's now 7.30, and I'd like to call to order this evening's
+[00:04:29.720 --> 00:04:32.740]   Township of Aldbridge Planning Board regular meeting for
+[00:04:32.740 --> 00:04:43.280]   it's so nice I said it twice for this evening September 28th 2023 and if we could all rise to
+[00:04:43.280 --> 00:04:52.240]   salute the flag. I pledge allegiance to the flag of the United States of America and to the republic
+[00:04:52.240 --> 00:04:59.060]   in which it stands one nation under God indivisible with liberty and justice for all.
+[00:04:59.720 --> 00:05:05.880]   Okay, and I'd like to remind everybody we're televised for the duration of the meeting
+[00:05:05.880 --> 00:05:13.860]   up until 10 o'clock this evening, which I don't think it's going to go that long.
+[00:05:13.860 --> 00:05:17.580]   Adequate notice of the meeting of the Old Bridge Township Planning Board has been provided
+[00:05:17.580 --> 00:05:22.220]   in accordance with the Open Public Meetings Act at least 48 hours prior to the commencement
+[00:05:22.220 --> 00:05:26.320]   of the meeting by prominently posting the municipal complex and announcement given the
+[00:05:26.320 --> 00:05:29.380]   the time, date, location, and agenda of this meeting,
+[00:05:29.380 --> 00:05:31.660]   mailing such announcement to the Home News Tribune,
+[00:05:31.660 --> 00:05:35.620]   and filing such copy announcement with the municipal clerk.
+[00:05:35.620 --> 00:05:39.900]   Ms. Cannon? Here. Mr. Lenning? Here.
+[00:05:39.900 --> 00:05:42.640]   Mr. Amakis? Here. Mr. De Palma? Here.
+[00:05:42.640 --> 00:05:45.200]   Mr. Lauer? Here. Mr. Renna? Here.
+[00:05:45.200 --> 00:05:50.880]   Mr. Petty? Ms. Macella? Here.
+[00:05:50.880 --> 00:05:53.680]   Mr. McIsaac? Here. Mr. Brennan? Here.
+[00:05:53.680 --> 00:05:56.160]   And Chairman Marucci? Here.
+[00:05:56.320 --> 00:06:04.360]   Okay, initially we had two applications on the agenda, the first being MDM at Old Bridge
+[00:06:04.360 --> 00:06:09.880]   and the second 341 Route 34, and those both have been adjourned.
+[00:06:09.880 --> 00:06:15.480]   So the only thing, well, there are two things, but the first thing on the agenda is a completeness
+[00:06:15.480 --> 00:06:21.780]   waiver, and that is number 35-2023-P for LE Development Group, LLC, and it's a major
+[00:06:21.780 --> 00:06:26.100]   preliminary and final site plan with c variances
+[00:06:29.780 --> 00:06:33.220]   good evening chairman members of the board Dante Alfieri on behalf of the
+[00:06:33.220 --> 00:06:37.200]   applicant I'm glad all of you decided to come out for this simple hopefully
+[00:06:37.200 --> 00:06:41.760]   simple item we are here seeking a few waiver items with regards to our
+[00:06:41.760 --> 00:06:45.600]   application this application was previously proved back and I believe in
+[00:06:45.600 --> 00:06:50.460]   2018 and we're here seeking what we will be here before the board seeking an
+[00:06:50.460 --> 00:06:57.100]   amended site plan approval and I don't know if you want me to go through the
+[00:06:57.100 --> 00:07:07.900]   list or but if you may recall this application was approved in 2018 after a
+[00:07:07.900 --> 00:07:14.780]   number of public hearings and it was for a commercial development for roughly
+[00:07:14.780 --> 00:07:24.300]   34,000 square feet. Now the applicant is coming back with a modification. They have reduced the
+[00:07:24.300 --> 00:07:33.240]   number of retail square footage. It's come down to approximately 15,500 square feet and they would
+[00:07:33.240 --> 00:07:42.420]   like to add 46 apartments on top of the retail use. So they're requesting waiver from the
+[00:07:42.420 --> 00:07:50.080]   environmental impact aquifer recharge name of all streets location of existing wooded areas
+[00:07:50.080 --> 00:07:58.640]   and the generalized size and type of predominant trees and tree permit plan my recommendation to
+[00:07:58.640 --> 00:08:05.400]   the board is that we waive the name of all streets actually that is not applicable because they're
+[00:08:05.400 --> 00:08:14.760]   adding new streets partially waiving item 40c and 52 which relates to the
+[00:08:14.760 --> 00:08:20.100]   trees because in the past two we have allowed developers to proceed at least
+[00:08:20.100 --> 00:08:25.120]   for completeness part and they could address that should the board act
+[00:08:25.120 --> 00:08:30.460]   favorably then they can address that during compliance stage however I
+[00:08:30.460 --> 00:08:38.420]   I recommend the board does not waive the environmental impact and the aquifer recharge assessment.
+[00:08:38.420 --> 00:08:45.500]   This was provided at the original application completeness part of it.
+[00:08:45.600 --> 00:08:49.920]   I am asking for an update because it's five years since the approval.
+[00:08:50.560 --> 00:08:59.420]   And we did have two pre-application meetings with the developer where we had indicated that we would require updates on the environmental.
+[00:08:59.780 --> 00:09:03.620]   So I would recommend denying those two waivers.
+[00:09:04.100 --> 00:09:04.380]   Okay.
+[00:09:06.140 --> 00:09:07.020]   Anything else, Gina?
+[00:09:07.680 --> 00:09:08.300]   Nope, that's it.
+[00:09:08.420 --> 00:09:08.620]   Okay.
+[00:09:09.280 --> 00:09:11.400]   Do we have any questions from the board members?
+[00:09:12.240 --> 00:09:13.140]   Yes, one question.
+[00:09:14.400 --> 00:09:15.780]   Location, where is it?
+[00:09:17.040 --> 00:09:17.600]   Which location?
+[00:09:17.600 --> 00:09:18.080]   Across the street.
+[00:09:18.420 --> 00:09:19.180]   City address?
+[00:09:19.740 --> 00:09:23.060]   It's across the street from the town hall.
+[00:09:23.200 --> 00:09:29.180]   So it's the intersection, the north, wait, let me orient myself, southeast.
+[00:09:29.780 --> 00:09:37.860]   a quadrant of the intersection of cotrell and 516. diagonal yeah from the okay yes so diagonally
+[00:09:37.860 --> 00:09:44.980]   opposite from the municipal complex opposite to cotrell farms okay okay thank you anyone else
+[00:09:46.020 --> 00:09:53.220]   okay mr lauer uh veen uh could you tell me um are apartments allowed in that yes they are
+[00:09:53.220 --> 00:09:59.460]   and that is why they are in front of the planning board thank you mayor anything
+[00:09:59.780 --> 00:10:08.520]   Okay, and I'm in agreement, you know, on the aquifer and the environmental, so does that
+[00:10:08.520 --> 00:10:09.620]   complete your testimony?
+[00:10:09.620 --> 00:10:10.620]   Anything else?
+[00:10:10.620 --> 00:10:11.620]   Yes, nothing to add.
+[00:10:11.620 --> 00:10:12.620]   Okay.
+[00:10:12.620 --> 00:10:21.120]   I have a speech written, if you want, to make it.
+[00:10:21.120 --> 00:10:26.740]   All right, so with that, we will, there's no public portion when we have a completeness
+[00:10:26.740 --> 00:10:28.620]   waiver, so we'll put it to a vote.
+[00:10:28.620 --> 00:10:31.560]   Yeah, Mr. Chairman, if I may, I'll just do a quick summary.
+[00:10:31.560 --> 00:10:41.440]   A vote in favor will be a vote to waive item 39D and for a temporary waiver of 40C and
+[00:10:41.440 --> 00:10:47.380]   52, which those would be required if approval is granted on the underlying application required
+[00:10:47.380 --> 00:10:52.000]   at the time of filing final compliance review after the approval.
+[00:10:52.000 --> 00:10:53.000]   Okay.
+[00:10:53.000 --> 00:10:54.000]   Very good.
+[00:10:54.000 --> 00:10:55.000]   Okay.
+[00:10:55.000 --> 00:10:56.000]   So, do I have a motion?
+[00:10:56.000 --> 00:10:57.000]   I'll move it.
+[00:10:57.000 --> 00:11:22.680]   I'll move it. Mr. Lenning and a second? I'll second it. Mr. Renna. Ms. Cannon? Yes. Mr. Lenning? Yes. Mr. Amagas? Yes. Mr. De Palma? Yes. Mr. Lauer? Yes. Mr. Renna? Yes. Mr. Petty? Absent. Ms. Macella? Yes. And Chairman Marucci? Yes. Thank you, Chairman. Thank you. Members of the Board, we appreciate your time tonight. Thank you.
+[00:11:26.620 --> 00:11:39.520]   Okay, now next up, we, Veena and Joe, had a discussion, and we're going to add into the agenda a correction to a previous resolution that we need to make, and I'm going to pass that off to Joe and let him.
+[00:11:39.520 --> 00:11:57.220]   Thank you, Mr. Chairman. Yes, if the board recalls back in July of 20, the July 27th board meeting this past year, we adopted a resolution on the Seaman Brothers Marketplace application, application number 13-2023P.
+[00:11:57.220 --> 00:12:05.220]   this was the application for allowing a restaurant in the existing retail structure there in that
+[00:12:05.220 --> 00:12:10.040]   resolution there was a condition that the which was a carryover from a prior resolution it just
+[00:12:10.040 --> 00:12:14.700]   wasn't caught prior to adoption that they enter into a redevelopment agreement with the township
+[00:12:14.700 --> 00:12:23.180]   that's not applicable for this property so I would ask if the board would consider adopting a motion
+[00:12:23.180 --> 00:12:27.520]   to correct that resolution, to remove that one condition from the resolution
+[00:12:27.520 --> 00:12:29.980]   so that they can complete their compliance review.
+[00:12:31.220 --> 00:12:35.680]   So a motion in favor of it would be to correct the resolution
+[00:12:35.680 --> 00:12:40.560]   by removing that one condition with regard to the required agreement
+[00:12:40.560 --> 00:12:41.940]   that was previously adopted.
+[00:12:42.860 --> 00:12:43.020]   Okay.
+[00:12:43.400 --> 00:12:44.120]   Joe, if I may.
+[00:12:44.620 --> 00:12:45.300]   Joe, if I may.
+[00:12:45.300 --> 00:12:49.640]   So board members, I'm sorry for the last-minute addition,
+[00:12:50.000 --> 00:12:52.100]   but I received the plans for compliance.
+[00:12:52.860 --> 00:13:01.860]   The applicant is anxious to proceed because there is a restaurant that's going to go in that shopping complex
+[00:13:01.860 --> 00:13:04.720]   and actually their plans are compliant.
+[00:13:04.920 --> 00:13:10.400]   They have met with all the conditions, but I cannot sign off because of this one condition
+[00:13:10.400 --> 00:13:16.820]   and I don't want to hold them for another month to fix the resolution and that's why I wanted to add it.
+[00:13:17.420 --> 00:13:19.480]   You couldn't have picked a better meeting to squeeze it in.
+[00:13:22.140 --> 00:13:23.380]   Thank you so much.
+[00:13:23.460 --> 00:13:24.260]   Thank you, guys.
+[00:13:25.260 --> 00:13:27.980]   So do I have a motion?
+[00:13:28.720 --> 00:13:29.660]   I'll make the motion.
+[00:13:29.840 --> 00:13:30.320]   Ms. Cannon?
+[00:13:30.540 --> 00:13:30.920]   Second.
+[00:13:31.100 --> 00:13:31.460]   Second.
+[00:13:33.300 --> 00:13:33.780]   Okay.
+[00:13:34.800 --> 00:13:35.280]   Ms. Cannon?
+[00:13:35.620 --> 00:13:35.960]   Yes.
+[00:13:36.320 --> 00:13:36.880]   Mr. Lenning?
+[00:13:37.080 --> 00:13:37.340]   Yes.
+[00:13:37.720 --> 00:13:38.360]   Mr. Amakis?
+[00:13:38.520 --> 00:13:38.820]   Yes.
+[00:13:39.060 --> 00:13:39.800]   Mr. De Palma?
+[00:13:39.960 --> 00:13:40.260]   Yes.
+[00:13:40.460 --> 00:13:41.100]   Mr. Lauer?
+[00:13:41.340 --> 00:13:41.640]   Yes.
+[00:13:42.340 --> 00:13:43.140]   Mr. Renna?
+[00:13:43.340 --> 00:13:43.660]   Yes.
+[00:13:43.880 --> 00:13:44.500]   Ms. Masella?
+[00:13:44.860 --> 00:13:45.160]   Yes.
+[00:13:45.320 --> 00:13:46.280]   And Chairman Marucci?
+[00:13:49.020 --> 00:13:49.540]   Yes.
+[00:13:50.540 --> 00:13:50.820]   Sorry.
+[00:13:51.380 --> 00:13:52.120]   Joe interrupted me.
+[00:13:52.140 --> 00:13:59.200]   sorry I can't do two things at once anymore Mr. Chairman I know you addressed previously the
+[00:13:59.200 --> 00:14:03.460]   adjournment of the two applications just I do need to make an announcement I know this really
+[00:14:03.460 --> 00:14:07.540]   I don't know if anyone here member of the public here is on that application but I do have to
+[00:14:07.540 --> 00:14:15.300]   legally make an announcement that on the application number 20-2023p the 341 route 34 LLC
+[00:14:15.300 --> 00:14:21.980]   centerstone application that is being adjourned this evening is being rescheduled to the
+[00:14:21.980 --> 00:14:28.000]   October 26, 2023 board meeting without further notice. So if there's any, for the record, if there's
+[00:14:28.000 --> 00:14:34.820]   anyone here or watching at home that was looking to watch that application, the hearing on that
+[00:14:34.820 --> 00:14:39.600]   application, it's being rescheduled to the October meeting without further notice. You got that, guys?
+[00:14:40.940 --> 00:14:41.720]   In case you want to watch it?
+[00:14:46.860 --> 00:14:59.320]   Okay, so we have no public portion, so no, we don't have to open anything up to the public, so
+[00:14:59.320 --> 00:15:04.120]   I'm asking for a motion to adjourn. Mr. Chair, can I be recognized, please?
+[00:15:05.000 --> 00:15:06.420]   Yes, Mr. Mayor. Thank you. Thank you.
+[00:15:12.920 --> 00:15:17.460]   I just want to personally and publicly thank all of you for your hard work all year.
+[00:15:18.100 --> 00:15:23.760]   Yesterday we saw the fruits of this board's labor with the opening of the new golf course yesterday.
+[00:15:24.440 --> 00:15:32.320]   But tonight I would like to acknowledge and recognize our chair, Dean, who was leaving us.
+[00:15:32.480 --> 00:15:34.020]   This will be his last meeting, as we know.
+[00:15:34.560 --> 00:15:36.900]   So I would ask Dean to please join me at the podium over here.
+[00:15:37.240 --> 00:15:38.780]   And if his family would please come up.
+[00:15:42.920 --> 00:15:54.180]   And if anyone thinks being a chair of the planning board is easy, it's not.
+[00:15:55.040 --> 00:16:01.440]   And Dean, I think, needs to be applauded for his leadership over the last number of years,
+[00:16:01.560 --> 00:16:06.560]   taking planning board to a new level that we've never seen before, the dreaded Zoom meeting,
+[00:16:06.660 --> 00:16:12.340]   and how hard it is to conduct a meeting of such importance when people are not there in the room with you, Dean.
+[00:16:12.920 --> 00:16:17.160]   And some of the toughest applications, the SEGME application, you brought this board through.
+[00:16:18.280 --> 00:16:22.160]   So we're really going to miss you.
+[00:16:22.440 --> 00:16:23.220]   We really are.
+[00:16:23.220 --> 00:16:28.120]   And I think everybody up here knows, and everybody in town knows how hard this board works
+[00:16:28.120 --> 00:16:30.520]   and how much it takes to be a leader of a board like this.
+[00:16:31.540 --> 00:16:37.420]   So I'd just like to present Dean Marucci in grateful appreciation and recognition for 11 years
+[00:16:37.420 --> 00:16:42.080]   of dedicated service to the Old Bridge Township Planning Board as a member
+[00:16:42.080 --> 00:16:48.960]   then as a chair most of all best wishes on all your future endeavors for mayor
+[00:16:48.960 --> 00:17:07.220]   Owen Henry and the planning board and it means a lot to be handing this and it's
+[00:17:07.220 --> 00:17:11.260]   important to know that Dean's family all the time he spent here with us he was
+[00:17:11.260 --> 00:17:18.860]   away from them. So, we thank you, too. Well, we thank you for sharing him with us. Thank you.
+[00:17:26.900 --> 00:17:34.340]   I learned a lot from everybody. I stated it in my email, and couldn't have done it without everybody.
+[00:17:34.500 --> 00:17:38.840]   It's a group effort, and everybody puts a lot of time and effort in, and it's much appreciated.
+[00:17:38.840 --> 00:17:43.240]   And this was totally unexpected, and I don't know what else to say.
+[00:17:43.960 --> 00:17:47.020]   Can you come up to the mic and have us have our say?
+[00:17:48.340 --> 00:18:00.500]   We need board comments now.
+[00:18:01.080 --> 00:18:02.120]   We need board comments.
+[00:18:02.480 --> 00:18:04.380]   No, it's not planning board.
+[00:18:04.540 --> 00:18:06.420]   Do you have any comments from the board professionals?
+[00:18:06.620 --> 00:18:07.320]   I have one.
+[00:18:08.320 --> 00:18:13.120]   So from the days in the old penalty box, we've moved up pretty far,
+[00:18:13.240 --> 00:18:16.380]   and you've really taken this board, as the mayor said, forward.
+[00:18:16.900 --> 00:18:18.040]   Really done a great job.
+[00:18:18.120 --> 00:18:18.560]   We'll miss you.
+[00:18:18.900 --> 00:18:23.340]   Well, I sat next to the OG for how many years learning and watching
+[00:18:23.340 --> 00:18:27.160]   and hope that I lived up to that, filled those shoes.
+[00:18:28.500 --> 00:18:31.200]   I would like to just say I think you've done a great job,
+[00:18:31.720 --> 00:18:35.860]   and it's really been a wonderful experience serving with you.
+[00:18:36.500 --> 00:18:42.340]   And you've always kept your cool under some difficult circumstances,
+[00:18:42.340 --> 00:18:45.620]   the whole Zoom thing and then just crazy meetings.
+[00:18:46.920 --> 00:18:49.140]   But I wish you the very, very best.
+[00:18:49.300 --> 00:18:53.500]   And I'm sure you'll enjoy your new home and we'll miss you.
+[00:18:53.660 --> 00:18:54.820]   And you have to come back and visit.
+[00:18:55.220 --> 00:18:55.660]   Absolutely.
+[00:18:55.820 --> 00:18:56.700]   Well, we've talked about it.
+[00:18:56.700 --> 00:18:57.760]   We're going to be up here quite often.
+[00:18:57.760 --> 00:19:02.160]   I mean, I've been here 58 years and it's going to be hard for me to just leave New Jersey.
+[00:19:02.420 --> 00:19:05.540]   And, you know, it's tough.
+[00:19:05.780 --> 00:19:12.340]   it's very difficult but we're going to make it work and i completely forgot yeah so sorry
+[00:19:13.940 --> 00:19:19.540]   okay uh any more comments from the peanut gallery yeah so dean on behalf of the council thank you
+[00:19:19.540 --> 00:19:24.660]   um you know when folks sit up there you know being an elected official is one thing being a
+[00:19:24.660 --> 00:19:28.260]   volunteer is a totally different thing sitting on the redevelopment board prior to becoming a
+[00:19:28.260 --> 00:19:33.780]   councilman there's a lot to it i don't think folks understand the the work that each and every one of
+[00:19:33.780 --> 00:19:39.840]   of the folks up here um put into it but on behalf of the council thank you very much thank you thank
+[00:19:39.840 --> 00:19:44.980]   you best of luck thanks much appreciated and same thing to everybody that volunteers their time it's
+[00:19:44.980 --> 00:19:48.880]   you know you're away from your families you're away from you know sometimes you don't feel like
+[00:19:48.880 --> 00:19:51.880]   coming you're like oh i gotta go to the meeting and you go and you do what you have to do and i
+[00:19:51.880 --> 00:19:58.480]   like to think that we all put our fingerprints all over old bridge and the reason when mayor
+[00:19:58.480 --> 00:20:03.620]   appointed me 11 years ago is i thought it was just a great way to get involved with the community i
+[00:20:03.620 --> 00:20:09.500]   loved I mean we moved here 20 years ago and it's my kids hometown you know not
+[00:20:09.500 --> 00:20:13.760]   mine but it's now is my adopted hometown it's my kids hometown and it's just a
+[00:20:13.760 --> 00:20:19.400]   nice to know that you've had your your hands in in bettering the community and
+[00:20:19.400 --> 00:20:20.760]   and keeping your eye on things.
+[00:20:25.180 --> 00:20:26.000]   - Uh-oh.
+[00:20:37.340 --> 00:20:38.580]   - Did she have a tomato in her hand?
+[00:20:41.480 --> 00:20:43.020]   - I just wanted to tell you guys,
+[00:20:44.360 --> 00:20:47.880]   when he said this is our kid's hometown, it made me think.
+[00:20:47.880 --> 00:20:49.380]   I don't know if anyone's ever heard the story
+[00:20:49.380 --> 00:20:52.060]   of how we ended up in Old Bridge.
+[00:20:52.060 --> 00:20:55.540]   Dean was in Hunterdon County, I was in Somerset County.
+[00:20:55.540 --> 00:20:58.200]   We didn't live together, but we were dating.
+[00:20:58.200 --> 00:21:01.340]   And he said, we didn't want to live where we lived.
+[00:21:01.340 --> 00:21:04.520]   So we got in the car one day, we started driving,
+[00:21:04.520 --> 00:21:06.480]   and we got on the parkway, and he's like,
+[00:21:06.480 --> 00:21:07.700]   how about this exit?
+[00:21:08.780 --> 00:21:09.580]   I'm not kidding.
+[00:21:09.580 --> 00:21:12.080]   And we got off the exit, 120,
+[00:21:12.080 --> 00:21:14.900]   and we ended up at the Wawa on 34.
+[00:21:14.900 --> 00:21:16.420]   We got a newspaper, 'cause back then
+[00:21:16.420 --> 00:21:24.980]   there were still apartments for rent and in the newspaper we found a condo on no court diagonally
+[00:21:24.980 --> 00:21:31.860]   across from the golf course which i told mayor henry the other day there was a sign when we moved
+[00:21:31.860 --> 00:21:38.520]   in 20 years ago it said coming soon municipal golf course yep pretty soon and we rented for a year
+[00:21:38.520 --> 00:21:44.880]   decided we loved it and bought our first house yep the rest is history yep glad you're keen
+[00:21:44.880 --> 00:21:50.300]   I just thought everybody liked that little anecdote that we just ended up here by chance
+[00:21:50.300 --> 00:21:52.020]   because we decided to get off at that actually.
+[00:21:52.120 --> 00:21:54.120]   Yeah, it was by fate, really by fate.
+[00:21:54.600 --> 00:21:58.560]   Oh, and I wanted to tell everyone, too, where we're going in South Carolina.
+[00:21:58.700 --> 00:22:01.960]   We found out the middle school they're going to, they're going to be knights.
+[00:22:03.080 --> 00:22:04.160]   It's the Northwood Knights.
+[00:22:04.340 --> 00:22:05.600]   They use the same clip art.
+[00:22:05.840 --> 00:22:06.620]   The same logo.
+[00:22:06.840 --> 00:22:08.200]   The same logo as the Old Bridge Knights.
+[00:22:08.200 --> 00:22:12.700]   So at some point, all of my children will have been knights.
+[00:22:12.700 --> 00:22:13.700]   And it's bizarre.
+[00:22:13.880 --> 00:22:19.240]   the same exact logo it's it's really it's it it's kind of a sign yeah kind of a weird sign
+[00:22:20.760 --> 00:22:25.720]   but uh okay one thing that that i needed to address that i kind of skipped over
+[00:22:26.600 --> 00:22:33.560]   is the nominations to to fill the chair spot and the vice chair spot so um in discussions with
+[00:22:33.560 --> 00:22:40.120]   everybody you know we decided that we would like to nominate do we do we do that now do we do that
+[00:22:41.560 --> 00:22:47.480]   yeah yeah i was going to say um that we can do that now um but what we'll um we'll basically
+[00:22:47.480 --> 00:22:52.840]   by saying that this is a dean's last meeting and so knowing that for the next meeting we um
+[00:22:53.720 --> 00:22:56.520]   we can either do it at the beginning of the next meeting or we can do it now at the end of this
+[00:22:56.520 --> 00:23:01.000]   meeting where we entertain nominations and move forward do it the next meeting okay absolutely
+[00:23:03.800 --> 00:23:08.120]   okay leave his chair we don't want to scare anybody else away
+[00:23:09.080 --> 00:23:18.280]   all right so then uh with no further ado uh can i have a motion for adjournment for my last meeting
+[00:23:19.080 --> 00:23:27.240]   on the old bridge planning board i'll move it second canon second mr de palma all in favor
+[00:23:28.280 --> 00:23:33.080]   aye aye and again thank you so much everybody this was completely unexpected and i'm i'm trying
+[00:23:33.080 --> 00:23:37.000]   to choke back you know i'm not an emotional guy but i'm trying to you know choke back those
+[00:23:37.000 --> 00:23:48.360]   emotions it really means a lot and this will hang prominently in my
+[00:24:07.000 --> 00:24:36.980]   Thank you.
+[00:24:37.000 --> 00:24:43.940]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Planning Board Meeting September 28th, 2023/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Planning Board Meeting September 28th, 2023/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   693.75 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =   528.66 ms
+whisper_print_timings:   sample time =  4764.88 ms / 20355 runs (     0.23 ms per run)
+whisper_print_timings:   encode time = 35811.92 ms /    54 runs (   663.18 ms per run)
+whisper_print_timings:   decode time =   197.43 ms /    53 runs (     3.73 ms per run)
+whisper_print_timings:   batchd time = 16559.49 ms / 20194 runs (     0.82 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 58728.41 ms
+ggml_metal_free: deallocating

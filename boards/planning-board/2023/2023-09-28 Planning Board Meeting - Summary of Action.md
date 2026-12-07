@@ -1,6 +1,7 @@
 # Planning Board: Summary of Action, Planning Board Meeting of 2023-09-28
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/db01307d-7094-4ea0-b4a8-538a9925cfd0/2023-09-28_Planning_Board_Summary_of_Action.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2023-09-28 Planning Board Meeting - Transcript](2023-09-28%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
