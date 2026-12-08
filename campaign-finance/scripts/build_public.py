@@ -3,13 +3,23 @@ Run from private/campaign-finance-build/: python3 -I build_public.py [--names el
   --names elec        donors and payees named as filed with ELEC (default)
   --names businesses  private individuals shown as "(private individual)"
 Inputs (private, not in the repository): out/md-filings.csv, out/md-gifts.csv (parse_md.py),
-out/report-summaries.csv, out/expenditures.csv (parse_pdf.py), ../civic-web/donations.csv,
+out/report-summaries.csv, out/expenditures.csv (parse_pdf.py), new-candidates/filings.csv,
+new-candidates/contributions.csv, new-candidates/candidates.csv (former officials and losing candidates,
+collected 8 December 2026), ../civic-web/donations.csv,
 ../civic-web/appointments.csv, ../civic-web/firms.csv, ../civic-web/wider/elec/be-*.csv."""
 import csv, re, sys, os, collections
 NAMES = sys.argv[sys.argv.index('--names')+1] if '--names' in sys.argv else 'elec'
 OUT = 'public/campaign-finance'; os.makedirs(OUT, exist_ok=True)
 def rd(p): return list(csv.DictReader(open(p, encoding='utf-8')))
+OFFICE = re.compile(r'\b\d+ [A-Z][a-z]+(?: [A-Z][a-z]+)* (?:Drive|Street|Avenue|Road|Lane|Boulevard)(?: Ste\.? ?\d+)?(?: [A-Z][a-z]+)*,? (?:NJ|NY|PA)\b')
+def scrub(v, quote=False):
+    """Every text field: no street address, ZIP code or P.O. box. Quotes from the minutes keep their words except a full address."""
+    v = OFFICE.sub('[address removed]', v) if quote else noaddr(v)
+    v = re.sub(r'\b([A-Z]{2}),?\s+\d{5}(?:-\d{4})?\b', r'\1', v)
+    return re.sub(r'\bP\.?\s?O\.?\s*BOX\s*\d+\s*', '', v, flags=re.I)
 def wr(name, rows, keys):
+    quote = name in ('firm-township-work.csv', 'pay-to-play-contracts.csv')   # quotes from the minutes and contract descriptions ("Annual Road Resurfacing")
+    rows = [{k: scrub(v, quote) if isinstance(v, str) and not v.startswith('http') else v for k, v in r.items()} for r in rows]
     with open(f'{OUT}/{name}', 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, keys, extrasaction='ignore'); w.writeheader(); w.writerows(rows)
     print(name, len(rows))
@@ -37,15 +47,11 @@ def short(subject):
 # ---- filings ----
 summ = {r['elec_doc_id']: r for r in rd('out/report-summaries.csv')}
 fil = {}; committee_people = collections.defaultdict(set)
-for r in rd('out/md-filings.csv'):
-    subj = r['_subject']
-    who = 'Old Bridge Republican municipal committee' if 'Republican municipal' in subj else 'Old Bridge Democratic municipal committee' if 'Democratic municipal' in subj else short(subj)
-    if not r.get('Committee'):
-        r['Committee'] = 'OLD BRIDGE REPUBLICAN COUNTY CMTE' if 'Republican' in subj else 'OLD BRIDGE DEMOCRATIC COUNTY CMTE'
+def add_filing(r, who):
     if not r['ELEC document ID'].isdigit(): r['ELEC document ID'] = ''
     committee_people[r['Committee']].add(who)
-    key = (r['ELEC document ID'] or (r['Date filed'], r['Committee'], r['Election'], r['Form'], r['Period'], r['Amendment no.'], r['Amount received (this report)']))
-    if key in fil: continue
+    key = (r['ELEC document ID'] or (r['Date filed'], r['Committee'], r['Election'], r['Form'], r['Period'], r['Amendment no.'], num(r['Amount received (this report)'])))
+    if key in fil: return
     s = summ.get(r['ELEC document ID'], {})
     fil[key] = {'date_filed': r['Date filed'], 'committee_as_filed': r['Committee'], 'election': r['Election'],
         'form': r['Form'], 'period': r['Period'], 'amendment_no': r['Amendment no.'],
@@ -54,10 +60,20 @@ for r in rd('out/md-filings.csv'):
         'elec_document_id': r['ELEC document ID'],
         'text_readable': 'no document posted on ELEC' if not r['ELEC document ID'] else '' if not s else ('yes' if s.get('text_layer')=='yes' else 'no: scanned paper form, items not read'),
         'expenditures_listed': ''}
+for r in rd('out/md-filings.csv'):
+    subj = r['_subject']
+    who = 'Old Bridge Republican municipal committee' if 'Republican municipal' in subj else 'Old Bridge Democratic municipal committee' if 'Democratic municipal' in subj else short(subj)
+    if not r.get('Committee'):
+        r['Committee'] = 'OLD BRIDGE REPUBLICAN COUNTY CMTE' if 'Republican' in subj else 'OLD BRIDGE DEMOCRATIC COUNTY CMTE'
+    add_filing(r, who)
+# former officials and losing candidates for mayor and council, 2016-2026 ('candidate' = the person's name)
+for r in rd('new-candidates/filings.csv'):
+    for who in r['candidate'].split('; '): add_filing(r, who)
 SLATES = {'DECARO AHEARN FISCHER & MERWIN 2023 OLD BRIDGE DEMOCRATS': '2023 Democratic slate (DeCaro, Ahearn, Fischer, Merwin)',
     'GUALTIERI-DECARO FISCHER MERWIN & MACGWYER 2023 OLD BRIDGE DEMOCRATS': '2023 Democratic slate (Gualtieri-DeCaro, Fischer, Merwin, MacGwyer)',
     'MERWIN ARBIOL DUNGEE & MAHER OLD BRIDGE DEMOCRATS WIN WITH DAVE': '2019 Democratic slate (Merwin, Arbiol, Dungee, Maher)',
-    'RAZZOLI TIER & GIORDANO OLD BRIDGE REPUBLICANS': '2025 Republican slate (Razzoli, Tier, Giordano)'}
+    'RAZZOLI TIER & GIORDANO OLD BRIDGE REPUBLICANS': '2025 Republican slate (Razzoli, Tier, Giordano)',
+    'PANOS GREEN MOLLIS & ROSENCRANZ FOR COUNCIL': '2017 Republican slate (Panos, Greene, Mollis & Rosencranz)'}
 for k, v in SLATES.items(): committee_people[k] = {v}
 # latest version of each report (amendments repeat what they correct)
 grp = collections.defaultdict(list)
@@ -105,6 +121,41 @@ for r in rd('out/md-gifts.csv'):
     row['who'] = '; '.join(sorted(committee_people.get(r['Recipient committee'], set()))) or d.get('recipient') or ('Old Bridge Republican municipal committee' if 'Republican' in r['_section'] else 'Old Bridge Democratic municipal committee' if 'Democratic' in r['_section'] else short(subj))
     row['firm_id'] = d.get('firm_id', ''); row['tied_to_firm_by'] = d.get('firm_basis', '')
     gifts.append(row)
+
+# ---- former officials and losing candidates: gifts received ----
+# 'who' from new-candidates/candidates.csv by committee (the filings' names first, so one person has one name)
+cand = rd('new-candidates/candidates.csv')
+cand_who = {}
+for c in cand:
+    for cm in re.findall(r'([^;]+?) \(ELEC entity \d+\)', c['ELEC committee names found']):
+        cm = cm.strip()
+        if not c.get('_who') and cm in committee_people and cm not in SLATES: c['_who'] = '; '.join(sorted(committee_people[cm]))
+        if cm not in SLATES: cand_who.setdefault(cm, c['name'])
+    if not c.get('_who'): c['_who'] = c['name']
+def firmkey(s):
+    s = re.sub(r'&', ' AND ', (s or '').upper())
+    s = re.sub(r'\b(LLC|L L C|LLP|INC|INCORPORATED|CORP|CORPORATION|CO|PC|P C|PA|LTD|THE)\b', ' ', re.sub(r'[^A-Z0-9& ]', ' ', s))
+    return re.sub(r'\s+', '', s)
+firm_by_key = {}
+for f in rd('../civic-web/firms.csv'):
+    for sp in [f['name']] + f['spellings_seen'].split('; '):
+        if len(firmkey(sp)) > 3: firm_by_key.setdefault(firmkey(sp), f['firm_id'])
+ELECTION = {'P': 'Primary', 'G': 'General', 'S': 'Special'}
+for r in rd('new-candidates/contributions.csv'):
+    if r['elec_link'] in seen: continue
+    seen.add(r['elec_link'])
+    yr, t = (r['election'].split() + [''])[:2]
+    dtype = r['type'].title(); fid = basis = ''
+    if dtype == 'Individual':
+        fid = firm_by_key.get(firmkey(r['employer']), '') if r['employer'] else ''
+        if fid: basis = f"gift by an individual whose employer is listed as {r['employer']}"
+    else:
+        fid = firm_by_key.get(firmkey(r['donor']), ''); basis = 'firm gift' if fid else ''
+    gifts.append({'date': r['date'], 'amount': num(r['amount']), 'donor_as_filed': noaddr(r['donor']), 'donor_type': dtype, 'kind': r['kind'].title(),
+        'employer_as_filed': noaddr(r['employer']), 'occupation': noaddr(r['occupation']), 'donor_city': re.sub(r',\s*([A-Z]{2})$', r' \1', r['city'].strip()),
+        'recipient_committee_as_filed': r['recipient'], 'election': f"{yr} {ELECTION.get(t, t)}".strip(), 'elec_record': r['elec_link'],
+        'who': '; '.join(sorted(committee_people.get(r['recipient'], set()))) or cand_who.get(r['recipient'], ''),
+        'firm_id': fid, 'tied_to_firm_by': basis})
 
 # ---- naming rule ----
 OFFICIAL_SURNAMES = {short(s).split()[-1].upper() for s in OFFICIALS}
@@ -166,5 +217,10 @@ wr('committees.csv', crow, list(crow[0]))
 wr('gifts-by-officials.csv', sorted(made, key=lambda g: (g['official'], g['date'])), ['official'] + [k for k in GK if k not in ('who','firm_id','tied_to_firm_by')])
 wr('firm-gifts.csv', sorted(firm_gifts, key=lambda g: (g['firm'], g['date'])), ['firm_id','firm'] + [k for k in GK if k not in ('firm_id',)])
 wr('firm-township-work.csv', sorted(firm_work, key=lambda a: (a['firm'], a['date'])), list(firm_work[0]))
+CK = ['name','who','office','year','election','party','result','results_source_link','elec_committees']
+crows = [{'name': c['name'], 'who': c['_who'], 'office': c['office'], 'year': c['year'], 'election': c['primary/general'], 'party': c['party'],
+          'result': c['result'].replace('which I could not open', 'which could not be read when this was built').replace('I could not open', 'which could not be read when this was built'),
+          'results_source_link': c['results source link'], 'elec_committees': c['ELEC committee names found']} for c in cand]
+wr('candidates.csv', crows, CK)
 wr('pay-to-play-contracts.csv', be_k, [k for k in be_k[0] if k != 'source_file'] + ['source_file'])
 wr('pay-to-play-contributions.csv', be_c, [k for k in be_c[0]])

@@ -7,24 +7,42 @@ def m(x):
     except ValueError: return x
 com, gifts, exp, made, fil = rd('committees.csv'), rd('contributions.csv'), rd('expenditures.csv'), rd('gifts-by-officials.csv'), rd('filings.csv')
 fg, fw = rd('firm-gifts.csv'), rd('firm-township-work.csv')
+cands = rd('candidates.csv')
 def link(text, url): return f'[{text}]({url})' if url else text
 def rel(p): return '../' + urllib.parse.quote(p) if p else ''
 
 # ---------- officials.md ----------
-order = ['Debbie Walker','Mary Rita Sohor','Anita Greenberg-Belli','Erik DePalma','David Merwin','Darin Accettulli','Kiran Desai','Mark Razzoli','Anthony (Tony) Paskitti','Carl Von Stetten',
-         "Kristina Mazzone","Jennifer D'Antuono","Richard Dunn","Marjorie Jodrey","Brooke Richards-Patterson","Jay Slade","Kiran Venkatesan",
-         'Old Bridge Republican municipal committee','Old Bridge Democratic municipal committee']
+sitting = ['Debbie Walker','Mary Rita Sohor','Anita Greenberg-Belli','Erik DePalma','David Merwin','Darin Accettulli','Kiran Desai','Mark Razzoli','Anthony (Tony) Paskitti','Carl Von Stetten',
+         "Kristina Mazzone","Jennifer D'Antuono","Richard Dunn","Marjorie Jodrey","Brooke Richards-Patterson","Jay Slade","Kiran Venkatesan"]
+# former officials and losing candidates for mayor and council (candidates.csv), by the year they first ran
+ran = collections.defaultdict(list)
+for c in cands: ran[c['who']].append(c)
+def surname(n): return re.sub(r'\s+(Sr\.?|Jr\.?|II|III|IV)$', '', n).split()[-1].replace('(Gualtieri-)', '')
+former = sorted(ran, key=lambda n: (min(c['year'] for c in ran[n]), surname(n)))
+order = sitting + former + ['Old Bridge Republican municipal committee', 'Old Bridge Democratic municipal committee']
+SLATE_SPELLING = {'MacGwyre': 'MacGwyer'}   # the 2023 slate committee spells her name MacGwyer
 def belongs(who, name):
-    return name in who or (name == 'David Merwin' and 'Merwin' in who and 'slate' in who) or (name == 'Mark Razzoli' and 'Razzoli' in who and 'slate' in who)
+    if name in who: return True
+    if 'slate' not in who or name.startswith('Old Bridge'): return False
+    sn = surname(name); sn = SLATE_SPELLING.get(sn, sn)
+    return bool(re.search(r'[(, -]' + re.escape(sn) + r'\b', who))
+def ran_line(name):
+    by = collections.defaultdict(list)
+    for c in ran[name]:
+        if c['year'] not in by[c['office']]: by[c['office']].append(c['year'])
+    return '; '.join(f"{o} ({', '.join(y)})" for o, y in by.items())
 L = ['# Campaign finance by official and party committee', '',
-     'One section per sitting official (December 2026) and per Old Bridge municipal party committee: their ELEC committees, the biggest itemized donors, the biggest payees, and gifts they made. Totals are sums of the itemized rows in this folder, not official totals: see the cautions in [README.md](README.md). Slate committees are listed under each member covered here; their money was raised for the whole slate.', '']
+     'One section per sitting official (December 2026), then per former official and losing candidate for mayor or council (2016–2026), then per Old Bridge municipal party committee: their ELEC committees, the biggest itemized donors, the biggest payees, and gifts they made. Totals are sums of the itemized rows in this folder, not official totals: see the cautions in [README.md](README.md). Slate committees are listed under each member covered here; their money was raised for the whole slate. Each candidate\'s offices, years and results are in [candidates.csv](candidates.csv).', '']
 for name in order:
     cs = [c for c in com if belongs(c['who'], name)]
+    if name == former[0]: L += ['# Former officials and other candidates', '', 'Everyone who ran for Old Bridge mayor or council from 2016 to 2026 and does not hold a seat now, in the order they first ran. Their offices and years are under each name; the results, with sources, are in [candidates.csv](candidates.csv).', '']
+    if name == 'Old Bridge Republican municipal committee': L += ['# Party committees', '']
+    if not cs and name in ran: L += [f'## {name}', '', f'Ran for: {ran_line(name)}.', '', f"ELEC lists {'; '.join(sorted({c['elec_committees'] for c in ran[name]}))}, but no filings or itemized gifts were found for it.", '']
     if not cs: continue
     names = {c['committee_as_filed'] for c in cs}
     g = [x for x in gifts if x['recipient_committee_as_filed'] in names]
     e = [x for x in exp if x['committee_as_filed'] in names and x['latest_version'] != 'no (amended later)']
-    L += [f'## {name}', '', '| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |', '|---|---|---|---|---|---|---|']
+    L += [f'## {name}', ''] + ([f'Ran for: {ran_line(name)}.', ''] if name in ran else []) + ['| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |', '|---|---|---|---|---|---|---|']
     for c in cs:
         L.append(f"| {c['committee_as_filed']} | {c['filings']} | {c['first_filing']} | {c['last_filing']} | {c['itemized_contributions']} | {m(c['itemized_contributions_total'])} | {m(c['expenditures_listed_total'])} |")
     L.append('')
