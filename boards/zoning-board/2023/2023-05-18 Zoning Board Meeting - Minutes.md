@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Minutes, Zoning Board Meeting of 2023-05-18
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8497685f-1459-4799-8e64-0fb05322da0c/2023-05-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline) (4 pages)
+- **Video transcript of this meeting:** [2023-05-18 Zoning Board Meeting - Transcript](2023-05-18%20Zoning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
