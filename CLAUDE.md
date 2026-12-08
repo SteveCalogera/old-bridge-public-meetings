@@ -12,6 +12,7 @@ Steve (an Old Bridge resident, not technical) uses this folder to research Old B
 2. **"Not found" is a valid answer.** Never fill gaps with likely-sounding detail. Say what you searched and that it isn't there.
 3. **Search wide before answering.**
    - Search every board's transcripts unless Steve limits it, and the official records too (`scripts/search.py --records`) whenever the question touches a decision, vote, motion or approval.
+   - Whenever the question touches a person's or firm's money, donors, contracts or pay-to-play, also search the campaign-finance tables (`scripts/search.py --money`). A same name in ELEC and at a meeting isn't proof it's the same person.
    - Search every spelling variant in `config/aliases.md`.
    - Search people by surname alone, not their full label: one person can be "Zoning Board Member Rosanne Andrews" at one board and "Rosanne Andrews (public comment)" at another.
    - Search topics by several key words; for example, a project can be called by its applicant, its address or its application number.
@@ -31,6 +32,7 @@ Steve (an Old Bridge resident, not technical) uses this folder to research Old B
 - `boards/<board>/<year>/`: the library. Every record of a meeting side by side, named `YYYY-MM-DD <Meeting type> - <Document>.md` (Transcript, Minutes, Agenda, Summary of Action). Each board folder also has `README.md` (every meeting and its records) and, where built, `votes.md` (Council) or `applications.md` (Planning, Zoning).
 - `pdfs/`: the township's original PDFs, kept on this Mac only (gitignored); the library stores their text and links to the township's copy.
 - `land/`: lots keyed by block and lot (`1215_<block>_<lot>`): parcels, building permits, Planning/Zoning applications by lot with decisions, redevelopment and PILOT instruments, tax-list history 2016–2025. See `land/README.md` for sources and cautions. Public copy: no owners' mailing addresses or private applicants' names; don't add them.
+- `campaign-finance/`: NJ ELEC campaign finance for the mayor, council, school board members and the two Old Bridge party committees, 2016–2026: filings, itemized gifts, itemized expenses (reports filed 2021 on), gifts by officials, firms that gave and got township work, pay-to-play (Form BE) contracts with Old Bridge bodies. See `campaign-finance/README.md` for coverage and cautions. Public copy: no street addresses, no report PDFs; don't add them. Steve's own campaign-finance analysis stays in `private/`.
 - `meetings/`: working files per meeting (`names.json` holds the speaker names).
 - `config/boards.json`: the boards, their YouTube playlists and member lists.
 - `config/voices.json`: remembered voices.

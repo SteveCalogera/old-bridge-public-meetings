@@ -25,6 +25,7 @@ beats speed. Read `CLAUDE.md` (the research rules) first; this skill is how to f
     - `--exact` turns off the spelling variants.
     - `--regex` takes a regular expression.
     - `--records` searches the township's official records instead (minutes, agendas, Summaries of Action); hits link to the PDF page.
+    - `--money` searches the campaign-finance tables instead (ELEC gifts and expenses, gifts by officials, firms' township work, pay-to-play filings); rows link to ELEC or the minutes page. Cite the ELEC link for any gift or expense, and say that ELEC is the source.
   - `--help` explains everything.
 - Read a whole file (`boards/<board>/<year>/<date> <type> - Transcript.md`, or `- Minutes.md` beside it) when a hit needs more context than `--around` gives.
 - Indexes:

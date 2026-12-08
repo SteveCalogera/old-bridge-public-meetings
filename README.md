@@ -22,6 +22,7 @@ Old Bridge Township (NJ) public meetings in one place, filed by board in `boards
 - **Council votes.** [boards/council/votes.md](boards/council/votes.md) lists every roll-call vote recorded in the minutes, with split votes in bold and a link to the page.
 - **Planning and Zoning applications.** Each of these boards has an application index listing every application number mentioned and the moment it came up.
 - **Land and property.** [land/](land/README.md) ties every Old Bridge lot (block and lot) to its building permits, its Planning and Zoning applications, the redevelopment plans and PILOT agreements that name it, and its tax-list values and sales from 2016 to 2025.
+- **Campaign finance.** [campaign-finance/](campaign-finance/README.md) holds what the mayor, council members, school board members and the two Old Bridge party committees raised and spent, 2016 to 2026, from their state (ELEC) filings: every itemized donor, every itemized expense, the firms that both gave and appear in township hiring records, and businesses' pay-to-play reports of their Old Bridge contracts. Start with [officials.md](campaign-finance/officials.md) or [firms.md](campaign-finance/firms.md).
 - **Search on GitHub.** Press `/` on this page, or use the search box, and choose "In this repository".
   To look within a single meeting, open it and use your browser's find (⌘F).
   Names are sometimes misheard; [config/aliases.md](config/aliases.md) lists known misspellings worth searching too.
@@ -60,6 +61,7 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 |---|---|
 | `boards/<board>/` | **The library.** A folder per year; every record of a meeting side by side (`2026-06-23 Council Meeting - Transcript.md`, `… - Minutes.md`). Plus each board's meeting list, the Council's vote table, and the Planning and Zoning application indexes |
 | `land/` | Lots, building permits, board applications by lot, redevelopment and PILOT instruments, and tax-list history (CSV files you can open in Excel). Owners' mailing addresses and private applicants' names are left out |
+| `campaign-finance/` | Campaign gifts, expenses and filings of Old Bridge officials and party committees (NJ ELEC, 2016–2026), firms that gave and got township work, and pay-to-play contract reports. Street addresses are left out |
 | `meetings/` | Working files for each meeting (speaker names, raw speech-recognition output) |
 | `scripts/`, `*.sh`, `config/` | The tool that makes the transcripts. See [docs/how-the-tool-works.md](docs/how-the-tool-works.md); adding a board or date range: [docs/process.md](docs/process.md) |
 
