@@ -10,6 +10,7 @@
 - Zoning Board Chairman James Sullivan (3,243 words)
 - Zoning Board Attorney Brian Clancey (839 words)
 - Zoning Officer Damian Gil (680 words)
+- Awni Hamati (applicant) (417 words)
 - Assistant Township Planner Natalie Tse (319 words)
 - Zoning Board Member Leon Scogno (141 words)
 - Zoning Board Member Patricia Testaverde (49 words)
@@ -17,7 +18,6 @@
 - Zoning Board Member Doreen Chevalier (2 words)
 
 **Public comment, in speaking order.** Names are as spoken; spellings are not verified:
-- Awni Hamati (public comment)
 - Rosemary Ravenna (public comment)
 
 ## How this was made, and its limits
@@ -75,23 +75,23 @@
 
 **[00:16:03](https://youtu.be/5lw7aZav8PE?t=963) Zoning Board Attorney Brian Clancey:** please? Yes. Do you solemnly swear that any testimony you give before this board will be the truth, the whole truth and nothing but the truth? Yes. Okay. You put your hand down, just state your name and spell your last name, if you would, for the record.
 
-**[00:16:16](https://youtu.be/5lw7aZav8PE?t=976) Awni Hamati (public comment):** My name is Aunty Hamadi, and my last name is H-A-M-A-T-I. Thank you.
+**[00:16:16](https://youtu.be/5lw7aZav8PE?t=976) Awni Hamati (applicant):** My name is Aunty Hamadi, and my last name is H-A-M-A-T-I. Thank you.
 
 **[00:16:23](https://youtu.be/5lw7aZav8PE?t=983) Zoning Board Chairman James Sullivan:** And Mr. Hamadi, you are the resident at 16 Crabtree, correct?
 
-**[00:16:27](https://youtu.be/5lw7aZav8PE?t=987) Awni Hamati (public comment):** That's correct.
+**[00:16:27](https://youtu.be/5lw7aZav8PE?t=987) Awni Hamati (applicant):** That's correct.
 
 **[00:16:27](https://youtu.be/5lw7aZav8PE?t=987) Zoning Board Chairman James Sullivan:** Okay. Just, I'll give you briefly how this works. You're here seeking a variance. The board members, who are also residents of the community, who volunteer their time to sit on this board, will listen to the reason why you're here. Mr. Gill, who happens to be the zoning officer of the township, will advise the board why you are here. There's some sort of a violation of probably some size or something on your property. He's going to tell us that. We're going to ask you to just tell us the who, the why, the where, how this is being done, what happened, and what brings you here tonight. We're going to make it nice and simple. There are some things that obviously have to go on the record as a matter of legality. We may have some questions of you, you may have some questions of us. Finally, I'm gonna go to a public portion as I just spoke about before, and I'll see if there's any commentary from any neighbors or anyone that wants to weigh in on this matter. So if you don't have any further questions at this point, you can proceed at your own pace.
 
-**[00:17:31](https://youtu.be/5lw7aZav8PE?t=1051) Awni Hamati (public comment):** - All right, good evening everyone. Howdy, Hamadi, again. I put up a storage shed in my backyard, and I'm seeking variance on a height issue. It is brought to my attention that I went over about eight inches, and I didn't know at the time. And I'm just seeking the height of the variance on it.
+**[00:17:31](https://youtu.be/5lw7aZav8PE?t=1051) Awni Hamati (applicant):** - All right, good evening everyone. Howdy, Hamadi, again. I put up a storage shed in my backyard, and I'm seeking variance on a height issue. It is brought to my attention that I went over about eight inches, and I didn't know at the time. And I'm just seeking the height of the variance on it.
 
 **[00:18:03](https://youtu.be/5lw7aZav8PE?t=1083) Zoning Board Chairman James Sullivan:** Okay. This is already built, you said, correct? Yes, sir. Okay. And did someone build it for you? Did you build it?
 
-**[00:18:11](https://youtu.be/5lw7aZav8PE?t=1091) Awni Hamati (public comment):** No, I had a company come do it.
+**[00:18:11](https://youtu.be/5lw7aZav8PE?t=1091) Awni Hamati (applicant):** No, I had a company come do it.
 
 **[00:18:12](https://youtu.be/5lw7aZav8PE?t=1092) Zoning Board Chairman James Sullivan:** Contract it? Okay. And he's not going to testify as to anything tonight?
 
-**[00:18:18](https://youtu.be/5lw7aZav8PE?t=1098) Awni Hamati (public comment):** No, they're in North Carolina.
+**[00:18:18](https://youtu.be/5lw7aZav8PE?t=1098) Awni Hamati (applicant):** No, they're in North Carolina.
 
 **[00:18:20](https://youtu.be/5lw7aZav8PE?t=1100) Zoning Board Chairman James Sullivan:** Okay, that's fine. I'm going to ask Mr. Gill why you're here. Okay, sir?
 
@@ -111,11 +111,11 @@
 
 **[00:22:46](https://youtu.be/5lw7aZav8PE?t=1366) Zoning Board Chairman James Sullivan:** Okay. Mr. Amati, I'm assuming you didn't understand that probably when you purchased this?
 
-**[00:22:52](https://youtu.be/5lw7aZav8PE?t=1372) Awni Hamati (public comment):** No, sir. I'm not a builder or a contractor.
+**[00:22:52](https://youtu.be/5lw7aZav8PE?t=1372) Awni Hamati (applicant):** No, sir. I'm not a builder or a contractor.
 
 **[00:22:58](https://youtu.be/5lw7aZav8PE?t=1378) Zoning Board Chairman James Sullivan:** Understood. I think you'd have to be an architect to actually understand it, right?
 
-**[00:23:01](https://youtu.be/5lw7aZav8PE?t=1381) Awni Hamati (public comment):** Correct.
+**[00:23:01](https://youtu.be/5lw7aZav8PE?t=1381) Awni Hamati (applicant):** Correct.
 
 **[00:23:02](https://youtu.be/5lw7aZav8PE?t=1382) Zoning Board Chairman James Sullivan:** Okay. Mr. Clancy, anything we need to put on the record here before we take a vote? Are you satisfied?
 
@@ -181,7 +181,7 @@
 
 **[00:32:56](https://youtu.be/5lw7aZav8PE?t=1976) Zoning Board Chairman James Sullivan:** Did you seek any permission from the homeowners association? I mean, I asked around to the people that are. I'm talking about a written document, sir.
 
-**[00:33:07](https://youtu.be/5lw7aZav8PE?t=1987) Awni Hamati (public comment):** No, sir. I don't have a written document.
+**[00:33:07](https://youtu.be/5lw7aZav8PE?t=1987) Awni Hamati (applicant):** No, sir. I don't have a written document.
 
 **[00:33:10](https://youtu.be/5lw7aZav8PE?t=1990) Zoning Board Chairman James Sullivan:** Okay. Mr. Clancy, would I be best to allow a vote to go on pending one or getting that before the board votes?
 
@@ -193,15 +193,15 @@
 
 **[00:33:51](https://youtu.be/5lw7aZav8PE?t=2031) Zoning Board Chairman James Sullivan:** Mr. Amati, I'm not trying to make it more difficult for you, but this is common when we deal with homeowners associations. and we do want a letter of either no interest or some restrictions or whatever they may place on it, thereby then the town comes in and says, the board says yes or no, independent of what your homeowners association. But we do require that. And before we can take a logical vote, I think it would only, we'd have to put the cart before the horse there, right? No, we have to put the horse before the cart. So that's what I think we need to do here.
 
-**[00:34:27](https://youtu.be/5lw7aZav8PE?t=2067) Awni Hamati (public comment):** go ahead mr mutter you can speak freely uh i just want to put this on record um i'm not running the business out of here okay um i there's no chance of running a business out of here um what i'm using this is for storage and personal space so there is no business going to be run out of here as far as the trees go yes i do want to put up trees i do want to make my home look beautiful but right now it's winter time and it's very difficult to plant anything in
+**[00:34:27](https://youtu.be/5lw7aZav8PE?t=2067) Awni Hamati (applicant):** go ahead mr mutter you can speak freely uh i just want to put this on record um i'm not running the business out of here okay um i there's no chance of running a business out of here um what i'm using this is for storage and personal space so there is no business going to be run out of here as far as the trees go yes i do want to put up trees i do want to make my home look beautiful but right now it's winter time and it's very difficult to plant anything in
 
 **[00:35:04](https://youtu.be/5lw7aZav8PE?t=2104) Zoning Board Chairman James Sullivan:** the winter time nobody's saying well we would just no no sir listen your neighbor brought that up and i i we would hope you would be a good neighbor and maybe help out there
 
-**[00:35:13](https://youtu.be/5lw7aZav8PE?t=2113) Awni Hamati (public comment):** i i believe i'm a great neighbor i get along with everybody um very easy going um yes there is there is there is plans in the future to do something like that um but of course money it's everybody's problem and you know and timing and uh it will it will happen um i'm going to do my best to do what
+**[00:35:13](https://youtu.be/5lw7aZav8PE?t=2113) Awni Hamati (applicant):** i i believe i'm a great neighbor i get along with everybody um very easy going um yes there is there is there is plans in the future to do something like that um but of course money it's everybody's problem and you know and timing and uh it will it will happen um i'm going to do my best to do what
 
 **[00:35:38](https://youtu.be/5lw7aZav8PE?t=2138) Zoning Board Chairman James Sullivan:** i could do all right so well i'll tell you what we it's already up so it's not a matter of you're waiting for a build so what i'm going to ask then upon the vice of counsel uh and and mr clancy in case you didn't join us. There's an attorney. He's an attorney who represents the board. So to keep us afoul away from doing anything wrong. So on council's advice, sir, I'm going to have to ask you to seek a letter of no interest or some allowance, whatever it may be. And you're going to have to present that to the township. They, of course, will forward to the zoning board. And then could actually take a vote on your matter so it might be it might be next month but again you already have the building up so now we have to grant the permission but i should well understood
 
-**[00:36:30](https://youtu.be/5lw7aZav8PE?t=2190) Awni Hamati (public comment):** i'm sorry yes i do understand sir i just have one thing sure um when i was doing all this if this was brought up to me beforehand this would have been a lot easier for me and that would have been an extra step that I would have to take and it would have been no problem to do it. I have no problem doing it now. I'm not refusing, but it would have been better if I would have known about this beforehand. I'm new to all this.
+**[00:36:30](https://youtu.be/5lw7aZav8PE?t=2190) Awni Hamati (applicant):** i'm sorry yes i do understand sir i just have one thing sure um when i was doing all this if this was brought up to me beforehand this would have been a lot easier for me and that would have been an extra step that I would have to take and it would have been no problem to do it. I have no problem doing it now. I'm not refusing, but it would have been better if I would have known about this beforehand. I'm new to all this.
 
 **[00:37:00](https://youtu.be/5lw7aZav8PE?t=2220) Zoning Board Chairman James Sullivan:** Yeah, I understand. The average person probably wouldn't know, but because the board hears so many of them, I was familiar with the fact that it was Lake Ridge and I know Lake Ridge as a homeowners association. Perhaps when you went to the building department, they may not have known that. I can't speak for them. So the advice that, you know, I can only give you is we have to follow certain rules. And that letter is going to be necessary for, if we grant the approval, the letter is going to be part of the package and part of the resolution.
 
@@ -211,15 +211,15 @@
 
 **[00:38:13](https://youtu.be/5lw7aZav8PE?t=2293) Zoning Board Member Leon Scogno:** Mr. Hamadi, you had a shed there before. This is a replacement of what you had there. Is that correct?
 
-**[00:38:21](https://youtu.be/5lw7aZav8PE?t=2301) Awni Hamati (public comment):** No, this is in addition to my shed.
+**[00:38:21](https://youtu.be/5lw7aZav8PE?t=2301) Awni Hamati (applicant):** No, this is in addition to my shed.
 
 **[00:38:24](https://youtu.be/5lw7aZav8PE?t=2304) Zoning Board Member Leon Scogno:** No. Yes. Your survey shows that you had a shed there. Correct. So that's gone. Now you built another one. Correct. What was the size of the old one? um i believe is uh 10 by as big as no a normal shed push the button to raise your hand yeah okay okay thank you thank you mr scott and also you're having electricity running there
 
-**[00:38:57](https://youtu.be/5lw7aZav8PE?t=2337) Awni Hamati (public comment):** yes i do have a permit for that also oh you have the permit for the electricity correct
+**[00:38:57](https://youtu.be/5lw7aZav8PE?t=2337) Awni Hamati (applicant):** yes i do have a permit for that also oh you have the permit for the electricity correct
 
 **[00:39:02](https://youtu.be/5lw7aZav8PE?t=2342) Zoning Board Chairman James Sullivan:** and of course you know Mr. Imani that it cannot be used for living quarters
 
-**[00:39:07](https://youtu.be/5lw7aZav8PE?t=2347) Awni Hamati (public comment):** no not playing a living unless my wife throws me out but I'm good okay well then you got to go to
+**[00:39:07](https://youtu.be/5lw7aZav8PE?t=2347) Awni Hamati (applicant):** no not playing a living unless my wife throws me out but I'm good okay well then you got to go to
 
 **[00:39:14](https://youtu.be/5lw7aZav8PE?t=2354) Zoning Board Chairman James Sullivan:** the car you got to live in the car I'm joking but uh please if you would seek that letter the quicker you get it in the quicker we can put this right back on the schedule uh we've already heard the testimony I've asked anybody if they had any questions they don't have any other than what Mr. Cognum has brought forward. So it is going to be a requirement for us to be able to act on. No problem. I respect your decision. Thank you. All right. Well, thank you very much, sir. Listen, we're to help the homeowners, not hurt the homeowners, but we just have to do things in understood. All right. Thank you very much for appearing for the board this evening, sir. We'll
 
@@ -233,7 +233,7 @@
 
 **[00:40:12](https://youtu.be/5lw7aZav8PE?t=2412) Zoning Board Chairman James Sullivan:** So, so Mr. Amadi, on March 16th, get that letter quickly. And our next meeting would be on March 16th. And we will hear this matter again. You will not have to further notice. You had to further, you had to notice the first time around. you will not have to re-notice them, okay?
 
-**[00:40:29](https://youtu.be/5lw7aZav8PE?t=2429) Awni Hamati (public comment):** Okay, thank you. All right, sir.
+**[00:40:29](https://youtu.be/5lw7aZav8PE?t=2429) Awni Hamati (applicant):** Okay, thank you. All right, sir.
 
 **[00:40:32](https://youtu.be/5lw7aZav8PE?t=2432) Assistant Township Planner Natalie Tse:** Chairman? Go ahead.
 
@@ -249,7 +249,7 @@
 
 **[00:41:01](https://youtu.be/5lw7aZav8PE?t=2461) Zoning Board Chairman James Sullivan:** Okay. And there is none, correct? Correct. Okay. So public court is closed. All right, Mr. Ramadi, we'll see you next month then as soon as you can get that one.
 
-**[00:41:14](https://youtu.be/5lw7aZav8PE?t=2474) Awni Hamati (public comment):** Thank you so much. Okay. Good night, sir.
+**[00:41:14](https://youtu.be/5lw7aZav8PE?t=2474) Awni Hamati (applicant):** Thank you so much. Okay. Good night, sir.
 
 **[00:41:16](https://youtu.be/5lw7aZav8PE?t=2476) Zoning Board Chairman James Sullivan:** Good night. Board members, we have one other item of business, and that would be the resolution. that's a 28-2022Z Interbell Automotive Corp. Nobody else is calling in about. Okay, this is
 

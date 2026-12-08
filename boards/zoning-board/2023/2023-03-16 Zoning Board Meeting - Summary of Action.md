@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Summary of Action, Zoning Board Meeting of 2023-03-16
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a17cdf3e-4eab-4c4c-93f8-99d54da6b53f/2023-03-16_Zoning_Board_Summary_of_Action.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2023-03-16 Zoning Board Meeting - Transcript](2023-03-16%20Zoning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

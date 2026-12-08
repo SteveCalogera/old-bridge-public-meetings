@@ -55,7 +55,7 @@ Then run `./transcribe.sh --rename "meetings/Zoning Board Meeting February 16th,
 - just before, Speaker 6: "…for adoption please do so someone want to raise their hand i'll move it is there a second second connor second by connor"
   - **[00:44:43]** "roll call please miss c mr connor yes mr stoner i see is uh present now mr stoner yes uh miss"
 
-## Speaker 12: Awni Hamati (public comment)
+## Speaker 12: Awni Hamati (applicant)
 1.9 min of speech, 13 paragraphs, first at 00:16:16. Name source: names.json.
 
 - just before, Speaker 6: "… before the horse there, right? No, we have to put the horse before the cart. So that's what I think we need to do here."
@@ -120,7 +120,7 @@ Then run `./transcribe.sh --rename "meetings/Zoning Board Meeting February 16th,
 - just before, Speaker 6: "…Okay. And there is none, correct?"
   - **[00:41:04]** "Correct. Okay. So public court is closed."
 
-## Speaker 30: Awni Hamati (public comment)
+## Speaker 30: Awni Hamati (applicant)
 0.0 min of speech, 1 paragraphs, first at 00:41:14. Name source: names.json.
 
 - just before, Speaker 6: "…All right, Mr. Ramadi, we'll see you next month then as soon as you can get that one."
@@ -132,7 +132,7 @@ Then run `./transcribe.sh --rename "meetings/Zoning Board Meeting February 16th,
 - just before, Speaker 13: "…Yes, that's correct. Okay."
   - **[00:23:35]** "So it's also somewhat de minimis."
 
-## Speaker 25: Awni Hamati (public comment)
+## Speaker 25: Awni Hamati (applicant)
 0.0 min of speech, 1 paragraphs, first at 00:40:29. Name source: names.json.
 
 - just before, Speaker 6: "… further notice. You had to further, you had to notice the first time around. you will not have to re-notice them, okay?"
@@ -144,7 +144,7 @@ Then run `./transcribe.sh --rename "meetings/Zoning Board Meeting February 16th,
 - just before, Speaker 25: "…Okay, thank you. All right, sir."
   - **[00:40:32]** "Chairman? Go ahead."
 
-## Speaker 16: Awni Hamati (public comment)
+## Speaker 16: Awni Hamati (applicant)
 0.0 min of speech, 1 paragraphs, first at 00:23:01. Name source: names.json.
 
 - just before, Speaker 6: "…Understood. I think you'd have to be an architect to actually understand it, right?"
