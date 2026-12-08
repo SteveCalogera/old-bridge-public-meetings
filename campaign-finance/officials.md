@@ -1,6 +1,6 @@
 # Campaign finance by official and party committee
 
-One section per sitting official (December 2026) and per Old Bridge municipal party committee: their ELEC committees, the biggest itemized donors, the biggest payees, and gifts they made. Totals are sums of the itemized rows in this folder, not official totals: see the cautions in [README.md](README.md). Slate committees are listed under each member covered here; their money was raised for the whole slate.
+One section per sitting official (December 2026), then per former official and losing candidate for mayor or council (2016–2026), then per Old Bridge municipal party committee: their ELEC committees, the biggest itemized donors, the biggest payees, and gifts they made. Totals are sums of the itemized rows in this folder, not official totals: see the cautions in [README.md](README.md). Slate committees are listed under each member covered here; their money was raised for the whole slate. Each candidate's offices, years and results are in [candidates.csv](candidates.csv).
 
 ## Debbie Walker
 
@@ -563,6 +563,773 @@ Gifts this person made that ELEC lists under their name (3; matched by name and 
 | 2024-07-22 | $2,000.00 | VENKATESAN, KIRAN | 2024 School Board-Nov. | [record](https://www.njelecefilesearch.com/SearchContributionInteractive?cid=2095391) |
 | 2024-08-05 | $2,000.00 | VENKATESAN, KIRAN | 2024 School Board-Nov. | [record](https://www.njelecefilesearch.com/SearchContributionInteractive?cid=2095392) |
 | 2024-11-12 | $1,000.00 | VENKATESAN, KIRAN | 2024 School Board-Nov. | [record](https://www.njelecefilesearch.com/SearchContributionInteractive?cid=2162971) |
+
+# Former officials and other candidates
+
+Everyone who ran for Old Bridge mayor or council from 2016 to 2026 and does not hold a seat now, in the order they first ran. Their offices and years are under each name; the results, with sources, are in [candidates.csv](candidates.csv).
+
+## June Dungee
+
+Ran for: Ward 3 council (unexpired term) (2016); Ward 3 council (2017); Council at-large (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| DUNGEE, JUNE | 17 | 2019-04-01 | 2020-04-17 | 9 | $5,163.13 | $0.00 |
+| DUNGEE, JUNE T | 16 | 2016-07-07 | 2017-07-10 | 12 | $6,933.46 | $0.00 |
+| MERWIN ARBIOL DUNGEE & MAHER OLD BRIDGE DEMOCRATS WIN WITH DAVE | 10 | 2019-06-24 | 2020-04-17 | 19 | $49,718.54 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| MERWIN FOR MAYOR | $13,094.56 | 9 | 2019 General, 2019 Primary |
+| MIDDLESEX COUNTY DEMOCRATIC CAMPAIGN 2019 | $10,558.96 | 2 | 2019 General |
+| MAHER FOR COUNCIL | $8,136.75 | 4 | 2019 General |
+| DUNGEE FOR COUNCIL | $7,114.42 | 4 | 2019 General |
+| ARBIOL FOR COUNCIL | $6,484.48 | 4 | 2019 General |
+| MIDDLESEX COUNTY DEMOCRATIC ORGANIZATION | $5,298.57 | 2 | 2019 General, 2019 Primary |
+| SCOTT FOR SHERIFF | $3,483.93 | 1 | 2019 General |
+| T&M ASSOCIATES | $2,600.00 | 1 | 2016 General |
+| DUNGEE, JUNE T | $1,315.60 | 2 | 2017 Primary |
+| CERRA FOR MAYOR | $1,300.00 | 3 | 2016 General |
+
+## Frank Weber
+
+Ran for: Ward 3 council (unexpired term) (2016); Ward 3 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| WEBER, FRANK | 1 | 2016-11-18 | 2016-11-18 | 0 | $0.00 | $0.00 |
+| WEBER, FRANK R | 3 | 2017-06-15 | 2019-04-08 | 1 | $2,000.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| GOPAC ELECTION FUND | $2,000.00 | 1 | 2017 General |
+
+## Edina Brown
+
+Ran for: Ward 3 council (2017); municipal office (not stated) (2021).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| BROWN, EDINA | 24 | 2017-03-13 | 2021-07-16 | 6 | $2,695.80 | $60.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| CERRA FOR MAYOR | $1,632.67 | 4 | 2017 Primary, 2021 Primary |
+| RAZZOLI FOR COUNCIL | $663.13 | 1 | 2017 Primary |
+| ADVANCED POWER PRODUCTS & SOLUTIONS INC | $400.00 | 1 | 2017 Primary |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| TD BANK | $60.00 | 6 |
+
+## Theresa Burns
+
+Ran for: municipal office (not stated) (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| BURNS, THERESA | 4 | 2017-09-19 | 2017-12-08 | 2 | $450.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| SZAKIELO, DANIEL | $450.00 | 2 | 2017 General |
+
+## Richard J. Greene
+
+Ran for: Ward 5 council (2017); municipal office (not stated) (2021).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| GREENE, RICHARD J | 6 | 2014-01-08 | 2017-08-21 | 4 | $3,215.66 | $0.00 |
+| PANOS GREEN MOLLIS & ROSENCRANZ FOR COUNCIL | 9 | 2016-11-02 | 2018-01-29 | 1 | $600.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| DANCER, RON | $1,000.00 | 1 | 2017 Primary |
+| THOMPSON, SAM | $1,000.00 | 1 | 2017 Primary |
+| PANOS GREENE MOLLIS ROSENCRANZ FOR COUNCIL | $715.66 | 1 | 2021 Primary |
+| BACCHETTA, MICHAEL | $600.00 | 1 | 2017 Primary |
+| CLIFTON, ROB | $500.00 | 1 | 2017 Primary |
+
+## Annette Tunyla Hopman
+
+Ran for: Ward 5 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| HOPMAN, ANNETTE TUNYLA | 5 | 2017-03-13 | 2018-04-04 | 1 | $22.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| OLD BRIDGE TWP DEMOCRATIC COUNTY CMTE INC | $22.00 | 1 | 2017 General |
+
+## Joseph Mollis
+
+Ran for: Ward 1 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| MOLLIS, JOSEPH | 4 | 2017-05-03 | 2017-06-23 | 3 | $2,500.00 | $0.00 |
+| PANOS GREEN MOLLIS & ROSENCRANZ FOR COUNCIL | 9 | 2016-11-02 | 2018-01-29 | 1 | $600.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| DANCER, RON | $1,000.00 | 1 | 2017 Primary |
+| THOMPSON, SAM | $1,000.00 | 1 | 2017 Primary |
+| BACCHETTA, MICHAEL | $600.00 | 1 | 2017 Primary |
+| CLIFTON, ROB | $500.00 | 1 | 2017 Primary |
+
+## John E. Murphy III
+
+Ran for: Ward 6 council (2017, 2021).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| MURPHY, JOHN E III | 26 | 2017-05-09 | 2021-10-20 | 1 | $500.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| CIATTARELLI, JACK | $500.00 | 1 | 2017 Primary |
+
+## Lucille Panos
+
+Ran for: Ward 6 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| PANOS GREEN MOLLIS & ROSENCRANZ FOR COUNCIL | 9 | 2016-11-02 | 2018-01-29 | 1 | $600.00 | $0.00 |
+| PANOS, LUCILLE | 3 | 2017-05-26 | 2017-05-26 | 3 | $2,500.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| DANCER, RONALD S | $1,000.00 | 1 | 2017 Primary |
+| LISTED, NO NAME | $1,000.00 | 1 | 2017 Primary |
+| BACCHETTA, MICHAEL | $600.00 | 1 | 2017 Primary |
+| CLIFTON FOR ASSEMBLY | $500.00 | 1 | 2017 Primary |
+
+## Alan Rosencranz
+
+Ran for: Ward 4 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| PANOS GREEN MOLLIS & ROSENCRANZ FOR COUNCIL | 9 | 2016-11-02 | 2018-01-29 | 1 | $600.00 | $0.00 |
+| ROSENCRANZ, ALAN | 9 | 2016-10-12 | 2017-11-06 | 7 | $5,741.99 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| PANOS GREENE MOLLIS & ROSENCRANZ FOR COUNCIL | $1,932.00 | 1 | 2017 General |
+| THOMPSON SAM FOR SENATE | $1,000.00 | 1 | 2017 Primary |
+| DANCER RON FOR ASSEMBLY EFO | $1,000.00 | 1 | 2017 Primary |
+| BACCHETTA, MICHAEL | $600.00 | 1 | 2017 Primary |
+| CLIFTON FOR ASSEMBLY | $500.00 | 1 | 2017 Primary |
+| ACE RX SPECIALITY PHARMACY | $500.00 | 1 | 2017 General |
+| DANCER RON EFO | $500.00 | 1 | 2017 General |
+| ROSENCRANZ, ALAN | $309.99 | 1 | 2017 Primary |
+
+## Zeeshan Siddiqi
+
+Ran for: Ward 2 council (2017); Ward 2 council (unexpired term) (2020).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| SIDDIQI, ZEESHAN | 42 | 2017-03-13 | 2025-07-02 | 10 | $3,076.91 | $2,375.83 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| ADMED, WASIF | $500.00 | 1 | 2017 General |
+| SHAIKH, HARRIS A | $500.00 | 1 | 2017 General |
+| ZABAIR, MOHAMMAD A | $500.00 | 1 | 2017 General |
+| NADEEM, SHAISTA | $500.00 | 1 | 2020 General |
+| ZUBAIR, MOHAMMAD | $500.00 | 2 | 2020 General |
+| BLUE VICTORY FUND | $500.00 | 1 | 2020 General |
+| KAMAL, FARUKH | $400.00 | 1 | 2017 General |
+| BROWN FOR COUNCIL | $-23.09 | 1 | 2017 General |
+| OLD BRIDGE TWP DEMOCRATIC COUNTY CMTE INC | $-300.00 | 1 | 2017 General |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| DECARO FOR COUNCIL | $1,050.00 | 2 |
+| CALI COLNSULTING GROUP LLC | $568.52 | 1 |
+| OLD BRIDGE TOWNSHIP DEMOCRATIC COUNTY COMMITTEE INC | $300.00 | 1 |
+| SHEARER FOR COUNCIL | $100.00 | 1 |
+| DESAI FOR COUNCIL | $100.00 | 1 |
+| MERWIN FOR COUNCIL | $100.00 | 1 |
+| HLAVA FOR COUNCIL | $100.00 | 1 |
+| POSTMASTER OLD BRIDGE | $27.25 | 1 |
+| VANTIV ECOMMERCE FUNDS DISB | $19.56 | 2 |
+| ACTBLUE DONATE | $10.50 | 1 |
+
+## Balwinder Singh
+
+Ran for: municipal office (not stated) (2017).
+
+ELEC lists SINGH, BALWINDER (ELEC entity 378229), but no filings or itemized gifts were found for it.
+
+## Gina Talamo
+
+Ran for: Ward 4 council (2017, 2025).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| TALAMO, GINA | 2 | 2025-05-09 | 2025-05-13 | 0 | $0.00 | $0.00 |
+| TALAMO, GINA M | 4 | 2017-05-09 | 2017-06-05 | 0 | $0.00 | $0.00 |
+
+## Robert C. Thompson Sr.
+
+Ran for: Ward 1 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| THOMPSON, ROBERT C SR | 6 | 2017-05-08 | 2017-11-16 | 2 | $2,500.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| GOPAC ELECTION FUND | $2,000.00 | 1 | 2017 General |
+| CIATTARELLI FOR ASSEMBLY | $500.00 | 1 | 2017 Primary |
+
+## Kenneth R. Totten
+
+Ran for: Ward 6 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| TOTTEN, KENNETH R | 10 | 2017-03-13 | 2017-11-29 | 9 | $9,217.59 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| OLD BRIDGE TWP DEMOCRATIC COUNTY CMTE INC | $3,567.59 | 4 | 2017 General |
+| OLD BRIDGE TOWNSHIP DEMOCRATIC COUNTY CMTE INC | $3,250.00 | 1 | 2017 General |
+| DAVIDOFF, E MARTIN | $900.00 | 1 | 2017 Primary |
+| CARTERET DEMOCRATIC ORGANIZATION | $500.00 | 1 | 2017 Primary |
+| SODANO, AL | $500.00 | 1 | 2017 General |
+| KWASNIK, JOHN F | $500.00 | 1 | 2017 General |
+
+## Rosemarie Watkins
+
+Ran for: Ward 3 council (2017).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| WATKINS, ROSEMARIE | 2 | 2017-10-05 | 2017-10-05 | 0 | $0.00 | $0.00 |
+
+## Raya Arbiol
+
+Ran for: Council at-large (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| ARBIOL, RAYA | 16 | 2019-04-08 | 2020-04-17 | 9 | $5,528.13 | $0.00 |
+| MERWIN ARBIOL DUNGEE & MAHER OLD BRIDGE DEMOCRATS WIN WITH DAVE | 10 | 2019-06-24 | 2020-04-17 | 19 | $49,718.54 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| MERWIN FOR MAYOR | $13,094.56 | 9 | 2019 General, 2019 Primary |
+| MIDDLESEX COUNTY DEMOCRATIC CAMPAIGN 2019 | $10,558.96 | 2 | 2019 General |
+| MAHER FOR COUNCIL | $8,136.75 | 4 | 2019 General |
+| DUNGEE FOR COUNCIL | $7,114.42 | 4 | 2019 General |
+| ARBIOL FOR COUNCIL | $6,484.48 | 4 | 2019 General |
+| MIDDLESEX COUNTY DEMOCRATIC ORGANIZATION | $5,298.57 | 2 | 2019 General, 2019 Primary |
+| SCOTT FOR SHERIFF | $3,483.93 | 1 | 2019 General |
+| BLUE VICTORY FUND | $700.00 | 1 | 2019 General |
+| MIDDLESEX COUNTY FEDERATION OF DEMOCRATIC WOMEN | $375.00 | 1 | 2019 General |
+
+## Brian J. Cahill Sr.
+
+Ran for: municipal office (not stated) (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| CAHILL, BRIAN J SR | 9 | 2017-05-11 | 2019-02-25 | 1 | $500.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| CAHILL, BRIAN | $500.00 | 1 | 2019 Primary |
+
+## Kim Castagne
+
+Ran for: Council at-large (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| CASTAGNE, KIM | 5 | 2019-01-24 | 2019-05-24 | 10 | $4,604.48 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| RAZZOLI FOR MAYOR | $4,004.48 | 2 | 2019 Primary |
+| BLECH, PAUL | $100.00 | 1 | 2019 Primary |
+| CASTAGNE, MATTHEW | $100.00 | 1 | 2019 Primary |
+| MICHAEL, DIANE | $100.00 | 1 | 2019 Primary |
+| VASS, ALLISON T | $100.00 | 1 | 2019 Primary |
+| COLENTINO, ANTHONY | $50.00 | 1 | 2019 Primary |
+| DECARO, JILL | $50.00 | 1 | 2019 Primary |
+| KARNBUTH, MICHELLE | $50.00 | 1 | 2019 Primary |
+| PACELLA, ELAINA | $50.00 | 1 | 2019 Primary |
+
+## Sam Ferraro
+
+Ran for: Council at-large (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| FERRARO, SAMUEL | 6 | 2019-01-24 | 2019-06-24 | 11 | $8,295.38 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| RAZZOLI FOR MAYOR | $6,410.28 | 3 | 2019 Primary |
+| SCIARETTA, RICHARD D | $866.66 | 1 | 2019 Primary |
+| MEYER FOR COUNCIL | $593.44 | 1 | 2019 Primary |
+| LINKLETTER, MAUREEN | $100.00 | 1 | 2019 Primary |
+| MURAWSKI, JOE | $100.00 | 1 | 2019 Primary |
+| WILLEY, JENN | $100.00 | 1 | 2019 Primary |
+| CASANOVA, LUCILLE | $50.00 | 1 | 2019 Primary |
+| PIZZULLI, MIKE | $50.00 | 1 | 2019 Primary |
+| SHEERIN, DAMON | $25.00 | 1 | 2019 Primary |
+
+## Owen Henry
+
+Ran for: Mayor (2019, 2023).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| HENRY, OWEN | 43 | 2016-04-12 | 2023-11-27 | 74 | $64,252.00 | $49,395.90 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| GOPAC ELECTION FUND | $5,100.00 | 2 | 2019 General, 2023 Primary |
+| MADISON INDUSTRIES INC | $4,801.00 | 5 | 2019 General, 2019 Primary |
+| OLD BRIDGE CHEMICALS INC | $4,801.00 | 5 | 2019 General, 2019 Primary |
+| MINNICK, TERESA | $2,600.00 | 3 | 2023 Primary |
+| BERGER, ERIC | $2,500.00 | 1 | 2019 General |
+| HOME CARE FOR YOU INC | $2,500.00 | 1 | 2019 General |
+| KELLY, MICHAEL | $2,500.00 | 1 | 2023 Primary |
+| MADISON INDUSTRIES, INC. | $2,500.00 | 1 | 2023 Primary |
+| OLD BRIDGE CHEMICALS, INC. | $2,500.00 | 1 | 2023 Primary |
+| TRITON BENEFITS & HR | $2,500.00 | 2 | 2023 Primary |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| OWEN HENRY FOR SENATE | $15,592.42 | 3 |
+| CONGREGATION BETH OHR | $2,994.00 | 3 |
+| SAYREVILLE B.I.C. | $2,700.00 | 5 |
+| PALMS PLAZA CATERING | $2,140.00 | 2 |
+| OLD BRIDGE HIGH SCHOOL SCHOLARSHIP | $1,750.00 | 3 |
+| ST. JOSEPH HIGH SCHOOL | $1,700.00 | 2 |
+| OLD BRIDGE LITTLE LEAGUE | $1,200.00 | 4 |
+| OLD BRIDGE SWS FOOTBALL & CHEER | $1,200.00 | 2 |
+| NEW HORIZONS IN AUTISM | $1,000.00 | 2 |
+| SAINT JOHN VIANNEY HIGH SCHOOL | $1,000.00 | 1 |
+
+## Dennis M. Maher
+
+Ran for: Council at-large (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| MAHER, DENNIS M | 17 | 2019-03-28 | 2020-04-17 | 9 | $5,993.13 | $0.00 |
+| MERWIN ARBIOL DUNGEE & MAHER OLD BRIDGE DEMOCRATS WIN WITH DAVE | 10 | 2019-06-24 | 2020-04-17 | 19 | $49,718.54 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| MERWIN FOR MAYOR | $13,094.56 | 9 | 2019 General, 2019 Primary |
+| MIDDLESEX COUNTY DEMOCRATIC CAMPAIGN 2019 | $10,558.96 | 2 | 2019 General |
+| MAHER FOR COUNCIL | $8,136.75 | 4 | 2019 General |
+| ARBIOL FOR COUNCIL | $7,324.48 | 5 | 2019 General |
+| DUNGEE FOR COUNCIL | $7,114.42 | 4 | 2019 General |
+| MIDDLESEX COUNTY DEMOCRATIC ORGANIZATION | $5,298.57 | 2 | 2019 General, 2019 Primary |
+| SCOTT FOR SHERIFF | $3,483.93 | 1 | 2019 General |
+| BLUE VICTORY FUND | $700.00 | 1 | 2019 General |
+
+## Justin Meyer
+
+Ran for: Council at-large (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| MEYER, JUSTIN | 6 | 2019-01-25 | 2019-06-24 | 7 | $7,801.94 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| RAZZOLI FOR MAYOR | $6,410.28 | 3 | 2019 Primary |
+| SCIARETTA, RICHARD D | $866.66 | 1 | 2019 Primary |
+| HYNES, PETER J | $400.00 | 1 | 2019 Primary |
+| MIKALILA, AJAY | $100.00 | 1 | 2019 Primary |
+| SHEERIN, DAMON | $25.00 | 1 | 2019 Primary |
+
+## John Milner
+
+Ran for: Mayor (2019).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| MILNER, JOHN | 1 | 2021-07-20 | 2021-07-20 | 0 | $0.00 | $0.00 |
+
+## Enid Crespo
+
+Ran for: Ward 3 council (2021).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| CRESPO, ENID | 6 | 2021-05-14 | 2021-10-05 | 0 | $0.00 | $0.00 |
+
+## Jill (Gualtieri-)DeCaro
+
+Ran for: Ward 4 council (2021, 2025); Ward 4 council (special election, 22 Mar 2022) (2022); Mayor (2023).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| DECARO AHEARN FISCHER & MERWIN 2023 OLD BRIDGE DEMOCRATS | 18 | 2023-08-02 | 2024-02-14 | 63 | $86,517.68 | $99,722.81 |
+| DECARO, JILL | 49 | 2021-03-22 | 2024-02-14 | 61 | $59,283.04 | $99,316.67 |
+| GUALTIERI-DECARO FISCHER MERWIN & MACGWYER 2023 OLD BRIDGE DEMOCRATS | 9 | 2023-04-13 | 2023-06-19 | 11 | $21,560.09 | $0.00 |
+| GUALTIERI-DECARO, JILL L | 9 | 2025-05-02 | 2025-11-19 | 2 | $750.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| DECARO FOR MAYOR | $39,510.61 | 17 | 2023 General, 2023 Primary |
+| MERWIN FOR COUNCIL | $21,225.98 | 16 | 2021 General, 2023 General, 2023 Primary |
+| FISCHER FOR COUNCIL | $15,692.12 | 12 | 2023 General, 2023 Primary |
+| AHEARN FOR COUNCIL | $13,588.45 | 10 | 2023 General |
+| MIDDLESEX COUNTY DEMOCRATIC ORGANIZATION | $11,463.83 | 5 | 2021 General, 2023 General |
+| OLD BRIDGE TOWNSHIP DEMOCRATIC COUNTY COMMITTEE IN C | $6,870.60 | 12 | 2023 General |
+| CYCLE CONTRIBUTIONS UNDER THRESHOLD | $6,026.07 | 1 | 2023 General |
+| DESAI FOR COUNCIL | $5,350.00 | 4 | 2021 General, 2023 General |
+| CENTER STATE | $5,200.00 | 1 | 2023 General |
+| OLD BRIDGE DEMOCRATIC ELECTION FOR MAYOR | $5,107.19 | 3 | 2023 Primary |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| MORGAN PRINTING SERVICES | $56,654.24 | 19 |
+| ANTONELLI KANTOR, PC | $37,762.94 | 1 |
+| 2023 OLD BRIDGE DEMOCRATS | $34,050.61 | 15 |
+| MORGAN PRINTING | $11,410.39 | 12 |
+| THE OPERATIONS GROUP | $10,000.00 | 2 |
+| ALL AROUND OLD BRIDGE | $4,625.00 | 7 |
+| ROBOCENT INC | $4,000.00 | 1 |
+| DECARO FOR COUNCIL | $3,300.65 | 1 |
+| SUMMIT PRINTING | $3,274.19 | 1 |
+| PALMS PLAZA CATERING | $2,856.66 | 1 |
+
+## Kevin Garcia
+
+Ran for: Ward 1 council (2021, 2025).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| GARCIA, KEVIN | 7 | 2025-05-19 | 2025-10-17 | 0 | $0.00 | $0.00 |
+| GARCIA, KEVIN J | 5 | 2021-05-04 | 2021-10-04 | 5 | $1,400.00 | $451.71 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| ALAIMO, RICHARD | $300.00 | 1 | 2021 Primary |
+| ENVIRONMENTAL RESOLUTIONS, INC. | $300.00 | 1 | 2021 Primary |
+| SAMUEL, DAVID | $300.00 | 1 | 2021 Primary |
+| HOLMAN FRENIA , ALLISON P.C. | $300.00 | 1 | 2021 Primary |
+| GRANATA, LOUIS | $200.00 | 1 | 2021 Primary |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| KEVIN GARCIA NJ CERTIFICATION | $451.71 | 1 |
+
+## Lance Hilfman
+
+Ran for: Ward 5 council (2021).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| HILFMAN, LANCE | 7 | 2021-06-04 | 2021-11-12 | 2 | $2,200.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| NJEA PAC | $1,800.00 | 1 | 2021 General |
+| COLLIERS ENGINEERING & DESIGN INC | $400.00 | 1 | 2021 General |
+
+## Nina Jochnowitz
+
+Ran for: Ward 6 council (2021, 2025).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| JOCHNOWITZ, NINA | 13 | 2021-05-04 | 2025-09-03 | 7 | $2,298.27 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| JOCHNOWITZ, NINA | $1,748.27 | 5 | 2021 General |
+| COLLIERS ENGINEERING & DESIGN INC | $400.00 | 1 | 2021 General |
+| SHU, JOHN | $150.00 | 1 | 2021 General |
+
+## Peter Shearer
+
+Ran for: Ward 2 council (2021, 2025).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| SHEARER, PETER | 9 | 2021-05-07 | 2025-08-28 | 1 | $50.00 | $0.00 |
+| SHEARER, PETER R | 4 | 2021-06-30 | 2021-11-12 | 1 | $400.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| COLLIERS ENGINEERING & DESIGN INC | $400.00 | 1 | 2021 General |
+| SHEARER, PETER | $50.00 | 1 | 2025 General |
+
+## Kevin Ahearn
+
+Ran for: Council at-large (2023).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| AHEARN, KEVIN J | 12 | 2023-07-20 | 2024-02-14 | 11 | $13,944.86 | $13,444.86 |
+| DECARO AHEARN FISCHER & MERWIN 2023 OLD BRIDGE DEMOCRATS | 18 | 2023-08-02 | 2024-02-14 | 63 | $86,517.68 | $99,722.81 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| DECARO FOR MAYOR | $34,050.61 | 15 | 2023 General |
+| MERWIN FOR COUNCIL | $15,045.36 | 13 | 2023 General |
+| AHEARN FOR COUNCIL | $13,588.45 | 10 | 2023 General |
+| FISCHER FOR COUNCIL | $12,702.12 | 10 | 2023 General |
+| OLD BRIDGE TOWNSHIP DEMOCRATIC COUNTY COMMITTEE IN C | $6,870.60 | 12 | 2023 General |
+| CENTER STATE ENGINEERING | $5,200.00 | 1 | 2023 General |
+| DESAI FOR COUNCIL | $3,000.00 | 1 | 2023 General |
+| MIDDLESEX COUNTY DEMOCRATIC ORGANIZATION | $2,953.80 | 2 | 2023 General |
+| CYCLE CONRIBUTIONS UNDER THRESHOLD | $2,861.00 | 1 | 2023 General |
+| NEW JERSEY DEMOCRATIC STATE COMMITTEE | $1,306.74 | 1 | 2023 General |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| MORGAN PRINTING SERVICES | $56,654.24 | 19 |
+| 2023 OLD BRIDGE DEMOCRARS | $13,444.86 | 9 |
+| THE OPERATIONS GROUP | $10,000.00 | 2 |
+| ROBOCENT INC | $4,000.00 | 1 |
+| SUMMIT PRINTING | $3,274.19 | 1 |
+| ALL AROUND OLD BRIDGE | $3,000.00 | 3 |
+| PALMS PLAZA CATERING | $2,856.66 | 1 |
+| PANTHER PRESS | $2,300.00 | 3 |
+| EXCLUSIVE SHOPAHOLIC PUBLICATIONS | $1,800.00 | 1 |
+| BRASS RAIL BAR AND GRILL | $1,732.00 | 1 |
+
+## Krista Fischer
+
+Ran for: Council at-large (2023).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| DECARO AHEARN FISCHER & MERWIN 2023 OLD BRIDGE DEMOCRATS | 18 | 2023-08-02 | 2024-02-14 | 63 | $86,517.68 | $99,722.81 |
+| FISCHER, KRISTA | 14 | 2023-04-13 | 2024-02-14 | 11 | $12,985.00 | $12,702.12 |
+| GUALTIERI-DECARO FISCHER MERWIN & MACGWYER 2023 OLD BRIDGE DEMOCRATS | 9 | 2023-04-13 | 2023-06-19 | 11 | $21,560.09 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| DECARO FOR MAYOR | $39,510.61 | 17 | 2023 General, 2023 Primary |
+| MERWIN FOR COUNCIL | $20,086.67 | 15 | 2023 General, 2023 Primary |
+| FISCHER FOR COUNCIL | $15,692.12 | 12 | 2023 General, 2023 Primary |
+| AHEARN FOR COUNCIL | $13,588.45 | 10 | 2023 General |
+| OLD BRIDGE TOWNSHIP DEMOCRATIC COUNTY COMMITTEE IN C | $6,870.60 | 12 | 2023 General |
+| CENTER STATE ENGINEERING | $5,200.00 | 1 | 2023 General |
+| OLD BRIDGE DEMOCRATIC ELECTION FOR MAYOR | $5,107.19 | 3 | 2023 Primary |
+| DESAI FOR COUNCIL | $3,000.00 | 1 | 2023 General |
+| MACGWYRE FOR COUNCIL | $2,961.59 | 2 | 2023 Primary |
+| MIDDLESEX COUNTY DEMOCRATIC ORGANIZATION | $2,953.80 | 2 | 2023 General |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| MORGAN PRINTING SERVICES | $56,654.24 | 19 |
+| 2023 OLD BRIDGE DEMOCRATS | $12,702.12 | 10 |
+| THE OPERATIONS GROUP | $10,000.00 | 2 |
+| ROBOCENT INC | $4,000.00 | 1 |
+| SUMMIT PRINTING | $3,274.19 | 1 |
+| ALL AROUND OLD BRIDGE | $3,000.00 | 3 |
+| PALMS PLAZA CATERING | $2,856.66 | 1 |
+| PANTHER PRESS | $2,300.00 | 3 |
+| EXCLUSIVE SHOPAHOLIC PUBLICATIONS | $1,800.00 | 1 |
+| BRASS RAIL BAR AND GRILL | $1,732.00 | 1 |
+
+## J. Maxine MacGwyre
+
+Ran for: Council at-large (2023).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| GUALTIERI-DECARO FISCHER MERWIN & MACGWYER 2023 OLD BRIDGE DEMOCRATS | 9 | 2023-04-13 | 2023-06-19 | 11 | $21,560.09 | $0.00 |
+| MACGWYRE, J MAXINE | 5 | 2023-04-13 | 2023-06-01 | 0 | $0.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| DECARO FOR MAYOR | $5,460.00 | 2 | 2023 Primary |
+| OLD BRIDGE DEMOCRATIC ELECTION FOR MAYOR | $5,107.19 | 3 | 2023 Primary |
+| MERWIN FOR COUNCIL | $5,041.31 | 2 | 2023 Primary |
+| FISCHER FOR COUNCIL | $2,990.00 | 2 | 2023 Primary |
+| MACGWYRE FOR COUNCIL | $2,961.59 | 2 | 2023 Primary |
+
+## Bridget N. Hlava
+
+Ran for: Ward 2 council (unexpired term) (2024).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| HLAVA, BRIDGET N | 19 | 2024-04-12 | 2024-11-27 | 23 | $12,225.77 | $13,300.08 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| OLD BRIDGE TOWNSHIP DEMOCRATIC COUNTY CMTE INC | $2,500.00 | 1 | 2024 Primary |
+| AGGREGATE LUMP SUM DEPOSITSV BELOW REORTING THRESH OLD | $2,330.00 | 1 | 2024 General |
+| AGGREGATE LUMP SUM ACT BLUE CONTRIBUTIONS BELOW RE PORTING THRESHOLD | $2,133.24 | 1 | 2024 General |
+| KELLY, LOORAINE M | $1,000.00 | 2 | 2024 General |
+| KELLY, LORRAINE M | $500.00 | 1 | 2024 Primary |
+| ADELFIO, STEPHEN M | $500.00 | 1 | 2024 General |
+| PALLONE FOR CONGRESS | $500.00 | 1 | 2024 General |
+| DECARO, JILL | $360.00 | 2 | 2024 General, 2024 Primary |
+| CASTAGNE, MATTHEW | $300.00 | 1 | 2024 Primary |
+| HLAVA, BRIDGET N | $300.00 | 1 | 2024 Primary |
+
+Largest payees (reports filed January 2021 on; ELEC has no documents posted for earlier reports):
+
+| Payee as filed | Total | Payments |
+|---|---|---|
+| MORGAN PRINTING SERVICES | $7,368.61 | 8 |
+| ROBOCENT INC | $1,000.00 | 2 |
+| MARJORIE JODREY | $708.38 | 1 |
+| POSTMASTER OLD BRIDGE | $607.01 | 1 |
+| PANTHER PRESS | $600.00 | 1 |
+| GRILLESTONE | $525.00 | 1 |
+| OLD BRIDGE TOWNSHIP DEMOCRATIC COUNTY COMMITTEE INC | $494.01 | 1 |
+| DAVEYBS ICE CREAM | $425.00 | 3 |
+| HLAVA, BRIDGET | $371.83 | 1 |
+| SCHLACHTER, JAMES | $346.13 | 1 |
+
+## Salvatore Giordano
+
+Ran for: Ward 3 council (2025).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| GIORDANO, SALVATORE A | 2 | 2025-04-07 | 2025-05-05 | 0 | $0.00 | $0.00 |
+| RAZZOLI TIER & GIORDANO OLD BRIDGE REPUBLICANS | 8 | 2025-03-04 | 2025-07-01 | 6 | $6,425.63 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| GUPTA, SUSHIL | $2,500.00 | 1 | 2025 Primary |
+| CLUB OF KEYPORT REPUBLICANS | $2,500.00 | 1 | 2025 Primary |
+| GIORDANO FOR COUNCIL | $500.00 | 1 | 2025 Primary |
+| GALLO, TOM | $416.98 | 1 | 2025 Primary |
+| HOWES, W TIMOTHY | $300.00 | 1 | 2025 Primary |
+| ELECT COMMON SENSE | $208.65 | 1 | 2025 Primary |
+
+## John Reilly
+
+Ran for: Ward 3 council (2025).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| REILLY, JOHN | 16 | 2025-05-08 | 2025-12-02 | 16 | $4,300.00 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| GREENBERG-BELLI, ANITA | $500.00 | 1 | 2025 Primary |
+| MCCLELLAND, MICHAEL | $500.00 | 1 | 2025 General |
+| ROSELLI, MARK | $400.00 | 2 | 2025 General, 2025 Primary |
+| CLEARY GIACOBBE ALFIERI & JACOBS LLC | $400.00 | 2 | 2025 Primary |
+| RICHARD A. ALAIMO ASSOCIATES | $300.00 | 1 | 2025 Primary |
+| DIFRANCESCO, DONALD | $300.00 | 1 | 2025 Primary |
+| ALAIMO, RICHARD | $300.00 | 1 | 2025 General |
+| VOLK, CHRIS | $300.00 | 1 | 2025 General |
+| BARATTA, JEREMY | $250.00 | 1 | 2025 Primary |
+| DRAIKIWICZ, JOHN | $250.00 | 1 | 2025 General |
+
+## StaceyAnne Tier
+
+Ran for: Ward 6 council (2025).
+
+| ELEC committee | Filings | First | Last | Itemized gifts | Total | Expenses listed (latest versions) |
+|---|---|---|---|---|---|---|
+| RAZZOLI TIER & GIORDANO OLD BRIDGE REPUBLICANS | 8 | 2025-03-04 | 2025-07-01 | 6 | $6,425.63 | $0.00 |
+
+Largest itemized donors (all years, all the committees above):
+
+| Donor as filed | Total | Gifts | Elections |
+|---|---|---|---|
+| GUPTA, SUSHIL | $2,500.00 | 1 | 2025 Primary |
+| CLUB OF KEYPORT REPUBLICANS | $2,500.00 | 1 | 2025 Primary |
+| GIORDANO FOR COUNCIL | $500.00 | 1 | 2025 Primary |
+| GALLO, TOM | $416.98 | 1 | 2025 Primary |
+| HOWES, W TIMOTHY | $300.00 | 1 | 2025 Primary |
+| ELECT COMMON SENSE | $208.65 | 1 | 2025 Primary |
+
+# Party committees
 
 ## Old Bridge Republican municipal committee
 

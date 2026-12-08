@@ -22,7 +22,7 @@ def clean_purpose(p):
 SKIP=re.compile(r'Electronic Filing|Page \d+ of \d+|FORM R-|^\s*Account:|Check No|Payee Name|Recipient Name|Disbursed|^\s*Date\s+Amount|SCHEDULE \d+|Office:|^\s*Total ')
 summ=[]; exp=[]
 for p in sorted(glob.glob('txt/*.txt')):
-    doc=os.path.basename(p)[:-4]; L=open(p,errors='ignore').read().split('\n')
+    doc=os.path.basename(p)[:-4]; L=open(p,errors='ignore').read().replace('\f','').split('\n')
     t='\n'.join(L)
     s={'elec_doc_id':doc}
     for key,pat in (('opening_balance',r'OPENING BALANCE[^$\n]*'+MONEY),('receipts',r'^RECEIPTS\s+\(\+\)\s*'+MONEY),
@@ -39,6 +39,7 @@ for p in sorted(glob.glob('txt/*.txt')):
             if sched==10:
                 m10=re.match(r'^\s*'+DATE+r'\s+(.+?)\s{2,}'+MONEY+r'(?:\s+(\S+))?',line)
                 if m10: em=True; date,name,amt,chk=m10.group(1),m10.group(2),m10.group(3),m10.group(4) or ''
+                if m10 and re.match(DATE+'$',chk): chk=''   # blank check no.: the next column is the election date
             else:
                 mt=re.search(DATE+r'\s+'+MONEY+r'\s*$',line)
                 if mt:
