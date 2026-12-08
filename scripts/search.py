@@ -20,6 +20,9 @@ Options:
   --records       search the township's official records (minutes, agendas, Summaries of Action)
                   instead of the transcripts; each hit links to the page of the township's PDF.
                   A "paragraph" is then a whole page, so --all means "on the same page".
+  --money         search the campaign-finance tables instead (gifts, expenses, gifts by officials,
+                  firms' township work, pay-to-play filings): every row naming a TERM, with its
+                  ELEC or minutes link. --from/--to filter on the row's date.
 
 To check a quote before reporting it, search for its exact words with --exact: a quote that is
 not found is not in the transcripts.
@@ -37,6 +40,15 @@ ROOT = Path(__file__).resolve().parent.parent
 LIB = ROOT / "boards"
 PAGE_RE = re.compile(r"^## \[Page (\d+)\]\(([^)]*)\)")
 ALIASES = ROOT / "config" / "aliases.md"
+MONEY = ROOT / "campaign-finance"
+MONEY_FILES = [  # file, date column, columns to show, link column
+    ("contributions.csv", "date", ["amount", "donor_as_filed", "employer_as_filed", "donor_city", "who", "election"], "elec_record"),
+    ("expenditures.csv", "date", ["amount", "payee_as_filed", "payee_city", "purpose_as_filed", "who", "election"], "elec_document_id"),
+    ("gifts-by-officials.csv", "date", ["official", "amount", "recipient_committee_as_filed", "election"], "elec_record"),
+    ("firm-township-work.csv", "date", ["firm", "body", "role", "process_as_written", "amount_not_to_exceed", "resolution_no"], "page_link"),
+    ("pay-to-play-contracts.csv", "contract_date", ["business_name_as_filed", "filing_year", "public_body_as_filed", "contract_amount", "description"], ""),
+    ("pay-to-play-contributions.csv", "contribution_date", ["business_name_as_filed", "contributor_as_filed", "amount", "recipient_as_filed"], ""),
+]
 PARA_RE = re.compile(r"^\*\*\[(\d\d:\d\d:\d\d)\](?:\(([^)]*)\))? (.+?):\*\* (.*)$")
 
 
@@ -95,6 +107,7 @@ def main():
     ap.add_argument("--counts", action="store_true")
     ap.add_argument("--max", type=int, default=20)
     ap.add_argument("--records", action="store_true")
+    ap.add_argument("--money", action="store_true")
     ap.add_argument("-h", "--help", action="store_true")
     a = ap.parse_args()
     if a.help or not (a.terms or a.speaker):
@@ -105,6 +118,8 @@ def main():
     pat = re.compile("|".join(pats), re.I) if pats else None
     musts = [re.compile(re.escape(t), re.I) for t in a.all]
     lo, hi = date_bound(a.lo, False), date_bound(a.hi, True)
+    if a.money:
+        return money(a, pat, musts, terms, lo, hi)
 
     pattern = "*/20??/20*.md" if a.records else "*/20??/20* - Transcript.md"
     files = sorted((f for f in LIB.glob(pattern)
@@ -192,6 +207,48 @@ def main():
     print(f"Result: {total} hit{'s' * (total != 1)} in {hit_meetings} of {len(files)} {unit}.")
     if not a.records:
         print("Official records (minutes, agendas, Summaries of Action) were not searched: add --records to search them.")
+
+
+def iso(d):
+    m = re.match(r"(\d\d)/(\d\d)/(\d{4})", d or "")
+    return f"{m.group(3)}-{m.group(1)}-{m.group(2)}" if m else (d or "")
+
+
+def money(a, pat, musts, terms, lo, hi):
+    import csv
+    total, files_hit = 0, 0
+    for name, dcol, show, lcol in MONEY_FILES:
+        rows = []
+        for r in csv.DictReader((MONEY / name).open(encoding="utf-8")):
+            text = " | ".join(v for v in r.values() if v)
+            if (pat and not pat.search(text)) or not all(x.search(text) for x in musts):
+                continue
+            d = iso(r.get(dcol, ""))
+            if (lo and d < lo) or (hi and d > hi):
+                continue
+            rows.append((d, r))
+        if not rows:
+            continue
+        files_hit += 1
+        total += len(rows)
+        rows.sort(key=lambda x: x[0])
+        print(f"\n## {name}: {len(rows)} row{'s' * (len(rows) != 1)}")
+        if a.counts:
+            continue
+        for d, r in rows[:a.max * 10]:
+            link = r.get(lcol, "") if lcol else ""
+            if lcol == "elec_document_id" and link:
+                link = f"ELEC document {link}"
+            elif link:
+                link = f"[link]({link})"
+            print(f"- {d} " + " | ".join(r[c] for c in show if r.get(c)) + (f" | {link}" if link else ""))
+        if len(rows) > a.max * 10:
+            print(f"- … {len(rows) - a.max * 10} more (raise --max to see them)")
+    print("\n---\nCoverage: searched the campaign-finance tables (" + ", ".join(f for f, *_ in MONEY_FILES)
+          + "). See campaign-finance/README.md for who and which years they cover.")
+    print("Terms: " + "; ".join(terms))
+    print(f"Result: {total} row{'s' * (total != 1)} in {files_hit} of {len(MONEY_FILES)} tables.")
+    print("Names are as filed with ELEC: search surnames, and check each row at its link.")
 
 
 if __name__ == "__main__":
