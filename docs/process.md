@@ -28,7 +28,7 @@ Steve says a board and a time frame ("do the Zoning Board for 2025", "add the Li
 
 ## 3. Transcribe
 
-- Run in the background: `caffeinate -i ./batch.sh <board> <from> <to>`. Run one board after another (chain them with `&&`), never two batches at once.
+- Run in the background, detached so it survives a Claude session restart: `nohup /bin/bash -c './batch.sh <board> <from> <to>; ./batch.sh <next board> ...' >/dev/null 2>&1 & disown`. Run one board after another, never two batches at once. Each batch keeps the Mac awake by itself while it runs (`caffeinate` inside batch.sh), but a closed lid still sleeps a MacBook, so ask Steve to keep it plugged in with the lid open. Then start a separate background waiter that watches `batch.log` for the end, so you are notified.
 - The batch:
   - downloads audio only;
   - retries if the internet drops;

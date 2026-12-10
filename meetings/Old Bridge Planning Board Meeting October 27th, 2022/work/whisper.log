@@ -1,0 +1,957 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.076 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.075 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.082 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.080 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.087 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.074 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.092 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.062 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.075 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.074 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.074 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.074 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.049 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.092 sec (max single = 0.092 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Planning Board Meeting October 27th, 2022/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Planning Board Meeting October 27th, 2022/work/audio.wav' (74587696 samples, 4661.7 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:29.980]   Thank you.
+[00:07:30.000 --> 00:07:59.980]   Thank you.
+[00:08:00.000 --> 00:08:11.080]   it's now 7 30 and i would like to call to order the overage planning board meeting for today
+[00:08:11.080 --> 00:08:16.900]   october 27 2022 and if we could rise and please salute the flag
+[00:08:16.900 --> 00:08:42.060]   Adequate notice of this meeting of the Old Bridge Township Planning Board has been provided
+[00:08:42.060 --> 00:08:46.880]   in accordance with the Open Public Meetings Act at least 48 hours prior to the commencement
+[00:08:46.880 --> 00:08:51.180]   of the meeting by prominently posting in the municipal complex an announcement given the
+[00:08:51.180 --> 00:08:56.420]   time, date, location, and agenda of this meeting, mailing such announcement to the Home News
+[00:08:56.420 --> 00:09:01.600]   Tribune, and filing a copy of such announcement with the municipal clerk.
+[00:09:01.600 --> 00:09:05.560]   Then we'll do roll call.
+[00:09:05.560 --> 00:09:06.560]   Mr. Lenning?
+[00:09:06.560 --> 00:09:07.560]   Here.
+[00:09:07.560 --> 00:09:08.560]   Mr. Ramakis?
+[00:09:08.560 --> 00:09:09.560]   Here.
+[00:09:09.560 --> 00:09:10.560]   Mr. DePalma?
+[00:09:10.560 --> 00:09:11.560]   Here.
+[00:09:11.560 --> 00:09:12.560]   Mr. Lauer?
+[00:09:12.560 --> 00:09:13.560]   Here.
+[00:09:13.560 --> 00:09:14.560]   Mr. Renna?
+[00:09:14.560 --> 00:09:15.560]   Here.
+[00:09:15.560 --> 00:09:16.560]   Mr. Petty?
+[00:09:16.560 --> 00:09:24.300]   He's absent. Mr. McIsaac? Here. Mr. Brennan? Here. Ms. Cannon is absent. And Chairman Marucci? Here.
+[00:09:26.700 --> 00:09:32.680]   Can everybody hear me? Doesn't sound like... Okay. Before we get started on today's agenda,
+[00:09:33.600 --> 00:09:40.100]   Joe has an announcement to make regarding application 48-2022P, Morris Habitat for
+[00:09:40.100 --> 00:09:45.760]   Humanity, Inc. Good evening, everyone. If anyone is here on that application, any member of the
+[00:09:45.760 --> 00:09:53.400]   public. The application, as the chairman said, number 48-2022P for Morris Habitat for Humanity,
+[00:09:53.480 --> 00:10:01.620]   Inc. is being adjourned. It is being rescheduled for the December 8, 2022 regular board meeting,
+[00:10:02.040 --> 00:10:07.360]   and no further public notice will be provided for this application. So if you are here for that
+[00:10:07.360 --> 00:10:13.040]   application, you're hereby being notified that it is being adjourned to the December 8 board meeting
+[00:10:13.040 --> 00:10:17.040]   with no further public notice being provided for that application.
+[00:10:17.780 --> 00:10:19.300]   Okay, thank you, Mr. Sordillo.
+[00:10:20.960 --> 00:10:27.920]   Okay, and first item on the agenda is the minutes from September 22, 2022.
+[00:10:28.960 --> 00:10:31.420]   Now, we have to put that to vote, so could I get a motion?
+[00:10:31.860 --> 00:10:32.400]   I'll move it.
+[00:10:32.940 --> 00:10:33.320]   Second.
+[00:10:34.120 --> 00:10:36.760]   By Mr. Lauer, and a second by Mr. De Palma.
+[00:10:38.840 --> 00:10:39.600]   Mr. Lenning?
+[00:10:39.820 --> 00:10:40.080]   Yes.
+[00:10:41.120 --> 00:10:41.820]   Mr. Mamakis?
+[00:10:41.820 --> 00:10:42.300]   Yes.
+[00:10:42.740 --> 00:10:52.000]   Mr. De Palma? Yes. Mr. Lauer? Yes. Mr. Renna? Yes. Mr. Petty? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes.
+[00:10:52.400 --> 00:11:00.820]   And Mr. Chairman Marucci? Yes. The next item up are two discussions. The first is an Amendment
+[00:11:00.820 --> 00:11:07.900]   to Land Development Ordinance, Section 250-6, Definitions, and 250-53, Fences and Walls. And
+[00:11:07.900 --> 00:11:13.240]   And the second is Amendment to Land Development Ordinance, Section 250-83, Site Plan Approval
+[00:11:13.240 --> 00:11:14.240]   Required.
+[00:11:14.240 --> 00:11:17.480]   Good evening, Board Members.
+[00:11:17.480 --> 00:11:25.000]   As you may all recall, in the past couple of years, I have been reviewing our Land Development
+[00:11:25.000 --> 00:11:30.840]   Ordinance and cleaning it up because it is quite outdated.
+[00:11:30.840 --> 00:11:39.900]   And I have been working to see how it is easier to residents as well as our business owners.
+[00:11:39.900 --> 00:11:47.560]   What came across the planning and the zoning offices purview was that some of these fences,
+[00:11:47.560 --> 00:11:54.300]   the ordinance says that any fence in the non-residential zone has to be open.
+[00:11:54.300 --> 00:11:59.960]   then in the non-residential zone is where we have outdoor storage parking
+[00:11:59.960 --> 00:12:04.800]   areas if the fence is open it defeats the whole purpose of having a fence
+[00:12:04.800 --> 00:12:11.460]   because you really can't screen those parking areas so now we went ahead and
+[00:12:11.460 --> 00:12:17.280]   we amended the order in such that we allow a 10 foot high fence but we also
+[00:12:17.280 --> 00:12:23.220]   allow that if the applicant wishes they could have a solid fence up to six feet
+[00:12:23.220 --> 00:12:29.320]   and beyond that it could be an open fence however if we do not any longer
+[00:12:29.320 --> 00:12:34.140]   require them to have an open fence because otherwise the zoning officer
+[00:12:34.140 --> 00:12:38.880]   denies the permit and they have to be heard by the zoning board and the zoning
+[00:12:38.880 --> 00:12:44.840]   board has been extremely extremely busy so we are trying to save costs on the
+[00:12:44.840 --> 00:12:51.460]   homeowners as well as the business owners side as well as easing up the
+[00:12:51.460 --> 00:12:56.500]   pressure on the zoning board with the residential - we are making certain
+[00:12:56.500 --> 00:13:01.520]   changes that will avoid these homeowners to go in front of the zoning board the
+[00:13:01.520 --> 00:13:08.260]   second ordinance actually is related to site plan and what I what we noticed is
+[00:13:08.260 --> 00:13:14.680]   our fee schedule has a item called waiver of site plan but there is no
+[00:13:14.680 --> 00:13:19.900]   language in the ordinance when do you seek a waiver or site plan and in many
+[00:13:19.900 --> 00:13:25.420]   instances me as the administrative officer has administratively approved
+[00:13:25.420 --> 00:13:31.200]   stuff but what is how do you define when do you need a site plan waiver so what
+[00:13:31.200 --> 00:13:37.480]   we did is as we added language in to say that as long as it does not affect the
+[00:13:37.480 --> 00:13:44.440]   stormwater the drainage it does not trigger a use or a bulk variance in
+[00:13:44.440 --> 00:14:01.960]   In certain instances, like fences and retaining walls and stuff like that, I could administratively approve it, and there will be no need for the business owner or a resident to go and seek for an approval in front of the zoning board.
+[00:14:01.960 --> 00:14:09.000]   So these are the two changes. It is very consistent with what we have been doing in the past two years.
+[00:14:09.120 --> 00:14:16.020]   We are really helping businesses avoid going to zoning boards if it's not necessary.
+[00:14:16.640 --> 00:14:22.540]   We have been helping residents to make it easier on them because this is an added cost.
+[00:14:22.880 --> 00:14:27.980]   When somebody is putting a fence, it at least costs them $1,000 just to get the approval.
+[00:14:28.180 --> 00:14:30.180]   So we are trying to save those costs.
+[00:14:31.960 --> 00:14:39.140]   Just for the record, can you define the difference between an open fence and a solid fence?
+[00:14:39.140 --> 00:14:45.500]   So when you can see through and you have a chain link fence, it's an open fence.
+[00:14:45.500 --> 00:14:53.120]   And when it's a solid wall or you have the, what's the word?
+[00:14:53.120 --> 00:14:58.280]   When you can see through, when it truly screens your outdoor area or a parking area, it's
+[00:14:58.280 --> 00:15:06.520]   solid fence and our ordinance actually defines it do we have any questions from anybody on the board
+[00:15:07.080 --> 00:15:13.560]   yes um so for the businesses how does that apply to any of the businesses per se who wants to put
+[00:15:13.560 --> 00:15:19.080]   a fence up they have to put a fence completely around the property can they put a half fence
+[00:15:19.080 --> 00:15:25.080]   up to shield that particular area because we did do out that seating ordinance how does that come
+[00:15:25.080 --> 00:15:30.240]   into play or does it not come in I missed the last part oh if we have a
+[00:15:30.240 --> 00:15:34.320]   seating on it it's where they could put a couple of tables outside right two
+[00:15:34.320 --> 00:15:40.800]   tables or four tables and they want to put a fence to screen it how does that
+[00:15:40.800 --> 00:15:44.580]   come into play with I have to go back and look at the ordinance it depends on
+[00:15:44.580 --> 00:15:50.700]   the location of the fence because one if you're along the front yard or if it's a
+[00:15:50.700 --> 00:15:56.440]   sidewalk dining. You wouldn't want a fence. You want to see people dine outside, right?
+[00:15:56.440 --> 00:16:04.240]   But when, in some instances, you are in a parking area where you want to avoid cars from ramming
+[00:16:04.240 --> 00:16:08.760]   into these tables, or you want to add added protection, you would be allowed. So it depends
+[00:16:08.760 --> 00:16:14.860]   on the location, and we would have to review it to see that it does not, one, it should not trigger
+[00:16:14.860 --> 00:16:20.960]   safety concerns and it should not trigger a C variance but that is what the planning and the
+[00:16:20.960 --> 00:16:26.540]   zoning office will review before we issue it so although I'm the administrative officer we work
+[00:16:26.540 --> 00:16:31.700]   very closely with the zoning office and they review it as well. And the opposite side would be for
+[00:16:31.700 --> 00:16:44.260]   safety per se as you mentioned. Okay. Thank you. Okay anything else from anybody on the board or
+[00:16:44.260 --> 00:16:45.780]   Veena, Mr. Lauer?
+[00:16:46.640 --> 00:16:49.580]   Veena, how does this affect the easements?
+[00:16:50.640 --> 00:16:52.200]   I am working on it.
+[00:16:52.300 --> 00:16:53.940]   I knew that question would come up.
+[00:16:54.380 --> 00:16:59.540]   I did present it to the council too, but easements are a little more complicated.
+[00:17:00.300 --> 00:17:01.840]   So it's work in progress.
+[00:17:02.020 --> 00:17:08.880]   Probably you will see me again in December with the easement ordinance, but we are working on it.
+[00:17:08.880 --> 00:17:17.760]   Okay, my second question is, ingress and egress onto adjacent private property, is that allowed?
+[00:17:18.460 --> 00:17:25.660]   In other words, if a person has a house and they have their yard fenced in, and behind them is private property,
+[00:17:26.420 --> 00:17:31.060]   do you allow a gateway to be put up?
+[00:17:31.240 --> 00:17:36.480]   I mean, I have to see the particular scenario, but I believe there has to be some sort of easement
+[00:17:36.480 --> 00:17:39.240]   or something for them to go onto a neighbor's property.
+[00:17:39.360 --> 00:17:40.140]   Oh, yeah.
+[00:17:41.060 --> 00:17:42.840]   No, they would be on their own property,
+[00:17:42.840 --> 00:17:46.920]   but it would allow them to walk through to the other property,
+[00:17:47.320 --> 00:17:50.420]   in some cases to discard debris.
+[00:17:51.920 --> 00:17:53.320]   I don't believe you can do that.
+[00:17:53.380 --> 00:17:54.040]   It's a violation.
+[00:17:54.260 --> 00:17:57.360]   Yeah, unless there's agreement between the two property owners,
+[00:17:57.700 --> 00:18:01.260]   you wouldn't be allowed to do that with this ordinance or without.
+[00:18:01.600 --> 00:18:02.660]   I understand that,
+[00:18:02.720 --> 00:18:06.280]   but if they weren't allowed to put the gate up to begin with,
+[00:18:06.480 --> 00:18:12.380]   they'd have to throw their stuff over the fence is what I'm getting to.
+[00:18:12.760 --> 00:18:15.840]   Well, they shouldn't be throwing stuff over the fence onto a neighboring property.
+[00:18:16.220 --> 00:18:17.020]   I realize that.
+[00:18:17.440 --> 00:18:20.180]   If it's their own property and they're only fencing a portion of it,
+[00:18:20.260 --> 00:18:21.080]   that's a different story.
+[00:18:21.160 --> 00:18:24.620]   Then you would have a gate in the back and you'd be able to access the remainder of your property.
+[00:18:25.080 --> 00:18:27.700]   But if the question is accessing a neighboring property owner,
+[00:18:27.700 --> 00:18:30.480]   the answer is just simply you're not allowed to do that.
+[00:18:30.600 --> 00:18:36.440]   And this ordinance wouldn't permit it unless there's some type of agreement between the two property owners.
+[00:18:36.480 --> 00:18:43.440]   Mr. Lauer, and if you have a specific property or specific issue, I'll be happy to work with you and the zoning office.
+[00:18:43.440 --> 00:18:45.580]   Okay, fine. Thank you. I appreciate it.
+[00:18:47.580 --> 00:18:48.640]   Okay, anyone else?
+[00:18:50.920 --> 00:18:56.020]   Okay, we're going to put this to a vote on the two separate issues individually.
+[00:18:56.240 --> 00:19:04.140]   So the first one is the Amendment to Land Development Ordinance Section 250-6, Definitions, and 250-53, Fences and Walls.
+[00:19:04.600 --> 00:19:05.720]   So can I get a motion on that?
+[00:19:06.480 --> 00:19:08.860]   I'll move it.
+[00:19:09.560 --> 00:19:10.000]   I'll second.
+[00:19:10.000 --> 00:19:11.040]   Mr. Lenning, in a second?
+[00:19:11.400 --> 00:19:11.760]   Second.
+[00:19:13.980 --> 00:19:14.700]   Do a second?
+[00:19:16.400 --> 00:19:17.440]   Yes, by Mr. De Palma.
+[00:19:17.540 --> 00:19:21.120]   And this one is for 250-53 fences and walls, correct?
+[00:19:21.360 --> 00:19:21.920]   You're doing that one first?
+[00:19:22.020 --> 00:19:23.640]   Definitions and fences and walls, correct.
+[00:19:24.460 --> 00:19:25.160]   Mr. Lenning?
+[00:19:25.420 --> 00:19:25.660]   Yes.
+[00:19:26.140 --> 00:19:26.740]   Mr. Mamakis?
+[00:19:27.260 --> 00:19:27.560]   Yes.
+[00:19:27.940 --> 00:19:28.560]   Mr. De Palma?
+[00:19:28.800 --> 00:19:29.120]   Yes.
+[00:19:29.520 --> 00:19:30.060]   Mr. Lauer?
+[00:19:30.420 --> 00:19:30.740]   Yes.
+[00:19:31.060 --> 00:19:31.600]   Mr. Renna?
+[00:19:31.860 --> 00:19:32.180]   Yes.
+[00:19:32.460 --> 00:19:33.000]   Mr. Petty?
+[00:19:33.140 --> 00:19:33.460]   Yes.
+[00:19:33.820 --> 00:19:34.540]   Mr. McIsaac?
+[00:19:34.760 --> 00:19:35.100]   Yes.
+[00:19:35.360 --> 00:19:35.900]   Mr. Brennan?
+[00:19:36.280 --> 00:19:36.600]   Yes.
+[00:19:36.880 --> 00:19:37.640]   And Chair Marucci.
+[00:19:38.140 --> 00:19:38.460]   Yes.
+[00:19:39.880 --> 00:19:46.220]   Okay, and the second is Amendment to Land Development Ordinance Section 250-83, Site Plan Approval Required.
+[00:19:47.100 --> 00:19:47.920]   Can I get a motion?
+[00:19:48.400 --> 00:19:49.020]   I'll move it.
+[00:19:49.980 --> 00:19:50.320]   Second.
+[00:19:51.220 --> 00:19:53.840]   Second by Mr. Lauer.
+[00:19:54.700 --> 00:19:55.500]   Mr. Lenning?
+[00:19:55.700 --> 00:19:55.920]   Yes.
+[00:19:56.600 --> 00:19:57.220]   Mr. Ramakis?
+[00:19:57.440 --> 00:19:57.680]   Yes.
+[00:19:58.040 --> 00:19:58.680]   Mr. De Palma?
+[00:19:58.860 --> 00:19:59.140]   Yes.
+[00:19:59.480 --> 00:20:00.000]   Mr. Lauer?
+[00:20:00.340 --> 00:20:00.640]   Yes.
+[00:20:00.940 --> 00:20:01.420]   Mr. Renna?
+[00:20:01.700 --> 00:20:02.020]   Yes.
+[00:20:02.340 --> 00:20:02.840]   Mr. Petty?
+[00:20:03.000 --> 00:20:03.360]   Yes.
+[00:20:04.080 --> 00:20:04.800]   Mr. McIsaac?
+[00:20:05.060 --> 00:20:05.400]   Yes.
+[00:20:05.660 --> 00:20:06.200]   Mr. Brennan?
+[00:20:06.280 --> 00:20:08.460]   Yes. And Chair Marucci. Yes.
+[00:20:19.880 --> 00:20:24.540]   I just, the chairman had noticed that some new individuals had walked into the meeting,
+[00:20:24.620 --> 00:20:29.360]   and we just want to make sure that if anyone's here for the Morris Habitat for Humanity application,
+[00:20:29.360 --> 00:20:35.740]   that you're aware that that has been adjourned, and it's going to be held on December 8th, 2022.
+[00:20:36.140 --> 00:20:47.400]   normal board meeting. Thank you, Mr. Sorodillo. Okay, moving on, we go to number five on the
+[00:20:47.400 --> 00:20:56.240]   agenda, which is a resolution 40-2022P AC Power 16 LLC, major preliminary insight and final site
+[00:20:56.240 --> 00:21:04.560]   plan. Motion on that. I'll move it. I'll second. By Mr. Mamakis and Mr. Lenning.
+[00:21:06.140 --> 00:21:21.140]   Mr. Lenning? Yes. Mr. Amakis? Yes. Mr. De Palma? Yes. Mr. Lauer? Yes. Mr. Renna? Yes. Mr. Petty? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes. Chair Marucci? Yes.
+[00:21:24.420 --> 00:21:32.060]   Okay, sixth on the agenda is a completeness waiver, and that is application 47-2022P,
+[00:21:32.200 --> 00:21:37.920]   New Private Restaurant Properties, LLC, Major Preliminary and Final Site Plan with C variances.
+[00:21:40.260 --> 00:21:42.140]   Do we have anyone here representing?
+[00:21:47.380 --> 00:21:54.360]   So, I did issue a memo to the board recommending granting of those waivers.
+[00:21:54.420 --> 00:22:01.900]   So Mr. Shumanowicz is not in attendance tonight, but I just wanted to remind the board and for new members
+[00:22:01.900 --> 00:22:09.580]   This is the Outback that is located at the intersection of Brine and Route 34
+[00:22:09.580 --> 00:22:20.540]   In 2019 the Planning Board approved an addition to or the reconstruction of the restaurant and an addition of a retail space
+[00:22:20.540 --> 00:22:27.660]   but they received preliminary approval because they had to go through NJDOT there was a parcel
+[00:22:27.660 --> 00:22:34.780]   involved which they were required to purchase from NJDOT apparently that didn't happen so now
+[00:22:34.780 --> 00:22:40.800]   since it's more than two years old they filed a new application to shrink the size of the building
+[00:22:40.800 --> 00:22:46.540]   and I believe they will be eliminating the retail store because otherwise they've lost parking
+[00:22:46.540 --> 00:22:54.340]   spaces, so they would have to just shrink the project by a couple of hundred square
+[00:22:54.340 --> 00:22:59.160]   feet and also partake with the retail use.
+[00:22:59.160 --> 00:23:01.000]   So that's the application.
+[00:23:01.000 --> 00:23:09.440]   They had submitted these items before, which were reviewed in depth, detailed by board professionals,
+[00:23:09.440 --> 00:23:12.740]   and so I recommend that the board approve these waivers.
+[00:23:12.740 --> 00:23:16.520]   Do we have any idea when it's coming back in front of the board?
+[00:23:16.520 --> 00:23:20.800]   But they have filed an application as soon as they are deemed complete they will be given
+[00:23:20.800 --> 00:23:21.800]   a date.
+[00:23:21.800 --> 00:23:27.020]   We are still reviewing it for completeness and I think the waivers help.
+[00:23:27.020 --> 00:23:31.080]   Any questions from anybody on the board?
+[00:23:31.080 --> 00:23:32.080]   Yes.
+[00:23:32.080 --> 00:23:33.080]   Steve?
+[00:23:33.080 --> 00:23:38.760]   I recall when they came in front of us they wanted to actually build the new building
+[00:23:38.760 --> 00:23:41.940]   in front of the old building at that time.
+[00:23:41.940 --> 00:23:47.380]   They wanted to get the access to that little shoulder when they come out that entrance on the side.
+[00:23:47.440 --> 00:23:51.700]   And we told them they had to get that approval from the DOT, which they didn't.
+[00:23:51.820 --> 00:23:55.460]   And so now what I'm understanding is they're going to shrink the building down.
+[00:23:55.840 --> 00:23:57.140]   They don't have that approval.
+[00:23:57.240 --> 00:23:59.560]   They're still going to try or that's completely gone.
+[00:24:00.580 --> 00:24:01.960]   That has to get to get out.
+[00:24:02.200 --> 00:24:02.380]   Right.
+[00:24:02.380 --> 00:24:10.000]   Because we are I remember at that point in time, the board's concern was trucks making a turn on to nine and somebody trying to get out.
+[00:24:10.120 --> 00:24:13.660]   and it's shouldered and squeezes down under the tunnel.
+[00:24:13.660 --> 00:24:17.300]   So, and now that retail building in the back
+[00:24:17.300 --> 00:24:18.820]   they wanted is gone, correct?
+[00:24:19.760 --> 00:24:21.200]   So from your perspective,
+[00:24:21.200 --> 00:24:23.100]   they're able to build a building in the front
+[00:24:23.100 --> 00:24:24.340]   and still have enough parking?
+[00:24:24.340 --> 00:24:25.500]   That was one of the concerns.
+[00:24:25.500 --> 00:24:28.820]   - I haven't started my planning review yet.
+[00:24:28.820 --> 00:24:31.560]   This is just for the checklist.
+[00:24:31.560 --> 00:24:36.560]   So I will have a memo on it once I come to that point.
+[00:24:37.680 --> 00:24:40.040]   - Just to be clear, this is only for the three waivers
+[00:24:40.040 --> 00:24:43.640]   being requested they will have to you know submit the full application we're
+[00:24:43.640 --> 00:24:51.540]   gonna have a full hearing and actually the review when we have the review
+[00:24:51.540 --> 00:24:57.680]   letter we will fill in the new board members with the past because usually
+[00:24:57.680 --> 00:25:02.760]   when there is a prior approval I include a history section on a background section
+[00:25:02.760 --> 00:25:05.820]   to bring the board up to speed.
+[00:25:05.820 --> 00:25:07.440]   So definitely you will see that.
+[00:25:08.320 --> 00:25:09.320]   - Thank you.
+[00:25:18.520 --> 00:25:21.040]   - Okay, any other questions from anybody on the board?
+[00:25:22.960 --> 00:25:23.960]   No?
+[00:25:23.960 --> 00:25:24.800]   Okay.
+[00:25:30.780 --> 00:25:32.740]   Okay, can I get a motion on that?
+[00:25:32.760 --> 00:25:43.760]   -I'll move it. -And by Mr. Brennan, I have to get the new names down. And a second by
+[00:25:43.760 --> 00:25:50.760]   Mr. Mamakos. I know your name. -Mr. Lenning? -Yes. -Mr. Mamakos? -Yes. -Mr. De Palma? -Yes.
+[00:25:50.760 --> 00:25:58.760]   -Mr. Lauer? -Yes. -Mr. Renna? -Yes. -Mr. Petty? -Yes. -Mr. McIsaac? -Yes. -Mr. Brennan? -Yes. -Chair Marucci? -Yes.
+[00:25:58.760 --> 00:25:59.600]   - Yes.
+[00:26:06.240 --> 00:26:08.740]   Okay, and our first and only application
+[00:26:08.740 --> 00:26:13.740]   on the agenda tonight is application number 12-2022P,
+[00:26:13.740 --> 00:26:16.100]   Alferi Old Bridge Associates, LLC,
+[00:26:16.100 --> 00:26:18.160]   for Major Preliminary Subdivision
+[00:26:18.160 --> 00:26:20.780]   and Major Preliminary Site Plan with C variances.
+[00:26:24.200 --> 00:26:25.040]   Good evening.
+[00:26:28.760 --> 00:26:58.740]   Thank you.
+[00:26:58.760 --> 00:27:22.260]   Again, my name is Frank Petrino, I'm with a law firm of Eckerd Siemens.
+[00:27:22.260 --> 00:27:26.120]   We represent the applicant, Alferi Oldbridge, LLC.
+[00:27:26.900 --> 00:27:34.060]   We did provide notice by service to adjoining property owners, I think, in two towns.
+[00:27:34.420 --> 00:27:36.620]   I don't know if I'm remembering correctly.
+[00:27:37.300 --> 00:27:42.700]   And we published notice in the required local paper on October 17.
+[00:27:42.700 --> 00:27:46.980]   We did submit an affidavit of proof of service and publication.
+[00:27:48.060 --> 00:27:52.780]   And I believe the board has jurisdiction, but I'll leave that to your attorney.
+[00:27:53.420 --> 00:27:56.820]   Yes, Mr. Chairman, I've reviewed the affidavit and other public notices.
+[00:27:57.320 --> 00:28:01.980]   It was all appropriate and meeting the requirements of law, so the board has jurisdiction over this application.
+[00:28:02.140 --> 00:28:02.440]   Thank you.
+[00:28:02.580 --> 00:28:03.220]   Excellent. Thank you.
+[00:28:03.780 --> 00:28:08.880]   So just briefly, let me give you a little background on the application, what we're here seeking tonight.
+[00:28:10.560 --> 00:28:15.680]   The property we're talking about is located in the MUIH zoning district.
+[00:28:15.680 --> 00:28:23.480]   It is a designated inclusionary development in the township's board-approved housing element
+[00:28:23.480 --> 00:28:28.900]   and fair share of brand, has frontage on both Lawrence Harbor, Matawan Road, and beyond the
+[00:28:28.900 --> 00:28:39.020]   Avenue, and is designated on the tax maps of the township as Block 2150, Lots 411 and 613.
+[00:28:39.940 --> 00:28:44.700]   We couldn't find street addresses for those two, but those are the lot and block numbers.
+[00:28:44.700 --> 00:28:58.640]   So the applicant is here tonight seeking preliminary major subdivision approval, not preliminary and final, just preliminary major subdivision approval to create three lots.
+[00:28:59.220 --> 00:29:16.680]   Lot A would be approximately 65 acres, proposed lot B would be approximately 25 and a quarter acres, and proposed lot C is approximately 4.41 acres.
+[00:29:16.680 --> 00:29:20.160]   The other two lots are conforming lots.
+[00:29:20.880 --> 00:29:32.720]   The third lot, Lot C, is a non-conforming lot and requires variances for lot area and lot coverage.
+[00:29:33.600 --> 00:29:39.740]   Also requesting tonight preliminary site plan approval for Phase 1.
+[00:29:40.200 --> 00:29:43.780]   Phase 1 of the overall development is Lots A and B.
+[00:29:43.940 --> 00:30:13.320]   We're proposing to construct on lot A a 529 unit inclusionary development, the 423 market rate units and 106 low and modern income units, together with other site improvements, including landscaping, active and passive recreational amenities, lighting, obviously internal roadways,
+[00:30:13.940 --> 00:30:21.820]   utilities have to be extended I believe there's a sanitary sort of pump station
+[00:30:21.820 --> 00:30:26.660]   that we're going to tie into or build a new one or both of those things and our
+[00:30:26.660 --> 00:30:31.520]   engineer will deal with that we'll have a total of a thousand seventy nine
+[00:30:31.520 --> 00:30:41.280]   parking spaces a thousand one of those are surface spaces of which 27 are a da
+[00:30:41.280 --> 00:30:49.320]   approved spaces we also have 78 garage or driveway spaces depends on the type
+[00:30:49.320 --> 00:30:54.100]   of unit and our architecture our architect can show you the different
+[00:30:54.100 --> 00:31:03.340]   types of units and which ones will have garage or driveway spaces so the other
+[00:31:03.340 --> 00:31:13.360]   Another aspect of phase one is lot C. We have agreed with our adjoining neighbor, the Bridgepoint
+[00:31:13.360 --> 00:31:22.440]   Condominium Association, to build for them and convey to them on lot C a parking lot.
+[00:31:22.440 --> 00:31:30.940]   It will be built in two steps or phases. I think the first phase is 30 spaces to see
+[00:31:30.940 --> 00:31:37.020]   if that's adequate for the needs of the association the association had said that they were
+[00:31:38.780 --> 00:31:45.740]   they're under parked on their site people parked on roadways people parked on the entrance road so
+[00:31:46.940 --> 00:31:54.700]   this is something that would alleviate that problem we also are asking for a variance from
+[00:31:54.700 --> 00:32:03.740]   the MUIH zoning district phasing or linkage schedule to permit development of all the residential
+[00:32:05.100 --> 00:32:12.620]   dwelling units on lot a in advance of any development on lot b which it's shown on the
+[00:32:12.620 --> 00:32:22.300]   plans that were submitted for informational purposes what is shown is a flex office building
+[00:32:22.300 --> 00:32:26.400]   of 60,000 square feet.
+[00:32:26.400 --> 00:32:35.520]   We were supposed to, under the settlement agreement, if feasible, build that shell only
+[00:32:35.520 --> 00:32:40.380]   before we built the second half of our inclusionary development.
+[00:32:40.380 --> 00:32:46.280]   So the first half was, and I'll use rough numbers, approximately 250 units, and then
+[00:32:46.280 --> 00:32:53.320]   Then you build the next phase after the shell is built, which is phase two of the development
+[00:32:53.320 --> 00:32:55.520]   on lot B.
+[00:32:55.520 --> 00:33:03.140]   And then there's additional phase on lot B would be the development of 157,000 square
+[00:33:03.140 --> 00:33:07.500]   foot office building and a parking garage.
+[00:33:07.500 --> 00:33:18.940]   So those are, that is the phasing variance or linkage variance that we're requesting.
+[00:33:20.940 --> 00:33:35.020]   We also requested a waiver to defer review and approval of our final landscape plans for development on lots A and C.
+[00:33:35.200 --> 00:33:36.420]   A, again, is the residential.
+[00:33:36.680 --> 00:33:39.980]   C is the parking lot until final site plan approval.
+[00:33:40.140 --> 00:33:48.060]   We're not asking to eliminate the requirement, but just deferring it to Phase 1 as we get further along in the development process.
+[00:33:48.340 --> 00:34:02.000]   We have the usual catch-all in the notice for other variances, deviations, interpretations, but I'm not a—I don't think there are any others, and I don't believe any have been mentioned in the staff report.
+[00:34:03.520 --> 00:34:21.060]   So, we have four witnesses tonight, our architect, our planner, our traffic consultant, and
+[00:34:21.060 --> 00:34:29.620]   our engineer, but before we get to that, and before I go generally through what their testimony
+[00:34:29.620 --> 00:34:36.040]   is going to be about, the attorneys have an issue.
+[00:34:36.040 --> 00:34:45.600]   Joe wants, I'm sorry, Mr. Cedillo wants to deal with that head on now as opposed to later
+[00:34:45.600 --> 00:34:46.620]   in the hearing process.
+[00:34:46.860 --> 00:34:55.620]   So we are asking for a waiver until final site plan approval of the final landscaping
+[00:34:55.620 --> 00:34:56.020]   plan.
+[00:34:57.140 --> 00:35:04.760]   We have been through the mill at DEP for, I don't know, 18 months or more to get our.
+[00:35:04.760 --> 00:35:16.900]   We have, unlike projects that come to you where you give approvals subject to other governmental approvals, we've gotten all our DEP approvals.
+[00:35:17.500 --> 00:35:23.060]   We've gotten our CAFR approval and wetlands, any number of approvals.
+[00:35:23.380 --> 00:35:26.020]   It took us, again, 18 months.
+[00:35:26.180 --> 00:35:36.500]   I think we finally got the CAFRA and related DEP approvals on February 25, 2022.
+[00:35:36.960 --> 00:35:41.940]   We originally were into them in 2020, I believe, so it took a little while.
+[00:35:41.940 --> 00:35:44.840]   We also had to get from DEP.
+[00:35:45.100 --> 00:35:49.860]   You'll see when we go through it that, and you're more familiar with it than I am,
+[00:35:50.180 --> 00:35:57.060]   our property is bisected by something called whale creek and so most of the development is above
+[00:35:57.940 --> 00:36:03.220]   and i'll call it north but somebody behind me will yell and say that's east or west but
+[00:36:03.220 --> 00:36:10.900]   i'll call that north and and then below the stream are two uh uh buildings 100
+[00:36:10.900 --> 00:36:19.520]   affordable units I think total well I think a total of 52 below the stream so
+[00:36:19.520 --> 00:36:26.020]   we we have those we've had our LOI we had to go through and redo our LOI that
+[00:36:26.020 --> 00:36:32.500]   was that was approved and I think that was approved earlier in 2020 so we have
+[00:36:32.500 --> 00:36:37.180]   spent years and a lot of time and a lot of energy and a lot of money to get
+[00:36:37.180 --> 00:36:48.660]   through many many development hurdles and hoops and once once we were near
+[00:36:48.660 --> 00:36:56.500]   getting the DEP approvals in June in June in January of this year we filed
+[00:36:56.500 --> 00:37:02.080]   with the township and the county now the county application if you're I mean I
+[00:37:02.080 --> 00:37:05.740]   know you're familiar because you hear about the county approvals all the time
+[00:37:05.740 --> 00:37:12.780]   theoretically they're supposed to approve in 30 days we have we've have
+[00:37:12.780 --> 00:37:19.460]   consented to the extension of the county acting because and you'll hear more
+[00:37:19.460 --> 00:37:25.100]   about this or members that were here previously might remember we are going
+[00:37:25.100 --> 00:37:30.220]   to make approximately three million dollars worth of road improvements to
+[00:37:30.220 --> 00:37:41.800]   Matawan Road sometimes known as Lawrence Harbor Road and so there we're
+[00:37:41.800 --> 00:37:45.640]   trying to coordinate and and Vena knows about this we're trying to coordinate
+[00:37:45.640 --> 00:37:54.940]   with the county the township and the Turnpike Authority who control the
+[00:37:54.940 --> 00:38:03.260]   Parkway we're trying to coordinate with them the review of various improvements
+[00:38:03.260 --> 00:38:07.780]   now the improvements that we're talking about we're all set forth in the
+[00:38:07.780 --> 00:38:14.320]   settlement agreement that the town's signed with fair share housing Alferi and
+[00:38:14.320 --> 00:38:19.960]   I don't know five or six other affordable developers so we're pursuing
+[00:38:19.960 --> 00:38:26.500]   those approvals we thought that we would have something to tell you about before
+[00:38:26.500 --> 00:38:32.440]   this meeting because we had tried to set up a meeting and had a date we had
+[00:38:32.440 --> 00:38:38.140]   everybody agreeing to a date of September 15th and then on September 14th
+[00:38:38.140 --> 00:38:44.200]   Turnpike Authority canceled the meeting so we don't have we don't have anything
+[00:38:44.200 --> 00:38:51.180]   to tell you tonight, but shortly, I think sometime next week, the county is pushing this.
+[00:38:51.820 --> 00:38:58.900]   And they're trying to set up a meeting either on the first, second, or third with all the parties.
+[00:38:59.040 --> 00:39:01.620]   I think the Turnpike Authority is going to be part of that.
+[00:39:02.120 --> 00:39:06.660]   To look at the issues, there are one or two design issues.
+[00:39:06.820 --> 00:39:11.480]   There's an issue regarding maintenance, who's going to pay for the electricity.
+[00:39:11.480 --> 00:39:13.960]   We're putting in two different traffic signals.
+[00:39:14.200 --> 00:39:19.080]   So then the issues are, well, who's going to pay for the electricity to run the signal?
+[00:39:19.640 --> 00:39:23.840]   So we have those issues to resolve.
+[00:39:24.420 --> 00:39:38.360]   So we have since well before the midpoint review, and I did submit to the township attorney, Mr. Roselli, at the midpoint review in July of 2020.
+[00:39:38.360 --> 00:40:02.780]   I gave him an update on what we were doing, and that, you know, as soon as we had our DEP and other governmental approvals, we would be into the board, and that we would continue to work on our plans, both site plans and architectural plans, for the development.
+[00:40:02.780 --> 00:40:16.380]   Now, we're only here for the residential, but we have designed, although it's not Mr. Minow's design, it was another engineer, we have designs for the non-residential buildings.
+[00:40:17.380 --> 00:40:24.520]   We've already put a lot of time and energy into that, and they are available, but not part of this application.
+[00:40:26.920 --> 00:40:39.980]   So what I wanted to show you, and I don't, if you have the second, the overall concept, site plan.
+[00:40:42.140 --> 00:40:43.800]   I think it's the first sheet.
+[00:40:45.220 --> 00:40:47.300]   Second, well, I mean, after the title sheet.
+[00:40:49.560 --> 00:40:54.980]   So this is, you've seen this plan, but only seen black and white versions.
+[00:40:55.940 --> 00:41:08.160]   This is a plan, and it shows the white buildings to the left by the parkway.
+[00:41:08.260 --> 00:41:09.900]   That's lot B.
+[00:41:10.340 --> 00:41:15.780]   Mr. Petrino, just before we go on, just for record-keeping purposes, are we going to mark this as an exhibit?
+[00:41:16.360 --> 00:41:18.160]   Yeah, well, that'll be part of the arc.
+[00:41:18.460 --> 00:41:20.420]   Let's mark that as A-1.
+[00:41:20.420 --> 00:41:24.200]   Yeah, I mean, since we're referring it now, I think we should mark it as Exhibit A-1.
+[00:41:24.200 --> 00:41:24.560]   Right.
+[00:41:25.220 --> 00:41:32.160]   That is a, it looks like it's titled Concept Site Plan, dated October 27, 2022.
+[00:41:32.680 --> 00:41:39.920]   Right, prepared by Minow and Wasco Architects, and they also do other planning and design work.
+[00:41:40.560 --> 00:41:45.580]   And what's good about this plan is you can also see the Matawan Road.
+[00:41:45.580 --> 00:41:52.280]   So you can see, hard to tell, but you can see the, if you look closely,
+[00:41:52.860 --> 00:42:04.560]   signal at the main entrance to the development and and then to the south
+[00:42:04.560 --> 00:42:09.540]   where the parking right is I'm sure you know better than I where the park and
+[00:42:09.540 --> 00:42:15.780]   ride is to the call it the south or the left on this on this plan there's another
+[00:42:15.780 --> 00:42:23.320]   signal going in and obviously widening and other things going along the frontage
+[00:42:23.320 --> 00:42:32.080]   of Matawan Road both again I'll call it north and south north and south and
+[00:42:32.080 --> 00:42:43.220]   this plan is is not a final landscape plan is a plan that is
+[00:42:44.060 --> 00:42:51.800]   allowing you to see some of the major components of the project you'll hear
+[00:42:51.800 --> 00:42:57.860]   more about it there are three neighborhood parks on the north side
+[00:42:57.860 --> 00:43:04.700]   there's a large square you see if you see the rectangle close to the white
+[00:43:04.700 --> 00:43:12.940]   buildings that's two or three acres of of a proposed park below the below the
+[00:43:12.940 --> 00:43:17.520]   stream there is a separate neighborhood park for those two buildings and you'll
+[00:43:17.520 --> 00:43:22.820]   hear more about those buildings and the purpose for that part you'll then see
+[00:43:22.820 --> 00:43:28.540]   above the land above the detention basin you see
+[00:43:30.020 --> 00:43:35.080]   recreational amenities you see a clubhouse my eyes were better you see
+[00:43:35.080 --> 00:43:39.980]   swimming pool clubhouse some tennis courts or they could be pickleball
+[00:43:39.980 --> 00:43:48.780]   courts now everything below and to the right well it's yes below and to the
+[00:43:48.780 --> 00:43:55.020]   right on that plan that you see is wooded it's not part of this application but
+[00:43:55.020 --> 00:44:05.020]   Alferi does own it it's called lot 5.12 and it abuts the railroad track and that
+[00:44:05.020 --> 00:44:13.380]   is being used to satisfy a HAPRA obligation with regard to and I'll just
+[00:44:13.380 --> 00:44:19.980]   be general about this because I don't I don't have the specifics to handle a
+[00:44:19.980 --> 00:44:28.300]   reforestation the site itself now is a lot of it is environmentally constrained wetlands
+[00:44:30.380 --> 00:44:38.060]   and other and a flood hazard area and other constraints and a lot of it is currently
+[00:44:39.900 --> 00:44:46.620]   forested and it will remain that way and can't be developed now or in the future it'll be deed
+[00:44:46.620 --> 00:44:51.100]   restricted but it's not part of our application but it is part of our capra
+[00:44:51.100 --> 00:44:58.860]   approval someone to tell you about so we would like the ability to defer
+[00:44:58.860 --> 00:45:06.420]   completion of our landscape plan till final approval again this is only
+[00:45:06.420 --> 00:45:14.520]   preliminary approval and you know we but we wanted to show you all the green
+[00:45:14.520 --> 00:45:23.520]   areas and all the fundamental or basic landscaping that will occur this is not
+[00:45:23.520 --> 00:45:31.320]   by any means the final landscape plan but it is a progress plan and add or
+[00:45:31.320 --> 00:45:36.760]   before final it'll be submitted to the Township for review now we did get a
+[00:45:36.760 --> 00:45:50.060]   memo and I'm gonna get it wrong from conservation we did get a memo from
+[00:45:50.060 --> 00:46:00.280]   mr. Lavallo who is the conservation officer and and has something to do with
+[00:46:00.280 --> 00:46:04.800]   my secretary wrote, trade tree commission,
+[00:46:04.960 --> 00:46:07.740]   but I think it's the, not shade tree, yes.
+[00:46:08.240 --> 00:46:11.240]   So anyway, so we have that.
+[00:46:11.240 --> 00:46:12.900]   There are a couple of things in there.
+[00:46:13.580 --> 00:46:15.900]   The only thing I would point out in there
+[00:46:15.900 --> 00:46:19.400]   is that he does ask a question about 512,
+[00:46:19.920 --> 00:46:22.360]   but 512 isn't part of the application.
+[00:46:22.880 --> 00:46:28.640]   So we'd ask, and your attorney wanted to raise this
+[00:46:28.640 --> 00:46:30.000]   at the beginning of the meeting,
+[00:46:30.280 --> 00:46:35.740]   to make sure that we had a decision on this before we went further.
+[00:46:36.260 --> 00:46:37.360]   Thank you, Mr. Petrino.
+[00:46:37.660 --> 00:46:39.700]   Mr. Chairman, if I may, just to give a little background,
+[00:46:39.820 --> 00:46:42.280]   because we do have some new members here that might not have been involved.
+[00:46:42.980 --> 00:46:46.900]   Back in the March Planning Board meeting,
+[00:46:47.240 --> 00:46:51.960]   this waiver hearing was held as to the waivers being requested
+[00:46:51.960 --> 00:46:53.600]   with regard to these landscape items,
+[00:46:54.160 --> 00:46:59.680]   specifically items 40A, 40B, 40C, 40D, and 52 of the checklist.
+[00:47:00.140 --> 00:47:04.280]   At that time, the board did agree to grant the waivers, but they granted them temporarily,
+[00:47:04.900 --> 00:47:08.480]   and the condition was that they wanted to see, the board at that time wanted to see
+[00:47:08.480 --> 00:47:14.860]   these submissions made before the public hearing was made on the preliminary application,
+[00:47:15.040 --> 00:47:16.220]   which is what we're here for now.
+[00:47:16.220 --> 00:47:20.920]   What the applicant is now requesting is a modification of that waiver request,
+[00:47:21.460 --> 00:47:27.200]   whereby the board will allow them to proceed and still deem them complete with regard to
+[00:47:27.200 --> 00:47:31.020]   these items with regard to the landscape plan.
+[00:47:31.560 --> 00:47:35.200]   All these items that I just listed relate to the landscaping
+[00:47:35.200 --> 00:47:38.980]   for the site and allow them to proceed and
+[00:47:38.980 --> 00:47:43.400]   they're going to be offering up testimony with regard
+[00:47:43.400 --> 00:47:47.340]   to what has been identified as Exhibit A1 and provide testimony as
+[00:47:47.340 --> 00:47:51.140]   to some of the landscaping aspects of the development.
+[00:47:51.320 --> 00:47:54.700]   However, the final landscape plan, which would address the items
+[00:47:54.700 --> 00:47:58.720]   being waived or requested to be waived would be submitted
+[00:47:58.720 --> 00:48:02.720]   at a later time, but at any event prior to
+[00:48:02.720 --> 00:48:05.800]   receipt or filing for the final application.
+[00:48:06.800 --> 00:48:10.860]   So that is what is being requested. So it was after discussion
+[00:48:10.860 --> 00:48:14.600]   with the applicant's attorney and discussion with the board
+[00:48:14.600 --> 00:48:18.740]   professionals was that we needed to really address this first to make sure it's the
+[00:48:18.740 --> 00:48:22.600]   records clear that these waivers are being granted and that we
+[00:48:22.600 --> 00:48:27.080]   proceed this evening with the full understanding of what's going to be presented.
+[00:48:30.440 --> 00:48:43.500]   I agree with the summary. The only caveat, it's not really a big caveat, is that yes,
+[00:48:43.500 --> 00:48:50.020]   we did get a temporary waiver, but we always ask for the ultimate waiver. The temporary waiver was
+[00:48:50.020 --> 00:48:56.660]   to be, was granted to deem the application complete for review, but we've always continued
+[00:48:56.660 --> 00:49:05.340]   our requests that we waive it until final. We have a lot of engineering issues and other
+[00:49:05.340 --> 00:49:14.500]   things to deal with, and so we want to pursue those now at preliminary. We've had a very,
+[00:49:14.500 --> 00:49:25.960]   we have a very comprehensive application on any number of issues and I know you
+[00:49:25.960 --> 00:49:29.980]   know I know that landscaping is important but it is not the element to
+[00:49:29.980 --> 00:49:38.380]   this plan and we certainly what we show as a one is is what's called a progress
+[00:49:38.380 --> 00:49:48.100]   plan in terms of what the ultimate the ultimate landscape plan will be
+[00:49:48.380 --> 00:49:55.240]   yes yes they did the applicant was always asking for a complete or a waiver
+[00:49:55.240 --> 00:49:58.960]   of this it was the board that determined that it was going to be temporarily and
+[00:49:58.960 --> 00:50:02.200]   that's what was granted so that's what's being requested now you know that the
+[00:50:02.200 --> 00:50:07.120]   applicants maintaining its its request but the board is now being asked to read
+[00:50:07.120 --> 00:50:14.360]   I guess reconsider its prior approval our private grant of the waiver and being temporary and make it a waiver request
+[00:50:15.400 --> 00:50:20.700]   Conditioned upon filing submission before filing a file. So it's up to the board's decision
+[00:50:24.520 --> 00:50:29.760]   Well be no no we do it now because we're amending what we approved back in March
+[00:50:29.760 --> 00:50:36.380]   Okay, so we've been amending our prior grant of the waiver being conditioned on being temporarily to
+[00:50:37.120 --> 00:50:43.680]   submitted before uh preliminary is now that is going to be uh being a temporary waiver granted
+[00:50:43.680 --> 00:50:49.600]   that this mission has to now be before final rather than preliminary yes okay it's a little
+[00:50:49.600 --> 00:50:55.600]   unusual yes it is yeah okay all right so if everybody heard mr sordillo we have to put this
+[00:50:55.600 --> 00:51:02.240]   to a vote prior to the vote on the actual application and presentation so if i could
+[00:51:02.240 --> 00:51:09.920]   could get a motion for this waiver yes why is landscaping so important in front of the entire
+[00:51:09.920 --> 00:51:25.100]   plan I don't I think it's it's to the waiver it's granting an additional waiver to the
+[00:51:25.100 --> 00:51:27.300]   temporary waiver.
+[00:51:28.080 --> 00:51:30.440]   So it's just kind of semantics at this point.
+[00:51:31.300 --> 00:51:33.340]   Mr. Chairman, I'm sorry to speak over you.
+[00:51:33.420 --> 00:51:37.920]   I just got to say another way to view for this is actually it's just essentially extending
+[00:51:37.920 --> 00:51:39.460]   the waiver that was previously granted.
+[00:51:39.860 --> 00:51:45.500]   We previously granted the waiver up to this document needed to be submitted, this information
+[00:51:45.500 --> 00:51:50.500]   and documentation needed to be submitted before preliminary was the preliminary hearing.
+[00:51:51.020 --> 00:51:54.340]   Now we're saying we're extending that waiver to say now before final.
+[00:51:54.700 --> 00:51:57.280]   But we still, the information still would need to be submitted.
+[00:51:59.040 --> 00:52:06.700]   So, what are, what are you looking to move up the, so there are a bunch of variances that
+[00:52:06.700 --> 00:52:11.800]   are looking, this is just for the, for what, just the landscaping that we're looking at?
+[00:52:11.960 --> 00:52:15.760]   So we've already approved a preliminary, right, up to today.
+[00:52:15.780 --> 00:52:16.160]   Temporary.
+[00:52:16.220 --> 00:52:18.760]   They should have had it till today, and they don't have it now.
+[00:52:19.280 --> 00:52:22.720]   Now they're asking for a full, till the end.
+[00:52:22.720 --> 00:52:26.800]   they're still gonna they're still gonna have to provide it okay so they will be provided it will
+[00:52:26.800 --> 00:52:31.460]   be reviewed by the board it's board professionals but it will be in connection with the final
+[00:52:31.460 --> 00:52:37.080]   approval and in supplementing it they're offering to you know stating that they will be providing
+[00:52:37.080 --> 00:52:42.380]   some additional testimony it just won't be the final landscaping plan but it will have we're
+[00:52:42.380 --> 00:52:46.140]   not waiving it that it's not going to be required to be submitted to the board we're just saying it
+[00:52:46.140 --> 00:52:52.560]   doesn't have to be required to proceed this evening okay so the reasoning that you all don't have
+[00:52:52.560 --> 00:52:57.400]   this is what, that there was other things of more importance that you couldn't get to
+[00:52:57.400 --> 00:52:58.400]   it?
+[00:52:58.400 --> 00:53:00.940]   Is that what I heard?
+[00:53:00.940 --> 00:53:02.940]   Sure, yeah.
+[00:53:02.940 --> 00:53:13.920]   And we need to address those issues and the phasing issue before land, we're not running
+[00:53:13.920 --> 00:53:20.240]   away from landscaping, we're just deferring it because we've been, you know, I think the
+[00:53:20.240 --> 00:53:25.400]   applicant has 20 million dollars in the project so we're not going to not do
+[00:53:25.400 --> 00:53:32.480]   landscaping is just not it's just not something that is front and center now on
+[00:53:32.480 --> 00:53:36.200]   this application we want to tell you what we're doing we want to talk about
+[00:53:36.200 --> 00:53:43.300]   the phasing waiver or variance and if we were to get preliminary approval and we
+[00:53:43.300 --> 00:53:48.260]   we still have we still have to work out issues with the county and the parkway
+[00:53:48.260 --> 00:53:54.820]   on off-tracks, and that's a lot more time-consuming than we thought it was going to be.
+[00:53:55.760 --> 00:54:02.120]   And quite frankly, you know, where you put a tree or don't put a tree is, you know, it's
+[00:54:02.120 --> 00:54:04.680]   kind of the tail wagging the dog.
+[00:54:05.540 --> 00:54:10.340]   And Mr. Chairman, I can add that nothing, even granting this waiver, nothing will prohibit
+[00:54:10.340 --> 00:54:15.380]   this board from discussing landscaping when the application is being presented tonight.
+[00:54:15.860 --> 00:54:21.180]   Nothing will be even saying that we want certain landscaping installed as conditions of any preliminary approval.
+[00:54:21.200 --> 00:54:29.820]   The only thing we won't have is that plan in front of us, which has been marked as A1, in a final form that's being presented by.
+[00:54:30.320 --> 00:54:36.340]   And so the board can still look at this throughout the application and throughout the presentation and say,
+[00:54:36.980 --> 00:54:39.240]   we see what you're doing there.
+[00:54:39.340 --> 00:54:41.360]   We want more plantings in that area.
+[00:54:41.680 --> 00:54:45.580]   Whether you were planning on doing it in your final plan or not, we want it there.
+[00:54:45.860 --> 00:54:50.000]   And that's still something that can be discussed and be conditioned upon any approval.
+[00:54:50.480 --> 00:54:53.360]   So it's not to say that we're not going to talk about landscaping.
+[00:54:53.440 --> 00:55:00.100]   It's just that we won't have a signed, sealed, certified plan that meets all of our checklist requirements in front of us this evening.
+[00:55:00.100 --> 00:55:04.300]   So basically, again, it's a temporary waiver to get us through this evening and get us through preliminary.
+[00:55:05.200 --> 00:55:09.460]   And final will be contingent upon the landscaping plan.
+[00:55:10.400 --> 00:55:11.420]   Does that make sense?
+[00:55:13.060 --> 00:55:18.500]   So it's just going to be, I'm sorry, so it's just going to be that we're just approving another waiver?
+[00:55:18.920 --> 00:55:20.980]   Yes, another temporary waiver, basically, yeah.
+[00:55:21.220 --> 00:55:22.460]   There's no approval in the application.
+[00:55:22.660 --> 00:55:25.700]   There's no, not saying that their landscape plan is accepted.
+[00:55:26.000 --> 00:55:27.020]   Yeah, we're not approving anything.
+[00:55:27.140 --> 00:55:30.880]   We're just saying that their final certified version of this plan,
+[00:55:31.380 --> 00:55:36.020]   it doesn't have to be submitted to the board until final approval is being sought.
+[00:55:36.300 --> 00:55:39.860]   But like I said, we can still, as a board, discuss landscaping
+[00:55:39.860 --> 00:55:43.260]   and talk about what the board wants to see and not see
+[00:55:43.260 --> 00:55:45.000]   in connection with the application being presented.
+[00:55:45.400 --> 00:55:47.780]   And not only discuss it, we still reserve the right.
+[00:55:47.840 --> 00:55:48.840]   We can still vote on it.
+[00:55:48.960 --> 00:55:49.140]   Yes.
+[00:55:49.380 --> 00:55:49.600]   Okay.
+[00:55:52.240 --> 00:55:58.060]   I'll make the motion, but I want to say that it seems like from your testimony so far,
+[00:55:58.120 --> 00:56:02.060]   there's a lot of unanswered questions so far, which concerns me about the whole project.
+[00:56:04.600 --> 00:56:07.180]   Well, we have a lot of regulation in New Jersey,
+[00:56:07.180 --> 00:56:15.360]   and we've spent years and millions of dollars to get to where we are now and most all issues are
+[00:56:15.360 --> 00:56:23.980]   resolved except there is a design issue with the parkway not i keep saying turnpike authority in
+[00:56:23.980 --> 00:56:32.340]   the county and the township on some aspects of the improvement but 90 of that design is
+[00:56:32.340 --> 00:56:38.260]   acceptable to everyone we're down to the last 10 percent so i hear what you're saying and if i were
+[00:56:38.260 --> 00:56:44.260]   sitting in your shoes i understand what you're saying but uh this project and you know people
+[00:56:44.260 --> 00:56:53.980]   could disagree this project is 95 percent done in terms of approvals and design etc we don't have
+[00:56:53.980 --> 00:57:00.180]   the final landscaping and we don't have final design approvals from the county and the turnpike
+[00:57:00.180 --> 00:57:05.460]   authority or this board i mean this board is i mean it is a county road but still you have input
+[00:57:06.820 --> 00:57:14.740]   but you know we've i can tell you we've we've spent a lot of time and effort on this project
+[00:57:14.740 --> 00:57:21.460]   and getting it to the point where it is so that we can so we can start we i mean our our interest
+[00:57:21.460 --> 00:57:27.940]   is in beginning development of this and by the way um and you'll hear further from someone else
+[00:57:27.940 --> 00:57:33.880]   you know I'm not the expert on this this just the residential has a positive
+[00:57:33.880 --> 00:57:39.940]   fiscal impact this residential unlike single-family detached and residential
+[00:57:39.940 --> 00:57:47.680]   that produces lots of school kids this residential will be a positive fiscal
+[00:57:47.680 --> 00:57:54.560]   impact for the town there'll be surplus dollars coming from this beyond what what
+[00:57:54.560 --> 00:58:02.300]   you pay for services and to the school district etc. I'm not the expert on that so you can't
+[00:58:02.300 --> 00:58:07.840]   I'm not testifying I'm telling you what I understand to be the case and you'll hear more
+[00:58:07.840 --> 00:58:15.220]   from someone smarter than me. And to Casey's point and I'm going to piggyback on what he said
+[00:58:15.220 --> 00:58:19.260]   and with all due respect the majority of the applicants who come in here with these type of
+[00:58:19.260 --> 00:58:23.940]   applications they have to jump through the same hoops you do. Oh I don't think I don't I don't
+[00:58:23.940 --> 00:58:29.560]   think you have a job in town that has gone through the that goes through the approval process that
+[00:58:29.560 --> 00:58:34.060]   we've had to go through we've had to go through an amended wastewater management plan to get sewer
+[00:58:34.060 --> 00:58:40.260]   service for two buildings we've gone through capra wetlands flood hazard area i know the engineer
+[00:58:40.260 --> 00:58:46.180]   will know better we have you know three million dollars in road improvements that we want to do
+[00:58:46.180 --> 00:58:52.140]   we just got to get people to say okay you can do it i mean and by the way those improvements they
+[00:58:52.140 --> 00:58:56.840]   You know, there are mitigation improvements, obviously, for the impact of this development.
+[00:58:57.740 --> 00:59:01.060]   And I shouldn't talk about things that the traffic consultant talks about.
+[00:59:01.320 --> 00:59:04.300]   But this provides, I mean, this is in a great situation today.
+[00:59:04.560 --> 00:59:09.980]   And we're going to improve that situation for the people that use Lawrence Harbor, Manawan Road.
+[00:59:10.060 --> 00:59:11.560]   I never know what to call it.
+[00:59:11.680 --> 00:59:13.220]   I'm just going to call it Lawrence Harbor.
+[00:59:13.360 --> 00:59:13.780]   Lawrence Parkway.
+[00:59:13.980 --> 00:59:14.740]   What is it?
+[00:59:15.080 --> 00:59:15.820]   Lawrence Parkway.
+[00:59:16.860 --> 00:59:17.340]   Okay.
+[00:59:17.780 --> 00:59:18.560]   So another word.
+[00:59:19.060 --> 00:59:19.180]   Yeah.
+[00:59:19.320 --> 00:59:19.620]   Okay.
+[00:59:20.040 --> 00:59:21.400]   So whatever.
+[00:59:21.400 --> 00:59:29.500]   you know the road. And, you know, you have a developer that has the financial ability to do
+[00:59:29.500 --> 00:59:34.260]   these things and the financial ability, the staying power to stay with this development.
+[00:59:35.180 --> 00:59:43.980]   I've been here since 2003. Not every day, but I've been here when we've had, you know, a million
+[00:59:43.980 --> 00:59:50.380]   square feet of office. We've had 700,000 square feet of office and a whole bunch of single family
+[00:59:50.380 --> 00:59:56.860]   in townhouses we've had retail over by uh bridgepoint and the bridgepoint people went nuts
+[00:59:57.420 --> 01:00:02.300]   and you know we don't they didn't want retail right at their entrance to their community so
+[01:00:02.300 --> 01:00:08.860]   i mean i've been with this a long time but we've uh trust me we've uh we're working this as hard as
+[01:00:08.860 --> 01:00:18.940]   we can okay any other input from the board regarding this uh waiver okay so it's been
+[01:00:18.940 --> 01:00:20.400]   So moved by Mr. Lenning.
+[01:00:20.660 --> 01:00:21.420]   Do I have a second?
+[01:00:24.320 --> 01:00:25.360]   I'll second it.
+[01:00:26.100 --> 01:00:27.080]   By Mr. Renna.
+[01:00:29.020 --> 01:00:29.880]   Mr. Lenning?
+[01:00:30.420 --> 01:00:30.940]   Yes.
+[01:00:31.620 --> 01:00:32.280]   Mr. Mamakis?
+[01:00:33.720 --> 01:00:34.240]   Yes.
+[01:00:34.780 --> 01:00:35.480]   Mr. De Palma?
+[01:00:35.700 --> 01:00:35.960]   No.
+[01:00:36.800 --> 01:00:37.400]   Mr. Lauer?
+[01:00:38.120 --> 01:00:38.620]   Yes.
+[01:00:39.340 --> 01:00:39.880]   Mr. Renna?
+[01:00:40.180 --> 01:00:40.520]   No.
+[01:00:41.220 --> 01:00:41.800]   Mr. Petty?
+[01:00:42.080 --> 01:00:42.380]   No.
+[01:00:43.180 --> 01:00:44.200]   Mr. McIsaac?
+[01:00:44.500 --> 01:00:44.860]   No.
+[01:00:45.600 --> 01:00:46.160]   Mr. Brennan?
+[01:00:46.400 --> 01:00:46.880]   No.
+[01:00:47.460 --> 01:00:47.960]   Chair Marucci?
+[01:00:48.340 --> 01:00:48.560]   No.
+[01:00:48.940 --> 01:01:01.320]   So, what are we going to do with the application tonight?
+[01:01:01.320 --> 01:01:05.860]   I mean, again, I've been waiting since January for a public hearing.
+[01:01:05.860 --> 01:01:07.860]   January, we submitted.
+[01:01:07.860 --> 01:01:09.580]   June, we resubmitted.
+[01:01:09.580 --> 01:01:17.560]   120 or more days, and I get a review memo on October 13th, and I get a review memo on
+[01:01:17.560 --> 01:01:23.460]   October 26th and I get memos that have inaccurate information in them and now you denied the waiver
+[01:01:23.620 --> 01:01:25.620]   So what are we doing with the rest of the application?
+[01:01:26.780 --> 01:01:33.500]   Because if we don't without that waiver, I don't know that we can proceed tonight. I don't think we can
+[01:01:34.300 --> 01:01:38.400]   We needed the waiver to be able to proceed this evening because to be deemed complete
+[01:01:38.400 --> 01:01:42.360]   I agree with your your assessment to be deemed complete. We would have to have that information
+[01:01:43.480 --> 01:01:54.820]   The board understands they're granting this, they're denying this for an inclusionary development application that's entitled by law to expedited review, special meetings, and to be dealt with promptly.
+[01:01:55.080 --> 01:01:57.720]   Has not been, none of those things have occurred.
+[01:01:57.940 --> 01:01:58.740]   You understand that?
+[01:01:58.840 --> 01:02:00.800]   I want to make sure you all understand that.
+[01:02:01.820 --> 01:02:03.360]   You all understand that.
+[01:02:03.980 --> 01:02:04.300]   Okay.
+[01:02:05.060 --> 01:02:06.300]   And you're voting this down.
+[01:02:06.900 --> 01:02:07.220]   Okay.
+[01:02:07.220 --> 01:02:07.280]   Okay.
+[01:02:13.480 --> 01:02:26.000]   So, well, the application cannot proceed based on the board's not granting the waiver until the landscaping plan, those items, have been submitted to the board.
+[01:02:26.220 --> 01:02:31.280]   So, if we can't proceed this evening, this application would have to be rescheduled to another date.
+[01:02:34.280 --> 01:02:37.020]   All right, so you're denying the application then tonight.
+[01:02:38.920 --> 01:02:44.340]   Well, the next conversation is the board has to act on this application.
+[01:02:45.440 --> 01:02:49.980]   Well, no, because technically it's not deemed complete.
+[01:02:50.540 --> 01:02:52.320]   No, it was deemed complete.
+[01:02:52.400 --> 01:02:54.120]   It was deemed complete as a matter of law.
+[01:02:54.140 --> 01:02:57.580]   It was deemed complete based upon the grant of a temporary waiver.
+[01:02:57.800 --> 01:02:57.980]   No.
+[01:02:58.440 --> 01:02:58.660]   Yes.
+[01:02:58.660 --> 01:03:02.740]   No, it was deemed complete because you missed your 45-day review time period.
+[01:03:03.540 --> 01:03:05.040]   It was automatically deemed complete.
+[01:03:05.220 --> 01:03:07.000]   You're denying this application tonight.
+[01:03:07.120 --> 01:03:08.160]   Understand what you're doing.
+[01:03:08.560 --> 01:03:10.600]   You're denying this application tonight.
+[01:03:11.980 --> 01:03:13.420]   I don't know if I agree with that.
+[01:03:13.600 --> 01:03:17.480]   I think that, and I'm trying to get my timetable, because I know I looked at this before,
+[01:03:18.200 --> 01:03:22.440]   that we might have...
+[01:03:22.440 --> 01:03:23.880]   Hold on.
+[01:03:24.000 --> 01:03:24.240]   Okay.
+[01:03:24.860 --> 01:03:26.180]   All right, Paul, just give me one moment.
+[01:03:26.200 --> 01:03:26.520]   No, no.
+[01:03:27.180 --> 01:03:30.240]   Because I know I had this in my file.
+[01:03:30.600 --> 01:03:33.580]   So on June 16th, we submitted revised plans.
+[01:03:33.580 --> 01:03:37.540]   You had 45 days within which to review the revised plans.
+[01:03:37.800 --> 01:03:38.540]   You didn't do it.
+[01:03:38.560 --> 01:03:44.880]   So I wrote a letter, I waited a while, and I wrote, and on September 8th, the planning
+[01:03:44.880 --> 01:03:51.540]   board acknowledged that as of October, I'm sorry with the date, as of August 2nd, the
+[01:03:51.540 --> 01:03:53.140]   application was deemed complete.
+[01:03:53.300 --> 01:03:54.720]   Read the municipal land use law.
+[01:03:54.860 --> 01:03:55.040]   Right.
+[01:03:55.380 --> 01:04:01.100]   But that was based on, and those revised plans and that submission was based upon the board's
+[01:04:01.100 --> 01:04:07.020]   grant of the temporary waiver that the landscape plan would have been submitted prior to the
+[01:04:07.020 --> 01:04:09.860]   hearing on the preliminary application.
+[01:04:10.380 --> 01:04:14.100]   If that's the issue you want to go with.
+[01:04:14.220 --> 01:04:18.240]   I don't want to do anything, but I'm saying that that's what's presented to us.
+[01:04:18.380 --> 01:04:22.780]   You forced our hand by denying the waiver. You have an inclusionary project.
+[01:04:23.220 --> 01:04:26.280]   You have certain obligations. You haven't met those obligations.
+[01:04:27.480 --> 01:04:31.320]   It's nothing personal to the board members or to Vena or anyone else.
+[01:04:31.500 --> 01:04:35.360]   You haven't met those obligations. I would disagree. I would say
+[01:04:35.360 --> 01:04:40.940]   you submitted an application you requested waivers those waivers were granted temporarily
+[01:04:40.940 --> 01:04:44.500]   based on the fact that they were these this information was going to be submitted before
+[01:04:44.500 --> 01:04:51.740]   this evening then there was additional you submitted revised plans which didn't have the
+[01:04:51.740 --> 01:04:59.160]   landscaping right and you and it was deemed complete because you had the opportunity in 45
+[01:04:59.160 --> 01:05:04.900]   days to say hey you didn't submit the landscape plan we did no you didn't the board did the board
+[01:05:04.900 --> 01:05:08.160]   did and said, we will let you not submit them now and let you
+[01:05:08.160 --> 01:05:12.400]   be deemed technically complete. That was before June 17th. Right. That is what we're basing it on.
+[01:05:12.820 --> 01:05:16.660]   No. June 17th, the plans were
+[01:05:16.660 --> 01:05:20.620]   submitted, right? When was the... The revised plans were
+[01:05:20.620 --> 01:05:24.780]   submitted based upon other items that need to be addressed. When was the...
+[01:05:24.780 --> 01:05:28.740]   I may have the date, Joe, if you just give me a minute. I'm actually looking
+[01:05:28.740 --> 01:05:31.020]   at one of your letters that you submitted in August.
+[01:05:34.900 --> 01:05:41.380]   You know what I don't I may not have I know that we got a initial review memo from
+[01:05:42.500 --> 01:05:44.500]   planning engineering and traffic on
+[01:05:56.020 --> 01:05:59.220]   I'm going to say what while you're looking through that I'm going to say what I have in front of me
+[01:05:59.700 --> 01:06:07.260]   I have a letter dated March 10th from our planning department saying that the applicant is deemed incomplete,
+[01:06:07.800 --> 01:06:13.480]   identifying a number of incomplete items, and then identifying the five waivers being requested.
+[01:06:13.720 --> 01:06:14.420]   What was the date of that?
+[01:06:14.600 --> 01:06:16.240]   March 10th, 2022.
+[01:06:16.680 --> 01:06:20.040]   So on June 16th, we resubmitted.
+[01:06:20.800 --> 01:06:21.040]   Right.
+[01:06:21.040 --> 01:06:25.700]   And we did, wait a minute, we resubmitted, and we didn't resubmit a revised land tax plan.
+[01:06:26.000 --> 01:06:26.420]   Exactly.
+[01:06:26.740 --> 01:06:27.080]   Wait a minute.
+[01:06:27.620 --> 01:06:30.280]   So that being the case, if you had a problem,
+[01:06:30.280 --> 01:06:32.980]   you had 45 days to say, you didn't submit it,
+[01:06:32.980 --> 01:06:33.840]   you're not complete.
+[01:06:33.840 --> 01:06:34.680]   No, no, no.
+[01:06:34.680 --> 01:06:36.040]   We don't have to reiterate.
+[01:06:36.040 --> 01:06:37.400]   We don't have to re-vote on something
+[01:06:37.400 --> 01:06:39.600]   that was already taking place.
+[01:06:39.600 --> 01:06:41.240]   That's apples and oranges.
+[01:06:41.240 --> 01:06:43.120]   We're dealing with these items that
+[01:06:43.120 --> 01:06:47.960]   were deemed incomplete administratively or technically.
+[01:06:47.960 --> 01:06:49.940]   And you resubmitted revised plans on those.
+[01:06:49.940 --> 01:06:52.020]   But that does not take away the fact
+[01:06:52.020 --> 01:06:55.500]   that you also separately requested waivers.
+[01:06:55.500 --> 01:06:58.320]   Those waivers were granted conditionally.
+[01:06:59.060 --> 01:07:02.380]   So that condition still remains, whether you could submit 10 different versions of those.
+[01:07:02.380 --> 01:07:04.680]   Waivers were granted before June 17th.
+[01:07:04.680 --> 01:07:04.960]   Right.
+[01:07:05.360 --> 01:07:08.520]   And those still remain enforceable after June 17th, and they remain enforceable to this
+[01:07:08.520 --> 01:07:10.400]   date until this board votes otherwise.
+[01:07:10.620 --> 01:07:15.940]   On September 8th, when you say it shouldn't have been deemed complete, it was deemed complete.
+[01:07:16.100 --> 01:07:23.000]   It was deemed complete, and it's clearly in the board's, in the record, in the minutes,
+[01:07:23.000 --> 01:07:27.840]   that it was deemed complete for administrative purposes so it could be deemed complete so you
+[01:07:27.840 --> 01:07:33.480]   can move forward subject to the granting of those waivers before that right yeah i'm talking about
+[01:07:33.480 --> 01:07:43.140]   a letter on this stationery that says you're deemed complete as of august 2 and that was the
+[01:07:43.140 --> 01:07:48.020]   point of the granting of the waivers we granted those waivers temporarily so you could be deemed
+[01:07:48.020 --> 01:07:52.400]   complete, and we can move forward subject to that condition. You didn't meet the condition.
+[01:07:53.880 --> 01:07:59.700]   If I didn't meet the condition, you should have raised that issue during the 45-day period.
+[01:08:00.120 --> 01:08:03.100]   We didn't have to. We already did it in connection with our review.
+[01:08:03.300 --> 01:08:06.180]   All right. Well, we'll see what Judge McCluskey has to say.
+[01:08:06.440 --> 01:08:06.680]   Okay.
+[01:08:06.680 --> 01:08:15.940]   I mean, we haven't put $20 million in this deal to hear a simple request denied. A simple request
+[01:08:15.940 --> 01:08:17.580]   denied. I mean,
+[01:08:18.120 --> 01:08:20.000]   it boggles the mind. It boggles
+[01:08:20.000 --> 01:08:21.980]   the mind. Do you want inclusionary housing
+[01:08:21.980 --> 01:08:23.960]   on this site or not? Do you want to
+[01:08:23.960 --> 01:08:25.820]   satisfy your fair share obligation
+[01:08:25.820 --> 01:08:27.740]   or not? You have just said tonight
+[01:08:27.740 --> 01:08:29.940]   by a majority of this board that
+[01:08:29.940 --> 01:08:31.920]   you don't. That's what I'm going to take
+[01:08:31.920 --> 01:08:34.000]   from this meeting. You take what you want, but this
+[01:08:34.000 --> 01:08:35.940]   board has approved all of the other
+[01:08:35.940 --> 01:08:37.780]   applications before it for
+[01:08:37.780 --> 01:08:39.700]   affordable housing. Right. And you've held
+[01:08:39.700 --> 01:08:42.040]   hearings. And all of them submitted landscape plans
+[01:08:42.040 --> 01:08:43.280]   timely. Right.
+[01:08:43.920 --> 01:08:45.580]   That's all I'm going to say. They have to go through the
+[01:08:45.580 --> 01:08:50.080]   approvals that I had to go through? No. Did they have to spend the millions of dollars that we had to?
+[01:08:50.460 --> 01:08:57.720]   No. Did you hold hearings? Did you hold hearings one month after an application was deemed complete
+[01:08:57.720 --> 01:09:03.940]   where I've been waiting for 10 months? All right. So look, the board understands our position.
+[01:09:04.720 --> 01:09:10.780]   I think this is a horrible action taken by the board and we'll have to deal with it.
+[01:09:15.580 --> 01:09:22.360]   My position is, and you can say whatever you want, you've denied the application so we
+[01:09:22.360 --> 01:09:27.300]   know what to do.
+[01:09:27.300 --> 01:09:32.300]   Thank you for your time.
+[01:09:32.300 --> 01:10:02.280]   Thank you.
+[01:10:02.300 --> 01:10:14.780]   this application has been completed we do have just to open up to general public comments and
+[01:10:14.780 --> 01:10:19.120]   for adjournment no the public comments not going to be on this application public comments could
+[01:10:19.120 --> 01:10:22.820]   be general public comments as required by the open public meetings act
+[01:10:32.300 --> 01:10:48.140]   Pursuant to the Open Public Meetings Act, we have to open up to any general comments
+[01:10:48.140 --> 01:10:53.060]   from the crowd if anybody wants to make any comments.
+[01:10:53.060 --> 01:10:58.440]   Mr. Chairman, if I just may add, as a planning board, even though it's general public comments,
+[01:10:58.440 --> 01:11:00.880]   it's not about a specific application.
+[01:11:00.880 --> 01:11:04.440]   will be in connection with the application and the public hearing on application.
+[01:11:04.440 --> 01:11:08.900]   With regard to this particular application, the matter is closed for this evening, so
+[01:11:08.900 --> 01:11:13.840]   we will not entertain testimony and public comments or questions regarding this application.
+[01:11:13.840 --> 01:11:20.700]   It's just any general township matters that would be considered before the planning board,
+[01:11:20.700 --> 01:11:22.940]   within the planning board's jurisdiction, I should say.
+[01:11:22.940 --> 01:11:28.880]   We have somebody in the back?
+[01:11:28.880 --> 01:11:31.920]   Yes, you have to come up.
+[01:11:31.980 --> 01:11:33.860]   You have to state your name and address,
+[01:11:34.080 --> 01:11:35.420]   and then you can make your public comment.
+[01:11:42.480 --> 01:11:48.000]   Thank you. Hello. Thank you.
+[01:11:48.620 --> 01:11:51.300]   I'm actually here on behalf of my uncle, Joseph Frandazzo.
+[01:11:51.560 --> 01:11:53.440]   He lives at 1018 Marlboro Road.
+[01:11:53.860 --> 01:11:55.220]   He was at a previous meeting,
+[01:11:55.620 --> 01:11:58.340]   and he was happy to hear that he had a question
+[01:11:58.340 --> 01:12:03.300]   about uh truck traffic going through uh marlboro road and he was happy to hear that there will be
+[01:12:03.300 --> 01:12:07.620]   absolutely no truck traffic on marlboro road and he wanted to thank everyone uh for having that
+[01:12:07.620 --> 01:12:13.540]   input um and aside from that he did have a question that we hoped to ask but he unfortunately forgot
+[01:12:13.540 --> 01:12:20.740]   uh he says that he heard that there was going to be um continued building from on the on the walmart
+[01:12:20.740 --> 01:12:25.860]   uh property from walmart uh between it was going to be either his real estate agent actually told
+[01:12:25.860 --> 01:12:30.120]   them and some public records apparently there's also going to be some site pads
+[01:12:30.120 --> 01:12:34.980]   for restaurant and also office space and he just wanted to know if there was any
+[01:12:34.980 --> 01:12:43.920]   updates on that kind of stuff Jim and Marucci I get I can I can he was at the
+[01:12:43.920 --> 01:12:46.440]   previous meeting our redevelopment meeting they were concerned about truck
+[01:12:46.440 --> 01:12:53.120]   traffic on him on Marlboro Road we assured them that there wasn't there
+[01:12:53.120 --> 01:12:57.960]   would not be any truck traffic on Montboro Road. There are pad sites that have been approved for
+[01:12:57.960 --> 01:13:03.680]   many, not approved, I should say, but pad sites that have been designated on those particular
+[01:13:03.680 --> 01:13:10.520]   parcels for Walmart. So to answer your question, yes, there are pad sites. Specifically, I think
+[01:13:10.520 --> 01:13:15.240]   there's one in the front, and there might be one towards the back, if I'm not mistaken. I recently
+[01:13:15.240 --> 01:13:22.240]   met with the property owner of the Walmart. But to circle back, they would just have to be
+[01:13:22.240 --> 01:13:25.820]   development agency, we assured them that there won't be any truck traffic. There might be some
+[01:13:25.820 --> 01:13:33.260]   worker traffic that may go in, but mainly in the back would be a fire access. Those are the two
+[01:13:33.260 --> 01:13:43.280]   scenarios. Okay. And then as far as the office space and the restaurant pads for the property
+[01:13:43.280 --> 01:13:50.860]   that has Walmart on it, the responsibility for that exact plans, where is it in progress and
+[01:13:50.860 --> 01:13:56.540]   uh what's what's that look like moving forward i'll defer to vena if she has any of that information
+[01:13:57.260 --> 01:14:00.620]   um before we proceed i know you're here representing your uncle could you please
+[01:14:00.620 --> 01:14:12.700]   state your name giovanni zavarino giovanni thank you uh pay for which one the question
+[01:14:13.900 --> 01:14:20.220]   the question was where are the actual pad sites that were set years ago with with
+[01:14:20.860 --> 01:14:21.700]   - Walmart.
+[01:14:21.700 --> 01:14:22.520]   - Yeah, so we--
+[01:14:22.520 --> 01:14:25.160]   - And also the progress and what the plan is as well.
+[01:14:25.160 --> 01:14:27.840]   - We can't really give, as far as progress goes,
+[01:14:27.840 --> 01:14:30.180]   we're not sure what their intention is,
+[01:14:30.180 --> 01:14:32.740]   but the original approval for that shopping center
+[01:14:32.740 --> 01:14:37.300]   included two restaurant sites up closer to 18,
+[01:14:37.300 --> 01:14:42.300]   and then the office pad site was actually further back
+[01:14:42.780 --> 01:14:45.340]   behind the Walmart towards Marlboro.
+[01:14:46.340 --> 01:14:47.180]   - Okay.
+[01:14:47.180 --> 01:14:51.000]   And that's actually, the plan is on file,
+[01:14:51.320 --> 01:14:55.220]   so you can always put in a request to the planning office
+[01:14:55.220 --> 01:14:56.440]   to look at the plans if you like.
+[01:14:56.620 --> 01:14:57.640]   That's the public information.
+[01:14:59.160 --> 01:15:02.960]   But that site plan may also be, it was a long time ago.
+[01:15:03.540 --> 01:15:04.160]   It was.
+[01:15:04.180 --> 01:15:06.100]   It was 2010, I think.
+[01:15:06.420 --> 01:15:07.100]   So it might be expired right now.
+[01:15:07.100 --> 01:15:08.960]   I guess that's kind of why he was asking where it was.
+[01:15:09.280 --> 01:15:11.300]   It is called the Legend Center,
+[01:15:11.300 --> 01:15:15.060]   and in fact, yours is perfect timing, I would say.
+[01:15:15.620 --> 01:15:23.260]   I just received a request from Walmart wanting to meet with me for some sort of expansion.
+[01:15:23.260 --> 01:15:26.640]   I haven't reviewed it, expansion of their store.
+[01:15:27.060 --> 01:15:32.940]   But we were discussing internally about how these pad sites have not been developed.
+[01:15:33.240 --> 01:15:37.380]   And there was no developer's agreement in place.
+[01:15:37.460 --> 01:15:38.740]   It was before my time.
+[01:15:38.820 --> 01:15:45.400]   But we are trying to do our research because they were obligated, through their approval, to do XYZ.
+[01:15:45.620 --> 01:15:50.780]   And we don't see any activity there, so the township will be following up on it as well.
+[01:15:51.000 --> 01:15:51.760]   Okay, thank you.
+[01:15:52.200 --> 01:15:52.800]   Thank you.
+[01:15:55.440 --> 01:15:58.880]   Okay, anyone else from the public with any comments on any issues?
+[01:16:03.520 --> 01:16:05.940]   Okay, with that, I'll call for an adjournment.
+[01:16:07.560 --> 01:16:08.860]   Do I have a motion to adjourn?
+[01:16:09.540 --> 01:16:10.220]   I will.
+[01:16:10.720 --> 01:16:12.740]   Mr. Petty and a second by Mr. De Palma.
+[01:16:14.900 --> 01:16:32.940]   Mr. Lennox? Yes. Mr. Mamakis? Yes. Mr. De Palma? Yes. Mr. Lauer? Yes. Mr. Renna? Yes. Mr. Petty? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes. Chairman Marucci? Yeah. Thank you. Thank you, everybody.
+[01:16:44.900 --> 01:17:14.880]   Thank you.
+[01:17:14.900 --> 01:17:41.730]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Planning Board Meeting October 27th, 2022/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Planning Board Meeting October 27th, 2022/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   782.19 ms
+whisper_print_timings:     fallbacks =   0 p /   3 h
+whisper_print_timings:      mel time =  1529.91 ms
+whisper_print_timings:   sample time = 16457.61 ms / 67463 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 114175.67 ms /   171 runs (   667.69 ms per run)
+whisper_print_timings:   decode time =   499.31 ms /   137 runs (     3.64 ms per run)
+whisper_print_timings:   batchd time = 55703.43 ms / 66984 runs (     0.83 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 189674.25 ms
+ggml_metal_free: deallocating

@@ -1,0 +1,652 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.030 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.058 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.057 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.021 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.070 sec (max single = 0.069 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Zoning Board Meeting January 6th, 2022/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Zoning Board Meeting January 6th, 2022/work/audio.wav' (35226715 samples, 2201.7 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:40.000]   Thank you.
+[00:02:47.440 --> 00:02:58.000]   I think I gotta move.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:30.500]   Mm-hmm.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:29.980]   Thank you.
+[00:07:30.000 --> 00:07:59.980]   Thank you.
+[00:08:00.000 --> 00:08:06.000]   All right. Good evening, everyone. My name is Lawrence Sachs. I'm the attorney for the board.
+[00:08:06.600 --> 00:08:12.340]   We are going to commence the reorganization meeting for the Township of Old Bridge
+[00:08:12.340 --> 00:08:19.280]   Zoning Board of Adjustment for January 6th, 2022. The first thing we're going to do is we'll do a
+[00:08:19.280 --> 00:08:25.480]   salute to the flag. And after that, I will swear in the three new appointed members of the board.
+[00:08:25.740 --> 00:08:29.900]   So Natalie, if we can put the flag on the screen. Thank you.
+[00:08:30.000 --> 00:08:46.080]   I pledge allegiance to the flag of the United States of America, and to the republic for which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:08:47.300 --> 00:08:48.240]   Thank you.
+[00:08:49.020 --> 00:08:55.460]   All right, so we have three new board members who I need to swear in, and I congratulate them.
+[00:08:56.100 --> 00:09:05.380]   And that would be Patricia Testaverde, Roseanne Andrews, who's being reappointed, and Joseph, if I'm pronouncing it right, Kunsevich?
+[00:09:05.920 --> 00:09:06.740]   Pretty close.
+[00:09:06.900 --> 00:09:09.440]   Kunsevich? Okay. All right.
+[00:09:09.680 --> 00:09:13.900]   And if the three of you can please raise your right hands and I'll swear you in.
+[00:09:13.900 --> 00:09:41.900]   Do you solemnly swear to support the Constitution of the United States and the state of New Jersey, that you will bear true faith and allegiance to same, to the governments established in the United States and the state of New Jersey, under the authority of their people, and that you will faithfully, impartially, and justly perform all of the duties as a member of the Old Bridge Township Zoning Board of Adjustment, according to the best of your abilities.
+[00:09:41.900 --> 00:09:50.880]   so help you god is that a yes yes i do yes congratulations okay natalie if we can uh
+[00:09:50.880 --> 00:10:00.380]   have the roll call please sure mr sullivan here mr connor here miss chevalier
+[00:10:00.380 --> 00:10:11.560]   doreen i don't think we can hear you okay all right mr stogno here mr stoner yeah
+[00:10:11.560 --> 00:10:21.700]   Ms. Andrews. Here. Ms. Testaverde. Here. Mr. Sikowski. Here. Mr. Kuntiewicz. Here.
+[00:10:23.000 --> 00:10:29.920]   Okay. The first order of business will be to entertain a nomination for chairperson
+[00:10:29.920 --> 00:10:36.200]   for the 2022 calendar year. Do I have any nominations for chairperson of the zoning board?
+[00:10:36.200 --> 00:10:40.620]   This is Mr. Connor. I nominate James Sullivan as chairperson.
+[00:10:41.560 --> 00:10:44.900]   - Okay, are there any other nominations?
+[00:10:46.400 --> 00:10:48.900]   All right, seeing none, I'm gonna close the nominations.
+[00:10:48.900 --> 00:10:51.760]   Natalie, if you could take a roll call, please.
+[00:10:51.760 --> 00:10:53.380]   - Mr. Sullivan.
+[00:10:53.380 --> 00:10:54.300]   - Yes.
+[00:10:54.300 --> 00:10:55.580]   - Mr. Cotter.
+[00:10:55.580 --> 00:10:56.560]   - Yes.
+[00:10:56.560 --> 00:10:57.480]   - Ms. Chevalier.
+[00:10:58.420 --> 00:10:59.340]   - Yes.
+[00:10:59.340 --> 00:11:00.500]   - Mr. Scogno.
+[00:11:00.500 --> 00:11:01.580]   - Yes.
+[00:11:01.580 --> 00:11:03.000]   - Mr. Stoner.
+[00:11:03.000 --> 00:11:03.940]   - Yes.
+[00:11:03.940 --> 00:11:05.240]   - Ms. Andrews.
+[00:11:05.240 --> 00:11:06.200]   - Yes.
+[00:11:06.200 --> 00:11:07.800]   - Ms. Testaverde.
+[00:11:07.800 --> 00:11:08.640]   - Yes.
+[00:11:08.640 --> 00:11:09.860]   - Mr. Sykowski.
+[00:11:10.820 --> 00:11:11.460]   - Yes.
+[00:11:11.560 --> 00:11:18.600]   mr kunstwich yes okay congratulations mr chairman i'll hand the meeting over to you now
+[00:11:18.600 --> 00:11:22.520]   thank you mr sachs i want to thank all the board members for their confidence in allowing me to
+[00:11:22.520 --> 00:11:29.160]   chair for the year 2022 i'd also like to welcome new members um this testa verde and mr kunstwich
+[00:11:29.880 --> 00:11:37.720]   honored we'll we'll move on to the uh vice chair position for nomination i'd like to make nomination
+[00:11:37.720 --> 00:11:43.800]   of uh jim connor is there any other nominations for vice chairman
+[00:11:45.880 --> 00:11:50.280]   hearing none i'll close that uh nomination for vice chairman roll call please miss c
+[00:11:51.880 --> 00:11:57.160]   mr sullivan yes mr connor yes miss chevalier
+[00:11:59.240 --> 00:12:12.760]   Mr. Scogno. Yes. Mr. Stoner. Yes. Ms. Andrews. Yes. Ms. Testaverde. Yes. Mr. Sikowski. Yes. Mr. Kunsewicz. Yes.
+[00:12:14.200 --> 00:12:19.640]   Thank you board members. Next we have the position of secretary. Is there a nomination for secretary?
+[00:12:20.520 --> 00:12:27.080]   If not I would like to make one Ben Stoner for secretary of the board for 2022. Is there any other
+[00:12:27.080 --> 00:12:56.440]   nominations. I oppose the nomination. Ms. Seek, can we have a roll call please? Mr. Sullivan. Yes. Mr. Conner. Yes. Ms. Chevalier. Yes. Mr. Scogno. Yes. Mr. Stoner. Yes. Ms. Andrews. Yes. Ms. Testaverde. Yes. Mr. Sikowski. Yes. Mr. Kunziewicz. Yes. Thank you board.
+[00:12:57.080 --> 00:13:03.420]   finally for vice secretary uh i would like to nominate natalie c she is the assistant planner
+[00:13:03.420 --> 00:13:09.920]   and has been working diligently with diligently with us for the last several months is there any
+[00:13:09.920 --> 00:13:16.420]   other uh board member that wishes to make a nomination we're hearing none i'll close that
+[00:13:16.420 --> 00:13:25.500]   nominations for vice secretary roll call please miss say mr sullivan yes mr connor yes miss
+[00:13:25.500 --> 00:13:49.500]   Thank you, Ms. C. Congratulations to Mr. Connor, Mr. Stoner and certainly Ms. C who has been working with us, as I said, for several months.
+[00:13:49.500 --> 00:13:53.680]   certainly Missy who has been working with us as I said for several months. She's also will be
+[00:13:53.680 --> 00:13:59.540]   moderating all of our meetings on Zoom until such time as we move back into the courtroom.
+[00:14:00.480 --> 00:14:06.980]   So congratulations whether you like it or not Missy. Thank you. We're going to move on to
+[00:14:06.980 --> 00:14:14.440]   appointment attorney for the board for 2022. I'd like to make a nomination for Lawrence B. Sachs
+[00:14:14.440 --> 00:14:20.360]   Esquire for the year 2022. Do I hear any other nominations for board attorney for 2022?
+[00:14:21.840 --> 00:14:24.760]   Yes, I'd like to make a nomination, please. Go ahead.
+[00:14:25.600 --> 00:14:32.540]   Desti and Associates. Is that a firm or is that a person? It's a firm. Okay.
+[00:14:35.360 --> 00:14:38.180]   And you want this as a primary? Is that what you're saying?
+[00:14:40.480 --> 00:14:48.480]   or conflict. See, there's two positions for attorneys. One is going to be for the actual
+[00:14:48.480 --> 00:14:54.140]   attorney, and then there's what's called conflict attorney, which is the backup attorney when the
+[00:14:54.140 --> 00:14:59.920]   lead attorney needs to either remove himself because of some conflict in business or couldn't
+[00:14:59.920 --> 00:15:08.380]   be present. The Dasty Associates will be named this evening for a vote, so I don't know if you're
+[00:15:08.380 --> 00:15:14.700]   confusing the two. No, I want it for primary. You do. Okay. Is there any other nominations?
+[00:15:17.980 --> 00:15:20.940]   All right. Hearing none, I'm going to close the public portion. I mean the
+[00:15:20.940 --> 00:15:29.920]   nomination on that. Mr. Sachs, will you take a vote, correct? Yes. Okay. All right. Ms. C.,
+[00:15:29.920 --> 00:15:38.040]   we're going to vote as to Mr. Sachs. Please poll the board. Mr. Sullivan. Yes. Mr. Connor.
+[00:15:38.380 --> 00:15:38.900]   Yes.
+[00:15:39.700 --> 00:15:40.400]   Ms. Chevalier?
+[00:15:48.220 --> 00:15:49.720]   Doreen, I didn't hear a vote.
+[00:15:50.400 --> 00:15:50.660]   No.
+[00:15:51.720 --> 00:15:52.960]   Mr. Escogno?
+[00:15:53.320 --> 00:15:53.720]   No.
+[00:15:54.580 --> 00:15:55.760]   Mr. Stoner?
+[00:15:56.340 --> 00:15:57.020]   Yes.
+[00:15:58.060 --> 00:15:59.100]   Ms. Andrews?
+[00:15:59.620 --> 00:16:00.020]   No.
+[00:16:01.060 --> 00:16:02.020]   Ms. Testaverde?
+[00:16:02.620 --> 00:16:03.240]   No.
+[00:16:04.100 --> 00:16:05.100]   Mr. Sikowski?
+[00:16:06.440 --> 00:16:06.960]   Abstain.
+[00:16:08.380 --> 00:16:09.360]   Mr. Koontzowicz.
+[00:16:10.400 --> 00:16:10.700]   No.
+[00:16:14.700 --> 00:16:20.320]   Three, five, three, one abstain against, correct?
+[00:16:21.320 --> 00:16:24.020]   Yes, now you need to make a vote for Mr. Dasty.
+[00:16:24.460 --> 00:16:24.740]   Correct.
+[00:16:25.340 --> 00:16:28.620]   For Dasty and Associates, roll call, please.
+[00:16:29.820 --> 00:16:30.800]   Mr. Sullivan.
+[00:16:31.400 --> 00:16:31.780]   No.
+[00:16:32.640 --> 00:16:33.340]   Mr. Connor.
+[00:16:33.980 --> 00:16:34.300]   No.
+[00:16:35.300 --> 00:16:35.980]   Ms. Chevalier.
+[00:16:37.780 --> 00:16:57.220]   Mr. Scogno? Yes. Mr. Stoner? No. Ms. Andrews? Yes. Ms. Testaverde? Yes. Mr. Sikowski? Yes. Mr. Kuntzowicz? Yes.
+[00:16:59.220 --> 00:17:03.060]   Okay, is that 5-3 again?
+[00:17:04.360 --> 00:17:04.700]   Yes.
+[00:17:06.100 --> 00:17:07.160]   Okay, 5-3-4.
+[00:17:07.860 --> 00:17:12.920]   Okay, so the lead attorney would be Dasty and Associates.
+[00:17:13.560 --> 00:17:14.280]   That's correct.
+[00:17:14.600 --> 00:17:23.320]   Okay, now as for nomination for conflict attorney, I don't know that Mr. Sachs is,
+[00:17:24.760 --> 00:17:28.060]   would you be interested in roll call on that?
+[00:17:28.480 --> 00:17:34.040]   no i would not mr chairman okay thank you is there another attorney present this evening or
+[00:17:34.040 --> 00:17:38.760]   are you going to be running the rest of the meeting sir well uh i guess i will run the
+[00:17:38.760 --> 00:17:43.200]   rest of the meeting as i've done for the last uh 15 years but that's fine i'll continue to run it
+[00:17:43.200 --> 00:17:48.980]   mr sullivan thank you very much i would uh i cherish your advice particularly in this situation
+[00:17:48.980 --> 00:17:54.840]   we'll move on with appointments uh for those that may be watching at home there comes a time
+[00:17:54.840 --> 00:17:58.320]   when there's a need for outside consultants to the board.
+[00:17:58.840 --> 00:18:01.500]   They include planning consultants, traffic consultants,
+[00:18:02.120 --> 00:18:04.320]   engineering consultants, and forestry consultants.
+[00:18:04.820 --> 00:18:06.740]   This again happens when there's conflict
+[00:18:06.740 --> 00:18:10.760]   within our own organization, with our own staff,
+[00:18:11.180 --> 00:18:13.620]   that there's a need to use outside consultants.
+[00:18:15.060 --> 00:18:19.100]   Normally we have about three per with the exception of forestry.
+[00:18:19.600 --> 00:18:21.840]   I'll read each one in and call for a vote on each
+[00:18:21.840 --> 00:18:24.220]   because each would need a resolution to follow.
+[00:18:24.840 --> 00:18:28.140]   We'll go with planning consultant nominations first.
+[00:18:29.120 --> 00:18:33.560]   I'm going to recommend Environmental Resolutions, Inc.
+[00:18:33.880 --> 00:18:35.180]   Does someone want to second that?
+[00:18:36.240 --> 00:18:37.280]   Connor, I'll second.
+[00:18:38.800 --> 00:18:39.860]   Roll call, please, Ms. C.
+[00:18:41.080 --> 00:18:42.280]   Chairman Sullivan.
+[00:18:42.920 --> 00:18:43.200]   Yes.
+[00:18:43.760 --> 00:18:44.440]   Mr. Connor.
+[00:18:44.840 --> 00:18:45.160]   Yes.
+[00:18:45.800 --> 00:18:46.500]   Ms. Chevalier.
+[00:18:47.060 --> 00:18:47.320]   Yes.
+[00:18:47.940 --> 00:18:48.940]   Mr. Escogno.
+[00:18:49.240 --> 00:18:49.600]   Yes.
+[00:18:50.200 --> 00:18:50.920]   Mr. Stoner.
+[00:18:51.540 --> 00:18:52.000]   Yes.
+[00:18:52.420 --> 00:18:53.560]   Ms. Andrews.
+[00:18:53.560 --> 00:18:54.200]   Yes.
+[00:18:54.840 --> 00:18:56.480]   - Ms. Testaverde.
+[00:18:56.480 --> 00:18:57.320]   - Yes.
+[00:18:57.320 --> 00:18:58.840]   - Mr. Saikowski.
+[00:18:58.840 --> 00:18:59.660]   - Yes.
+[00:18:59.660 --> 00:19:01.120]   - Mr. Kuntzowicz.
+[00:19:01.120 --> 00:19:01.960]   - Yes.
+[00:19:04.180 --> 00:19:06.280]   - Second to planning consultant nomination
+[00:19:06.280 --> 00:19:09.720]   that I would put forward to the board is CME Associates.
+[00:19:10.620 --> 00:19:13.300]   Is there someone that want to second that nomination?
+[00:19:13.300 --> 00:19:14.820]   - I'll second it.
+[00:19:14.820 --> 00:19:16.820]   - It was Mr. Stoner, roll call please.
+[00:19:18.000 --> 00:19:19.520]   - Chairman Sullivan.
+[00:19:19.520 --> 00:19:20.520]   - Yes.
+[00:19:20.520 --> 00:19:21.620]   - Mr. Connor.
+[00:19:21.620 --> 00:19:22.540]   - Yes.
+[00:19:22.540 --> 00:19:24.360]   - Ms. Chevalier.
+[00:19:24.360 --> 00:19:25.380]   - Yes.
+[00:19:25.380 --> 00:19:26.540]   - Mr. Scogno.
+[00:19:26.540 --> 00:19:27.640]   - Yes.
+[00:19:27.640 --> 00:19:28.980]   - Mr. Stoner.
+[00:19:28.980 --> 00:19:30.040]   - Yes.
+[00:19:30.040 --> 00:19:31.220]   - Ms. Andrews.
+[00:19:31.220 --> 00:19:32.340]   - Yes.
+[00:19:32.340 --> 00:19:33.920]   - Ms. Testaverde.
+[00:19:33.920 --> 00:19:34.920]   - Yes.
+[00:19:34.920 --> 00:19:36.360]   - Mr. Sykowski.
+[00:19:36.360 --> 00:19:37.340]   - Yes.
+[00:19:37.340 --> 00:19:38.920]   - Mr. Kunsewicz.
+[00:19:38.920 --> 00:19:39.760]   - Yes.
+[00:19:41.240 --> 00:19:44.100]   - Well, for a third planning consultant,
+[00:19:44.100 --> 00:19:48.700]   I would put forth the nomination of Harbor Consultants.
+[00:19:51.180 --> 00:19:52.080]   Is there a second?
+[00:19:53.480 --> 00:19:55.140]   - I'll second Stoner.
+[00:19:55.140 --> 00:19:57.900]   - Mr. Stoner seconds, roll call please.
+[00:19:57.900 --> 00:19:59.160]   - Chairman Sullivan.
+[00:19:59.160 --> 00:20:00.160]   - Yes.
+[00:20:00.160 --> 00:20:01.260]   - Mr. Conner.
+[00:20:01.260 --> 00:20:02.240]   - Yes.
+[00:20:02.240 --> 00:20:03.460]   - Ms. Chevalier.
+[00:20:03.460 --> 00:20:04.540]   - Yes.
+[00:20:04.540 --> 00:20:05.640]   - Mr. Scogno.
+[00:20:05.640 --> 00:20:06.720]   - Yes.
+[00:20:06.720 --> 00:20:08.040]   - Mr. Stoner.
+[00:20:08.040 --> 00:20:09.000]   - Yes.
+[00:20:09.000 --> 00:20:10.260]   - Ms. Andrews.
+[00:20:10.260 --> 00:20:11.160]   - Yes.
+[00:20:11.160 --> 00:20:12.640]   - Ms. Testaverde.
+[00:20:12.640 --> 00:20:13.600]   - Yes.
+[00:20:13.600 --> 00:20:15.040]   - Mr. Sykowski.
+[00:20:15.040 --> 00:20:16.000]   - Yes.
+[00:20:16.000 --> 00:20:17.400]   - Mr. Kunswitch.
+[00:20:17.400 --> 00:20:18.240]   - Yes.
+[00:20:19.120 --> 00:20:20.120]   - Thank you board.
+[00:20:20.120 --> 00:20:25.120]   We're going to move on in the next consultants necessary
+[00:20:25.620 --> 00:20:27.260]   would be traffic consultants.
+[00:20:29.220 --> 00:20:31.460]   I have three to offer to the board this evening.
+[00:20:31.460 --> 00:20:34.160]   I would ask for your approval.
+[00:20:34.160 --> 00:20:36.940]   The first being Environmental Resolutions Inc.
+[00:20:36.940 --> 00:20:37.900]   Is there a second?
+[00:20:40.540 --> 00:20:42.500]   - I'll second it, Chevalier.
+[00:20:42.500 --> 00:20:44.280]   - Second by Chevalier, roll call.
+[00:20:45.580 --> 00:20:46.680]   - Chairman Sullivan.
+[00:20:46.680 --> 00:20:47.880]   - Yes.
+[00:20:47.880 --> 00:20:48.940]   - Mr. Cotter.
+[00:20:48.940 --> 00:20:49.920]   - Yes.
+[00:20:49.920 --> 00:20:50.900]   Ms. Chevalier.
+[00:20:50.900 --> 00:20:51.920]   - Yes.
+[00:20:51.920 --> 00:20:53.000]   - Mr. Scogno.
+[00:20:53.000 --> 00:20:53.960]   - Yes.
+[00:20:53.960 --> 00:20:55.500]   - Mr. Stoner.
+[00:20:55.500 --> 00:20:56.380]   - Yes.
+[00:20:56.380 --> 00:20:57.660]   - Ms. Andrews.
+[00:20:57.660 --> 00:20:58.660]   - Yes.
+[00:20:58.660 --> 00:21:00.240]   - Ms. Testaverde.
+[00:21:00.240 --> 00:21:01.180]   - Yes.
+[00:21:01.180 --> 00:21:02.760]   - Mr. Saikowski.
+[00:21:02.760 --> 00:21:03.680]   - Yes.
+[00:21:03.680 --> 00:21:05.200]   - Mr. Kunsewicz.
+[00:21:05.200 --> 00:21:06.740]   - Yes.
+[00:21:06.740 --> 00:21:07.800]   - Thank you members.
+[00:21:08.820 --> 00:21:12.920]   The second nomination I'll put forward is CME Associates.
+[00:21:12.920 --> 00:21:15.480]   Would someone like to second that?
+[00:21:15.480 --> 00:21:17.260]   - Second it, Scogno.
+[00:21:17.260 --> 00:21:19.740]   - Mr. Scogno seconds, roll call please.
+[00:21:19.740 --> 00:21:20.960]   - Chairman Sullivan.
+[00:21:20.960 --> 00:21:21.920]   - Yes.
+[00:21:21.920 --> 00:21:22.980]   - Mr. Connor.
+[00:21:22.980 --> 00:21:23.980]   - Yes.
+[00:21:23.980 --> 00:21:25.420]   - Ms. Chevalier.
+[00:21:25.420 --> 00:21:26.540]   - Yes.
+[00:21:26.540 --> 00:21:27.680]   - Mr. Scogno.
+[00:21:27.680 --> 00:21:28.780]   - Yes.
+[00:21:28.780 --> 00:21:30.240]   - Mr. Stoner.
+[00:21:30.240 --> 00:21:31.240]   - Yes.
+[00:21:31.240 --> 00:21:32.600]   - Ms. Andrews.
+[00:21:32.600 --> 00:21:33.600]   - Yes.
+[00:21:33.600 --> 00:21:35.120]   - Ms. Testaverde.
+[00:21:35.120 --> 00:21:36.000]   - Yes.
+[00:21:36.000 --> 00:21:37.600]   - Mr. Sykowski.
+[00:21:37.600 --> 00:21:38.880]   - Yes.
+[00:21:38.880 --> 00:21:40.260]   - Mr. Kunsewicz.
+[00:21:40.260 --> 00:21:41.440]   - Yes.
+[00:21:41.440 --> 00:21:42.600]   - Thank you again, board members.
+[00:21:42.600 --> 00:21:44.440]   I have a third one to propose
+[00:21:44.440 --> 00:21:46.780]   and that is Rose Consulting Services.
+[00:21:46.780 --> 00:21:47.700]   Is there a second?
+[00:21:49.160 --> 00:21:51.140]   - I'll second Stoner.
+[00:21:51.140 --> 00:21:54.280]   - It's moved in second by Mr. Stoner, roll call please.
+[00:21:55.400 --> 00:21:56.820]   - Mr. Sullivan.
+[00:21:56.820 --> 00:21:57.660]   - Yes.
+[00:21:57.660 --> 00:21:58.740]   - Mr. Connor.
+[00:21:58.740 --> 00:22:00.160]   - Yes.
+[00:22:00.160 --> 00:22:01.000]   - Ms. Chevalier.
+[00:22:04.920 --> 00:22:05.760]   - Yes.
+[00:22:05.760 --> 00:22:06.600]   - Okay, thank you.
+[00:22:06.600 --> 00:22:07.440]   - Mr. Scogno.
+[00:22:07.440 --> 00:22:08.600]   - Yes.
+[00:22:08.600 --> 00:22:09.920]   - Mr. Stoner.
+[00:22:09.920 --> 00:22:10.920]   - Yes.
+[00:22:10.920 --> 00:22:12.040]   - Ms. Andrews.
+[00:22:12.040 --> 00:22:13.100]   - Yes.
+[00:22:13.100 --> 00:22:14.540]   - Ms. Testaverde.
+[00:22:14.540 --> 00:22:15.460]   - Yes.
+[00:22:15.460 --> 00:22:16.960]   - Mr. Sikowski.
+[00:22:16.960 --> 00:22:17.880]   - Yes.
+[00:22:17.880 --> 00:22:19.460]   - Mr. Kunsewicz.
+[00:22:19.460 --> 00:22:20.300]   - Yes.
+[00:22:22.380 --> 00:22:24.780]   - Okay, board, the next nominations
+[00:22:24.780 --> 00:22:26.920]   would be consultants for engineering.
+[00:22:26.920 --> 00:22:28.780]   They also have three.
+[00:22:28.780 --> 00:22:33.020]   I would move the first one as Environmental Resolutions, Inc.
+[00:22:33.020 --> 00:22:34.700]   Would someone like to second that?
+[00:22:34.700 --> 00:22:35.800]   - Connor, I'll second.
+[00:22:36.820 --> 00:22:38.600]   - Rural call, please.
+[00:22:38.600 --> 00:22:39.860]   - Chairman Sullivan.
+[00:22:39.860 --> 00:22:40.800]   - Yes.
+[00:22:40.800 --> 00:22:41.860]   - Mr. Connor.
+[00:22:41.860 --> 00:22:42.860]   - Yes.
+[00:22:42.860 --> 00:22:43.860]   - Michelle Lear.
+[00:22:46.880 --> 00:22:48.280]   - Yes.
+[00:22:48.280 --> 00:22:49.560]   - Mr. Skogno.
+[00:22:49.560 --> 00:22:50.520]   - Yes.
+[00:22:50.520 --> 00:22:52.180]   - Mr. Stoner.
+[00:22:52.180 --> 00:22:53.300]   - Yes.
+[00:22:53.300 --> 00:22:54.520]   - Ms. Andrews.
+[00:22:54.520 --> 00:22:55.560]   - Yes.
+[00:22:55.560 --> 00:22:57.040]   - Ms. Testaverde.
+[00:22:57.040 --> 00:22:58.280]   - Yes.
+[00:22:58.280 --> 00:22:59.860]   - Mr. Sykowski.
+[00:22:59.860 --> 00:23:00.980]   - Yes.
+[00:23:00.980 --> 00:23:02.360]   - Mr. Kunswitch.
+[00:23:02.360 --> 00:23:03.200]   - Yes.
+[00:23:04.940 --> 00:23:05.900]   - Thank you board.
+[00:23:05.900 --> 00:23:08.560]   The second one will be CME Associates
+[00:23:08.560 --> 00:23:10.380]   for engineering consultants.
+[00:23:10.380 --> 00:23:11.400]   Is there a second?
+[00:23:11.400 --> 00:23:13.200]   - Second Skogno.
+[00:23:13.200 --> 00:23:15.600]   - Seconded by Mr. Skogno roll call please.
+[00:23:15.600 --> 00:23:16.720]   - Chairman Sullivan.
+[00:23:16.720 --> 00:23:17.760]   - Yes.
+[00:23:17.760 --> 00:23:18.760]   - Mr. Conner.
+[00:23:18.760 --> 00:23:19.820]   - Yes.
+[00:23:19.820 --> 00:23:20.740]   - Ms. Chevalier.
+[00:23:25.880 --> 00:23:27.000]   - Yes.
+[00:23:27.000 --> 00:23:27.840]   - Yes.
+[00:23:27.840 --> 00:23:28.680]   - Mr. Scogno.
+[00:23:28.680 --> 00:23:29.720]   - Yes.
+[00:23:29.720 --> 00:23:31.200]   - Mr. Stoner.
+[00:23:31.200 --> 00:23:32.440]   - Yes.
+[00:23:32.440 --> 00:23:33.740]   - Ms. Andrews.
+[00:23:33.740 --> 00:23:34.700]   - Yes.
+[00:23:34.700 --> 00:23:36.220]   - Ms. Tessa Verde.
+[00:23:36.220 --> 00:23:37.160]   - Yes.
+[00:23:37.160 --> 00:23:38.660]   - Mr. Cykowski.
+[00:23:38.660 --> 00:23:39.640]   - Yes.
+[00:23:39.640 --> 00:23:41.120]   - Mr. Kunziewicz.
+[00:23:41.120 --> 00:23:41.960]   - Yes.
+[00:23:42.920 --> 00:23:45.420]   - And also for engineering consultants,
+[00:23:45.420 --> 00:23:46.560]   Harbor Consultants.
+[00:23:46.560 --> 00:23:47.400]   Is there a second?
+[00:23:48.980 --> 00:23:50.560]   - I second Stoner.
+[00:23:50.560 --> 00:23:51.440]   - Thank you.
+[00:23:51.440 --> 00:23:52.580]   Roll call please.
+[00:23:53.540 --> 00:23:54.620]   - Chairman Sullivan.
+[00:23:54.620 --> 00:23:55.480]   - Yes.
+[00:23:55.480 --> 00:23:56.500]   - Mr. Connor.
+[00:23:56.500 --> 00:23:57.340]   - Yes.
+[00:23:57.340 --> 00:23:58.380]   - Ms. Chevalier.
+[00:24:11.700 --> 00:24:12.700]   - Ms. Chevalier.
+[00:24:14.820 --> 00:24:15.660]   - Doreen?
+[00:24:18.220 --> 00:24:20.560]   - She's frozen, she's frozen.
+[00:24:20.560 --> 00:24:22.280]   - Could you raise your hand, Doreen?
+[00:24:24.140 --> 00:24:25.840]   I think her screen, oh, there, no.
+[00:24:25.840 --> 00:24:27.220]   Doreen, either say so.
+[00:24:27.220 --> 00:24:28.060]   - Frose.
+[00:24:28.060 --> 00:24:29.360]   - There you go, thank you.
+[00:24:30.620 --> 00:24:31.920]   That was a yes, correct?
+[00:24:31.920 --> 00:24:32.760]   - Yes.
+[00:24:32.760 --> 00:24:34.240]   - Okay.
+[00:24:34.240 --> 00:24:35.360]   - Mr. Scogno.
+[00:24:35.360 --> 00:24:36.420]   - Yes.
+[00:24:36.420 --> 00:24:38.040]   - Mr. Stoner.
+[00:24:38.040 --> 00:24:39.060]   - Yes.
+[00:24:39.060 --> 00:24:40.500]   - Ms. Andrews.
+[00:24:40.500 --> 00:24:41.440]   - Yes.
+[00:24:41.440 --> 00:24:43.020]   - Ms. Testaverde.
+[00:24:43.020 --> 00:24:44.020]   - Yes.
+[00:24:44.020 --> 00:24:45.520]   - Mr. Sykowski.
+[00:24:45.520 --> 00:24:46.520]   - Yes.
+[00:24:46.520 --> 00:24:47.940]   - Mr. Kuntzowicz.
+[00:24:47.940 --> 00:24:48.780]   - Yes.
+[00:24:50.120 --> 00:24:51.220]   - Thank you.
+[00:24:51.220 --> 00:24:54.400]   Finally, outside services would be forestry services
+[00:24:54.400 --> 00:24:58.040]   and we have one, that's Chestnut AFS,
+[00:24:58.040 --> 00:25:00.080]   also known as Gary Lavallo.
+[00:25:01.180 --> 00:25:04.800]   I would move that name and I would ask someone to second.
+[00:25:04.800 --> 00:25:06.260]   - Sykowski second.
+[00:25:06.260 --> 00:25:09.780]   - Sykowski seconds, roll call please.
+[00:25:09.780 --> 00:25:10.920]   - Chairman Sullivan.
+[00:25:10.920 --> 00:25:11.860]   - Yes.
+[00:25:11.860 --> 00:25:12.940]   - Mr. Conner.
+[00:25:12.940 --> 00:25:13.860]   - Yes.
+[00:25:13.860 --> 00:25:15.000]   - Ms. Chevalier.
+[00:25:15.000 --> 00:25:16.160]   - Yes.
+[00:25:16.160 --> 00:25:17.340]   - Mr. Scogno.
+[00:25:17.340 --> 00:25:18.480]   - Yes.
+[00:25:18.480 --> 00:25:20.140]   - Mr. Stoner.
+[00:25:20.140 --> 00:25:21.180]   - Yes.
+[00:25:21.180 --> 00:25:22.420]   - Ms. Andrews.
+[00:25:22.420 --> 00:25:23.420]   - Yes.
+[00:25:23.420 --> 00:25:25.000]   - Ms. Testaverde.
+[00:25:25.000 --> 00:25:25.920]   - Yes.
+[00:25:25.920 --> 00:25:27.300]   - Mr. Sikowski.
+[00:25:27.300 --> 00:25:28.360]   - Yes.
+[00:25:28.360 --> 00:25:29.760]   - Mr. Kunswitch.
+[00:25:29.760 --> 00:25:30.600]   - Yes.
+[00:25:33.140 --> 00:25:34.560]   - Thank you board.
+[00:25:34.560 --> 00:25:36.660]   The next item would be for the adoption
+[00:25:36.660 --> 00:25:40.180]   of the board's rules and regulations for 2022.
+[00:25:40.180 --> 00:25:42.060]   I can tell you that there has been no additions
+[00:25:42.060 --> 00:25:49.460]   deletions from 2021. Having said that, I want to ask someone to move them for memorialization.
+[00:25:50.080 --> 00:25:55.340]   Mr. Chairman, I have a question about the document. Yes, sir. The amendment on the last
+[00:25:55.340 --> 00:26:02.980]   page has me as voting yes and also as absent. So there's a typo on there, is that what you're
+[00:26:02.980 --> 00:26:07.220]   saying, Dan? I believe so, yes, and I'm not sure whether or not I was at that meeting.
+[00:26:07.840 --> 00:26:12.120]   Okay, we'll go through the records and we'll rectify that particular situation.
+[00:26:12.260 --> 00:26:18.200]   And that was because of an amendment, as I recall, to one of the rules.
+[00:26:18.200 --> 00:26:19.060]   Yes, yes.
+[00:26:19.440 --> 00:26:21.560]   I will check that and make sure that it's...
+[00:26:21.560 --> 00:26:24.400]   Do you have a present recollection of which it was?
+[00:26:25.380 --> 00:26:26.500]   We'll check the attendance record.
+[00:26:26.720 --> 00:26:28.360]   Yeah, I'm not 100% sure.
+[00:26:28.600 --> 00:26:30.660]   I just literally noticed that.
+[00:26:30.840 --> 00:26:33.340]   We'll check the attendance records and modify that.
+[00:26:33.740 --> 00:26:38.100]   Absent that, does anyone else have any commentary before we move for adoption?
+[00:26:40.520 --> 00:26:47.040]   Okay, hearing none, then I would ask someone to move the adoption of the rules and regulations for 2022.
+[00:26:47.820 --> 00:26:49.660]   Mrs. Conner, I'll move for adoption.
+[00:26:50.080 --> 00:26:51.300]   Thank you. Is there a second?
+[00:26:51.800 --> 00:26:52.800]   Second, Scogno.
+[00:26:53.120 --> 00:26:54.060]   Roll call, please.
+[00:26:54.860 --> 00:26:55.620]   Chairman Sullivan?
+[00:26:55.960 --> 00:26:56.300]   Yes.
+[00:26:56.940 --> 00:26:57.760]   Mr. Conner?
+[00:26:58.160 --> 00:26:58.520]   Yes.
+[00:26:59.100 --> 00:26:59.780]   Ms. Chevalier?
+[00:27:03.740 --> 00:27:07.960]   One more time, Doreen.
+[00:27:14.960 --> 00:27:16.060]   Try it again, Doreen.
+[00:27:19.160 --> 00:27:20.500]   I think she said yes.
+[00:27:22.620 --> 00:27:24.580]   Could you raise your hand if you're in the affirmative?
+[00:27:25.460 --> 00:27:25.780]   Yes.
+[00:27:26.000 --> 00:27:27.060]   Okay, there's a yes.
+[00:27:28.000 --> 00:27:29.060]   Mr. Scogno.
+[00:27:29.300 --> 00:27:29.660]   Yes.
+[00:27:30.140 --> 00:27:31.060]   Mr. Stoner.
+[00:27:31.780 --> 00:27:32.180]   Yes.
+[00:27:32.820 --> 00:27:34.140]   - Ms. Andrews?
+[00:27:34.140 --> 00:27:35.100]   - Yes.
+[00:27:35.100 --> 00:27:36.620]   - Ms. Testaverde?
+[00:27:36.620 --> 00:27:37.560]   - Yes.
+[00:27:37.560 --> 00:27:38.960]   - Mr. Sikowski?
+[00:27:38.960 --> 00:27:40.000]   - Yes.
+[00:27:40.000 --> 00:27:41.540]   - Mr. Koonsiewicz?
+[00:27:41.540 --> 00:27:42.380]   - Yes.
+[00:27:44.040 --> 00:27:45.480]   - Thank you, Ms. C.
+[00:27:45.480 --> 00:27:48.220]   This is where the actual reorganization meeting would end
+[00:27:48.220 --> 00:27:53.220]   and the new meeting for this date would take place.
+[00:27:54.560 --> 00:27:56.760]   Unfortunately, there's really only one item of business
+[00:27:56.760 --> 00:28:00.000]   there and I'll do that in a moment.
+[00:28:00.000 --> 00:28:01.640]   There is one application listed.
+[00:28:01.640 --> 00:28:04.420]   if you happen to be reading an agenda at home.
+[00:28:04.420 --> 00:28:06.440]   However, that application has been adjourned,
+[00:28:06.440 --> 00:28:08.400]   so it will not be heard this evening.
+[00:28:08.400 --> 00:28:10.320]   I'll read that into the record as well.
+[00:28:11.220 --> 00:28:16.260]   The other item of business, as I said, would be the minutes,
+[00:28:16.260 --> 00:28:20.860]   and we'll go to the minutes of December 16, 2021 meeting.
+[00:28:22.240 --> 00:28:27.060]   Board members, obviously, I'm not sure if,
+[00:28:27.060 --> 00:28:28.820]   I think we just need a majority vote anyway,
+[00:28:28.820 --> 00:28:35.140]   so i would ask that those that weren't present on the board then uh would not vote on this let's see
+[00:28:36.180 --> 00:28:42.980]   okay so yes so uh does someone want to move for adoption of the minutes december 16 2021
+[00:28:44.100 --> 00:28:49.700]   i'll move it's cognome okay and i'll second it missy then have a roll call of all present except
+[00:28:49.700 --> 00:28:57.460]   the in the newest two members sure thank you chairman sullivan yes mr connor yes
+[00:28:58.820 --> 00:29:14.060]   Um, Ms. Chevalier wasn't there absent. Mr. Escogno? Yes. Mr. Stoner? Yes. Ms. Andrews? Yes. Mr. Sykovsky? Yes.
+[00:29:16.180 --> 00:29:22.600]   Okay. Thank you. Uh, again, the last item on the agenda this evening, uh, would be, uh, the application.
+[00:29:22.600 --> 00:29:26.160]   I'll read it into the record. It's 24-2021Z.
+[00:29:26.540 --> 00:29:33.200]   Steve Martin, it's in the general office OG2 zone, located block 9000, lot 25.
+[00:29:33.440 --> 00:29:38.140]   That's 2298, route 9 south, the proposed used car dealership and auto repair.
+[00:29:38.320 --> 00:29:42.260]   It's requiring a major preliminary and final site plan with devariance.
+[00:29:42.800 --> 00:29:45.580]   That matter has been adjourned, MSC.
+[00:29:45.580 --> 00:29:50.960]   Is there going to be, there is, I see on here, February 3rd,
+[00:29:51.100 --> 00:29:53.760]   as I see on this agenda.
+[00:29:54.760 --> 00:29:56.500]   Applicant has made a request for the adjournment.
+[00:29:56.580 --> 00:29:58.380]   Public hearing is now scheduled to continue
+[00:29:58.380 --> 00:30:01.240]   on February 3rd, 2022.
+[00:30:01.540 --> 00:30:02.980]   If you're watching at home this evening,
+[00:30:03.560 --> 00:30:05.820]   you have particular interest in this matter.
+[00:30:06.240 --> 00:30:08.060]   Obviously, it's not going to be heard this evening
+[00:30:08.060 --> 00:30:09.160]   because there is an adjournment.
+[00:30:09.600 --> 00:30:13.560]   It will be on the agenda February 3rd, 2022.
+[00:30:15.180 --> 00:30:18.100]   I don't believe there's going to be further notification.
+[00:30:18.320 --> 00:30:19.940]   Well, there will have to be because it's Zoom.
+[00:30:20.480 --> 00:30:25.680]   so there would be further notification by the applicant board members that brings us basically
+[00:30:25.680 --> 00:30:31.120]   to the close of the meeting i'm uh i would entertain any public uh not public comments
+[00:30:31.120 --> 00:30:35.760]   because we didn't have an application but i will entertain any comments uh first of all from the
+[00:30:36.320 --> 00:30:40.720]   professionals if ms sawant wants to say anything or any of the board members i'll go once around
+[00:30:40.720 --> 00:30:46.800]   before we call for an adjournment this evening miss swan from the township uh i have nothing
+[00:30:49.040 --> 00:30:54.560]   thank you very much uh i'll go around uh once around uh the way i'll look at my screen and
+[00:30:54.560 --> 00:31:00.320]   do this roseanne you're in my top left so go right ahead any comments no comments thank you except
+[00:31:00.320 --> 00:31:05.680]   have a happy healthy new year forever thank you very much doreen uh i know you are tied up with
+[00:31:05.680 --> 00:31:10.640]   nursing and i know you your job is frontline and we we're grateful for what you do uh we haven't
+[00:31:10.640 --> 00:31:18.800]   seen you in a while i wish you luck any comments for the board no but thank you for it thank you
+[00:31:18.800 --> 00:31:26.720]   for what you do. Mr. Kuncevich. No comments. Thank you. Mr. Stoner, the new secretary. Welcome
+[00:31:26.720 --> 00:31:32.780]   to the new position. Any comments, sir? I just want to welcome the new people. So, you know,
+[00:31:33.040 --> 00:31:38.980]   looking forward to working with you guys. Thank you. Thank you. Mr. Sykowski. Welcome to our
+[00:31:38.980 --> 00:31:42.940]   newest members. I was there two years ago and I look forward to working with you. Thank you.
+[00:31:42.940 --> 00:31:45.080]   Our new vice chairman, Mr. Conner.
+[00:31:46.060 --> 00:31:47.340]   Welcome, new members.
+[00:31:47.760 --> 00:31:53.360]   And on a parting note, I would say thank you very much for your service over my tenure, Larry.
+[00:31:53.880 --> 00:32:04.100]   You've been a great mentor, and I thought you sought or provided excellent legal advice for our community, our town, and the board.
+[00:32:04.380 --> 00:32:05.780]   Thank you again for your service.
+[00:32:06.080 --> 00:32:07.020]   You will be missed.
+[00:32:07.580 --> 00:32:08.140]   Thank you, Jim.
+[00:32:09.060 --> 00:32:09.940]   Thank you.
+[00:32:10.180 --> 00:32:11.160]   Ms. Destaverde.
+[00:32:12.000 --> 00:32:16.040]   I just want to thank everybody for welcoming me, and Happy New Year.
+[00:32:16.480 --> 00:32:19.900]   Look forward to assisting with our community and helping out.
+[00:32:20.320 --> 00:32:22.140]   Thank you very much, Mr. Scott.
+[00:32:22.680 --> 00:32:27.520]   I welcome new members, and if you need any assistance, you'll find that we all will help you.
+[00:32:28.240 --> 00:32:28.720]   Welcome.
+[00:32:29.420 --> 00:32:31.300]   Thanks, and I'll make the final comments.
+[00:32:31.440 --> 00:32:36.980]   Yes, board members, we do work diligently together, and we have for a long time.
+[00:32:37.080 --> 00:32:38.180]   I welcome the new members.
+[00:32:38.660 --> 00:32:40.380]   I hope you learn quickly.
+[00:32:41.280 --> 00:32:51.340]   I think you will. You'll wind up going and two of you will wind up going to a mandatory class on zoning and planning regulations.
+[00:32:51.500 --> 00:33:03.380]   So you should look forward to that. It's it's an interesting endeavor and it's I praise your civic minded application to come and do this.
+[00:33:03.640 --> 00:33:10.840]   it's it is it does require time it does require reading and does require common sense and and good
+[00:33:10.840 --> 00:33:20.040]   good good thoughts uh having the back having the best interest of the town at all times certainly
+[00:33:20.040 --> 00:33:28.520]   uh i wish you luck in that endeavor mr sachs uh you've been uh my wingman uh since 2006.
+[00:33:29.080 --> 00:33:54.160]   I can't say enough. I'm certainly going to miss your guidance. I know you were here, I think two or three years prior to me, and that's a long tenure. So once again, you've aided this board consistently and correctly, and I know that I will always see you on the outside, perhaps even on the golf course.
+[00:33:54.160 --> 00:34:01.840]   But thank you for each and every year and all the all the work that you put forth for this board and certainly for the township of Ulrich.
+[00:34:01.920 --> 00:34:06.260]   I wish you best of luck, sir. Thank you. Thank you, Jim. I appreciate those kind words. Thank you.
+[00:34:06.620 --> 00:34:17.460]   OK. Any final comments from you, sir? No, I actually I wish the board the best of luck and look forward to seeing you in the future, probably on the other side of the table.
+[00:34:17.460 --> 00:34:24.660]   so that's there's always two sides of the coin all right all right board members having said
+[00:34:24.660 --> 00:34:30.200]   that missy do you have anything for us i don't thank you so much though thank you okay our next
+[00:34:30.200 --> 00:34:37.420]   meeting of course is february i'm sorry january 20th correct correct all right board members that
+[00:34:37.420 --> 00:34:42.820]   will also be for those watching at home that will be a zoom meeting we are not moving back into the
+[00:34:42.820 --> 00:34:50.800]   courtroom as of yet so uh we will be scheduled for our next uh meeting january 20th it'll be a
+[00:34:50.800 --> 00:35:00.720]   regular meeting uh 7 30 p.m on zoom also live on uh channel uh cable tv channel 15 as well as
+[00:35:00.720 --> 00:35:05.320]   youtube live once again i thank everyone for appearing this evening and all those watching
+[00:35:05.320 --> 00:35:12.080]   at home best of luck to my uh my new members and i would ask now uh call for an adjournment
+[00:35:12.080 --> 00:35:13.720]   absent any other business.
+[00:35:14.340 --> 00:35:15.680]   Someone move for an adjournment, please?
+[00:35:17.340 --> 00:35:18.960]   Move for an adjournment, Scott, now.
+[00:35:19.360 --> 00:35:20.200]   Second, Sikowski.
+[00:35:20.680 --> 00:35:21.180]   All right.
+[00:35:21.240 --> 00:35:22.840]   All in favor signify by saying aye.
+[00:35:23.420 --> 00:35:23.880]   Aye.
+[00:35:24.920 --> 00:35:25.960]   We stand adjourned.
+[00:35:26.000 --> 00:35:26.800]   Happy New Year to all.
+[00:35:27.280 --> 00:35:27.900]   Happy New Year.
+[00:35:28.020 --> 00:35:28.340]   Thank you.
+[00:35:42.080 --> 00:36:12.060]   Thank you.
+[00:36:12.080 --> 00:36:41.660]   Thank you.
+output_txt: saving output to 'meetings/Zoning Board Meeting January 6th, 2022/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Zoning Board Meeting January 6th, 2022/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   593.54 ms
+whisper_print_timings:     fallbacks =   1 p /   2 h
+whisper_print_timings:      mel time =   767.20 ms
+whisper_print_timings:   sample time =  7765.43 ms / 31940 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 53144.97 ms /    78 runs (   681.35 ms per run)
+whisper_print_timings:   decode time =   650.72 ms /   175 runs (     3.72 ms per run)
+whisper_print_timings:   batchd time = 26391.96 ms / 31607 runs (     0.84 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 89568.54 ms
+ggml_metal_free: deallocating

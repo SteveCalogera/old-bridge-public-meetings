@@ -76,3 +76,47 @@ Speech recognition mishears names and places. When researching, search for every
 | Shah (Himanshu, Business Administrator 2023) | Hamancho |
 | Mamakas (Steve, Economic Development) | Mackis, Mamakis |
 | Jochnowitz (Nina) | Joknowicz, Jachnowitz, Jocknowitz |
+| Gumprecht (Scott, Acting Police Chief to about Sept 2022) | Gumprick, Gumpert, Gumpre, Gumbrick |
+| Mataconis (Police Sergeant, traffic unit 2022) | Manaconis, Manikonis, Mattaconi |
+| Jaroshevich (Edward, police) | Jaroshevitz, Jaroshevinson |
+| Atleck (Ronald, police) | Atlak |
+| Giuliano (Lisa, EMS Director 2022; voice matches "EMS Director Lisa O'Brien" in 2026, same person not confirmed) | Giuliani |
+| Jettwa (Nan) | Jetwa |
+| Peter Paul (Frank) | Peterpaul |
+| Prime (Duncan, attorney, Prime & Tuvel) | |
+| Kratovil (Charles) | Cradaville, Craddaville |
+| Karten (Adina) | Carton |
+| Curatolo (Michael) | Caratolo |
+| Jochnowitz (Nina), more 2022 variants | Chachnowitz, Jachnowicz |
+| Clancy (Brian, board attorney; label string "Clancey", minutes spell Clancy) | Clancey |
+| Totten (Lorali) | Loralei, Lorelei |
+| Kisielewski | Kisielerski, Kozlowski, Keselowski |
+| Vazgryn | Basgren |
+| Misyak-Peters (Patricia, architect) | Misiak, Mijak |
+| Ullrich (Ruth) | Ulrich |
+| Backman (Steven) | Bachman |
+| D'Ambrosio (Michael) | D'Ambosio, Abrizio |
+| Clauser (Peter, attorney) | Klouser |
+| Nuzzolo | Muzzolo |
+| Fik (Thomas) | Fick |
+| Miceli | Maselli |
+| Sevarino | Zavarino |
+| Gouin (Steven, attorney) | Going |
+| Chiang (Gary) | Chang |
+| Pucciarelli (Richard) | Fucciarelli |
+| Eareckson (David, engineer) | Erickson |
+| Polyniak (Douglas, traffic engineer) | Poliniak, Palinac |
+| Pathak (Saurin, architect) | Patak |
+| Gianchetti (Mark, Brenda) | Giancetti |
+| Driukov | Drukhov |
+| Kotdawala (Shrinath "Sri") | Jacob Davala |
+| Shelley | Shelly |
+| Saifullah (Khan) | Sikula |
+| Irgan (Megan) | Pergan |
+| Clauser (Peter, attorney), more variants | Klauser |
+| Lalley (Raymond) | Lally |
+| Kuncewitch (Joseph) | Kunsevich, Kuntz, Consul |
+| Cyckowski (Daniel, Zoning Board alternate) | Sykowski, Sikowski |
+| Dodenhoff (Barbara) | Doggenhoff, Donenhoff |
+| Voeltz (William, engineer) | Fultz, Vaults, Volts |
+| Himmelman (David, attorney), minutes spelling | Himelman |

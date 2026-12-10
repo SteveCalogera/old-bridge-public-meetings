@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2022-01-04
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/448f0c79-d7cd-44a2-a659-13b1861fe5c3/Minutes_January_04_2022.pdf?disposition=inline) (30 pages)
+- **Video transcript of this meeting:** [2022-01-04 Council Re-Org Meeting - Transcript](2022-01-04%20Council%20Re-Org%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

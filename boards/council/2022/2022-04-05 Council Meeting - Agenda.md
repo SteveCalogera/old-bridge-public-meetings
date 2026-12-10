@@ -1,6 +1,7 @@
 # Township Council: Agenda, Council Meeting of 2022-04-05
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/54fa1fe2-d0c0-4f57-aa45-0889bcf09fd2/Final_Numbered_Agenda_4-5-22.pdf?disposition=inline) (3 pages)
+- **Video transcript of this meeting:** [2022-04-05 Council Meeting - Transcript](2022-04-05%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

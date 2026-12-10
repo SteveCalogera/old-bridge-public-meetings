@@ -17,6 +17,9 @@ FROM="${2:?give a start date, e.g. 2025}"
 TO="${3:-now}"
 command -v yt-dlp >/dev/null || { echo "yt-dlp is not installed (brew install yt-dlp)"; exit 1; }
 mkdir -p downloads logs
+# Keep the Mac awake (no idle or system sleep on power) for as long as this batch runs; it stops by itself when the batch ends.
+# A closed MacBook lid still sleeps the Mac.
+caffeinate -is -w $$ &
 log() { echo "$(date '+%Y-%m-%d %H:%M')  $*" | tee -a batch.log; }
 
 LIST=$(.venv/bin/python -I scripts/select_meetings.py "$BOARD" "$FROM" "$TO") || { log "could not list $BOARD meetings"; exit 1; }

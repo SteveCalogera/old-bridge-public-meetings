@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2022-12-27
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e3b87afa-29bf-463c-922e-bff95e5184c9/2022-12-27-Combined-Council-Meeting-Minutes.pdf?disposition=inline) (7 pages)
+- **Video transcript of this meeting:** [2022-12-27 Council Meeting - Transcript](2022-12-27%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
