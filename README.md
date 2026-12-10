@@ -65,6 +65,14 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 | `meetings/` | Working files for each meeting (speaker names, raw speech-recognition output) |
 | `scripts/`, `*.sh`, `config/` | The tool that makes the transcripts. See [docs/how-the-tool-works.md](docs/how-the-tool-works.md); adding a board or date range: [docs/process.md](docs/process.md) |
 
+## Licenses and sources
+
+- **Code** (`scripts/`, `*.sh`, the tool's settings in `config/`): [MIT License](LICENSE).
+- **This project's own work** (transcripts as prepared here, speaker labels, indexes, tables, guides and analysis): [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse it for anything, with credit.
+- **Public records** (the township's minutes, agendas, Summaries of Action and videos; ELEC and other government data) are reproduced for reference and are **not** covered by either license.
+
+Details and a suggested credit line: [LICENSE-CONTENT.md](LICENSE-CONTENT.md). Taking part in issues or discussions: [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Public comment clips (vertical, captioned)
 
 Short social-media clips of chosen public-comment speakers, made with `scripts/clip.py`.
