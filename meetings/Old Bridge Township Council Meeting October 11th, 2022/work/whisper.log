@@ -1,0 +1,1395 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.046 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.056 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.042 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.027 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.007 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.066 sec (max single = 0.066 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting October 11th, 2022/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting October 11th, 2022/work/audio.wav' (111731821 samples, 6983.2 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:19.720]   welcome everyone and call to order the old bridge township october 11 2022 council meeting would
+[00:05:19.720 --> 00:05:24.560]   everyone please rise for the pledge of allegiance please remain standing for a moment of silence
+[00:05:24.560 --> 00:05:31.060]   and for our prayer. I pledge allegiance to the flag of the United States of America and to the
+[00:05:31.060 --> 00:05:38.200]   republic for which it stands, one nation, under God, indivisible, with liberty and justice for all.
+[00:05:38.720 --> 00:05:43.340]   As customary in this chamber, we stand for a moment to remember those who are protecting our
+[00:05:43.340 --> 00:05:48.660]   freedoms, both here and abroad, for our first responders, and for those who have made the
+[00:05:48.660 --> 00:06:01.020]   ultimate sacrifice. A moment of silence, please. Our prayer, Mr. De Palma.
+[00:06:02.100 --> 00:06:07.080]   O Lord, bless thy servants in the Ministry of Public Affairs who serve thee in this chamber.
+[00:06:07.640 --> 00:06:13.840]   Give us quiet minds and hearts that we may hear thy voice. Help us to know when to speak,
+[00:06:13.840 --> 00:06:18.880]   want to be silent give us strength to oppose the wrong and uphold the right and grant that we have
+[00:06:18.880 --> 00:06:25.200]   a good conscience and soul at peace with thee and with one another thank you very much and everyone
+[00:06:25.200 --> 00:06:37.760]   please be seated and welcome please roll call please council person to caro here council person
+[00:06:37.760 --> 00:06:48.080]   de palma here council person desai absent capsule council person garcia yeah council person dr
+[00:06:48.080 --> 00:06:54.640]   greenberg belli here let the record reflect that council person murphy is absent let the record
+[00:06:54.640 --> 00:07:01.120]   reflect that councilman peskitti is not um is not present at this time council person walker here
+[00:07:02.080 --> 00:07:08.400]   council president sohar here okay good evening everyone and we'll start with proclamation
+[00:07:08.400 --> 00:07:14.480]   certificates oh okay oh i'm sorry go ahead sure this meeting is being held in conformance with
+[00:07:14.480 --> 00:07:18.240]   the open public meetings act notice has been given to the newspaper and notice of the meeting has been
+[00:07:18.240 --> 00:07:23.600]   posted in public places next open public meeting of the council will be held on october 25th 2022
+[00:07:23.600 --> 00:07:30.560]   at 7 30 p.m okay thank you kate okay next will be proclamation certificates certificate
+[00:07:30.560 --> 00:07:37.300]   congratulating A.J. Mondano for national second place and first place state win
+[00:07:37.300 --> 00:07:53.900]   old bridge Elks 2021-22 fifth and sixth grade Americanism essay contest. Mayor.
+[00:07:53.900 --> 00:07:58.260]   Thank you everyone. Good evening. Full house. Everybody check with the fire
+[00:07:58.260 --> 00:08:05.140]   Marsha. Are you okay, Tommy? We're good. Thank you, everyone, for joining us tonight. We have a
+[00:08:05.140 --> 00:08:10.720]   special young man in our audience, and we would like to recognize him on his achievement. As was
+[00:08:10.720 --> 00:08:18.160]   announced, he won the state title, and he came in second in the nation for grades fifth and sixth
+[00:08:18.160 --> 00:08:26.940]   essay contest, Americanism. What does it mean to love your country? This was a contest that was
+[00:08:26.940 --> 00:08:30.200]   It's sponsored and administered by our local Elks.
+[00:08:30.680 --> 00:08:31.880]   They are here tonight.
+[00:08:32.100 --> 00:08:34.700]   I would ask the representative from the Elks to please join me.
+[00:08:35.100 --> 00:08:39.700]   Tell us a little bit about the contest, how many people participated, and what a great
+[00:08:39.700 --> 00:08:44.540]   achievement it is when you consider all the Elks lodges in the country to have somebody
+[00:08:44.540 --> 00:08:48.800]   from Old Bridge come in second in the nation and then win the state essay.
+[00:08:48.900 --> 00:08:50.020]   It's quite an achievement.
+[00:08:50.600 --> 00:08:54.200]   I would also like to acknowledge a lot of the people in our audience whose educators are
+[00:08:54.200 --> 00:09:00.460]   who are working with AJ and mentoring him and turning him to a fine citizen I
+[00:09:00.460 --> 00:09:06.300]   recall a few years ago AJ did a zoom interview with me and I think he made me
+[00:09:06.300 --> 00:09:09.960]   more nervous than anyone I've ever been interviewed with I'm asking me some
+[00:09:09.960 --> 00:09:14.160]   tough questions so if anyone from me else join me tonight and also it's AJ to
+[00:09:14.160 --> 00:09:16.800]   please come up now
+[00:09:24.200 --> 00:09:34.260]   Well, Elks will now take the podium and make some announcements and some comments.
+[00:09:34.400 --> 00:09:35.180]   Thank you for being here.
+[00:09:35.640 --> 00:09:42.000]   I got to say the Elks out of all the organizations in our town, they provide so much funding and
+[00:09:42.000 --> 00:09:43.340]   programs just like this one.
+[00:09:43.900 --> 00:09:48.840]   They really have set the bar and they deserve all the accolades and thanks and all the support
+[00:09:48.840 --> 00:09:49.460]   from the public.
+[00:09:49.460 --> 00:09:52.020]   Please support our local Elks Lodge.
+[00:09:52.140 --> 00:09:52.500]   Thank you.
+[00:09:54.200 --> 00:10:00.980]   thank you mayor henry town council members and guests i want to thank you for taking part in
+[00:10:00.980 --> 00:10:06.560]   this special night where we are taking the time to honor aj for his accomplishments for those who
+[00:10:06.560 --> 00:10:13.840]   are unaware aj entered in a yearly americanism essay contest that the elks hold so each year
+[00:10:13.840 --> 00:10:18.380]   has a different essay topic and last year's was what does it mean to love your country
+[00:10:18.380 --> 00:10:23.860]   uh the topic is distributed to all of the elementary schools and the middle schools
+[00:10:23.860 --> 00:10:32.280]   for participants to submit their essays aj was one of about 400 applicants from old bridge
+[00:10:32.280 --> 00:10:38.320]   that put in their essays and then i took all of those essays and have to narrow it down to
+[00:10:38.320 --> 00:10:43.480]   six so it is a hard task to do because they're all phenomenal essays
+[00:10:43.480 --> 00:10:51.360]   so AJ took first place in our lodge so then he moved on to our district which is going up against
+[00:10:51.360 --> 00:10:58.000]   eight other lodges that make up the south central district from there AJ took first again his essay
+[00:10:58.000 --> 00:11:04.880]   was put forward to represent our district in the state competition and he just was on a roll
+[00:11:04.880 --> 00:11:12.600]   he won the state so then he went up against 49 others in the national competition which is held
+[00:11:12.600 --> 00:11:20.100]   in Chicago at our Grand Lodge, where it was determined that A.J. was a second-place winner.
+[00:11:20.860 --> 00:11:27.080]   It came down to minor wording, which is why he got second instead of first.
+[00:11:27.980 --> 00:11:29.700]   I'm a little biased. I think it should have been first.
+[00:11:30.320 --> 00:11:37.620]   But either way, it is a phenomenal accomplishment that I don't think Oldbridge has ever had done before.
+[00:11:38.460 --> 00:11:43.620]   So we just want to take the time to say congratulations to AJ on behalf of the Old Bridge Oaks.
+[00:11:44.700 --> 00:11:49.100]   We have a plaque for you for your accomplishment in placing second in the nation.
+[00:11:54.060 --> 00:11:59.080]   Hello, everybody.
+[00:11:59.560 --> 00:12:01.180]   Thank you for having me come out here.
+[00:12:01.420 --> 00:12:02.360]   It was a great opportunity.
+[00:12:02.780 --> 00:12:03.960]   Thank you for Mayor Henry.
+[00:12:04.980 --> 00:12:08.920]   Teachers, principals, through the pandemic, still teaching me stuff.
+[00:12:09.400 --> 00:12:13.420]   Thank you for the Elks for putting my essay against all the other ones
+[00:12:13.420 --> 00:12:14.300]   and thinking mine was the best.
+[00:12:15.260 --> 00:12:18.700]   Unfortunately, I've got some printer issues at home,
+[00:12:18.760 --> 00:12:20.200]   so I have to read it off my phone.
+[00:12:22.980 --> 00:12:23.380]   Okay.
+[00:12:24.880 --> 00:12:26.420]   What does it mean to love your country?
+[00:12:27.420 --> 00:12:28.660]   This is a tricky question.
+[00:12:29.400 --> 00:12:31.720]   I could quickly list ways to love your country.
+[00:12:31.940 --> 00:12:33.880]   Things like celebrating national holidays,
+[00:12:34.480 --> 00:12:36.160]   standing for the Pledge of Allegiance,
+[00:12:36.160 --> 00:12:38.040]   and hanging American flags.
+[00:12:38.040 --> 00:12:41.120]   However, I believe the answer is deeper.
+[00:12:41.120 --> 00:12:44.240]   Doing these things might be a piece of the overall puzzle,
+[00:12:44.240 --> 00:12:45.600]   but there is more to being an American
+[00:12:45.600 --> 00:12:47.380]   than just a Yankee doodle dandy,
+[00:12:47.380 --> 00:12:48.640]   the same way being a Boy Scout
+[00:12:48.640 --> 00:12:50.660]   is more than just a uniform and an oath.
+[00:12:50.660 --> 00:12:53.420]   The Scout Oath is a guide Scouts live by.
+[00:12:53.420 --> 00:12:56.660]   It is a set of principles that set Scouts apart from others.
+[00:12:56.660 --> 00:12:57.940]   I believe that being an American
+[00:12:57.940 --> 00:13:00.400]   and wanting to show pride and respect for your country
+[00:13:00.400 --> 00:13:02.600]   is more than a couple of things you could do,
+[00:13:02.600 --> 00:13:05.160]   Rather, an overall mindset, this American mindset
+[00:13:05.160 --> 00:13:06.740]   could help you live a more complete life
+[00:13:06.740 --> 00:13:08.000]   and feel more pride for America.
+[00:13:09.280 --> 00:13:11.320]   There are some good ways to have an American mindset.
+[00:13:12.180 --> 00:13:13.800]   Educating yourself about America's history
+[00:13:13.800 --> 00:13:15.480]   can help you feel more connected to America,
+[00:13:16.100 --> 00:13:18.100]   knowing the triumphs and tragedies that were endured
+[00:13:18.100 --> 00:13:19.720]   for you to have the freedoms you have today.
+[00:13:20.420 --> 00:13:21.640]   Another part of the American mindset
+[00:13:21.640 --> 00:13:23.940]   is educating yourself on the histories of other countries,
+[00:13:24.300 --> 00:13:26.480]   as America is considered a melting pot of cultures.
+[00:13:27.200 --> 00:13:28.520]   Part of having an American mindset
+[00:13:28.520 --> 00:13:31.000]   means appreciating the freedom and opportunity available here,
+[00:13:31.300 --> 00:13:32.540]   regardless of where you are originally.
+[00:13:32.600 --> 00:13:37.460]   from. It is easy loving the wonderful parts of America. However, truly love
+[00:13:37.460 --> 00:13:42.800]   something, you also have to accept its flaws. America is not perfect. Our history
+[00:13:42.800 --> 00:13:46.460]   is certainly filled with the stakes and blunders and there are some aspects of
+[00:13:46.460 --> 00:13:49.980]   living here that we should not be proud of. The American mindset means growing
+[00:13:49.980 --> 00:13:55.760]   from your mistakes and learning from them. Thank you.
+[00:14:02.600 --> 00:14:08.500]   Do that AJ here we have to congratulations. We are over it's proud of you AJ
+[00:14:08.500 --> 00:14:12.480]   So on behalf of the mayor and the rest of the township and the council we present you to sit
+[00:14:12.480 --> 00:14:23.900]   AJ's parents please say please stand so you can be recognized please great job
+[00:14:32.600 --> 00:14:39.600]   Anyone have a camera?
+[00:15:02.600 --> 00:15:15.700]   I would just like to let the record reflect that Councilman Desai arrived at 7.33.
+[00:15:18.020 --> 00:15:19.260]   Thank you very much.
+[00:15:19.340 --> 00:15:20.260]   That was so wonderful.
+[00:15:20.640 --> 00:15:21.760]   Congratulations, A.J.
+[00:15:21.760 --> 00:15:24.440]   We are so totally Old Bridge proud.
+[00:15:24.620 --> 00:15:25.680]   Thank you so much.
+[00:15:25.760 --> 00:15:26.280]   How nice.
+[00:15:26.620 --> 00:15:27.000]   Wonderful.
+[00:15:28.180 --> 00:15:28.460]   Yep.
+[00:15:32.600 --> 00:15:35.280]   Okay, next will be appointments.
+[00:15:35.520 --> 00:15:39.140]   Mayor Henry has swearing in of our new police officers.
+[00:15:43.460 --> 00:15:45.340]   Good evening, Captain Chief.
+[00:15:54.300 --> 00:15:55.640]   Again, welcome everyone.
+[00:15:56.520 --> 00:15:59.440]   I can honestly tell you one of the greatest honors I have as a mayor
+[00:15:59.440 --> 00:16:02.340]   is to swear in new police officers.
+[00:16:02.600 --> 00:16:07.860]   Tonight, I, along with Acting Chief Donald Fritz Jr., have the privilege, too.
+[00:16:08.760 --> 00:16:14.020]   He was sworn in as a full-time officer with the department on August 20th, 2020.
+[00:16:14.920 --> 00:16:19.420]   Nick holds an Associate in Science degree in Criminal Justice from Brookdale Community College.
+[00:16:20.280 --> 00:16:25.560]   Nicholas is now returning to the Old Bridge Police Department after a short stint in another town.
+[00:16:26.520 --> 00:16:29.820]   He demonstrated his commitment and dedication to our community and its residents,
+[00:16:29.820 --> 00:16:33.200]   So I'm happy to welcome back and reappoint Nicholas Perron.
+[00:16:34.120 --> 00:16:35.000]   Welcome back.
+[00:16:59.820 --> 00:17:21.420]   I, Nicholas Perrone, do solemnly swear that I will support the Constitution of the United
+[00:17:21.420 --> 00:17:28.060]   States and the Constitution of New Jersey and the Constitution of New Jersey that I will
+[00:17:28.060 --> 00:17:32.240]   bear true faith and allegiance to the same, that I will bear true faith to allegiance
+[00:17:32.240 --> 00:17:37.180]   and the same, and to the governments established in the United States, and to the governments
+[00:17:37.180 --> 00:17:43.140]   established in the United States, and in this state, under the authority of the people,
+[00:17:43.140 --> 00:17:48.740]   that I will faithfully, that I will faithfully, impartially and justly perform, impartially
+[00:17:48.740 --> 00:17:53.680]   and justly perform, all the duties of my position, all the duties of my position, of police officer
+[00:17:53.680 --> 00:17:54.860]   for the township of Oldford.
+[00:17:58.880 --> 00:18:00.000]   I see your name.
+[00:18:00.240 --> 00:18:01.120]   I, Nicholas Enders.
+[00:18:01.380 --> 00:18:02.240]   I solemnly swear.
+[00:18:02.380 --> 00:18:03.100]   I solemnly swear.
+[00:18:03.300 --> 00:18:06.040]   That I will support the Constitution of the United States.
+[00:18:06.260 --> 00:18:08.280]   That I will support the Constitution of the United States.
+[00:18:08.400 --> 00:18:09.880]   And the Constitution of New Jersey.
+[00:18:10.000 --> 00:18:11.240]   And the Constitution of New Jersey.
+[00:18:11.420 --> 00:18:13.180]   That I will bear true faith and allegiance.
+[00:18:13.380 --> 00:18:15.280]   That I will bear true faith and allegiance.
+[00:18:15.440 --> 00:18:16.040]   To the same.
+[00:18:16.540 --> 00:18:17.040]   To the same.
+[00:18:17.040 --> 00:18:19.320]   And to the governments established in the United States.
+[00:18:19.440 --> 00:18:21.500]   And to the governments established in the United States.
+[00:18:21.600 --> 00:18:22.260]   And in the state.
+[00:18:22.540 --> 00:18:23.120]   And in the state.
+[00:18:23.280 --> 00:18:40.460]   UNDER THE AUTHORITY OF THE PEOPLE THAT I WILL FAITHFULLY AND PARTIALLY AND JUSTLY PERFORM ALL THE DUTIES OF MY POSITION OF POLICE OFFICER FOR THE TOWNSHIP OF ULBRIDGE TO THE BEST OF MY ABILITY.
+[00:18:53.280 --> 00:19:17.580]   Next will be Andrew Padereck.
+[00:19:17.900 --> 00:19:22.740]   I am pleased to introduce you an additional new officer to the Old Bridge Police Department,
+[00:19:23.020 --> 00:19:29.580]   Andrew Paderec. Andrew first served with the department as a volunteer auxiliary police officer
+[00:19:29.580 --> 00:19:36.660]   from 2015 to 2020 and most recently a special law enforcement officer class one. He holds his
+[00:19:36.660 --> 00:19:41.700]   bachelor's degree in criminal justice from New Jersey City University and associate's degree in
+[00:19:41.700 --> 00:19:46.840]   criminal justice from Brookdale Community College. Andrew completed the alternate route program at
+[00:19:46.840 --> 00:19:52.840]   the Camden County Police Academy. I know Andrew's commitment to public safety of our community
+[00:19:52.840 --> 00:19:55.920]   will continue for many more years to come.
+[00:19:55.980 --> 00:19:56.720]   Andrew, welcome aboard.
+[00:20:01.340 --> 00:20:02.340]   Just coming up.
+[00:20:21.340 --> 00:20:26.540]   that I will support the Constitution of the United States
+[00:20:26.540 --> 00:20:29.740]   and the Constitution of New Jersey
+[00:20:29.740 --> 00:20:33.920]   that I will bear true faith and allegiance
+[00:20:33.920 --> 00:20:37.960]   to the same and to the governments established
+[00:20:37.960 --> 00:20:41.620]   in the United States and in this state
+[00:20:41.620 --> 00:20:44.360]   I will faithfully, impartially, and justly perform
+[00:20:44.360 --> 00:20:50.700]   all the duties of my position
+[00:20:50.700 --> 00:20:52.100]   All the duties of my position.
+[00:20:52.380 --> 00:20:54.600]   A police officer for the Township of Old Bridge.
+[00:20:54.840 --> 00:20:56.700]   A police officer of the Township of Old Bridge.
+[00:20:56.780 --> 00:20:57.680]   To the best of my ability.
+[00:20:57.840 --> 00:20:58.720]   To the best of my ability.
+[00:20:58.920 --> 00:20:59.240]   Congratulations.
+[00:21:20.700 --> 00:21:45.720]   last but not least our officer tonight recently christopher spurlock served as a special law
+[00:21:45.720 --> 00:22:00.660]   enforcement officer class 2 with the Point Pleasant Beach Police Department. Christopher is a graduate of the University of Scranton and holds a Bachelor of Science degree in Exercise Science. I was waiting to see what that is. So we're all going to be in good shape, guys.
+[00:22:02.040 --> 00:22:13.320]   As the newest member to our policing community, we welcome Christopher and look forward to having him serve with the Old Bridge Police Department. Again, it's my privilege to introduce you Christopher Spurlock.
+[00:22:15.720 --> 00:22:37.540]   AYE, STATE YOUR NAME.
+[00:22:37.540 --> 00:22:39.540]   AYE, MR. SPURLOCK.
+[00:22:39.540 --> 00:22:40.740]   DO SOLEMNLY SWEAR.
+[00:22:40.740 --> 00:22:41.840]   DO SOLEMNLY SWEAR.
+[00:22:41.840 --> 00:22:43.220]   THAT I WILL SUPPORT THE CONSTITUTION
+[00:22:43.220 --> 00:22:44.780]   OF THE UNITED STATES.
+[00:22:44.780 --> 00:23:14.240]   I will support the Constitution of the United States, and the Constitution of New Jersey, and the Constitution of New Jersey, that I will bear true faith and allegiance to the same, and to the governments established in the United States, and in this state, under the authority of the people, that I will faithfully, impartially, and justly perform, all the duties of my position, all the duties of my position,
+[00:23:14.240 --> 00:23:16.340]   A POLICE OFFICER FOR THE TOWNSHIP OF OLDRIDGE.
+[00:23:16.340 --> 00:23:18.340]   A POLICE OFFICER FOR THE TOWNSHIP OF OLDRIDGE.
+[00:23:18.340 --> 00:23:19.440]   TO THE BEST OF MY ABILITY.
+[00:23:19.440 --> 00:23:20.540]   TO THE BEST OF MY ABILITY.
+[00:23:20.540 --> 00:23:21.540]   CONGRATULATIONS.
+[00:23:21.540 --> 00:23:22.540]   CONGRATULATIONS.
+[00:23:22.540 --> 00:23:23.540]   CONGRATULATIONS.
+[00:23:23.540 --> 00:23:24.540]   CONGRATULATIONS.
+[00:23:24.540 --> 00:23:25.540]   CONGRATULATIONS.
+[00:23:25.540 --> 00:23:26.540]   CONGRATULATIONS.
+[00:23:26.540 --> 00:23:27.540]   CONGRATULATIONS.
+[00:23:27.540 --> 00:23:28.540]   CONGRATULATIONS.
+[00:23:28.540 --> 00:23:29.540]   CONGRATULATIONS.
+[00:23:29.540 --> 00:23:30.540]   CONGRATULATIONS.
+[00:23:30.540 --> 00:23:31.540]   CONGRATULATIONS.
+[00:23:31.540 --> 00:23:32.540]   CONGRATULATIONS.
+[00:23:32.540 --> 00:23:33.540]   CONGRATULATIONS.
+[00:23:33.540 --> 00:23:34.540]   CONGRATULATIONS.
+[00:23:34.540 --> 00:23:35.540]   CONGRATULATIONS.
+[00:23:35.540 --> 00:23:59.500]   Thank you everyone, thank you.
+[00:24:05.540 --> 00:24:11.260]   Well, congratulations to all the officers and their family.
+[00:24:11.640 --> 00:24:12.640]   Good luck to everyone.
+[00:24:12.780 --> 00:24:19.540]   Be safe out there, and thank you again for sharing all the good things you're going to do here in Olberge with us.
+[00:24:19.620 --> 00:24:20.520]   Thank you so much.
+[00:24:20.640 --> 00:24:21.660]   We really appreciate it.
+[00:24:31.600 --> 00:24:32.760]   Thank you all.
+[00:24:32.900 --> 00:24:39.100]   I don't know if we're going into another presentation, so I don't know if everyone would like to stay
+[00:24:39.100 --> 00:24:41.900]   or whether you'd like to go out with your family, take pictures.
+[00:24:44.440 --> 00:24:50.260]   Yeah, we're going to take a couple of minutes, okay, and enjoy your evening, please.
+[00:25:02.900 --> 00:25:32.880]   Thank you.
+[00:25:32.900 --> 00:26:02.880]   Thank you.
+[00:26:02.900 --> 00:26:32.880]   Thank you.
+[00:26:32.900 --> 00:27:02.880]   Thank you.
+[00:27:02.900 --> 00:27:32.880]   Thank you.
+[00:27:32.900 --> 00:28:02.620]   Council President, I just want to let the record
+[00:28:02.620 --> 00:28:09.980]   reflect that councilperson paschitti arrived at 755 yes thank you very much okay all right
+[00:28:11.260 --> 00:28:18.460]   all right well good evening everyone thank you for being here um we now will do a presentation
+[00:28:18.460 --> 00:28:27.260]   of discussion discussing traffic calming measures uh mr shaw thank you council president uh i think
+[00:28:27.260 --> 00:28:32.540]   several several meetings back there was a discussion on the traffic calming
+[00:28:32.540 --> 00:28:41.360]   devices when people from Arbor's came forward and I know this traffic calming
+[00:28:41.360 --> 00:28:47.120]   devices discussion has taken place before we had similar discussion with
+[00:28:47.120 --> 00:28:56.420]   our first responders that are here tonight and I think they explained the
+[00:28:56.420 --> 00:29:03.780]   reason and that's why the our ordinance had the you know did not want to have some of those
+[00:29:03.780 --> 00:29:13.060]   options in our uh town uh now uh as i promised council then that i'll have uh uh again all the
+[00:29:13.860 --> 00:29:21.460]   first responder here uh to have that discussion again so that we can repress ourselves and and
+[00:29:21.460 --> 00:29:27.380]   whether we want to make any changes based on their recommendation um so i'm going to introduce uh
+[00:29:28.100 --> 00:29:36.500]   tonight we have um from our fire bureau uh chief uh brian stigel and forgive me if i don't pronounce
+[00:29:36.500 --> 00:29:44.020]   the name correctly but you know chief bob warney chief rich dunn chief eric public uh fire marshal
+[00:29:44.020 --> 00:29:53.700]   tom hartz fire marshal tom miller officer our officer aaron mattaconi and oem assistant
+[00:29:53.700 --> 00:30:04.820]   coordinator mike patchower is here um and then also our uh emergency ob temps lisa giuliano is
+[00:30:04.820 --> 00:30:10.900]   here uh so they're all here presence uh and available to ask uh answer any questions i'm
+[00:30:10.900 --> 00:30:17.140]   going to turn over mayor you want to first of all let me thank you everybody for coming out tonight
+[00:30:17.140 --> 00:30:22.580]   most of you if not all your volunteers here tonight and we appreciate your dedication and
+[00:30:22.580 --> 00:30:28.900]   commitment to keeping the residents of old bridge safe and tonight we hear as mr shah said uh we're
+[00:30:28.900 --> 00:30:36.260]   constantly bombarded with telling us that we need to install speed humps and speed bumps on some of
+[00:30:36.260 --> 00:30:41.860]   these streets that we continue to have speeding problems on and my answer to them is continuous
+[00:30:41.860 --> 00:30:47.620]   that we don't allow them in the town they're not permitted under the current rules and ordinances
+[00:30:47.620 --> 00:30:54.500]   that the fire marshals have set forth in our town so and i'd like if you if you want to give you
+[00:30:54.500 --> 00:30:59.540]   know the reasoning why it's just not because we don't want to there's a method to the madness here
+[00:30:59.540 --> 00:31:05.860]   of why we do not want to install speed bumps on public roads especially some of the roads that
+[00:31:05.860 --> 00:31:11.940]   have been brought up suggested being the major roads that lead into developments and i'll leave
+[00:31:11.940 --> 00:31:17.780]   it up to you guys now to make a brief presentation about why we don't have them and you're i assume
+[00:31:17.780 --> 00:31:25.220]   and you're recommending we don't change that policy so yeah thank you thank you all right
+[00:31:25.220 --> 00:31:29.940]   there are substantial issues when it comes to speed bumps and emergency response as per study
+[00:31:29.940 --> 00:31:34.500]   done by the u.s department of transportation federal highway administration and the institute
+[00:31:34.500 --> 00:31:40.340]   for Transportation Engineers, speed bumps can cause up to a 10-second delay per device for
+[00:31:40.340 --> 00:31:46.740]   emergency vehicles. The study also shows that to reduce vehicle speeds to 25 miles per hour,
+[00:31:47.220 --> 00:31:53.260]   a speed bump will be required approximately every 400 feet, which means that multiple speed bumps
+[00:31:53.260 --> 00:31:58.240]   will be required in each area they are installed. When you start adding this all up, you're now
+[00:31:58.240 --> 00:32:04.680]   talking about a substantial delight. Now let's take a look at response times without any speed
+[00:32:04.680 --> 00:32:09.400]   bumps installed. The National Fire Protection Association sets all of our guidelines and
+[00:32:09.400 --> 00:32:14.500]   standards when it comes to emergency response. The first part of the response time is the actual
+[00:32:14.500 --> 00:32:21.240]   detection of the emergency. This time varies based upon time that it takes until the complaint
+[00:32:21.240 --> 00:32:27.840]   realizes there is an actual emergency. Then there is the transmission time or the time to call 9-1-1
+[00:32:27.840 --> 00:32:29.600]   and for the dispatcher to pick up the phone.
+[00:32:30.680 --> 00:32:33.380]   The transmission time is approximately 10 seconds.
+[00:32:34.120 --> 00:32:37.040]   Next is the time for the dispatcher to process the event
+[00:32:37.040 --> 00:32:38.860]   and dispatch the appropriate response.
+[00:32:39.580 --> 00:32:41.680]   This takes approximately 60 seconds.
+[00:32:42.480 --> 00:32:46.020]   After dispatch, the average response time for a volunteer fire department
+[00:32:46.020 --> 00:32:47.820]   is 10 minutes as per NFPA.
+[00:32:47.820 --> 00:32:51.820]   If we add all this up, we're looking at a total approximate time
+[00:32:51.820 --> 00:32:53.920]   of 11 minutes and 10 seconds.
+[00:32:55.120 --> 00:32:58.600]   Fire can double in size approximately every 60 seconds.
+[00:32:59.260 --> 00:33:03.220]   Based on a study done by the National Institute for Standards of Technology, or NIST,
+[00:33:03.840 --> 00:33:08.020]   shows that a fire can reach flashover stage in approximately two and a half minutes.
+[00:33:09.060 --> 00:33:11.880]   For those who are not familiar with what flashover is,
+[00:33:12.220 --> 00:33:14.660]   it's when everything in the room becomes fully involved in fire.
+[00:33:15.500 --> 00:33:19.220]   This is the point where firefighters, even with their protective gear, could not survive.
+[00:33:19.680 --> 00:33:27.040]   Most occupants are overcome by smoke within minutes in the early stages of the fire well before a flashover occurs.
+[00:33:28.740 --> 00:33:31.820]   Let's take a look at a couple recent fires we have responded to.
+[00:33:32.580 --> 00:33:38.540]   In two separate recent incidents, the homeowners opened the door to the room where the fire was and were overcome by smoke.
+[00:33:39.460 --> 00:33:46.040]   Due to the large volume of smoke, both homeowners described it as they could not see anything, even right in front of their face.
+[00:33:46.440 --> 00:33:49.680]   Neither one of them were able to re-close the door to the fire area.
+[00:33:50.420 --> 00:33:53.800]   This allowed the fire to spread throughout the occupancy in a matter of mere minutes.
+[00:33:54.620 --> 00:33:59.320]   One of the homeowners suffered minor burns when they opened the door and discovered the fire.
+[00:34:03.100 --> 00:34:06.720]   In another incident, a family left their townhouse to run a quick errand.
+[00:34:07.300 --> 00:34:11.660]   They received a call from the neighbor telling them that the place was on fire just a couple minutes after they left.
+[00:34:12.020 --> 00:34:16.400]   Upon our arrival and search of the house, we found their family dog deceased in the living room.
+[00:34:16.440 --> 00:34:19.260]   not to mention the danger to the other occupants
+[00:34:19.260 --> 00:34:21.700]   since the townhouse units are attached to each other.
+[00:34:23.280 --> 00:34:26.900]   So if you put all this together, this shows that even three speed bumps
+[00:34:26.900 --> 00:34:30.360]   would cause approximately a 30-second delay on response,
+[00:34:30.700 --> 00:34:32.980]   which could without a doubt cost someone their life,
+[00:34:33.620 --> 00:34:35.080]   cost the family their beloved pet,
+[00:34:35.560 --> 00:34:37.740]   and will most definitely cause more property damage,
+[00:34:38.240 --> 00:34:41.340]   not to mention the possible legal ramifications it could cause.
+[00:34:42.360 --> 00:34:44.420]   When we complete a fire investigation,
+[00:34:44.960 --> 00:34:50.560]   We do a thorough documentation of the response, firefighting tactics, cause, and damage.
+[00:34:51.280 --> 00:34:55.720]   One of the first things the insurance companies and homeowners look for is our report.
+[00:34:56.500 --> 00:35:02.000]   The insurance companies and possibly the homeowners' attorneys then look to find a cause to recover their loss.
+[00:35:02.720 --> 00:35:08.240]   Please realize if the speed bumps cause the delay in response, it would be documented in all the reports.
+[00:35:08.500 --> 00:35:15.900]   This could possibly open up the township for litigation, since the council will be on record voting to remove the speed bump ordinance.
+[00:35:18.740 --> 00:35:22.460]   Along with that, as you know, what a speed bump, speed hump.
+[00:35:24.040 --> 00:35:31.820]   These vehicles that we drive around in the fire departments, there's enough going on trying to see where to position the vehicle.
+[00:35:32.260 --> 00:35:36.480]   At this point, you're looking at where to put different types of vehicles,
+[00:35:36.740 --> 00:35:39.800]   and now you have to worry about a hump or a bump being in the way.
+[00:35:40.760 --> 00:35:42.700]   Never mind when it snows.
+[00:35:43.080 --> 00:35:44.460]   We're going to never see them.
+[00:35:45.640 --> 00:35:51.000]   We'd probably forget where they are because they're not going to be on every roadway right away if this ever happened.
+[00:35:51.900 --> 00:35:55.920]   So that will also damage the vehicles.
+[00:35:56.100 --> 00:35:57.440]   We won't be seeing them.
+[00:35:58.900 --> 00:36:00.080]   It's a challenge.
+[00:36:00.080 --> 00:36:01.980]   The state knew it was a challenge.
+[00:36:02.100 --> 00:36:08.400]   This ordinance goes back probably since the 80s, when the state code really didn't address it.
+[00:36:08.920 --> 00:36:15.040]   Our state code does address it, and it puts it in the power of the fire officials for each side of town
+[00:36:15.040 --> 00:36:19.920]   to determine whether a calming device is necessary or what kind could go there.
+[00:36:20.860 --> 00:36:24.780]   So you can sort of get rid of the ordinance if you wish to,
+[00:36:25.100 --> 00:36:29.580]   but the code will give us the strength to go and say you're not putting the speed bumps
+[00:36:29.580 --> 00:36:31.760]   because it will cause more damage.
+[00:36:32.100 --> 00:36:39.780]   and more harm because as you all aware if we put it on one street everybody else's council
+[00:36:39.780 --> 00:36:45.380]   personnel are going to get phone calls i want them on my street unfortunately we can't have them
+[00:36:45.380 --> 00:36:53.780]   everywhere so along with the statistics it just becomes a very challenging thing as you see most
+[00:36:53.780 --> 00:36:59.140]   of these have been to fires with us when we get out of the trucks we're with all that gear on and
+[00:36:59.140 --> 00:37:04.920]   air bottles on if i have to worry about watching where i step out so i don't break my leg or break
+[00:37:04.920 --> 00:37:09.780]   or fall because we don't know where they are because you're not going to see them at night
+[00:37:09.780 --> 00:37:14.280]   because we're looking at the house burning and not where i got to worry about where the trucks sit
+[00:37:14.280 --> 00:37:19.720]   and our aerial trucks won't set up in the air if we need them to get somebody from a window
+[00:37:19.720 --> 00:37:26.640]   because the computers in them will not allow it to go up until we have to reposition again more
+[00:37:26.640 --> 00:37:34.180]   delay um so we're hoping that you know this explains why the ordinance was there back in
+[00:37:34.180 --> 00:37:40.320]   the 80s and now it's even more because of the way the vehicles are designed um that we don't put
+[00:37:40.320 --> 00:37:51.000]   them in so maybe that's okay thank you i think it's well explained um i don't know um lisa from
+[00:37:51.000 --> 00:37:53.620]   Moby-Thames, do you want anything to add to that?
+[00:37:53.680 --> 00:37:58.280]   Because I know you have a high-speed ambulance driving down,
+[00:37:58.460 --> 00:37:59.900]   and I don't know if that affects you.
+[00:37:59.900 --> 00:38:03.300]   I think I did explain to the public, to the council,
+[00:38:04.000 --> 00:38:05.820]   when the issue first came in,
+[00:38:05.900 --> 00:38:09.640]   is that we're very concerned about safety of our first responder fire,
+[00:38:09.800 --> 00:38:14.160]   first aid police, because they have to do high-speed driving,
+[00:38:14.740 --> 00:38:18.120]   and those speed bumps will not be helpful in those situations.
+[00:38:19.120 --> 00:38:20.400]   Lisa, you have anything?
+[00:38:20.560 --> 00:38:22.420]   Aaron, go ahead.
+[00:38:24.720 --> 00:38:27.100]   If I could, real quick, on the EMS side.
+[00:38:28.260 --> 00:38:31.340]   With the ambulances, you also have the patient in the back of the ambulance.
+[00:38:31.540 --> 00:38:35.740]   So the patient could incur more injury in the back of the ambulance by being jostled around.
+[00:38:36.520 --> 00:38:38.420]   I'm sure Lisa could attest to this.
+[00:38:38.500 --> 00:38:43.620]   The medics will have to start IVs, do intubation, do all these processes in the back of the ambulance,
+[00:38:44.080 --> 00:38:46.620]   which would be very difficult with the speed bumps there.
+[00:38:46.760 --> 00:38:51.160]   So just think about you trying to get an IV in the backyard in the ambulance when you're going over speed bumps.
+[00:38:54.680 --> 00:38:56.380]   Good evening, Mr. Mayor, Council.
+[00:38:56.920 --> 00:39:05.400]   I was asked to also prepare to send a police view on, but the officers, all of us in general, would take about, would think about speed bumps.
+[00:39:05.900 --> 00:39:07.920]   Background, I've been an officer for 23 years.
+[00:39:08.100 --> 00:39:12.000]   Now I'm in charge of traffic operations in the town, our traffic safety unit.
+[00:39:12.580 --> 00:39:14.120]   A couple notes I'd like to share with you.
+[00:39:14.720 --> 00:39:19.960]   our department said it perfectly is they're going to slow down vehicles firemen a lot bigger
+[00:39:19.960 --> 00:39:24.740]   equipment than we drive however being an officer for as long as i have those seconds do make a
+[00:39:24.740 --> 00:39:29.960]   difference in life and death and i have gone to cause where if you're not there and you're
+[00:39:29.960 --> 00:39:34.960]   slowed down people die and uh i'm not i don't think anyone here wants to take that chance if
+[00:39:34.960 --> 00:39:40.400]   it's your family member um those seconds will save lives uh number two to make it more personal
+[00:39:40.400 --> 00:39:44.000]   to everybody here is the complaints we're going to get from our residents there is an increased
+[00:39:44.000 --> 00:39:49.920]   noise level with a speed bump or hump or a rumble strip uh drivers will slow down yeah but what are
+[00:39:49.920 --> 00:39:52.400]   they going to do when they pick up speed when they go over the hump they're going to gun it
+[00:39:53.040 --> 00:39:56.560]   they'll be frustrated they're going to be angry you sit in traffic you slow down you get angry
+[00:39:56.560 --> 00:39:59.520]   now you're going to pick it up you're going to step on it you're also going to hear the residents
+[00:39:59.520 --> 00:40:03.280]   are going to say we're hearing revving noises we're hearing the cars when they bottom out if
+[00:40:03.280 --> 00:40:07.680]   they bottom out certain cars are very low they're going to have to go really slow it's going to cause
+[00:40:07.680 --> 00:40:14.000]   a delight um an annoyance to the residents you want them here in your neighborhood it's going to
+[00:40:14.000 --> 00:40:19.280]   bother you um ice conditions i'm not going to speak for our public works but i can tell you
+[00:40:19.280 --> 00:40:23.280]   right now people now we have a problem with throwing snow in the road from their driveway
+[00:40:23.920 --> 00:40:29.680]   we have that now you have these extra obstacles in the roadway speed bumps or like ice like frozen
+[00:40:29.680 --> 00:40:34.560]   ice in the roadway you hit it you're going to know it and there's no way to plow mr director
+[00:40:34.560 --> 00:40:39.760]   can vouch for that how do you plow over speed bump you have to raise your plow it's another
+[00:40:39.760 --> 00:40:45.680]   problem for us ice what does ice cause people spit it out and crashing avoidance people are
+[00:40:45.680 --> 00:40:49.120]   going to avoid them depending on the engineering design whether to a curb or the descent of the
+[00:40:49.120 --> 00:40:53.680]   road you got the slalom effect what does that do you're looking at the bump you're going to go to
+[00:40:53.680 --> 00:40:55.920]   the right you're going to hit something you're going to go to the left you're going to go head
+[00:40:55.920 --> 00:41:00.880]   on to oncoming traffic it's just human nature to try to avoid something in a road if you don't want
+[00:41:00.880 --> 00:41:07.420]   want to go over it damage complaints whether or not somebody bottomed out their car or hit something
+[00:41:07.420 --> 00:41:11.060]   what are they going to do what are they going to do oh the speed bump did it let me call the police
+[00:41:11.060 --> 00:41:17.340]   and do a report we're in a data where it reports for property damage things of that nature crashes
+[00:41:17.340 --> 00:41:22.500]   we all know if a car hits something people complain we're going to do a report did the crash
+[00:41:22.500 --> 00:41:27.480]   did the uh damage really happen from the speed bump or was it something else they did what are
+[00:41:27.480 --> 00:41:30.440]   they going to do they're going to try to link the town to it they could have bottomed out somewhere
+[00:41:30.440 --> 00:41:33.640]   else doing something they shouldn't have been doing why are we going to bring that on to ourselves
+[00:41:34.680 --> 00:41:41.720]   uh a few more things danger to uh bicyclists motorcycles not only are they these speed bumps
+[00:41:41.720 --> 00:41:46.360]   would have to be painted there'd have to be additional signage put up uh that's also you
+[00:41:46.360 --> 00:41:52.920]   know expensive motorcycles um what else can i say about that you hit one of those you're going to
+[00:41:52.920 --> 00:41:59.400]   know it uh bicyclists same thing the slum effect you hit it you're going to go down there we go back
+[00:41:59.400 --> 00:42:06.280]   to the first aid more uh first aid calls uh pedestrian routes people walk in the road for
+[00:42:06.280 --> 00:42:09.960]   some reason they don't walk on sidewalks we've all seen it you have a beautiful neighborhood
+[00:42:09.960 --> 00:42:14.680]   walk on a sidewalk they walk on the road because they like to walk two three and in line what does
+[00:42:14.680 --> 00:42:22.120]   that cause trip hazards uh we also use something in town we call them detour routes or evacuation
+[00:42:22.120 --> 00:42:26.840]   routes we don't advertise them but if you live somewhere and you got a lot of cars going through
+[00:42:26.840 --> 00:42:32.680]   your neighborhood because there's a crash we have road shutdown road construction you start putting
+[00:42:32.680 --> 00:42:38.680]   speed bumps here and there and like gonna everyone's gonna want them we're gonna slow down our movement
+[00:42:38.680 --> 00:42:42.440]   of our traffic and our detours we're gonna slow down evacuation if we had to have moved someone
+[00:42:42.440 --> 00:42:48.200]   out of an area quickly there's another negative aspect i can't speak personally for uh our
+[00:42:48.200 --> 00:42:53.560]   transportation people uh school busing school buses would have to be altered you can't stop
+[00:42:53.560 --> 00:42:58.280]   the bus right in the middle of a bump now that's all gets into the engineering and how far you put
+[00:42:58.280 --> 00:43:04.520]   them but if everyone has to change what we're doing now then we're going to get more complaints
+[00:43:04.520 --> 00:43:10.680]   from that you can't stop a bus on top where the kids are going to trip over and uh one more thing
+[00:43:10.680 --> 00:43:14.920]   distraction it's just a distraction to a driver as soon as they see the bump they're going to hit
+[00:43:14.920 --> 00:43:18.360]   their brakes they're going to slow down as they're approaching the first one what does that have the
+[00:43:18.360 --> 00:43:24.360]   potential to cause where our end crashes and then in in summation i just think that a speed bump is
+[00:43:24.360 --> 00:43:31.000]   a false sense of security um it's not an end all or a cue all to speeding uh there's not there's no
+[00:43:31.000 --> 00:43:35.960]   way to really prevent it there's education there's enforcement there's engineering but if someone
+[00:43:35.960 --> 00:43:41.560]   wants to speed they're going to speed even with the fines and the points you get some people just
+[00:43:41.560 --> 00:43:52.440]   don't care so um if the first date whoever they are if they want to handle something on this uh
+[00:43:53.000 --> 00:43:56.600]   people in the back of an ambulance bouncing around transportation buses of that nature
+[00:43:57.400 --> 00:44:02.280]   i just think in speaking on behalf of the police department i do not think speed bumps are a fix to
+[00:44:02.280 --> 00:44:09.560]   any of our problems that we have thank you thank you i think council president if i add our public
+[00:44:09.560 --> 00:44:15.880]   works director casey lenning uh would like to speak about this snow operation
+[00:44:18.840 --> 00:44:24.760]   hello council um obviously snow is my biggest concern especially uh you know keeping the road
+[00:44:24.760 --> 00:44:30.200]   safe for every you know vehicle on the roads uh snow plows are obviously designed to scrape the
+[00:44:30.200 --> 00:44:36.600]   roadway so you have to have proper markings of the roads you're going to come to a speed bump
+[00:44:36.600 --> 00:44:42.160]   Depending on the storm, you might not be able to see the signage pre-warning you.
+[00:44:42.520 --> 00:44:51.020]   Now the plow scrapes either the manufactured speed bump away or the blacktop bumper hump that's been installed in the road.
+[00:44:51.500 --> 00:44:59.220]   In my research, I found a lot of cities that installed speed bumps had to remove them because a snowstorm doesn't end at the last flake.
+[00:44:59.220 --> 00:45:05.220]   The department's spending days afterwards cleaning corners, bus routes, crosswalks.
+[00:45:05.440 --> 00:45:10.260]   So the added problem is the speed bumps get pushed out of the way.
+[00:45:10.360 --> 00:45:13.380]   Now the metal spikes that hold them down are impaling tires.
+[00:45:13.620 --> 00:45:15.220]   So now that becomes an emergency.
+[00:45:15.340 --> 00:45:18.840]   They have to get out and fix those right away to prevent damage to vehicles.
+[00:45:20.280 --> 00:45:23.120]   Obviously, all my trucks, they're heavy.
+[00:45:23.260 --> 00:45:27.240]   They're fully loaded with stone and blacktop traveling down the road, hitting these bumps.
+[00:45:27.240 --> 00:45:28.100]   They're going to be damaged.
+[00:45:28.400 --> 00:45:31.980]   I don't see this being good for anybody in the township.
+[00:45:32.960 --> 00:45:33.620]   Thank you.
+[00:45:35.440 --> 00:45:46.560]   Good evening everybody, I'm Lisa Giuliano, I'm the EMS Coordinator for the Township
+[00:45:46.560 --> 00:45:49.620]   of Old Bridge and the Director of OB Thames.
+[00:45:49.620 --> 00:45:52.460]   I have been doing this since 1981.
+[00:45:52.460 --> 00:45:59.000]   I remember sitting here back when the speed bumps were first discussed back in the '80s.
+[00:45:59.000 --> 00:46:03.560]   Nothing has changed in terms of the EMS impact.
+[00:46:03.560 --> 00:46:07.660]   You know, CPR in progress, you hit a speed bump, your CPR is no longer effective.
+[00:46:08.640 --> 00:46:15.460]   Even getting to that person where minutes count, four minutes after somebody goes into cardiac arrest, they're losing brain function.
+[00:46:16.460 --> 00:46:19.940]   So every bump we have to hit to get to them is going to be a problem.
+[00:46:20.620 --> 00:46:24.800]   If you have a broken arm, we all know how painful a bone can be.
+[00:46:24.800 --> 00:46:26.780]   Every speed bump we hit, we're going to be hurting that.
+[00:46:27.360 --> 00:46:34.380]   But we've had a lot of growth in Old Bridge and a lot more intricate accidents, fractured
+[00:46:34.380 --> 00:46:40.120]   femurs at the football field, broken necks coming off the roofs, why homeowners think
+[00:46:40.120 --> 00:46:41.620]   that they are now carpenters.
+[00:46:42.540 --> 00:46:44.080]   It's just gotten a lot worse.
+[00:46:44.080 --> 00:46:47.300]   And a broken neck, if we go over a speed bump, can leave somebody paralyzed.
+[00:46:48.040 --> 00:46:49.680]   I'm not willing to take that chance.
+[00:46:50.220 --> 00:46:54.620]   And we've dealt with a few people in this town who I know very well.
+[00:46:54.960 --> 00:46:57.020]   I don't want to see them hurting any more than they have to.
+[00:46:57.360 --> 00:47:02.600]   Speed I've lived here my whole life. It's not going to change with the speed bump. It's just not
+[00:47:03.300 --> 00:47:08.180]   People speed every day. It's you put a speed bump in the arbors. They're just going to see how far they can get over it
+[00:47:08.780 --> 00:47:11.840]   So from an EMS standpoint, this is not a good idea. I
+[00:47:13.020 --> 00:47:16.180]   Understand why but it's just not a good idea. Thank you. I
+[00:47:18.360 --> 00:47:20.360]   Think that concludes
+[00:47:22.020 --> 00:47:25.700]   Oh, yeah, oh, yeah, Pat it you're good, right? Yeah
+[00:47:27.360 --> 00:47:35.240]   Council President, I think from administration perspective, based on the past knowledge based
+[00:47:35.240 --> 00:47:42.100]   on talking to all of our first responders, fire, first aid police, public works, we do
+[00:47:42.100 --> 00:47:47.860]   not recommend that council consider removing this restriction ordinance and allow speed
+[00:47:47.860 --> 00:47:51.320]   bumps and humps and traffic calming device.
+[00:47:51.320 --> 00:47:56.940]   have asked Nicole to continue to see if there are other ways to have this slow
+[00:47:56.940 --> 00:48:05.120]   down in in some some ways but just let's remember the county was asked when we
+[00:48:05.120 --> 00:48:13.560]   tried to do a town center to slow down on 535 and they I mean what our road and
+[00:48:13.560 --> 00:48:19.840]   516 and they didn't want to you know slow down there it's probably one of the
+[00:48:19.840 --> 00:48:26.840]   area where we need to have slow down to continue to generate these town center
+[00:48:26.840 --> 00:48:34.660]   areas but anyway I think we are not this small town two or three miles small
+[00:48:34.660 --> 00:48:42.220]   towns where you know that that those response time can make a difference not
+[00:48:42.220 --> 00:48:48.220]   as much as we would have because a lot of our fire companies first aid and all
+[00:48:48.220 --> 00:48:54.400]   police, they have to travel long distance, and I don't think that they are conducive
+[00:48:54.400 --> 00:48:57.320]   to and helpful in those situations.
+[00:48:57.320 --> 00:49:04.420]   So for those reasons, we recommend that council do not consider allowing those devices on the road.
+[00:49:05.140 --> 00:49:06.300]   I think that concludes.
+[00:49:06.740 --> 00:49:07.840]   They are all here.
+[00:49:08.860 --> 00:49:11.020]   If any council member has any questions.
+[00:49:16.200 --> 00:49:17.900]   First of all, I want to say thank you.
+[00:49:18.040 --> 00:49:19.380]   Thank you all for coming out tonight.
+[00:49:19.440 --> 00:49:20.860]   I really appreciate it.
+[00:49:21.140 --> 00:49:25.660]   And, you know, this is probably all stemming from me.
+[00:49:25.660 --> 00:49:39.540]   I brought this up because, you know, I had the members of the Arbors, the residents of the Arbors, talking to me about, you know, the speeding and the problems, you know, that they are experiencing on especially Phillips Drive.
+[00:49:41.060 --> 00:49:48.800]   I know I feel like a couple of meetings ago we kind of talked about this and you know we kind of
+[00:49:48.800 --> 00:49:53.760]   in my mind we kind of took speed bumps off the table because it was talked about how dangerous
+[00:49:53.760 --> 00:49:58.500]   they were and I've talked to a few people saying you know telling me the same thing I think Casey
+[00:49:58.500 --> 00:50:03.660]   and I had a conversation somewhere and you know he was telling me you know something about you know
+[00:50:03.660 --> 00:50:08.800]   the flying you know how they fly and I was like okay that's done so as far as I'm concerned you
+[00:50:08.800 --> 00:50:14.900]   know the speed bumps I not pushing for that so I just want to correct that misconception because
+[00:50:14.900 --> 00:50:23.020]   you know they're not being pushed by me that's for sure what I was looking for and hopefully
+[00:50:23.020 --> 00:50:30.740]   the comp the reason that I wanted to continue this conversation is because I wanted to find
+[00:50:30.740 --> 00:50:37.320]   a solution other than speed bumps so I appreciate that you all are here talking about the reasons
+[00:50:37.320 --> 00:50:43.680]   why the speed bumps are not effective and I and I after hearing all of you talk and after hearing
+[00:50:43.680 --> 00:50:49.500]   you know what I want you and others had said prior to this I absolutely you know I agree
+[00:50:49.500 --> 00:50:56.680]   speed bumps are not the answer so what I was kind of looking for more was what is the answer you know
+[00:50:56.680 --> 00:51:05.180]   let have the discussion as to what the answer is you know is it a stop sign is it you know more I
+[00:51:05.180 --> 00:51:11.000]   know we have the police presence. I know you've been out there. You know, I don't know how that's
+[00:51:11.000 --> 00:51:15.960]   going. That's kind of why I wanted to follow up the conversation with. How is that going? How is
+[00:51:15.960 --> 00:51:24.060]   the police presence there? Have you, you know, gotten any? Has there been a large amount of
+[00:51:24.060 --> 00:51:31.040]   tickets being administered? Is there court appearance required? You know, for Nicole,
+[00:51:31.540 --> 00:51:38.020]   Shapiro, are we looking into, you know, stop signs and how they can be placed if needed?
+[00:51:38.740 --> 00:51:40.380]   What's the legality of that?
+[00:51:40.380 --> 00:51:50.560]   We were talking about, I had asked about possibly a stop sign where Manny Martin Way is, you
+[00:51:50.560 --> 00:51:55.900]   know, so there's a stop sign coming out from the school, but can a stop sign also be placed
+[00:51:55.900 --> 00:51:57.480]   on Phillips Drive?
+[00:51:58.220 --> 00:52:02.040]   You know, even though it's it's a T Street kind of stop sign.
+[00:52:02.120 --> 00:52:04.340]   So those were those are the questions that I had.
+[00:52:04.480 --> 00:52:10.260]   So and I don't know if anyone here can answer those questions, but those are the questions that I had.
+[00:52:10.400 --> 00:52:14.220]   And I'm sure I think the members of the Arbors are here today, so I'm sure they'll have more questions.
+[00:52:14.220 --> 00:52:19.040]   But absolutely, if the if the speed bumps are dangerous, we should not put them in 100 percent.
+[00:52:20.100 --> 00:52:25.920]   I assume that the same goes for the rumble strips, rumble strips.
+[00:52:26.040 --> 00:52:31.500]   also okay then that then that's that's that's off the table but those are the
+[00:52:31.500 --> 00:52:34.260]   questions that I would have you know like what are the other what is the
+[00:52:34.260 --> 00:52:40.620]   solution you know or the speed not even so much on Phillips Drive but other you
+[00:52:40.620 --> 00:52:47.040]   know other streets council president if I may just a quick response is that I I
+[00:52:47.040 --> 00:52:52.920]   know I had promised the council then I did email we had some scheduling timing
+[00:52:52.920 --> 00:52:59.480]   off so we're here i didn't realize that this issue was already settled but anyway i think it's a good
+[00:52:59.480 --> 00:53:07.320]   idea to have all of us presenting that in terms of others absolutely we have asked nicole to look
+[00:53:07.320 --> 00:53:13.640]   at it i think she can provide you some information tonight about the other option but i just want to
+[00:53:13.640 --> 00:53:20.200]   point out and i think it's important to point out that when the first time arbos issue came about
+[00:53:21.160 --> 00:53:26.520]   This was, as a result of, we tried to make that street really good.
+[00:53:26.520 --> 00:53:33.440]   We paved the entire street, and I thought, it's like, damn if you do, damn if you don't, kind of a situation.
+[00:53:33.800 --> 00:53:34.740]   It was in bad shape.
+[00:53:34.820 --> 00:53:35.620]   Everybody complained.
+[00:53:35.960 --> 00:53:37.000]   We got it all fixed.
+[00:53:37.060 --> 00:53:40.800]   Now it's nice to dry, and suddenly people are speeding.
+[00:53:41.560 --> 00:53:50.320]   But what really, really was interesting is that, very first time, we had police patrol put on there.
+[00:53:51.040 --> 00:53:56.540]   Arbor said their social media page, first thing they put out, hey, police is going to be here, don't speed.
+[00:53:57.420 --> 00:53:59.260]   Now, that's definitely not going to help.
+[00:53:59.880 --> 00:54:00.780]   I can tell you that.
+[00:54:02.260 --> 00:54:13.100]   We have, and as I said, I think one of the things, one of the idea that Mayor, during our negotiation, Mayor had brought up to me,
+[00:54:13.100 --> 00:54:17.080]   and I think we incorporated with the police PBA membership,
+[00:54:17.340 --> 00:54:22.560]   and they agreed to that, is that we're now looking into, in 2023,
+[00:54:23.160 --> 00:54:27.500]   implementing not the highway patrol, you know,
+[00:54:27.980 --> 00:54:30.860]   but targeted enforcement is what we call,
+[00:54:31.600 --> 00:54:35.960]   but on all over major stride street where, you know,
+[00:54:36.060 --> 00:54:38.340]   this kind of events, we get a complaint about speeding.
+[00:54:38.340 --> 00:54:42.540]   We're going to start enforcing, you know, additional enforcement.
+[00:54:43.100 --> 00:54:47.900]   going on in those area we're going to put that money in the budget and i'm hoping that council
+[00:54:47.900 --> 00:54:53.660]   will support that approve that and so that we can implement that and that's one of the things
+[00:54:53.660 --> 00:55:00.140]   we're doing and i'm going to turn it over to nicole to to give you a brief uh uh information
+[00:55:00.140 --> 00:55:13.020]   on the some of your questions um thank you i mr carl i think one of the questions you
+[00:55:13.020 --> 00:55:18.540]   you had to ask is would would a stop sign at manny way be something that would be able to look at
+[00:55:18.540 --> 00:55:25.620]   when when there's any stop signs that get placed we have to follow uh the manual manual on uniform
+[00:55:25.620 --> 00:55:31.560]   traffic control devices it's a manual that sort of dictates where we're allowed to put either stop
+[00:55:31.560 --> 00:55:36.540]   signs whether it's four-way whether it's two-way and and where we're allowed to put up a traffic
+[00:55:36.540 --> 00:55:43.500]   signal um i could tell you at that t intersection i'm pretty much almost certain it won't meet the
+[00:55:43.500 --> 00:55:50.760]   warrant for a stop sign for all way or for even um right now you're stopping at manny way and the
+[00:55:50.760 --> 00:55:56.440]   free flow the volumes are just not there i know that when i looked at with our with our traffic
+[00:55:56.440 --> 00:56:03.560]   engineer for amboy and disbrow that is a very busy intersection and it's on the cusp of making
+[00:56:03.560 --> 00:56:10.640]   it to a stop sign but it didn't so i know that the volumes at manny way and phillips don't even
+[00:56:10.640 --> 00:56:17.460]   rise to that level you know and it has to be for a four-hour period so it's it's a hard case
+[00:56:17.460 --> 00:56:22.540]   to to make for that stop sign i understand okay that's thank you that's
+[00:56:22.540 --> 00:56:32.480]   is there a way just real quick um someone actually had asked me they couldn't be here tonight so they
+[00:56:32.480 --> 00:56:37.960]   asked if I would ask the question what about painting a stop painting stop sign on the on the
+[00:56:37.960 --> 00:56:44.380]   I think they were talking about between Greenwood and Phillips because there's that curve there
+[00:56:44.380 --> 00:56:51.020]   is there is there not a stop are there see they might they might it might not be there because
+[00:56:51.020 --> 00:56:58.560]   it's a continual yeah it's a weird right so the stop control might be on the leg yes okay on the
+[00:56:58.560 --> 00:57:04.880]   right hand side though is there one from when you're coming out of is it green green green
+[00:57:04.880 --> 00:57:09.300]   brook right there when you're coming out you're coming out of green okay so there's one there
+[00:57:09.300 --> 00:57:16.560]   okay okay is is the stop bar painted there i'm sorry is the stop bar painted where the stop sign
+[00:57:16.560 --> 00:57:21.340]   is that i don't know okay let me take a look that was that was just a question that was asked to me
+[00:57:21.340 --> 00:57:25.440]   today so i didn't get a chance to go and check what the situation was there so i don't know so
+[00:57:25.440 --> 00:57:26.600]   Okay, I can follow up.
+[00:57:30.020 --> 00:57:31.380]   But is there a stop sign there?
+[00:57:31.700 --> 00:57:32.800]   Yeah, so.
+[00:57:33.200 --> 00:57:35.120]   Okay, let me take a look at that intersection.
+[00:57:35.260 --> 00:57:37.940]   If there is a stop sign, a stop bar is warranted then.
+[00:57:38.120 --> 00:57:38.300]   Okay.
+[00:57:42.120 --> 00:57:42.720]   Thank you.
+[00:57:44.440 --> 00:57:44.840]   Good.
+[00:57:45.360 --> 00:57:46.600]   Okay, Mr. De Palma.
+[00:57:48.440 --> 00:57:53.980]   I too would like to thank our fire, our police, and everyone, EMS,
+[00:57:54.120 --> 00:57:56.520]   and everyone coming out and giving us your opinion.
+[00:57:56.520 --> 00:58:02.580]   You know, unfortunately, this isn't something that's just for the Arbor's.
+[00:58:03.000 --> 00:58:07.460]   I've gotten complaints in my neighborhood of Lakeridge, Lakeridge West Country Place.
+[00:58:07.920 --> 00:58:11.520]   You know, I've just, Society Hill even, folks now calling.
+[00:58:12.820 --> 00:58:15.860]   Unfortunately, every time I talk to somebody, it's always somebody in the neighborhood.
+[00:58:16.740 --> 00:58:20.800]   So the one thing that we could ask, I know there's not a lot that we could do to slow folks down,
+[00:58:20.960 --> 00:58:39.940]   You know, besides, you know, these traffic calming devices, which we cannot do, targeted enforcement works, but really we need to start talking to our neighbors and start making sure that they understand that the faster they go, they're putting not only themselves in jeopardy, but their neighbors, children, elderly, folks running, right?
+[00:58:40.060 --> 00:58:47.120]   You know, there's a lot of folks that have been out running in the streets now, as you know, was mentioned, folks don't walk on the sidewalks, they walk in the street.
+[00:58:47.240 --> 00:58:52.780]   you know i'm one of those folks when i go jogging i i'm jogging right next to thank you for laughing
+[00:58:52.780 --> 00:58:58.060]   at me also um i do jog do jog in the street but you know everyone's jogging with their headphones
+[00:58:58.060 --> 00:59:03.100]   on and stuff like that the faster folks are going you're not going to see right you know living in
+[00:59:03.100 --> 00:59:06.940]   lake ridge there's a lot of curves there's a lot of things around folks aren't going to see you
+[00:59:06.940 --> 00:59:12.860]   and i've seen firsthand doing yard work in my yard folks just flying down you know either apple tree
+[00:59:12.860 --> 00:59:16.900]   drive or or lake ridge drive or whatever that might be and it's always someone that lives in
+[00:59:16.900 --> 00:59:20.660]   my development now the arbor is a little bit unique as it's kind of a cut through over to
+[00:59:20.660 --> 00:59:25.820]   route nine but it's still the majority of the folks that are going through it at least from
+[00:59:25.820 --> 00:59:31.800]   the um the complaints that i've got it's always my neighbor down the block or this person that
+[00:59:31.800 --> 00:59:36.780]   that just moved in is flying down the street what can we do about it there's not much we could do
+[00:59:36.780 --> 00:59:40.700]   besides one ticket them and the other one is to just have a conversation with your neighbor so
+[00:59:40.700 --> 00:59:46.780]   you know until we can get enforcement that our folks really start to realize that you know you
+[00:59:46.780 --> 00:59:48.860]   are going to get a ticket, we have to start
+[00:59:48.860 --> 00:59:50.920]   talking to our neighbors, and our neighbors
+[00:59:50.920 --> 00:59:52.760]   need to start taking responsibility as well
+[00:59:52.760 --> 00:59:54.780]   for not only themselves, but also
+[00:59:54.780 --> 00:59:55.780]   for the rest of our community.
+[01:00:01.300 --> 01:00:04.580]   I want to thank you guys for all coming out
+[01:00:04.580 --> 01:00:06.780]   with your expert opinion.
+[01:00:06.920 --> 01:00:08.620]   It means a lot to us, but
+[01:00:08.620 --> 01:00:10.960]   it's unfortunate because we're not going to stop speeding
+[01:00:10.960 --> 01:00:12.760]   no matter what we do. It's up to the driver.
+[01:00:13.340 --> 01:00:14.920]   As you know, I live in Cheesequake Village.
+[01:00:15.580 --> 01:00:17.280]   They want me to put speed bumps everywhere.
+[01:00:18.320 --> 01:00:20.240]   We try talking to the drivers, the owners.
+[01:00:20.480 --> 01:00:21.640]   You're just not going to stop it.
+[01:00:21.700 --> 01:00:22.920]   We try to do the best we can.
+[01:00:23.860 --> 01:00:27.720]   And we appreciate the law enforcement coming out there and trying to stop it.
+[01:00:28.080 --> 01:00:29.700]   But we know we're never going to stop it.
+[01:00:30.820 --> 01:00:33.520]   I want to thank you guys for coming out and giving you an expert opinion.
+[01:00:34.140 --> 01:00:34.500]   Thank you.
+[01:00:36.980 --> 01:00:38.600]   Yes, thank you all for coming.
+[01:00:38.600 --> 01:00:43.880]   It's very interesting to hear from every department how the speed bump does affect you.
+[01:00:44.220 --> 01:00:46.240]   And we're in agreement they shouldn't be.
+[01:00:46.820 --> 01:00:56.060]   It's very sad that the answer is that people just have to abide by traffic signals, you know, and by the speed limit signs.
+[01:00:56.160 --> 01:00:57.220]   I mean, it's pretty basic.
+[01:00:57.700 --> 01:00:58.800]   That's why they're up there.
+[01:00:59.280 --> 01:01:00.580]   And unfortunately, it doesn't.
+[01:01:00.580 --> 01:01:06.880]   And I know when we do get complaints, we send the police out, have photography and enforcement.
+[01:01:07.340 --> 01:01:10.500]   And it's usually the people who live in the area get the tickets.
+[01:01:10.820 --> 01:01:15.020]   So I don't know how many tickets it's going to take for someone to get or how many people
+[01:01:15.020 --> 01:01:19.080]   in the neighborhood before they do slow down, but it is very unfortunate.
+[01:01:19.620 --> 01:01:20.580]   Thank you for your time.
+[01:01:22.200 --> 01:01:23.060]   Thanks for coming.
+[01:01:23.160 --> 01:01:28.120]   I knew the speed bumps were not legal because of the, you know, the fire vehicles and the
+[01:01:28.120 --> 01:01:28.680]   EMS.
+[01:01:29.120 --> 01:01:31.580]   You don't want someone with a broken neck and hitting a speed bump.
+[01:01:32.020 --> 01:01:34.520]   But like Dr. Greenberg said, you're not going to stop speeding.
+[01:01:34.960 --> 01:01:39.240]   I know in my area they have a targeted zone where they get heavy fines and they have to
+[01:01:39.240 --> 01:01:39.780]   come to court.
+[01:01:40.180 --> 01:01:42.440]   One person was stopped two times in one day.
+[01:01:42.600 --> 01:01:44.460]   He said, oh, I didn't think you could stop me two times.
+[01:01:45.640 --> 01:01:48.740]   So I don't know that you're going to fix the speeding.
+[01:01:48.840 --> 01:01:50.360]   It seems to me, I don't know about anybody else,
+[01:01:50.460 --> 01:01:55.800]   but lately people seem to be driving more recklessly than years ago.
+[01:01:56.280 --> 01:01:58.500]   I don't know what the answer is to it.
+[01:01:58.500 --> 01:02:02.080]   We could try what the mayor said in Hamacho,
+[01:02:02.320 --> 01:02:07.020]   that we could try spending more money trying to target people,
+[01:02:07.140 --> 01:02:09.380]   but I don't know how we're going to stop the speeding.
+[01:02:10.180 --> 01:02:15.680]   well i'd also like to just finish up by saying naturally thank you for the time that you spent
+[01:02:15.680 --> 01:02:20.900]   here and i think mr hart put it really well when he said when people hear this one development
+[01:02:20.900 --> 01:02:27.940]   everybody wants this and this is where we needed to have you come and make it clear as to why we
+[01:02:27.940 --> 01:02:35.940]   can't because um i'm not a social media person but people send me things and um this can get
+[01:02:35.940 --> 01:02:42.520]   distorted in so many ways it's for safety and that alone and that's what we're here for and
+[01:02:42.520 --> 01:02:48.060]   that's what you guys take care of us with is the safety so we look to you we don't want to make up
+[01:02:48.060 --> 01:02:54.280]   any kind of whatever you know this or that this is what it's about everyone now hopefully out there
+[01:02:54.280 --> 01:03:01.100]   watch this and understands it for what it is and why you came forward tonight to explain so that
+[01:03:01.100 --> 01:03:07.120]   new people in the community because like you said back in the 80s and i was here as well bigger hair
+[01:03:07.120 --> 01:03:12.400]   but i was here and we did have that discussion but now we have a lot of new people in town
+[01:03:12.400 --> 01:03:19.100]   so they can very easily be misled in thinking why can't we in other states or in other you know
+[01:03:19.100 --> 01:03:24.520]   whatever so tonight you came forward and you were very good at what you know putting it together for
+[01:03:24.520 --> 01:03:28.740]   everyone out there and the mayor and the administration as well as the council is aware
+[01:03:28.740 --> 01:03:35.000]   that people are frustrated by it and they want to see something done so they are trying to have
+[01:03:35.000 --> 01:03:40.360]   some new initiatives to bring forward and if we all work together hopefully it will come to a good
+[01:03:40.360 --> 01:03:44.920]   conclusion but i'm just so glad that you were really kind enough to come this evening take the
+[01:03:44.920 --> 01:03:50.620]   time out of your lives to share with us and make everyone out there know this is the reason why
+[01:03:50.620 --> 01:03:56.960]   we were talking about not having these humps and bumps so thank you very much again really appreciate
+[01:03:56.960 --> 01:04:10.080]   it yeah i just want to make a small comment i have sympathy with fire marshall's argument
+[01:04:10.720 --> 01:04:20.800]   and i understand because i live in a development which has a two bump it was very high but i think
+[01:04:20.800 --> 01:04:28.800]   somehow i do not know did they get requested or what but it is very low i think the best thing
+[01:04:29.680 --> 01:04:39.440]   instead of all bomb we can have a rumbling strip but let me tell you why in my development
+[01:04:40.240 --> 01:04:47.200]   and i think many other development business in the same boat we need the bomb because
+[01:04:47.920 --> 01:04:58.060]   People coming from all the way, Tystown and Inverness and everybody to cut the corner instead of going straight to Route 9.
+[01:04:58.060 --> 01:05:00.860]   They come from Quartrell to Spring Hill.
+[01:05:01.560 --> 01:05:05.940]   And then, even from Spring Hill, they don't go 34 because light.
+[01:05:06.480 --> 01:05:12.660]   So they come in my development and just speed by and come out on Old Mill Road.
+[01:05:13.680 --> 01:05:16.980]   And there are lots of young kids in my development.
+[01:05:17.920 --> 01:05:27.520]   Many, we have park, so we need, because kids are playing after school time on the weekends and weekdays also.
+[01:05:28.420 --> 01:05:39.800]   So I, at this time, I don't think I can vote yes on this particular thing, if it comes to vote.
+[01:05:39.820 --> 01:05:45.140]   I know it's not coming to vote today, but that's my concern.
+[01:05:45.140 --> 01:05:53.040]   Okay. Well, this was, the ordinance is in place. It's been since 1981, 85, 86.
+[01:05:53.320 --> 01:05:59.600]   Yeah, I think we should talk to each and every private development homeowners association
+[01:05:59.600 --> 01:06:04.740]   because all development has some kind of bond.
+[01:06:07.320 --> 01:06:09.420]   They have, the developments have.
+[01:06:09.420 --> 01:06:10.980]   All right. Yeah.
+[01:06:12.980 --> 01:06:19.140]   yeah it was okay all right everyone has spoken all right thank you very much again
+[01:06:19.140 --> 01:06:23.940]   and everyone have a good evening mayor would you like to speak okay okay
+[01:06:25.140 --> 01:06:38.980]   have a good evening thank you very much
+[01:06:42.980 --> 01:07:00.420]   all right next will be approval of minutes of previous meetings resolution approving council
+[01:07:00.420 --> 01:07:12.580]   combined minutes of august 9th 2022 september 13th 2022 and september 27th 2022 do i have a motion
+[01:07:12.980 --> 01:07:18.040]   Okay, moved by Mrs. Walker, seconded by Dr. Greenberg-Belli.
+[01:07:19.180 --> 01:07:21.220]   Roll call, Councilperson DeCaro.
+[01:07:22.760 --> 01:07:23.360]   Yes.
+[01:07:23.940 --> 01:07:25.080]   Councilperson DePalma.
+[01:07:25.300 --> 01:07:25.600]   Yes.
+[01:07:26.040 --> 01:07:27.200]   Councilperson Desai.
+[01:07:27.700 --> 01:07:27.940]   Yes.
+[01:07:28.320 --> 01:07:29.260]   Councilperson Garcia.
+[01:07:29.640 --> 01:07:29.860]   Yes.
+[01:07:30.240 --> 01:07:31.760]   Councilperson Dr. Greenberg-Belli.
+[01:07:31.940 --> 01:07:32.140]   Yes.
+[01:07:32.500 --> 01:07:33.620]   Councilperson Pascitti.
+[01:07:33.800 --> 01:07:34.040]   Yes.
+[01:07:34.360 --> 01:07:35.260]   Councilperson Walker.
+[01:07:35.480 --> 01:07:35.740]   Yes.
+[01:07:36.040 --> 01:07:37.140]   Councilperson Sohar.
+[01:07:37.340 --> 01:07:37.640]   Yes.
+[01:07:37.840 --> 01:07:38.460]   Eight yeses.
+[01:07:38.660 --> 01:07:40.740]   Next will be Bill List, Mrs. Walker.
+[01:07:42.320 --> 01:07:49.660]   Accounts payable, October 11, 2022, $2,311,414.11.
+[01:07:50.440 --> 01:07:57.580]   Payroll, September 30, 2022, $1,086,118.44.
+[01:07:58.480 --> 01:08:05.840]   Payroll overtime, September 30, 2022, $50,458.25.
+[01:08:07.340 --> 01:08:08.820]   Do I have a motion?
+[01:08:09.040 --> 01:08:09.440]   Move it.
+[01:08:09.580 --> 01:08:09.920]   Second.
+[01:08:10.260 --> 01:08:11.720]   Okay, moved by Dr. Greenberg.
+[01:08:11.840 --> 01:08:13.720]   Belli, seconded by Mr. De Palma.
+[01:08:13.820 --> 01:08:15.740]   Mr. Shah, can we have a breakdown of the
+[01:08:15.740 --> 01:08:17.700]   overtime, please? Thank you,
+[01:08:17.760 --> 01:08:19.700]   Council President. As Councilman
+[01:08:19.700 --> 01:08:21.560]   Walker indicated, total overtime
+[01:08:21.560 --> 01:08:26.800]   for this pay period was $50,458.25.
+[01:08:28.500 --> 01:08:29.400]   There was
+[01:08:29.400 --> 01:08:32.020]   an uptick in Recreation Department
+[01:08:32.020 --> 01:08:34.120]   related to 9-1-1
+[01:08:34.120 --> 01:08:36.040]   ceremony. They had a
+[01:08:36.040 --> 01:08:38.040]   basement cleanup. There's a renovation going
+[01:08:38.040 --> 01:08:40.040]   on in the basement on Recreation
+[01:08:40.040 --> 01:08:46.140]   building and then they had to do start preparing for old bridge day their
+[01:08:46.140 --> 01:08:52.520]   preparation for that those the full old bridge day overtime will be in the next
+[01:08:52.520 --> 01:08:59.420]   pay they also had arena with the startup of ice and ice painting so those are the
+[01:08:59.420 --> 01:09:05.060]   uptick in recreation for police department the total overtime for sworn
+[01:09:05.060 --> 01:09:22.320]   officer was $37,712.22, deduct grants $7,322.71, deduct ETO $5,941.97, the net overtime was
+[01:09:22.320 --> 01:09:32.560]   $24,447.54 representing 414 men and women hours.
+[01:09:32.560 --> 01:09:38.000]   was no pandemic caused and there were two officers uh injured on duty or light duty
+[01:09:38.000 --> 01:09:43.800]   that concludes my report thank you very much mr show and now we'll have a roll call please
+[01:09:43.800 --> 01:09:51.960]   councilperson de caro yes councilperson de palma yes councilperson desai yes councilperson garcia
+[01:09:51.960 --> 01:09:58.160]   yes councilperson dr greenberg belli yes councilperson paschetti yes councilperson walker yes
+[01:09:58.160 --> 01:10:03.360]   council president sohar yes eight yeses next will be public hearing and adoption amendment
+[01:10:03.360 --> 01:10:09.440]   for those ordinances for second reading h1 ordinance of the township of old bridge
+[01:10:09.440 --> 01:10:19.120]   amending the code of the township of old bridge by amending chapter 164-10 non-residential fences
+[01:10:23.200 --> 01:10:31.360]   do i have a motion second moved by dr greenberg belli second by mr de palma i'd like a motion to
+[01:10:31.360 --> 01:10:42.800]   open it to the public move it do i have a second to open to public second okay moved by mr de palma
+[01:10:42.800 --> 01:10:51.520]   second by mrs walker all in favor all right okay i'll open it to the public anyone in the public
+[01:10:51.520 --> 01:11:07.920]   wish to be heard on H2? H2? Okay. Good evening. Yeah, H1. Oh, wait, did I say H2, John?
+[01:11:09.580 --> 01:11:17.880]   There's only H1. Yeah. Oh, I don't know. I'm sorry. Oh, yeah. I said H1. Okay. Just do me a favor,
+[01:11:17.880 --> 01:11:24.360]   state your name and your address of the record my name is john hauser 336 ticetown road
+[01:11:25.960 --> 01:11:29.960]   my question is i'm not familiar with the whole ordinance there but i'm concerned about
+[01:11:29.960 --> 01:11:37.000]   in the future it's uh impossible to control deer anymore in our area and one of the options is uh
+[01:11:37.000 --> 01:11:45.240]   deer fencing which is tall and it has to be along the road and uh it is a wire fence and substantial
+[01:11:45.240 --> 01:11:48.680]   you know post in the ground and stuff like that to make it a deterrent there and stuff
+[01:11:49.320 --> 01:11:53.320]   with the availability of grants coming along now from the department of agriculture and stuff like
+[01:11:53.320 --> 01:11:58.760]   that there is a possibility to afford this type of fencing i just want to make sure this isn't
+[01:11:58.760 --> 01:12:09.080]   going to affect the future of uh of that opportunity i i think so but vena can you respond please
+[01:12:15.240 --> 01:12:31.660]   I'm not too sure if I understand the question because the change in the ordinance is related to fences within non-residential zones or non-residential properties.
+[01:12:31.660 --> 01:12:40.640]   And what it does is it allows the property owner to have a wall or a solid fence up to six feet.
+[01:12:40.840 --> 01:12:47.200]   And beyond that, for the next four feet, because the limitation is 10 feet, beyond that, it would be open.
+[01:12:47.580 --> 01:12:50.460]   So I don't follow the question.
+[01:13:01.460 --> 01:13:03.060]   Can you come back to the mic?
+[01:13:04.320 --> 01:13:07.760]   The question is deer fences. Deer fences typically are open.
+[01:13:07.940 --> 01:13:09.560]   not. So I think
+[01:13:09.560 --> 01:13:11.620]   the question is
+[01:13:11.620 --> 01:13:13.560]   this doesn't require
+[01:13:13.560 --> 01:13:15.880]   it allows them to be
+[01:13:15.880 --> 01:13:17.720]   open for the full 10 feet. Yeah, it allows you to
+[01:13:17.720 --> 01:13:18.700]   have it. That's what I said.
+[01:13:19.320 --> 01:13:21.640]   It allows you to
+[01:13:21.640 --> 01:13:23.800]   your typical deer fence is open, right?
+[01:13:23.840 --> 01:13:25.520]   Because it's a deer fence, right? It's not
+[01:13:25.520 --> 01:13:27.560]   a regular fence. So
+[01:13:27.560 --> 01:13:29.520]   that's permitted. Right, it's not
+[01:13:29.520 --> 01:13:31.680]   solid. That's okay. Right, but it
+[01:13:31.680 --> 01:13:33.640]   gives you the option to have an open
+[01:13:33.640 --> 01:13:34.100]   fence.
+[01:13:37.300 --> 01:13:42.540]   Is there anyone else in the public who wishes to be heard on H1?
+[01:13:43.540 --> 01:13:47.400]   Seeing no hands, I'll close the public portion, and now I'll go to Council.
+[01:13:48.240 --> 01:13:50.800]   Anyone with a question or a comment on my left?
+[01:13:53.060 --> 01:13:54.220]   Anyone on my right?
+[01:13:54.480 --> 01:13:56.380]   Okay, so I'd like a motion, please.
+[01:13:57.600 --> 01:13:58.120]   Second.
+[01:13:58.120 --> 01:14:02.240]   Okay, moved by Dr. Greenberg-Belli, seconded by Mrs. Walker.
+[01:14:04.120 --> 01:14:06.380]   We'll call vote, Councilperson DeCaro.
+[01:14:06.940 --> 01:14:07.220]   Yes.
+[01:14:07.300 --> 01:14:14.480]   councilperson de palma yes councilperson desai councilperson garcia yes councilperson dr greenberg
+[01:14:14.480 --> 01:14:20.200]   bellai yes councilperson paschetti yes councilperson walker yes council president sohar yes
+[01:14:20.200 --> 01:14:27.900]   eight yeses next will be ordinances for first reading fr1 ordinance rescinding the lambertson
+[01:14:27.900 --> 01:14:37.280]   track rose track and a certain adjoining lot redevelopment plan for 218 acres township of
+[01:14:37.280 --> 01:14:43.800]   Fulbridge, New Jersey, ordinance plan adopted on March 27, 2006.
+[01:14:44.260 --> 01:14:45.420]   Do I have a motion?
+[01:14:47.700 --> 01:14:49.020]   Do I have a second?
+[01:14:49.380 --> 01:14:49.780]   Second.
+[01:14:50.300 --> 01:14:54.440]   Okay, moved by Dr. Greenberg-Belli, seconded by Mr. De Palma.
+[01:14:55.340 --> 01:14:56.900]   Roll call, Councilperson DeCaro?
+[01:14:58.200 --> 01:14:58.800]   Yes.
+[01:14:59.180 --> 01:15:00.300]   Councilperson De Palma?
+[01:15:00.460 --> 01:15:00.760]   Yes.
+[01:15:01.080 --> 01:15:02.180]   Councilperson Desai?
+[01:15:02.460 --> 01:15:02.720]   Yes.
+[01:15:02.940 --> 01:15:03.920]   Councilperson Garcia?
+[01:15:04.360 --> 01:15:04.660]   Yes.
+[01:15:04.660 --> 01:15:06.380]   Councilperson Dr. Greenberg-Belli?
+[01:15:06.740 --> 01:15:06.980]   Yes.
+[01:15:07.280 --> 01:15:08.400]   Councilperson Paschetti.
+[01:15:08.500 --> 01:15:08.760]   Yes.
+[01:15:08.980 --> 01:15:09.880]   Councilperson Walker.
+[01:15:10.120 --> 01:15:10.380]   Yes.
+[01:15:10.540 --> 01:15:11.880]   Councilpresident Sohar.
+[01:15:12.140 --> 01:15:12.460]   Yes.
+[01:15:12.700 --> 01:15:16.080]   Eight yeses, public hearing set for October 25th, 2022.
+[01:15:16.780 --> 01:15:17.240]   Thank you.
+[01:15:17.240 --> 01:15:21.100]   Next will be FR2, Ordinance of the Township of Old Bridge,
+[01:15:21.540 --> 01:15:29.860]   Extinguishing Easement of Right of Way in regard to Block 7101, Lot 1,
+[01:15:30.500 --> 01:15:33.140]   Regency Center Acquisitions, LLC.
+[01:15:33.680 --> 01:15:34.600]   Do I have a motion?
+[01:15:34.820 --> 01:15:35.240]   Move it.
+[01:15:36.680 --> 01:15:36.920]   Second.
+[01:15:37.280 --> 01:15:43.940]   who was the second okay yep okay so miss dr greenberg made the motion and second
+[01:15:43.940 --> 01:15:52.540]   roll call vote council person to carol yes council person to palma yes council person
+[01:15:52.540 --> 01:15:58.520]   decide council person garcia yes council person dr greenberg belly yes council person peskitty
+[01:15:58.520 --> 01:16:03.880]   yes council person walker yes council president sohar yes eight yeses public hearing set for
+[01:16:03.880 --> 01:16:10.400]   October 25th 2022. Okay next will be discussion ordinance ordinance of the Township of Old Bridge
+[01:16:10.400 --> 01:16:20.860]   amending chapter 351 personal policies 351-3 of the code of the Township of Old Bridge entitled
+[01:16:20.860 --> 01:16:28.860]   separation from municipal services. Council President I think I'll cover it to an extent and
+[01:16:28.860 --> 01:16:35.260]   I think Mark can add to that, but this is a result of a letter we received from the State
+[01:16:35.260 --> 01:16:45.000]   Comptroller Office in their review of the law passed by state in 2007.
+[01:16:45.000 --> 01:16:57.420]   There's two different laws in 2007 and 2010, limiting the accrual of the sick time as well
+[01:16:57.420 --> 01:17:04.080]   as a payout of sick time. For example, one of the restrictions was put on is that number
+[01:17:04.080 --> 01:17:13.320]   of days or maximum amount that can be paid for anybody higher after 2010. The other restriction
+[01:17:13.320 --> 01:17:20.040]   was that we cannot pay employee if they, we can only pay them upon retirement. We cannot
+[01:17:20.040 --> 01:17:31.040]   pay them if they resign. Some of our contract, our ordinance talks about paying 50% of them
+[01:17:31.040 --> 01:17:39.660]   if they leave. So we needed to make changes in our negotiations, which we have done with
+[01:17:39.660 --> 01:17:46.520]   all of our contracts that the new language per law has been established. So that's completed
+[01:17:46.520 --> 01:17:54.200]   And the ordinance changes as requested, as you see in the ordinance, and Mark can talk about some of those in more detail.
+[01:17:55.340 --> 01:18:02.740]   He and the assistant township attorney has worked diligently in getting it together and submitting it to the state.
+[01:18:02.740 --> 01:18:05.820]   So that's what the purpose of this ordinance is.
+[01:18:05.960 --> 01:18:13.220]   It puts the required cap by statute on accruals of times, payout of sick times.
+[01:18:13.840 --> 01:18:15.260]   So that's what this is about.
+[01:18:15.520 --> 01:18:21.440]   And we recommend Council introduce this ordinance as we have a, you know, timeline to adopt
+[01:18:21.440 --> 01:18:28.340]   and submit it to the state so we can complete our require corrective action plan as they
+[01:18:28.340 --> 01:18:29.020]   request it.
+[01:18:29.680 --> 01:18:30.840]   Thank you, Mr. Shaw.
+[01:18:31.180 --> 01:18:32.520]   Do you have anything to add?
+[01:18:33.340 --> 01:18:34.140]   Not really.
+[01:18:34.400 --> 01:18:34.660]   Okay.
+[01:18:34.760 --> 01:18:36.460]   Just that's a wonderful job.
+[01:18:37.540 --> 01:18:39.120]   I mean, we really don't have an option, right?
+[01:18:39.120 --> 01:18:46.240]   It's two state statutes, and this brings our code into compliance with the state statute.
+[01:18:46.240 --> 01:18:52.660]   I think just the upside is that the only time you're allowed under state statute to receive
+[01:18:52.660 --> 01:19:05.120]   a unpaid sick time is if you retire in good standing for separation of service.
+[01:19:06.120 --> 01:19:12.320]   The ordinance previously had if you resign and, you know, for other different reasons.
+[01:19:12.320 --> 01:19:17.560]   But statute was changed in 2007 and then further amended in 2010.
+[01:19:18.280 --> 01:19:19.960]   Statutory cap on the amount.
+[01:19:20.100 --> 01:19:22.100]   We were already within the statutory cap.
+[01:19:22.660 --> 01:19:25.680]   It's just the application of when it would be paid out.
+[01:19:26.640 --> 01:19:34.540]   So as Hamanchu said, this will bring the code into compliance with the state statute.
+[01:19:34.900 --> 01:19:38.640]   And we had to do something similar with some of the collective bargaining agreements.
+[01:19:40.160 --> 01:19:41.280]   Thank you very much.
+[01:19:41.340 --> 01:19:43.020]   Does anyone on my left have questions?
+[01:19:43.840 --> 01:19:44.900]   Anyone on my right?
+[01:19:46.060 --> 01:19:50.860]   Seeing no hands, can I ask for someone to make a motion to move this up for first reading?
+[01:19:51.160 --> 01:19:51.660]   Move it.
+[01:19:52.720 --> 01:19:53.060]   Second.
+[01:19:53.240 --> 01:19:53.540]   Second.
+[01:19:53.540 --> 01:19:57.760]   Okay, moved by Mrs. Walker, seconded by Dr. Greenberg-Belli.
+[01:19:58.820 --> 01:19:59.600]   Roll call.
+[01:20:00.180 --> 01:20:01.520]   Councilperson DeCaro.
+[01:20:02.720 --> 01:20:03.040]   Yes.
+[01:20:03.320 --> 01:20:04.400]   Councilperson DePalma.
+[01:20:04.620 --> 01:20:04.860]   Yes.
+[01:20:04.900 --> 01:20:11.700]   councilperson desai councilperson garcia yes councilperson dr greenberg belli councilperson
+[01:20:11.700 --> 01:20:17.860]   paschetti yes councilperson walker yes council president sohar yes eight yeses public hearing
+[01:20:17.860 --> 01:20:25.940]   set for october 25th 2022. next will be our consent agenda i'd like a motion to and a second
+[01:20:25.940 --> 01:20:33.380]   to present and then we'll separate move it second okay moved by mrs walker second by dr greenberg
+[01:20:33.380 --> 01:20:35.400]   Belli. Now I'll ask the clerk
+[01:20:35.400 --> 01:20:37.360]   to ask for separations, please.
+[01:20:38.340 --> 01:20:39.380]   Councilperson DeCaro,
+[01:20:39.460 --> 01:20:40.660]   any items for separation?
+[01:20:41.320 --> 01:20:43.640]   None, thank you. Councilperson DePalma?
+[01:20:43.900 --> 01:20:45.460]   No, thank you. Councilperson
+[01:20:45.460 --> 01:20:45.960]   Desai?
+[01:20:48.460 --> 01:20:49.260]   Okay, what
+[01:20:49.260 --> 01:20:50.300]   are you separating?
+[01:20:51.020 --> 01:20:52.740]   No? Oh, okay.
+[01:20:53.100 --> 01:20:54.060]   Councilperson Garcia?
+[01:20:56.840 --> 01:20:57.320]   None.
+[01:20:57.320 --> 01:20:59.420]   Any items, nothing? Councilperson
+[01:20:59.420 --> 01:21:01.280]   Dr. Greenberg-Belli? No, thank you.
+[01:21:01.540 --> 01:21:02.700]   Councilperson Paschetti.
+[01:21:02.880 --> 01:21:04.000]   No separations, thank you.
+[01:21:04.320 --> 01:21:05.240]   Councilperson Walker.
+[01:21:05.460 --> 01:21:06.080]   No, thank you.
+[01:21:06.620 --> 01:21:07.760]   Councilpresident Sohar.
+[01:21:07.900 --> 01:21:08.600]   No, thank you.
+[01:21:09.880 --> 01:21:11.540]   So we'll be voting on all of them.
+[01:21:13.440 --> 01:21:16.060]   Roll call vote for the consent agenda.
+[01:21:16.220 --> 01:21:17.260]   Councilperson DeCaro.
+[01:21:17.960 --> 01:21:18.260]   Yes.
+[01:21:18.520 --> 01:21:19.560]   Councilperson DePalma.
+[01:21:19.780 --> 01:21:20.080]   Yes.
+[01:21:20.280 --> 01:21:21.340]   Councilperson Desai.
+[01:21:21.640 --> 01:21:21.840]   Yes.
+[01:21:22.060 --> 01:21:23.040]   Councilperson Garcia.
+[01:21:23.360 --> 01:21:23.580]   Yes.
+[01:21:23.840 --> 01:21:25.520]   Councilperson Dr. Greenberg-Bellay.
+[01:21:25.660 --> 01:21:25.920]   Yes.
+[01:21:26.080 --> 01:21:27.200]   Councilperson Paschetti.
+[01:21:27.420 --> 01:21:27.640]   Yes.
+[01:21:27.880 --> 01:21:28.780]   Councilperson Walker.
+[01:21:29.000 --> 01:21:29.240]   Yes.
+[01:21:29.420 --> 01:21:30.480]   Councilpresident Sohar.
+[01:21:30.680 --> 01:21:30.960]   Yes.
+[01:21:31.120 --> 01:21:37.140]   eight yeses. Okay, next will be report of the township clerk. I have no report. Okay, report of
+[01:21:37.140 --> 01:21:41.100]   the township attorney. I'm not in your report, Madam President. Thank you. Okay, thank you. And
+[01:21:41.100 --> 01:21:46.420]   administrative report, Mr. Shah. Thank you, Council President. Yes, I have the report.
+[01:21:48.500 --> 01:21:55.080]   Administrative report for October 11, 2022. Item number one, property tax reimbursement,
+[01:21:55.080 --> 01:22:08.040]   Senior freeze forms. The deadline to file the 2021 PTR forms with the state of New Jersey is October 31, 2022. Application must be postmarked by this date.
+[01:22:08.040 --> 01:22:25.800]   For additional information, residents should contact the State of New Jersey Division of Taxation at 1-800-882-6597 or the Division of Tax Collection at 721-5600, extension 2999.
+[01:22:27.000 --> 01:22:31.280]   Item number two, County Route 516, Pedestrian Safety Improvement.
+[01:22:32.140 --> 01:22:54.440]   Old Bridge Township has received Federal Transportation Alternative Grant in the amount of $350,000 to construct nearly two-thirds miles of new sidewalk along the southerly side of County Route 516 from Higgins Road to Bennett Road to provide a safe route for pedestrians for Old Bridge High School to the Town Center District.
+[01:22:54.440 --> 01:23:00.520]   A community information meeting is being held to present an overview of the project as well
+[01:23:00.520 --> 01:23:06.560]   as invite participants to submit questions, comments to the project team.
+[01:23:06.560 --> 01:23:12.300]   Following the meeting, the presentation will be made available through the Old Bridge Township
+[01:23:12.300 --> 01:23:17.240]   website until November 11th with the opportunity to provide feedback.
+[01:23:17.240 --> 01:23:19.580]   Item number three, fall paper shred.
+[01:23:19.580 --> 01:23:25.220]   There will be a paper shredding event on Friday, October 21st for all township residents.
+[01:23:25.220 --> 01:23:31.820]   The truck will be at Cheesequake Village Clubhouse from 10 a.m. to 11 a.m. and then at Municipal
+[01:23:31.820 --> 01:23:35.460]   Complex from 12 p.m. to 3 p.m.
+[01:23:35.460 --> 01:23:39.840]   Please visit oldwich.com/recycling for more details.
+[01:23:39.840 --> 01:23:43.580]   Item number 4, Fall Leap Collection.
+[01:23:43.580 --> 01:23:49.100]   Fall Leap Collection will begin week of October 24th in Wards 1, 2, and 3.
+[01:23:49.100 --> 01:23:53.600]   Please visit oldbridge.com/recycling for the full schedule.
+[01:23:53.600 --> 01:23:58.060]   As a reminder, only paper leaf bags are accepted, no plastic bags.
+[01:23:58.060 --> 01:23:59.060]   5.
+[01:23:59.060 --> 01:24:05.240]   Coat Dry: The Old Bridge Food Bank and Department of Public Works will be hosting its second
+[01:24:05.240 --> 01:24:12.820]   annual Coat Dry on Saturday, November 5th from 9am to 12pm at the Recycling Center.
+[01:24:12.820 --> 01:24:18.780]   Join us in helping residents in need stay warm this winter by donating new or gently
+[01:24:18.780 --> 01:24:26.620]   use coats and hats, squares and gloves. This will be a drive-through drop-off, so all you
+[01:24:26.620 --> 01:24:31.740]   need to do is drive up and we will take care of the rest. For more information, please visit
+[01:24:31.740 --> 01:24:38.160]   oldbridge.com slash public works or oldbridge.com slash food bank. This was a very successful
+[01:24:38.160 --> 01:24:44.800]   event last year. This is the second time. Hopefully, our residents will participate in
+[01:24:44.800 --> 01:24:50.640]   in this program item number six parks and recreation fall programs all start this week
+[01:24:50.640 --> 01:24:56.400]   and next week based on the classes you register for the john piccolo ice arena is now open for
+[01:24:56.400 --> 01:25:02.240]   open public skating please check the website for dates and time the annual halloween event
+[01:25:02.240 --> 01:25:08.480]   will take place in the municipal parking lot on saturday october 29 from 11 a.m to 2 p.m
+[01:25:09.200 --> 01:25:16.100]   For more details on parks and recreation information, please visit oldbridge.com slash recreation.
+[01:25:16.920 --> 01:25:26.400]   Item number seven, police department, Mayor Henry sworn in five police officers earlier at tonight's meeting for new hires and one rehire.
+[01:25:26.400 --> 01:25:36.080]   And we're happy to see that our new signed contract is resulting officers wants to come back to Old Bridge.
+[01:25:36.660 --> 01:25:46.500]   The officers are Nicholas Peron, Nicholas Endez, Andrew Petrick, Thomas Rothmund, and Christopher Superlock.
+[01:25:47.600 --> 01:25:50.480]   That concludes my report, Council President.
+[01:25:50.840 --> 01:25:59.540]   Yes, I just said, Mr. Shah, I guess the wording was on item number two, the county route 516 pedestrian safety improvements.
+[01:25:59.540 --> 01:26:06.620]   The meeting is being held, and that meeting for the residents to come out and talk about and have input is on Thursday.
+[01:26:06.660 --> 01:26:13.880]   october 27th between six o'clock and 7 30 p.m in the evening and that will be held in room 217
+[01:26:13.880 --> 01:26:19.520]   next to planning and zoning and we encourage everyone to come out and support that project
+[01:26:19.520 --> 01:26:27.500]   or if they have any concerns here does anyone have any questions for mr shah or comments on the report
+[01:26:27.500 --> 01:26:32.700]   Okay. Then I'll take a motion to accept.
+[01:26:33.640 --> 01:26:37.400]   Second. Okay. Moved by Mr. Desai. Second by
+[01:26:37.400 --> 01:26:42.680]   Mrs. Walker. Roll call. Councilperson DeCaro. Yes.
+[01:26:42.920 --> 01:26:47.740]   Councilperson DePalma. Yes. Councilperson Desai. Councilperson Garcia. Yes.
+[01:26:47.940 --> 01:26:53.460]   Councilperson Dr. Greenberg-Bellet. Yes. Councilperson Pescitti. Yes. Councilperson Walker. Yes.
+[01:26:53.460 --> 01:26:54.700]   Council President Sohar.
+[01:26:54.840 --> 01:26:55.140]   Yes.
+[01:26:55.260 --> 01:26:55.980]   Eight yeses.
+[01:26:56.700 --> 01:26:58.460]   Thank you very much, Mr. Shaw.
+[01:26:58.880 --> 01:27:04.440]   Next will be public comment on any subject matter for a maximum period of three minutes.
+[01:27:05.260 --> 01:27:10.340]   The public comment portion of our meeting is to allow the public to bring to Council's attention their concerns or comments.
+[01:27:10.480 --> 01:27:13.760]   This section is open for any topic or items in the consent agenda.
+[01:27:14.240 --> 01:27:18.680]   In accordance with NJSA 10, colon 4-12A and the old bridge rules of Council,
+[01:27:19.100 --> 01:27:22.740]   the Council asks the public to limit their comments to three minutes or less.
+[01:27:22.740 --> 01:27:27.380]   only one member of the public should approach to speak to council at a time the council will respect
+[01:27:27.380 --> 01:27:31.380]   the public's time by refraining any comment until the speaker is finished with their allotted time
+[01:27:31.380 --> 01:27:35.300]   should be further noted that public comment portion of our meeting is not structured as a
+[01:27:35.300 --> 01:27:39.620]   question and answer session if a member of the public has questions they seek answers to
+[01:27:39.620 --> 01:27:44.580]   an appointment can be made with the corresponding department's office during regular business hours
+[01:27:44.580 --> 01:27:47.780]   township clerk will regulate the time during the comment portion of our meeting
+[01:27:49.380 --> 01:27:55.620]   okay thank you anyone in the public who now wishes to be heard and come forward please
+[01:28:01.140 --> 01:28:06.500]   good evening just if you can make sure your mic is on and if you could just state your
+[01:28:06.500 --> 01:28:12.020]   name for the record thank you good evening everybody my name is carolyn hauser and i
+[01:28:12.020 --> 01:28:19.400]   reside at 336 Tice Town Road. I'm here this evening because I have some concerns regarding
+[01:28:19.400 --> 01:28:26.040]   some property belonging to my husband, John Hauser, which was housed in the barn at Cottrell Farm.
+[01:28:27.760 --> 01:28:32.100]   If you don't mind, I'd just like to provide a little bit of history. When the Cottrell Farm
+[01:28:32.100 --> 01:28:36.300]   was originally preserved, the county gave my husband a 10-year lease to take care of the
+[01:28:36.300 --> 01:28:42.940]   property. When that happened, he began replacing roughly 300 trees with his own grafted apple trees
+[01:28:42.940 --> 01:28:48.740]   as well as planting other crops within the orchard space. Naturally, this required farm equipment to
+[01:28:48.740 --> 01:28:54.660]   be moved into the barns and onto the property and John placed his own lock on the barn to ensure the
+[01:28:54.660 --> 01:29:00.840]   safety of his equipment. When the township took over management, they removed that lock and put
+[01:29:00.840 --> 01:29:07.100]   their own lock. He was then asked to leave the property. When he attempted to go over and get
+[01:29:07.100 --> 01:29:12.440]   his property out of the barn he was unable to link up with whoever had the key to the barn
+[01:29:12.440 --> 01:29:19.380]   so his property is still there. John was contacted this past supper this summer sorry by Matt
+[01:29:19.380 --> 01:29:24.020]   Mercurio who asked him to remove the equipment because now the property was to be developed by
+[01:29:24.020 --> 01:29:30.400]   the township. He secured a driver he removed everything that was outside however there one
+[01:29:30.400 --> 01:29:35.180]   piece of equipment that remained is a caterpillar bulldozer that john purchased from mr cutrell
+[01:29:35.180 --> 01:29:41.340]   himself when john contacted matt to let him know he had the tow truck and was ready to be scheduled
+[01:29:41.340 --> 01:29:47.100]   matt suggested that we wait a few minutes a few days to get some mats to put down on the
+[01:29:47.100 --> 01:29:54.760]   new pavers so that we didn't damage anything so when matt when he called matt back to schedule that
+[01:29:54.760 --> 01:30:01.140]   he was informed that he had to call engineering. So John, confused, called engineering. He was told
+[01:30:01.140 --> 01:30:07.000]   that the property was considered abandoned and that the township didn't really even know if he
+[01:30:07.000 --> 01:30:12.180]   owned the property. So John explained that he didn't have any paperwork or a title because
+[01:30:12.180 --> 01:30:21.220]   Mr. Cottrell didn't have any paperwork either. Next, he was able to contact
+[01:30:21.220 --> 01:30:27.580]   Miss Cottrell with Patty Cottrell who is Mr. Cottrell's daughter she lives in Georgia she
+[01:30:27.580 --> 01:30:32.700]   remembered and sent a letter to engineering to let them know he did own the property
+[01:30:32.700 --> 01:30:40.880]   the problem is when we were trying to get the property we can't even get a return phone call
+[01:30:40.880 --> 01:30:46.460]   at this point so he has tried to to get the property he was told that the property the
+[01:30:46.460 --> 01:30:50.540]   bulldozer wasn't even running with to which he answered I know it isn't
+[01:30:50.540 --> 01:30:55.080]   running no no one should have touched my property because apparently they had
+[01:30:55.080 --> 01:31:02.480]   the township workers go in and try to fix it the major issue here is not only
+[01:31:02.480 --> 01:31:12.700]   that he has been treated with in my opinion okay thank you
+[01:31:16.460 --> 01:31:23.160]   Is there anyone else in the public who wishes to be heard
+[01:31:23.160 --> 01:31:25.560]   this evening on any subject?
+[01:31:25.560 --> 01:31:29.500]   Come forward, please.
+[01:31:29.500 --> 01:31:37.520]   Okay, good evening.
+[01:31:37.520 --> 01:31:38.520]   Good evening.
+[01:31:38.520 --> 01:31:43.640]   John Hauser, again from 336 Ticetown Road.
+[01:31:43.640 --> 01:31:46.440]   Thank you for the opportunity again to address you.
+[01:31:46.440 --> 01:31:51.020]   As my wife stated, we have been trying to work with engineering and we have worked with
+[01:31:51.020 --> 01:31:52.020]   counsel.
+[01:31:52.020 --> 01:31:54.220]   I have worked with both back and forth.
+[01:31:54.220 --> 01:31:59.200]   I've had help in both departments, but now I feel like a ping pong ball, I've been bounced
+[01:31:59.200 --> 01:32:00.200]   back and forth.
+[01:32:00.200 --> 01:32:06.820]   I was told by engineering that they were waiting for legal.
+[01:32:06.820 --> 01:32:11.440]   I don't know what that is because they don't return my call.
+[01:32:11.440 --> 01:32:16.320]   I mean several calls, messages left, and I can't get an answer.
+[01:32:16.320 --> 01:32:21.780]   that's why we're baffled at this point. The truth of the matter is that the
+[01:32:21.780 --> 01:32:26.400]   refusal to return our property, blatant disrespect, questioning my character, and
+[01:32:26.400 --> 01:32:30.540]   the lack of response from the engineering is all part of this issue. Our
+[01:32:30.540 --> 01:32:34.800]   farm is quite possibly one of the oldest continuous active businesses in this
+[01:32:34.800 --> 01:32:39.720]   township and the last family-run fruit and vegetable operation in town, having
+[01:32:39.720 --> 01:32:46.260]   been on Ticetown Road for the past 150 years. I take pride in my operation as
+[01:32:46.260 --> 01:32:52.340]   As my father, my grandfather, and my great grandfather did before me, to have been treated
+[01:32:52.340 --> 01:32:57.580]   so disrespectfully by this township is disappointing to say the least.
+[01:32:57.580 --> 01:33:01.260]   We have had a few instances in dealing with engineering and other departments that have
+[01:33:01.260 --> 01:33:06.760]   left us wondering why we continue to stay here.
+[01:33:06.760 --> 01:33:10.680]   Our grounds, our farmland in New Jersey is disappearing at an alarming rate.
+[01:33:10.680 --> 01:33:15.200]   The recent development of the Smith and Rose Farm has hurt our business tremendously and
+[01:33:15.200 --> 01:33:23.660]   And having been asked to leave the Cottrell farm after beginning to make improvements and beginning to have been given a 10-year lease by the county didn't help either.
+[01:33:24.220 --> 01:33:33.360]   So, the problem is the farmland and the space that I do have is not enough to sustain my family and operation like that.
+[01:33:33.440 --> 01:33:40.580]   So, the additional lease ground of the Green Acres property over there, the Rose Farm and the Smith Farm, has been very helpful.
+[01:33:40.760 --> 01:33:44.340]   When I started out there, it was all grown up with trees, briars, and everything.
+[01:33:44.500 --> 01:33:51.380]   several years to clear it and put it into productivity but now that has uh sailed so
+[01:33:52.820 --> 01:33:57.700]   with engineering i've had troubles with drainage issues and the building across from me i've had
+[01:33:57.700 --> 01:34:01.060]   council work with me i had the mayor out there i have an engineering out there
+[01:34:01.860 --> 01:34:08.580]   three years later it has not been addressed or resolved the township engineering had a possible
+[01:34:08.580 --> 01:34:14.020]   solution for drainage but the issue did not when she did come up with it they didn't consult me
+[01:34:14.020 --> 01:34:21.140]   about it i found people depositing you know uh equipment and pipes on my property i went to ask
+[01:34:21.140 --> 01:34:25.300]   what was going on and their their solution was they were going to put drains and stuff on my
+[01:34:25.300 --> 01:34:30.980]   property without asking me first without acquiring you know whether i thought that was feasible or
+[01:34:30.980 --> 01:34:36.820]   even uh to try or acquire an easement i i said you know it's on my property the problem wasn't
+[01:34:36.820 --> 01:34:45.220]   generated by me it was caused by you thank you thank you very much is there
+[01:34:45.220 --> 01:34:50.440]   anyone else in the public who wishes to be heard this evening seeing no hands I
+[01:34:50.440 --> 01:34:59.420]   will close the public portion and then we will go to council comments council
+[01:34:59.420 --> 01:35:09.500]   person to Kara. Yes. Well, I just want to say thank you to the Housers for coming and expressing
+[01:35:09.500 --> 01:35:16.280]   your issues. I hope that there's a solution. I don't think it's going to happen tonight, but
+[01:35:16.280 --> 01:35:27.580]   hopefully you guys can get some sort of answers, you know, amiably. So that being said, I also
+[01:35:27.580 --> 01:35:34.200]   would like to go back to the beginning of the meeting and congratulate AJ for national second
+[01:35:34.200 --> 01:35:40.780]   place and first in state for his wonderful Americanism essay. He did a great job. And I'd
+[01:35:40.780 --> 01:35:47.900]   also like to congratulate all the new hires, the four new hires and the one rehire to our police
+[01:35:47.900 --> 01:35:58.660]   force and you know again I want to thank the all the the fire department and the
+[01:35:58.660 --> 01:36:05.740]   EMT is Giuliani and Giuliano and everyone who spoke about the traffic
+[01:36:05.740 --> 01:36:10.520]   calming devices and again I just you know I think the residents just want some
+[01:36:10.520 --> 01:36:16.700]   sort of solution whatever that solution may be and I just wanted to mention a
+[01:36:16.700 --> 01:36:23.120]   few things over the weekend. You know, this is just, you know, busy time of year. The South
+[01:36:23.120 --> 01:36:28.360]   Old Bridge Fire Department, it actually had their 75th anniversary celebration Saturday morning.
+[01:36:29.140 --> 01:36:36.120]   And it was a really nice day. And it was it was nice hearing about the history of the South Old
+[01:36:36.120 --> 01:36:41.420]   Bridge Fire Department. I mean, I had no idea how it was formed. And it was it was very interesting
+[01:36:41.420 --> 01:36:46.300]   hearing the story, how it was formed by, you know, a group of guys hanging around a potbelly stove.
+[01:36:46.700 --> 01:36:52.380]   and somebody caught on you know somebody's pants caught on fire and you know they're therein formed
+[01:36:52.380 --> 01:36:57.500]   the south old bridge fire department so um and you know a lot of those people's people were
+[01:36:58.620 --> 01:37:06.060]   descendants of the original um the original members so that was that was really um nice to
+[01:37:06.060 --> 01:37:13.020]   hear that story um and also i'd like to thank councilman desai for inviting us to uh the 40th
+[01:37:13.020 --> 01:37:19.480]   annual Navrati religious dance festival. Um, there was, it was four nights. I wasn't able to
+[01:37:19.480 --> 01:37:25.600]   make it the first weekend. I was able, I got there this past Saturday night and, uh, it was just an
+[01:37:25.600 --> 01:37:32.460]   amazing, uh, I didn't know what to expect. I've never been to, to that, to one before and, uh,
+[01:37:32.460 --> 01:37:40.220]   just walking in it, it was just such an amazingly wonderful event, just seeing everyone dancing and
+[01:37:40.220 --> 01:37:48.080]   the the amazing outfits that all the women had on and even the men and I of course came into my
+[01:37:48.080 --> 01:37:53.400]   black pants and my you know boring top and so now of course next year I'm gonna have to make sure I
+[01:37:53.400 --> 01:38:01.040]   get the proper outfit and so I can and and lower shoes I had heels on so that wasn't working but
+[01:38:01.040 --> 01:38:08.400]   it was a great really a great event and so I wanted to thank him for that invite and on Sunday
+[01:38:08.400 --> 01:38:15.180]   our special education PTA had their fundraiser that was it was rained out the weekend prior
+[01:38:15.180 --> 01:38:24.280]   it was the walk run and roll and it was held at Lombardi field and they raised over five thousand
+[01:38:24.280 --> 01:38:30.420]   dollars for communication boards that in collaboration with the woodshop students
+[01:38:30.420 --> 01:38:50.220]   Matt Mercurio from our rec department, and in the case of the one in Lombardi Field, a scout by the name of John Mayer, he is going for his Eagle Scout badge, and his project is going to be to beautify where the sign was placed.
+[01:38:50.220 --> 01:38:55.600]   It's placed right by the track, and the wood shop made a sign for it, so it's going to be right there.
+[01:38:55.980 --> 01:39:06.360]   And Matt is going to be placing more communication boards throughout the township, which is just such a great thing and a great collaboration.
+[01:39:07.200 --> 01:39:09.300]   So thank you for that.
+[01:39:09.940 --> 01:39:17.960]   And also, elections are coming up, and I just want to remind people, mail-in ballots have gone out.
+[01:39:18.200 --> 01:39:22.260]   And if you received a mail-in ballot, don't let it sit on your counter.
+[01:39:22.660 --> 01:39:26.960]   Fill it out and mail it in because I know I always forget mine.
+[01:39:27.140 --> 01:39:29.800]   So just always, that's always good to have a reminder.
+[01:39:30.060 --> 01:39:31.560]   So, and that's it.
+[01:39:32.060 --> 01:39:34.600]   And thank you very much and have a great night.
+[01:39:34.800 --> 01:39:35.120]   Thanks.
+[01:39:40.740 --> 01:39:42.060]   Councilperson De Palma.
+[01:39:43.660 --> 01:39:45.760]   Also, congratulations on our five new offices.
+[01:39:46.220 --> 01:39:47.940]   Stay safe and Godspeed.
+[01:39:48.200 --> 01:39:53.240]   it was nice this weekend seeing everyone out of pink out supporting the old bridge high school
+[01:39:53.240 --> 01:39:58.000]   football team this weekend friday night is the last homecoming game so it's homecoming coming
+[01:39:58.000 --> 01:40:02.700]   up so hopefully we'll see everybody the mayor and i were impressed by the the number of people that
+[01:40:02.700 --> 01:40:07.420]   showed up it didn't look like a lot at first but we're all said and done i think we had the
+[01:40:07.420 --> 01:40:12.540]   shutdown shop of allowing people in just because it got the capacity so it's great to see so many
+[01:40:12.540 --> 01:40:18.720]   folks come out. And also, I guess my normal public service announcement, but, you know,
+[01:40:19.220 --> 01:40:25.500]   being back to my commute, going back to work, I've noticed the litany of distracting driving on
+[01:40:25.500 --> 01:40:32.640]   the Garn State Parkway, Turnpike, even local streets. Whether it's people texting, you know,
+[01:40:32.760 --> 01:40:38.240]   looking at their phones. Today on the way home, I saw somebody sitting in traffic on the Turnpike
+[01:40:38.240 --> 01:40:43.420]   Coming here, I could swear they were watching Star Wars on their phone as we were sitting in traffic.
+[01:40:44.480 --> 01:40:50.380]   So a lot of this stuff is playing into the, I guess, the lack of safety sometimes on our streets,
+[01:40:50.420 --> 01:40:52.480]   whether it's the accidents or the folks speeding.
+[01:40:53.220 --> 01:40:56.600]   So, you know, please, just everyone, pay attention to driving.
+[01:40:56.740 --> 01:40:57.500]   Put your phone down.
+[01:40:58.160 --> 01:40:58.860]   An email could wait.
+[01:40:58.900 --> 01:40:59.940]   A text message could wait.
+[01:41:00.520 --> 01:41:03.580]   The new Star Wars and or show could wait until you get home, believe me.
+[01:41:04.500 --> 01:41:08.340]   Just please just make sure you and everyone else around you return safely.
+[01:41:08.760 --> 01:41:09.160]   Thank you.
+[01:41:10.500 --> 01:41:11.600]   Councilperson Desai.
+[01:41:13.180 --> 01:41:19.360]   I would like to thank you, Sergeant Doctor.
+[01:41:20.280 --> 01:41:26.820]   After last meeting, when I spoke about police problem, he came right after the meeting,
+[01:41:27.280 --> 01:41:33.180]   gave me what, told me what to do, and still it was not working.
+[01:41:33.360 --> 01:41:42.980]   So I asked him, because Board of Education was asking me why you did not have the security on the first weekend.
+[01:41:44.320 --> 01:41:50.720]   So I asked Herb, and he helped me to achieve the goal.
+[01:41:51.780 --> 01:41:58.340]   So many council people, including Mayor, was there.
+[01:41:58.520 --> 01:42:00.560]   Mayor was there for a couple of days.
+[01:42:01.700 --> 01:42:03.540]   And it was a very good festival.
+[01:42:04.080 --> 01:42:08.480]   It was celebrated two weekends, Friday, Saturday, Friday, Saturday.
+[01:42:08.980 --> 01:42:11.160]   And this was the 41st year.
+[01:42:11.160 --> 01:42:16.180]   And I hope future generation continue.
+[01:42:16.720 --> 01:42:18.220]   We started a long time.
+[01:42:18.880 --> 01:42:24.520]   Now it looks like our generation is sitting out.
+[01:42:24.740 --> 01:42:28.780]   So next generation will take care of this.
+[01:42:29.240 --> 01:42:32.900]   And this is my advance invitation.
+[01:42:33.220 --> 01:42:39.540]   So next time, next year, around same time, little late, not early October,
+[01:42:40.200 --> 01:42:43.160]   please do come and visit and see.
+[01:42:43.160 --> 01:42:52.900]   I think I saw councilperson Greenberg Valley when she came in Indian outfit.
+[01:42:53.200 --> 01:42:55.320]   I think that was people appreciate.
+[01:42:55.540 --> 01:43:02.440]   People think that even though they are not part of Indian heritage,
+[01:43:02.660 --> 01:43:07.900]   but when you come with special thing, it creates the bond between the people.
+[01:43:07.900 --> 01:43:12.980]   And I think I really was amazed and happy to see.
+[01:43:14.080 --> 01:43:20.340]   I don't want to name who was there because people who didn't come there
+[01:43:20.340 --> 01:43:22.620]   will feel that I am against them.
+[01:43:22.740 --> 01:43:22.880]   No.
+[01:43:23.520 --> 01:43:31.240]   But again, I would thank at least mayor, who has, since he is a mayor,
+[01:43:31.240 --> 01:43:35.700]   he has came every time the first day and inaugurated the festival.
+[01:43:36.280 --> 01:43:37.860]   Mayor, thank you for your help.
+[01:43:39.260 --> 01:43:41.480]   I cannot forget Mr. Shah.
+[01:43:43.800 --> 01:43:48.380]   Whenever I have problems for this festival, he is always there to help.
+[01:43:48.720 --> 01:43:54.800]   He was a part of my group originally, but he then split and started in Sayreville.
+[01:43:55.860 --> 01:43:57.700]   So he was busy there.
+[01:43:59.640 --> 01:44:02.020]   Thank you, Manchu, for your help.
+[01:44:04.920 --> 01:44:05.560]   Thanks.
+[01:44:06.360 --> 01:44:07.820]   Councilperson Garcia.
+[01:44:09.300 --> 01:44:10.080]   Thank you.
+[01:44:10.720 --> 01:44:13.720]   I want to make a quick comment about Halloween.
+[01:44:14.340 --> 01:44:15.860]   Do you know Halloween's in a couple of weeks?
+[01:44:16.140 --> 01:44:16.880]   Yes, just coming.
+[01:44:17.120 --> 01:44:22.460]   And I was doing some, looking on the computer the past few days regarding fentanyl.
+[01:44:23.260 --> 01:44:25.920]   And I'm really concerned about fentanyl with the kids.
+[01:44:28.660 --> 01:44:32.260]   It's coming locally to us, whether we like it or not.
+[01:44:32.860 --> 01:44:36.000]   All I'm asking is parents, really look out for your kids.
+[01:44:36.400 --> 01:44:39.020]   I mean, years ago when we were kids, we had to look out for razor blades.
+[01:44:39.640 --> 01:44:45.980]   Now we have to look out for fentanyl and Skittles colored pills that are killing our poor kids.
+[01:44:46.620 --> 01:44:48.920]   All I'm asking, parents, just be more aware.
+[01:44:49.400 --> 01:44:51.660]   This stuff's coming to your neighborhood whether you like it or not.
+[01:44:53.660 --> 01:44:56.020]   I have something here.
+[01:44:56.100 --> 01:45:00.960]   It says, the U.S. Drug Enforcement Administration has been raising a terrifying alarm in recent weeks.
+[01:45:01.180 --> 01:45:10.040]   According to the DEA, bright-colored fentanyl pills designed to hook children have been spotted in nearly two dozen states.
+[01:45:11.160 --> 01:45:16.760]   The DEA says they identified a deliberate new marketing scheme by Mexican cartels
+[01:45:16.760 --> 01:45:22.220]   and street dealers who want the pills to look like candy to children and young people.
+[01:45:22.720 --> 01:45:23.760]   It looks like candy.
+[01:45:24.360 --> 01:45:27.540]   In fact, it's been nicknamed Sweethearts and Skittles.
+[01:45:28.760 --> 01:45:31.120]   We've all had those candies.
+[01:45:31.780 --> 01:45:34.080]   Just please, watch your kids.
+[01:45:34.960 --> 01:45:38.700]   Two weeks, you know, it's dangerous out there for these poor kids.
+[01:45:38.700 --> 01:45:41.020]   We just have to keep them and, you know, just watch them.
+[01:45:41.160 --> 01:45:42.520]   That's what I have to say, and thank you.
+[01:45:44.220 --> 01:45:45.740]   Councilperson Dr. Greenberg-Bellet.
+[01:45:46.100 --> 01:45:50.040]   Yes, I don't want to be long, but I do want to say that it was fun.
+[01:45:50.760 --> 01:45:53.960]   I've gone many years to the Navarotri Festival,
+[01:45:54.740 --> 01:45:59.880]   and I'm just always impressed with the dancing,
+[01:45:59.880 --> 01:46:02.000]   that they can go on that long and dance,
+[01:46:02.260 --> 01:46:05.060]   and that the festival is for nine nights,
+[01:46:05.360 --> 01:46:08.880]   and it's in honor of the goddess Durga.
+[01:46:09.000 --> 01:46:10.660]   So the history of it is very nice.
+[01:46:11.160 --> 01:46:15.820]   And also speaking about history, it's been said earlier that 75th anniversary of the
+[01:46:15.820 --> 01:46:21.140]   South Old Bridge Fire Department, it's quite incredible what can get accomplished when
+[01:46:21.140 --> 01:46:26.700]   people put their mind to it and they organize and they're committed and dedicated to getting
+[01:46:26.700 --> 01:46:28.660]   something positive done.
+[01:46:29.280 --> 01:46:33.820]   The men that created that certainly had a vision and I think that 75 years have gone
+[01:46:33.820 --> 01:46:34.160]   by.
+[01:46:34.660 --> 01:46:40.880]   And I want to thank all the volunteers across the whole town because without them, we would
+[01:46:40.880 --> 01:46:47.520]   me in dire straits. Also, I went to a pickleball tournament on Saturday, and I'm just totally
+[01:46:47.520 --> 01:46:53.040]   oppressed. I know people are sick of hearing about pickleball, Matt Mercurio, but I just wanted
+[01:46:53.040 --> 01:47:00.400]   to tell you that it is incredible, the amount of people, young, older, and I mean, it's just
+[01:47:00.400 --> 01:47:09.340]   amazing. So I was at Menino Park, the courts looked very nice. There were some concerns that,
+[01:47:09.880 --> 01:47:13.600]   Not this time, luckily, that I heard, and I'm sure you've heard it before.
+[01:47:14.100 --> 01:47:18.040]   I don't understand when they open the gates, they can just go to the bathroom and open the bathrooms.
+[01:47:18.200 --> 01:47:19.920]   When they close the gate, close the bathrooms.
+[01:47:20.080 --> 01:47:25.860]   It's quite simple, and I'm sure you're frustrated that you assume that that gets done, and it doesn't.
+[01:47:25.860 --> 01:47:30.580]   So I just want to reiterate it so you stress it to them.
+[01:47:31.160 --> 01:47:37.100]   And then I think we have to just look at there was one area, I guess, from all the rain got washed out.
+[01:47:37.420 --> 01:47:40.740]   and so they didn't want to bring mud onto the courts,
+[01:47:40.860 --> 01:47:42.760]   so we have to take a look at that.
+[01:47:43.940 --> 01:47:46.560]   And then it's frustrating, really,
+[01:47:46.640 --> 01:47:50.160]   when you think of the school that they have tennis courts
+[01:47:50.160 --> 01:47:52.460]   at the high school in Carl Sandburg,
+[01:47:52.700 --> 01:47:55.200]   and they've let these courts go into disarray.
+[01:47:55.660 --> 01:47:56.960]   We've talked about it before.
+[01:47:57.100 --> 01:47:57.940]   We've addressed it.
+[01:47:57.940 --> 01:48:04.420]   I don't understand how the school does not take care of their facilities.
+[01:48:04.960 --> 01:48:11.040]   A lot of attention is always with the football field, but there are people that play tennis at school.
+[01:48:11.500 --> 01:48:17.520]   And then when they don't have, they don't even have the standard from what I understood for when they have tournaments.
+[01:48:17.520 --> 01:48:23.840]   So then that causes a conflict in town because we don't have the schedule of the school posted anywhere.
+[01:48:24.320 --> 01:48:30.120]   So when they take over the courts here, there's about 100 people that come to play pickleball and they can't.
+[01:48:30.220 --> 01:48:34.720]   And there are residents from all over the town and they schedule tournaments within themselves.
+[01:48:34.960 --> 01:48:39.320]   And so, you know, it's really frustrating that you don't take care of your own property.
+[01:48:39.320 --> 01:48:43.260]   And we've talked about it for many years, and I don't know why it's not addressed.
+[01:48:43.880 --> 01:48:49.760]   And I certainly hope that the question with the Housers, that we have to look into that.
+[01:48:49.820 --> 01:48:51.940]   And I know that we are to get that addressed.
+[01:48:52.620 --> 01:48:58.860]   And finally, I just want to say to everyone, if you are not safe, you are not free.
+[01:48:59.400 --> 01:49:00.600]   And freedom has a cost.
+[01:49:01.160 --> 01:49:03.240]   So everyone be safe and have a good fall.
+[01:49:04.960 --> 01:49:06.580]   Councilperson Peskitti.
+[01:49:06.760 --> 01:49:07.700]   No comment, thank you.
+[01:49:09.220 --> 01:49:10.040]   Councilperson Walker.
+[01:49:10.920 --> 01:49:15.100]   Yes, I just want to say, I'm sorry, I couldn't come to the Indian Festival this year.
+[01:49:15.100 --> 01:49:22.640]   I try to go every year, but a lot of events I haven't made to, unfortunately, my husband's been in the hospital for three and a half months, so I've been in the city a lot.
+[01:49:22.700 --> 01:49:26.500]   And I just want to apologize that I haven't been to a lot of events like I usually go to.
+[01:49:27.080 --> 01:49:32.880]   Also, I just want to say that this year, this month, October, is Fire Prevention Month.
+[01:49:33.060 --> 01:49:41.060]   change your batteries and your smoke alarms thank you council president sohar yes i also attended
+[01:49:41.060 --> 01:49:48.020]   several events the fire department 75th anniversary um there was so much going on the pickle ball and
+[01:49:48.020 --> 01:49:54.740]   so on and of course the festival and naturally once again this is i've attended many years um
+[01:49:54.740 --> 01:50:00.500]   fortunately i still am remedial in the dancing so hopefully that'll change
+[01:50:02.500 --> 01:50:09.140]   i don't know okay yeah so as i said hopefully the dancing will get a little bit better
+[01:50:09.140 --> 01:50:14.340]   but it was a very nice festival it always is it really do a terrific job and thank you for
+[01:50:14.340 --> 01:50:19.940]   having it here in old bridge everyone have a great night i'll take a motion to adjourn
+[01:50:23.860 --> 01:50:31.860]   yes we do we have a discussion we have a discussion item okay bh manzo urban renewal llc
+[01:50:31.860 --> 01:50:40.340]   redevelopment plan bzb yep planning board yep
+[01:50:45.700 --> 01:50:50.340]   who's here
+[01:50:53.860 --> 01:51:05.300]   good evening thank you council president um we have one of the previously approved uh development
+[01:51:06.020 --> 01:51:13.460]   um in runyon watershed area which is a redevelopment area and has requested that we consider
+[01:51:14.340 --> 01:51:20.020]   that as a redevelopment plan and i think we now will do explain it further but i think
+[01:51:20.020 --> 01:51:26.660]   administration would like request the council to support to move into redoutment plan
+[01:51:26.660 --> 01:51:36.220]   good evening council so um this property is roughly 10 acres um and it is located at the
+[01:51:36.220 --> 01:51:44.780]   intersection of old waterworks road and manzo boulevard actually um the site uh the there was
+[01:51:44.780 --> 01:51:54.140]   application made to the zoning board in 2020 to build a warehouse roughly 140 000 square feet
+[01:51:54.140 --> 01:52:04.060]   when we were reviewing the application i realized that it is part of a redevelopment area however
+[01:52:04.940 --> 01:52:11.420]   i later discovered that the area was designated runyon redevelopment area was designated
+[01:52:11.420 --> 01:52:21.100]   in 2016 however there was no plan that was created for the area so now you have an area designation
+[01:52:21.100 --> 01:52:27.980]   without a plan so i couldn't really rely on any standards i had to go with the underlying zone
+[01:52:27.980 --> 01:52:34.780]   and so the applicant proceeded with the zoning board approval so they are already approved however
+[01:52:34.780 --> 01:52:40.940]   if they want to take the advantage of being in a redevelopment area and proceed with a pilot
+[01:52:40.940 --> 01:52:45.640]   then by law, you're required to have a redevelopment plan in place.
+[01:52:46.820 --> 01:52:50.460]   We are working on the redevelopment plan,
+[01:52:50.700 --> 01:52:53.560]   and at the next meeting, you will have a draft plan,
+[01:52:53.560 --> 01:52:58.260]   and I would like the council to support the plan.
+[01:52:58.620 --> 01:53:00.160]   Mark, do you have anything to add?
+[01:53:03.860 --> 01:53:06.560]   Does anyone have any questions for Rina?
+[01:53:10.340 --> 01:53:12.500]   Okay, Mr. Shah, do you have anything to add?
+[01:53:12.700 --> 01:53:17.440]   No, I think administration is in support of this concept.
+[01:53:18.720 --> 01:53:23.580]   You know, the redevelopment plan gives us the better control of any development,
+[01:53:23.580 --> 01:53:27.680]   and that's why we think it's better that we agreed with the, you know,
+[01:53:27.740 --> 01:53:31.560]   we created a redevelopment plan, and then we negotiated with the developers
+[01:53:31.560 --> 01:53:36.080]   to make sure that, you know, the right product is there, right, you know,
+[01:53:36.620 --> 01:53:42.020]   stuff is being put on, other improvements that we need, we can incorporate in those.
+[01:53:42.380 --> 01:53:49.380]   And just to add on, the developer was designated as a conditional redeveloper
+[01:53:49.380 --> 01:53:54.480]   by the Old Bridge Redevelopment Agency, so they made a presentation in front of the agency
+[01:53:54.480 --> 01:54:00.060]   in, I think it was May 26th, that they were designated as a conditional redeveloper.
+[01:54:01.080 --> 01:54:04.280]   Anyone need questions? How many acres is that?
+[01:54:05.100 --> 01:54:12.480]   approximately 10 acres so by going through you with planning they would have to do infrastructure
+[01:54:12.480 --> 01:54:18.820]   improvements in the area you would have that done first and then decide on the correct and most of
+[01:54:18.820 --> 01:54:23.420]   the infrastructure improvements because one side was part of the site plan approval so the
+[01:54:23.420 --> 01:54:29.120]   infrastructure improvements were tied in with the site plan application itself thank you
+[01:54:29.120 --> 01:54:37.980]   all right anyone anybody else for any questions good okay thank you so much for coming
+[01:54:37.980 --> 01:54:46.840]   yeah now i can ask for a motion to move it second okay moved by mrs walker second by dr greenberg
+[01:54:46.840 --> 01:54:54.340]   belli roll call council person to carol yes council person to palma yes council person to
+[01:54:54.340 --> 01:55:01.620]   i council person dr greenberg belly yes council person garcia yes council person peschetti yes
+[01:55:01.620 --> 01:55:07.860]   council person walker yes council president sohar thank you and have a good evening meeting adjourns
+[01:55:07.860 --> 01:55:09.860]   at 9 26.
+[01:55:24.340 --> 01:55:54.320]   Thank you.
+[01:55:54.340 --> 01:56:23.230]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting October 11th, 2022/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting October 11th, 2022/work/whisper.part.srt'
+
+whisper_print_timings:     load time =  1009.04 ms
+whisper_print_timings:     fallbacks =   2 p /   0 h
+whisper_print_timings:      mel time =  2422.14 ms
+whisper_print_timings:   sample time = 28948.39 ms / 110554 runs (     0.26 ms per run)
+whisper_print_timings:   encode time = 173023.89 ms /   254 runs (   681.20 ms per run)
+whisper_print_timings:   decode time =  1711.98 ms /   413 runs (     4.15 ms per run)
+whisper_print_timings:   batchd time = 92432.63 ms / 109634 runs (     0.84 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 300435.62 ms
+ggml_metal_free: deallocating

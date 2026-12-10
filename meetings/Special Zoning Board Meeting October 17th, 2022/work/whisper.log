@@ -1,0 +1,971 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.024 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.064 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.058 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.014 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.058 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.050 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.041 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.018 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.065 sec (max single = 0.065 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Special Zoning Board Meeting October 17th, 2022/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Special Zoning Board Meeting October 17th, 2022/work/audio.wav' (66109997 samples, 4131.9 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:38.300]   Good evening, everyone at home.
+[00:05:38.560 --> 00:05:41.780]   Welcome to our meeting for the special meeting for October 17, 2020.
+[00:05:43.740 --> 00:05:46.800]   Adequate notice of this meeting of the Old Bridge Township Zoning Board of Adjustment
+[00:05:46.800 --> 00:05:52.020]   has been provided in accordance with the Open Public Meetings Act at least 48 hours prior
+[00:05:52.020 --> 00:05:56.360]   to the commencement of this meeting by prominently posting in the municipal complex an announcement
+[00:05:56.360 --> 00:06:01.320]   giving the time the date the location and the agenda of this meeting also by mailing such
+[00:06:01.320 --> 00:06:07.480]   announcement to the home news and tribune uh finally by uh filing a announcement with the
+[00:06:07.480 --> 00:06:14.120]   municipal clerk and it's also posted on the township's website missy could we have a roll call
+[00:06:14.120 --> 00:06:21.400]   please chairman sullivan here mr connor here mr stoner here miss chevalier is absent mr scogno
+[00:06:21.520 --> 00:06:21.740]   Here.
+[00:06:22.060 --> 00:06:22.960]   Ms. Andrews?
+[00:06:23.560 --> 00:06:23.800]   Here.
+[00:06:24.480 --> 00:06:27.480]   And Ms. Tessaverde and Mr. Sykowski are both absent.
+[00:06:27.640 --> 00:06:28.300]   Mr. Dasty?
+[00:06:28.560 --> 00:06:28.800]   Here.
+[00:06:29.220 --> 00:06:29.840]   Mr. Hart?
+[00:06:30.140 --> 00:06:30.320]   Here.
+[00:06:30.560 --> 00:06:31.140]   Ms. Zawant?
+[00:06:31.400 --> 00:06:31.660]   Here.
+[00:06:31.860 --> 00:06:33.160]   And myself, Ms. C. Thank you.
+[00:06:33.880 --> 00:06:34.320]   Thank you.
+[00:06:34.920 --> 00:06:41.620]   For housekeeping issues, I would ask everyone here in the courtroom, I know everybody has a cell phone, please mute it so we don't interrupt those.
+[00:06:41.620 --> 00:06:43.800]   We'll be testifying before the board this evening.
+[00:06:44.660 --> 00:06:52.120]   Also, notifying all of that, this is being televised live on OBTV15, as well as YouTube Live.
+[00:06:52.960 --> 00:06:57.040]   When you speak up here this evening, is there going to be a second microphone, I hope?
+[00:06:58.160 --> 00:06:58.660]   Do we have a?
+[00:07:00.400 --> 00:07:02.860]   Yeah, okay, we could leave that on the table.
+[00:07:03.180 --> 00:07:07.820]   These are directional mics, so please speak directly into them when you testify.
+[00:07:09.100 --> 00:07:09.660]   Thanks.
+[00:07:09.760 --> 00:07:13.080]   We have two applications this evening, board members.
+[00:07:13.180 --> 00:07:15.100]   They both involve fire companies.
+[00:07:16.000 --> 00:07:17.820]   We're going to take them a little out of order.
+[00:07:18.400 --> 00:07:20.380]   So we're going to start with Lawrence Harbors first.
+[00:07:20.480 --> 00:07:26.100]   I'll call that into the record, and then that will be followed up for the final application of the evening by South Elbert Fire Company.
+[00:07:26.760 --> 00:07:36.100]   So without any delay, and I think it sounds like the rains are coming, we'll start with 41-2022Z, Lawrence Harbor Board of Fire Commissioners.
+[00:07:37.000 --> 00:07:41.100]   This is in the EDO 1 zone, block 3.11, lot 3.
+[00:07:41.200 --> 00:07:43.320]   Location is 20 Lawrence Parkway.
+[00:07:43.880 --> 00:07:46.580]   This is signage for an existing firehouse.
+[00:07:46.680 --> 00:07:49.680]   Peter Clouser, Esquire, with the applicant.
+[00:07:50.000 --> 00:07:50.520]   Mr. Clouser.
+[00:07:50.860 --> 00:07:51.820]   Good evening, Mr. Chair.
+[00:07:51.880 --> 00:07:52.180]   Thank you.
+[00:07:52.180 --> 00:07:57.180]   Yes, Peter Clouser with the Firm Hub on behalf of the Lawrence Harbor Board of Fire Commissioners.
+[00:07:57.680 --> 00:08:02.780]   On behalf of my client and myself, I want to thank everyone for coming out on a special meeting so that we can get these done for these guys.
+[00:08:04.340 --> 00:08:14.060]   The Board of Fire Commissioners secured a grant from FEMA in order to be able to construct an LED sign at their existing firehouse.
+[00:08:14.420 --> 00:08:15.840]   There is an existing sign there.
+[00:08:16.900 --> 00:08:20.700]   I can see that VINA has the sign detail up on the screen.
+[00:08:21.260 --> 00:08:22.800]   So that pylon is there.
+[00:08:23.160 --> 00:08:25.920]   The sign will be taken off and replaced with the LED sign.
+[00:08:26.940 --> 00:08:32.880]   And the thrust of the grant is to help membership.
+[00:08:32.880 --> 00:08:38.520]   you know, so get advertisement out there so we can get more volunteers, get more guys and gals to
+[00:08:38.520 --> 00:08:44.140]   participate in the fire department. And then, of course, you're all familiar with it. I spoke with
+[00:08:44.140 --> 00:08:49.860]   Veena earlier. You have a similar sign that you approved for the Cheesequake Firehouse. This one
+[00:08:49.860 --> 00:08:55.080]   is just about the same size. I think it's actually a little bit smaller. Just to get to the point,
+[00:08:55.140 --> 00:08:59.380]   I also talked to Veena. There were some conditions that this board placed on that Cheesequake
+[00:08:59.380 --> 00:09:04.900]   approval we went over some of them today uh veena i think will put those on the record and um you
+[00:09:04.900 --> 00:09:09.780]   know we're i i think i recall from my conversation with her earlier today that all of those make
+[00:09:09.780 --> 00:09:15.460]   sense for us as well so i have glenn here with me he's the president of the board fire commissioners
+[00:09:16.100 --> 00:09:20.340]   so i just said a bunch of things that really don't go into the record i'd like to get glenn
+[00:09:20.340 --> 00:09:25.380]   sworn if he could share with you his relationship as the president and talk to you a little bit about
+[00:09:25.380 --> 00:09:29.620]   the grant and and what we're doing here interesting thank you sir could you please raise your right
+[00:09:29.620 --> 00:09:34.500]   hand you swear or affirm testify truth in this matter before the board can we have your name
+[00:09:34.500 --> 00:09:41.140]   again sir speak right in the mic yes my name is glenn yes my name is glenn perx can you spell your
+[00:09:41.140 --> 00:09:48.820]   last name for us p-e-r-h-a-c-s thank you sir so glenn just share with the board what's your
+[00:09:48.820 --> 00:09:53.540]   relationship to the board of fire commissioners uh i'm the president of board of fire commissioners
+[00:09:53.540 --> 00:09:58.980]   now for the third year i've been a member of the company as well for 20 years now uh the main
+[00:09:58.980 --> 00:10:04.740]   purpose for the sign is we like he said we retained a grant for the monies for this and uh it's to
+[00:10:04.740 --> 00:10:09.620]   retain members get members as well i mean the sign can be used additionally as in the one set
+[00:10:09.620 --> 00:10:15.780]   of paperwork we have that 75 of the sign advertisement has to be for membership to get
+[00:10:15.780 --> 00:10:22.420]   members um other uses we'd like to use it for is uh coordinating with the town is uh amber alerts
+[00:10:22.420 --> 00:10:26.820]   silver alerts as well as emergency things flooding going on in the town different routes to take as
+[00:10:26.820 --> 00:10:31.800]   we are on uh 20 lawrence parkway there it's a good spot to really advertise stuff for that
+[00:10:31.800 --> 00:10:40.800]   now you've engaged a company uh so you're ready to go uh if you have the sign i don't know mr
+[00:10:40.800 --> 00:10:44.960]   chair if this is the right time to bring it up or if we can deal with it after the fact but should
+[00:10:44.960 --> 00:10:51.820]   the board act favorably on the application tonight um is there an opportunity for the fire company to
+[00:10:51.820 --> 00:10:58.600]   start moving forward at their own risk? Or do we need to wait for the resolution to be adopted next
+[00:10:58.600 --> 00:11:02.960]   month? Sometimes we can get a correspondence over to the building department or something so we can
+[00:11:02.960 --> 00:11:07.760]   move forward. I'll let Mr. Dasty answer that. Well, generally speaking, you should wait for
+[00:11:07.760 --> 00:11:13.520]   the resolution. I mean, if the board were to act favorably tonight, we could, I could read a draft
+[00:11:13.520 --> 00:11:20.340]   resolution into the record and formalize it, you know, after the fact to help get you moving.
+[00:11:20.340 --> 00:11:22.420]   That would be, you know, greatly appreciated.
+[00:11:22.420 --> 00:11:23.400]   We would be fine with that.
+[00:11:23.480 --> 00:11:24.420]   We've done it before.
+[00:11:24.980 --> 00:11:26.360]   Should it prevail.
+[00:11:26.640 --> 00:11:30.120]   And on C variances, that's one of the things that the board tries to do,
+[00:11:30.180 --> 00:11:33.480]   so that way the applicant isn't waiting around an extra month to file for their permits.
+[00:11:33.600 --> 00:11:37.280]   Speaking of which, LED signs, as the board knows why we're here, are not permitted.
+[00:11:37.940 --> 00:11:40.640]   So that's a bulk variance relief that we're asking for.
+[00:11:41.560 --> 00:11:48.340]   And then the other variance relief is, I believe the sign is located 15.98 feet from the right-of-way,
+[00:11:48.400 --> 00:11:49.280]   and it's supposed to be 20.
+[00:11:49.280 --> 00:11:52.220]   So it's an existing pylon, so that's an existing condition.
+[00:11:52.740 --> 00:11:55.860]   So that's the other bulk variance relief that we're requesting.
+[00:11:56.680 --> 00:12:01.020]   So I would ask for the board itself to take notice.
+[00:12:01.380 --> 00:12:03.340]   I think you're allowed to do that in certain circumstances.
+[00:12:04.040 --> 00:12:08.620]   The public benefit of such a sign, the public nature of the fire company,
+[00:12:09.140 --> 00:12:13.240]   and that these variances would promote those particular uses.
+[00:12:14.080 --> 00:12:16.480]   Glenn's available to answer any questions that you have.
+[00:12:16.480 --> 00:12:26.020]   I know that Ms. Seawant didn't issue a report, but I believe, you know, I know we spoke earlier about some of the conditions.
+[00:12:26.140 --> 00:12:28.860]   I would think everyone here on the board knows where the fire company is.
+[00:12:28.980 --> 00:12:34.520]   If not, maybe the chief or the head of the fire commissioner could explain where they're located, what the sign is there.
+[00:12:34.640 --> 00:12:35.680]   I'm aware of what it is.
+[00:12:35.680 --> 00:12:35.980]   Sure.
+[00:12:36.340 --> 00:12:38.680]   And it's just going to go on that same file.
+[00:12:38.720 --> 00:12:39.080]   Absolutely.
+[00:12:39.220 --> 00:12:40.420]   Maybe you could just describe a little bit of that.
+[00:12:40.420 --> 00:12:44.880]   Yes, we're located in 20 Lawrence Parkway, which is right down the street from Lisa's Pizza,
+[00:12:45.060 --> 00:12:48.920]   which is adjacent with Route 35, which is a pretty great major road.
+[00:12:50.400 --> 00:12:50.840]   What else is there?
+[00:12:52.100 --> 00:12:52.540]   Ravine.
+[00:12:52.720 --> 00:12:53.760]   You have a static sign there.
+[00:12:53.860 --> 00:12:54.540]   It's close to Ravine.
+[00:12:54.540 --> 00:12:58.020]   The existing sign is an old static sign that just lit up in the background.
+[00:12:58.420 --> 00:13:00.340]   That hasn't been used in years, actually.
+[00:13:00.440 --> 00:13:02.700]   We've been playing stuff, but the lights haven't been used.
+[00:13:03.160 --> 00:13:04.020]   They're so out of date.
+[00:13:04.880 --> 00:13:09.640]   That sign is going to be removed and replaced with a double-sided color LED sign.
+[00:13:10.420 --> 00:13:15.200]   You know, in accordance, whatever they want to different settings for different times.
+[00:13:15.440 --> 00:13:18.100]   It is set up to have dimmable on either side of the sign.
+[00:13:18.200 --> 00:13:24.040]   So if there is an issue, we can turn one side off, dim one side, do whatever we have to do to make an accordance with you.
+[00:13:24.380 --> 00:13:24.700]   Okay.
+[00:13:25.420 --> 00:13:27.640]   You have any witnesses you're going to put on?
+[00:13:28.080 --> 00:13:28.600]   Only glad.
+[00:13:28.600 --> 00:13:33.040]   Let me go to the board and see if they may have questions about the sign itself.
+[00:13:33.320 --> 00:13:33.600]   Thank you.
+[00:13:33.600 --> 00:13:34.380]   I'll start on my left.
+[00:13:34.460 --> 00:13:35.420]   Mr. Scogno, anything?
+[00:13:37.820 --> 00:13:38.380]   Excuse me.
+[00:13:38.740 --> 00:13:42.440]   I'm wondering if three feet is big enough.
+[00:13:42.700 --> 00:13:47.080]   I mean, sometimes you see these signs on the road and you can barely make it out.
+[00:13:48.720 --> 00:13:51.880]   I was just wondering, it's a total of five feet, right?
+[00:13:51.980 --> 00:13:54.700]   And two feet of it is your name, the fire department.
+[00:13:55.700 --> 00:13:58.420]   And three feet of it is the visual.
+[00:13:58.860 --> 00:14:03.920]   So I'm just wondering maybe it should be four feet and not three feet.
+[00:14:05.520 --> 00:14:10.180]   Yeah, when we originally looked at the sign for the distance and how close we are to the road,
+[00:14:10.280 --> 00:14:14.480]   that's what the sign company suggested, the three of them actually that we had quotes for.
+[00:14:15.140 --> 00:14:20.040]   But they said the three and it's seven foot wide was pretty accurate to sign for it, you know.
+[00:14:20.440 --> 00:14:20.720]   Okay.
+[00:14:21.760 --> 00:14:23.300]   Mr. Watts, what's your feeling?
+[00:14:24.300 --> 00:14:31.980]   The proposed sign is consistent with what the zoning board had approved for the Cheesequake Fire Commission as well.
+[00:14:33.120 --> 00:14:38.240]   The sign is compliant based on the townships code now
+[00:14:38.940 --> 00:14:44.480]   In terms of the variances that are sought. I mean as a planner. I would
+[00:14:45.600 --> 00:14:48.200]   Put on record the positive and the negative
+[00:14:48.720 --> 00:15:00.880]   Criterias to address that it furthers the intent and the purpose of the municipal land use law purpose a because it relates to public health safety and
+[00:15:02.580 --> 00:15:07.840]   Since the sign is existing, it's not like it's going to be a new sign.
+[00:15:07.940 --> 00:15:13.940]   It's not going to be closer to the curb than what it is currently.
+[00:15:14.340 --> 00:15:16.400]   So there are no negative impacts.
+[00:15:16.400 --> 00:15:20.480]   So I would not have any issues with the sign.
+[00:15:20.600 --> 00:15:28.660]   I would just recommend that should the board act favorably, we have the same conditions that we had with Cheesequake Fire Commission,
+[00:15:28.840 --> 00:15:34.660]   especially because fast-moving signs or blinking signs are not permitted.
+[00:15:35.360 --> 00:15:40.080]   So on record, and I know Mr. Clauser and I had gone over the conditions,
+[00:15:40.080 --> 00:15:43.800]   and I didn't get a chance to speak to Mr. Dasty,
+[00:15:44.060 --> 00:15:49.980]   but one of the conditions was that the text shall not change more frequently than 30-second interval,
+[00:15:50.140 --> 00:15:53.080]   which I think is acceptable to the commission.
+[00:15:54.180 --> 00:16:00.900]   the other conditions were one that the construction be completed within one year of the issuance of
+[00:16:00.900 --> 00:16:06.260]   the building permit this sign shall conform with what was presented to us tonight
+[00:16:07.540 --> 00:16:14.740]   the message center shall not flash scroll crawl blink or dazzle no commercial advertisement
+[00:16:15.620 --> 00:16:20.580]   the message board is double-sided and the same message will appear on both sides
+[00:16:21.140 --> 00:16:28.160]   And the sign, and I know this one, the last condition, is something that Peter wanted to add on to this condition.
+[00:16:28.920 --> 00:16:38.060]   What we had is the sign will include important public messages, such as amber silver alerts and general public services at the request of the township.
+[00:16:38.120 --> 00:16:44.560]   But based on the grant that was given to the fire commission, there was an additional requirement, correct?
+[00:16:44.560 --> 00:16:51.520]   I think it's that condition, which you just read, with the understanding that 75% of the sign time must be utilized for recruitment.
+[00:16:52.920 --> 00:16:55.120]   So I think that covers it all.
+[00:16:55.800 --> 00:16:57.960]   That was the exact same that we did in Cheesecake, right?
+[00:17:04.700 --> 00:17:13.720]   But having said that, I don't believe the proposed sign will have any detriments to the zone plan or the master plan.
+[00:17:13.720 --> 00:17:21.280]   and it is consistent otherwise with the township's requirement for signage in commercial zones.
+[00:17:21.700 --> 00:17:23.060]   So I would support the sign.
+[00:17:23.260 --> 00:17:26.960]   And Mr. Klauser, that's perfectly okay with your client, right?
+[00:17:26.960 --> 00:17:32.280]   Yes, I went over those conditions with the board beforehand with Glenn, and we're fine with that.
+[00:17:32.460 --> 00:17:33.140]   It all makes sense.
+[00:17:33.540 --> 00:17:33.800]   Okay.
+[00:17:34.160 --> 00:17:35.960]   Let me just see if anybody else has any questions.
+[00:17:36.040 --> 00:17:36.540]   Mr. Stoner?
+[00:17:37.220 --> 00:17:38.240]   Yeah, I have one question.
+[00:17:38.240 --> 00:17:46.920]   um you said 75 percent it's for members right the board so what makes up the other 25 percent
+[00:17:46.920 --> 00:17:52.600]   uh the other 25 percent could be stuff that's going on in town stuff at the firehouse some
+[00:17:52.600 --> 00:17:57.900]   stuff we put over you know uh check your smoke alarm stuff like that okay i thought maybe that'd
+[00:17:57.900 --> 00:18:03.520]   be part of the billboard no uh what check your smoke alarm yeah it'll run it'll go that'll be
+[00:18:03.520 --> 00:18:04.900]   put across as a message as well.
+[00:18:05.960 --> 00:18:08.580]   And what color is the lights?
+[00:18:09.180 --> 00:18:09.960]   Full color.
+[00:18:10.680 --> 00:18:12.040]   Okay. All right. Thank you.
+[00:18:12.760 --> 00:18:13.800]   Mr. Conner, anything?
+[00:18:15.620 --> 00:18:16.380]   Ms. Andrews?
+[00:18:17.200 --> 00:18:18.200]   Mr. Dasty, anything?
+[00:18:19.660 --> 00:18:20.280]   No, sir.
+[00:18:20.420 --> 00:18:22.440]   I have nothing else. Again,
+[00:18:22.620 --> 00:18:24.520]   we did this, and I think everybody here
+[00:18:24.520 --> 00:18:26.040]   on this board was there, I believe,
+[00:18:26.280 --> 00:18:27.880]   for the one we put up,
+[00:18:28.200 --> 00:18:30.500]   one we allowed for a cheesequake
+[00:18:30.500 --> 00:18:31.500]   on Route 34.
+[00:18:32.180 --> 00:18:38.280]   So if it's everything's going to be the same, I don't have an issue, and I don't think anybody on the board has an issue.
+[00:18:39.720 --> 00:18:40.980]   That's the extent.
+[00:18:40.980 --> 00:18:41.820]   I have nothing further.
+[00:18:42.420 --> 00:18:44.240]   Obviously, I have to open up a public portion.
+[00:18:45.640 --> 00:18:46.540]   I'll do that now.
+[00:18:46.640 --> 00:18:49.360]   This is a matter 41-2022Z.
+[00:18:49.940 --> 00:18:52.880]   This is the Lawrence Harbor Firehouse.
+[00:18:53.480 --> 00:19:00.680]   The applicant is the Board of Commissioners for a LED sign in the front to replace the static sign that they have there now.
+[00:19:01.240 --> 00:19:03.940]   Is there anyone here in the room that wants to be heard on this matter?
+[00:19:04.340 --> 00:19:05.720]   Please come forward or stand.
+[00:19:08.000 --> 00:19:08.740]   No one has.
+[00:19:08.800 --> 00:19:09.800]   I'll close the public portion.
+[00:19:09.920 --> 00:19:10.620]   Final comments, sir?
+[00:19:11.260 --> 00:19:11.660]   None.
+[00:19:11.860 --> 00:19:12.960]   Again, thank you.
+[00:19:13.120 --> 00:19:14.140]   Thanks for your inquiries.
+[00:19:14.380 --> 00:19:16.580]   And I would ask that the board act favorably on the application.
+[00:19:16.760 --> 00:19:20.580]   And anything we can do to get it moving a little quicker for them, they're ready to go.
+[00:19:21.040 --> 00:19:28.100]   Yeah, I know that volunteerism has taken a back seat over the last few years, probably for the wrong reasons.
+[00:19:28.560 --> 00:19:36.700]   But nonetheless, we do need health and safety, and we certainly need the fire department here to protect our citizenry as well as our police.
+[00:19:37.860 --> 00:19:45.520]   So this can only benefit the town, and I can only hope that it brings more recruitment to you should the vote prevail.
+[00:19:46.100 --> 00:19:47.900]   Other than that, I'll call for a vote.
+[00:19:48.020 --> 00:19:48.420]   Please do.
+[00:19:49.460 --> 00:19:54.380]   This is for C-variants, Mr. Dasty, for LED, not permitted.
+[00:19:54.980 --> 00:19:59.960]   For LED, Mr. Chairman, there are certain conditions of approval that Ms. Sawant's already placed on the record
+[00:19:59.960 --> 00:20:03.440]   that the construction will be completed within one year of the issuance of a building permit.
+[00:20:03.980 --> 00:20:08.660]   The signs will conform to the plans submitted here in support of the application.
+[00:20:09.160 --> 00:20:12.660]   The text and the sign will not change more frequently than every 30 seconds.
+[00:20:13.360 --> 00:20:20.660]   The message center shall not flash, scroll, crawl, blink, or dazzle.
+[00:20:21.840 --> 00:20:23.460]   No commercial advertising.
+[00:20:23.660 --> 00:20:27.120]   The message board is double-sided, and the same message will appear on both sides.
+[00:20:27.120 --> 00:20:36.640]   The sign will include important public messages, such as amber alerts, silver alerts, general public services, as requested by the township.
+[00:20:37.520 --> 00:20:49.060]   75% of the messages will be devoted to membership drives for the board or the fire department, as per the FEMA grant that was received.
+[00:20:50.260 --> 00:20:54.400]   and I do believe those would be all of the conditions.
+[00:20:54.640 --> 00:20:55.700]   Isn't the sign in the right-of-way?
+[00:20:55.860 --> 00:20:57.540]   You need variance for the right-of-way.
+[00:20:57.540 --> 00:21:00.520]   Yeah, one of the other variances also, excuse me,
+[00:21:00.580 --> 00:21:04.160]   is that it's currently, it's an existing condition.
+[00:21:04.360 --> 00:21:07.360]   It's 15.49 feet from the edge of the pavement
+[00:21:07.360 --> 00:21:09.100]   where 20 feet is required.
+[00:21:09.540 --> 00:21:11.320]   And everybody understands that right on the board?
+[00:21:11.800 --> 00:21:15.840]   Existing condition, it's the sign there right now as it is.
+[00:21:16.080 --> 00:21:16.280]   Right.
+[00:21:16.460 --> 00:21:17.100]   Where the poll is.
+[00:21:17.100 --> 00:21:20.240]   Well, certainly the positive and negative criteria were met.
+[00:21:20.260 --> 00:21:23.180]   There seems to be no negative criteria, and it can only be beneficial.
+[00:21:24.260 --> 00:21:26.420]   Is someone in favor of moving this for the C variant?
+[00:21:26.800 --> 00:21:27.720]   Motion to approve.
+[00:21:27.840 --> 00:21:28.040]   Connor?
+[00:21:28.260 --> 00:21:28.880]   Is there a second?
+[00:21:29.120 --> 00:21:29.520]   Second.
+[00:21:29.780 --> 00:21:30.080]   Stoner?
+[00:21:30.580 --> 00:21:31.360]   Mr. Stoner seconds.
+[00:21:31.480 --> 00:21:31.960]   Roll call, please.
+[00:21:32.300 --> 00:21:32.860]   Mr. Connor?
+[00:21:33.240 --> 00:21:33.500]   Yes.
+[00:21:33.880 --> 00:21:34.500]   Mr. Stoner?
+[00:21:34.800 --> 00:21:35.100]   Yes.
+[00:21:35.580 --> 00:21:36.280]   Mr. Scogno?
+[00:21:36.440 --> 00:21:36.720]   Yes.
+[00:21:37.180 --> 00:21:38.020]   Ms. Andrews?
+[00:21:38.140 --> 00:21:38.440]   Yes.
+[00:21:38.840 --> 00:21:39.480]   Chairman Sullivan?
+[00:21:39.760 --> 00:21:40.040]   Yes.
+[00:21:40.380 --> 00:21:41.080]   Thank you very much.
+[00:21:41.200 --> 00:21:42.420]   Once again, good luck on that.
+[00:21:42.480 --> 00:21:44.880]   And without volunteers, we can't exist.
+[00:21:45.160 --> 00:21:48.220]   So thank you guys for all that you do for the community.
+[00:21:48.680 --> 00:21:49.220]   Thank you for your time.
+[00:21:49.220 --> 00:21:50.220]   Thank you very much.
+[00:21:50.260 --> 00:22:10.940]   all right we'll move right to our next application uh that is 15-2022 z south old bridge volunteer
+[00:22:10.940 --> 00:22:20.140]   fire company inc this is an ed01 as well this is block 18081 lot 200 201 202 203 204 and 205
+[00:22:20.940 --> 00:22:26.140]   located 958 english town road this is for an addition to an existing firehouse requiring
+[00:22:26.140 --> 00:22:32.780]   a major preliminary and final site plan with cnd variants garrad pape esquire representing the
+[00:22:32.780 --> 00:22:40.780]   applicant mr pape
+[00:22:40.940 --> 00:22:48.860]   how's this there we go much better good evening mr. chair board members board professionals
+[00:22:48.860 --> 00:22:54.820]   my name is jared pape i'm an attorney with the law firm of heilburn pape and here appearing on
+[00:22:54.820 --> 00:23:01.680]   behalf of the south old bridge volunteer fire company before we begin this the presentation
+[00:23:01.680 --> 00:23:07.020]   i'd like to ask the board attorney to confirm that the proofs of the legal notice that we
+[00:23:07.020 --> 00:23:10.740]   provided was adequate to provide this board with jurisdiction this evening.
+[00:23:10.740 --> 00:23:17.200]   Yes, Mr. Pate, but we discussed this earlier. The legal notice was submitted, sets forth
+[00:23:17.200 --> 00:23:21.140]   the variances. I do understand that there was a typographical error with regard to the
+[00:23:21.140 --> 00:23:26.740]   zone, because the zone has changed, but it's the same property address, same lot and block.
+[00:23:26.740 --> 00:23:30.500]   Notice went out, as you indicated, to everybody within 200 feet. So the board has jurisdiction
+[00:23:30.500 --> 00:23:36.220]   to the application, sir. Thank you. Just would like to begin with a brief overview.
+[00:23:36.220 --> 00:23:47.760]   So the applicant is seeking site plan approval and use variance relief in connection with a proposed addition to the fire station located at 958 English Town Road in Old Bridge.
+[00:23:48.260 --> 00:23:57.480]   The goal is to create a modern facility to allow the fire company to continue to offer its services to the community as it has for decades.
+[00:23:58.100 --> 00:24:03.500]   As you'll hear in testimony, one of the main reasons for the variance relief
+[00:24:03.500 --> 00:24:07.860]   is to accommodate new, larger apparatus fire trucks
+[00:24:07.860 --> 00:24:13.640]   that currently don't fit into the bays of the facility.
+[00:24:14.260 --> 00:24:16.060]   We have several witnesses this evening.
+[00:24:16.840 --> 00:24:19.720]   Lorelei Totten is the applicant's professional engineer.
+[00:24:20.400 --> 00:24:23.760]   Patricia Miziak-Peters is the applicant's architect.
+[00:24:24.400 --> 00:24:26.880]   James Higgins is the applicant's professional planner.
+[00:24:27.600 --> 00:24:29.640]   And Dennis Cahill is available.
+[00:24:29.760 --> 00:24:32.660]   I do not plan to call him for direct testimony, but he is available.
+[00:24:32.820 --> 00:24:37.400]   He is the current president of the South Old Bridge Volunteer Fire Company,
+[00:24:37.940 --> 00:24:41.720]   so he's available to address any specific questions in case there are any.
+[00:24:42.720 --> 00:24:47.300]   With that as a brief introduction, if we could move to our first witness,
+[00:24:47.300 --> 00:24:50.780]   which would be Ms. Totten, who is setting up her exhibits.
+[00:24:53.040 --> 00:24:54.500]   Do I have a seat, ma'am?
+[00:24:55.720 --> 00:24:56.200]   Okay.
+[00:24:57.000 --> 00:24:58.560]   That's fine.
+[00:24:59.000 --> 00:25:01.080]   I know what you mean.
+[00:25:18.800 --> 00:25:19.660]   That's a good point.
+[00:25:20.220 --> 00:25:22.740]   Mr. Pape, there's no court reporter here.
+[00:25:22.800 --> 00:25:24.700]   We understand that the meeting is recorded,
+[00:25:24.880 --> 00:25:25.960]   so if you need a transcript,
+[00:25:26.160 --> 00:25:28.340]   You could order a copy of the CD and go from there.
+[00:25:28.500 --> 00:25:29.260]   Understood, yes.
+[00:25:29.820 --> 00:25:30.180]   Thank you.
+[00:25:30.500 --> 00:25:31.720]   Ma'am, can you raise your right?
+[00:25:31.740 --> 00:25:33.620]   I can waive your right to have a court reporter here, correct?
+[00:25:33.940 --> 00:25:34.240]   Correct.
+[00:25:34.480 --> 00:25:34.620]   Yes.
+[00:25:35.620 --> 00:25:38.160]   Do you swear or affirm to testify truth in this matter before the board?
+[00:25:38.500 --> 00:25:38.860]   I do.
+[00:25:39.040 --> 00:25:40.960]   Can we have your name for the record, please, ma'am?
+[00:25:41.380 --> 00:25:44.800]   Lorelei Totten, T-S-N-T-O-M-O-T-T-E-N,
+[00:25:45.320 --> 00:25:49.240]   Crest Engineering Associates, Millstone Township, New Jersey.
+[00:25:52.740 --> 00:25:53.960]   Thank you, ma'am.
+[00:25:54.360 --> 00:25:56.200]   Ms. Totten has testified before this board.
+[00:25:56.300 --> 00:25:57.040]   I'm familiar with her.
+[00:25:57.140 --> 00:25:59.620]   I think most of the board members would be.
+[00:26:02.820 --> 00:26:03.600]   We can.
+[00:26:05.860 --> 00:26:07.600]   Mr. Pippe, we'll accept her credentials.
+[00:26:08.380 --> 00:26:08.860]   Thank you.
+[00:26:09.420 --> 00:26:11.940]   For those watching at home, how long have you been licensed?
+[00:26:12.460 --> 00:26:14.300]   I've been licensed since 1983.
+[00:26:14.780 --> 00:26:15.560]   Thank you very much.
+[00:26:16.820 --> 00:26:21.160]   Ms. Totten, if you could begin just by identifying the location of the site
+[00:26:21.160 --> 00:26:23.900]   and describing the characteristics of the site.
+[00:26:24.360 --> 00:26:26.820]   - Yes, I have two exhibits here
+[00:26:26.820 --> 00:26:30.000]   that were not submitted to the board previously.
+[00:26:30.000 --> 00:26:31.960]   Do they need to be marked?
+[00:26:31.960 --> 00:26:34.640]   - You were saying that they were not submitted previously?
+[00:26:34.640 --> 00:26:38.440]   - The aerial, aerial view and the rendering on the aerial.
+[00:26:39.700 --> 00:26:43.020]   - Okay, then we can mark those as A1 and A2.
+[00:26:43.020 --> 00:26:44.680]   - Okay, thank you.
+[00:26:44.680 --> 00:26:46.440]   - So A1 is?
+[00:26:46.440 --> 00:26:51.440]   - It's an aerial display dated 10, 14, 22.
+[00:26:52.700 --> 00:26:53.080]   Thank you.
+[00:26:54.540 --> 00:26:57.740]   And this is A1, I assume?
+[00:26:58.140 --> 00:26:58.640]   Yes, ma'am.
+[00:26:59.100 --> 00:27:00.300]   Thank you so much.
+[00:27:01.520 --> 00:27:09.920]   And A2 is called Site Display, and it is also dated 10-14-22.
+[00:27:10.920 --> 00:27:11.660]   Thank you.
+[00:27:17.020 --> 00:27:43.360]   Okay, so the site is known as multiple lots, 200, 201, 202, 203, 204, 205, also known as 205.11 in Block 18081 in Ulbridge Township, New Jersey, located with frontage on Ulbridge, English Town Road, as well as Appleby Avenue.
+[00:27:43.360 --> 00:27:54.400]   The lot size is 0.43 acres, and all but 17% of it is covered by either pavement or building.
+[00:27:54.940 --> 00:27:58.000]   The building is located kind of in the middle of the site.
+[00:27:59.360 --> 00:28:06.200]   There's no definition, for the most part, between the driveways and Old Bridge,
+[00:28:06.640 --> 00:28:11.940]   English Town Road because of the need for a very wide exit for all the emergency vehicles,
+[00:28:11.940 --> 00:28:14.800]   as well as along Appleby.
+[00:28:14.800 --> 00:28:19.800]   I understand that the firehouse used to actually let out onto Appleby years ago.
+[00:28:20.500 --> 00:28:26.800]   There is a lawn area in the corner of Appleby Avenue and Old Bridge.
+[00:28:27.140 --> 00:28:32.180]   There is also a lawn area with a large tree in the rear of the property.
+[00:28:32.980 --> 00:28:39.400]   There is a small shed that contains snowblowers and salt and things of that nature.
+[00:28:40.740 --> 00:28:49.520]   And there's a staircase that goes up to the second floor on the north side of the property adjacent to a retaining wall.
+[00:28:49.520 --> 00:28:55.300]   And on the other side is an automotive shop of some sort.
+[00:28:56.300 --> 00:29:00.560]   The area on the north side is paved.
+[00:29:02.020 --> 00:29:08.240]   The property slopes generally to Old Bridge Turnpike and to Appleby Avenue.
+[00:29:09.260 --> 00:29:20.160]   There's a low spot near part of the building that protrudes out from the main portion in the back where there's an entrance, and water gets trapped in that area.
+[00:29:21.180 --> 00:29:27.480]   Some of the downspouts from the building run over the land into the parking lot currently.
+[00:29:28.720 --> 00:29:34.640]   So most of the changes to the site relate to the building itself, as this is an addition to the building.
+[00:29:34.640 --> 00:29:37.780]   And those changes will be covered by the applicant's architect.
+[00:29:38.420 --> 00:29:49.380]   But in terms of the elements of the site plan, Lorelai, if you could just identify the various elements of the site plan, including the parking, drainage, lighting, landscaping.
+[00:29:49.380 --> 00:29:57.620]   I know there's not too many changes to what's existing, with the exception, I think, of some improvements to drainage, but you could cover those items.
+[00:29:58.420 --> 00:29:58.680]   Yes.
+[00:29:59.200 --> 00:30:07.500]   Currently, in the front of the, well, the Appleby Avenue frontage of the site, it's all pavement.
+[00:30:07.800 --> 00:30:10.060]   There's no delineated parking spaces.
+[00:30:10.660 --> 00:30:15.020]   There are two doors into the facility as well as a gate into the rear yard
+[00:30:15.020 --> 00:30:18.960]   and the stone, I'm sorry, the frame shed.
+[00:30:19.600 --> 00:30:23.240]   So the firefighters currently, when they come to the building,
+[00:30:23.240 --> 00:30:27.420]   they park in a manner that they can get out of their vehicles
+[00:30:27.420 --> 00:30:29.960]   and they go in through one of the doors.
+[00:30:30.320 --> 00:30:33.880]   There's a changing room inside and they open their garage doors
+[00:30:33.880 --> 00:30:38.560]   and take off to rescue and save and protect us.
+[00:30:40.140 --> 00:30:44.260]   And so that is going to remain pretty much the same.
+[00:30:45.220 --> 00:30:54.100]   You can't put any parking, obviously, on the Old Bridge Road side of the project
+[00:30:54.100 --> 00:30:56.680]   because the emergency vehicles have to leave there.
+[00:30:56.760 --> 00:30:58.220]   There's room for four in there.
+[00:30:58.220 --> 00:31:06.300]   The reason, as you'll hear later, for needing this 20-foot long, it's kind of showed in red on my plan, extension,
+[00:31:06.740 --> 00:31:12.820]   is to allow the larger ladder trucks to fit into the garage.
+[00:31:13.320 --> 00:31:18.860]   I'm sure you're all aware that the trucks, the engines and the trucks have gotten bigger over the years.
+[00:31:19.220 --> 00:31:25.700]   It used to be that the firemen used to be able to hang on the outside and go, and then the firemen had to be inside.
+[00:31:25.700 --> 00:31:29.940]   Then the firemen needed to be inside in all of their protective gear.
+[00:31:30.340 --> 00:31:33.360]   And the ladders got bigger and longer as the development got bigger.
+[00:31:33.520 --> 00:31:39.420]   So the trucks are bigger, and they need to have room for their trucks inside.
+[00:31:39.720 --> 00:31:41.920]   That's part of the reason for the improvements.
+[00:31:42.160 --> 00:31:49.340]   And the other part is to have space for the members to do the non-firefighting things that they need to do,
+[00:31:49.400 --> 00:31:50.940]   which will be described subsequently.
+[00:31:51.180 --> 00:32:00.140]   So the proposal consists of extending the building out and putting a partial second floor on adjacent to the existing second floor.
+[00:32:00.340 --> 00:32:06.980]   It also involves repairing and replacing the staircase to the second floor to provide adequate access.
+[00:32:07.520 --> 00:32:13.980]   So underneath this landing to the staircase is some utilities.
+[00:32:14.680 --> 00:32:19.320]   There's a sanitary sewer back there as well as water, and it's a low spot.
+[00:32:19.320 --> 00:32:29.320]   So what we've tried to do with this improvement is to create a swale along the side and bring the water that falls on the ground out to the front.
+[00:32:29.960 --> 00:32:37.400]   So we're taking up the pavement that's along that area, removing some curb, and bringing it out to the road.
+[00:32:37.640 --> 00:32:49.140]   So while the plans do say that the future landscaping will be 0.17, it's going to be ever so slightly greater than that by a few square feet.
+[00:32:49.320 --> 00:33:07.320]   So, the other improvements going to be is there's going to be a new roof put on the facility and we've planned the roof gutters to be able to pick them up around the edges and bring them out to a storm sewer in the middle of Appleby.
+[00:33:07.320 --> 00:33:14.180]   Appleby. Now the engineer suggested maybe we try to tie back into an inlet that's back at the back
+[00:33:14.180 --> 00:33:20.240]   corner on Appleby and I would be very happy to work with that because if we can save the firefighters
+[00:33:20.240 --> 00:33:26.940]   some cost that's the best way to go. So we'll be picking up the roof drains so that they don't
+[00:33:26.940 --> 00:33:33.660]   drain onto the pavement and create additional potential for icing in the back. They do go into
+[00:33:33.660 --> 00:33:42.220]   the lawn area to give because there is a lawn area back there so substantially very little changes we
+[00:33:42.220 --> 00:33:47.860]   have to do a little bit of repaving across the front in order to tie the new building into the
+[00:33:47.860 --> 00:33:55.520]   ground that's that's really the substantial changes to the site there there's a comment
+[00:33:55.520 --> 00:34:02.720]   about the dumpster that's actually not on the property to bring it and to bring it out of the
+[00:34:02.720 --> 00:34:09.880]   front yard would mean we'd have to bring it behind the edge of the building and I don't believe that
+[00:34:09.880 --> 00:34:18.080]   that is very easily possible. We did discuss that it could be located in front of the frame shed
+[00:34:18.080 --> 00:34:23.660]   building because we don't have any parking there so they can get in the doors and there's room to
+[00:34:23.660 --> 00:34:32.080]   put it there. Maybe put a painted box on the ground so that you know it knows the people who
+[00:34:32.080 --> 00:34:36.160]   moving it know where to put it back because if you have
+[00:34:36.160 --> 00:34:40.080]   worked with very many dumpster enclosures, those guys come
+[00:34:40.080 --> 00:34:44.260]   to dump them. They don't even close the gates on the enclosures
+[00:34:44.260 --> 00:34:48.220]   let alone sometimes get the dumpsters back in the enclosures.
+[00:34:48.220 --> 00:34:52.220]   So if we tell them where to put it, then hopefully
+[00:34:52.220 --> 00:34:56.140]   it will stay there instead of migrating slowly down to the utility
+[00:34:56.140 --> 00:34:59.680]   pole. And that's really
+[00:34:59.680 --> 00:35:06.040]   the facts of the site plan itself I have nothing further of Miss Totten she's
+[00:35:06.040 --> 00:35:11.780]   available to the board members or or miss swan for any questions or comments
+[00:35:11.780 --> 00:35:19.180]   I know we had a couple of comments about parking the spaces that are
+[00:35:19.180 --> 00:35:25.240]   delineated on the side and one of the recommendation was to remove that first
+[00:35:25.240 --> 00:35:31.480]   parking stall which is beyond the proposed building line so that and the
+[00:35:31.480 --> 00:35:38.260]   purpose of that is you will get a clear 12-foot driveway aisle net between the
+[00:35:38.260 --> 00:35:43.960]   curb and the first stall if we do so and I know you're asking for a parking
+[00:35:43.960 --> 00:35:50.500]   variance but I think we have done some study of the historic imagery at no given
+[00:35:50.500 --> 00:35:55.840]   time were there more than three to four cars parked there so although a parking
+[00:35:55.840 --> 00:35:59.980]   variance is technically required we will support that but I think it would be
+[00:35:59.980 --> 00:36:05.200]   best to eliminate that first stall as well as the last single stall which is
+[00:36:05.200 --> 00:36:10.120]   in the corner because if you look at the right of way there is a fire hydrant
+[00:36:10.120 --> 00:36:15.460]   right there and then the utility pole so you should you can keep that as under
+[00:36:15.460 --> 00:36:19.840]   linear view stage could you just add those existing lights you don't need to
+[00:36:19.840 --> 00:36:24.340]   do an entire lighting analysis it's just that show the location of the existing
+[00:36:24.340 --> 00:36:32.340]   lights and then the monument of the fighter firefighters it's an accessory
+[00:36:32.340 --> 00:36:38.000]   within the front yard our ordinance requires that accessory structures be
+[00:36:38.000 --> 00:36:43.220]   either within the side yard or the rear yard now because of the addition the
+[00:36:43.220 --> 00:36:51.380]   monument will be moved further to closer to the curb but I think we can support
+[00:36:51.380 --> 00:36:55.440]   that because that's the best location for it otherwise it's going to impede
+[00:36:55.440 --> 00:37:05.180]   the site circulation next trash we talked about there was a comment about
+[00:37:05.180 --> 00:37:11.600]   the comment about the curb radii that the site plan doesn't show that so
+[00:37:11.600 --> 00:37:17.020]   So during compliance plans, we would want to see that existing curb radii.
+[00:37:17.640 --> 00:37:19.020]   Absolutely, we can add that.
+[00:37:19.020 --> 00:37:26.380]   And just for the board's knowledge, the addition is proposed on an already improved area.
+[00:37:26.600 --> 00:37:31.660]   So it's not going to exasperate the existing impervious coverage.
+[00:37:32.160 --> 00:37:36.040]   And that's why the stormwater management rules do not apply.
+[00:37:36.140 --> 00:37:40.660]   They don't have to really do anything about stormwater management in this case.
+[00:37:41.280 --> 00:37:50.740]   we talked about the drain and connecting it to the neighboring properties and let I think that will be a huge cost saving for the fire commission.
+[00:37:50.740 --> 00:37:57.140]   So I think we should look into that. And apart from that, I think we are good.
+[00:37:57.240 --> 00:38:06.060]   We covered everything in terms of variances, the location of the trash receptacle.
+[00:38:06.240 --> 00:38:19.360]   I would suggest just ask for a variance, and then we can work out the location because you don't want to come back to the board if, for some reason, you're not able to avoid being in the front yard or the rear yard.
+[00:38:19.360 --> 00:38:26.860]   Our effort should be to, you know, screen it or not have it in the front yard, but I would suggest ask for that variance.
+[00:38:27.340 --> 00:38:30.460]   So the loading space, it's an existing nonconformity.
+[00:38:30.600 --> 00:38:34.880]   The site does not have currently any loading space, and we are okay with that.
+[00:38:35.280 --> 00:38:43.620]   The parking, as I said, and in my memo, I have even indicated that we looked at the historic imagery for a couple of years.
+[00:38:43.620 --> 00:38:48.700]   There have never been more than three or four cars parked, so I would support the parking variance.
+[00:38:49.980 --> 00:38:54.960]   And the monument to the firefighters, it triggers two variances.
+[00:38:55.200 --> 00:39:00.640]   One, that it is within the front yard, and second is the side yard setback variance.
+[00:39:00.840 --> 00:39:02.980]   It's closer than 25 feet.
+[00:39:02.980 --> 00:39:11.660]   In terms of waivers, the first two, accessible space and location of the driveway, are existing conditions.
+[00:39:12.080 --> 00:39:20.380]   The third one, I believe we will be eliminating that if we remove that single parking space closer to the property line.
+[00:39:20.440 --> 00:39:23.220]   So you would not need that waiver anymore.
+[00:39:23.780 --> 00:39:25.340]   And that's pretty much it.
+[00:39:26.620 --> 00:39:34.120]   When you move the monument, is the utility issue, that phone company box there, going to have any problem?
+[00:39:34.500 --> 00:39:36.360]   No, I don't believe so. It does not impact.
+[00:39:37.720 --> 00:39:39.780]   Anything else, Ms. Sawant?
+[00:39:40.620 --> 00:39:43.000]   I'll bring it back to you, Mr. Payton.
+[00:39:43.120 --> 00:39:43.380]   Thanks.
+[00:39:44.000 --> 00:39:45.800]   I have nothing further of Ms. Totten.
+[00:39:46.040 --> 00:39:54.080]   If acceptable at this time, we'll turn it over to Patricia Misiak-Peters, the applicant's architect.
+[00:39:55.020 --> 00:39:56.780]   We could have her sworn in, please.
+[00:40:09.360 --> 00:40:09.940]   Yes, ma'am.
+[00:40:10.180 --> 00:40:10.940]   Can you raise your hand, please?
+[00:40:10.980 --> 00:40:14.700]   Do you swear for him to testify to this matter before the board?
+[00:40:14.960 --> 00:40:15.240]   I do.
+[00:40:15.580 --> 00:40:15.920]   Thank you.
+[00:40:15.960 --> 00:40:16.940]   And can we have your name, please?
+[00:40:17.200 --> 00:40:23.240]   Patricia Mijak-Peters, M-I-S-Y-A-K-hyphen-P-E-T-E-R-S.
+[00:40:24.240 --> 00:40:24.660]   Thank you.
+[00:40:25.020 --> 00:40:31.060]   Could you please identify your professional and educational credentials for the board?
+[00:40:31.480 --> 00:40:33.260]   I am a New Jersey licensed architect.
+[00:40:33.540 --> 00:40:36.120]   I have been licensed by the state of New Jersey since 1997.
+[00:40:37.640 --> 00:40:40.660]   You've testified before boards before, I'm sure.
+[00:40:40.920 --> 00:40:41.320]   I have.
+[00:40:41.520 --> 00:40:45.400]   In fact, I have testified before this board for the Cheesequake Fire Department.
+[00:40:45.820 --> 00:40:46.020]   Okay.
+[00:40:47.120 --> 00:40:47.940]   We accept your credentials.
+[00:40:48.200 --> 00:40:48.580]   Thank you.
+[00:40:49.740 --> 00:40:52.500]   Are we able to pull up her exhibit?
+[00:40:52.500 --> 00:40:53.760]   I know you brought exhibits.
+[00:40:54.620 --> 00:40:59.780]   Is it would it be possible to pull up the I think there were floor plans and elevations
+[00:41:04.240 --> 00:41:06.660]   Sure you want to begin on the floor plans
+[00:41:12.460 --> 00:41:16.960]   It's talking in one direction. It's directional yep
+[00:41:20.180 --> 00:41:26.000]   Begin just by identity reviewing for the board the the floor plans and identifying the
+[00:41:26.660 --> 00:41:30.220]   Increase in square footage and it's kind of an overview of what's being proposed
+[00:41:30.860 --> 00:41:31.860]   Okay
+[00:41:31.860 --> 00:41:36.260]   For the first floor plan the majority of the first floor remains as exists
+[00:41:36.260 --> 00:41:42.220]   We are adding an additional 20 feet out the front of the building that faces
+[00:41:42.800 --> 00:41:50.020]   The main thoroughfare that is to increase the that is to give us the increase that we need for the new fire trucks
+[00:41:50.180 --> 00:41:57.800]   the existing square footage of the first floor of the building is now 4,302 feet we are proposing
+[00:41:57.800 --> 00:42:07.560]   an increase of 1,853 square feet so on the first floor we will have a total of 6,155 square feet
+[00:42:07.560 --> 00:42:15.260]   the bays are in the front there are four bays we have an emergency egress stair that will
+[00:42:15.260 --> 00:42:20.700]   accommodate the second floor which we'll get to um to get down from the second floor out to the
+[00:42:20.700 --> 00:42:26.260]   first floor the back of the building is all existing we have utility rooms um here and here
+[00:42:26.260 --> 00:42:34.280]   we have a radio room this is a meeting room kind of a breakout room so that the firemen or the emt
+[00:42:34.280 --> 00:42:41.380]   that come from different locations sit and wait in case there's a call then we also have this is
+[00:42:41.380 --> 00:42:46.680]   the area where they dress so this is where the firemen when they come in they grab their gear
+[00:42:46.680 --> 00:42:54.220]   and they change and this is the secondary staircase to the second floor can we go to the next floor
+[00:42:54.220 --> 00:43:06.700]   plan so again the back half of the building is existing this front half of the building is new
+[00:43:06.700 --> 00:43:11.880]   This is over the existing and partially the new fire bay.
+[00:43:12.200 --> 00:43:13.860]   This is roof line here.
+[00:43:14.300 --> 00:43:21.260]   So the existing square footage of the second floor is 1,853 square feet.
+[00:43:21.580 --> 00:43:30.060]   We are adding an additional 2,352 square feet for a total of 3,516 square feet on the second floor.
+[00:43:30.500 --> 00:43:42.000]   The addition for the second floor that we are doing encompasses four offices, some storage area, two bathrooms, a very small mechanical room, and then a conference room.
+[00:43:42.340 --> 00:43:50.580]   They will be able to exit the building, the second floor of this space, through a stair to the first floor or by going outside.
+[00:43:51.260 --> 00:43:54.400]   There is an existing egress staircase there now.
+[00:43:54.400 --> 00:44:00.520]   it is not it has not been well maintained and that is the secondary means of egress for this
+[00:44:00.520 --> 00:44:07.240]   existing meeting room we are going to reconstruct that staircase so that staircase will be used both
+[00:44:07.240 --> 00:44:13.200]   for the office space and the conference room in the front that we are building new and it will
+[00:44:13.200 --> 00:44:19.100]   also accommodate the educational meeting room in the back the meeting room in the back is for when
+[00:44:19.100 --> 00:44:25.660]   firemen come basically for training that's what it's used for the most um and the same none of
+[00:44:25.660 --> 00:44:31.100]   the firemen now have a place where they can meet they don't have any place in this existing building
+[00:44:31.100 --> 00:44:37.580]   where they can have files have a small one-on-one with another fireman so that is the main main
+[00:44:37.580 --> 00:44:44.540]   purpose for that secondary space on the second floor if we could move to the um the elevations
+[00:44:44.540 --> 00:44:52.600]   And have you described for the board the aesthetics and materials and overall look of the finished product?
+[00:44:57.700 --> 00:44:58.780]   That would be good.
+[00:44:59.520 --> 00:45:03.580]   So the existing building currently today is stucco.
+[00:45:03.860 --> 00:45:06.020]   It's a masonry and wood building.
+[00:45:06.300 --> 00:45:12.320]   It's stucco, and it has what we call the texture 111, which is a wood material.
+[00:45:12.320 --> 00:45:13.480]   It's vertical.
+[00:45:13.800 --> 00:45:14.220]   It's stained.
+[00:45:14.540 --> 00:45:18.660]   We are going to maintain the stucco.
+[00:45:18.900 --> 00:45:22.660]   It'll be up to the fire department to decide whether or not they want to keep it the color,
+[00:45:22.820 --> 00:45:25.800]   which is an off-white now, or if they want to stain it red.
+[00:45:26.140 --> 00:45:30.160]   And then we're just going to use a residential-style siding.
+[00:45:30.360 --> 00:45:32.580]   So it'll be a vinyl siding on the building.
+[00:45:33.300 --> 00:45:37.340]   The new roof over the front 20 feet of the bay,
+[00:45:37.520 --> 00:45:40.360]   which you're not really going to be able to see from the ground,
+[00:45:40.480 --> 00:45:43.520]   that'll be a metal roof because we have a very shallow pitch there.
+[00:45:43.640 --> 00:45:49.420]   The rest of the roof will be asphalt shingles, the traditional style roof.
+[00:45:49.740 --> 00:45:54.040]   We maintained the height of the building in the back.
+[00:45:54.480 --> 00:45:59.320]   So the portion that is closest to the residential section, that is existing.
+[00:45:59.320 --> 00:46:05.340]   We will be removing it and rebuilding it because it's structurally unstound.
+[00:46:05.680 --> 00:46:09.340]   I actually crawled up there myself, and it's not pretty.
+[00:46:10.060 --> 00:46:14.600]   So we will be redoing it, but we will be rebuilding it in kind.
+[00:46:14.600 --> 00:46:23.140]   So it won't be any taller than it is, and we will tie the front of the addition into that back roof line.
+[00:46:24.360 --> 00:46:25.040]   Thank you.
+[00:46:25.140 --> 00:46:32.460]   I have no further questions, but Ms. Yadick-Peters is available to the board if there's any questions or comments.
+[00:46:32.960 --> 00:46:33.320]   Ms. Watt.
+[00:46:33.740 --> 00:46:36.820]   Ms. Peters, can we go back to the ground floor?
+[00:46:36.820 --> 00:46:46.100]   i just want to see that where the new addition is yes the the ridges that are shown they are the
+[00:46:46.100 --> 00:46:51.020]   roof ridges right no those are actually the floor drains so when the trucks come in they need to be
+[00:46:51.020 --> 00:46:58.140]   able to drip and we need to separate so we had as lorali had testified we have a problem with
+[00:46:58.140 --> 00:47:06.000]   um the water off the trucks actually back fills into the radio room okay so we're going to be
+[00:47:06.000 --> 00:47:08.100]   re-pitching that whole floor. Okay. That's it.
+[00:47:08.620 --> 00:47:10.060]   I don't have any further questions.
+[00:47:10.200 --> 00:47:11.380]   On my left, Mr. Scogna.
+[00:47:12.620 --> 00:47:13.640]   Thank you very much.
+[00:47:14.540 --> 00:47:15.980]   The addition, you mentioned
+[00:47:15.980 --> 00:47:17.660]   20 feet, you're going to add
+[00:47:17.660 --> 00:47:19.620]   going towards English Town Road?
+[00:47:19.940 --> 00:47:20.220]   Yes.
+[00:47:20.700 --> 00:47:21.140]   So
+[00:47:21.140 --> 00:47:26.000]   I'm going back now to the monument.
+[00:47:26.720 --> 00:47:28.220]   The monument's going to be moved
+[00:47:28.220 --> 00:47:29.080]   how far down?
+[00:47:34.300 --> 00:47:37.040]   If the addition is 20 feet to the road.
+[00:47:48.960 --> 00:47:50.380]   15 feet?
+[00:47:51.980 --> 00:47:54.620]   So it will be behind the addition then.
+[00:47:58.680 --> 00:48:02.560]   Even with the utility, I'm sorry.
+[00:48:03.540 --> 00:48:08.360]   Well, Miss, you should just give her the microphone.
+[00:48:09.800 --> 00:48:11.660]   Natalie, can you put up the site plan?
+[00:48:12.700 --> 00:48:13.820]   So I apologize.
+[00:48:14.280 --> 00:48:21.660]   The existing monument sign would end up being located right at the edge of the...
+[00:48:21.660 --> 00:48:23.420]   My display is not up here anymore.
+[00:48:24.560 --> 00:48:26.460]   Right at the edge of the addition.
+[00:48:26.620 --> 00:48:27.140]   Oh, thank you.
+[00:48:27.300 --> 00:48:27.920]   Where do I press?
+[00:48:29.140 --> 00:48:40.020]   So, see, right there is where I'm shakily showing you is the existing monument, and it's right at the edge of the outside of the addition.
+[00:48:40.240 --> 00:48:41.520]   So, it's going to be moved down.
+[00:48:42.040 --> 00:48:52.040]   It is about 15 feet or maybe 17 feet, so that it's still in front of – thank you – still in front of the addition.
+[00:48:52.860 --> 00:48:54.480]   And what about that utility box?
+[00:48:54.580 --> 00:48:55.780]   Where are you with that?
+[00:48:56.180 --> 00:48:58.540]   The utility box is not moving.
+[00:48:58.720 --> 00:48:59.820]   Now I know that.
+[00:48:59.940 --> 00:49:00.200]   Yes.
+[00:49:00.380 --> 00:49:02.860]   But where will the monument be in place of that?
+[00:49:03.140 --> 00:49:04.300]   It's about five feet away.
+[00:49:04.520 --> 00:49:07.420]   But where will the monument be in place of that?
+[00:49:07.680 --> 00:49:08.840]   It's about five feet away.
+[00:49:08.980 --> 00:49:11.900]   Five feet back from that.
+[00:49:12.420 --> 00:49:15.120]   So you'll probably be within the 20 feet.
+[00:49:15.120 --> 00:49:19.700]   You won't be past it from what I see.
+[00:49:22.360 --> 00:49:26.320]   Well, the utility box is only a few feet off the property line.
+[00:49:26.320 --> 00:49:28.620]   The monument looks like it's 10 feet.
+[00:49:28.720 --> 00:49:36.760]   wide it is big it is relatively big and the flagpoles we didn't discuss that are they moving
+[00:49:36.760 --> 00:49:45.680]   two of them would end up being at the edge of and behind the existing the new addition so they would
+[00:49:45.680 --> 00:49:52.920]   be moved out so that their one is going to be halfway between the utility box and the relocated
+[00:49:52.920 --> 00:49:57.300]   monument, and the other one will be behind the relocated
+[00:49:57.300 --> 00:50:01.520]   monument. And the third one is okay where it is.
+[00:50:03.020 --> 00:50:05.400]   It's that heavy line that
+[00:50:05.400 --> 00:50:09.540]   goes down there. That's a little further over there. That is a retaining
+[00:50:09.540 --> 00:50:12.800]   wall, because that ground is higher than the ground behind.
+[00:50:12.800 --> 00:50:19.340]   And you can see the
+[00:50:19.340 --> 00:50:25.760]   existing here yeah the existing circle is located right there that's the existing pole that will
+[00:50:25.760 --> 00:50:33.060]   stay this is a little a small retaining wall of one to two feet because this ground slopes up to
+[00:50:33.060 --> 00:50:39.280]   a wall that runs along the back here and then drops down to the property on the other side
+[00:50:39.280 --> 00:50:45.100]   and we're regrading this so it drains this way so this little piece of curb needs to move and
+[00:50:45.100 --> 00:50:51.380]   the monument would be in the way of the drainage plus not fully visible any longer and the same
+[00:50:51.380 --> 00:50:58.320]   thing with uh the two variances that i think are the important variances in this application are
+[00:50:58.320 --> 00:51:04.380]   the 2d variances technically called use variances although they're not really related to the use
+[00:51:04.380 --> 00:51:10.920]   itself the use is permitted the floor area ratio that's required in the ordinance you're permitted
+[00:51:10.920 --> 00:51:20.740]   up to 0.3 to 30% of the lot to be the floor area, and what's being proposed is 34%.
+[00:51:20.740 --> 00:51:29.160]   So it's 0.04% over what the ordinance would permit, 4% more.
+[00:51:30.500 --> 00:51:36.660]   Quite frankly, if this were a fully conforming lot, a one-acre lot, your floor area ratio
+[00:51:36.660 --> 00:51:39.480]   would be half of what the ordinance permits.
+[00:51:39.480 --> 00:51:47.380]   It could be at 0.15, but because the lot is so undersized, this building does require the floor area ratio variance.
+[00:51:47.520 --> 00:51:52.520]   And I think the general welfare is advanced, clearly advanced, by the granting of this variance
+[00:51:52.520 --> 00:51:59.300]   because, as you've heard, it's necessary for the building to be enlarged in order to accommodate the newer equipment,
+[00:51:59.780 --> 00:52:04.280]   the newer and larger trucks and equipment that's necessary for the firefighters.
+[00:52:04.280 --> 00:52:17.720]   In addition, the floor area of the second floor, which would provide space for the firefighters to train and to meet and to exchange ideas, I think is very important.
+[00:52:18.280 --> 00:52:22.720]   It's a situation where the firefighters are all volunteers.
+[00:52:22.980 --> 00:52:29.220]   They're not professionals who have gone to school, had special training, extensive special training.
+[00:52:29.220 --> 00:52:33.960]   I'm sure they've all had some special training, but not ongoing training.
+[00:52:34.080 --> 00:52:43.260]   And this allows them to have a space where they can have ongoing training and keep up with the new equipment and keep up with the new processes and so on for firefighting.
+[00:52:43.260 --> 00:52:57.280]   So I think there's really a compelling benefit in terms of advancing the general welfare and the public safety by allowing this addition to the building with that floor area ratio variance.
+[00:52:57.720 --> 00:52:59.680]   I don't see any substantial negative impact.
+[00:52:59.820 --> 00:53:05.960]   It's not going to increase the number of members that come to this site on a regular basis.
+[00:53:06.200 --> 00:53:12.220]   It's simply going to make the site much more habitable, much more usable for the fire department.
+[00:53:12.840 --> 00:53:19.220]   As far as the height of the building, again, the ordinance permits a maximum height of 30 feet,
+[00:53:19.740 --> 00:53:23.220]   and what's being proposed here is a maximum height of 37 feet,
+[00:53:23.340 --> 00:53:27.140]   and that technically, again, requires a D6 variance.
+[00:53:28.600 --> 00:53:45.940]   And again, when you look at the reasons for that, the larger building, the higher building to accommodate the larger fire trucks, as well as the addition of space on the second floor to accommodate the space for the training, I think, again, that advances the general welfare.
+[00:53:46.580 --> 00:53:55.640]   When you look at the design of the building and the fact that it's not a flat-roofed building, it's a peak-roofed building, so not all of that building is above that 30-foot requirement.
+[00:53:55.640 --> 00:53:59.360]   and it's a much more aesthetically pleasing building than the one that's there now.
+[00:53:59.860 --> 00:54:04.820]   So I think there's definitely special reasons for the granting of those variances,
+[00:54:04.820 --> 00:54:08.040]   and I don't see any substantial negative impact to it.
+[00:54:08.580 --> 00:54:12.860]   Simply, in fact, there's one bulk variance, a nonconforming condition,
+[00:54:13.020 --> 00:54:17.820]   which in my 44 years as a planner, I have never come across,
+[00:54:18.360 --> 00:54:24.360]   and that is the applicant is reducing the front yard setback along English Town Road,
+[00:54:24.360 --> 00:54:29.500]   bringing the building closer to the road and thereby eliminating a front yard setback variance
+[00:54:29.500 --> 00:54:33.600]   because the ordinance has a maximum front yard setback.
+[00:54:33.720 --> 00:54:36.920]   The building exceeds that maximum now by putting the addition on.
+[00:54:37.120 --> 00:54:41.280]   It falls within the range of front yard setbacks that the ordinance establishes.
+[00:54:41.360 --> 00:54:44.840]   So it actually eliminates one existing nonconforming variance.
+[00:54:45.100 --> 00:54:48.720]   As far as the parking, I think you've heard testimony on the parking.
+[00:54:48.880 --> 00:54:53.140]   I have no substantial concern about that.
+[00:54:53.660 --> 00:55:01.560]   I think, again, the improvements to this site substantially outweigh any potential detriments of the shortage of parking,
+[00:55:01.560 --> 00:55:07.180]   and there probably is not much of a detriment, if any, with regard to the shortage of parking that's being provided.
+[00:55:09.300 --> 00:55:11.420]   Other than that, I don't think there's much else to say.
+[00:55:11.480 --> 00:55:12.560]   I think it's all been covered.
+[00:55:13.040 --> 00:55:17.140]   Location of the monuments in the side yard and with the front yard setback,
+[00:55:17.580 --> 00:55:26.080]   And as Nina said, the whole purpose of those monuments and of the flagpoles is to provide a benefit
+[00:55:26.080 --> 00:55:33.060]   and to provide public visibility of the structures on the site and what the site is
+[00:55:33.060 --> 00:55:36.420]   and actually to give recognition to past firefighters.
+[00:55:37.300 --> 00:55:40.460]   So I think actually they're supposed to be in areas that are visible.
+[00:55:40.980 --> 00:55:44.460]   So the more visible they are, I think the better it is from a planning and zoning standpoint.
+[00:55:45.440 --> 00:55:50.480]   So when I look at all of these, I think there are special reasons for the granting of the variances, the de-variances.
+[00:55:50.980 --> 00:55:56.180]   I think there are positive reasons for the granting of the C variances, and I don't see any substantial negative impact.
+[00:55:58.320 --> 00:55:58.960]   Ms. Swann.
+[00:55:59.780 --> 00:56:01.420]   I have no further questions.
+[00:56:02.100 --> 00:56:03.860]   Can I go to the board, Mr. Stogna?
+[00:56:05.520 --> 00:56:06.700]   Mr. Stoner?
+[00:56:07.020 --> 00:56:07.320]   Nothing.
+[00:56:07.900 --> 00:56:08.420]   Mr. Connor?
+[00:56:09.860 --> 00:56:10.640]   Ms. Andrews?
+[00:56:12.160 --> 00:56:21.840]   I would agree with you, and particularly when you're talking about the FAR, all those lots in there, historically, are all undersized anyway, even in the residential areas.
+[00:56:22.420 --> 00:56:22.840]   That's correct.
+[00:56:22.840 --> 00:56:32.780]   And you've taught that lesson here before about where houses could be built this way, but they couldn't be built, exacerbating the FAR.
+[00:56:33.220 --> 00:56:33.900]   That's correct.
+[00:56:34.380 --> 00:56:36.880]   And you did it again tonight, so I paid attention.
+[00:56:37.780 --> 00:56:39.820]   I would agree with you wholeheartedly.
+[00:56:40.320 --> 00:56:41.340]   This is necessary.
+[00:56:41.900 --> 00:56:47.340]   I think it promotes the general welfare because we're putting people's lives on the line
+[00:56:47.340 --> 00:56:50.980]   who are volunteers, volunteers for the very community that they live in.
+[00:56:51.560 --> 00:56:56.620]   And I was kind of shocked and almost taken back that the architects said that there's
+[00:56:56.620 --> 00:57:02.580]   an area there that's unsafe, a stairwell that's obviously not used but is unsafe.
+[00:57:03.120 --> 00:57:05.820]   And we can't have that for volunteers.
+[00:57:06.100 --> 00:57:12.200]   So anything that can be done to repair that and improve on that can only help the cause
+[00:57:12.200 --> 00:57:18.700]   of volunteerism and make it far more safe for the men who have to go in there at ungodly
+[00:57:18.700 --> 00:57:25.340]   hours of the night, in all sorts of weather, in the darkness, and just coming out of bed.
+[00:57:25.700 --> 00:57:30.880]   So certainly I would hope that however the details of this plan, it's in the best interest
+[00:57:30.880 --> 00:57:35.900]   and safety of those men and women that give of their lives to volunteer for us.
+[00:57:36.100 --> 00:57:40.140]   I haven't asked the fire marshal about the plan.
+[00:57:41.760 --> 00:57:42.640]   Thank you, Jim.
+[00:57:43.080 --> 00:57:43.340]   Welcome.
+[00:57:44.180 --> 00:58:02.460]   As you just stated, but this plan came together due to the fact of a lot of the buildings that this board has voted on for the last 15 years that I've been a fire official, and the planning board, the engines and the rescue that are in this building, along with a brush unit,
+[00:58:02.960 --> 00:58:09.460]   They need an aerial truck because of Woodhaven, because of that 99 bridge.
+[00:58:09.860 --> 00:58:13.060]   We already do own an aerial truck on Throckmorton Lane.
+[00:58:13.620 --> 00:58:18.260]   But this firehouse, the engine's in there now back up to the wall about two feet.
+[00:58:19.120 --> 00:58:21.500]   So they barely got room to get behind them.
+[00:58:23.080 --> 00:58:28.340]   The truck was already approved by the district voters.
+[00:58:28.740 --> 00:58:37.700]   It's just sitting in limbo because we have to go through this process and hopefully now we can move forward because the truck is needed.
+[00:58:38.680 --> 00:58:42.580]   And, you know, it's pretty much everything.
+[00:58:42.580 --> 00:58:52.860]   The monument was sticking past the building already where we would stand in front of the bays to pay honor on Memorial Day.
+[00:58:53.140 --> 00:58:55.400]   It's just moving a little forward past that.
+[00:58:57.100 --> 00:59:00.100]   But, you know, it's something that we have to do.
+[00:59:00.160 --> 00:59:01.140]   The building is right.
+[00:59:02.240 --> 00:59:05.660]   They used to exit out the old building at the back end.
+[00:59:06.400 --> 00:59:08.920]   Two bays used to come out to Appleby Avenue.
+[00:59:09.500 --> 00:59:11.980]   So that part of the building is very, very old.
+[00:59:13.200 --> 00:59:18.020]   So as the architect said, it is falling apart when you go in the attic.
+[00:59:19.840 --> 00:59:26.160]   But other than that, Jim, I'm glad everybody was able to meet to get this moving forward.
+[00:59:27.100 --> 00:59:31.560]   um but it's something it's still going to take time we're not going to be able to start this
+[00:59:31.560 --> 00:59:36.420]   probably until the spring because we can't have the truck sitting out in the cold
+[00:59:36.420 --> 00:59:42.660]   so that becomes another challenge of flip-flopping so i don't know if there's things that they might
+[00:59:42.660 --> 00:59:49.820]   have to do because it might be delayed where you have to do it within the year um i don't know if
+[00:59:49.820 --> 00:59:55.380]   they have to do something now vena because of the weather they definitely can never start if they
+[00:59:55.380 --> 01:00:01.940]   all ready to go they can't start until the spring um and then depending on how long it takes um you
+[01:00:01.940 --> 01:00:07.140]   know with that whole year thing so i don't know you know it's just we have to get people to watch
+[01:00:07.140 --> 01:00:12.740]   them because they're gonna have to sit outside um so i don't know if there's something we have to do
+[01:00:12.740 --> 01:00:17.540]   now is the fire marshal you have no problem with the plan no not at all okay and acting as the
+[01:00:17.540 --> 01:00:25.160]   firemen I know the importance and and the the object of having that monument
+[01:00:25.160 --> 01:00:31.400]   there that for loyalty that's for esprit de corps that is what drives people in
+[01:00:31.400 --> 01:00:36.540]   volunteerism so that has to be out front can be seen not only by the men but by
+[01:00:36.540 --> 01:00:43.040]   the community and the families absolutely I mean to to answer chiefs
+[01:00:43.040 --> 01:00:49.340]   comment the planning engineering office will expedite any compliance reviews so
+[01:00:49.340 --> 01:00:53.480]   they can be submitted to our office and we will definitely review them as
+[01:00:53.480 --> 01:00:58.040]   quickly as possible so I don't believe there should be any hold back from our
+[01:00:58.040 --> 01:01:03.380]   offices and we will offer full support. Fire Marshall I have one final question
+[01:01:03.380 --> 01:01:09.200]   when this is being built seeing as people are watching at home and can
+[01:01:09.200 --> 01:01:12.260]   watch this on YouTube what's the assurance what do you how are they going
+[01:01:12.260 --> 01:01:17.140]   to operate the fire company uh for the safety of the basically the building will not close
+[01:01:17.140 --> 01:01:23.080]   um where the locker room is they'd still be able to get in it where the gear is the trucks would
+[01:01:23.080 --> 01:01:28.100]   either be stored on the side of the building in a fenced-in area we've done it when we had to do
+[01:01:28.100 --> 01:01:33.640]   work in the bay floors in the past they have to stay outside for a month and then we usually hire
+[01:01:33.640 --> 01:01:40.160]   specials or auxiliary police to sit overnight and watch them the community's going to be safe you're
+[01:01:40.160 --> 01:01:43.780]   still going to be able to operate 4-7 as you do now.
+[01:01:44.040 --> 01:01:44.500]   That's correct.
+[01:01:46.320 --> 01:01:48.260]   Anything else, Mr. Dasty?
+[01:01:49.260 --> 01:01:52.100]   Anything, Mr. Chairman, other than the add that you certainly heard the
+[01:01:52.100 --> 01:01:56.020]   testimony about the positive and negative criteria, and this application certainly is
+[01:01:56.020 --> 01:02:00.220]   about making the community safer. So there certainly isn't any stronger argument in terms
+[01:02:00.220 --> 01:02:03.840]   of the benefit of the community than that.
+[01:02:04.420 --> 01:02:07.880]   Thank you, Mr. Dasty. Mr. Pape, do you have any other witnesses?
+[01:02:08.400 --> 01:02:08.580]   No.
+[01:02:10.160 --> 01:02:11.700]   Can I go to the public portion at this point?
+[01:02:12.020 --> 01:02:12.560]   Yes, please.
+[01:02:13.600 --> 01:02:14.080]   All right.
+[01:02:17.040 --> 01:02:24.260]   This is matter 15-2022Z at South Old Bridge Volunteer Fire Company, located 958 English Town Road.
+[01:02:24.780 --> 01:02:32.860]   Looking for an expansion on the building, moving further out and adding some office space for training.
+[01:02:34.060 --> 01:02:40.780]   If there is anyone here tonight in this courtroom that wants to be heard on this matter, please stand or raise your hand.
+[01:02:43.140 --> 01:02:47.580]   The only people here are the professionals that have presented the application.
+[01:02:47.720 --> 01:02:48.980]   I'm going to close the public portion.
+[01:02:49.400 --> 01:02:50.560]   Final comments, Mr. Pape?
+[01:02:50.880 --> 01:02:57.960]   Just to reiterate what's already been said, I think this is an opportunity to make some upgrades to an older building,
+[01:02:57.960 --> 01:03:04.120]   not only to make it more usable and safer, but also to accommodate the larger fire equipment
+[01:03:04.120 --> 01:03:09.360]   that will allow the fire company to continue to provide these services to the community.
+[01:03:10.640 --> 01:03:16.020]   And a final note, we do recognize there are only five voting members this evening. So
+[01:03:16.020 --> 01:03:21.700]   if it's appropriate, and I'll defer to the board, would it be appropriate to poll the board?
+[01:03:21.820 --> 01:03:25.740]   What I'm going to do, I was going to do that for you because I was going to note that there are
+[01:03:25.740 --> 01:03:30.980]   only five members here tonight and i would like to know as the chairman if there's any issues that
+[01:03:30.980 --> 01:03:36.540]   they need to deal with before we put this to uh or call for a vote here and so i'm going to i'm
+[01:03:36.540 --> 01:03:40.440]   going to go buy up each one of you and ask and please i'd like you because of the fact there's
+[01:03:40.440 --> 01:03:47.080]   only five of us here it will require all five uh affirmative votes because the first super
+[01:03:47.080 --> 01:03:53.120]   majority on the d's on the d uh four and the d six so i'm going to start with mr scott you have
+[01:03:53.120 --> 01:04:03.580]   any issues with this no issues mr stoner no mr connor and miss andrews uh that doesn't mean that
+[01:04:03.580 --> 01:04:06.460]   they're necessarily going to vote that way but they don't have any issues so i'm going to take
+[01:04:06.460 --> 01:04:12.520]   them at their word uh i would assume you'd ask me uh for to call for a vote at this point yes please
+[01:04:12.520 --> 01:04:20.300]   mr dasty we have two d variances one d4 floor area ratio and then a d6 for the height uh the d4
+[01:04:20.300 --> 01:04:21.500]   would have to pass first.
+[01:04:22.120 --> 01:04:24.280]   Should that pass, we would continue on
+[01:04:24.280 --> 01:04:26.380]   with the other, and the bulk variances,
+[01:04:26.500 --> 01:04:26.600]   right?
+[01:04:28.420 --> 01:04:28.940]   Okay.
+[01:04:30.840 --> 01:04:32.200]   You heard the testimony
+[01:04:32.200 --> 01:04:34.340]   as to the D4. This went
+[01:04:34.340 --> 01:04:36.100]   to .34,
+[01:04:36.400 --> 01:04:38.240]   I believe, where 3.0
+[01:04:38.240 --> 01:04:38.800]   is acceptable.
+[01:04:39.960 --> 01:04:42.280]   Is there anyone here who would move the D4
+[01:04:42.280 --> 01:04:44.280]   variance for approval? I'll move it.
+[01:04:44.440 --> 01:04:46.060]   Stoner. Mr. Stoner
+[01:04:46.060 --> 01:04:48.200]   has a move for approval. Is there
+[01:04:48.200 --> 01:04:49.640]   a second? Second, Connor.
+[01:04:50.000 --> 01:04:51.900]   Connor, seconds. Roll call on D4, please.
+[01:04:52.300 --> 01:04:52.880]   Mr. Connor?
+[01:04:53.240 --> 01:04:53.520]   Yes.
+[01:04:53.800 --> 01:04:54.460]   Mr. Stoner?
+[01:04:54.920 --> 01:04:55.260]   Yes.
+[01:04:55.560 --> 01:04:56.280]   Mr. Scogno?
+[01:04:56.340 --> 01:04:56.660]   Yes.
+[01:04:56.960 --> 01:04:57.780]   Ms. Andrews?
+[01:04:57.860 --> 01:04:58.180]   Yes.
+[01:04:58.400 --> 01:04:59.040]   Chairman Sullivan?
+[01:04:59.180 --> 01:04:59.460]   Yes.
+[01:05:00.080 --> 01:05:04.020]   As the D6 board, this has gone to 37 feet.
+[01:05:04.140 --> 01:05:05.500]   I think where is 30?
+[01:05:05.840 --> 01:05:06.620]   30 feet required.
+[01:05:06.660 --> 01:05:06.840]   Right.
+[01:05:07.060 --> 01:05:08.800]   30 required going to 37.
+[01:05:09.520 --> 01:05:14.460]   We realize, however, there's an apex on this, so this roof comes up like this.
+[01:05:14.500 --> 01:05:15.220]   It's not a flat roof.
+[01:05:15.580 --> 01:05:16.700]   Someone want to move the D6?
+[01:05:16.960 --> 01:05:17.840]   I'll move it to Stoner.
+[01:05:18.340 --> 01:05:18.820]   Is there a second?
+[01:05:18.820 --> 01:05:19.380]   Second, Scogno.
+[01:05:19.800 --> 01:05:39.000]   Skogno seconds. Roll call, please. D6. Mr. Connor? Yes. Mr. Stoner? Yes. Mr. Skogno? Yes. Ms. Andrews? Yes. Chairman Sullivan? Yes. The folks, we have some seats. The design waivers were removed. Okay, so it's just, we just have the.
+[01:05:39.000 --> 01:05:46.380]   We don't have any design papers because there was two existing and one new, but they have agreed to eliminate the new.
+[01:05:46.660 --> 01:05:48.760]   So we have only variances.
+[01:05:49.480 --> 01:05:52.480]   And you were in total agreement with all the bulk variances anyway, correct?
+[01:05:52.760 --> 01:05:53.040]   Yes.
+[01:05:53.160 --> 01:05:54.080]   Can we move them as a block?
+[01:05:54.220 --> 01:05:55.000]   Yes, sir, you can.
+[01:05:55.280 --> 01:05:55.580]   All right.
+[01:05:55.820 --> 01:05:59.240]   As to the bulk variances, I'm going to move them as a block.
+[01:05:59.320 --> 01:06:01.120]   Is someone in favor of doing so?
+[01:06:02.340 --> 01:06:03.260]   I will move them.
+[01:06:03.300 --> 01:06:03.900]   Is there a second?
+[01:06:04.140 --> 01:06:04.620]   A second.
+[01:06:04.820 --> 01:06:05.120]   Stoner?
+[01:06:06.040 --> 01:06:06.860]   Roll call, please.
+[01:06:07.520 --> 01:06:08.320]   Mr. Conner?
+[01:06:08.320 --> 01:06:08.880]   Yes.
+[01:06:09.000 --> 01:06:17.940]   mr stoner yes mr scogno yes miss andrews yes chairman sullivan yes uh major preliminary site
+[01:06:17.940 --> 01:06:25.640]   plan and then final correct major preliminary first connor i'll move it second stoner moved
+[01:06:25.640 --> 01:06:33.460]   in second roll call please mr connor yes mr stoner yes mr scogno yes miss andrews yes
+[01:06:33.460 --> 01:06:36.780]   chairman sullivan yes and finally final site plan
+[01:06:36.780 --> 01:06:42.680]   i'll move it is there a second center second our seconds roll call please
+[01:06:42.680 --> 01:06:51.180]   mr connor yes mr stoner yes mr scogno yes miss andrews yes chairman sullivan
+[01:06:51.180 --> 01:06:55.780]   volunteerism is tantamount to the safety of this community and the safety of all communities
+[01:06:55.780 --> 01:07:01.120]   we have to encourage more people to take part in their community however it may be and certainly
+[01:07:01.120 --> 01:07:04.320]   firefighting is a hard one
+[01:07:04.320 --> 01:07:06.360]   to get people to do. My vote is yes
+[01:07:06.360 --> 01:07:08.320]   and I wish you the best of luck
+[01:07:08.320 --> 01:07:10.460]   on your project. Thank you very much.
+[01:07:10.520 --> 01:07:11.300]   We appreciate it.
+[01:07:13.000 --> 01:07:13.740]   Anything else?
+[01:07:15.860 --> 01:07:16.480]   Thank you all
+[01:07:16.480 --> 01:07:18.480]   for your appearance. Mr. Higgins, nice to see you
+[01:07:18.480 --> 01:07:18.700]   again.
+[01:07:20.560 --> 01:07:22.220]   It's nice your daughter lets you go out and do
+[01:07:22.220 --> 01:07:23.540]   some work every now and then, right?
+[01:07:24.440 --> 01:07:26.300]   All right. Thank you again. Okay, good night
+[01:07:26.300 --> 01:07:27.060]   to all the professionals.
+[01:07:28.860 --> 01:07:30.140]   That brings us to a close.
+[01:07:31.120 --> 01:07:36.220]   There is no one here in the public for general comments, but I'll entertain any if any of the board members have any.
+[01:07:37.840 --> 01:07:43.620]   Mr. Scogno, any? No? No? Mr. Conner? Ms. Andrews? Ms. C., anything to bring up?
+[01:07:43.740 --> 01:07:44.060]   No.
+[01:07:44.580 --> 01:07:47.160]   Next meeting date? October 20th.
+[01:07:47.160 --> 01:07:47.660]   This is Thursday.
+[01:07:48.020 --> 01:07:51.820]   Board members, just a reminder, it's a virtual meeting, and it's Thursday.
+[01:07:52.100 --> 01:07:52.380]   Yes.
+[01:07:52.640 --> 01:07:53.380]   So we'll be at home.
+[01:07:53.380 --> 01:07:54.340]   We'll be at home.
+[01:07:56.140 --> 01:07:57.060]   Yes, there is.
+[01:07:58.080 --> 01:08:00.000]   So you can call, we'll call into the office.
+[01:08:01.120 --> 01:08:10.740]   very good fire marshal thanks for weighing in tonight on that best of luck uh somebody want to
+[01:08:10.740 --> 01:08:16.760]   move for an adjournment all in favor for adjournment aye if i by saying aye aye any opposed
+[01:08:16.760 --> 01:08:21.480]   we stand adjourned thank you everyone for being here best of luck
+[01:08:31.120 --> 01:08:51.870]   Thank you.
+output_txt: saving output to 'meetings/Special Zoning Board Meeting October 17th, 2022/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Special Zoning Board Meeting October 17th, 2022/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   578.58 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =  1349.06 ms
+whisper_print_timings:   sample time = 16042.81 ms / 69336 runs (     0.23 ms per run)
+whisper_print_timings:   encode time = 100249.80 ms /   151 runs (   663.91 ms per run)
+whisper_print_timings:   decode time =   723.15 ms /   200 runs (     3.62 ms per run)
+whisper_print_timings:   batchd time = 55326.97 ms / 68834 runs (     0.80 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 174705.14 ms
+ggml_metal_free: deallocating

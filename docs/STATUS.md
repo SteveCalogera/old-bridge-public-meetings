@@ -1,6 +1,6 @@
 # Where every workstream stands
 
-As of **8 December 2026, about 9:20 AM Eastern**. Rebuilt from this repository's history and from the project folder on Steve's Mac (read only, nothing changed). The old chats were not readable, so anything only they would know is listed under "Can't tell from the files".
+As of **8 December 2026, about 9:20 AM Eastern**; transcription table updated 10 December 2026 (2022 added for all three boards). Rebuilt from this repository's history and from the project folder on Steve's Mac (read only, nothing changed). The old chats were not readable, so anything only they would know is listed under "Can't tell from the files".
 
 All work so far was committed straight to `main` from the Mac. There are no pull requests or other branches on GitHub. One unpublished branch exists only on the Mac (see Meetings library).
 
@@ -10,9 +10,9 @@ All work so far was committed straight to `main` from the Mac. There are no pull
 
 | Board | Years with transcripts | Last commit |
 |---|---|---|
-| Township Council | 2023, 2024, 2025, 2026 (76 meetings) | 2023: 6 Dec |
-| Planning Board | 2023, 2024, 2025, 2026 (46 meetings) | 2023: 6 Dec |
-| Zoning Board | 2024, 2025, 2026 (59 meetings) | 2024: 7 Dec, 6:56 PM |
+| Township Council | 2022, 2023, 2024, 2025, 2026 (97 meetings) | 2022: 10 Dec |
+| Planning Board | 2022, 2023, 2024, 2025, 2026 (55 meetings) | 2022: 10 Dec |
+| Zoning Board | 2022, 2023, 2024, 2025, 2026 (95 meetings) | 2022: 10 Dec |
 
 **In progress: Zoning Board 2023 (22 meetings)**
 

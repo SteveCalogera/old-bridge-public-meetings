@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Summary of Action, Zoning Board Meeting of 2022-04-07
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c45635ed-d1e9-4c73-8a86-73ea2d6f0b68/2022-04-07_ZB_Summary_of_Action.pdf?disposition=inline) (3 pages)
+- **Video transcript of this meeting:** [2022-04-07 Zoning Board Regular Meeting - Transcript](2022-04-07%20Zoning%20Board%20Regular%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

@@ -1,0 +1,1462 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.069 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.070 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.062 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.068 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.013 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.061 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.028 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.071 sec (max single = 0.070 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Re-Org Meeting January 4, 2022/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Re-Org Meeting January 4, 2022/work/audio.wav' (90775162 samples, 5673.4 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:29.980 --> 00:01:33.960]   everyone. We have two orders of business tonight. Our first order is going to be
+[00:01:33.960 --> 00:01:37.840]   the promotion of two officers. But first, let me welcome everyone to
+[00:01:37.840 --> 00:01:41.540]   Old Bridge. I'd like to thank the council for coming to tonight's swearing-in ceremony.
+[00:01:42.580 --> 00:01:45.500]   Obviously, Acting Chief Mandola for all his hard work.
+[00:01:45.720 --> 00:01:49.340]   The department who's here, thank you guys. We appreciate it. This was
+[00:01:49.340 --> 00:01:52.520]   a long time coming for a lot of people.
+[00:01:53.760 --> 00:01:56.820]   Each of the officers tonight that we'll be promoting, Rich Higgins
+[00:01:56.820 --> 00:02:00.880]   an average amount of CONUS, have served the Old Bridge Police Department
+[00:02:00.880 --> 00:02:04.740]   for a number of years. During their time of service, they have
+[00:02:04.740 --> 00:02:08.840]   each received numerous letters of appreciation from residents from our
+[00:02:08.840 --> 00:02:12.920]   community, but also residents from other communities where they've been there in their time
+[00:02:12.920 --> 00:02:16.920]   of need and have helped them. It certainly is a distinct
+[00:02:16.920 --> 00:02:20.920]   honor and pleasure tonight to introduce these two officers to a new
+[00:02:20.920 --> 00:02:24.860]   position, one as a lieutenant and one as sergeant. We will start
+[00:02:24.860 --> 00:02:31.140]   with the promotion of Sergeant to Lieutenant Richard Higgins, please.
+[00:02:42.080 --> 00:02:45.600]   Rich was sworn in as a patrol officer with the Old Bridge Police Department
+[00:02:45.600 --> 00:02:48.740]   on August 22, 1996.
+[00:02:49.900 --> 00:02:52.720]   He served with the Patrol Bureau until he was reassigned
+[00:02:52.720 --> 00:02:56.120]   to the Detective Bureau in March of 2003.
+[00:02:57.040 --> 00:02:58.600]   Rich remained with the Detective Bureau
+[00:02:58.600 --> 00:03:00.820]   until he was appointed to Acting Sergeant
+[00:03:00.820 --> 00:03:05.120]   on July 28, 2014 and returned to the Patrol Bureau.
+[00:03:05.840 --> 00:03:09.040]   He was promoted to Sergeant in September of 2014.
+[00:03:10.040 --> 00:03:12.640]   In April of 2020, Rich was transferred
+[00:03:12.640 --> 00:03:14.140]   to the Traffic and Safety Bureau
+[00:03:14.140 --> 00:03:16.280]   as a supervisor for that Bureau.
+[00:03:17.540 --> 00:03:19.120]   Rich was appointed Acting Lieutenant
+[00:03:19.120 --> 00:03:21.340]   on July 31, 2021.
+[00:03:22.340 --> 00:03:24.580]   With his promotion tonight to the rank of lieutenant,
+[00:03:25.240 --> 00:03:26.720]   Rich will return to the patrol bureau.
+[00:03:27.360 --> 00:03:29.900]   Tonight is my privilege and honor again, as I said,
+[00:03:30.360 --> 00:03:32.860]   to promote Rich Higgins to the rank of lieutenant.
+[00:03:32.860 --> 00:03:33.860]   Thank you.
+[00:03:52.340 --> 00:04:22.060]   Good afternoon, I, St. Jean, solemnly swear that I will support the Constitution of the
+[00:04:22.060 --> 00:04:28.520]   United States and the Constitution of New Jersey that I will bear true faith
+[00:04:28.520 --> 00:04:36.980]   and allegiance to the same and to the governments established in the United
+[00:04:36.980 --> 00:04:44.860]   States and in this state under the authority of the people and that I will
+[00:04:44.860 --> 00:04:50.860]   faithfully impartially and justly perform all the
+[00:04:50.860 --> 00:04:54.760]   duties of my position to the best of my ability.
+[00:04:54.760 --> 00:04:55.760]   The best of my ability.
+[00:04:55.760 --> 00:04:56.760]   Thank you so much.
+[00:04:56.760 --> 00:04:57.260]   Thank you.
+[00:05:20.860 --> 00:05:32.960]   Aaron began his career
+[00:05:32.960 --> 00:05:35.160]   with the Old Bridge Police Department in 2000.
+[00:05:36.220 --> 00:05:38.600]   In August of 2017,
+[00:05:38.860 --> 00:05:40.480]   Aaron was assigned to the Detective Bureau.
+[00:05:41.240 --> 00:05:42.440]   Aaron remained with the Bureau
+[00:05:42.440 --> 00:05:44.340]   until his appointment to acting sergeant
+[00:05:44.340 --> 00:05:46.120]   on July 1, 2021.
+[00:05:47.060 --> 00:05:49.000]   As Sergeant Aaron will return to the reserve
+[00:05:49.000 --> 00:05:50.400]   with the Patrol Bureau
+[00:05:50.400 --> 00:05:54.640]   and it's my honor and pleasure to promote Aaron to the rank of sergeant.
+[00:06:08.640 --> 00:06:10.060]   Hi, I'm Matt Akonis.
+[00:06:10.240 --> 00:06:11.080]   You follow me, sir.
+[00:06:11.220 --> 00:06:11.960]   You follow me, sir.
+[00:06:12.180 --> 00:06:17.440]   And I will support the Constitution of the United States.
+[00:06:17.580 --> 00:06:19.320]   And the Constitution of the United States.
+[00:06:19.400 --> 00:06:45.260]   And the Constitution of New Jersey, that I will bear two faith and allegiance to the same, and to the government established, in the United States, and in this state, under the authority of the people, and that I will faithfully, and partially, and justly, perform all the duties of my position, to the best of my ability.
+[00:06:45.260 --> 00:06:46.460]   Thank you.
+[00:06:49.400 --> 00:07:19.380]   Thank you.
+[00:07:19.400 --> 00:07:32.720]   Okay, our second order of business, a very important one.
+[00:07:33.980 --> 00:07:40.180]   Tonight, we have five officers being made part of the Old Bridge Police Department family.
+[00:07:40.780 --> 00:07:44.960]   I'd like to thank the chief again and all the members of the department who went through this process.
+[00:07:45.220 --> 00:07:47.100]   As we know, this was a testing process.
+[00:07:47.100 --> 00:07:49.220]   the more traditional were our candidates.
+[00:07:49.860 --> 00:07:52.980]   They took a test, a written, they did a physical,
+[00:07:53.540 --> 00:07:55.960]   and then they passed an oral examination.
+[00:07:57.740 --> 00:08:00.240]   And they were in quite a competitive group of people,
+[00:08:00.620 --> 00:08:01.960]   and they came out on top.
+[00:08:02.600 --> 00:08:06.100]   So congratulations on being selected for new officers.
+[00:08:06.280 --> 00:08:08.660]   But now the hardest part of their journey is coming.
+[00:08:09.500 --> 00:08:12.500]   On January 25th, they will be going to a police academy.
+[00:08:13.020 --> 00:08:13.480]   Most of them.
+[00:08:13.480 --> 00:08:15.500]   One is already a graduate of the academy.
+[00:08:15.820 --> 00:08:17.240]   before we'll be going to the academy.
+[00:08:18.120 --> 00:08:20.560]   And we've done all we can for them.
+[00:08:20.600 --> 00:08:22.200]   Now it's up to the family and friends.
+[00:08:22.520 --> 00:08:23.720]   They need your support now.
+[00:08:24.300 --> 00:08:26.180]   They'll be graduating in June,
+[00:08:26.460 --> 00:08:28.780]   and then they will be placed in the ranks of our department.
+[00:08:29.180 --> 00:08:32.120]   So we welcome you to the family that we have here.
+[00:08:32.840 --> 00:08:34.680]   And counsel, I can honestly say,
+[00:08:34.740 --> 00:08:37.260]   this is a fine group of candidates when I talk to them.
+[00:08:37.940 --> 00:08:40.880]   Well-educated, well-spoken, and well-versed.
+[00:08:42.620 --> 00:08:43.900]   I don't know if I'm allowed to say this,
+[00:08:43.920 --> 00:08:44.780]   but they're all very young.
+[00:08:45.380 --> 00:08:45.700]   Wow.
+[00:08:45.820 --> 00:09:08.760]   Unbelievable. Our first officer to be sworn in will be Kevin Donovan. Kevin. Kevin doesn't have any height. Kevin is a recent graduate of the Camden County Police Academy and Kevin holds a bachelor's degree in criminal justice for Muffins University.
+[00:09:08.760 --> 00:09:12.160]   That says a lot about someone who went through the academy on his own
+[00:09:12.160 --> 00:09:15.780]   and now took the test from here from Old Bridge,
+[00:09:15.860 --> 00:09:17.180]   and it's going to be part of our department.
+[00:09:17.940 --> 00:09:20.760]   Kevin, we wish you all the best, and congratulations again,
+[00:09:21.100 --> 00:09:22.720]   and you'll be starting very soon.
+[00:09:23.140 --> 00:09:25.660]   So please, if your family would like to come up and have you sworn in.
+[00:09:38.760 --> 00:09:47.980]   All right.
+[00:09:48.560 --> 00:09:49.380]   Please do you have me.
+[00:09:49.800 --> 00:09:50.900]   I state your name.
+[00:09:51.140 --> 00:09:52.140]   I, Kevin Donovan.
+[00:09:52.520 --> 00:09:53.360]   Be solemnly clear.
+[00:09:53.520 --> 00:09:54.400]   Be solemnly clear.
+[00:09:54.540 --> 00:09:55.400]   That I will support.
+[00:09:55.540 --> 00:09:56.300]   That I will support.
+[00:09:56.420 --> 00:09:58.260]   The Constitution of the United States.
+[00:09:58.520 --> 00:09:59.940]   The Constitution of the United States.
+[00:10:00.020 --> 00:10:01.340]   And the Constitution of New Jersey.
+[00:10:01.520 --> 00:10:02.860]   And the Constitution of New Jersey.
+[00:10:03.060 --> 00:10:05.480]   That I will bear true faith and allegiance to the same.
+[00:10:05.660 --> 00:10:08.060]   That I will bear true faith and allegiance to the same.
+[00:10:08.060 --> 00:10:11.060]   and to the governments established
+[00:10:11.060 --> 00:10:13.060]   in the United States
+[00:10:13.060 --> 00:10:14.060]   and in this state
+[00:10:14.060 --> 00:10:17.060]   under the authority of the people
+[00:10:17.060 --> 00:10:19.060]   and that I will faithfully
+[00:10:19.060 --> 00:10:21.060]   and partially
+[00:10:21.060 --> 00:10:22.060]   and justly
+[00:10:22.060 --> 00:10:25.060]   perform all the duties of my position
+[00:10:26.060 --> 00:10:28.060]   to the best of my ability.
+[00:10:38.060 --> 00:10:50.060]   Next we have Matthew Schakensky.
+[00:10:50.060 --> 00:11:01.580]   Matthew was 22 years old, received an Associate in Science degree in Homeland Security from
+[00:11:01.580 --> 00:11:05.860]   Middle City County College and a Bachelor of Science in Natural Security Studies from
+[00:11:05.860 --> 00:11:06.860]   New Jersey City University.
+[00:11:06.860 --> 00:11:07.860]   Welcome.
+[00:11:08.060 --> 00:11:38.040]   Thank you.
+[00:11:38.060 --> 00:11:40.760]   and the Constitution of New Jersey.
+[00:11:41.940 --> 00:11:44.560]   That I will bear true faith and allegiance to the same
+[00:11:44.560 --> 00:11:49.580]   and to the government established
+[00:11:49.580 --> 00:11:53.920]   in the United States and in this state
+[00:11:53.920 --> 00:11:57.120]   under the authority of the people
+[00:11:57.120 --> 00:11:59.700]   and that I will faithfully and partially
+[00:11:59.700 --> 00:12:03.520]   and justly perform all the duties of my position
+[00:12:03.520 --> 00:12:07.860]   to the best of my ability.
+[00:12:08.060 --> 00:12:08.600]   Congratulations.
+[00:12:12.120 --> 00:12:13.420]   Thank you so much.
+[00:12:31.860 --> 00:12:34.140]   We have Jason Petride.
+[00:12:34.900 --> 00:12:36.300]   Jason, please step forward.
+[00:12:37.160 --> 00:12:38.820]   Jason is also 22 years old.
+[00:12:39.280 --> 00:12:42.800]   He holds a Bachelor of Arts degree in Criminal Justice from Rutgers University.
+[00:12:42.960 --> 00:12:43.620]   Welcome, Jason.
+[00:13:01.560 --> 00:13:10.460]   That I will support the Constitution of the United States, and the Constitution of the
+[00:13:10.460 --> 00:13:18.160]   United States, that I will bear true faith and allegiance to the same, and to the government
+[00:13:18.160 --> 00:13:26.440]   established, in the United States, and in this state, under the authority of the people,
+[00:13:26.440 --> 00:13:31.140]   and that I will faithfully and partially and justly
+[00:13:31.140 --> 00:13:35.060]   perform all the duties of my position
+[00:13:35.060 --> 00:13:36.960]   with that to my ability.
+[00:13:37.140 --> 00:13:37.540]   Congratulations.
+[00:13:56.440 --> 00:14:03.480]   Brandon Rivera, please.
+[00:14:03.480 --> 00:14:07.140]   Brandon, step forward.
+[00:14:07.140 --> 00:14:12.020]   Brandon is 23 years old, holds an associate's degree in criminal justice from Buchdorf Community
+[00:14:12.020 --> 00:14:16.820]   College and a Bachelor of Science degree in criminal justice from New Jersey City University.
+[00:14:16.820 --> 00:14:21.820]   Welcome.
+[00:14:21.820 --> 00:14:51.800]   Thank you.
+[00:14:51.820 --> 00:14:59.480]   And to the government established, in the United States, and in the States, under the
+[00:14:59.480 --> 00:15:07.860]   authority of the people, and that I will faithfully, and partially, and justly, perform all the
+[00:15:07.860 --> 00:15:12.180]   duties of my position, to the best of my ability.
+[00:15:12.180 --> 00:15:12.880]   Congratulations.
+[00:15:21.820 --> 00:15:44.420]   Our last candidate is Christopher Serfico, 26 years old, receives a Bachelor of Arts
+[00:15:44.420 --> 00:15:47.640]   degree from the College of New Jersey majoring in Criminology.
+[00:15:47.640 --> 00:15:49.880]   Please step forward, Christopher.
+[00:15:49.880 --> 00:15:51.080]   I had two things going for him.
+[00:15:51.640 --> 00:15:53.000]   First of all, the last name.
+[00:15:53.640 --> 00:15:55.320]   Every department has to have a Serpico.
+[00:15:56.400 --> 00:15:59.040]   And I am an alumni of the College of New Jersey,
+[00:15:59.200 --> 00:16:00.540]   so you're in, man.
+[00:16:03.160 --> 00:16:04.060]   Only fooling.
+[00:16:15.660 --> 00:16:16.920]   Hi, Chris Serpico.
+[00:16:17.760 --> 00:16:19.000]   Do you solemnly swear?
+[00:16:19.880 --> 00:16:27.960]   That I will support the Constitution of the United States and the Constitution of New Jersey.
+[00:16:30.660 --> 00:16:36.220]   That I will bear true faith and allegiance to the same and to the governments established
+[00:16:36.220 --> 00:16:43.080]   in the United States and in the States under the authority of the people.
+[00:16:43.080 --> 00:16:48.260]   and that I will faithfully, impartially, and justly
+[00:16:48.260 --> 00:16:52.040]   perform all the duties of my position
+[00:16:52.040 --> 00:16:53.960]   for the rest of my body.
+[00:16:53.960 --> 00:16:54.560]   Thank you.
+[00:17:13.080 --> 00:17:42.160]   Again, I'd like to thank everyone for attending.
+[00:17:43.080 --> 00:17:45.260]   Chief, thank you so much for your hard work.
+[00:17:45.320 --> 00:17:46.900]   Guys from the department, great show up.
+[00:17:47.100 --> 00:17:47.640]   Great show up.
+[00:17:47.780 --> 00:17:48.560]   Thank you so much.
+[00:17:49.300 --> 00:17:50.140]   Family, thank you.
+[00:17:50.220 --> 00:17:51.340]   This concludes our ceremony.
+[00:17:51.780 --> 00:17:54.600]   We have a council meeting in five minutes, so you better get out while you can.
+[00:17:54.940 --> 00:17:55.460]   Thank you.
+[00:17:55.920 --> 00:17:56.500]   Thank you, guys.
+[00:17:56.620 --> 00:17:56.880]   Thank you.
+[00:18:13.080 --> 00:18:43.060]   Thank you.
+[00:18:43.080 --> 00:19:13.060]   Thank you.
+[00:19:13.080 --> 00:19:43.060]   Thank you.
+[00:19:43.080 --> 00:20:13.060]   Thank you.
+[00:20:13.080 --> 00:20:43.060]   Thank you.
+[00:20:43.080 --> 00:21:13.060]   Thank you.
+[00:21:13.080 --> 00:21:43.060]   Thank you.
+[00:21:43.080 --> 00:22:13.060]   Thank you.
+[00:22:13.080 --> 00:22:43.060]   Thank you.
+[00:22:43.080 --> 00:23:13.060]   Thank you.
+[00:23:13.080 --> 00:23:43.060]   Thank you.
+[00:23:43.080 --> 00:24:13.060]   Thank you.
+[00:24:13.080 --> 00:24:16.540]   to order, but everyone please rise for the salute to the flag.
+[00:24:17.820 --> 00:24:23.460]   I pledge allegiance to the flag of the United States of America, and to the republic for
+[00:24:23.460 --> 00:24:28.980]   which it stands, one nation of the battle, and to the world, and to the people of the
+[00:24:28.980 --> 00:24:29.320]   republic.
+[00:24:30.140 --> 00:24:32.260]   Councilwoman Walter, would you please lead us in a fair tonight?
+[00:24:35.000 --> 00:24:39.960]   O Lord, bless thy servants in the Ministry of Public Affairs, and serve thee in this
+[00:24:39.960 --> 00:24:45.540]   chamber give us quiet minds and hearts that we may hear thy voice help us to know when to speak
+[00:24:45.540 --> 00:24:50.620]   when to be silent give us strength to oppose the wrong and uphold the right and grant that we have
+[00:24:50.620 --> 00:24:57.100]   a good conscience and soul at peace with thee and with one another amen and now we'll ask for a moment
+[00:24:57.100 --> 00:25:02.000]   of silence please remembering those who are protecting our freedoms both here and abroad
+[00:25:02.000 --> 00:25:08.400]   for our first responders and for those who have made the ultimate sacrifice a moment of silence
+[00:25:08.400 --> 00:25:08.900]   please.
+[00:25:15.180 --> 00:25:15.780]   Thank you.
+[00:25:17.140 --> 00:25:18.480]   At this time, we'll be doing our
+[00:25:18.480 --> 00:25:20.640]   oaths of office for our incoming council members.
+[00:25:20.800 --> 00:25:22.580]   I'll be asking the podium and calling you up by
+[00:25:22.580 --> 00:25:23.040]   ward.
+[00:25:24.500 --> 00:25:25.480]   Everyone else can be seated.
+[00:25:31.060 --> 00:25:32.280]   The mayor would like to recognize
+[00:25:32.280 --> 00:25:33.220]   for a moment of silence.
+[00:25:35.100 --> 00:25:36.120]   Yes, thank you. Good evening.
+[00:25:36.180 --> 00:25:37.420]   Everyone, please rise. Please.
+[00:25:38.400 --> 00:25:55.100]   It's a very heavy heart. I'm sad, very sad, that I have to notify. I'm sure the council knows, but the residents might not know. A very unfortunate news that really shook the entire township, including the Public Works Department.
+[00:25:56.620 --> 00:26:08.300]   Kevin Wimmer, a 21-year employee with the township, on New Year's Day, suddenly and unexpectedly passed away.
+[00:26:10.700 --> 00:26:17.880]   Kevin started with the Public Works Department in 2000, and he has served as a heavy equipment operator for the last four years.
+[00:26:19.180 --> 00:26:21.120]   Kevin was skilled in many ways.
+[00:26:23.640 --> 00:26:28.520]   And one thing about Kevin, he was always there to help a friend or anyone who needed help.
+[00:26:29.320 --> 00:26:35.200]   His knowledge of the township's infrastructure was second to none and will be greatly missed.
+[00:26:36.620 --> 00:26:44.760]   Kevin was raised in the Madison Park section of Old Bridge and graduated from Cedar Ridge, class of 1983.
+[00:26:46.080 --> 00:26:49.480]   Kevin was also a volunteer member of the Madison Park Fire Department.
+[00:26:51.020 --> 00:26:56.480]   Kevin was an avid sportsman, and fishing was in his heart.
+[00:26:57.580 --> 00:27:05.000]   In addition to being a great employee, Kevin was an excellent father to his two children, Patrick and Aaron.
+[00:27:05.840 --> 00:27:10.600]   Kevin was a friend to all and will be greatly missed by everyone.
+[00:27:12.340 --> 00:27:20.060]   Funeral services will be held this Thursday at the Speezy Funeral Home in Sarahville from 4 to 8 p.m.
+[00:27:21.020 --> 00:27:25.240]   I ask you that you all keep Kevin and his family
+[00:27:25.240 --> 00:27:27.980]   in your thoughts and prayers
+[00:27:27.980 --> 00:27:30.660]   during this most difficult time one can only imagine.
+[00:27:31.940 --> 00:27:33.320]   Please, a moment of silence.
+[00:27:47.140 --> 00:27:48.120]   Thank you, Counselor.
+[00:27:51.020 --> 00:27:53.840]   Please be seated. At this time, we'll continue with our clarions.
+[00:28:17.940 --> 00:28:21.000]   I'd also like to recognize that we do have a congressman here with us tonight.
+[00:28:21.020 --> 00:28:22.800]   Representative, Congressman Sloan.
+[00:28:23.180 --> 00:28:25.000]   Thank you for attending our reorganization meeting.
+[00:28:25.100 --> 00:28:25.340]   You're welcome.
+[00:28:36.000 --> 00:28:36.480]   Okay.
+[00:28:37.040 --> 00:28:39.660]   So for our first swearing in,
+[00:28:39.720 --> 00:28:42.600]   I'm going to be swearing in our Ward 1 councilman-elect,
+[00:28:43.040 --> 00:28:45.140]   Kevin Garcia, will you please attend with a compliment?
+[00:28:51.020 --> 00:28:54.760]   Mr. Gracie, do you have anybody with you who would like to?
+[00:28:55.620 --> 00:28:58.420]   I have my wife, Patricia, and my mother.
+[00:29:00.660 --> 00:29:02.460]   Adira. Say hi, Adira.
+[00:29:04.020 --> 00:29:05.520]   Would you like to go by her or go by her?
+[00:29:09.820 --> 00:29:11.720]   Would you like to go by her or go by her?
+[00:29:12.560 --> 00:29:13.260]   Open to her.
+[00:29:13.280 --> 00:29:14.100]   Okay, there we go.
+[00:29:14.600 --> 00:29:16.740]   You can place your left hand and raise your right hand.
+[00:29:17.020 --> 00:29:18.120]   I'm going to have you repeat after me.
+[00:29:18.480 --> 00:29:19.340]   Don't go too far.
+[00:29:19.520 --> 00:29:20.780]   I have it here in case you want to.
+[00:29:20.900 --> 00:29:25.400]   So I state your name.
+[00:29:25.700 --> 00:29:33.340]   I, Kevin J. Garcia, do solemnly swear that I will support the Constitution of the United
+[00:29:33.340 --> 00:29:40.780]   States and the Constitution of New Jersey that I will bear true faith and allegiance
+[00:29:40.780 --> 00:29:50.660]   to the same and to the governments established in the United States and in this state.
+[00:29:50.900 --> 00:29:54.900]   and in this state under the authority of the people under the authority of the people and
+[00:29:54.900 --> 00:30:00.580]   that i will faithfully and that i will faithfully impartially impartially and justly and justly
+[00:30:00.580 --> 00:30:05.060]   perform all the duties of my position perform all the duties of my position to the best of
+[00:30:05.060 --> 00:30:08.820]   my ability to the best of my ability congratulations bye thank you
+[00:30:11.460 --> 00:30:13.860]   and mr russia i'm going to have you sign your oath really quick
+[00:30:14.820 --> 00:30:18.020]   there are two copies of it so i'm going to have you sign this one
+[00:30:20.900 --> 00:30:31.180]   Mr. Garcia, if you don't mind, please take your seat upon Council on Diaz.
+[00:30:31.200 --> 00:30:31.760]   Thank you.
+[00:30:31.980 --> 00:30:32.880]   Thank you very much.
+[00:30:50.900 --> 00:31:01.900]   Next we have our swearing in of Ward 2 Councilman-Elect Eric De Palma.
+[00:31:01.900 --> 00:31:11.900]   Would you like to invite your family up?
+[00:31:11.900 --> 00:31:14.320]   - Thank you.
+[00:31:14.320 --> 00:31:15.320]   - Thank you.
+[00:31:18.320 --> 00:31:20.620]   - Are you holding this time?
+[00:31:20.620 --> 00:31:22.620]   Okay, are you gonna hold it?
+[00:31:24.720 --> 00:31:26.520]   Left hand, right hand up, please.
+[00:31:26.520 --> 00:31:27.920]   And if you could repeat after me.
+[00:31:27.920 --> 00:31:29.100]   I, state your name.
+[00:31:29.100 --> 00:31:30.260]   - I, I will call me.
+[00:31:30.260 --> 00:31:31.260]   - You solemnly swear.
+[00:31:31.260 --> 00:31:32.100]   - You solemnly swear.
+[00:31:32.100 --> 00:31:32.940]   - That I will support.
+[00:31:32.940 --> 00:31:33.780]   - That I will support.
+[00:31:33.780 --> 00:31:35.940]   - The Constitution of the United States.
+[00:31:35.940 --> 00:31:37.180]   - The Constitution of the United States.
+[00:31:37.180 --> 00:31:38.680]   - And the Constitution of New Jersey.
+[00:31:38.680 --> 00:31:40.060]   - And the Constitution of New Jersey.
+[00:31:40.060 --> 00:31:41.280]   - That I will bear true faith
+[00:31:41.280 --> 00:31:48.000]   allegiance to the same and to the governments established in the United
+[00:31:48.000 --> 00:31:54.060]   States and in this state under the authority of the people and that I
+[00:31:54.060 --> 00:32:00.180]   will faithfully impartially and justly perform all the duties of my
+[00:32:00.180 --> 00:32:07.820]   position for the best of my ability. Congratulations.
+[00:32:11.280 --> 00:32:36.800]   Next I would like to invite up our council elect for Ward 3, Kiran Desai.
+[00:32:36.800 --> 00:32:42.920]   Mr. Desai would like to invite up his daughter who's going to swear him in
+[00:32:42.920 --> 00:32:47.240]   tonight, Vina Desai. I'd like to note that Vina Desai is a longtime resident of
+[00:32:47.240 --> 00:32:50.320]   Old Bridge Schools and graduated from our schools and is now a Superior Court
+[00:32:50.320 --> 00:32:51.160]   - Good job.
+[00:32:51.160 --> 00:32:52.300]   - So thank you and welcome.
+[00:32:52.300 --> 00:32:53.140]   Come on up.
+[00:32:53.140 --> 00:32:56.680]   Mr. Desai, would you like the code book or the Bible?
+[00:32:56.680 --> 00:32:57.760]   - Come on, guys.
+[00:32:57.760 --> 00:32:59.100]   - Then we got that here.
+[00:32:59.100 --> 00:32:59.940]   - I have it here now.
+[00:32:59.940 --> 00:33:03.440]   I have it for you to come to the skin and I can get that.
+[00:33:03.440 --> 00:33:06.300]   That's a hard piece, but I just locate it.
+[00:33:13.780 --> 00:33:15.140]   - I, state your name.
+[00:33:15.140 --> 00:33:16.560]   - I, Kiran Desai.
+[00:33:16.560 --> 00:33:17.720]   - Do solemnly swear.
+[00:33:17.720 --> 00:33:19.000]   - Do solemnly swear.
+[00:33:19.000 --> 00:33:20.320]   - That I will support.
+[00:33:20.320 --> 00:33:23.420]   that I will support the Constitution of the United States,
+[00:33:23.420 --> 00:33:25.700]   the Constitution of the United States,
+[00:33:25.700 --> 00:33:27.400]   and the Constitution of New Jersey,
+[00:33:27.400 --> 00:33:29.540]   and the Constitution of New Jersey,
+[00:33:29.540 --> 00:33:32.300]   that I will bear true faith and allegiance to the same,
+[00:33:32.300 --> 00:33:36.180]   that I will bear true faith and allegiance to the same,
+[00:33:36.180 --> 00:33:38.000]   and to the government established,
+[00:33:38.000 --> 00:33:40.420]   and the government established,
+[00:33:40.420 --> 00:33:42.640]   in the United States and in this state,
+[00:33:42.640 --> 00:33:45.220]   in the United States and in this state,
+[00:33:45.220 --> 00:33:47.200]   under the authority of the people,
+[00:33:47.200 --> 00:33:49.520]   under the authority of the people,
+[00:33:49.520 --> 00:34:04.540]   And that I will faithfully, impartially, and justly perform all the duties of my position
+[00:34:04.540 --> 00:34:07.480]   to the best of my ability.
+[00:34:08.860 --> 00:34:10.700]   That's it, right? Congratulations.
+[00:34:19.520 --> 00:34:49.500]   Thank you.
+[00:34:49.520 --> 00:35:04.520]   Next we have Councilman-Elect for Ward 5, Mr. Anthony Paschetti.
+[00:35:05.060 --> 00:35:05.820]   Oh, you're already here.
+[00:35:05.880 --> 00:35:06.060]   Hello.
+[00:35:08.560 --> 00:35:13.840]   If you could raise your right hand, Mr. Paschetti.
+[00:35:14.260 --> 00:35:15.560]   And if you could repeat after me.
+[00:35:15.760 --> 00:35:16.640]   I, state your name.
+[00:35:17.100 --> 00:35:18.020]   I, Tony Paschetti.
+[00:35:18.020 --> 00:35:23.700]   to solemnly swear that i will support the constitution of the united states
+[00:35:25.380 --> 00:35:30.580]   and the constitution of new jersey that i will bear true faith and allegiance to the same
+[00:35:33.620 --> 00:35:39.380]   and to the governments established in the united states and in this state
+[00:35:40.260 --> 00:35:47.140]   under the authority of the people and that i will faithfully impartially and justly
+[00:35:48.020 --> 00:35:52.940]   Perform all the duties of my position to the best of my ability.
+[00:35:54.060 --> 00:35:54.420]   Congratulations.
+[00:36:00.000 --> 00:36:01.780]   Before you go, I just need to sign your oath.
+[00:36:15.200 --> 00:36:16.580]   Have a seat on your face, please.
+[00:36:18.020 --> 00:36:30.020]   And finally, I'd like to invite up our Ward 6 Councilman-elect, Mr. John Murphy.
+[00:36:30.020 --> 00:36:35.020]   Mr. John Murphy is going to be sworn in tonight by our Township Attorney Mark Rezzelli.
+[00:36:48.020 --> 00:36:53.940]   yeah that's good so i like the big print that's good i'm getting old
+[00:36:56.100 --> 00:37:01.780]   there you go left hand down right hand up there you go i say your name
+[00:37:01.780 --> 00:37:07.140]   i john murphy you solemnly swear you solemnly swear that i will support the constitution of
+[00:37:07.140 --> 00:37:10.820]   the united states and i will support the constitution of the united states and the
+[00:37:10.820 --> 00:37:16.220]   the Constitution of the State of New Jersey, and that I will bear true faith and
+[00:37:16.220 --> 00:37:24.400]   allegiance to the same, and to the governments established in the United
+[00:37:24.400 --> 00:37:30.720]   States and in this state, under the authority of the people,
+[00:37:30.720 --> 00:37:38.320]   that I will faithfully, impartially, and justly perform all the duties of my
+[00:37:38.320 --> 00:37:39.320]   Thank you, Richie.
+[00:37:39.320 --> 00:37:43.320]   To the best of my ability.
+[00:37:43.320 --> 00:37:44.320]   Congratulations.
+[00:37:48.320 --> 00:37:49.320]   Thank you so much.
+[00:38:08.320 --> 00:38:33.420]   That was the exciting part, so if anybody needs to leave, probably now time's to go.
+[00:38:38.320 --> 00:39:06.180]   This meeting is being held in conformance with the Open Public Meetings Act.
+[00:39:06.180 --> 00:39:09.780]   has been given to the newspaper and notice the meeting has been posted in public places.
+[00:39:09.780 --> 00:39:15.380]   The next open public meeting of the council will be held on January 11th, 2022 at 7:30 PM.
+[00:39:17.460 --> 00:39:22.740]   We'll take our first roll call. When I call your name, please note here or present. Mr. De Palma?
+[00:39:22.740 --> 00:39:24.500]   - Here. - Mr. Desai?
+[00:39:24.500 --> 00:39:26.580]   - Here. - Mr. Garcia?
+[00:39:26.580 --> 00:39:28.900]   - Here. - Dr. Greenberg-Belli?
+[00:39:28.900 --> 00:39:30.820]   - Mr. Garcia. - Mr. Murphy?
+[00:39:30.820 --> 00:39:32.260]   - Here. - Mr. Pisciti?
+[00:39:32.260 --> 00:39:34.020]   - Present. - Ms. Sohor?
+[00:39:34.020 --> 00:39:35.460]   - Here. - Ms. Walker?
+[00:39:35.460 --> 00:39:43.780]   we have eight present next on our agenda is a nomination for council president
+[00:39:44.500 --> 00:39:49.220]   would any member of council like to make a nomination for our council president for a term
+[00:39:49.220 --> 00:39:56.420]   oh sorry for a term of january 1st 2022 to december 31st 2023 yes i nominate mary so hard
+[00:39:59.780 --> 00:40:03.200]   - Second by Dr. Greenberg-Belli and Mr. Murphy.
+[00:40:04.200 --> 00:40:05.440]   Second by Mr. Murphy.
+[00:40:07.320 --> 00:40:09.360]   We'll take a, hmm?
+[00:40:09.360 --> 00:40:10.900]   Are there any other nominations?
+[00:40:12.720 --> 00:40:14.700]   Seeing none, I'll take a roll call.
+[00:40:14.700 --> 00:40:16.640]   Mr. DePalma? - Yes.
+[00:40:16.640 --> 00:40:18.340]   - Mr. Desai? - Yes.
+[00:40:18.340 --> 00:40:20.120]   - Mr. Garcia? - Yes.
+[00:40:20.120 --> 00:40:21.940]   - Dr. Greenberg-Belli? - Yes.
+[00:40:21.940 --> 00:40:23.500]   - Mr. Murphy? - Yes.
+[00:40:23.500 --> 00:40:24.880]   - Mr. Pisciti? - Yes.
+[00:40:24.880 --> 00:40:26.500]   - Ms. Sohor? - Yes.
+[00:40:26.500 --> 00:40:27.660]   - Ms. Walker? - Yes.
+[00:40:27.660 --> 00:40:30.160]   We have eight eyes and I will happily turn over
+[00:40:30.160 --> 00:40:31.720]   the meeting to President Sohor.
+[00:40:57.660 --> 00:41:27.640]   Thank you.
+[00:41:27.660 --> 00:41:57.640]   Thank you.
+[00:41:57.660 --> 00:42:27.640]   Thank you.
+[00:42:27.660 --> 00:42:51.780]   Next, I'll be asking for someone to do a nomination for Council Vice President for
+[00:42:51.780 --> 00:42:58.000]   the term of 1-1-2022 to 12-31-2023.
+[00:42:59.040 --> 00:43:00.820]   Nominate, Councilwoman Debbie Walker.
+[00:43:01.200 --> 00:43:01.800]   I second it.
+[00:43:02.520 --> 00:43:08.740]   Nominated by Councilman De Palma, second by Councilwoman Greenberg, and is there anyone
+[00:43:08.740 --> 00:43:10.640]   else wish to make a nomination?
+[00:43:13.240 --> 00:43:16.800]   Okay, we'll close the nominations, and we'll go to roll call.
+[00:43:17.100 --> 00:43:17.980]   Thank you, Mr. De Palma.
+[00:43:18.260 --> 00:43:18.520]   Yes.
+[00:43:19.000 --> 00:43:19.660]   Mr. Desai.
+[00:43:20.240 --> 00:43:20.760]   Yes.
+[00:43:21.300 --> 00:43:22.660]   Mr. Garcia? Yes.
+[00:43:22.980 --> 00:43:24.520]   Dr. Greenberg-Belli? Yes.
+[00:43:24.640 --> 00:43:25.840]   Mr. Murphy? Yes.
+[00:43:25.960 --> 00:43:27.140]   Mr. Pisciti? Yes.
+[00:43:27.260 --> 00:43:28.420]   Ms. Walker? Yes.
+[00:43:28.500 --> 00:43:29.620]   President Sohor? Yes.
+[00:43:30.040 --> 00:43:30.720]   We have eight eyes.
+[00:43:33.280 --> 00:43:33.640]   Congratulations.
+[00:43:33.640 --> 00:43:34.180]   Thank you.
+[00:43:51.300 --> 00:44:01.020]   I, Debbie Walker, do solemnly swear that I will support the Constitution of the United
+[00:44:01.020 --> 00:44:09.660]   States and the Constitution of the State of New Jersey that I will bear true faith and
+[00:44:09.660 --> 00:44:17.960]   allegiance to the same and to the governments established in the United States and in this
+[00:44:17.960 --> 00:44:23.740]   in the United States and in this state, under the authority of the people, and that I will
+[00:44:23.740 --> 00:44:29.340]   faithfully, and that I will faithfully, and partially, and partially, and justly, perform
+[00:44:29.340 --> 00:44:33.880]   all the duties of Council Vice President, perform all the duties of Council Vice President,
+[00:44:33.940 --> 00:44:37.640]   according to the best of my ability, according to the best of my ability, so help me God.
+[00:44:37.640 --> 00:44:38.380]   So help me God.
+[00:44:38.480 --> 00:44:38.840]   Congratulations.
+[00:44:47.960 --> 00:45:13.700]   Okay, congratulations, Councilwoman Walker.
+[00:45:13.700 --> 00:45:17.700]   Next will be a resolution of the Township Council of the Township Appointment.
+[00:45:17.700 --> 00:45:21.300]   of a council representative to the planning board,
+[00:45:21.300 --> 00:45:25.200]   and the term will be from January 1st, 2022
+[00:45:25.200 --> 00:45:27.900]   to December 31st, 2022.
+[00:45:27.900 --> 00:45:29.300]   Do I have a nomination?
+[00:45:31.080 --> 00:45:33.580]   - I'd like to nominate Eric De Palma.
+[00:45:33.580 --> 00:45:34.960]   - I'll second it.
+[00:45:38.920 --> 00:45:41.140]   - Any other, I'm sorry, any other nominations?
+[00:45:43.060 --> 00:45:44.680]   Nope, I'll close nominations.
+[00:45:45.820 --> 00:45:46.860]   - Mr. De Palma?
+[00:45:47.700 --> 00:45:48.700]   Yes.
+[00:45:48.700 --> 00:45:49.700]   Mr. Desai?
+[00:45:49.700 --> 00:45:50.700]   Yes.
+[00:45:50.700 --> 00:45:51.700]   Mr. Garcia?
+[00:45:51.700 --> 00:45:52.700]   Yes.
+[00:45:52.700 --> 00:45:53.700]   Dr. Greenberg-Bellet?
+[00:45:53.700 --> 00:45:54.700]   Yes.
+[00:45:54.700 --> 00:45:55.700]   Mr. Murphy?
+[00:45:55.700 --> 00:45:56.700]   Yes.
+[00:45:56.700 --> 00:45:57.700]   Mr. Pisciti?
+[00:45:57.700 --> 00:45:58.700]   Yes.
+[00:45:58.700 --> 00:45:59.700]   Ms. Walker?
+[00:45:59.700 --> 00:46:00.700]   Yes.
+[00:46:00.700 --> 00:46:01.700]   President Sohor?
+[00:46:01.700 --> 00:46:02.700]   Yes.
+[00:46:02.700 --> 00:46:04.700]   We have eight ayes.
+[00:46:04.700 --> 00:46:12.220]   Next will be a resolution of the Township Council of Old Bridge appointing members to the Municipal
+[00:46:12.220 --> 00:46:14.480]   Utilities Authority.
+[00:46:14.480 --> 00:46:16.340]   There is a five-year appointment.
+[00:46:16.340 --> 00:46:23.780]   The term will be February 1st, 2022, to January 31st, 2027.
+[00:46:24.140 --> 00:46:25.160]   Do I have a nomination?
+[00:46:25.620 --> 00:46:27.220]   I'd like to nominate Anita Greenberg.
+[00:46:27.800 --> 00:46:28.140]   Second.
+[00:46:29.640 --> 00:46:34.660]   I'm nominated by Mr. Peschetti, second by Mrs. Walker,
+[00:46:35.040 --> 00:46:37.680]   and is there anyone else that would like to make a nomination?
+[00:46:40.480 --> 00:46:44.120]   Seeing no hands, I will close the nominations and ask for a vote.
+[00:46:44.540 --> 00:46:45.220]   Mr. DePalma?
+[00:46:46.340 --> 00:46:46.860]   Yes.
+[00:46:47.220 --> 00:46:47.920]   Mr. Desai?
+[00:46:48.260 --> 00:46:48.520]   Yes.
+[00:46:48.800 --> 00:46:49.380]   Mr. Garcia?
+[00:46:49.780 --> 00:46:50.020]   Yes.
+[00:46:50.180 --> 00:46:51.240]   Dr. Greenberg-Bellet?
+[00:46:51.400 --> 00:46:51.700]   Yes.
+[00:46:51.780 --> 00:46:52.320]   Mr. Murphy?
+[00:46:53.220 --> 00:46:53.580]   Yes.
+[00:46:53.840 --> 00:46:54.500]   Mr. Pisciti?
+[00:46:54.860 --> 00:46:55.120]   Yes.
+[00:46:55.240 --> 00:46:55.720]   Ms. Walker?
+[00:46:56.060 --> 00:46:56.340]   Yes.
+[00:46:56.400 --> 00:46:57.020]   President Sohor?
+[00:46:57.240 --> 00:46:57.580]   Yes.
+[00:46:57.700 --> 00:46:58.320]   We have eight eyes.
+[00:46:58.800 --> 00:46:59.180]   Okay.
+[00:46:59.320 --> 00:47:03.640]   Next will be an appointment for a two-year unexpired term.
+[00:47:04.180 --> 00:47:10.400]   The term would be from February 2022 to January 2024.
+[00:47:10.980 --> 00:47:12.020]   Do I have a nomination?
+[00:47:12.420 --> 00:47:13.860]   I nominate Mark Rizzoli.
+[00:47:14.360 --> 00:47:15.520]   Do I have a second?
+[00:47:15.520 --> 00:47:16.240]   I'll second.
+[00:47:16.340 --> 00:47:21.720]   Okay, nominated by Dr. Greenberg-Belley, seconded by Mr. De Palma.
+[00:47:21.960 --> 00:47:23.540]   Are there any other nominations?
+[00:47:27.700 --> 00:47:31.080]   I will close nominations and have a roll call, please.
+[00:47:31.340 --> 00:47:32.000]   Mr. De Palma?
+[00:47:32.620 --> 00:47:33.180]   Yes.
+[00:47:33.660 --> 00:47:34.340]   Mr. Desai?
+[00:47:34.720 --> 00:47:34.960]   Yes.
+[00:47:35.840 --> 00:47:36.440]   Mr. Garcia?
+[00:47:36.940 --> 00:47:37.200]   Yes.
+[00:47:37.660 --> 00:47:38.720]   Dr. Greenberg-Belley?
+[00:47:39.000 --> 00:47:39.380]   Yes.
+[00:47:39.480 --> 00:47:40.060]   Mr. Murphy?
+[00:47:40.940 --> 00:47:41.140]   Yes.
+[00:47:41.320 --> 00:47:42.020]   Mr. Pisciti?
+[00:47:42.400 --> 00:47:42.680]   Yes.
+[00:47:42.840 --> 00:47:43.320]   Ms. Walker?
+[00:47:43.740 --> 00:47:44.020]   Yes.
+[00:47:44.020 --> 00:47:44.840]   Mr. President Sohor?
+[00:47:45.060 --> 00:47:45.380]   Yes.
+[00:47:45.540 --> 00:47:46.100]   That's eight eyes.
+[00:47:46.340 --> 00:47:59.240]   Okay, next is a resolution of the Township Council of Old Bridge appointing members to the Recreation Advisory Committee.
+[00:47:59.400 --> 00:48:05.780]   We'll start with the council people, which, do I have a nomination for a member for the recreation?
+[00:48:06.100 --> 00:48:07.380]   I nominate John Marcy.
+[00:48:07.380 --> 00:48:14.360]   Okay, the term would be January 2022 to December 31st, 2022.
+[00:48:14.900 --> 00:48:15.400]   I'll second.
+[00:48:15.880 --> 00:48:23.960]   Okay. Anyone else? Close the nominations and let's have a roll call.
+[00:48:23.960 --> 00:48:31.080]   Mr. De Palma? Yes. Mr. Desai? Yes. Mr. Garcia? Yes. Dr. Greenberg-Belli? Yes. Mr. Murphy? Yes.
+[00:48:31.080 --> 00:48:35.480]   Mr. Pisciti? Yes. Ms. Walker? Yes. President Sohor? Yes. That's eight ayes.
+[00:48:36.680 --> 00:48:46.140]   Next will be a second council person for the Recreation Board, the same term, 1-1-2022, to December 31st, 2022.
+[00:48:46.620 --> 00:48:49.320]   I would like to nominate Councilwoman Debbie Walker.
+[00:48:49.880 --> 00:48:50.580]   I second it.
+[00:48:51.980 --> 00:48:53.440]   Any other nomination?
+[00:48:54.620 --> 00:48:57.000]   Okay, we'll close nominations and vote.
+[00:48:57.480 --> 00:48:58.120]   Mr. De Palma?
+[00:48:58.340 --> 00:48:58.600]   Yes.
+[00:48:58.800 --> 00:48:59.440]   Mr. Desai?
+[00:49:00.440 --> 00:49:01.340]   Mr. Garcia?
+[00:49:01.860 --> 00:49:02.100]   Yes.
+[00:49:02.200 --> 00:49:03.020]   Dr. Greenberg-Belli?
+[00:49:03.340 --> 00:49:03.700]   Yes.
+[00:49:03.780 --> 00:49:04.300]   Mr. Murphy?
+[00:49:04.880 --> 00:49:05.100]   Yes.
+[00:49:05.280 --> 00:49:05.880]   Mr. Pisciti?
+[00:49:06.180 --> 00:49:06.460]   Yes.
+[00:49:06.580 --> 00:49:07.420]   - Ms. Walker?
+[00:49:07.420 --> 00:49:08.240]   - Yes.
+[00:49:08.240 --> 00:49:09.080]   - President Sohor?
+[00:49:09.080 --> 00:49:09.920]   - Yes.
+[00:49:09.920 --> 00:49:10.840]   - That's eight eyes.
+[00:49:10.840 --> 00:49:12.640]   - Next will be another council position
+[00:49:12.640 --> 00:49:14.840]   for the Recreation Board.
+[00:49:18.900 --> 00:49:19.740]   - Second.
+[00:49:20.740 --> 00:49:22.960]   - Do I have anyone else for a nomination?
+[00:49:24.440 --> 00:49:26.560]   I'll close nominations.
+[00:49:26.560 --> 00:49:27.580]   - Mr. De Palma?
+[00:49:27.580 --> 00:49:28.420]   - Yes.
+[00:49:28.420 --> 00:49:29.260]   - Mr. Desai?
+[00:49:29.260 --> 00:49:30.100]   - Yes.
+[00:49:30.100 --> 00:49:31.100]   - Mr. Garcia?
+[00:49:31.100 --> 00:49:31.940]   - Yes.
+[00:49:31.940 --> 00:49:32.780]   - Dr. Greenberg-Belli?
+[00:49:32.780 --> 00:49:33.620]   - Yes.
+[00:49:33.620 --> 00:49:34.460]   - Mr. Pisciti?
+[00:49:34.460 --> 00:49:35.460]   - Yes.
+[00:49:35.460 --> 00:49:36.240]   - Ms. Walker?
+[00:49:36.240 --> 00:49:37.240]   Yes.
+[00:49:37.240 --> 00:49:38.240]   Eight ayes.
+[00:49:38.240 --> 00:49:43.240]   Next we will be appointing members to the advisory committee of the recreation board.
+[00:49:43.240 --> 00:49:46.580]   I'd like to entertain motions now.
+[00:49:46.580 --> 00:49:47.800]   Who would you like to nominate?
+[00:49:47.800 --> 00:49:50.240]   I'd like to nominate Brian Burns.
+[00:49:50.240 --> 00:49:51.240]   Okay.
+[00:49:51.240 --> 00:49:53.020]   All right.
+[00:49:53.020 --> 00:49:54.020]   Anyone else?
+[00:49:54.020 --> 00:49:56.700]   We'll close the nominations.
+[00:49:56.700 --> 00:50:00.480]   No, no, no.
+[00:50:00.480 --> 00:50:05.860]   We're going to ... Okay, let us go through ... Yeah.
+[00:50:05.860 --> 00:50:17.560]   do individually. Okay. So we have on the floor right now, Brian Burns. Okay. And the term
+[00:50:17.560 --> 00:50:25.680]   will be from all these terms for the recreation board are from January 1st, 2022 to December
+[00:50:25.680 --> 00:50:27.680]   - For 31st, 2023.
+[00:50:30.680 --> 00:50:33.920]   - So, we're voting. - Brian Burns, right.
+[00:50:33.920 --> 00:50:35.240]   - Mr. De Palma? - Yes.
+[00:50:35.240 --> 00:50:36.880]   - Mr. Desai? - Yes.
+[00:50:36.880 --> 00:50:38.120]   - Mr. Garcia? - Yes.
+[00:50:38.120 --> 00:50:39.600]   - Dr. Greenberg-Belli? - Yes.
+[00:50:39.600 --> 00:50:40.940]   - Mr. Murphy? - Yes.
+[00:50:40.940 --> 00:50:42.060]   - Mr. Pisciti? - Yes.
+[00:50:42.060 --> 00:50:43.180]   - Ms. Walker? - Yes.
+[00:50:43.180 --> 00:50:44.580]   - President Sohor? - Yes.
+[00:50:46.280 --> 00:50:48.240]   - Okay, I need another nomination
+[00:50:48.240 --> 00:50:50.580]   for the Recreation Board.
+[00:50:53.720 --> 00:50:56.320]   - I'd like to nominate Craig Brown.
+[00:50:57.300 --> 00:50:58.940]   - I'll second Mr. Brown.
+[00:51:00.660 --> 00:51:02.060]   Any other nomination?
+[00:51:02.980 --> 00:51:04.540]   We'll close and have a vote.
+[00:51:06.040 --> 00:51:07.440]   - Mr. De Palma?
+[00:51:07.440 --> 00:51:08.800]   - Yes. - Mr. Desai?
+[00:51:08.800 --> 00:51:09.860]   - Yes. - Mr. Garcia?
+[00:51:09.860 --> 00:51:11.340]   - Yes. - Dr. Greenberg-Bell-Eye?
+[00:51:11.340 --> 00:51:12.960]   - Yes. - Mr. Murphy?
+[00:51:12.960 --> 00:51:13.880]   - Yes. - Mr. Pisciti?
+[00:51:13.880 --> 00:51:14.960]   - Yes. - Ms. Walker?
+[00:51:14.960 --> 00:51:16.100]   - Yes. - President Sohor?
+[00:51:16.100 --> 00:51:17.960]   - Yes. - Eight ayes.
+[00:51:17.960 --> 00:51:20.520]   - Okay, and we have another appointment,
+[00:51:20.520 --> 00:51:23.240]   another opening on the Recreation Advisory Committee.
+[00:51:23.240 --> 00:51:25.660]   - I'd like to nominate Luane Freeman.
+[00:51:25.660 --> 00:51:27.100]   - I'll second it.
+[00:51:27.100 --> 00:51:29.440]   - Okay, that was motioned by Mrs. Walker,
+[00:51:29.440 --> 00:51:32.180]   seconded by Dr. Greenberg-Belli.
+[00:51:32.180 --> 00:51:34.140]   Are there any other nominations?
+[00:51:36.780 --> 00:51:38.280]   I'll close the nomination.
+[00:51:40.180 --> 00:51:41.120]   Mr. De Palma?
+[00:51:42.240 --> 00:51:43.080]   - Yes.
+[00:51:43.080 --> 00:51:44.440]   - Mr. Desai?
+[00:51:44.440 --> 00:51:45.320]   - Mr. Garcia?
+[00:51:45.320 --> 00:51:46.160]   - Yes.
+[00:51:46.160 --> 00:51:47.640]   - Dr. Greenberg-Belli?
+[00:51:47.640 --> 00:51:48.480]   - Yes.
+[00:51:48.480 --> 00:51:49.320]   - Mr. Murphy?
+[00:51:49.320 --> 00:51:50.160]   - Yes.
+[00:51:50.160 --> 00:51:51.000]   - Mr. Fiskitti? - Yes.
+[00:51:51.000 --> 00:51:51.840]   - Ms. Walker? - Yes.
+[00:51:51.840 --> 00:51:53.120]   - President Zohor? - Yes.
+[00:51:53.120 --> 00:51:54.120]   That's 8 ayes.
+[00:51:54.120 --> 00:51:55.120]   Okay.
+[00:51:55.120 --> 00:51:58.620]   May I have another advisory seat open?
+[00:51:58.620 --> 00:52:02.880]   We can make a motion for Nanette Gallagher.
+[00:52:02.880 --> 00:52:04.880]   I'll second.
+[00:52:04.880 --> 00:52:05.880]   Okay.
+[00:52:05.880 --> 00:52:06.880]   Nanette Gallagher.
+[00:52:06.880 --> 00:52:07.880]   I'll second.
+[00:52:07.880 --> 00:52:08.880]   Okay.
+[00:52:08.880 --> 00:52:09.880]   Thank you.
+[00:52:09.880 --> 00:52:11.880]   We have Mr. Paschetti and Mr. Garcia.
+[00:52:11.880 --> 00:52:14.880]   I'll close the nominations.
+[00:52:14.880 --> 00:52:15.880]   Okay.
+[00:52:15.880 --> 00:52:16.880]   Mr. De Palma?
+[00:52:16.880 --> 00:52:17.880]   Yes.
+[00:52:17.880 --> 00:52:18.880]   Mr. Desai?
+[00:52:18.880 --> 00:52:19.880]   Mr. Garcia?
+[00:52:19.880 --> 00:52:20.880]   Yes.
+[00:52:20.880 --> 00:52:21.880]   Dr. Greenberg-Belli?
+[00:52:21.880 --> 00:52:22.880]   Yes.
+[00:52:22.880 --> 00:52:28.640]   Mr. Murphy? Mr. Pisciti? Yes. Ms. Walker? Yes. President Sohor? Yes. At the 8i.
+[00:52:29.840 --> 00:52:35.120]   I have another seat for recreation. I'd like to nominate Sam Ferraro. Second.
+[00:52:36.560 --> 00:52:46.080]   Close the nominations. Mr. De Palma? Yes. Mr. Desai? Mr. Garcia? Yes. Dr. Greenberg-Valley? Mr. Murphy?
+[00:52:47.680 --> 00:52:52.480]   Mr. Murphy? Mr. Murphy, I need your vote.
+[00:52:52.880 --> 00:52:56.880]   - Sam Ferreira for an appointment to Rec Board.
+[00:52:56.880 --> 00:52:57.880]   Yes.
+[00:52:57.880 --> 00:52:58.880]   Mr. Walker.
+[00:52:58.880 --> 00:52:59.880]   - Yes.
+[00:52:59.880 --> 00:53:00.880]   - Oh, I'm so sorry.
+[00:53:00.880 --> 00:53:01.880]   Mr. Pisciti.
+[00:53:01.880 --> 00:53:02.880]   - Yes.
+[00:53:02.880 --> 00:53:03.880]   - Ms. Walker.
+[00:53:03.880 --> 00:53:04.880]   - Yes.
+[00:53:04.880 --> 00:53:05.880]   - President Zohor.
+[00:53:05.880 --> 00:53:06.880]   - Yes.
+[00:53:06.880 --> 00:53:07.880]   - That's eight.
+[00:53:07.880 --> 00:53:11.880]   - And there's, do you have a nomination, Mr. Murphy?
+[00:53:11.880 --> 00:53:14.880]   For Recreation Board?
+[00:53:14.880 --> 00:53:15.880]   Okay.
+[00:53:15.880 --> 00:53:16.880]   Okay.
+[00:53:16.880 --> 00:53:21.880]   So nominated by Mr. Murphy and seconded by Dr. Greenberg-Belli.
+[00:53:21.880 --> 00:53:27.420]   We'll close the nominations and vote.
+[00:53:27.420 --> 00:53:29.220]   Mr. De Palma?
+[00:53:29.220 --> 00:53:30.220]   Yes.
+[00:53:30.220 --> 00:53:31.220]   Mr. Desai?
+[00:53:31.220 --> 00:53:32.220]   Yes.
+[00:53:32.220 --> 00:53:33.220]   Mr. Garcia?
+[00:53:33.220 --> 00:53:34.220]   Yes.
+[00:53:34.220 --> 00:53:35.220]   Dr. Greenberg-Belli?
+[00:53:35.220 --> 00:53:36.220]   Yes.
+[00:53:36.220 --> 00:53:37.220]   Mr. Murphy?
+[00:53:37.220 --> 00:53:38.220]   Yes.
+[00:53:38.220 --> 00:53:39.220]   Mr. Pisciti?
+[00:53:39.220 --> 00:53:40.220]   Yes.
+[00:53:40.220 --> 00:53:41.220]   Ms. Walker?
+[00:53:41.220 --> 00:53:42.220]   Yes.
+[00:53:42.220 --> 00:53:43.220]   President Sohor?
+[00:53:43.220 --> 00:53:44.220]   Yes.
+[00:53:44.220 --> 00:53:45.220]   That's eight ayes.
+[00:53:45.220 --> 00:53:46.220]   All right.
+[00:53:46.220 --> 00:53:47.220]   Next will be appointing members to the Zoning Board of Adjustments.
+[00:53:47.220 --> 00:53:53.320]   for from January 1st, 2022 to December 31st, 2025.
+[00:53:54.280 --> 00:53:56.320]   I'd like to nominate Roseanne Andrews.
+[00:53:59.320 --> 00:54:00.680]   Any other nomination?
+[00:54:01.920 --> 00:54:03.520]   We'll close the nominations.
+[00:54:04.640 --> 00:54:05.340]   Mr. De Palma?
+[00:54:05.660 --> 00:54:05.940]   Yes.
+[00:54:06.280 --> 00:54:06.920]   Mr. Desai?
+[00:54:07.520 --> 00:54:07.680]   Yes.
+[00:54:07.840 --> 00:54:08.340]   Mr. Garcia?
+[00:54:08.820 --> 00:54:09.040]   Yes.
+[00:54:09.160 --> 00:54:10.040]   Dr. Greenberg-Bellet?
+[00:54:10.260 --> 00:54:10.480]   Yes.
+[00:54:10.600 --> 00:54:11.160]   Mr. Murphy?
+[00:54:11.540 --> 00:54:11.760]   Yes.
+[00:54:11.800 --> 00:54:12.440]   Mr. Pisciti?
+[00:54:12.760 --> 00:54:13.020]   Yes.
+[00:54:13.120 --> 00:54:13.600]   Ms. Walker?
+[00:54:13.960 --> 00:54:14.240]   Yes.
+[00:54:14.320 --> 00:54:14.940]   President Sohor?
+[00:54:15.160 --> 00:54:15.460]   Yes.
+[00:54:15.540 --> 00:54:16.080]   That's eight ayes.
+[00:54:16.680 --> 00:54:24.800]   Okay, next will be a term for January 1st, 2022 to December 31st, 2025.
+[00:54:25.940 --> 00:54:28.000]   I'd like to nominate Patty Testaverity.
+[00:54:28.300 --> 00:54:28.600]   Second.
+[00:54:29.920 --> 00:54:34.220]   Okay, nominated by Dr. Greenberg-Belli, second by Mrs. Walker.
+[00:54:36.060 --> 00:54:37.520]   Close the nominations.
+[00:54:38.740 --> 00:54:39.380]   Mr. De Palma?
+[00:54:39.720 --> 00:54:39.980]   Yes.
+[00:54:40.060 --> 00:54:40.760]   Mr. Desai?
+[00:54:41.180 --> 00:54:41.420]   Yes.
+[00:54:41.720 --> 00:54:42.320]   Mr. Garcia?
+[00:54:42.760 --> 00:54:43.000]   Yes.
+[00:54:43.120 --> 00:54:43.920]   Dr. Greenberg-Belli?
+[00:54:44.200 --> 00:54:44.420]   Yes.
+[00:54:44.560 --> 00:54:45.140]   Mr. Murphy?
+[00:54:45.380 --> 00:54:45.680]   Yes.
+[00:54:45.680 --> 00:54:46.440]   Mr. Pisciti?
+[00:54:46.680 --> 00:54:47.520]   - Yes.
+[00:54:47.520 --> 00:54:48.340]   - Ms. Walker?
+[00:54:48.340 --> 00:54:49.180]   - Yes.
+[00:54:49.180 --> 00:54:50.020]   - President Sahur?
+[00:54:50.020 --> 00:54:50.860]   - Yes.
+[00:54:50.860 --> 00:54:51.940]   - That's eight ayes.
+[00:54:51.940 --> 00:54:53.040]   - Okay, next will be an opening for an alternate seat,
+[00:54:53.040 --> 00:54:58.040]   number two, term is 1/2022 through December 31st, 2023.
+[00:55:00.040 --> 00:55:02.440]   - I'd like to move on to the Justice Council.
+[00:55:02.440 --> 00:55:03.360]   - I'll second it.
+[00:55:09.840 --> 00:55:12.220]   - Nominated by Dr. Greenberg-Belli,
+[00:55:12.220 --> 00:55:14.980]   seconded by Mr. Paschetti,
+[00:55:14.980 --> 00:55:16.840]   and I will close the nominations.
+[00:55:17.960 --> 00:55:18.940]   - Mr. De Palma?
+[00:55:18.940 --> 00:55:20.420]   - Yes.
+[00:55:20.420 --> 00:55:21.880]   - Mr. Desai?
+[00:55:21.880 --> 00:55:22.840]   - Yes. - Mr. Garcia?
+[00:55:22.840 --> 00:55:24.820]   - Yes. - Dr. Greenberg-Belli?
+[00:55:24.820 --> 00:55:26.160]   - Yes. - Mr. Murphy?
+[00:55:26.160 --> 00:55:27.100]   - Yes. - Mr. Piscitti?
+[00:55:27.100 --> 00:55:28.180]   - Yes. - Ms. Walker?
+[00:55:28.180 --> 00:55:29.340]   - Yes. - President Sohor?
+[00:55:29.340 --> 00:55:30.840]   - Yes. - That they'd aye.
+[00:55:30.840 --> 00:55:34.420]   - Okay, next is a resolution of the Township Council
+[00:55:34.420 --> 00:55:36.320]   of the Township of Old Bridge,
+[00:55:36.320 --> 00:55:40.700]   appointing the Township Clerk as Tax Assessment Officer.
+[00:55:40.700 --> 00:55:41.620]   - Move it.
+[00:55:43.260 --> 00:55:44.100]   - Second.
+[00:55:44.980 --> 00:55:53.040]   So that was moved by Mrs. Walker and seconded by Mrs. DuBois.
+[00:55:53.040 --> 00:55:54.040]   Second.
+[00:55:54.040 --> 00:55:55.040]   Okay.
+[00:55:55.040 --> 00:55:57.700]   We'll close the nominations.
+[00:55:57.700 --> 00:55:58.700]   Yes.
+[00:55:58.700 --> 00:56:01.700]   Mr. Desai?
+[00:56:01.700 --> 00:56:02.700]   Yes.
+[00:56:02.700 --> 00:56:03.700]   Mr. Garcia?
+[00:56:03.700 --> 00:56:04.700]   Yes.
+[00:56:04.700 --> 00:56:05.700]   Dr. Greenberg-Belli?
+[00:56:05.700 --> 00:56:06.700]   Yes.
+[00:56:06.700 --> 00:56:07.700]   Mr. Murphy?
+[00:56:07.700 --> 00:56:08.700]   Yes.
+[00:56:08.700 --> 00:56:09.700]   Mr. Pisciti?
+[00:56:09.700 --> 00:56:10.700]   Yes.
+[00:56:10.700 --> 00:56:11.700]   Ms. Walker?
+[00:56:11.700 --> 00:56:12.700]   Yes.
+[00:56:12.700 --> 00:56:13.700]   President Sohor?
+[00:56:13.700 --> 00:56:14.700]   Yes.
+[00:56:14.700 --> 00:56:20.460]   council of the township of old bridge appointing the business administrator as public agency
+[00:56:20.460 --> 00:56:35.900]   compliance officer pursuant to nj ac 17 27-3.3 for the year 2022 second moved by dr greenberg
+[00:56:35.900 --> 00:56:37.800]   Belli, seconded by Mrs. Walker.
+[00:56:39.260 --> 00:56:39.920]   Mr. De Palma?
+[00:56:40.240 --> 00:56:40.540]   Yes.
+[00:56:40.760 --> 00:56:41.400]   Mr. Desai?
+[00:56:41.980 --> 00:56:42.820]   Mr. Garcia?
+[00:56:43.320 --> 00:56:43.540]   Yes.
+[00:56:43.660 --> 00:56:44.600]   Dr. Greenberg-Belli?
+[00:56:44.780 --> 00:56:45.000]   Yes.
+[00:56:45.120 --> 00:56:45.700]   Mr. Murphy?
+[00:56:46.080 --> 00:56:46.300]   Yes.
+[00:56:46.380 --> 00:56:47.040]   Mr. Pisciti?
+[00:56:47.300 --> 00:56:47.520]   Yes.
+[00:56:47.620 --> 00:56:48.080]   Ms. Walker?
+[00:56:48.380 --> 00:56:48.640]   Yes.
+[00:56:48.740 --> 00:56:49.380]   President Sohor?
+[00:56:49.680 --> 00:56:49.980]   Yes.
+[00:56:50.100 --> 00:56:50.640]   That's eight ayes.
+[00:56:51.260 --> 00:56:51.660]   Okay.
+[00:56:51.800 --> 00:56:57.980]   A resolution of the Township Council of the Township of Old Bridge appointing the tax collector,
+[00:56:57.980 --> 00:57:01.440]   Don Svoboda, as tax search officer.
+[00:57:02.240 --> 00:57:03.840]   Well, that's the motion I'll make.
+[00:57:04.620 --> 00:57:05.520]   I'll second it.
+[00:57:05.900 --> 00:57:09.920]   All right, motion by Mr. Piskitti, second by Mr. Garcia.
+[00:57:11.320 --> 00:57:12.240]   Mr. De Palma?
+[00:57:12.480 --> 00:57:12.740]   Yes.
+[00:57:12.920 --> 00:57:13.580]   Mr. Desai?
+[00:57:14.000 --> 00:57:14.200]   Yes.
+[00:57:14.320 --> 00:57:14.860]   Mr. Garcia?
+[00:57:15.220 --> 00:57:15.400]   Yes.
+[00:57:15.580 --> 00:57:16.480]   Dr. Greenberg-Valley?
+[00:57:16.740 --> 00:57:16.960]   Yes.
+[00:57:17.160 --> 00:57:17.700]   Mr. Murphy?
+[00:57:18.240 --> 00:57:18.500]   Yes.
+[00:57:18.560 --> 00:57:19.180]   Mr. Piskitti?
+[00:57:19.420 --> 00:57:19.660]   Yes.
+[00:57:19.780 --> 00:57:20.220]   Ms. Walker?
+[00:57:20.560 --> 00:57:20.800]   Yes.
+[00:57:20.840 --> 00:57:21.460]   President Sohor?
+[00:57:21.620 --> 00:57:21.920]   Yes.
+[00:57:22.120 --> 00:57:22.640]   That's the right.
+[00:57:23.420 --> 00:57:24.360]   Thank you all.
+[00:57:24.660 --> 00:57:32.140]   And to all the volunteers who put in their forms and, you know, wanted to volunteer on these various boards, thank you very much.
+[00:57:32.980 --> 00:57:38.600]   Volunteering is a lot of work, and it's really appreciated when people step up and put in their resumes.
+[00:57:38.860 --> 00:57:39.700]   Thank you very much.
+[00:57:40.260 --> 00:57:41.960]   Next will be the consent agenda.
+[00:57:42.300 --> 00:57:46.180]   I would ask for a motion and a second, and then I will ask for separations.
+[00:57:46.200 --> 00:57:46.520]   Motion.
+[00:57:46.860 --> 00:57:47.180]   Second.
+[00:57:47.700 --> 00:57:52.500]   Okay, moved by Dr. Greenberg-Belli, seconded by Mrs. Walker, and now for separation.
+[00:57:53.480 --> 00:57:55.260]   Mr. De Palma, do you have any separations tonight?
+[00:57:55.560 --> 00:57:56.280]   C-24.
+[00:57:59.280 --> 00:58:01.500]   Mr. Desai, do you have any separations for tonight?
+[00:58:02.300 --> 00:58:02.480]   No?
+[00:58:02.980 --> 00:58:05.960]   - Mr. Garcia, do you have any separations tonight?
+[00:58:05.960 --> 00:58:07.620]   - No, I don't, thank you.
+[00:58:07.620 --> 00:58:09.340]   - Dr. Greenberg-Bellet?
+[00:58:09.340 --> 00:58:10.500]   - No, thank you.
+[00:58:10.500 --> 00:58:11.500]   - Mr. Murphy?
+[00:58:11.500 --> 00:58:13.220]   - No, thank you.
+[00:58:13.220 --> 00:58:14.180]   - Mr. Piskitti?
+[00:58:15.380 --> 00:58:16.820]   - Can you pass me 'cause I'm looking out,
+[00:58:16.820 --> 00:58:17.660]   I know I had one.
+[00:58:17.660 --> 00:58:18.500]   - Okay, I'll come back to you.
+[00:58:18.500 --> 00:58:19.340]   Ms. Walker?
+[00:58:19.340 --> 00:58:20.500]   - Oh, no, thank you.
+[00:58:20.500 --> 00:58:21.520]   - President Sohor?
+[00:58:21.520 --> 00:58:22.780]   - No, thank you.
+[00:58:26.220 --> 00:58:29.180]   - Ms. Piskitti, do you have any separations?
+[00:58:29.180 --> 00:58:31.020]   You know the topic, I can tell you the number.
+[00:58:31.020 --> 00:58:33.120]   - No, no, I'll just say no.
+[00:58:33.120 --> 00:58:34.120]   - No? Okay.
+[00:58:38.120 --> 00:58:39.140]   - Roll call on the balance?
+[00:58:39.140 --> 00:58:41.240]   - Yes, please roll call on the balance, thank you.
+[00:58:41.240 --> 00:58:42.560]   - Mr. De Palma?
+[00:58:42.560 --> 00:58:43.900]   - Yes. - Mr. Desai?
+[00:58:43.900 --> 00:58:44.740]   - Yes. - Mr. Garcia?
+[00:58:44.740 --> 00:58:46.300]   - Yes. - Dr. Greenberg-Bellet?
+[00:58:46.300 --> 00:58:47.960]   - Yes. - Mr. Murphy?
+[00:58:47.960 --> 00:58:49.020]   - Yes. - Mr. Pisciti?
+[00:58:49.020 --> 00:58:50.140]   - Yes. - Ms. Walker?
+[00:58:50.140 --> 00:58:51.300]   - Yes. - President Sohor?
+[00:58:51.300 --> 00:58:52.140]   - Yes.
+[00:58:52.140 --> 00:58:53.880]   - That's eight eyes.
+[00:58:53.880 --> 00:58:56.860]   - So we see 24, Mr. De Palma?
+[00:58:56.860 --> 00:59:00.360]   - Yes, so just as I have been just separating these,
+[00:59:00.360 --> 00:59:10.300]   This is for the cancellation and refund the real estate taxes for 100% disabled veterans.
+[00:59:10.780 --> 00:59:14.040]   Just making sure that folks understand that this program is out there.
+[00:59:14.360 --> 00:59:20.420]   Should you qualify for this, make sure that you reach out to the administration, your council person,
+[00:59:20.420 --> 00:59:22.360]   so we can put you on the right track and get you there.
+[00:59:22.560 --> 00:59:26.820]   This is very important, especially for disabled veterans, that they do get this.
+[00:59:26.900 --> 00:59:28.440]   It's something that the township provides.
+[00:59:28.440 --> 00:59:34.500]   we want to make sure that we get it to everyone that is eligible for it.
+[00:59:35.300 --> 00:59:35.680]   That's it.
+[00:59:35.740 --> 00:59:37.180]   If no one has anything else, I'll move it.
+[00:59:39.120 --> 00:59:42.600]   Moved by Mr. De Palma, seconded by Dr. Greenberg-Belli.
+[00:59:43.460 --> 00:59:44.280]   Mr. De Palma?
+[00:59:44.540 --> 00:59:44.800]   Yes.
+[00:59:45.020 --> 00:59:45.620]   Mr. Desai?
+[00:59:45.940 --> 00:59:46.140]   Yes.
+[00:59:46.960 --> 00:59:47.500]   Mr. Garcia?
+[00:59:47.900 --> 00:59:48.120]   Yes.
+[00:59:48.260 --> 00:59:49.120]   Dr. Greenberg-Belli?
+[00:59:49.340 --> 00:59:49.560]   Yes.
+[00:59:49.700 --> 00:59:50.220]   Mr. Murphy?
+[00:59:50.680 --> 00:59:50.960]   Yes.
+[00:59:51.040 --> 00:59:51.660]   Mr. Pisciti?
+[00:59:51.940 --> 00:59:52.200]   Yes.
+[00:59:52.300 --> 00:59:52.740]   Ms. Walker?
+[00:59:53.060 --> 00:59:53.300]   Yes.
+[00:59:53.380 --> 00:59:54.000]   President Sohor?
+[00:59:54.140 --> 00:59:54.400]   Yes.
+[00:59:54.640 --> 00:59:55.280]   That's eight ayes.
+[00:59:56.140 --> 00:59:59.200]   Next will be ordinances for first reading.
+[00:59:59.400 --> 01:00:12.680]   An ordinance fixing the salaries of certain officers and employees of the township of Oldbridge for calendar years 2022, 2023, and 2024.
+[01:00:13.520 --> 01:00:14.480]   Do I have a motion?
+[01:00:16.320 --> 01:00:20.920]   Okay, moved by Dr. Greenberg-Belli, seconded by Mr. Peskitti.
+[01:00:23.120 --> 01:00:24.220]   Mr. De Palma?
+[01:00:25.220 --> 01:00:25.900]   Yes.
+[01:00:26.140 --> 01:00:36.140]   Mr. Desai, Mr. Garcia, Dr. Greenberg-Belli, Mr. Murphy, Mr. Fiskitti, Mr. Walker, Mr.
+[01:00:36.140 --> 01:00:37.140]   President Sohorst.
+[01:00:37.140 --> 01:00:38.140]   Yes.
+[01:00:38.140 --> 01:00:41.140]   I just want to note that the public hearing on this would have to be January 25th if we
+[01:00:41.140 --> 01:00:44.140]   don't have an advertising time for it to be on next week's meeting.
+[01:00:44.140 --> 01:00:47.140]   So January 25th, second reading.
+[01:00:47.140 --> 01:00:48.140]   Yes.
+[01:00:48.140 --> 01:00:51.140]   Thank you very much.
+[01:00:51.140 --> 01:00:53.140]   Report of the Township Clerk.
+[01:00:53.140 --> 01:00:55.140]   I don't have a report tonight.
+[01:00:55.140 --> 01:00:57.920]   What are the township's attorneys?
+[01:00:57.920 --> 01:01:02.240]   Madam President, not a report, but I just want to remind the council members that at
+[01:01:02.240 --> 01:01:08.960]   the January 11th meeting, we're slated to have the appeal hearing.
+[01:01:08.960 --> 01:01:15.660]   All of you had received, all of you, I'm not sure if Mr. Garcia or Mr. Desai had.
+[01:01:15.660 --> 01:01:21.620]   So all of you had received previously, except that Mr. Desai and Mr. Garcia will, the record
+[01:01:21.620 --> 01:01:23.560]   from the zoning board hearing.
+[01:01:24.580 --> 01:01:27.380]   The hearing's slated to start on the 11th,
+[01:01:27.380 --> 01:01:29.080]   at our 11th meeting.
+[01:01:29.080 --> 01:01:31.740]   Most of that meeting will probably be taken up
+[01:01:31.740 --> 01:01:34.200]   with that appeal.
+[01:01:34.200 --> 01:01:36.880]   Just wanna remind you, I also have a memo
+[01:01:36.880 --> 01:01:39.420]   that'll circulate to explain the process.
+[01:01:39.420 --> 01:01:42.460]   Basically, there's an appeal from the zoning board.
+[01:01:42.460 --> 01:01:45.400]   Council will be reviewing the record.
+[01:01:45.400 --> 01:01:49.820]   In a legal term, they say de novo, as if it's new,
+[01:01:49.820 --> 01:01:53.380]   and that your decision will be based only on the record.
+[01:01:53.380 --> 01:01:57.240]   The person who filed the appeal is attorney,
+[01:01:57.240 --> 01:01:59.860]   and the person, the applicant is attorney,
+[01:01:59.860 --> 01:02:01.100]   both of them are represented by counsel,
+[01:02:01.100 --> 01:02:03.820]   have an opportunity to make legal arguments,
+[01:02:03.820 --> 01:02:05.820]   but there will not be any testimony,
+[01:02:05.820 --> 01:02:09.260]   so it's important that you review the record,
+[01:02:09.260 --> 01:02:10.080]   and the record's gonna be,
+[01:02:10.080 --> 01:02:13.440]   there's a transcript of the zoning board hearing that night,
+[01:02:13.440 --> 01:02:15.640]   and then there are some reports in the application,
+[01:02:15.640 --> 01:02:18.200]   so we have to make sure that you review all that,
+[01:02:18.200 --> 01:02:20.760]   and then you'll listen to arguments of counsel,
+[01:02:20.760 --> 01:02:23.440]   and then at that evening, if there's enough time,
+[01:02:23.440 --> 01:02:25.720]   ultimately you have to make a final decision,
+[01:02:26.720 --> 01:02:28.320]   and they'll explain that basically
+[01:02:28.320 --> 01:02:29.880]   there's four decisions to be made.
+[01:02:29.880 --> 01:02:31.700]   You affirm, you reverse.
+[01:02:31.700 --> 01:02:34.000]   You can send it back to the zoning board
+[01:02:34.000 --> 01:02:35.760]   with certain conditions.
+[01:02:37.400 --> 01:02:39.600]   Again, that's all laid out on my memo.
+[01:02:39.600 --> 01:02:42.160]   Then ultimately, you'll have to adopt the resolution
+[01:02:42.160 --> 01:02:44.980]   to memorialize whatever the decision is happened.
+[01:02:44.980 --> 01:02:47.160]   So just remind you, look at the record,
+[01:02:47.160 --> 01:02:53.420]   review the documents, Mr. Garcia, the clerk will send you the record.
+[01:02:53.860 --> 01:02:58.820]   If anybody has any questions relative to the process, certainly feel free to reach out to me.
+[01:03:00.320 --> 01:03:01.580]   Thank you very much.
+[01:03:02.480 --> 01:03:11.660]   And since our clerk did not have a report tonight, I do want to say, unfortunately, that this will be Gabriela's last meeting with us.
+[01:03:11.820 --> 01:03:14.520]   She will be leaving us, and we will miss her.
+[01:03:14.740 --> 01:03:16.780]   We enjoyed all the time that we spent with you.
+[01:03:16.860 --> 01:03:25.200]   You've done a lot of good things helping us get through the technology, you know, of all this, of all the pandemic and everything that went with it.
+[01:03:25.200 --> 01:03:29.300]   And we really do appreciate all the time and effort that you put in for us.
+[01:03:29.360 --> 01:03:31.300]   So thank you so much for everything you did.
+[01:03:40.220 --> 01:03:46.400]   I would like to wish you all the best in your future endeavors in the new town that you're going to.
+[01:03:46.560 --> 01:03:49.660]   We will miss you here, and we thank you for the time that you've given us.
+[01:03:50.440 --> 01:03:53.900]   I want to thank you, Gabby, for all your help, especially with the technology.
+[01:03:54.080 --> 01:03:57.740]   You've really taken us a leap forward, and we're going to miss you.
+[01:03:57.880 --> 01:03:58.860]   Just give us yourself.
+[01:04:03.820 --> 01:04:05.480]   Good luck, Gabby, and enjoy your community.
+[01:04:06.400 --> 01:04:07.020]   Good luck.
+[01:04:16.560 --> 01:04:31.940]   Madam President, if I could say a few words, as a statute of attorney, I get to work with
+[01:04:31.940 --> 01:04:35.120]   municipal clerks in multiple municipalities.
+[01:04:35.120 --> 01:04:41.440]   And I would say, you know, I've been here for a few years now, but I wanted to tell
+[01:04:41.440 --> 01:04:44.660]   Gabby that I appreciated her technology expertise,
+[01:04:44.660 --> 01:04:46.280]   that was phenomenal.
+[01:04:46.280 --> 01:04:50.520]   And I also, the fact that she showed the initiative,
+[01:04:50.520 --> 01:04:53.160]   drafting resolutions, drafting ordinances,
+[01:04:53.160 --> 01:04:56.900]   if she could, I get that, sometimes it's not possible.
+[01:04:56.900 --> 01:05:00.900]   And then, and obviously, the world's worst, Oprah,
+[01:05:00.900 --> 01:05:05.260]   where I've worked with many clerks and said,
+[01:05:05.260 --> 01:05:08.100]   just take the time, I know the law,
+[01:05:08.100 --> 01:05:09.940]   that helps you understand the law.
+[01:05:09.940 --> 01:05:12.340]   and Gabby was great in all those regards,
+[01:05:12.340 --> 01:05:14.640]   and she was easy to work with,
+[01:05:14.640 --> 01:05:17.200]   and I appreciate all the effort that she put forward.
+[01:05:17.200 --> 01:05:18.440]   You did a fabulous job,
+[01:05:18.440 --> 01:05:20.320]   it's not an easy town to work in,
+[01:05:20.320 --> 01:05:22.940]   very large, a lot of issues going on,
+[01:05:22.940 --> 01:05:25.900]   so I just wanna say congratulations, good luck,
+[01:05:25.900 --> 01:05:28.820]   and I really did, you did a great job,
+[01:05:28.820 --> 01:05:31.040]   and I appreciate your working
+[01:05:31.040 --> 01:05:33.200]   and your support of our office as well.
+[01:05:33.200 --> 01:05:34.040]   Thank you.
+[01:05:39.940 --> 01:05:48.040]   Okay, next will be our administrative report.
+[01:05:48.040 --> 01:05:49.040]   Mr. Shah.
+[01:05:49.040 --> 01:05:55.620]   I think to the pleasure of some or many council members, I don't have any written report
+[01:05:55.620 --> 01:05:56.620]   for tonight.
+[01:05:56.620 --> 01:05:59.380]   Oh my goodness.
+[01:05:59.380 --> 01:06:05.380]   But I just want to remind the residents and the council that the COVID testing is going
+[01:06:05.380 --> 01:06:08.620]   to continue every Wednesday and Saturday.
+[01:06:08.620 --> 01:06:10.780]   tomorrow at the high school,
+[01:06:11.480 --> 01:06:15.200]   tomorrow at 4 p.m. to 7 p.m.
+[01:06:15.300 --> 01:06:18.420]   I just want to request everyone
+[01:06:18.420 --> 01:06:21.860]   not to go to the high school
+[01:06:21.860 --> 01:06:24.320]   until after 3 p.m.,
+[01:06:24.320 --> 01:06:26.600]   until after school is closed
+[01:06:26.600 --> 01:06:29.400]   so that we don't have a traffic issue
+[01:06:29.400 --> 01:06:34.060]   while the school is leaving,
+[01:06:34.260 --> 01:06:35.860]   the kids are leaving from the school.
+[01:06:36.040 --> 01:06:37.800]   So I appreciate that.
+[01:06:38.520 --> 01:06:45.640]   know visiting site after 3 p.m. and that that's all i have report i have i know mayor would like to
+[01:06:45.640 --> 01:06:54.040]   nominate uh thank you council i have a few names i'd like to read also appointments so that you
+[01:06:54.040 --> 01:07:00.760]   can hear their names um first of all on a planning board um all reappointments first of my designee
+[01:07:00.760 --> 01:07:04.760]   mr steve mamakis is in the audience what it's like thanks steve for your hard work throughout
+[01:07:04.760 --> 01:07:11.260]   the year. Thank you. Also very important as a municipal official that serves on our planning
+[01:07:11.260 --> 01:07:19.760]   board, also in our audience, Mr. Casey Lenning. And as an alternate one, continue to serve
+[01:07:19.760 --> 01:07:25.400]   Mr. Joe Petty. All do a fantastic job volunteering a lot of time. There was special meetings,
+[01:07:25.780 --> 01:07:30.000]   so they put a lot of time into this. So I want to thank them for their service and their
+[01:07:30.000 --> 01:07:35.540]   continued service. Also on the library, I'd like to reappoint as a trustee, Mr. Frank
+[01:07:35.540 --> 01:07:41.000]   Weber, and as the mayor's designee on the library board, Mr. Sam Rizzo. And council,
+[01:07:41.180 --> 01:07:44.860]   in the upcoming meetings, I will also have additional names to read during the administrative
+[01:07:44.860 --> 01:07:52.460]   report as we fill these positions, as we verify times when the terms erupt. There's a little
+[01:07:52.460 --> 01:07:58.660]   confusion right now. So give us a couple of weeks to get it all together. I appreciate
+[01:07:58.660 --> 01:08:05.100]   the time. And just to follow up on Mr. Shah with the testing site, as you know, when we had it last
+[01:08:05.100 --> 01:08:12.020]   time, it was overwhelmed early on. I can just please ask people, only come if they have symptoms
+[01:08:12.020 --> 01:08:16.840]   or if they have the reason to be tested, not out of curiosity and to find out. So please, you're
+[01:08:16.840 --> 01:08:22.040]   taking away valuable tests and time from people who might really need it. And we found a number
+[01:08:22.040 --> 01:08:26.800]   of people who were there just to be there. There was no reason. So please, use common sense when
+[01:08:26.800 --> 01:08:31.540]   it comes to, I know testing has become very difficult throughout the state and the entire
+[01:08:31.540 --> 01:08:38.320]   country, so please use common sense tomorrow. We'll do the best we can. If it is shut down,
+[01:08:38.760 --> 01:08:45.900]   please realize it's being shut down for a reason, whether it's ran out of tests, but we've been
+[01:08:45.900 --> 01:08:51.200]   assured we have enough testing. So the only limitations will be capacity and time, I believe,
+[01:08:51.200 --> 01:08:59.380]   tomorrow. In addition to that, we have a number of testing sites in town that are doing a wonderful
+[01:08:59.380 --> 01:09:05.660]   job for the residents of Old Bridge. They do respond when they see residents of Old Bridge
+[01:09:05.660 --> 01:09:13.820]   very quickly with the results. So continue to use those. Excel urgent care on 516,
+[01:09:14.460 --> 01:09:19.220]   priority lab on 34, and again, I request everyone
+[01:09:19.220 --> 01:09:22.440]   that are going to the testing site to show patience
+[01:09:22.440 --> 01:09:26.960]   and compassion to everyone, I know it's critical,
+[01:09:26.960 --> 01:09:31.560]   everybody wants to get tested, because if they think
+[01:09:31.560 --> 01:09:35.340]   that they need to be tested to meet their families,
+[01:09:35.340 --> 01:09:38.340]   but it is also important that the people are standing
+[01:09:38.340 --> 01:09:41.740]   long hours in line, and we're getting some calls,
+[01:09:41.740 --> 01:09:47.580]   So we appreciate your patience and work with the lab companies.
+[01:09:48.000 --> 01:09:56.380]   And there's also Texas Road Pharmacy also doing it on Texas Road on Route 527.
+[01:09:56.940 --> 01:09:59.640]   So please take advantage of all of those facilities.
+[01:10:01.320 --> 01:10:03.600]   Mr. Mayor, I just want to confirm.
+[01:10:04.040 --> 01:10:06.280]   Mr. Mimakis, Mr. Lemming, third one-year appointment.
+[01:10:07.240 --> 01:10:08.420]   And then your alternate was?
+[01:10:09.420 --> 01:10:13.400]   One year also on the alternate, one year for Mr. Mamakis, and I believe one year.
+[01:10:13.580 --> 01:10:15.180]   Everything I said tonight, one year appointments.
+[01:10:15.320 --> 01:10:15.640]   What alternate was it?
+[01:10:15.760 --> 01:10:16.860]   Just so the record's clear.
+[01:10:17.060 --> 01:10:17.640]   I believe so.
+[01:10:17.900 --> 01:10:18.720]   What alternate?
+[01:10:19.240 --> 01:10:20.040]   Alternate number one.
+[01:10:20.200 --> 01:10:20.920]   Okay, alternate one.
+[01:10:21.100 --> 01:10:21.280]   All right.
+[01:10:21.740 --> 01:10:23.280]   Just want to make sure the record's clear.
+[01:10:23.320 --> 01:10:23.720]   I'm sorry.
+[01:10:25.180 --> 01:10:26.120]   We'll get it straight.
+[01:10:28.400 --> 01:10:29.800]   Term limits have been an issue.
+[01:10:31.260 --> 01:10:31.660]   Okay.
+[01:10:31.780 --> 01:10:32.320]   You good, Mayor?
+[01:10:32.440 --> 01:10:32.700]   Everything?
+[01:10:33.520 --> 01:10:33.840]   Okay.
+[01:10:34.520 --> 01:10:34.880]   All right.
+[01:10:34.880 --> 01:10:41.300]   Okay, next will be our public comment portion for any subject matter for a maximum of three
+[01:10:41.300 --> 01:10:42.300]   minutes.
+[01:10:42.300 --> 01:10:43.300]   We'll complete those.
+[01:10:43.300 --> 01:10:48.060]   Our public comment statement is the public comment portion of our meeting is to allow
+[01:10:48.060 --> 01:10:51.420]   the public to bring to the council's attention their concerns or comments.
+[01:10:51.420 --> 01:10:54.960]   This section is open for any topic or items in our consent agenda.
+[01:10:54.960 --> 01:10:59.640]   In accordance with NJSA 10-4-12A and the Old Bridge Rules of Council, the council asks
+[01:10:59.640 --> 01:11:02.560]   the public to limit their comments to three minutes or less.
+[01:11:02.560 --> 01:11:05.860]   Only one member of the public should approach to speak to the council at a time.
+[01:11:05.860 --> 01:11:09.160]   The council will respect the public's time by refraining from any comment until the speaker
+[01:11:09.160 --> 01:11:10.720]   has finished with their allotted time.
+[01:11:10.720 --> 01:11:14.260]   It should be further noted that the public comment portion of our meeting is not structured
+[01:11:14.260 --> 01:11:15.640]   as a question and answer session.
+[01:11:15.640 --> 01:11:19.500]   If a member of the public has questions they seek answers to, an appointment can be made
+[01:11:19.500 --> 01:11:22.560]   with the corresponding department's office during regular business hours.
+[01:11:22.560 --> 01:11:25.560]   The township clerk will regulate time during the comment portion of this time.
+[01:11:25.560 --> 01:11:30.440]   Please, if you'd like to make a comment, come up, state your name and address for the record.
+[01:11:32.560 --> 01:11:37.000]   Good evening.
+[01:11:37.780 --> 01:11:38.000]   Yeah.
+[01:11:38.380 --> 01:11:39.620]   Would you like to sit?
+[01:11:41.920 --> 01:11:48.660]   Like I said, my name is Kevin Moore.
+[01:11:48.740 --> 01:11:50.120]   I'm a lifelong resident of Ulbricht.
+[01:11:50.660 --> 01:11:55.740]   I'm here tonight because I feel there's a member on the council who I feel is unfit for the office
+[01:11:55.740 --> 01:11:58.360]   and lacks the moral fiber to be a councilman.
+[01:11:58.680 --> 01:11:59.760]   His name is John Murphy.
+[01:12:00.700 --> 01:12:07.220]   My wife, Kathy, is John's younger sister, who moved into John Murphy's second bedroom in his apartment at his urging.
+[01:12:08.160 --> 01:12:11.480]   My wife, Kathy, is currently living in an assisted living facility.
+[01:12:11.820 --> 01:12:12.920]   She has Alzheimer's disease.
+[01:12:13.780 --> 01:12:19.980]   She was removed from John's apartment by a court-appointed guardianship lawyer, who is currently in charge of Kathy.
+[01:12:20.520 --> 01:12:21.880]   Her name is Anne Renau.
+[01:12:22.660 --> 01:12:27.360]   She was interviewed by the Old Bridge Police Department for three to four hours.
+[01:12:27.940 --> 01:12:31.120]   This is a fact that John Murphy and his girlfriend, Diane,
+[01:12:31.820 --> 01:12:35.400]   have stolen funds from Kathy and me in excess of $80,000
+[01:12:35.400 --> 01:12:39.820]   by giving himself and his girlfriend large sums of money,
+[01:12:40.560 --> 01:12:45.000]   charging Kathy's exorbitant rents approximately $3,000 a month,
+[01:12:45.000 --> 01:12:49.420]   and paid his girlfriend approximately $1,600 a month as her caretaker.
+[01:12:49.980 --> 01:12:53.820]   That's $5,000 a month, give or take.
+[01:12:53.880 --> 01:12:57.120]   The lawyer states she should have paid one-third of John's rent
+[01:12:57.120 --> 01:12:59.640]   that should be around $500 a month.
+[01:13:00.440 --> 01:13:01.900]   The rent split three ways.
+[01:13:02.820 --> 01:13:05.640]   John and Diane used Kathy's funds and credit card
+[01:13:05.640 --> 01:13:07.040]   as if it was their money,
+[01:13:07.500 --> 01:13:10.280]   going to restaurants, Atlantic City, among other things.
+[01:13:10.820 --> 01:13:13.240]   The worst of it all, John thinks he deserves their money.
+[01:13:13.760 --> 01:13:16.880]   He also stole my wife's Cadillac from in front of my house
+[01:13:16.880 --> 01:13:20.100]   and proceeded to drive it around town as if it was his.
+[01:13:20.700 --> 01:13:22.640]   I had to pay a lawyer to send him a letter
+[01:13:22.640 --> 01:13:24.300]   that he was not allowed to drive the car.
+[01:13:24.740 --> 01:13:29.820]   At this point, he hid the car for a year or so at retired Captain Billy Severus' home
+[01:13:29.820 --> 01:13:32.320]   until my sons found the car and brought it home.
+[01:13:33.440 --> 01:13:38.820]   He has also wasted the Old Bridge Police Department time by calling them to my home five to seven times
+[01:13:38.820 --> 01:13:41.380]   for whatever ridiculous thing he could think of.
+[01:13:42.180 --> 01:13:47.140]   He also took Kathy to Old Bridge Police Department to try to get her to sign a complaint on me.
+[01:13:47.940 --> 01:13:52.100]   The police separated Kathy from her brother and asked her if I had threatened her in any way.
+[01:13:52.680 --> 01:13:55.900]   She responded no and said she had no idea what she was doing there.
+[01:13:57.180 --> 01:14:03.280]   After Kathy was removed from John's apartment, my sons and Kathy's lawyer tried to retrieve her clothes and medications,
+[01:14:03.920 --> 01:14:10.820]   some of which were to prevent brain seizures, and she was left with the clothes on her back to refuse to return anything.
+[01:14:11.020 --> 01:14:16.480]   The lawyers got her clothes weeks later, and John mixed in dirty baby diapers with her clothes.
+[01:14:17.480 --> 01:14:22.640]   After the investigation with the Middlesex County, John, through his lawyer, offered to
+[01:14:22.640 --> 01:14:26.360]   pay $50,000 back over a period of five years.
+[01:14:26.620 --> 01:14:29.600]   That was refused by the guardianship lawyer, Anne Renau.
+[01:14:30.560 --> 01:14:33.560]   This is what I say is an omission of guilt by his part.
+[01:14:33.720 --> 01:14:36.300]   I could go on forever with bad things he has done.
+[01:14:36.300 --> 01:14:46.340]   Sir, I want everybody to look into this man right here.
+[01:14:46.360 --> 01:14:49.020]   The only thing I would just...
+[01:14:49.020 --> 01:14:50.160]   What are you laughing about, Steve?
+[01:14:51.160 --> 01:14:55.560]   Is obviously, you know, there's personal things going on here.
+[01:14:56.740 --> 01:14:59.820]   And those are allegations that are being made.
+[01:15:00.720 --> 01:15:02.060]   We don't know, nobody knows the facts,
+[01:15:02.160 --> 01:15:06.260]   but obviously the council here is to deal with issues related to the township, right?
+[01:15:06.260 --> 01:15:10.580]   And I understand those are issues that you'll have to resolve outside of the council.
+[01:15:10.840 --> 01:15:12.040]   It's in the Middlesex County.
+[01:15:12.240 --> 01:15:12.480]   All right.
+[01:15:12.900 --> 01:15:13.900]   That's fine, but I'm just...
+[01:15:13.900 --> 01:15:14.520]   The case is over.
+[01:15:14.740 --> 01:15:15.380]   Yeah, sure it is.
+[01:15:15.480 --> 01:15:16.160]   I settled it.
+[01:15:16.560 --> 01:15:17.200]   Yeah, sure you did.
+[01:15:17.460 --> 01:15:18.100]   But thank you.
+[01:15:21.260 --> 01:15:22.360]   I'll see you around, John.
+[01:15:28.540 --> 01:15:31.960]   Is there anyone else in the audience who wishes to come up and be heard?
+[01:15:35.940 --> 01:15:36.340]   Okay.
+[01:15:41.860 --> 01:15:42.620]   Good evening.
+[01:15:45.480 --> 01:15:52.200]   Good evening members of the council, I'm Charles Cradaville, I'm the Central Jersey
+[01:15:52.200 --> 01:15:57.920]   Organizer for Food and Water Watch, I want to start by congratulating the new members
+[01:15:57.920 --> 01:16:06.960]   and also want to extend sincere condolences to the family of the man in the Department
+[01:16:06.960 --> 01:16:10.780]   of Public Works, Kevin Wimmer, who passed.
+[01:16:10.780 --> 01:16:15.100]   I'm here tonight following up on the petition that was filed.
+[01:16:15.100 --> 01:16:20.900]   I did miss your last meeting, but heard the update, received the certification as promised,
+[01:16:20.900 --> 01:16:26.640]   and I also want to wish the clerk all the best and thank you for your service.
+[01:16:26.640 --> 01:16:32.880]   Want to just extend the offer to answer any questions you have about the proposed ordinance
+[01:16:32.880 --> 01:16:40.660]   and request a meeting with the administration to discuss it as soon as possible.
+[01:16:40.660 --> 01:16:50.240]   As you know, there's a small number of signatures required, I believe 75 more, and anticipate
+[01:16:50.240 --> 01:16:57.020]   turning in in excess of that to the clerk's office this week.
+[01:16:57.020 --> 01:17:01.520]   So I want to make sure that the council has all the information they need to make the
+[01:17:01.520 --> 01:17:08.940]   decision and hope that you'll be willing to meet with me and some of our members who have
+[01:17:08.940 --> 01:17:10.180]   helped it get this far.
+[01:17:10.180 --> 01:17:17.080]   So this is a common sense policy, a way to make an impact on this important issue of climate
+[01:17:17.080 --> 01:17:26.900]   change and also to find a way for residents to get better pricing on their electricity
+[01:17:26.900 --> 01:17:27.900]   bills.
+[01:17:27.900 --> 01:17:30.380]   We hope that you'll keep an open mind.
+[01:17:30.380 --> 01:17:34.980]   If you do have any questions, I did send an email towards the end of the year that you
+[01:17:34.980 --> 01:17:36.580]   should have and be able to respond.
+[01:17:36.580 --> 01:17:42.980]   My phone number is there, and I'll reach out to the two new members following this meeting.
+[01:17:42.980 --> 01:17:46.960]   Can I hear from the administration if they're open to having a meeting with us?
+[01:17:46.960 --> 01:17:51.260]   Just so you know, the administration's on the left.
+[01:17:51.260 --> 01:17:53.260]   To my right, this is the council.
+[01:17:53.260 --> 01:17:54.200]   Two different departments.
+[01:17:54.200 --> 01:17:57.200]   This is the council.
+[01:17:57.200 --> 01:18:01.800]   So, I mean, if you reach out to administration, you can email them and reach out to them and
+[01:18:01.800 --> 01:18:04.700]   see what they'd like to do.
+[01:18:04.980 --> 01:18:08.480]   But at this point, I think we're still waiting for everything to be completed, correct?
+[01:18:09.600 --> 01:18:13.880]   Yes, there are still outstanding signatures.
+[01:18:14.080 --> 01:18:15.460]   They are not outside of their deadline.
+[01:18:15.660 --> 01:18:18.840]   They have within their 10 days to still submit those.
+[01:18:19.260 --> 01:18:21.880]   The 75 signatures are lacking.
+[01:18:22.180 --> 01:18:24.240]   All of them would need to be certified by the office.
+[01:18:24.560 --> 01:18:28.660]   Once we receive them, once that occurs, it's viewed as a first reading of the ordinance,
+[01:18:28.800 --> 01:18:30.100]   and then we would schedule it for public hearing.
+[01:18:30.560 --> 01:18:31.880]   So that's the process.
+[01:18:32.000 --> 01:18:33.740]   So I believe this will be the first step.
+[01:18:33.860 --> 01:18:38.100]   Let's get this straightened and settled, and then you can move on from there.
+[01:18:38.460 --> 01:18:39.280]   Yeah, understood.
+[01:18:39.780 --> 01:18:41.160]   I just want to make myself available.
+[01:18:41.360 --> 01:18:44.660]   If you have any questions, call me or email me, and I'm happy to meet.
+[01:18:45.000 --> 01:18:48.760]   And I will hang out after the meeting and hopefully speak to the administration.
+[01:18:49.240 --> 01:18:49.660]   Thank you.
+[01:18:51.660 --> 01:18:55.020]   Is there anyone else in the audience that wishes to be heard?
+[01:18:56.540 --> 01:19:00.460]   Seeing no hands, then I will close the public portion for this evening,
+[01:19:00.700 --> 01:19:04.220]   and I will open it up to Council Member for Council Member comment.
+[01:19:05.800 --> 01:19:07.280]   Mr. De Palma, do you have any comments?
+[01:19:07.680 --> 01:19:07.940]   Yes.
+[01:19:08.760 --> 01:19:14.260]   First, I'd like to thank all the voters in my ward for their support and trusting me in my re-election.
+[01:19:14.760 --> 01:19:18.480]   I do hope that I will represent the ward and the township in the best of my ability.
+[01:19:19.440 --> 01:19:26.740]   And as always, if anyone reaches out to me, I'll be more than happy to come to your home, get on the phone call, and have those conversations with you.
+[01:19:27.180 --> 01:19:28.020]   But thank you again.
+[01:19:29.560 --> 01:19:37.540]   Second, I know Mr. Shaw talked about the COVID testing that's going to be happening at the high school, and that's been happening all through town.
+[01:19:38.280 --> 01:19:48.600]   Anyone that has driven through town, whether it's on 516 or Route 34, the lines are getting a little bit long onto the main roads.
+[01:19:49.280 --> 01:19:57.640]   Just so everybody is aware, there is a program through the state that they will provide you a COVID test through the mail.
+[01:19:57.780 --> 01:19:59.320]   They will overnight that to you.
+[01:19:59.980 --> 01:20:03.140]   You then get on a telemed call with somebody.
+[01:20:03.220 --> 01:20:04.840]   As you do it, they see you do the test.
+[01:20:04.920 --> 01:20:09.400]   You put it back into, I believe it's a UPS envelope, and then you send it out.
+[01:20:10.000 --> 01:20:15.860]   So I know that there has been some people worrying about getting the test.
+[01:20:16.140 --> 01:20:21.640]   If you do not 100% need that test immediately, look into the one at the state.
+[01:20:22.200 --> 01:20:24.320]   I know people that have sent away for it.
+[01:20:24.900 --> 01:20:27.720]   If you ordered it today, you will more than likely have it tomorrow,
+[01:20:27.920 --> 01:20:30.960]   and then you'll be able to overnight it as soon as you take that test.
+[01:20:31.300 --> 01:20:33.880]   Apparently, it only takes a minute or so on this telemed.
+[01:20:34.720 --> 01:20:37.100]   It's apparently pretty quick from what I understand.
+[01:20:37.700 --> 01:20:44.680]   So if you do not need this immediately, if you're just going because you feel yesterday you were with somebody
+[01:20:44.680 --> 01:20:49.560]   or something like that, let those testing sites be for the folks that truly need it
+[01:20:49.560 --> 01:20:51.820]   for whether they're sick or not to understand that.
+[01:20:52.120 --> 01:20:55.400]   If you're doing it just as a precaution, send away for that test.
+[01:20:55.460 --> 01:20:58.980]   It's free, it's through the state, and then the state will get that,
+[01:20:58.980 --> 01:21:00.520]   and they'll test it, then they'll send you back.
+[01:21:02.320 --> 01:21:07.080]   The other thing, as always, please slow down.
+[01:21:08.300 --> 01:21:11.480]   The town, I understand we are almost at 70,000 people.
+[01:21:12.060 --> 01:21:13.600]   Please do not rush.
+[01:21:13.760 --> 01:21:20.180]   there are way too many accidents. Please just follow the speed limit. You know, an extra 30
+[01:21:20.180 --> 01:21:24.780]   seconds, an extra two minutes is not going to make a big difference in your day. Please slow down
+[01:21:24.780 --> 01:21:29.260]   your life and the person that potentially you could hit's life is not worth it any time.
+[01:21:31.600 --> 01:21:36.380]   And then finally, you know, just as we're ending the holiday season and as we're getting into the
+[01:21:36.380 --> 01:21:42.660]   doldrums of winter, where it's dark when you wake up and it's dark when you turn around an hour and
+[01:21:42.660 --> 01:21:47.980]   half later, I feel. Just be courteous and gracious to your fellow neighbor, especially
+[01:21:47.980 --> 01:21:52.720]   this time of year. You know, if you know folks that are alone, folks that are elderly, whatever
+[01:21:52.720 --> 01:21:57.760]   that might be, reach out to them on a phone call. You know, I know it's COVID, folks don't
+[01:21:57.760 --> 01:22:03.220]   necessarily want to go up to a door. You know, just reach out to them, see how they're doing,
+[01:22:03.340 --> 01:22:07.200]   do a check-in. You have no idea how much that can mean, especially in a time like this.
+[01:22:08.240 --> 01:22:09.300]   That's all. Thank you.
+[01:22:10.700 --> 01:22:15.820]   Thank you Mr. Defama. Mr. Desai do you have any comments tonight? Yes it's your turn would you
+[01:22:15.820 --> 01:22:25.740]   like to make a comment? First and foremost I am happy to join the esteemed group of people
+[01:22:26.380 --> 01:22:36.860]   on this council. I personally want to thank the people and voters of Ward 3 who have
+[01:22:38.300 --> 01:22:47.740]   with the trust and elected me at the same time i would like to thank my opponent in need she then
+[01:22:47.740 --> 01:22:55.180]   also a very good campaign we ran the positive campaign there was no negative comments and i
+[01:22:55.180 --> 01:23:05.420]   think even though i'm representing here on this last from board three only i would like to help the
+[01:23:05.420 --> 01:23:15.980]   whole 45 square mile township of old bridge that i will be reaching out to everybody and everyone
+[01:23:15.980 --> 01:23:25.500]   can reach out to me and i will try my best to help everyone today i would like to thank
+[01:23:28.140 --> 01:23:35.740]   congressman frank perlon jr he went out of his way and he said no i want to be there
+[01:23:35.740 --> 01:23:45.100]   when you are swearing in so thank frank my daughter bina judge bina this side
+[01:23:46.700 --> 01:23:53.820]   thanks to her that she has to get the permission from the chief judge toto
+[01:23:55.660 --> 01:23:59.200]   And she came here and sworn me.
+[01:24:01.580 --> 01:24:18.920]   Also, during the election, Democrat County Committee, everyone on those committees, along with my fellow running mate, everybody tried to help each other.
+[01:24:18.920 --> 01:24:31.100]   And I would especially mention my campaign manager, Patrick Gallasby, who has served on this council many years ago.
+[01:24:32.860 --> 01:24:44.220]   So, with that, the last person I want to thank for the election purpose is Chairman of Democratic Organization, Edward Tostino.
+[01:24:44.220 --> 01:24:47.160]   and I thank
+[01:24:47.160 --> 01:24:49.420]   everyone
+[01:24:49.420 --> 01:24:51.360]   and I thank
+[01:24:51.360 --> 01:24:52.980]   Almighty God
+[01:24:52.980 --> 01:24:55.400]   we work
+[01:24:55.400 --> 01:24:57.600]   as in Bhagavad Gita
+[01:24:57.600 --> 01:24:59.720]   the holy book of Hinduism
+[01:24:59.720 --> 01:25:00.240]   says
+[01:25:00.240 --> 01:25:06.760]   you do your part
+[01:25:06.760 --> 01:25:08.600]   and God will
+[01:25:08.600 --> 01:25:10.820]   give you the result
+[01:25:10.820 --> 01:25:12.960]   according to your work
+[01:25:12.960 --> 01:25:23.180]   So I thank almighty God for his blessing and making me a winner on this election.
+[01:25:23.940 --> 01:25:27.920]   Thank you. I'm looking forward to serve with all of you.
+[01:25:29.180 --> 01:25:39.260]   And I will always try to be positive and work in accordance for the best of the people of this township of Old Bridge.
+[01:25:40.260 --> 01:25:42.840]   Thank you. Have a nice evening.
+[01:25:42.960 --> 01:25:55.860]   at home everybody everybody i wish happy new year 2022 thank you thank you mr desait mr garcia
+[01:25:55.860 --> 01:26:02.540]   would you like to make any comments tonight yes uh thank you gabby real quick i finally have an
+[01:26:02.540 --> 01:26:07.800]   opportunity to opportunity to thank everybody for here for their help it's been two months
+[01:26:07.800 --> 01:26:17.540]   since the election, with Mary, Anita, Debbie, the mayor, Eric, Tony, Mark, everybody chipped in.
+[01:26:17.580 --> 01:26:21.780]   Everybody helped me. I needed your guidance. I want to thank you guys publicly, because without
+[01:26:21.780 --> 01:26:28.700]   you guys, I wouldn't be where I am today. I really thank you guys sincerely. Also, most important,
+[01:26:28.700 --> 01:26:35.120]   my Ward 1 residents for giving me the faith for supporting me and electing me to this position.
+[01:26:35.220 --> 01:26:36.060]   I really appreciate it.
+[01:26:36.060 --> 01:26:36.740]   I won't let you down.
+[01:26:36.820 --> 01:26:37.560]   Believe me when I tell you.
+[01:26:38.920 --> 01:26:40.460]   I got to thank my wife as well.
+[01:26:40.620 --> 01:26:41.960]   She walked with me.
+[01:26:42.860 --> 01:26:45.000]   Even though it was hot out there, she walked with me.
+[01:26:45.260 --> 01:26:48.980]   And, you know, we spread around town and, you know, we did what we had to do.
+[01:26:49.280 --> 01:26:51.600]   Knocked on doors, talked to a lot of people, thousands of people.
+[01:26:52.240 --> 01:26:53.980]   So with that, I want to thank you guys for your help.
+[01:26:55.060 --> 01:27:00.760]   I also want to thank Mr. Merwin, Mrs. Brown, for their past service.
+[01:27:01.400 --> 01:27:03.340]   And good luck to them, whatever they're doing going forward.
+[01:27:04.220 --> 01:27:07.800]   And, Gabby, even though I don't know you, I got to know you a little bit.
+[01:27:08.660 --> 01:27:09.620]   Good luck with everything.
+[01:27:10.340 --> 01:27:11.040]   Again, good luck.
+[01:27:11.560 --> 01:27:14.600]   So with that, I thank you, and happy New Year's to everybody.
+[01:27:15.400 --> 01:27:16.840]   2022 is going to be a good year.
+[01:27:17.780 --> 01:27:21.440]   Up here, at least it will be a lot less quiet of up here, I believe.
+[01:27:22.480 --> 01:27:24.640]   And I think it's going to be a good thing.
+[01:27:25.040 --> 01:27:27.980]   So with that, I thank you guys, and have a good night.
+[01:27:28.380 --> 01:27:28.760]   Thank you.
+[01:27:31.140 --> 01:27:32.180]   Thank you, Mr. Garcia.
+[01:27:32.340 --> 01:27:33.100]   Dr. Greenberg-Belli?
+[01:27:34.220 --> 01:27:39.820]   First of all, I want to wish everyone a healthy, happy, and safe new year.
+[01:27:39.820 --> 01:27:46.900]   And I want to welcome all the new members to the council, and welcome back the prior
+[01:27:46.900 --> 01:27:47.900]   members.
+[01:27:47.900 --> 01:27:52.020]   Congratulations to everyone, and I look forward to us all working together.
+[01:27:52.020 --> 01:27:53.020]   Thank you.
+[01:27:53.020 --> 01:27:54.020]   Thank you.
+[01:27:54.020 --> 01:27:55.020]   Dr. Greenberg.
+[01:27:55.020 --> 01:27:58.520]   Mr. Murphy, do you have any comments tonight?
+[01:27:58.520 --> 01:27:59.520]   Yeah.
+[01:27:59.520 --> 01:28:01.720]   I'm going to speak real quick.
+[01:28:01.720 --> 01:28:04.820]   I've got to respond to what my brother-in-law said.
+[01:28:05.760 --> 01:28:11.880]   First of all, my sister, my niece, was taken care of for three years.
+[01:28:12.320 --> 01:28:14.720]   He was convinced she was trying to get a divorce.
+[01:28:15.040 --> 01:28:19.380]   But she wanted a divorce 12 years ago, and she's been dating a guy for 20 years.
+[01:28:20.220 --> 01:28:23.960]   So anyway, I said, and he ruined your life.
+[01:28:23.960 --> 01:28:26.180]   He told me he was going to have her killed.
+[01:28:27.100 --> 01:28:29.820]   So I took her out of there, and I started taking care of it.
+[01:28:29.900 --> 01:28:31.200]   Then he thought I wanted it.
+[01:28:31.260 --> 01:28:34.660]   I said, look, she doesn't want to be with you anymore.
+[01:28:34.660 --> 01:28:37.040]   90% of the stuff he said wasn't true.
+[01:28:37.040 --> 01:28:38.940]   All that other stuff wasn't true.
+[01:28:38.940 --> 01:28:42.380]   When the attorney found out that he went to the police,
+[01:28:42.380 --> 01:28:45.360]   she was mad, his own attorney.
+[01:28:45.360 --> 01:28:46.960]   She never should have did that.
+[01:28:46.960 --> 01:28:48.740]   And as of right now, he doesn't believe it.
+[01:28:48.740 --> 01:28:50.180]   But everything's settled.
+[01:28:50.180 --> 01:28:51.700]   No charges, none of that.
+[01:28:51.700 --> 01:28:53.160]   Everything has been taken care of.
+[01:28:53.160 --> 01:28:55.560]   And I just want to let you know that.
+[01:28:55.560 --> 01:28:58.600]   And I don't have to put up with this, I don't think.
+[01:28:58.600 --> 01:29:01.140]   So that's it.
+[01:29:01.140 --> 01:29:04.960]   Thank you, and everybody have a nice new year.
+[01:29:05.220 --> 01:29:06.900]   I hope it's a little better than last year.
+[01:29:07.500 --> 01:29:08.140]   Thank you, Ms. White.
+[01:29:08.140 --> 01:29:08.340]   Everybody.
+[01:29:09.600 --> 01:29:09.920]   Thank you.
+[01:29:10.220 --> 01:29:12.000]   Ms. Skiddy, do you have any comments tonight?
+[01:29:12.260 --> 01:29:13.160]   No comments, thank you.
+[01:29:13.760 --> 01:29:14.200]   Ms. Walker?
+[01:29:15.300 --> 01:29:17.740]   I just want to wish everyone a happy and healthy new year,
+[01:29:17.820 --> 01:29:21.120]   and once again, I want to tell Gabby thank you for all your help,
+[01:29:21.120 --> 01:29:24.500]   and we're really going to miss you, and wish you success in your new job.
+[01:29:27.140 --> 01:29:28.200]   Ms. President, it's over.
+[01:29:28.600 --> 01:29:34.600]   Yes. First, I'd like to thank my co-counsel for voting for me for president this year and having
+[01:29:34.600 --> 01:29:40.280]   the faith in me again. I really do appreciate it. Second of all, I'd like to welcome all the new
+[01:29:40.280 --> 01:29:46.420]   members and returning members and hope that this year it's going to start out on a positive note,
+[01:29:46.420 --> 01:29:51.120]   and I hope it continues on that way. I think there's a lot that needs to be accomplished,
+[01:29:51.120 --> 01:29:57.640]   and I think if we work cohesively for the good of the people, then I think we'll be just fine.
+[01:29:57.720 --> 01:29:58.420]   I really do.
+[01:29:58.700 --> 01:30:01.400]   I'd like to wish everyone a happy and a healthy new year.
+[01:30:01.640 --> 01:30:06.420]   Thank our administration again, Mr. Schaaf, for all the hard work putting this all together,
+[01:30:07.040 --> 01:30:08.680]   and the mayor, of course.
+[01:30:08.980 --> 01:30:10.940]   But thank you again for all you do.
+[01:30:10.940 --> 01:30:14.900]   And, of course, Ms. Gabby, you know out of everybody, my goodness gracious,
+[01:30:15.080 --> 01:30:16.740]   this is going to be a hard say goodbye.
+[01:30:17.500 --> 01:30:22.780]   You have been a wing lady this whole time, you know, and really very helpful.
+[01:30:22.920 --> 01:30:23.820]   So thank you again.
+[01:30:23.920 --> 01:30:25.400]   We will definitely miss you.
+[01:30:25.920 --> 01:30:26.700]   Thank you, everyone.
+[01:30:27.720 --> 01:30:35.240]   All right, I'd like to take a motion to adjourn, please.
+[01:30:35.240 --> 01:30:36.240]   Second.
+[01:30:36.240 --> 01:30:41.100]   Okay, moved by Dr. Greenberg-Belli, second by Mr. De Palma.
+[01:30:41.100 --> 01:30:43.160]   Mr. De Palma?
+[01:30:43.160 --> 01:30:44.160]   Yes.
+[01:30:44.160 --> 01:30:45.160]   Mr. Desai?
+[01:30:45.160 --> 01:30:46.160]   Yes.
+[01:30:46.160 --> 01:30:47.160]   Mr. Garcia?
+[01:30:47.160 --> 01:30:48.160]   Yes.
+[01:30:48.160 --> 01:30:49.160]   Dr. Greenberg-Belli?
+[01:30:49.160 --> 01:30:50.160]   Yes.
+[01:30:50.160 --> 01:30:51.160]   Mr. Pisciti?
+[01:30:51.160 --> 01:30:52.160]   Yes.
+[01:30:52.160 --> 01:30:53.160]   Ms. Walker?
+[01:30:53.160 --> 01:30:54.160]   Yes.
+[01:30:54.160 --> 01:30:55.160]   President Sohor?
+[01:30:55.160 --> 01:30:56.360]   Thank you.
+[01:30:57.720 --> 01:31:27.700]   Thank you.
+[01:31:27.720 --> 01:31:57.700]   Thank you.
+[01:31:57.720 --> 01:32:27.700]   Thank you.
+[01:32:27.720 --> 01:32:57.700]   Thank you.
+[01:32:57.720 --> 01:33:27.700]   Thank you.
+[01:33:27.720 --> 01:33:57.700]   Thank you.
+[01:33:57.720 --> 01:34:27.700]   Thank you.
+[01:34:27.720 --> 01:34:33.440]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Re-Org Meeting January 4, 2022/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Re-Org Meeting January 4, 2022/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   732.56 ms
+whisper_print_timings:     fallbacks =   2 p /   7 h
+whisper_print_timings:      mel time =  1780.75 ms
+whisper_print_timings:   sample time = 19280.57 ms / 81734 runs (     0.24 ms per run)
+whisper_print_timings:   encode time = 133759.02 ms /   201 runs (   665.47 ms per run)
+whisper_print_timings:   decode time =  1563.65 ms /   436 runs (     3.59 ms per run)
+whisper_print_timings:   batchd time = 67091.84 ms / 80895 runs (     0.83 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 224753.53 ms
+ggml_metal_free: deallocating

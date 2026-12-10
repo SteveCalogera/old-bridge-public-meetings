@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Minutes, Zoning Board Meeting of 2022-12-01
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/be2e2fbe-5e32-45f3-80e8-1906ef8f757e/2022-12-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline) (145 pages)
+- **Video transcript of this meeting:** [2022-12-01 Zoning Board Meeting - Transcript](2022-12-01%20Zoning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

@@ -1,6 +1,7 @@
 # Planning Board: Agenda, Planning Board Meeting of 2022-10-27
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/71e3c198-11c6-4f06-8741-99bdb564e918/2022-10-27_Planning_Board_Meeting_Agenda__Amen.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2022-10-27 Planning Board Meeting - Transcript](2022-10-27%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

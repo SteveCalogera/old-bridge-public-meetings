@@ -1,0 +1,1943 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.055 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.066 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.067 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.065 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.022 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.060 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.052 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.059 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.063 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.044 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.025 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.019 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.016 sec
+ggml_metal_library_compile_all: loaded 37 libraries from embedded data in 0.067 sec (max single = 0.067 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M2 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple8  (1008)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/1.1.1/libexec/libggml-cpu-apple_m2_m3.so
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-large-v3-turbo.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =  1623.92 MB
+whisper_model_load: model size    = 1623.92 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M2 Pro
+ggml_metal_init: picking default device: Apple M2 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'meetings/Old Bridge Township Council Meeting July 12th, 2022/work/audio.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 8 / 10 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'meetings/Old Bridge Township Council Meeting July 12th, 2022/work/audio.wav' (147522874 samples, 9220.2 sec), 8 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:29.980]   Thank you.
+[00:00:30.000 --> 00:00:59.980]   Thank you.
+[00:01:00.000 --> 00:01:29.980]   Thank you.
+[00:01:30.000 --> 00:01:59.980]   Thank you.
+[00:02:00.000 --> 00:02:29.980]   Thank you.
+[00:02:30.000 --> 00:02:59.980]   Thank you.
+[00:03:00.000 --> 00:03:29.980]   Thank you.
+[00:03:30.000 --> 00:03:59.980]   Thank you.
+[00:04:00.000 --> 00:04:29.980]   Thank you.
+[00:04:30.000 --> 00:04:59.980]   Thank you.
+[00:05:00.000 --> 00:05:29.980]   Thank you.
+[00:05:30.000 --> 00:05:59.980]   Thank you.
+[00:06:00.000 --> 00:06:29.980]   Thank you.
+[00:06:30.000 --> 00:06:59.980]   Thank you.
+[00:07:00.000 --> 00:07:29.980]   Thank you.
+[00:07:30.000 --> 00:07:59.980]   Thank you.
+[00:08:00.000 --> 00:08:29.980]   Thank you.
+[00:08:30.000 --> 00:08:59.980]   Thank you.
+[00:09:00.000 --> 00:09:29.980]   Thank you.
+[00:09:30.000 --> 00:09:59.980]   Thank you.
+[00:10:00.000 --> 00:10:29.980]   Thank you.
+[00:10:30.000 --> 00:10:59.980]   Thank you.
+[00:11:00.000 --> 00:11:10.080]   Good evening, everyone. I'd like to call to order the July 12, 2022 Old Bridge Township
+[00:11:10.080 --> 00:11:14.820]   Council meeting. If you could stand, please, for the Pledge of Allegiance. We will have
+[00:11:14.820 --> 00:11:20.520]   a moment of silence, and we will have a prayer. I pledge allegiance to the flag of the United
+[00:11:20.520 --> 00:11:27.560]   States of America, and to the republic for which it stands, one nation, under God, indivisible,
+[00:11:27.560 --> 00:11:29.820]   with liberty and justice for all.
+[00:11:30.440 --> 00:11:34.820]   It's customary that we stand for a moment to remember those who are protecting our freedoms,
+[00:11:35.300 --> 00:11:41.080]   both here and abroad, for our first responders, for those who have made the ultimate sacrifice.
+[00:11:41.620 --> 00:11:43.120]   A moment of silence, please.
+[00:11:51.300 --> 00:11:53.260]   Mr. Paschetti, our prayer.
+[00:11:54.400 --> 00:11:59.740]   Dear Lord, bless my servants in the Ministry of Public Affairs who serve thee in this chamber.
+[00:12:00.000 --> 00:12:03.080]   Give us quiet minds and hearts that we may hear their voice.
+[00:12:03.920 --> 00:12:06.940]   Help us to know when to speak, when to be silent.
+[00:12:07.360 --> 00:12:10.240]   Give us strength to oppose the wrong and uphold the right.
+[00:12:10.840 --> 00:12:15.520]   Grant that we have a good conscience and soul at peace with thee and with one another.
+[00:12:15.980 --> 00:12:16.200]   Amen.
+[00:12:16.800 --> 00:12:17.280]   Amen.
+[00:12:17.920 --> 00:12:19.260]   Everyone, please be seated.
+[00:12:19.420 --> 00:12:19.780]   Thank you.
+[00:12:24.400 --> 00:12:30.980]   Okay, roll call.
+[00:12:31.160 --> 00:12:32.200]   Councilperson DeCaro.
+[00:12:32.820 --> 00:12:33.140]   Present.
+[00:12:33.800 --> 00:12:34.980]   Councilperson DePalma.
+[00:12:35.320 --> 00:12:35.540]   Here.
+[00:12:36.420 --> 00:12:37.720]   Councilperson Desai.
+[00:12:38.120 --> 00:12:38.360]   Here.
+[00:12:39.000 --> 00:12:40.120]   Councilperson Garcia.
+[00:12:40.520 --> 00:12:40.760]   Present.
+[00:12:41.420 --> 00:12:43.220]   Councilperson Dr. Greenberg-Bellai.
+[00:12:43.380 --> 00:12:43.700]   Present.
+[00:12:44.340 --> 00:12:47.420]   Let the record reflect that Councilperson Murphy is absent.
+[00:12:48.160 --> 00:12:49.580]   Councilperson Pascati.
+[00:12:49.860 --> 00:12:50.040]   Here.
+[00:12:50.540 --> 00:12:51.560]   Councilperson Walker.
+[00:12:51.940 --> 00:12:52.100]   Here.
+[00:12:52.100 --> 00:12:53.720]   Councilperson Sohar.
+[00:12:54.080 --> 00:12:54.320]   Here.
+[00:12:54.400 --> 00:12:58.180]   Thank you very much, and Mr. Murphy will not be with us this evening.
+[00:12:59.920 --> 00:13:03.420]   This meeting is being held in conformance with the Open Public Meetings Act.
+[00:13:03.620 --> 00:13:07.720]   Notice has been given to the newspaper, and notice of this meeting has been posted in public places.
+[00:13:08.200 --> 00:13:15.060]   Next open public meeting of the Council will be held on August 9th, 2022, at 7.30 p.m.
+[00:13:18.940 --> 00:13:22.460]   Yep. Yes. First, we'll start this evening. Good evening, everyone.
+[00:13:22.460 --> 00:13:27.660]   And we'll start this evening with presentations, a solar energy program presentation.
+[00:13:34.700 --> 00:13:35.620]   Good evening.
+[00:13:41.620 --> 00:13:44.700]   And if you could introduce yourself for the public.
+[00:13:45.600 --> 00:13:46.080]   Thank you.
+[00:13:52.460 --> 00:13:55.920]   In the mic, is it on? Green? Yeah.
+[00:13:59.180 --> 00:14:00.280]   Okay, very good.
+[00:14:00.560 --> 00:14:05.800]   Good evening. My name is Kevin Dungey. I am the Chief Commercial Officer for a company called Solar Landscape.
+[00:14:05.920 --> 00:14:07.460]   We're based in Asbury Park, New Jersey.
+[00:14:08.000 --> 00:14:13.020]   We've been doing business in New Jersey since 2012, and I would like to extend to the Mayor,
+[00:14:13.540 --> 00:14:15.160]   the President of the Council, and all the members here,
+[00:14:15.160 --> 00:14:22.320]   thanks for just allowing us to come and talk about an important project that we're bringing to Old Bridge.
+[00:14:22.460 --> 00:14:27.100]   and just kind of give you the details of it now some time ago when we applied for this project with
+[00:14:27.100 --> 00:14:31.580]   the new jersey board of public utilities the council was kind enough to give us a letter of
+[00:14:31.580 --> 00:14:36.060]   support and one of the promises that we made is that we'd come back and kind of report the progress
+[00:14:36.060 --> 00:14:48.700]   on the project so off i go let's start here um you probably can't see it here but there's two large
+[00:14:48.700 --> 00:14:55.020]   buildings behind that um and those are are two projects that we did just completed about a year
+[00:14:55.020 --> 00:15:01.100]   and a half ago in perth amboy new jersey they're duke realty projects and the whole idea of what
+[00:15:01.100 --> 00:15:04.780]   we're bringing to old bridge is very different than anything that's ever happened in new jersey
+[00:15:05.340 --> 00:15:10.460]   so with the legislation that was passed in 2018 what we're doing is we're putting solar panels
+[00:15:11.100 --> 00:15:16.300]   on large industrial rooftops but rather than powering the buildings themselves we're using
+[00:15:16.300 --> 00:15:24.460]   the electricity to power homes in the community the idea behind this is that folks not everyone
+[00:15:24.460 --> 00:15:29.980]   has the opportunity to participate in in the solar you know solar revolution right if i live in an
+[00:15:29.980 --> 00:15:35.260]   apartment or high rise if i have a bad roof if i have a shaded roof i can't participate in this
+[00:15:35.260 --> 00:15:41.500]   the whole idea of community solar was new jersey is very popular state we don't have a lot of land
+[00:15:41.500 --> 00:15:47.660]   so let's use these commercial rooftops to their full maximum capacity so we used to put solar on
+[00:15:47.660 --> 00:15:53.180]   a on a logistics center like an amazon or something like that or costco and we're doing one of those
+[00:15:53.180 --> 00:15:59.020]   right next town over in monroe we would probably only be able to put panels on about 20 of the roof
+[00:15:59.020 --> 00:16:04.940]   because we could only offset the electricity that the building itself was using now we're able to
+[00:16:04.940 --> 00:16:09.820]   put panels on the entire roof and use all that energy to power the community and that's what
+[00:16:09.820 --> 00:16:13.920]   what we're doing in old bridge so i want to tell you specifically about that project i have copies
+[00:16:13.920 --> 00:16:17.860]   for everybody here of what i'm going to do over with you today so i don't bore you with all the
+[00:16:17.860 --> 00:16:23.240]   details of this timeline except to say that this this program was rolled out by the board of public
+[00:16:23.240 --> 00:16:28.360]   utilities as a three-year pilot program the first two years went so well that they've made it a
+[00:16:28.360 --> 00:16:31.820]   permanent program so you'll be hearing more and more about it and probably be hearing along the
+[00:16:31.820 --> 00:16:38.000]   from other solar developers. There have been a hundred and fifty five of these
+[00:16:38.000 --> 00:16:43.520]   projects approved including the one that's in Old Bridge. My company
+[00:16:43.520 --> 00:16:49.400]   fortunately has we've been fortunate we have 46 of them. The idea here is energy
+[00:16:49.400 --> 00:16:53.720]   equity which is access for all. We're going to generate clean electricity where
+[00:16:53.720 --> 00:16:57.740]   it used to be dirty. That helps fight climate change and I think the most
+[00:16:57.740 --> 00:17:05.660]   important thing uh in addition to this idea of clean versus dirty energy is that um by virtue of
+[00:17:05.660 --> 00:17:09.740]   the way that the board of public utilities set up the program every bit of the electricity that we
+[00:17:09.740 --> 00:17:15.020]   deliver has to be delivered at a discount to old bridge residents so we'll talk about that in a
+[00:17:15.020 --> 00:17:22.940]   second so there's really three parts to this um there's the developer we put the panels on the roof
+[00:17:23.500 --> 00:17:30.140]   we build own operate maintain the solar system it's ours what the commercial real estate owner
+[00:17:30.140 --> 00:17:36.060]   gets instead of electricity he or she is getting a lease payment from us so we're tenant on the
+[00:17:36.060 --> 00:17:40.300]   roof just like any other tenant in the building and we pay them that lease payment for 20 years
+[00:17:40.300 --> 00:17:44.300]   we operate the project for 20 years and we deliver that clean electricity to your residents
+[00:17:45.660 --> 00:17:49.820]   because the municipality was kind enough to provide us a letter of support what we agreed
+[00:17:49.820 --> 00:17:55.820]   as part of the application was if someone goes on and enrolls and they they do their education and
+[00:17:55.820 --> 00:18:01.740]   their due diligence they want to be part of it if they use a promo code through the municipality we
+[00:18:01.740 --> 00:18:08.140]   will guarantee them 25 off their electricity usage each and every month for the full 20 years that
+[00:18:08.140 --> 00:18:13.340]   they're involved in the program through the work and some previous uh meetings that we had with the
+[00:18:13.340 --> 00:18:18.940]   mayor and other members of the council the request was what can we do we had a prayer before the
+[00:18:18.940 --> 00:18:23.500]   meeting began for first responders so what can we do for first responders so we'll extend
+[00:18:24.060 --> 00:18:30.620]   for any first responders a 30 discount so today with inflation etc this idea of being able to get
+[00:18:30.620 --> 00:18:35.820]   30 off your electricity costs particularly for people and hopefully you can help us identify
+[00:18:35.820 --> 00:18:39.420]   folks who are all electric that's an important cost savings
+[00:18:42.380 --> 00:18:47.020]   so just to kind of sum this up this is a new program in the state of new jersey
+[00:18:48.540 --> 00:18:54.860]   the idea here is access for all condos high-rises retirement communities no solar panels are needed
+[00:18:54.860 --> 00:19:00.620]   on anyone's home 51 of the electricity that we produce has to go to low to moderate income
+[00:19:00.620 --> 00:19:06.220]   households that's the state law there was no project that was approved and it's a very
+[00:19:06.220 --> 00:19:10.460]   competitive process there was no project approved that didn't extend 51 to lmi
+[00:19:11.100 --> 00:19:15.180]   the guaranteed discount for old bridge residents as long as they're using your code is 25
+[00:19:17.820 --> 00:19:23.500]   folks enroll online the biggest thing we fought against the third party energy and some of the
+[00:19:23.500 --> 00:19:27.740]   bad things that happened there and the bad experience people had what's important that
+[00:19:27.740 --> 00:19:32.700]   for the council to know is people enroll online there's no cost to get in there's no cost to
+[00:19:32.700 --> 00:19:37.740]   get out there's no long-term contract literally someone could go in participate not like it for
+[00:19:37.740 --> 00:19:42.540]   some reason and then they leave and what we also do is work with local non-profits some of the
+[00:19:42.540 --> 00:19:46.700]   things that we've talked to towns about we've done other places maybe to work with the sports league
+[00:19:46.700 --> 00:19:58.600]   It's kind of a fundraising. Anyone who's in the sports league who enrolls in the program will give a gift card to the person that enrolls and make a donation to the sports league of maybe $125, $150, help to buy the football uniforms or something like that.
+[00:19:58.660 --> 00:20:05.920]   The whole idea of community solar is that there's rules for developers like us that we have to engage properly with the community as part of the program.
+[00:20:08.080 --> 00:20:13.800]   So, this is the Old Bridge project, and actually, it's an extra space.
+[00:20:13.900 --> 00:20:15.160]   I don't think that address is right.
+[00:20:15.280 --> 00:20:16.100]   I apologize.
+[00:20:16.240 --> 00:20:19.280]   I just got back into town, but it's the extra space.
+[00:20:20.360 --> 00:20:22.360]   It's a 611 kW system.
+[00:20:22.460 --> 00:20:23.720]   It'll power 100 homes.
+[00:20:23.860 --> 00:20:31.800]   Those little green things, those are what our engineers use to determine where trees would be and how some of the solar might get blocked out.
+[00:20:32.220 --> 00:20:37.020]   But the idea behind this extra space is you can see some of the lighter sections at the bottom of the picture.
+[00:20:37.020 --> 00:20:38.200]   So they already had solar panels.
+[00:20:38.760 --> 00:20:47.560]   So now what we've been able to do is go to them and say, let's use this extra space, that extra space has, and let's use the rooftops to power the community.
+[00:20:47.740 --> 00:20:51.660]   So this is essentially a small product, a project, but it will power 100 homes.
+[00:20:52.160 --> 00:21:06.340]   The nice thing for Old Bridge is your residents will also be eligible for the Monroe Project, which is on a much larger building in Monroe Township on Costco Drive.
+[00:21:06.660 --> 00:21:12.420]   and that will power 800 homes you see how only half the building's taken the projects can only
+[00:21:12.420 --> 00:21:17.700]   be five megawatts in size we can apply next year for the rest of the rooftop which we'll do and
+[00:21:17.700 --> 00:21:23.540]   that will be another 800 ohms so this is coming it's coming quickly and uh we hope that and like
+[00:21:23.540 --> 00:21:28.740]   to kind of get your guidance on how to best roll this out in all bridge these are some of the
+[00:21:28.740 --> 00:21:33.060]   projects that we did in the first year that are up and operational uh the first two projects all
+[00:21:33.060 --> 00:21:36.100]   all the way on the left where the community sold the projects of the year in the country.
+[00:21:37.780 --> 00:21:42.820]   The governor was there to kind of kick it off and cut the ribbon there and make a
+[00:21:42.820 --> 00:21:46.820]   presentation. And one of the young men who went through our workforce development program that we
+[00:21:46.820 --> 00:21:51.300]   have as in Job Corps, who we trained and hired and was up on the roof, was able to introduce
+[00:21:52.340 --> 00:21:55.700]   the governor that day. So, kind of a special day for everybody.
+[00:21:57.540 --> 00:22:02.820]   That's a little bit about our, again, I have this in your packages I'll give to everybody, but
+[00:22:03.060 --> 00:22:05.400]   That's what we did at Perth Amboy.
+[00:22:05.400 --> 00:22:09.300]   We worked with the Housing Authority to make sure that the low to moderate income residents
+[00:22:09.300 --> 00:22:10.600]   were getting the benefits of that.
+[00:22:10.600 --> 00:22:12.900]   That's the mayor in the middle, Mayor Caba.
+[00:22:12.900 --> 00:22:17.300]   That's the executive director of the Housing Authority, Doug Zama, all the way on the left.
+[00:22:17.300 --> 00:22:20.060]   That's, we call that guy, Solar Santa in the red.
+[00:22:20.060 --> 00:22:22.060]   You know, we just had a great day.
+[00:22:22.060 --> 00:22:23.100]   We had the residents come out.
+[00:22:23.100 --> 00:22:24.720]   We give gift cards and cookies and everything else.
+[00:22:24.720 --> 00:22:26.320]   We made a wonderful day about it.
+[00:22:26.320 --> 00:22:32.300]   So what I'm hoping that the council can do more than anything else as we proceed forward
+[00:22:32.300 --> 00:22:35.300]   with this is help us to identify the low to moderate income
+[00:22:35.300 --> 00:22:38.800]   residents that can most benefit from this,
+[00:22:38.800 --> 00:22:41.480]   and help us understand any of what you're
+[00:22:41.480 --> 00:22:43.720]   doing in the community that we can be part of.
+[00:22:43.720 --> 00:22:47.620]   If it's a green energy day that you happen to be having,
+[00:22:47.620 --> 00:22:50.400]   or a community day in some way, and you
+[00:22:50.400 --> 00:22:52.420]   want us to do tabling or help sponsor,
+[00:22:52.420 --> 00:22:53.800]   we'd love to do that.
+[00:22:53.800 --> 00:22:55.600]   This is an important project for us.
+[00:22:55.600 --> 00:22:58.020]   We want to continue to be involved with Old Bridge
+[00:22:58.020 --> 00:22:59.280]   going forward.
+[00:22:59.280 --> 00:23:00.280]   Does anybody have any questions?
+[00:23:02.300 --> 00:23:04.180]   Is the council, anyone on council?
+[00:23:04.320 --> 00:23:05.080]   Mrs. DiCaro?
+[00:23:07.380 --> 00:23:07.900]   Yes.
+[00:23:08.620 --> 00:23:11.600]   Yeah, it sounds really nice.
+[00:23:12.280 --> 00:23:21.580]   The one thing that I had a question about was, okay, so you said 51% of the energy would
+[00:23:21.580 --> 00:23:23.680]   go to the low and moderate income, okay?
+[00:23:23.680 --> 00:23:35.620]   And then I noticed, was it just the one section of solar fields that would supply energy to, I think it said 400 homes?
+[00:23:50.400 --> 00:23:51.300]   Hold on one moment.
+[00:23:51.740 --> 00:23:51.940]   Sorry.
+[00:23:52.120 --> 00:23:52.420]   There we go.
+[00:23:53.320 --> 00:23:53.540]   Okay.
+[00:23:53.680 --> 00:24:23.160]   Okay, so of that 100 homes from the old bridge project 51 of those residents that enrolled in that or those homes would have to be low to moderate be it apartments or condos or anything. Okay, so um, so would this be an application process or an overall application process or who how do you decide who gets great question? It's first come first serve and everything's done online. So they people go they put in their name, they put in their address, they put in their utility number, their JCP and L account, we scrape all that the
+[00:24:23.680 --> 00:24:28.840]   uh data from the jcpnl account and what we do is deliver one bill to them on their bill they'll
+[00:24:28.840 --> 00:24:34.260]   see what jcpnl charged they'll see the solar credit they'll see their 25 discount and it'll
+[00:24:34.260 --> 00:24:39.800]   calculate every month what their total cost saving was because i imagine that would fill up very
+[00:24:39.800 --> 00:24:44.860]   quickly like you know in like an hour you know the applications are out done councilwoman
+[00:24:44.860 --> 00:24:49.940]   interestingly enough um one of the more difficult things for us to do although it's changing a
+[00:24:49.940 --> 00:25:19.800]   little bit is education and people in New Jersey are more skeptical than most. Our LMI residents are even more skeptical than some other residents. And just because they can't afford to make mistakes. So one of the key things that we want to do with your help is get this information out to residents so that they're aware of it just so that they can go and take a look and see if it makes sense for them. And we have bilingual team. We have I run a 10 person community engagement team that will answer anyone's
+[00:25:19.800 --> 00:25:29.000]   questions or, you know, come to any event that you'd like us to be a part of.
+[00:25:29.000 --> 00:25:33.640]   You say there's a 20-year lease agreement. Can you explain that?
+[00:25:33.640 --> 00:25:39.640]   Yeah, so when we put in our application with the Board of Public Utilities, their requirement is
+[00:25:39.640 --> 00:25:45.000]   that when we engage with Duke Realty or Extra Space or whatever it might be, those solar panels
+[00:25:45.000 --> 00:25:49.480]   are going to be on that roof for 20 years. So we sign a lease agreement with them to pay them a
+[00:25:49.480 --> 00:25:50.740]   a lease payment for 20 years.
+[00:25:51.100 --> 00:25:54.000]   They also provide us a solar non-disturbance agreement
+[00:25:54.000 --> 00:25:55.720]   which says even if they sell the building,
+[00:25:56.140 --> 00:25:57.700]   the solar panels have to stay up there.
+[00:25:58.720 --> 00:26:00.840]   So what happens if you put up solar panels
+[00:26:00.840 --> 00:26:01.740]   and something happens?
+[00:26:01.840 --> 00:26:02.900]   Do you replace them?
+[00:26:03.060 --> 00:26:04.080]   We do. Yeah, they're ours.
+[00:26:04.220 --> 00:26:05.220]   We own that system.
+[00:26:05.720 --> 00:26:07.460]   So it behooves us in all cases
+[00:26:07.460 --> 00:26:08.800]   to keep that thing up and operational.
+[00:26:09.260 --> 00:26:10.280]   At the end of 20 years,
+[00:26:10.600 --> 00:26:12.000]   we have the opportunity to send it,
+[00:26:12.400 --> 00:26:15.120]   sign an additional agreement with them to continue,
+[00:26:15.600 --> 00:26:17.960]   or it's our responsibility to remove the panels
+[00:26:17.960 --> 00:26:18.900]   at our expense.
+[00:26:19.480 --> 00:26:28.880]   You said 100 homes, 51% would be low moderate income, and then you said you were going to
+[00:26:28.880 --> 00:26:34.880]   offer the first responders a 30% discount, but it doesn't seem like many of them would
+[00:26:34.880 --> 00:26:38.380]   make it into the program.
+[00:26:38.380 --> 00:26:46.280]   This project, we've applied for permits for this project, and we're hoping to begin work
+[00:26:46.280 --> 00:26:52.360]   on it late august and then get a permission to operate probably in october but the monroe project
+[00:26:52.360 --> 00:26:57.000]   with another 800 homes we've also applied for permits there as well i don't think they'll be
+[00:26:57.000 --> 00:27:01.640]   completed at the same time because it's a much larger project but for the folks in old bridge
+[00:27:01.640 --> 00:27:06.600]   they'll have there'll be 900 spots for them to take advantage of and this even though it's not
+[00:27:06.600 --> 00:27:15.320]   an old bridge product project i assured the mayor because he uh is a good negotiator i assured the
+[00:27:15.320 --> 00:27:19.660]   the mayor that that 30% discount would continue for those additional 800 spots for anyone that
+[00:27:19.660 --> 00:27:27.080]   didn't get in. Okay. Anyone else on the council? Mr. Garcia? Good evening. My question is, you had
+[00:27:27.080 --> 00:27:31.940]   mentioned there was no contract. What does that mean as far as a contract? No long-term contract.
+[00:27:32.040 --> 00:27:39.480]   So when I enroll in this online, it will say that the contract is that we will make the electricity
+[00:27:39.480 --> 00:27:44.260]   and deliver the electricity and that you'll pay for the electricity. But you're not, if you've
+[00:27:44.260 --> 00:27:48.120]   decided um after a month or after a week or whatever that you did not want to be part of
+[00:27:48.120 --> 00:27:51.920]   the program anymore you simply notify us and you leave and you're removed that's that's where i'm
+[00:27:51.920 --> 00:27:58.140]   confused so if if i was a homeowner you put pounds on my house i can choose to get out of it these
+[00:27:58.140 --> 00:28:01.800]   aren't panels on your your home no councilman these are panels i remember these are panels on
+[00:28:01.800 --> 00:28:05.600]   industrial roofs so all you're doing is enrolling if you think about a rooftop full of panels you're
+[00:28:05.600 --> 00:28:09.540]   essentially saying reserve those three for me so there's no panels on your home you're just going
+[00:28:09.540 --> 00:28:14.460]   to take the electricity from those panels yeah i had panels years ago uh i had a 20-year contract
+[00:28:14.460 --> 00:28:18.800]   and it was i thought it was horrible quite honestly i i wouldn't put it on my mind but
+[00:28:18.800 --> 00:28:24.880]   that's personal preference it sounds so good and i and then when i sold my house you know the new
+[00:28:24.880 --> 00:28:28.720]   owner has to agree to take it over to take it over yeah and i thought it was it was just luckily
+[00:28:28.720 --> 00:28:33.580]   she took it over i wasn't happy with it i don't disagree with you and i think one of the things
+[00:28:33.580 --> 00:28:38.280]   that the board did when they looked at this is said how do we deal with um some of the third
+[00:28:38.280 --> 00:28:42.700]   party energy which wasn't received well how do we deal with the fact that people would love to be
+[00:28:42.700 --> 00:28:46.220]   involved with solar but don't want panels on their home that have a difficulty selling them and all
+[00:28:46.220 --> 00:28:50.560]   these other things that happen are holes in the roof this is a way that other states have done
+[00:28:50.560 --> 00:28:54.200]   this and i think new jersey's model and the board of public utilities is a marvelous job
+[00:28:54.200 --> 00:29:00.140]   in terms of the first couple years of making the program better and using some of the experience
+[00:29:00.140 --> 00:29:03.520]   that other states had to put this you know this program together
+[00:29:03.520 --> 00:29:12.860]   can you tell me how long you've been doing this since we our company's since 2012
+[00:29:12.860 --> 00:29:20.380]   and um what are some of the um you have any complaints from residents for the community
+[00:29:20.380 --> 00:29:26.460]   solar i mean occasionally council councilman occasionally you'll have someone who gets to
+[00:29:26.460 --> 00:29:32.140]   so in the first year projects a good question the first year projects we didn't have we asked the
+[00:29:32.140 --> 00:29:36.380]   bpu to help us get energy aggregation in other words just get everything on one bill for the
+[00:29:36.380 --> 00:29:41.580]   first year project things are coming on two bills that won't happen for your project so i will get
+[00:29:41.580 --> 00:29:46.300]   a jcpnl bill and then i will get a separate bill from solar landscape that's caused some confusion
+[00:29:46.300 --> 00:29:51.980]   for people even though it clearly shows on my jcpnl bill that i used 100 electricity and it was
+[00:29:51.980 --> 00:29:57.980]   offset by the solar project it still has we've had some confusion so by and large have we had some
+[00:29:57.980 --> 00:30:01.520]   people that didn't understand that yet, and we spent some time explaining to them if they're
+[00:30:01.520 --> 00:30:06.020]   unhappy with that or don't understand or continue to understand it. They don't have to stay
+[00:30:06.020 --> 00:30:11.260]   in the program. Okay. And that percentage is the, or the energy, it's not delivery, right?
+[00:30:11.920 --> 00:30:17.340]   In other words, JCP now charges me a delivery charge, right? And then I get charged for my
+[00:30:17.340 --> 00:30:24.640]   usage. Correct. So where do you come in there? The majority of the savings is on usage. There
+[00:30:24.640 --> 00:30:29.760]   is some delivery savings as well, and I can send, if you'd like to, I can send the council
+[00:30:29.760 --> 00:30:37.000]   members kind of a sample bill that shows that. And I see you have the project on 516, right?
+[00:30:37.220 --> 00:30:41.180]   Yes. So, do you have any other plans for additional?
+[00:30:42.420 --> 00:30:49.440]   We continue to talk to, we submitted about 80 megawatts in year two, and we received 51 megawatts.
+[00:30:49.440 --> 00:30:53.980]   That's the lion's share of the rooftop projects.
+[00:30:53.980 --> 00:30:56.140]   So we'll continue to work to do that.
+[00:30:56.140 --> 00:30:59.020]   And yes, there are some commercial projects
+[00:30:59.020 --> 00:31:00.260]   in Ubridge that we're looking at.
+[00:31:00.260 --> 00:31:03.920]   And certainly, Middlesex County is a place
+[00:31:03.920 --> 00:31:06.200]   that quite a bit of these projects are going
+[00:31:06.200 --> 00:31:07.860]   to continue to pop up.
+[00:31:07.860 --> 00:31:09.600]   One of the difficulties is, for example,
+[00:31:09.600 --> 00:31:11.860]   in Berth-Ambway, that's BSE&G.
+[00:31:11.860 --> 00:31:14.260]   So even though you would qualify, presumably,
+[00:31:14.260 --> 00:31:15.960]   because you're a neighboring --
+[00:31:15.960 --> 00:31:18.700]   it would consider to be a neighboring municipality,
+[00:31:18.700 --> 00:31:20.260]   It's a different utility.
+[00:31:20.260 --> 00:31:22.240]   So the way that these projects work and the reason
+[00:31:22.240 --> 00:31:25.960]   that you qualify for Monroe is you border Monroe.
+[00:31:25.960 --> 00:31:27.880]   They won't let us build a project, for example,
+[00:31:27.880 --> 00:31:31.120]   Burlington County, that people here can enroll in.
+[00:31:31.120 --> 00:31:32.520]   They want it to be pretty local.
+[00:31:32.520 --> 00:31:35.380]   So we have a number of projects, warehouses,
+[00:31:35.380 --> 00:31:37.140]   being built in Old Bridge.
+[00:31:37.140 --> 00:31:38.740]   Have you reached out to--
+[00:31:38.740 --> 00:31:41.020]   We have, and we'll continue to.
+[00:31:41.020 --> 00:31:45.020]   If you think about it, for the commercial business owner,
+[00:31:45.020 --> 00:31:46.940]   just to get this lease payment, to not
+[00:31:46.940 --> 00:31:50.940]   be concerned about anything that the solar panels do, whether they make electricity or
+[00:31:50.940 --> 00:31:54.320]   don't, whether we enroll people or don't, they're still going to get a lease payment
+[00:31:54.320 --> 00:31:58.400]   on a monthly basis. It's been very, very well received by the commercial real estate industry,
+[00:31:58.540 --> 00:32:02.180]   particularly logistic centers. Thank you.
+[00:32:06.260 --> 00:32:10.220]   Okay, I just have one question for you. I saw that you were talking about the
+[00:32:10.220 --> 00:32:15.600]   Perth Amboy Housing Authority at one point being involved. What role do they play in Perth Amboy?
+[00:32:16.040 --> 00:32:21.920]   In Perth, and boy, they have a master meter project that we've subscribed.
+[00:32:22.040 --> 00:32:27.120]   So we're subscribing one of their entire buildings, which is all low to moderate income residents.
+[00:32:27.280 --> 00:32:32.460]   Because it's master meter, technically the housing authority is getting the discount, right?
+[00:32:32.480 --> 00:32:33.460]   So they're saving the money.
+[00:32:33.560 --> 00:32:38.700]   So then they have to sign an affidavit and show the way that they're returning that savings to their residents.
+[00:32:38.700 --> 00:32:40.440]   That's part of what we're doing as well.
+[00:32:40.440 --> 00:32:53.500]   I was mentioning to the mayor that what we're doing with a project in a township in Monmouth is we're using a smaller project like this to power an entire low to moderate income building in Monmouth County as well.
+[00:32:53.920 --> 00:32:58.720]   Okay, so our housing authority, Mr. Paschetti, you're on our housing authority.
+[00:32:58.960 --> 00:33:00.800]   So what are your thoughts about this?
+[00:33:02.920 --> 00:33:16.780]   Yeah, I'm very interested in, you know, the program because anytime somebody can save money on their electric, and, you know, I assume that in the next couple of years, electric costs are going to go up, skyrocket.
+[00:33:17.880 --> 00:33:19.920]   So the housing authority would be interested.
+[00:33:20.020 --> 00:33:20.920]   I'm sure, yeah.
+[00:33:21.140 --> 00:33:25.860]   And I looked at some of the housing authority buildings, and I think it's all individual metered.
+[00:33:26.720 --> 00:33:32.680]   So what we do in a situation like that is we do tabling, we meet with residents, we explain how it works.
+[00:33:32.880 --> 00:33:34.480]   and we just continue to go back.
+[00:33:34.480 --> 00:33:35.820]   Right, because we don't have public housing.
+[00:33:36.020 --> 00:33:38.720]   We have, you know, a different type of program here in Old Bridge,
+[00:33:38.840 --> 00:33:43.580]   but I'm sure that they would be greatly interested in something like this.
+[00:33:43.840 --> 00:33:44.540]   Thank you, yeah.
+[00:33:45.440 --> 00:33:47.740]   Mayor Henry, do you have anything you'd like to add?
+[00:33:49.320 --> 00:33:50.940]   Just that we support this program.
+[00:33:51.300 --> 00:33:55.600]   The big difference in this one and the one that we've been dealing with is this is an opt-in.
+[00:33:55.740 --> 00:33:57.500]   You have to choose.
+[00:33:57.640 --> 00:33:58.500]   You have to go out of your way.
+[00:33:58.600 --> 00:34:01.360]   You have to go online, not like the programs in the past.
+[00:34:01.440 --> 00:34:07.760]   a few months ago you remember the public was here wanting to have access and here it is opt in and
+[00:34:07.760 --> 00:34:13.600]   get your access to clean energy at every due straight as opposed to uh maybe a little higher
+[00:34:13.600 --> 00:34:17.600]   rate that was being proposed at the time for electric and i think it's a great opportunity
+[00:34:17.600 --> 00:34:24.400]   for us to offer this to affordable housing and also uh we'd like to make this available to our
+[00:34:24.400 --> 00:34:31.180]   volunteers absolutely an incentive because the mayor just pointed out
+[00:34:31.180 --> 00:34:36.280]   something I didn't want to forget in terms of the cost reduction there's no
+[00:34:36.280 --> 00:34:40.520]   escalator there's no increase the way that the board set this up is our rate
+[00:34:40.520 --> 00:34:47.380]   always has to be 25% less than what they would otherwise pay with JCP and all
+[00:34:47.380 --> 00:34:51.180]   goes up we're going to go up but still be 25% less they go down of course we'll
+[00:34:51.180 --> 00:34:56.680]   go down, but it'll weigh 25% less. Thank you very much. I think, Mr. Peschetti, you may want to
+[00:34:56.680 --> 00:35:02.340]   reach out to him since he is our liaison to the Housing Authority, and I think, you know,
+[00:35:02.380 --> 00:35:06.380]   that's a demographic that people would appreciate knowing about it. Thank you very much,
+[00:35:06.380 --> 00:35:11.360]   Madam President. Appreciate it. Appreciate it. Everybody, thank you. If you have any
+[00:35:11.360 --> 00:35:18.440]   literature, if you hand it up to me, I can pass it out for you. Thank you.
+[00:35:21.180 --> 00:35:22.580]   Thank you very much.
+[00:35:22.580 --> 00:35:23.260]   Have a good evening.
+[00:35:23.560 --> 00:35:23.860]   You too.
+[00:35:25.320 --> 00:35:26.340]   Is that his computer?
+[00:35:27.440 --> 00:35:27.660]   No.
+[00:35:30.060 --> 00:35:30.580]   Okay.
+[00:35:31.200 --> 00:35:31.640]   Thank you.
+[00:35:31.780 --> 00:35:33.860]   Next will be our bill list, Mrs. Walker.
+[00:35:39.640 --> 00:35:47.140]   July 12, 2022, payroll, $986,608.67.
+[00:35:47.140 --> 00:35:53.400]   Payroll overtime, $28,913.52.
+[00:35:54.480 --> 00:35:56.600]   July 12, 2022.
+[00:35:57.500 --> 00:36:02.320]   Payroll, $1,076,264.86.
+[00:36:03.140 --> 00:36:08.020]   Payroll overtime, $41,645.60.
+[00:36:10.560 --> 00:36:11.480]   Motion?
+[00:36:12.060 --> 00:36:12.980]   Second.
+[00:36:13.380 --> 00:36:15.180]   Okay, moved by Dr. Greenberg.
+[00:36:15.180 --> 00:36:22.920]   Belli, second by Mr. De Palma, and Ms. Shapiro, who is our acting VA, good evening and welcome.
+[00:36:23.240 --> 00:36:24.700]   Can you please give us a breakdown?
+[00:36:25.160 --> 00:36:26.220]   Thank you, Council President.
+[00:36:26.840 --> 00:36:37.340]   Total payroll over time, as Council Walker indicated, is $41,645.60 for pay period ending
+[00:36:37.340 --> 00:36:39.340]   June 24, 2022.
+[00:36:39.340 --> 00:36:44.560]   There was a slight uptick in that payroll period because of primary elections.
+[00:36:45.180 --> 00:37:15.040]   Sworn police overtime in the amount of $27,837.79, deduct grants in the amount of $2,489.50, deduct ETO for $4,988.27, deduct accreditations in the amount of $4,550.63 for a total overtime of $15,809.39.
+[00:37:15.180 --> 00:37:25.520]   representing 296.25 men and women hours. During this time period, there were three injured on
+[00:37:25.520 --> 00:37:33.020]   duty or light duty, and there was one officer quarantined. During the pay period for July 8th,
+[00:37:33.020 --> 00:37:43.220]   2022, as Councilwoman Walker indicated, the overtime was $28,913.52. There were no upticks
+[00:37:43.220 --> 00:37:53.040]   in that pay period, sworn police overtime in the amount of $21,210.17, deduct grants in the amount
+[00:37:53.040 --> 00:38:10.240]   of $822.20, deduct ETO in the amount of $3,088.41 for a total of $17,299.56, representing 219.50
+[00:38:10.240 --> 00:38:18.200]   men and women hours. During that time period, there were also three officers on light duty or
+[00:38:18.200 --> 00:38:26.480]   injured on duty, and one officer was quarantined. Thank you very much, Mrs. Shapiro. Roll call,
+[00:38:26.480 --> 00:38:32.820]   please. Councilperson DeCaro. Yes. Councilperson De Palma. Yes. Councilperson Desai.
+[00:38:33.780 --> 00:38:40.100]   Councilperson Garcia. Yes. Councilperson Dr. Greenberg-Belli. Yes. Councilperson Paschetti.
+[00:38:40.240 --> 00:38:49.320]   is away from the dais council person walker yes council president sohar yes that's eight yeses
+[00:38:49.320 --> 00:38:54.280]   okay thank you very much uh next will be approval of minutes of previous meetings um there are
+[00:38:54.280 --> 00:39:03.700]   several here that are on the uh agenda i'm sorry seven yes okay all right thank you seven okay
+[00:39:03.700 --> 00:39:10.140]   thank you as i said there's several approval of minutes here on the agenda um i will read them out
+[00:39:10.140 --> 00:39:18.760]   If anyone, when you vote, if you have to abstain from one particular month or, you know, week, you can do that, okay?
+[00:39:18.760 --> 00:39:43.460]   All right, so it's resolution approving the council combined minutes of April 26, 2022, May 10, 2022, May 24, 2022, June 14, 2022, and executive meeting minutes of May 24, 2022, and June 14, 2022.
+[00:39:43.820 --> 00:39:44.820]   Do I have a motion?
+[00:39:45.780 --> 00:39:46.500]   Second.
+[00:39:46.500 --> 00:39:51.400]   Okay, moved by Dr. Greenberg-Belli, seconded by Mr. De Palma.
+[00:39:52.080 --> 00:39:52.560]   Roll call.
+[00:39:52.720 --> 00:39:53.720]   Councilperson DeCaro?
+[00:39:54.540 --> 00:39:54.840]   Yes.
+[00:39:55.320 --> 00:39:56.480]   Councilperson De Palma?
+[00:39:56.680 --> 00:39:57.000]   Yes.
+[00:39:57.420 --> 00:39:58.600]   Councilperson Desai?
+[00:39:58.960 --> 00:39:59.320]   Yes.
+[00:39:59.700 --> 00:40:00.740]   Councilperson Garcia?
+[00:40:01.780 --> 00:40:04.880]   I'd like to abstain for June 14th meeting, because I was not here.
+[00:40:06.260 --> 00:40:07.640]   Abstain June 14th?
+[00:40:07.720 --> 00:40:07.980]   Mm-hmm.
+[00:40:08.940 --> 00:40:10.440]   Councilperson Dr. Greenberg-Belli?
+[00:40:10.740 --> 00:40:11.080]   Yes.
+[00:40:11.900 --> 00:40:15.120]   Councilperson Paskitti is still away from the dais.
+[00:40:15.640 --> 00:40:16.560]   Councilperson Walker.
+[00:40:16.860 --> 00:40:17.160]   Yes.
+[00:40:17.660 --> 00:40:18.840]   Councilpresident Sohar.
+[00:40:19.000 --> 00:40:19.320]   Yes.
+[00:40:19.760 --> 00:40:20.900]   That's seven yeses.
+[00:40:21.220 --> 00:40:21.500]   Okay.
+[00:40:21.580 --> 00:40:26.340]   The next will be resolutions for approving the combined meetings, and these are in the
+[00:40:26.340 --> 00:40:27.740]   year 2021.
+[00:40:28.960 --> 00:40:29.260]   Okay.
+[00:40:29.260 --> 00:40:43.940]   So it is January 19th, 2021, January 26th, 2021, April 13th, 2021, June 22nd, 2021, September
+[00:40:43.940 --> 00:41:00.620]   28th, 2021, October 12th, 2021, October 26th, 2021, November 9th, 2021, December 14th, 2021,
+[00:41:00.620 --> 00:41:14.860]   december 28th 2021 and executive meeting minutes of december 14th 2021 and december 28th 2021 do i
+[00:41:14.860 --> 00:41:22.340]   have a motion move it second a move by dr greenberg belli second by mrs walker roll call
+[00:41:22.340 --> 00:41:23.620]   Councilperson DeCaro?
+[00:41:24.100 --> 00:41:24.460]   Epstein.
+[00:41:25.020 --> 00:41:26.340]   Councilperson DePama?
+[00:41:26.640 --> 00:41:26.920]   Yes.
+[00:41:27.480 --> 00:41:28.680]   Councilperson Desai?
+[00:41:29.160 --> 00:41:29.680]   Epstein.
+[00:41:30.360 --> 00:41:31.520]   Councilperson Garcia?
+[00:41:32.120 --> 00:41:32.580]   Epstein.
+[00:41:33.280 --> 00:41:35.020]   Councilperson Dr. Greenberg-Bellai?
+[00:41:35.180 --> 00:41:35.500]   Yes.
+[00:41:36.840 --> 00:41:39.160]   Councilperson Baskitti is still away from the dais.
+[00:41:39.660 --> 00:41:40.620]   Councilperson Walker?
+[00:41:41.040 --> 00:41:41.340]   Yes.
+[00:41:41.760 --> 00:41:43.120]   And Councilpresident Sohar?
+[00:41:43.260 --> 00:41:43.560]   Yes.
+[00:41:44.060 --> 00:41:44.900]   Seven yeses.
+[00:41:45.340 --> 00:41:48.060]   I'm sorry, four yeses, three abstentions.
+[00:41:48.260 --> 00:41:50.280]   Listen, that was a lot of talking there.
+[00:41:50.280 --> 00:41:50.800]   Okay.
+[00:41:51.340 --> 00:41:56.200]   Next is public hearing for those ordinances for second reading.
+[00:41:56.200 --> 00:42:06.980]   And the first one is H1, which is Wawa Store, number 989, County Route 527 and Texas Road,
+[00:42:07.360 --> 00:42:16.060]   block number 22000, lot 1, application 35-15Z, bond release.
+[00:42:16.620 --> 00:42:19.060]   Mrs. Shapiro has her second hat on tonight.
+[00:42:19.700 --> 00:42:20.820]   Good evening.
+[00:42:21.220 --> 00:42:25.820]   Thank you, Council. This was an application that was in front of our planning board
+[00:42:25.820 --> 00:42:31.360]   as a preliminary and final major site plan approval for the addition of new diesel tanks
+[00:42:31.360 --> 00:42:36.160]   and a dispenser and reconfiguring of the existing gasoline and fuel dispensers.
+[00:42:36.680 --> 00:42:41.200]   There were really no on-site improvements. This is for the Wawa that was at the intersection of
+[00:42:41.200 --> 00:42:48.340]   County Route 527 and Texas Road. We had inspected the bonded site improvements at the time and found
+[00:42:48.340 --> 00:42:54.480]   that everything was completed satisfactorily. The posted performance guarantee for the project
+[00:42:54.480 --> 00:43:06.060]   in the form of bond was $28,921.86, 10% cash portion in the amount of $3,213.54.
+[00:43:06.860 --> 00:43:11.720]   There would be no maintenance bonds on this application based on the new bonding laws.
+[00:43:11.720 --> 00:43:17.320]   We just ask that the applicant be prepared to pay any outstanding escrow charges on the account.
+[00:43:17.860 --> 00:43:27.060]   And I just want to make a note that the memo that I had dated May 23, 2022 had the incorrect block number on it.
+[00:43:27.100 --> 00:43:31.120]   It is 22,100, not 22,000.
+[00:43:31.120 --> 00:43:38.040]   And the application number is correct, 35-15, but that's a P in front of the planning board and not a Z.
+[00:43:38.120 --> 00:43:40.880]   And I just want to make a note of that for resolution purposes.
+[00:43:41.220 --> 00:43:45.340]   I do recognize that I believe sitting next to me is Wawa's attorney.
+[00:43:45.860 --> 00:43:46.360]   That's correct.
+[00:43:46.520 --> 00:43:46.960]   Good evening.
+[00:43:47.240 --> 00:43:48.000]   Yes, good evening.
+[00:43:48.200 --> 00:43:49.540]   We have your name for the record, Denise.
+[00:43:49.540 --> 00:43:54.380]   Yes, Duncan Prime from the firm of Prime and Tuvel for the record on behalf of Wawa Inc.
+[00:43:55.420 --> 00:43:57.260]   Ms. Shapiro is accurate in everything she just said.
+[00:43:57.320 --> 00:44:01.840]   We're here for release of the bond, and Wawa is prepared to pay any escrows that may be due.
+[00:44:02.020 --> 00:44:04.820]   Okay, so that's a P, not a Z, and it's not my cheaters, okay?
+[00:44:04.860 --> 00:44:05.320]   That's right.
+[00:44:06.240 --> 00:44:07.340]   I just want to make sure.
+[00:44:07.760 --> 00:44:10.580]   Okay, does anyone from the council have any questions?
+[00:44:10.780 --> 00:44:11.560]   Mr. Peschetti.
+[00:44:12.160 --> 00:44:13.580]   I just want to make a comment.
+[00:44:13.760 --> 00:44:17.280]   That corner, that Wawa corner, is impeccable.
+[00:44:17.440 --> 00:44:19.180]   It's kept very clean.
+[00:44:19.420 --> 00:44:20.300]   It's really nice.
+[00:44:20.440 --> 00:44:24.440]   I mean, if you remember before, the Wawa was blighted.
+[00:44:24.500 --> 00:44:25.100]   It was disgusting.
+[00:44:25.880 --> 00:44:29.320]   So I just want to kudos to the proprietors.
+[00:44:29.480 --> 00:44:30.300]   Thank you very much.
+[00:44:30.840 --> 00:44:32.340]   Anyone else from council?
+[00:44:32.940 --> 00:44:34.900]   Then I'll open it up for the public.
+[00:44:34.900 --> 00:44:39.960]   Is there anyone in the public who would like to come up and have any questions or concerns about this?
+[00:44:41.520 --> 00:44:45.860]   Seeing no hands. I will call it public portion and I will ask someone for a motion
+[00:44:46.920 --> 00:44:48.920]   I'll move to do this
+[00:44:48.920 --> 00:44:56.660]   As per engineer's report. Okay. Okay. Yeah. Dr. Greenberg and Mr. Desai, please
+[00:44:59.160 --> 00:45:05.360]   Well call council person to Carol. Yes council person to palma. Yes council person to sigh
+[00:45:05.580 --> 00:45:10.420]   Yes council person Garcia. Yes council person dr. Greenberg Bell. I yes
+[00:45:11.020 --> 00:45:18.780]   councilperson pescetti yes councilperson walker yes council president sohar yes yes seven yeses
+[00:45:18.780 --> 00:45:24.700]   okay very good thank you very much thank you have a nice evening thank you and thank you mrs shapiro
+[00:45:27.260 --> 00:45:37.660]   next will be ordinance h2 ordinance revising table of organization under chapter 5 section 5-95a
+[00:45:38.380 --> 00:45:46.140]   number of sergeants from 16 to 17. good evening gentlemen thank you council as you remember we
+[00:45:46.140 --> 00:45:50.780]   were here a few weeks ago and made a presentation of why we needed an additional a sergeant
+[00:45:54.300 --> 00:45:59.980]   but increased supervision due to increased obligations that the department has now with
+[00:45:59.980 --> 00:46:07.260]   the body cameras and the ability to review those tapes and also create a sergeant to have
+[00:46:08.380 --> 00:46:14.200]   um a utility type position where we can move around and acting chief scott gumbrick could
+[00:46:14.200 --> 00:46:20.460]   answer any questions about technical issues what's this new sergeant position uh we'll be doing and
+[00:46:20.460 --> 00:46:24.900]   what you know the schedule if you need to know that but i believe there was full support from
+[00:46:24.900 --> 00:46:29.220]   the council at the time and as department is younger we need there is a need for additional
+[00:46:29.220 --> 00:46:36.240]   supervision is there anyone from the council who wants to ask a question of our acting captain
+[00:46:37.160 --> 00:46:38.280]   Anyone on this side?
+[00:46:39.380 --> 00:46:40.520]   I mean, acting chief.
+[00:46:40.620 --> 00:46:41.180]   Oh, my goodness.
+[00:46:41.320 --> 00:46:42.300]   I gave you a demotion.
+[00:46:42.440 --> 00:46:43.080]   I apologize.
+[00:46:43.940 --> 00:46:44.700]   That'll be all over.
+[00:46:44.720 --> 00:46:45.620]   Kudos for your grandmere.
+[00:46:45.640 --> 00:46:46.160]   I know.
+[00:46:46.380 --> 00:46:47.960]   That'll be all over the airwaves.
+[00:46:48.040 --> 00:46:48.640]   Oh, my God.
+[00:46:48.780 --> 00:46:49.520]   I apologize.
+[00:46:49.780 --> 00:46:50.640]   Acting chief.
+[00:46:50.760 --> 00:46:52.100]   Does anyone have a question?
+[00:46:52.880 --> 00:46:53.100]   No?
+[00:46:53.340 --> 00:46:53.740]   Okay.
+[00:46:54.020 --> 00:46:54.720]   Well, thank you.
+[00:46:55.100 --> 00:46:55.460]   Okay.
+[00:46:55.520 --> 00:46:57.820]   So if no one has a question, I'll open it to the public.
+[00:46:57.820 --> 00:47:01.500]   Does anyone have a question for the acting chief or the mayor?
+[00:47:03.360 --> 00:47:03.800]   No.
+[00:47:03.980 --> 00:47:08.340]   Seeing no hands, I will close the public and I will ask for a motion.
+[00:47:08.740 --> 00:47:09.080]   Second.
+[00:47:09.480 --> 00:47:09.880]   Okay.
+[00:47:10.180 --> 00:47:13.400]   Moved by Dr. Greenberg-Belli, seconded by Mrs. Walker.
+[00:47:13.860 --> 00:47:15.560]   Oh, Lord, that's a YouTube moment.
+[00:47:17.000 --> 00:47:18.980]   Roll call, Councilperson DeCaro.
+[00:47:19.580 --> 00:47:19.920]   Yes.
+[00:47:20.260 --> 00:47:21.320]   Councilperson DePama.
+[00:47:21.560 --> 00:47:21.880]   Yes.
+[00:47:22.280 --> 00:47:23.500]   Councilperson Desai.
+[00:47:23.840 --> 00:47:24.220]   Yes.
+[00:47:24.560 --> 00:47:25.540]   Councilperson Garcia.
+[00:47:26.100 --> 00:47:26.380]   Yes.
+[00:47:26.700 --> 00:47:28.220]   Councilperson Dr. Greenberg-Belli.
+[00:47:28.520 --> 00:47:28.860]   Yes.
+[00:47:28.860 --> 00:47:30.200]   Councilperson Pascati.
+[00:47:30.420 --> 00:47:30.700]   Yes.
+[00:47:30.960 --> 00:47:31.880]   Councilperson Walker.
+[00:47:32.180 --> 00:47:32.420]   Yes.
+[00:47:32.760 --> 00:47:33.960]   Council President Sohar.
+[00:47:34.120 --> 00:47:35.960]   Yes, and thank you for all the hard work.
+[00:47:36.020 --> 00:47:36.800]   It's appreciated.
+[00:47:36.980 --> 00:47:37.960]   Thank you for your support, Council.
+[00:47:38.260 --> 00:47:39.460]   Eight yeses this time.
+[00:47:39.460 --> 00:47:39.920]   Okay.
+[00:47:45.660 --> 00:47:46.380]   Okay.
+[00:47:46.580 --> 00:47:50.100]   Next will be H-3, Ordinance of the Township of Old Bridge,
+[00:47:50.280 --> 00:47:55.320]   Adopting Redevelopment Plan for Global Landfill and Adjacent Properties.
+[00:47:57.880 --> 00:47:59.420]   Don't go anywhere, Mayor.
+[00:48:02.300 --> 00:48:14.620]   good evening good evening counsel um two weeks back i was here along with mayor henry and mr
+[00:48:14.620 --> 00:48:21.420]   shaw to make a presentation for the global landfill site and it went back to the planning board for
+[00:48:21.420 --> 00:48:28.700]   consistency review to see if the plan is consistent with the master plan the planning board heard the
+[00:48:28.700 --> 00:48:35.580]   explanation and has passed a resolution deeming it to be consistent with the mass plan and here we
+[00:48:35.580 --> 00:48:42.860]   are at the final hearing okay thank you is any council member have a question after reviewing
+[00:48:42.860 --> 00:48:49.660]   everything and the presentation that we had no okay anyone no okay we'll open it to the public
+[00:48:49.660 --> 00:48:56.140]   does anyone in the public have a question for vena or for the mayor no okay seeing no hands
+[00:48:56.140 --> 00:49:03.100]   we close the public portion i'll ask for a motion move it second okay this is walk a second by mr
+[00:49:03.100 --> 00:49:12.060]   peschetti roll call council person to caro yes council person to palma yes council person desai
+[00:49:12.060 --> 00:49:18.780]   yes council person garcia yes council person dr greenberg belli yes council person peschetti yes
+[00:49:18.780 --> 00:49:24.540]   council person walker yes council president sohar yes eight yeses thank you very much vena for all
+[00:49:24.540 --> 00:49:30.060]   your hard work with your support another great project yes yes yep this is a very positive for
+[00:49:30.060 --> 00:49:33.980]   the town it really is and thank you for all the work it's a lot of hard work
+[00:49:41.020 --> 00:49:46.060]   okay next will be h4 block party gates court good evening
+[00:49:46.060 --> 00:49:54.140]   come on up guys how are you yes please how are you
+[00:49:54.540 --> 00:49:55.380]   Press the buttons.
+[00:49:58.760 --> 00:49:59.200]   Green.
+[00:50:03.780 --> 00:50:04.260]   Good.
+[00:50:04.880 --> 00:50:05.700]   Good evening.
+[00:50:05.700 --> 00:50:07.900]   Brad Sperber, 50 Gates Court.
+[00:50:09.100 --> 00:50:09.280]   Okay.
+[00:50:09.540 --> 00:50:12.280]   I was told to come because you guys might have some questions.
+[00:50:13.820 --> 00:50:17.240]   Block Party on Saturday the 17th.
+[00:50:17.240 --> 00:50:17.560]   Okay.
+[00:50:17.800 --> 00:50:18.280]   16th.
+[00:50:18.280 --> 00:50:20.360]   I'll let the clerk take over from here the 16th.
+[00:50:20.360 --> 00:50:20.700]   Sorry.
+[00:50:21.260 --> 00:50:21.860]   I apologize.
+[00:50:22.040 --> 00:50:22.380]   Okay.
+[00:50:22.700 --> 00:50:24.480]   Yes, Council President.
+[00:50:24.540 --> 00:50:29.400]   the clerk's office has received all the required documents for the said block party.
+[00:50:29.940 --> 00:50:33.600]   They have been notified that they cannot block the street,
+[00:50:33.700 --> 00:50:39.060]   need to maintain a passageway for emergency vehicles up and down the alley,
+[00:50:39.720 --> 00:50:42.560]   and that they're in compliance with everything,
+[00:50:42.760 --> 00:50:45.880]   and the clerk's office sees no reason to deny their request.
+[00:50:46.080 --> 00:50:49.500]   Well, this isn't their first party, and they do throw a mean party.
+[00:50:49.600 --> 00:50:49.920]   Thank you.
+[00:50:49.940 --> 00:50:53.600]   But anyway, does any of the council members have any questions?
+[00:50:54.540 --> 00:51:01.740]   oh it's a we love it that was my question how about anybody in the public have a question for
+[00:51:01.740 --> 00:51:08.860]   them about their block party they want to go now all invited okay so seeing no hands for the public
+[00:51:08.860 --> 00:51:15.500]   i will close the public portion and i will ask for a motion move it second okay moved by dr greenberg
+[00:51:15.500 --> 00:51:22.940]   second by mrs walker and we will have a roll call please council person to caro yes council person
+[00:51:22.940 --> 00:51:29.440]   de palma yes council person desai yes council person garcia yes council person dr greenberg
+[00:51:29.440 --> 00:51:34.660]   belleyes council person paschetti yes council person walker yes it's one of the best block
+[00:51:34.660 --> 00:51:40.840]   parties ever council president sohar yes that's eight yeses and also i just like for the record
+[00:51:40.840 --> 00:51:45.640]   this this gentleman and his wife were really spearheaded the morganville road improvements
+[00:51:45.640 --> 00:51:47.780]   and they are coming, right?
+[00:51:47.920 --> 00:51:50.900]   Mrs. Shapiro, Morganville Road is being addressed.
+[00:51:52.060 --> 00:51:55.500]   So finally, I know it's been a long time in coming.
+[00:51:55.720 --> 00:51:57.680]   We've been, you know, but you have been adamant
+[00:51:57.680 --> 00:52:00.860]   and you have been pursuing it very much.
+[00:52:00.960 --> 00:52:01.860]   So I thank you.
+[00:52:02.020 --> 00:52:03.420]   Am I allowed to mention one other thing?
+[00:52:03.600 --> 00:52:04.040]   Yeah, sure.
+[00:52:04.060 --> 00:52:04.980]   It has nothing to the Black Party?
+[00:52:05.200 --> 00:52:05.680]   No worries.
+[00:52:05.900 --> 00:52:06.620]   Bulk pickup.
+[00:52:07.100 --> 00:52:07.600]   Oh, okay.
+[00:52:07.700 --> 00:52:09.900]   Well, we'll have to look into that too.
+[00:52:10.000 --> 00:52:11.260]   Everyone around us has it
+[00:52:11.260 --> 00:52:14.140]   and it would be a great thing if it could ever happen
+[00:52:14.140 --> 00:52:16.460]   because it just never happens in our area.
+[00:52:16.580 --> 00:52:18.480]   So if anything can happen like that, that would be great.
+[00:52:18.560 --> 00:52:18.880]   Okay.
+[00:52:19.160 --> 00:52:19.580]   All right.
+[00:52:19.660 --> 00:52:20.900]   Well, thank you for your input.
+[00:52:21.300 --> 00:52:23.140]   And we look forward to seeing you.
+[00:52:23.280 --> 00:52:24.640]   Enjoy your block party.
+[00:52:25.640 --> 00:52:26.900]   Have a good night, guys.
+[00:52:29.200 --> 00:52:29.640]   Okay.
+[00:52:29.760 --> 00:52:32.840]   Next will be H5, Block Party, Denise Court.
+[00:52:36.560 --> 00:52:39.300]   Boy, we're going to be all active, all these block parties.
+[00:52:44.140 --> 00:52:51.100]   good evening good evening everyone okay so uh the same with this block party the clerk's office is
+[00:52:51.100 --> 00:52:55.180]   in receipt of all the required documentation for the said block party on denise court
+[00:52:55.980 --> 00:52:59.900]   and the office sees no reason to deny the request for the block party
+[00:52:59.900 --> 00:53:03.420]   okay very good great does anyone from council have a question
+[00:53:05.100 --> 00:53:09.580]   okay seeing no hands i'll ask if anyone in the public would like to come up with a question
+[00:53:10.620 --> 00:53:14.780]   all right seeing no hands close the public and i'll ask for a motion move it
+[00:53:17.420 --> 00:53:22.700]   can you just do me a favor and enter your name into the record oh yes i'm so sorry oh my name
+[00:53:22.700 --> 00:53:32.700]   is vicky vicky solar i'm sorry who motions miss walker miss walker and who second who was it no
+[00:53:32.700 --> 00:53:40.220]   okay dr greenberg okay roll call council person to caro yes council person to palma yes council
+[00:53:40.220 --> 00:53:47.180]   person to sigh yes council person garcia yes dr greenberg belli council person paschetti yes
+[00:53:47.180 --> 00:53:54.460]   council person walker yes council president sohar yes enjoy your day eight yeses good night okay
+[00:53:54.460 --> 00:54:00.460]   next will be ordinances for first reading fr1 ordinance of the township of old bridge county
+[00:54:00.460 --> 00:54:07.820]   of middlesticks new jersey rescinding and replacing chapter 198 of the code of the township of old
+[00:54:07.820 --> 00:54:15.260]   Bridge entitled Flood Damage Prevention. Do I have a motion? Move it. Second. Okay, moved by
+[00:54:15.260 --> 00:54:24.700]   Mrs. Walker, seconded by Dr. Greenberg-Belli. Roll call. Councilperson DeCaro. Yes. Councilperson
+[00:54:24.700 --> 00:54:31.840]   DePalma. Yes. Councilperson Desai. Yes. Councilperson Garcia. Yes. Councilperson Dr. Greenberg-Belli.
+[00:54:31.840 --> 00:54:39.100]   yes council person paschetti yes council person walker yes council president sohar yes public
+[00:54:39.100 --> 00:54:47.680]   hearing set for august 9th 2022 and that was eight yeses okay next is fr2 ordinance amending chapter
+[00:54:47.680 --> 00:54:58.500]   10 traffic section 10-19.7b of the of the code of the township of old bridge dash 191 orchard
+[00:54:58.500 --> 00:55:06.380]   avenue do i have a motion move it second okay moved by mrs walker second by dr greenberg belli
+[00:55:06.380 --> 00:55:14.060]   roll call council person to caro yes council person to palma yes council person to sai yes
+[00:55:14.060 --> 00:55:20.380]   council person garcia yes council person dr greenberg belli council person paschetti yes
+[00:55:20.380 --> 00:55:27.280]   council person walker yes council president sohar yes public hearing set for august 9th 2022 and
+[00:55:27.280 --> 00:55:28.260]   That was eight yeses.
+[00:55:28.260 --> 00:55:32.060]   Next is FR3, Ordinance of the Township of Old Bridge,
+[00:55:32.180 --> 00:55:39.760]   amending 108-8 of the Chapter 108 of the Code of the Township of Old Bridge,
+[00:55:40.080 --> 00:55:45.120]   currently reserved to be entitled Special Inspection Fees.
+[00:55:46.080 --> 00:55:47.480]   Do I have a motion?
+[00:55:49.060 --> 00:55:49.500]   Move it.
+[00:55:49.740 --> 00:55:50.060]   Second.
+[00:55:50.440 --> 00:55:53.560]   Okay, moved by Dr. Greenberg-Belli, seconded by Mrs. Walker.
+[00:55:54.160 --> 00:55:55.760]   Roll call, Councilperson DeCaro.
+[00:55:56.180 --> 00:55:56.480]   Yes.
+[00:55:56.480 --> 00:56:03.500]   councilperson de palma yes councilperson desai yes councilperson garcia yes councilperson dr
+[00:56:03.500 --> 00:56:10.580]   greenberg belli yes councilperson paschetti yes councilperson walker yes council president sohar
+[00:56:10.580 --> 00:56:17.900]   yes public hearing set for august 9th 2022 and that was eight yeses also okay fr4 ordinance of
+[00:56:17.900 --> 00:56:25.960]   the township of old bridge amending 394-1 of the chapter 394 of the code of the township of old
+[00:56:25.960 --> 00:56:33.980]   bridge entitled holiday sale of flowers and plants do i have a motion second moved by dr greenberg
+[00:56:33.980 --> 00:56:40.580]   bell i second by mrs walker roll call council person to caro yes council person to palma yes
+[00:56:40.580 --> 00:56:47.920]   council person to sigh yes council person garcia yes council person dr greenberg belly yes council
+[00:56:47.920 --> 00:56:54.020]   person peschetti yes council person walker yes council president sohar yes public hearing set
+[00:56:54.020 --> 00:57:01.100]   for August 9th, 2022, and eight yeses. Next is FR5, ordinance providing funding for municipal
+[00:57:01.100 --> 00:57:08.880]   complex courtyard improvements for the township of Old Bridge and appropriating $160,000 for such
+[00:57:08.880 --> 00:57:18.460]   purpose. Do I have a motion? Second. Moved by Dr. Greenberg-Belli, second by Mr. De Palma.
+[00:57:19.140 --> 00:57:19.620]   Roll call.
+[00:57:19.760 --> 00:57:20.840]   Councilperson DeCaro.
+[00:57:21.380 --> 00:57:21.620]   No.
+[00:57:22.480 --> 00:57:22.700]   No.
+[00:57:23.260 --> 00:57:24.400]   Councilperson DePalma.
+[00:57:24.640 --> 00:57:24.920]   Yes.
+[00:57:25.460 --> 00:57:26.640]   Councilperson Desai.
+[00:57:26.900 --> 00:57:27.300]   Yes.
+[00:57:27.760 --> 00:57:28.760]   Councilperson Garcia.
+[00:57:29.220 --> 00:57:29.460]   Yes.
+[00:57:29.820 --> 00:57:31.480]   Councilperson Dr. Greenberg-Belli.
+[00:57:31.780 --> 00:57:32.160]   Yes.
+[00:57:32.740 --> 00:57:33.880]   Councilperson Paskitti.
+[00:57:34.120 --> 00:57:34.380]   Yes.
+[00:57:34.660 --> 00:57:35.620]   Councilperson Walker.
+[00:57:35.900 --> 00:57:36.180]   Yes.
+[00:57:36.400 --> 00:57:37.540]   Councilperson Sohar.
+[00:57:37.740 --> 00:57:38.020]   Yes.
+[00:57:38.440 --> 00:57:40.580]   Public hearing set for August 9th, 2022.
+[00:57:40.580 --> 00:57:42.580]   That was seven yeses and one no.
+[00:57:43.240 --> 00:57:45.480]   Okay, next is discussion ordinances.
+[00:57:45.720 --> 00:57:52.500]   Ordinance Establishing a New Article 3 in Chapter 325 of the Code of the Township of
+[00:57:52.500 --> 00:57:59.480]   Old Bridge, entitled Chapter 325, entitled Electric Vehicle Charging Stations.
+[00:58:01.880 --> 00:58:03.480]   Good evening again.
+[00:58:15.720 --> 00:58:45.700]   Thank you.
+[00:58:45.720 --> 00:58:46.860]   I'm sorry.
+[00:59:15.720 --> 00:59:44.200]   Good evening, Council.
+[00:59:44.200 --> 00:59:45.360]   Sorry about that.
+[00:59:45.720 --> 00:59:59.560]   As you may recall, in 2020, the town council passed a resolution requiring electric charging station on all commercial properties on Route 9 and 18 and Route 35.
+[01:00:00.080 --> 01:00:06.860]   At that time, when we wrote the ordinance, there wasn't too much clarity on what happens with township-owned parcels.
+[01:00:06.860 --> 01:00:11.960]   It was still in an infancy stage, so we left out the township-owned properties.
+[01:00:12.120 --> 01:00:19.260]   We focused on private development as we were working on a couple of redevelopment projects, so it was important to have that in place.
+[01:00:19.980 --> 01:00:25.640]   Two years later, now here we are, Mr. Lenning, and I don't want to steal his thunder,
+[01:00:25.840 --> 01:00:34.940]   has worked extremely hard to secure grants for electric charging stations that can be installed on township-owned parcels.
+[01:00:34.940 --> 01:00:44.200]   So in front of you is an ordinance for review, and we're hoping that if the council is comfortable, we can move it to the first reading.
+[01:00:44.440 --> 01:00:55.200]   But this ordinance relates to electric charging station on township-owned parcels or parking facilities that are operated by the township.
+[01:00:55.200 --> 01:01:17.780]   It has requirements on design standards where there can be placed a cap on how many of them can be electric charging stations, because now if you're saying that a non-electric car cannot occupy that space, then we have to ensure that there is ample parking left for those who don't use electric cars.
+[01:01:17.780 --> 01:01:21.360]   So there's a cap on how much that can occupy.
+[01:01:22.100 --> 01:01:29.640]   And then the most important, two years back, we didn't have clarity on what would be the fees that would be charged for charging.
+[01:01:29.960 --> 01:01:37.180]   So now we have come up with that requirement because there are other municipalities that are also implementing the same sort of program.
+[01:01:37.640 --> 01:01:40.420]   So I hand it over to Casey.
+[01:01:40.680 --> 01:01:45.760]   We're very excited because we already have eight charging stations that are coming up soon.
+[01:01:46.220 --> 01:01:46.420]   Casey.
+[01:01:47.140 --> 01:01:51.920]   Hello, Council. I'd like to thank you for this opportunity to give this brief presentation.
+[01:01:53.460 --> 01:02:00.240]   When I was tasked with exploring electric charging stations, I knew very little about it, to be quite honest.
+[01:02:00.240 --> 01:02:04.260]   And there's a quick learning curve. I jumped right into it.
+[01:02:04.600 --> 01:02:09.740]   I reached out to a lot of other municipalities to determine what was the best course of action.
+[01:02:10.900 --> 01:02:16.120]   I also worked with every department within the township, and this isn't just a Casey effort.
+[01:02:16.220 --> 01:02:20.720]   This is a township-wide effort from administration, planning, engineering, code enforcement.
+[01:02:20.880 --> 01:02:26.160]   We really put a lot of effort into getting these grants, you know, available for the township.
+[01:02:26.600 --> 01:02:33.020]   So the first part of the grant application is identifying a proper location for it,
+[01:02:33.020 --> 01:02:36.000]   and they give you a lot of strict requirements.
+[01:02:36.620 --> 01:02:39.400]   You know, the most important has to be township-owned property.
+[01:02:39.840 --> 01:02:43.780]   It has to be on a major highway, power supply available.
+[01:02:45.460 --> 01:03:01.180]   Depending on what level of charge you obtain, there needs to be parking, you know, retail, restaurants, you know, active activities for residents or the users to utilize while charging.
+[01:03:01.180 --> 01:03:10.760]   So what we did was we obtained the grant and we looked at what was going to be the easiest location to get up and running first.
+[01:03:10.900 --> 01:03:14.560]   So we determined that the Inverness Park and Ride would be the best.
+[01:03:14.680 --> 01:03:15.880]   We had localized power.
+[01:03:16.400 --> 01:03:23.220]   So if you look at this slide, the red arrow indicates where the charging station's installed.
+[01:03:23.580 --> 01:03:25.760]   About 15 feet away is the power supply.
+[01:03:25.920 --> 01:03:27.980]   So it was a really easy install.
+[01:03:28.620 --> 01:03:33.740]   And then if you look at the bottom right-hand corner, that's an actual picture of the township's first charging station.
+[01:03:34.120 --> 01:03:35.260]   There's proper signage.
+[01:03:35.600 --> 01:03:37.060]   It's a well-lit parking lot.
+[01:03:37.060 --> 01:03:41.240]   So even if a user comes at night, it's a safe location for them.
+[01:03:42.000 --> 01:03:48.040]   And so we're excited to turn that on and then have our first users come out and take care of it.
+[01:03:48.760 --> 01:03:53.480]   So now the next step is the municipal complex.
+[01:03:53.480 --> 01:03:59.640]   So we obtained funding for two chargers, which will be located in front of the Public Works Department.
+[01:04:00.040 --> 01:04:07.940]   Again, we look for the best power supply, and Public Works has ample power with all the equipment and stuff that we have.
+[01:04:08.000 --> 01:04:10.760]   We have a big feed coming in from our street.
+[01:04:11.120 --> 01:04:13.640]   So we're going to put, you know, two chargers right there.
+[01:04:14.080 --> 01:04:15.420]   It's a really nice location.
+[01:04:16.000 --> 01:04:17.260]   Residents come to the township.
+[01:04:17.740 --> 01:04:21.560]   You know, they come to a meeting or they walk across the street to the restaurants.
+[01:04:21.780 --> 01:04:24.160]   They walk over to the new Cottrell Farm Park.
+[01:04:24.500 --> 01:04:29.360]   So there's a lot of different things that they could utilize when charging.
+[01:04:31.980 --> 01:04:38.560]   So we reached out to other towns to determine what would be an appropriate rate for the charging.
+[01:04:38.820 --> 01:04:43.320]   Because when you read the grant, they tell you, obviously, you have to cover your costs.
+[01:04:43.400 --> 01:04:47.580]   You don't want to make money, you know, and it has to be reasonable and affordable for the residents.
+[01:04:48.080 --> 01:04:52.300]   So we, again, reached out to the other townships, saw what they were charging.
+[01:04:52.740 --> 01:04:56.180]   We reviewed our current electric rate that we pay.
+[01:04:56.700 --> 01:05:01.860]   So we determined that $2 for the first two hours is appropriate.
+[01:05:01.860 --> 01:05:06.720]   And then for the third and fourth hour of charging, we bump it up to $5 per hour.
+[01:05:08.400 --> 01:05:11.720]   Currently, we don't want to go past four hours.
+[01:05:12.740 --> 01:05:14.380]   These are our first charging stations.
+[01:05:14.520 --> 01:05:15.660]   We want to make sure they're available.
+[01:05:15.980 --> 01:05:19.540]   We don't want somebody to utilize them for 12 or 14 hours.
+[01:05:19.880 --> 01:05:25.180]   So this gives them enough power where they can come, charge, and go back to their residence.
+[01:05:26.160 --> 01:05:27.920]   So we're excited about that.
+[01:05:28.320 --> 01:05:35.020]   The permits are currently being reviewed by code enforcement for the municipal complex and the Westminster Park and Ride.
+[01:05:35.020 --> 01:05:40.740]   So within the next couple months, they'll be ready to go and, you know, be operational.
+[01:05:42.120 --> 01:05:43.960]   If you look at the – I'm sorry.
+[01:05:44.540 --> 01:05:53.480]   If you look at this slide, this is the Westminster Park and Ride, and where the red arrow – that indicates where the first charger is going to be located.
+[01:05:54.040 --> 01:06:02.800]   Those parking spots are closest to the highway, so in addition to apps in the car itself telling you there's a charging station there, it's visible.
+[01:06:02.800 --> 01:06:10.560]   And, you know, police, they'll be able to, you know, drive by, see if anybody's there and enforce it, make sure it's safe.
+[01:06:10.900 --> 01:06:15.300]   Again, it's a well-lit parking lot that, you know, it's available for everybody.
+[01:06:15.740 --> 01:06:24.260]   This parking lot, I don't want to jump ahead, but we actually have another grant application in to obtain an additional charger.
+[01:06:24.380 --> 01:06:29.160]   And that's actually a level three charger, which is a fast charger, much stricter criteria.
+[01:06:30.060 --> 01:06:31.440]   We're hoping to be selected.
+[01:06:31.440 --> 01:06:36.360]   We have a really strong application, you know, presented to the DEP for that charger as well.
+[01:06:36.680 --> 01:06:40.660]   So we're excited, and we hope that we obtain that.
+[01:06:41.380 --> 01:06:42.360]   If you could go to the next slide.
+[01:06:44.000 --> 01:06:50.540]   So to end, when we looked at the charging systems, we wanted to go with a standard charger.
+[01:06:51.320 --> 01:06:58.060]   Some vehicles have a proprietary plug, but this is actually a J1772 plug.
+[01:06:58.200 --> 01:07:02.920]   That's the standard plug for all major manufacturers that those cars will have.
+[01:07:03.380 --> 01:07:08.700]   So that was part of the criteria for us to make sure that it was available for everybody.
+[01:07:08.940 --> 01:07:14.960]   If a particular vehicle has a different plug, that vehicle typically comes with an adapter.
+[01:07:15.480 --> 01:07:17.260]   So they could still utilize this.
+[01:07:17.300 --> 01:07:18.460]   So it's available for everybody.
+[01:07:19.000 --> 01:07:21.000]   And we're really proud of this.
+[01:07:21.220 --> 01:07:25.740]   You know, again, every department played a huge role in getting us to where we're at today.
+[01:07:25.920 --> 01:07:30.740]   I would just like to thank you for this opportunity and if you have any questions, I'm glad to answer
+[01:07:31.500 --> 01:07:37.480]   Thank you for a nice presentation a council on my left any questions. Okay. I'll start on the end. Mr
+[01:07:37.480 --> 01:07:40.040]   Zizai no, okay, mrs. DiCaro, hey
+[01:07:41.380 --> 01:07:46.540]   Just quick question. So the the Westminster Park and Ride and the
+[01:07:47.160 --> 01:07:50.500]   Inverness Park and Ride isn't that permit parking only?
+[01:07:51.520 --> 01:07:54.980]   so and they park and then they commute to the city so
+[01:07:55.920 --> 01:08:22.220]   Yes, it is. How is that going to work? In the grant, it actually encouraged you to install these charging stations at Park and Rides. So in our beginning, in the infancy of the program, we're providing chargers for passerbyers, you know, somebody that's traveling a long distance, they need to stop to just, you know, top off their batteries to continue to where they're going or to return home.
+[01:08:22.400 --> 01:08:27.160]   You will not be required to have a parking permit to utilize these two spots.
+[01:08:27.440 --> 01:08:29.000]   There will be proper signage posted.
+[01:08:29.760 --> 01:08:36.280]   And in addition to that, a commuter should not park their vehicle here and go to their job for the day.
+[01:08:36.540 --> 01:08:40.000]   So it's not – those particular spots won't be for the commuters.
+[01:08:40.120 --> 01:08:43.060]   They'll be specifically for, like you said, the passerbyser.
+[01:08:43.320 --> 01:08:44.040]   Strictly charging.
+[01:08:44.280 --> 01:08:45.000]   Got it. Thank you.
+[01:08:45.360 --> 01:08:51.280]   Actually, if you read the ordinance, there is a stipulation that you cannot park beyond four hours.
+[01:08:51.280 --> 01:08:53.720]   So four hours is the maximum you can charge.
+[01:08:53.920 --> 01:08:54.980]   On the charging station, right.
+[01:08:55.060 --> 01:08:56.260]   So that's why I was getting confused.
+[01:08:56.520 --> 01:08:56.780]   Right.
+[01:08:56.920 --> 01:08:58.660]   So no idling is permitted.
+[01:08:58.860 --> 01:09:02.560]   And it is consistent with what we have even on private developments.
+[01:09:02.960 --> 01:09:07.200]   So where we, some of the developments went through planning board approvals,
+[01:09:07.540 --> 01:09:11.760]   that was the same stipulation that if it has an electric charging station,
+[01:09:12.140 --> 01:09:13.960]   a regular car cannot park.
+[01:09:14.020 --> 01:09:18.840]   Or if you've already charged, you can't occupy that stall beyond that point.
+[01:09:19.000 --> 01:09:19.100]   Right.
+[01:09:19.440 --> 01:09:19.680]   Okay.
+[01:09:20.020 --> 01:09:20.380]   Very good.
+[01:09:20.380 --> 01:09:23.020]   But then they'll be designated as, yes, that is correct.
+[01:09:23.220 --> 01:09:23.480]   Got it.
+[01:09:23.940 --> 01:09:24.200]   Okay.
+[01:09:24.640 --> 01:09:25.480]   Mr. De Palma.
+[01:09:26.680 --> 01:09:27.540]   Not so much a question.
+[01:09:27.720 --> 01:09:30.800]   Just, Casey, thank you very much going out and getting the grants.
+[01:09:30.800 --> 01:09:42.820]   And, Bina, I know one of the first conversations I think you and I had when I came on council in 2020 was you kind of tutoring me as the ways of what goes on in the town and then me asking you, why don't we have electric chargers?
+[01:09:43.520 --> 01:09:44.440]   So great work.
+[01:09:44.520 --> 01:09:46.500]   I know it's, you know, a few years in the making.
+[01:09:46.700 --> 01:09:49.260]   But things like this don't come very easy.
+[01:09:50.020 --> 01:09:55.940]   And, you know, the grants that are coming in, the fact that it's not going to cost us anything is fabulous.
+[01:09:56.080 --> 01:09:56.640]   So great job.
+[01:09:57.680 --> 01:09:58.680]   Thank you.
+[01:09:58.860 --> 01:09:59.160]   Anyone?
+[01:09:59.380 --> 01:10:00.040]   Mrs. Walker?
+[01:10:00.720 --> 01:10:06.300]   How would you enforce somebody going to New York, plugging their car and going to work and not getting a permit?
+[01:10:07.520 --> 01:10:12.980]   Within the EV charging community, from what I've heard, everybody's very respectful.
+[01:10:13.460 --> 01:10:16.120]   You know, they understand there's not a lot of chargers out there currently.
+[01:10:16.560 --> 01:10:18.700]   So they park, they charge, they leave.
+[01:10:19.680 --> 01:10:24.000]   The unit itself, there are some safeguards built in that we can deploy.
+[01:10:24.420 --> 01:10:26.740]   So after four hours, we could shut the power off.
+[01:10:26.740 --> 01:10:29.720]   So now you're parked there, but you're not receiving the power.
+[01:10:30.320 --> 01:10:39.080]   If we ran into an issue, you could also, if you plug in and park and leave, no, you could charge what they call an idling fee.
+[01:10:39.440 --> 01:10:43.380]   So you're not receiving power, and you're being charged for that spot at that time.
+[01:10:43.520 --> 01:10:51.300]   And actually, Casey and I discussed it this afternoon, too, that maybe when we come in for the first reading or the second reading,
+[01:10:51.460 --> 01:10:56.260]   we might add that as a caveat that beyond four hours you will charge.
+[01:10:56.260 --> 01:11:03.700]   But I just wanted to be a little conservative, and I didn't get a chance to speak to our BA or the township attorney,
+[01:11:03.840 --> 01:11:08.820]   but I thought that if you go beyond four hours, then there should be a penalty.
+[01:11:09.060 --> 01:11:10.760]   Only then you will move your car.
+[01:11:10.900 --> 01:11:17.600]   So it's a thought in progress, so hopefully you will see something when you see the final version of the ordinance.
+[01:11:18.180 --> 01:11:20.560]   Anyone else over here? Dr. Greenberg?
+[01:11:20.560 --> 01:11:30.100]   Okay. So obviously it's different per model car, electric car, but what would you say is the average to charge an electric car?
+[01:11:30.300 --> 01:11:31.220]   What amount of time?
+[01:11:32.720 --> 01:11:36.980]   Well, that's a very difficult question because every manufacturer is different.
+[01:11:37.520 --> 01:11:40.000]   So, and every level of charge is different.
+[01:11:40.080 --> 01:11:42.520]   You have a level one, which is typically a household charger.
+[01:11:43.020 --> 01:11:46.260]   These four chargers that we're able to obtain are level two.
+[01:11:47.080 --> 01:11:52.540]   I believe it's 50 miles per hour is what these provide, depending if your car can accept that.
+[01:11:52.740 --> 01:11:59.220]   So if I may, so typically I've noticed that the chargers that we have in our single family homes, right,
+[01:11:59.640 --> 01:12:04.180]   those take like eight, nine hours to get fully charged.
+[01:12:04.560 --> 01:12:10.660]   When it's a level two charger, which is this one, it takes between four to five hours to fully charge your car.
+[01:12:11.100 --> 01:12:16.880]   When it's a DC, which is the fastest, which is like Tesla's, they have a much shorter time.
+[01:12:16.880 --> 01:12:20.560]   So you might be able to charge your car in like 45 minutes.
+[01:12:20.740 --> 01:12:22.960]   So it depends on what we get.
+[01:12:23.180 --> 01:12:25.820]   And now at this level, we have level twos.
+[01:12:25.920 --> 01:12:29.740]   We're hoping to get the fast charging now.
+[01:12:29.940 --> 01:12:32.740]   So we should be having level twos and level threes.
+[01:12:34.560 --> 01:12:36.840]   Mr. Paschetti and then Mr. Garcia.
+[01:12:38.080 --> 01:12:39.380]   Yeah, thank you, Casey.
+[01:12:39.500 --> 01:12:40.000]   Very nice.
+[01:12:41.040 --> 01:12:44.840]   My question is, those lots, those commuter lots, do they fill up?
+[01:12:47.920 --> 01:12:51.320]   Unfortunately, since COVID, there's a lot of parking available.
+[01:12:52.840 --> 01:12:58.060]   And for Westminster, there's 252 parking spots.
+[01:12:58.600 --> 01:13:03.680]   So two spots isn't really going to have a negative effect on the commuter.
+[01:13:03.680 --> 01:13:08.940]   And then the Westminster Park and Ride has 398 parking spots.
+[01:13:09.340 --> 01:13:12.460]   So we're going to be putting one charger currently.
+[01:13:12.620 --> 01:13:13.380]   That's two spots.
+[01:13:13.540 --> 01:13:17.180]   If we get the fast charger, that would be an additional two spots.
+[01:13:17.280 --> 01:13:18.960]   So it's only four parking spots.
+[01:13:19.120 --> 01:13:25.920]   Yeah, so my question really is, do those lots ever really fill up where now people are going to complain,
+[01:13:26.060 --> 01:13:30.400]   hey, I'm a commuter, I don't need the charging, and no one's using the charging anyway?
+[01:13:31.760 --> 01:13:35.620]   Unfortunately, since COVID, the numbers are way down.
+[01:13:36.280 --> 01:13:37.180]   What was it before?
+[01:13:37.280 --> 01:13:37.660]   Do you remember?
+[01:13:38.120 --> 01:13:39.480]   We were almost at capacity.
+[01:13:39.480 --> 01:13:41.480]   You know, there was different days, obviously.
+[01:13:41.800 --> 01:13:43.680]   On a Friday, there's less commuters, you know.
+[01:13:43.760 --> 01:13:48.440]   But Monday to Thursday, they were pretty well, you know, pretty well filled.
+[01:13:48.980 --> 01:13:49.180]   Okay.
+[01:13:49.660 --> 01:13:52.300]   And what's our liability as a town?
+[01:13:52.400 --> 01:13:59.420]   If somebody brings their car in there and something goes wrong and, you know, there's an incident, you know,
+[01:13:59.520 --> 01:14:02.640]   What is, you know, what's the township liability?
+[01:14:03.520 --> 01:14:08.340]   I would assume that's all covered under, you know, the township's umbrella insurance policy,
+[01:14:08.340 --> 01:14:12.540]   but that's a great question, and we'll definitely reach out to all our insurance companies
+[01:14:12.540 --> 01:14:14.680]   and make sure that we're covered with these units.
+[01:14:17.740 --> 01:14:18.700]   Yeah, quick question.
+[01:14:18.960 --> 01:14:20.020]   First of all, thank you, guys.
+[01:14:21.460 --> 01:14:25.100]   These are mostly used for emergency vehicles, in a sense, like,
+[01:14:26.020 --> 01:14:29.600]   I couldn't imagine sitting there for an hour just to top my car off.
+[01:14:30.120 --> 01:14:30.940]   That's a long time.
+[01:14:31.380 --> 01:14:33.980]   So I'm assuming I've got maybe a couple miles left on the charge,
+[01:14:34.380 --> 01:14:36.500]   and I have no choice but to do this.
+[01:14:36.640 --> 01:14:37.980]   Is that pretty much what it's for?
+[01:14:41.040 --> 01:14:44.780]   Having a gasoline internal combustion engine, you have the benefit.
+[01:14:44.900 --> 01:14:45.640]   You pull up to the pump.
+[01:14:45.780 --> 01:14:47.240]   Within five minutes, you're back on the road.
+[01:14:47.520 --> 01:14:52.300]   When you buy an electric vehicle, you've made that decision that if you travel outside of your range,
+[01:14:52.300 --> 01:14:53.240]   you're going to have to stop.
+[01:14:53.700 --> 01:15:00.820]   And that's part of the reason for the criteria where they want to have shopping, restaurants, parks where you could go walk around and charge your vehicle.
+[01:15:01.660 --> 01:15:03.880]   So it's, again, this is a level two.
+[01:15:04.000 --> 01:15:11.300]   So we're right mid-range where, like with the Inverness parking lot, I see a family member driving to your house.
+[01:15:11.540 --> 01:15:14.400]   You don't have a charger because you have a gasoline vehicle.
+[01:15:14.920 --> 01:15:21.380]   You go to the Inverness, you plug your car in for four hours, you visit, you get dropped back off, and then you can go back to your house.
+[01:15:23.700 --> 01:15:29.520]   anyone else okay well thank you very much for a great presentation and you
+[01:15:29.520 --> 01:15:33.780]   were you did ask about a first if we could move it to first reading so I will
+[01:15:33.780 --> 01:15:39.660]   ask what the council's pleasure is okay mr. okay so mr. De Palma made a motion
+[01:15:39.660 --> 01:15:46.260]   second second by mrs. Decaro roll call councilperson Decaro yes
+[01:15:46.260 --> 01:15:52.200]   councilperson De Palma yes councilperson Desai yes councilperson Garcia yes
+[01:15:52.200 --> 01:16:04.920]   Yes. Councilperson Dr. Greenberg-Belli. Yes. Councilperson Paskitti. Yes. Councilperson Walker. Yes. CouncilPresident Sohar. Yes. Thank you very much for a very good presentation. Public hearing set for August 9th, 2022.
+[01:16:05.920 --> 01:16:20.560]   Next will be ordinance amending Old Bridge Township Code Chapter 10, Section 8.7 and 8.9, Prohibited Parking and Residential Permit Parking around Dohernal Lake.
+[01:16:22.200 --> 01:16:36.920]   Good evening.
+[01:16:52.200 --> 01:17:07.060]   Council, we started taking a look at the Dehernal area because the police department brought to our attentions a serious sort of events that are happening around Dehernal Lake and the wooded area around that.
+[01:17:07.880 --> 01:17:18.000]   When I had prepared a memo dated May 19, 2022, I had entitled it Prohibited Parking and Residential Permit Parking Around Dehernal Lake.
+[01:17:18.620 --> 01:17:25.320]   It really goes, if you take a look at this aerial, you'll see that almost in the upper center of the page,
+[01:17:25.480 --> 01:17:28.700]   there's a blue font which identifies Duhernal Lake.
+[01:17:28.700 --> 01:17:34.600]   But really this is the wooded area that encompasses the area around Duhernal.
+[01:17:34.840 --> 01:17:41.880]   And what the police department has noticed is that there are a lot of vehicles that are coming and parking
+[01:17:41.880 --> 01:17:50.540]   on the surrounding streets that dead end or abut Dehernal Lake wooded area and then unload their
+[01:17:50.540 --> 01:17:57.100]   all-terrain vehicles and then just spend the day in the woods. It's a dangerous situation and I know
+[01:17:57.100 --> 01:18:02.400]   that the police, our acting chief, Gumprick, is here and our mayor is here to tell you about
+[01:18:02.400 --> 01:18:08.640]   just what's been going on in the wooded area. But what the engineering department has done is done
+[01:18:08.640 --> 01:18:16.760]   a parking study, gone out into the field and seen what the parking is like on several streets around
+[01:18:16.760 --> 01:18:25.740]   the Duhurnal area, specifically Joy Lane, Sodden Lane, then Tines Lane, Sunset Avenue, Riverdale
+[01:18:25.740 --> 01:18:32.300]   Avenue, West Greystone Road, and Emily Drive. And so when we were taking a look at the conditions
+[01:18:32.300 --> 01:18:40.120]   of parking on these roads, we also took a look at aerial photography. We have the benefit of using
+[01:18:40.120 --> 01:18:46.620]   NearMap, which actually gives us the view, an aerial view of each of these roadways every three
+[01:18:46.620 --> 01:18:51.760]   months for probably about a five to six year period, depending on where you are in town.
+[01:18:51.980 --> 01:18:58.540]   So it gives us like an added view of what parking is like. Now, some of the roads that I had listed,
+[01:18:59.080 --> 01:19:02.300]   The width of the road doesn't really support any on-street parking.
+[01:19:03.000 --> 01:19:08.920]   A road, for example, like Joy Lane, is about 11 feet to 14 feet wide.
+[01:19:08.920 --> 01:19:13.040]   So really, when anybody's parking on that, they're really parking on their property,
+[01:19:13.460 --> 01:19:17.380]   just the vegetated area that's in front of their homes.
+[01:19:17.980 --> 01:19:23.260]   Something like, for example, Riverdale Avenue is about 22 feet.
+[01:19:23.420 --> 01:19:26.460]   Van Tynes is about 15 feet at its narrowest.
+[01:19:26.820 --> 01:19:29.020]   So it really doesn't support the parking.
+[01:19:29.080 --> 01:19:37.680]   what we had done is we took each of the streets and we gave um a close-up i'm sorry one second
+[01:19:37.680 --> 01:19:48.680]   a close-up view so what you see at on emily drive here in this first view is there's a blue line
+[01:19:48.680 --> 01:19:54.160]   and then there's a red line and what we were doing was we were saying well the red line could be
+[01:19:54.160 --> 01:19:59.520]   prohibited parking no parking on that side of the street and then the blue line could be supported
+[01:19:59.520 --> 01:20:08.400]   by residential parking now on emily drive we would do then the um the blue line on the southerly side
+[01:20:08.400 --> 01:20:16.000]   of emily drive as you approach north street and then up against the wooded area you would then put
+[01:20:16.000 --> 01:20:24.940]   prohibited parking areas. When you get to, for example, Joy Lane, which really isn't a roadway,
+[01:20:25.240 --> 01:20:31.520]   you really need to have residential parking only. Nobody goes back there unless they live in these
+[01:20:31.520 --> 01:20:40.940]   homes. When you're looking at residential parking for Riverdale Avenue, this is the only one I want
+[01:20:40.940 --> 01:20:46.100]   to change a bit because on the northern side of Riverdale, there are those homes and people
+[01:20:46.100 --> 01:20:53.180]   might want to park on that side of the street. So I would shorten the red or the prohibited parking
+[01:20:53.180 --> 01:21:00.200]   to the east and west on the northerly side of the road and leave it as permit residential parking
+[01:21:00.200 --> 01:21:07.040]   where it fronts the residential homes and then permit parking only on the southerly side of the
+[01:21:07.040 --> 01:21:14.740]   road for the entire length. Then as you go onto Sodden, again, a very short roadway, you're really
+[01:21:14.740 --> 01:21:21.680]   only on that street to visit or to live in these homes. So that would be residential parking.
+[01:21:22.500 --> 01:21:29.360]   And then for Sunset Avenue, as you abut the Duhernal property, right, there's going to be
+[01:21:29.360 --> 01:21:35.720]   no parking on that side of the street. And then the blue is really on the, on the easterly side
+[01:21:35.720 --> 01:21:40.880]   of the street or on that southern portion where you have residences right in front of that. And
+[01:21:40.880 --> 01:21:45.320]   that's because that street is limited. So we don't want to make it prohibitive for the people that
+[01:21:45.320 --> 01:21:51.820]   live on the street, but just for these people that are trying to visit and get into the wooded areas.
+[01:21:53.800 --> 01:22:01.060]   Lastly, West Greystone Road, we would say, of course, it's narrow. So we would say no parking
+[01:22:01.060 --> 01:22:08.540]   on either side again i'm open to discussing the area um in front of the residential area and then
+[01:22:08.540 --> 01:22:16.540]   revising that to to ensure that they have access to parking in front of their homes um that was
+[01:22:16.540 --> 01:22:22.940]   then there's one more street and that's van tines van tines very narrow parking would be permitted
+[01:22:22.940 --> 01:22:28.820]   residential only because what they do is they go all the way down the street they hit that dead end
+[01:22:28.820 --> 01:22:32.580]   they just leave their trailers there they dismount and then they get into the woods
+[01:22:32.580 --> 01:22:39.040]   really this is what my memo says it gives you a description of what the roadway characteristic is
+[01:22:39.040 --> 01:22:45.620]   what we found when we were out there and what we were recommending so just with the caveat that
+[01:22:45.620 --> 01:22:52.500]   these images would be then revised to show that in the area where there's residential and i showed
+[01:22:52.500 --> 01:22:57.020]   you those wooded areas that we would probably amend it to include that that residential permit
+[01:22:57.020 --> 01:23:03.620]   parking would be in front of those homes. I know that the chief and the mayor have something to add
+[01:23:03.620 --> 01:23:09.460]   to, you know, just what we've been experiencing as a township. Good evening, Council, again.
+[01:23:10.640 --> 01:23:17.080]   One of the things that this issue with Duhernal has been well before my tenure. It's been an
+[01:23:17.080 --> 01:23:22.300]   ongoing thing when I was a patrolman back in 1993, and it continues to be that same situation.
+[01:23:23.720 --> 01:23:30.500]   We're not naive to think enough that this is just outsiders coming to Old Bridge, dropping their vehicles, and going into the woods.
+[01:23:31.240 --> 01:23:39.400]   But we can control these vehicles by either permitting or prohibitive parking in these areas, especially what Nicole had said on the West Greystone.
+[01:23:39.800 --> 01:23:45.740]   That seems to be one of our big area where we tried signage in the past in conjunction with the borough of Saraville.
+[01:23:46.380 --> 01:23:49.380]   Our signs are torn down, knocked over.
+[01:23:49.940 --> 01:23:54.980]   uh if we do try to put in some type of obstruction to prevent these people from going in
+[01:23:54.980 --> 01:24:01.380]   they just go right around it they create their own new paths into there one of the things i don't
+[01:24:01.380 --> 01:24:07.060]   know if it's in the packet or not but sergeant mataconis our traffic and safety uh officer in
+[01:24:07.060 --> 01:24:16.260]   charge i just did a quick cad search titled dirt bikes going back to 2015 and that ends up being
+[01:24:17.220 --> 01:24:22.660]   five pages but we believe that's going to be underrepresented because we've also put in those
+[01:24:22.660 --> 01:24:29.540]   types of situations as area checks um unwanted parties things like that so we believe these five
+[01:24:29.540 --> 01:24:35.540]   pages is probably greater than that so it's definitely a concern in a dohernal area it's
+[01:24:35.540 --> 01:24:40.180]   also a concern throughout the rest of town on timeship property um that we're just trying to
+[01:24:40.180 --> 01:24:46.260]   get in front of but but we've identified as dohernal as the biggest issue we're dealing with right now
+[01:24:47.220 --> 01:24:50.380]   So that's what we're looking for your support to possibly push this through.
+[01:24:50.820 --> 01:24:55.060]   Obviously, we know the residents are going to have concerns with those areas by their homes.
+[01:24:55.880 --> 01:25:02.440]   But we want to at least get the ball rolling to get some support to try to alleviate some of these problems.
+[01:25:05.480 --> 01:25:07.260]   Mayor, do you have anything to add?
+[01:25:09.700 --> 01:25:13.300]   As Acting Chief said, this has been an ongoing problem for decades.
+[01:25:13.940 --> 01:25:17.120]   But it seems to be getting out of hand over the last couple of years.
+[01:25:17.200 --> 01:25:19.180]   with people coming from out of state.
+[01:25:20.920 --> 01:25:25.040]   It's hundreds of acres, dirt bike, ATV, paradise.
+[01:25:25.860 --> 01:25:27.860]   Unfortunately, when something happens back there,
+[01:25:27.860 --> 01:25:29.400]   we have to commit resources.
+[01:25:29.680 --> 01:25:31.200]   And it seems like every weekend,
+[01:25:31.420 --> 01:25:34.600]   we had a very serious accident back there this past weekend.
+[01:25:34.860 --> 01:25:38.000]   We've had at least two fatalities back there.
+[01:25:38.240 --> 01:25:39.840]   And basically, it's a property owner,
+[01:25:39.840 --> 01:25:42.360]   the township of Sarvel now owns Dohernal.
+[01:25:42.840 --> 01:25:46.460]   And it's a failure of them to maintain or secure their property.
+[01:25:47.020 --> 01:25:53.440]   I can't believe that with all the grant monies that are available out there, that they cannot fence their property in like it would be any other.
+[01:25:53.860 --> 01:25:55.300]   And so it's infrastructure.
+[01:25:55.540 --> 01:25:56.640]   It's where they get their water from.
+[01:25:57.100 --> 01:25:59.420]   So you don't want vehicles back there.
+[01:25:59.500 --> 01:26:02.780]   We've had to pull vehicles out of the water back there.
+[01:26:04.000 --> 01:26:08.360]   People come from all over to have big parties back at the lake.
+[01:26:09.060 --> 01:26:11.820]   There's no doubt in my mind that there's underage drinking going on.
+[01:26:11.820 --> 01:26:13.920]   And then they get on these dirt bikes and come out.
+[01:26:14.000 --> 01:26:15.760]   And it's not just people from out of town.
+[01:26:15.960 --> 01:26:17.040]   It's people from the area.
+[01:26:17.220 --> 01:26:22.180]   I grew up on the dirt bikes back there, but it's just out of control.
+[01:26:22.180 --> 01:26:25.620]   As the bikes have gotten faster, they've gotten bigger,
+[01:26:26.100 --> 01:26:30.200]   and people's behavior has gotten worse over the years, and lack of respect.
+[01:26:30.760 --> 01:26:33.600]   This is out of a lot of people have complained.
+[01:26:34.340 --> 01:26:36.440]   But there are a lot of people who support the dirt bikes.
+[01:26:36.520 --> 01:26:41.400]   So we need to be very clear with the residents in that area that they want this.
+[01:26:41.860 --> 01:26:45.400]   If they don't want us to take this initiative, then we won't.
+[01:26:45.960 --> 01:26:50.460]   So we're going to be clear with them, Nicole, as far as notification is concerned.
+[01:26:51.880 --> 01:26:53.260]   Have you spoken to them yet?
+[01:26:54.280 --> 01:26:54.780]   We have not.
+[01:26:54.780 --> 01:26:58.080]   No, this was our first step to see how counsel would react.
+[01:26:58.700 --> 01:27:04.780]   We still have to review our draft ordinance with our legal department.
+[01:27:05.120 --> 01:27:09.520]   We have to review, Sergeant Manaconis from our police department had made suggestions
+[01:27:09.520 --> 01:27:12.920]   on adding information into, you know, based on his findings,
+[01:27:12.920 --> 01:27:15.420]   and we want to make sure that that gets included in our ordinance
+[01:27:15.900 --> 01:27:17.100]   So there's a couple of steps.
+[01:27:17.440 --> 01:27:19.740]   This was just our first blush to get in front of you,
+[01:27:19.940 --> 01:27:23.840]   to, you know, have our residents sort of listen to what our concerns are
+[01:27:23.840 --> 01:27:28.800]   and then also to go back and really, by certified mail,
+[01:27:29.060 --> 01:27:32.360]   notify our residents that this is what we're thinking of
+[01:27:32.360 --> 01:27:34.820]   and if they have any concerns to please contact us
+[01:27:34.820 --> 01:27:36.020]   and just get their feedback.
+[01:27:36.640 --> 01:27:38.100]   So really this is the initial step.
+[01:27:38.220 --> 01:27:42.100]   We won't be back in August because we need to do that, you know, outreach.
+[01:27:42.520 --> 01:27:46.940]   But hopefully sometime in September we can come back, give you what our findings are,
+[01:27:47.000 --> 01:27:51.720]   and then at that point, if they are favorable, we would move to first reading sometime in September.
+[01:27:51.720 --> 01:27:57.740]   And what was your thinking in regards to no parking instead of just making it all residential parking?
+[01:27:58.720 --> 01:27:59.600]   You know what?
+[01:27:59.740 --> 01:28:07.420]   It was something just to, you know, sort of make it a little bit more restrictive.
+[01:28:08.120 --> 01:28:11.180]   You know, you're coming there and then there's no parking.
+[01:28:11.400 --> 01:28:12.620]   But that is a good suggestion.
+[01:28:12.860 --> 01:28:14.680]   I mean, we can make it residential parking.
+[01:28:15.280 --> 01:28:21.940]   I have to really caucus with the clerk's office to see how permitted parking works in town as well,
+[01:28:21.940 --> 01:28:23.900]   because that's not something I'm familiar with.
+[01:28:24.360 --> 01:28:26.260]   You know, what happens when you have guests over?
+[01:28:26.700 --> 01:28:28.040]   What do you provide them?
+[01:28:28.560 --> 01:28:33.900]   You know, would the residents that are in favor or like the dirt bikes or have no problems with them,
+[01:28:34.220 --> 01:28:35.840]   then, you know, give that out.
+[01:28:35.940 --> 01:28:48.580]   You know, there is something that we have to take a look at to see if what we're doing is either too cumbersome or if it's, you know, if the majority of the residents finds favor in it, you know.
+[01:28:49.160 --> 01:28:51.760]   So there's still a lot of, you know, investigation.
+[01:28:51.760 --> 01:29:02.660]   You know, our police department did come to us and we want to make sure that, you know, when they bring a concern to us that we bring it to you and, you know, have you know that we are investigating all avenues.
+[01:29:03.360 --> 01:29:05.600]   Aren't we obligated to do something?
+[01:29:05.800 --> 01:29:09.520]   Isn't it a safety concern, regardless of what the tenants or residents say?
+[01:29:11.040 --> 01:29:12.200]   I feel like we're obligated.
+[01:29:12.400 --> 01:29:14.420]   I mean, like I said, like the mayor said, it's a safety issue.
+[01:29:16.500 --> 01:29:18.820]   Yeah, but you don't throw out the baby with the...
+[01:29:18.820 --> 01:29:21.140]   Absolutely, Councilman, there is.
+[01:29:21.900 --> 01:29:28.460]   Dohernal is private property, and therefore the borough of Saraville is really responsible for maintaining their property.
+[01:29:28.460 --> 01:29:46.300]   What we're trying to do is assist them and assist our people by possibly pushing forward an ordinance that would prevent these people from coming into town, parking their vehicles or trailers on the side of West Greystone or some of these other roads, and then just going into the woods for six, seven hours.
+[01:29:46.820 --> 01:29:54.440]   Or in some cases, even worse, driving their vehicles onto the property, unloading somewhere within the property, driving around.
+[01:29:55.040 --> 01:30:00.320]   unfortunately there's been bad crashes back there they're calling us saying hey i'm here
+[01:30:00.320 --> 01:30:05.840]   and we have no idea we're here is because dohernal runs from as you can see there all the way down
+[01:30:05.840 --> 01:30:12.720]   to route 33 at the you know manalapin heights down uh you know monroe border so it's a big
+[01:30:12.720 --> 01:30:18.560]   piece of property and if we can do a little bit to maintain the area within the old bridge
+[01:30:18.560 --> 01:30:23.060]   township then i think we need to start looking there first yeah i agree with you
+[01:30:23.060 --> 01:30:30.340]   has there been any communication with sarahville considering it is sarahville's property what do
+[01:30:30.340 --> 01:30:35.720]   they feel to do about it have they they've come to us i believe we've had at least two meetings
+[01:30:35.720 --> 01:30:43.480]   with the borough um about this yes we have we have a dialogue with sarahville um it's almost
+[01:30:43.480 --> 01:30:48.220]   a catch-22 it's their property but yet it's in our jurisdiction so we can't ask for sarahville
+[01:30:48.220 --> 01:30:50.240]   cops to come here and
+[01:30:50.240 --> 01:30:52.360]   patrol, right? So it's our
+[01:30:52.360 --> 01:30:54.320]   jurisdiction. We have to provide
+[01:30:54.320 --> 01:30:55.980]   police services in that area
+[01:30:55.980 --> 01:30:58.420]   to that property. But Cerville needs
+[01:30:58.420 --> 01:31:00.200]   to help with other, I believe,
+[01:31:00.320 --> 01:31:02.000]   making it off limits,
+[01:31:02.520 --> 01:31:04.340]   securing their property. It's very
+[01:31:04.340 --> 01:31:06.300]   difficult, as Scott said. They put
+[01:31:06.300 --> 01:31:08.420]   a barrier up, they move
+[01:31:08.420 --> 01:31:10.400]   10 feet, and they do what they have to do
+[01:31:10.400 --> 01:31:12.560]   with the bikes to get access to the property.
+[01:31:12.980 --> 01:31:14.240]   So I don't think anything other than
+[01:31:14.240 --> 01:31:15.600]   a 10-foot high fence
+[01:31:15.600 --> 01:31:18.800]   would keep the trail bikes out,
+[01:31:18.860 --> 01:31:21.040]   would gated to keep people out.
+[01:31:22.400 --> 01:31:25.600]   So it's not, you know, one size doesn't fit all.
+[01:31:25.600 --> 01:31:29.260]   It's our jurisdiction, but if someone gets hurt on that property,
+[01:31:29.260 --> 01:31:33.580]   that response, yeah, it's not Old Bridge's responsibility.
+[01:31:33.580 --> 01:31:37.960]   And then have you heard many complaints from residents in that area?
+[01:31:38.380 --> 01:31:39.980]   So you are hearing complaints from them.
+[01:31:41.520 --> 01:31:44.700]   And also there's other activities that take place
+[01:31:44.700 --> 01:31:46.320]   that would kind of encourage
+[01:31:46.320 --> 01:31:48.580]   fishing. There's great fishing back there in the
+[01:31:48.580 --> 01:31:50.460]   reservoirs. And with the no parking
+[01:31:50.460 --> 01:31:52.640]   signs, that would make that off-limits to them
+[01:31:52.640 --> 01:31:54.820]   also. So you might have to find some type
+[01:31:54.820 --> 01:31:56.160]   of compromise
+[01:31:56.160 --> 01:31:58.060]   of people that are fishing
+[01:31:58.060 --> 01:31:59.500]   in those reservoirs.
+[01:32:00.580 --> 01:32:02.280]   But still, it's private property.
+[01:32:02.720 --> 01:32:04.860]   I mean, Serval has the authority to say no trespassing.
+[01:32:06.400 --> 01:32:06.800]   But they
+[01:32:06.800 --> 01:32:08.300]   haven't all this time.
+[01:32:10.740 --> 01:32:12.680]   They haven't taken a stance on it.
+[01:32:12.960 --> 01:32:14.680]   They haven't yet. But at any moment,
+[01:32:14.700 --> 01:32:19.840]   they could say we're not even going to allow our property for passive recreation no fishing no
+[01:32:19.840 --> 01:32:25.080]   hiking you know no dog walking no bird watching it's their property they can shut it down
+[01:32:25.080 --> 01:32:31.580]   completely um their biggest concern right now are the vehicles but excuse me for interrupting but
+[01:32:31.580 --> 01:32:38.520]   you're expected to protect their property at least the perimeter the perimeter okay just like we would
+[01:32:38.520 --> 01:32:45.200]   any any resident in town um if something's happening at their property and we'll go there
+[01:32:45.200 --> 01:32:50.180]   we'll handle that situation if we're invited to if we see something we don't know what's going on
+[01:32:50.180 --> 01:32:56.100]   on your property unless you tell us but if we see a trailer being pulled by a pickup truck
+[01:32:56.100 --> 01:33:00.580]   and there's dirt and mud all over the back of that trailer we can make that assumption that
+[01:33:00.580 --> 01:33:06.260]   that vehicle was trailering some type of atv off-road vehicle and we know the borough of
+[01:33:06.260 --> 01:33:10.120]   Sayerville has not given permission to that type of activity on their property.
+[01:33:13.040 --> 01:33:14.120]   A few things.
+[01:33:14.220 --> 01:33:16.840]   I just can't believe Sayerville is not fencing it in.
+[01:33:16.900 --> 01:33:17.500]   That's unbelievable.
+[01:33:18.100 --> 01:33:24.800]   As far as the parking, if we did residential-only parking, I believe they get two guest passes.
+[01:33:25.000 --> 01:33:29.380]   But like you had mentioned, what if they are in favor of it and they give the guest parking
+[01:33:29.380 --> 01:33:30.820]   to somebody that's doing that?
+[01:33:31.100 --> 01:33:34.800]   Is there some way that we could maybe ban the ATVs and the dirt bikes?
+[01:33:34.800 --> 01:33:36.000]   Can we make a ban?
+[01:33:36.260 --> 01:33:43.000]   we have that in place already so can we confiscate them we've done that already
+[01:33:43.000 --> 01:33:48.800]   not so nothing's working so do you think so if they if there's no parking were they going to be
+[01:33:48.800 --> 01:33:54.540]   towed well absolutely just like we do with any no parking area what if the trailer comes and
+[01:33:54.540 --> 01:34:00.340]   drops them off and leaves though if we see it we see it if we don't we gotta get to deal with that
+[01:34:00.340 --> 01:34:01.960]   I mean, we could wipe everything all night.
+[01:34:02.760 --> 01:34:08.000]   We're just trying to get this started and see where we can go from there.
+[01:34:08.580 --> 01:34:11.020]   I just wish Sareville would put a fence up.
+[01:34:11.860 --> 01:34:12.460]   It's a lot of property.
+[01:34:12.460 --> 01:34:13.740]   It's frustrating, to say the least.
+[01:34:13.840 --> 01:34:14.540]   Very frustrating.
+[01:34:14.860 --> 01:34:15.760]   We know it's dangerous.
+[01:34:16.260 --> 01:34:18.780]   We know it's having a negative impact on the people who live there.
+[01:34:19.680 --> 01:34:24.380]   On my way here tonight, an ATV came down the wrong side of English Town Road at a high rate of speed.
+[01:34:25.160 --> 01:34:27.640]   And it's just more and more occurring.
+[01:34:29.140 --> 01:34:30.100]   Really bad safety.
+[01:34:30.340 --> 01:34:34.020]   Anybody on my left, Mrs. DeCarroll and then Mr. De Palma?
+[01:34:35.280 --> 01:34:37.820]   A lot of my questions are getting answered as things are going.
+[01:34:37.960 --> 01:34:42.680]   But, you know, I think I appreciate the desire for the safety.
+[01:34:43.200 --> 01:34:45.340]   You know, I think that is of the utmost importance.
+[01:34:45.480 --> 01:34:48.280]   And we don't want, you know, accidents and anything.
+[01:34:49.500 --> 01:34:52.300]   Bad actors, you know, hang in that area, of course.
+[01:34:53.000 --> 01:34:56.660]   But, you know, as one of my concerns, and you had already said,
+[01:34:56.660 --> 01:35:00.400]   you're going to already you're going to reach out to the residents to make sure that you get
+[01:35:00.400 --> 01:35:05.440]   their feedback because that's my biggest concern I want to make sure that what's being done is what
+[01:35:05.440 --> 01:35:09.120]   you know what they want because they're the ones that are living there and they need to give you
+[01:35:09.120 --> 01:35:15.320]   their feedback so and and definitely with um you know if they get two guest passes but like what
+[01:35:15.320 --> 01:35:19.440]   if they're having a a big party you know a graduation party or something and they're going
+[01:35:19.440 --> 01:35:24.480]   to have more than two guests you know like all those little minute things would have to be worked
+[01:35:24.480 --> 01:35:30.200]   out. So, you know, as long as that is all taken care of, then, you know, I think it's good.
+[01:35:30.740 --> 01:35:32.020]   Okay. Mr. De Palma.
+[01:35:33.800 --> 01:35:41.280]   Just two questions. So if we don't ban parking, can you ban trailer parking?
+[01:35:42.500 --> 01:35:48.120]   Can we just say no, no trailer parking that, like, if it's attached to your, to your truck,
+[01:35:48.820 --> 01:35:54.020]   right? Because, you know, instead of just outright banning parking altogether, like the mayor said,
+[01:35:54.020 --> 01:35:58.140]   there are people that utilize it for passive recreation, fishing, and stuff like that,
+[01:35:58.180 --> 01:36:02.160]   and this will deter folks from doing it because folks may just not know.
+[01:36:03.400 --> 01:36:07.380]   But is there a way to kind of, I don't want to say semi-ban parking,
+[01:36:07.380 --> 01:36:15.240]   but figure out a way to ban the ones that are utilizing the area in the not ideal way?
+[01:36:16.020 --> 01:36:17.060]   They use a combination.
+[01:36:17.640 --> 01:36:22.540]   Some use a trailer for the bigger vehicles, but the pickup trucks are used for the dirt bikes.
+[01:36:22.760 --> 01:36:30.560]   they have the ramp they drive right up in the back so again and if we do go with the route of
+[01:36:30.560 --> 01:36:38.140]   a permit is there a way to just like folks come for i don't want to say a fishing license but
+[01:36:38.140 --> 01:36:42.560]   could they get like a temporary permit for the summer for something where they have to kind of
+[01:36:42.560 --> 01:36:48.460]   register it say hey i will be utilizing this area for fishing because i do know a lot of folks you
+[01:36:48.460 --> 01:36:53.380]   know you know and the different sides of the township will utilize it and at least they're
+[01:36:53.380 --> 01:36:59.220]   saying this car will utilize this for that so if they're in there and they are breaking the rules
+[01:36:59.220 --> 01:37:05.360]   at least we have a record of the folks potentially that are there and if they're not then you know
+[01:37:05.360 --> 01:37:10.300]   there's permit parking but the township could use it not just the residents of the street
+[01:37:10.300 --> 01:37:16.020]   but again a lot of that would depend upon what the borough of cerebral is willing to allow
+[01:37:16.020 --> 01:37:23.340]   um if they're going to as of right now they have not told us we don't want any passive recreation
+[01:37:23.340 --> 01:37:28.020]   the last conversation or last meeting i was in was i don't want to say they were encouraging but
+[01:37:28.020 --> 01:37:33.180]   they're not opposed to that passive recreation because they know it's not the fishermen that
+[01:37:33.180 --> 01:37:39.720]   are tearing up the wooded area messing with their well uh spots and things like that um so that would
+[01:37:39.720 --> 01:37:43.720]   be a conversation we probably have to have with the borough to see what they were willing to do
+[01:37:43.720 --> 01:37:45.880]   before we even moved further, you know,
+[01:37:45.880 --> 01:37:48.100]   talking about specific permitting in certain areas.
+[01:37:49.080 --> 01:37:52.560]   Because a lot of that parking on West Greystone for sure
+[01:37:52.560 --> 01:37:57.020]   is just barely off the driven portion of the roadway.
+[01:37:57.520 --> 01:38:00.480]   So it might not even be feasible to have them park on that side,
+[01:38:00.520 --> 01:38:02.320]   even if they're going to go and fish, Ike, or what have you.
+[01:38:02.780 --> 01:38:05.000]   So it's definitely something we need to look at a lot further.
+[01:38:05.580 --> 01:38:07.160]   And obviously this is just a start.
+[01:38:07.440 --> 01:38:10.560]   There's a lot more conversations that need to be had with our residents,
+[01:38:11.220 --> 01:38:16.720]   with the borough of Saraville, as well as, you know, the council themselves with their concerns.
+[01:38:17.300 --> 01:38:22.600]   I mean, if Saraville wants to ban use of the property, they should start putting up fences.
+[01:38:24.680 --> 01:38:25.960]   That would solve their problem.
+[01:38:26.100 --> 01:38:29.360]   If they don't want people using it, they should fence the property.
+[01:38:30.180 --> 01:38:37.320]   They have taken some effort on the road that goes in front of Juhernal, behind Sunset.
+[01:38:37.420 --> 01:38:43.140]   They have guardrail both sides of that roadway, regular highway guardrail, that now people
+[01:38:43.140 --> 01:38:46.800]   cannot park on the side of that road, and that's by their main pumping stations.
+[01:38:47.200 --> 01:38:51.100]   So they are taking steps, slowly but surely.
+[01:38:51.480 --> 01:38:56.120]   They have not resorted to locking the gates at night, which would present us with a problem
+[01:38:56.120 --> 01:38:57.680]   than having to get there in an emergency.
+[01:38:59.880 --> 01:39:01.440]   All right.
+[01:39:01.880 --> 01:39:05.760]   Okay, I'll just finish the comments by saying thank you for all the hard work, and I know
+[01:39:05.760 --> 01:39:11.480]   it's hard because you get caught on both sides of the equation and that's never a good place to be
+[01:39:11.480 --> 01:39:17.220]   and um i just like we said we want to make sure residents are aware and they can give their
+[01:39:17.220 --> 01:39:24.120]   opinion you don't want it to escalate into some crazy on facebook nonsense this is not what this
+[01:39:24.120 --> 01:39:30.740]   is about this is just to make sure that people are protected and that the quality of life they have
+[01:39:30.740 --> 01:39:36.840]   they enjoy and it's not being done for any other purpose so hopefully this is where it stays and
+[01:39:36.840 --> 01:39:41.740]   the residents will be informed and then they can give their opinion as well nothing has been set
+[01:39:41.740 --> 01:39:48.740]   in stone and we don't want people to already start oh my you know so we wanted to stay in a very
+[01:39:48.740 --> 01:39:53.520]   stable environment and i think it will if we're all professional about it and we only want the
+[01:39:53.520 --> 01:39:59.160]   best everybody up here for the town so let's hope we can keep it just in that vein but thank you
+[01:39:59.160 --> 01:40:01.220]   very much. It was very enlightening.
+[01:40:16.000 --> 01:40:19.120]   Thank you. Next will be
+[01:40:19.120 --> 01:40:24.660]   amending Old Bridge Township Code Chapter 250-38.1
+[01:40:24.660 --> 01:40:29.060]   Economic Development Opportunity District Zoning
+[01:40:29.060 --> 01:40:31.980]   and Design Standards, PZB.
+[01:40:32.300 --> 01:40:33.340]   Good evening again.
+[01:40:52.220 --> 01:40:54.400]   Council, you might have noticed
+[01:40:54.400 --> 01:40:56.480]   that there is no ordinance
+[01:40:56.480 --> 01:40:58.800]   attached to this presentation.
+[01:40:59.060 --> 01:41:05.760]   and the reason being is this is my initial presentation I will be in front of you with
+[01:41:05.760 --> 01:41:12.300]   a couple of ordinance changes and I say that because you may recall there are two general
+[01:41:12.300 --> 01:41:18.640]   development plans in Old Bridge so one is the Woodhaven project and the other one is the Oaks
+[01:41:18.640 --> 01:41:27.080]   development the problem with these GDPs as they're often addressed is they were written 20 30 years
+[01:41:27.080 --> 01:41:35.220]   back. And after 30 years, things have changed. But like the land development ordinance, typically
+[01:41:35.220 --> 01:41:40.200]   when the zoning office, planning office sees something that's different, we come, present it,
+[01:41:40.300 --> 01:41:46.580]   we change the ordinance, and we keep updating it. These general development plans, nobody really
+[01:41:46.580 --> 01:41:52.360]   goes and looks at them. What has happened is ever since I started working with Old Bridge,
+[01:41:52.360 --> 01:41:58.760]   I started noticing one it was the timing too because these projects were approved long back
+[01:41:58.760 --> 01:42:05.660]   now one by one the phasing is coming to fruition some of them are getting built some of the basic
+[01:42:05.660 --> 01:42:12.080]   things that should have been looked at were either overlooked or they were not relevant at that point
+[01:42:12.080 --> 01:42:19.220]   to give you an example when Woodhaven went in front of the planning board for approvals right
+[01:42:19.220 --> 01:42:25.060]   they asked for a variance on the building coverage. So the planned development or the GDP
+[01:42:25.060 --> 01:42:32.280]   allowed 20%. They asked for a variance. They were granted a 10% more variance on the building
+[01:42:32.280 --> 01:42:38.040]   coverage. What happened is at that time, we did approve the building coverage, which means now
+[01:42:38.040 --> 01:42:45.500]   the developer can go and build a home that is equivalent to 30%. But there was no indication
+[01:42:45.500 --> 01:42:52.300]   of the impervious coverage and what that implies is that you now have a single family home those
+[01:42:52.300 --> 01:42:58.260]   those homes are getting sold for almost a million but there is no impervious coverage requirement
+[01:42:58.260 --> 01:43:08.480]   when they file a permit with zoning for a patio a pool the we the way land use determines is if
+[01:43:08.480 --> 01:43:17.060]   there is no requirement, you go back to the underlying zone, which is R120. R120 has impervious
+[01:43:17.060 --> 01:43:23.200]   coverage, which is less than building coverage, which means none of these homeowners can actually
+[01:43:23.200 --> 01:43:30.400]   put a pool or a patio in their backyard. Obviously, there are angry residents. They get mad at the
+[01:43:30.400 --> 01:43:36.780]   zoning officer when we say that you can't put a pool. That was one problem. The other issue was
+[01:43:36.780 --> 01:43:54.700]   When this GDP was written, what you see, and I'm just going to point out here so that everybody can see, this area, which was roughly 11 acres, this right here, it was planned as OC2, which is office commercial.
+[01:43:55.260 --> 01:44:04.880]   The problem with that was the acreage was decided, the name was decided, but there was no permitted uses associated with it.
+[01:44:04.880 --> 01:44:18.220]   There were no bulk standards. So now the developer is required to build office commercial there, but how do we evaluate it if there is no floor area ratio requirement, there is no setback requirement, right?
+[01:44:18.220 --> 01:44:25.500]   So last year, the developer had reached out to Mayor Henry, the business administrator, saying, okay, what do we do?
+[01:44:25.560 --> 01:44:26.860]   Because now there are no standards.
+[01:44:27.380 --> 01:44:32.960]   So we asked them to hold back because simultaneously I was seeing all these problems.
+[01:44:33.400 --> 01:44:46.960]   And after having long discussions with our township attorney, we came to conclusion that it's best to break up the GDP and create individual zones based on what was approved so that now we write the standards.
+[01:44:46.960 --> 01:44:56.560]   We write the impervious coverage standards so that these residents don't have to go back to the zoning board and ask for variants to build these pools.
+[01:44:57.000 --> 01:45:04.440]   Or when a developer comes in to put the commercial use, they don't have to go to the zoning board because there are no standards.
+[01:45:04.640 --> 01:45:12.820]   The underlying zone is R120, which means he gets kicked to either the zoning board or he proposes residential use on it.
+[01:45:13.040 --> 01:45:14.280]   We want commercial there.
+[01:45:14.360 --> 01:45:15.240]   It's Texas Road.
+[01:45:15.240 --> 01:45:24.080]   We want uses that are more related to neighborhood, commercial, light industrial, flex space kind of uses.
+[01:45:24.660 --> 01:45:30.840]   So the EDO, amendment to the EDO actually came from OC2.
+[01:45:31.240 --> 01:45:39.360]   To begin with, I want to focus on this OC2 area, especially because the GDP was about to expire.
+[01:45:39.360 --> 01:45:47.460]   The developer filed an application, which is actually not accurate, and they have been waiting for us to come up with the zone requirements and the bulk standards.
+[01:45:47.960 --> 01:45:56.360]   So at the next meeting, you will see an ordinance related to OC2, but I call it the EDO because we already have EDO1.
+[01:45:57.100 --> 01:46:01.380]   We created EDO2 as part of SECME's redevelopment plan.
+[01:46:01.700 --> 01:46:04.100]   We have EDO3, which is along Route 9.
+[01:46:04.100 --> 01:46:11.980]   So I want to call this EDO and allow neighborhood commercial users, flex space, light industrial users along Texas Road.
+[01:46:12.140 --> 01:46:13.780]   That will be the first ordinance.
+[01:46:14.300 --> 01:46:20.720]   The second, which I will come next month, will be for Havnanian because the same problem.
+[01:46:20.880 --> 01:46:22.380]   That was another GDP.
+[01:46:23.160 --> 01:46:24.620]   The homes are being built.
+[01:46:25.020 --> 01:46:31.520]   But again, none of them can really put patios or pools behind because the impervious coverage,
+[01:46:31.520 --> 01:46:33.960]   they've already exceeded on the impervious coverage.
+[01:46:34.100 --> 01:46:56.040]   So the zoning office, myself, we have been trying to examine all these building lots to see what really works, what is a decent sized pool that each of these homeowners can put, will come up with requirements, will create a new zone requirement so that moving forward, they don't have to go to the zoning board and it's easier for us to review.
+[01:46:56.040 --> 01:47:06.320]   So 10 years down the line, because the one challenge I have every day is we had all these planned developments or cluster zones.
+[01:47:06.920 --> 01:47:20.100]   But when some homeowner wants to put a patio, or they were approved based on alternate design standards, which means you're in R5 zone, but R7 zone standards apply.
+[01:47:20.100 --> 01:47:35.840]   There is nothing written in the ordinance. So it's only by memory, like either the zoning officer will remind me, Veena, this development is based on R7. So we go back. But what happens, you know, after 10 years, who's going to remember all that?
+[01:47:35.840 --> 01:47:46.040]   So I want to start cleaning up these approved developments, have standards in our ordinance so that moving forward, one, it's easier for the residents.
+[01:47:46.580 --> 01:47:54.480]   We don't have to force them to go to the zoning board, and it's just by permit that they should be allowed to do these basic things.
+[01:47:54.860 --> 01:48:00.440]   So this is just the start or the beginning, but you will see many more ordinances coming in place.
+[01:48:00.440 --> 01:48:06.160]   It's just a cleanup that we are doing so that it's easier for us as well as the residents.
+[01:48:07.400 --> 01:48:11.020]   Yeah, but as you do that, isn't that considered spot zoning?
+[01:48:11.660 --> 01:48:16.020]   And you can be faced with a lawsuit later on where another developer says, hey, you did it for them.
+[01:48:16.140 --> 01:48:16.940]   Why don't you do it for me?
+[01:48:17.100 --> 01:48:18.540]   No, I don't think so.
+[01:48:18.680 --> 01:48:24.000]   And, Ken, you can jump in because these are developments that were already built.
+[01:48:24.360 --> 01:48:26.280]   So we're really not spot zoning.
+[01:48:26.940 --> 01:48:29.480]   OC2 was always slated for commercial.
+[01:48:30.360 --> 01:48:37.320]   And when I'm doing OC2, I'm also looking at the commercial development that was already approved.
+[01:48:37.620 --> 01:48:41.200]   So what I did is I amended the master plan.
+[01:48:41.200 --> 01:48:50.200]   I pointed out the inconsistencies and problems so that when I come in with an ordinance, it is consistent with the master plan.
+[01:48:50.340 --> 01:48:55.940]   We're trying to resolve issues that prevail in our land use plan.
+[01:48:56.040 --> 01:48:59.320]   So I don't believe it will be termed as spot zoning.
+[01:49:00.360 --> 01:49:05.140]   And then we're not open to a liability from another builder saying that you did it for them.
+[01:49:05.540 --> 01:49:06.560]   Why aren't you doing it for me?
+[01:49:06.660 --> 01:49:08.140]   No, not at all.
+[01:49:10.200 --> 01:49:17.440]   I always felt when the planning board approves a GDP, that it should be built in a certain amount of time.
+[01:49:17.440 --> 01:49:19.380]   Because just like you said, it does change.
+[01:49:19.940 --> 01:49:25.920]   And just like the Brunetti-Havanian project, that was approved 25, 30 years ago, and it's changed.
+[01:49:26.120 --> 01:49:30.900]   And then with the Woodhaven, it's changed because the areas around it has changed.
+[01:49:30.960 --> 01:49:35.880]   So now we're building something that how the landscape looked 25, 30 years ago.
+[01:49:36.000 --> 01:49:40.820]   And it proposes many problems for traffic, for safety, things like that.
+[01:49:41.220 --> 01:49:44.160]   So I don't know, how do you change that?
+[01:49:44.160 --> 01:49:52.000]   Like if you pass a GDP, can you change an ordinance, say you have this many years to build, and if you don't, you have to come back?
+[01:49:52.280 --> 01:49:54.520]   So a GDP always expires.
+[01:49:54.940 --> 01:49:58.920]   So I think Woodhaven's GDP expired in January.
+[01:49:59.340 --> 01:50:02.880]   And that is why they came in and filed an application
+[01:50:02.880 --> 01:50:07.080]   just to secure the OC2 or the commercial development.
+[01:50:07.400 --> 01:50:09.100]   However, the GDP has expired.
+[01:50:09.100 --> 01:50:11.920]   And that is why we want to go and fix the zoning
+[01:50:11.920 --> 01:50:14.260]   because then we don't have to rely on the GDP.
+[01:50:14.540 --> 01:50:17.880]   We can go by the new zones that are created for the GDP.
+[01:50:18.200 --> 01:50:20.000]   I don't believe in future.
+[01:50:20.340 --> 01:50:24.720]   There was a time when GDP was a thing, like 30 years back,
+[01:50:24.740 --> 01:50:27.220]   when there wasn't too much infrastructure improvement.
+[01:50:27.520 --> 01:50:30.320]   But now you're seeing there are different avenues
+[01:50:30.320 --> 01:50:32.980]   to get infrastructure improvements.
+[01:50:33.340 --> 01:50:36.060]   We recently did huge redevelopment projects
+[01:50:36.060 --> 01:50:38.900]   and we secured infrastructure improvements
+[01:50:38.900 --> 01:50:40.420]   or circulation plan improvements.
+[01:50:40.820 --> 01:50:44.240]   So I don't believe you will see more of GDPs coming in.
+[01:50:44.320 --> 01:50:47.620]   What has expired or what has been approved
+[01:50:47.620 --> 01:50:50.500]   has been approved because they have preliminary approvals.
+[01:50:50.500 --> 01:50:53.020]   So we still have to abide by those,
+[01:50:53.240 --> 01:50:54.620]   but we definitely can improve.
+[01:50:54.740 --> 01:51:00.260]   the developer has the opportunity to come and ask for an amendment i know that edgewood properties
+[01:51:00.260 --> 01:51:06.340]   which is part of oaks one development has now filed an application for an amended gdp it's
+[01:51:06.340 --> 01:51:11.060]   still being reviewed uh in fact it's been scheduled in front of the planning board
+[01:51:11.060 --> 01:51:14.580]   but that's the way to go and you know we have to ensure that we don't
+[01:51:15.380 --> 01:51:20.500]   add on to newer gdps where you know we're trying to figure out stuff after 20 years
+[01:51:23.700 --> 01:51:26.800]   I think that's governed by municipal land use law, if I'm not mistaken.
+[01:51:28.020 --> 01:51:30.500]   Guaranteed 20 and a number of five-year-olds?
+[01:51:30.880 --> 01:51:33.640]   I believe it's the state statute right now.
+[01:51:34.680 --> 01:51:35.880]   That's a state statute?
+[01:51:36.260 --> 01:51:36.460]   Yes.
+[01:51:37.160 --> 01:51:40.640]   But we have not had a GDP since I can remember.
+[01:51:40.640 --> 01:51:41.360]   Those were the only two.
+[01:51:41.480 --> 01:51:42.680]   Yeah, those were the only two.
+[01:51:42.780 --> 01:51:45.680]   We haven't seen them in the last 10 years at least.
+[01:51:45.860 --> 01:51:47.660]   Nor do I believe we'll see another one.
+[01:51:49.020 --> 01:51:49.300]   Okay.
+[01:51:49.420 --> 01:51:51.760]   Anyone on my left have a question for Mina?
+[01:51:52.480 --> 01:51:52.700]   Mayor?
+[01:51:52.700 --> 01:51:53.120]   No question.
+[01:51:53.240 --> 01:52:01.200]   I'm just glad to see, because when I drove down, you know, through the CAHOV development,
+[01:52:01.660 --> 01:52:04.960]   I was shocked to see how close those houses were together.
+[01:52:05.280 --> 01:52:07.700]   And, you know, they literally had no land.
+[01:52:07.940 --> 01:52:10.440]   And, you know, I think, Mayor, I had mentioned it to you.
+[01:52:10.440 --> 01:52:13.680]   I said, you know, how did this get approved?
+[01:52:13.860 --> 01:52:19.120]   And, you know, we discussed this was, you know, GDP, you know, 20 years ago, 30 years ago, whatever.
+[01:52:19.280 --> 01:52:27.020]   And I was absolutely going to find out how do we change the ordinances to, like, not ever have that happen again.
+[01:52:27.160 --> 01:52:29.800]   So I think it's overdue.
+[01:52:31.660 --> 01:52:32.100]   Okay.
+[01:52:32.260 --> 01:52:34.760]   Anyone else have any comments or questions?
+[01:52:35.180 --> 01:52:35.300]   No?
+[01:52:35.660 --> 01:52:36.040]   Okay.
+[01:52:36.480 --> 01:52:38.120]   Thank you very much for the presentation.
+[01:52:38.260 --> 01:52:41.780]   And I do agree, you know, that we do have to do this cleanup.
+[01:52:41.960 --> 01:52:43.200]   We're going to keep chipping away at it.
+[01:52:43.300 --> 01:52:43.540]   Yeah.
+[01:52:43.880 --> 01:52:44.840]   Well, that's it.
+[01:52:44.940 --> 01:52:45.380]   Exactly.
+[01:52:45.380 --> 01:52:49.620]   And I think you're doing a good job of trying to eliminate a lot of these.
+[01:52:49.980 --> 01:52:52.500]   Not the wrongs, but the decisions that were made so long ago.
+[01:52:52.560 --> 01:52:52.720]   Right.
+[01:52:52.840 --> 01:52:53.440]   Well, that's it.
+[01:52:53.700 --> 01:52:54.300]   Times have changed.
+[01:52:54.440 --> 01:52:58.840]   The needs, when we talk about commercial, some commercial development, it's just not feasible any longer.
+[01:52:59.060 --> 01:52:59.240]   No, no.
+[01:52:59.380 --> 01:53:00.280]   You know, with the e-tail business.
+[01:53:00.280 --> 01:53:08.240]   Well, that's why, like Dr. Greenberg said, the time for these, you know, approvals, things have changed so much that you have to make some adjustments.
+[01:53:08.240 --> 01:53:10.380]   We can find a use that that really serves the public.
+[01:53:10.380 --> 01:53:14.680]   Flex space, get our small contractors, places to have a place to call home.
+[01:53:15.380 --> 01:53:20.660]   and the public has to realize it is 30 years in the making this isn't something that was decided
+[01:53:20.660 --> 01:53:27.460]   upon two three ten years ago this is something that was a long time ago so it's not you know we
+[01:53:27.460 --> 01:53:32.740]   we're trying to get our arms around it and get ahead of it and i i hope people realize that it's
+[01:53:32.740 --> 01:53:35.540]   In the support of the council, we can fix it or make it better.
+[01:53:35.920 --> 01:53:37.520]   Yep. Okay. Thank you.
+[01:53:37.780 --> 01:53:38.760]   Thank you so much.
+[01:53:42.640 --> 01:53:43.040]   Yes.
+[01:53:44.800 --> 01:53:47.820]   Okay. Next is going to be the consent agenda.
+[01:53:48.240 --> 01:53:51.840]   I will ask for a motion and second, and then I'll go for separations.
+[01:53:51.840 --> 01:53:52.400]   I second.
+[01:53:53.640 --> 01:53:54.660]   You made the motion, Debbie?
+[01:53:54.960 --> 01:53:55.700]   I need to move to.
+[01:53:55.860 --> 01:53:56.140]   Okay.
+[01:53:56.620 --> 01:53:58.820]   Dr. Greenberg made the motion.
+[01:53:59.100 --> 01:54:02.060]   Mrs. Walker made the second, and then we'll go for separations.
+[01:54:02.740 --> 01:54:13.060]   Councilperson DeCaro, any items for separation? C2. C2. Councilperson DePalma? C3. Councilperson Desai?
+[01:54:14.100 --> 01:54:22.880]   Abstain. Any items for separation? No. Councilperson Garcia? None, thank you.
+[01:54:23.460 --> 01:54:29.020]   Councilperson Dr. Greenberg-Belli? No, thank you. Councilperson Pascati? No, separations, thank you.
+[01:54:29.020 --> 01:54:59.000]   Councilperson Walker? C4. C4. Councilpresident Sohar? I'm good. Thank you. Okay. So we're going to take a vote on the remainder of the consent agenda minus items number C2, C3, and C4. Okay. Councilperson DeCaro? Yes. Councilperson DePalma? Yes. Councilperson Desai? Yes. Councilperson Garcia? Yes. Councilperson Dr. Greenberg-Belli? Yes.
+[01:54:59.020 --> 01:54:59.180]   Yes.
+[01:54:59.460 --> 01:55:00.580]   Councilperson Paskitti.
+[01:55:00.800 --> 01:55:01.060]   Yes.
+[01:55:01.320 --> 01:55:02.360]   Councilperson Walker.
+[01:55:02.660 --> 01:55:02.960]   Yes.
+[01:55:03.140 --> 01:55:04.320]   Councilpresident Sohar.
+[01:55:04.460 --> 01:55:04.800]   Yes.
+[01:55:06.180 --> 01:55:08.320]   Okay, next will be C2, Mrs. DeCaro.
+[01:55:09.720 --> 01:55:17.940]   Yeah, I just had a question how this is related to the first reading FR5.
+[01:55:17.940 --> 01:55:22.640]   I mean, they're both related to municipal improvements, so I was just curious.
+[01:55:22.980 --> 01:55:30.320]   So there's three things on for tonight's meeting that's related to the municipal courtyard improvements.
+[01:55:30.820 --> 01:55:35.480]   One was the FR-5, and that was appropriating $160,000.
+[01:55:35.480 --> 01:55:43.060]   We had open bids for the municipal complex.
+[01:55:43.680 --> 01:55:44.740]   We had a shortfall.
+[01:55:45.280 --> 01:55:52.340]   You may recall at the last meeting, we did reject bids that we had received because we didn't have enough funding.
+[01:55:52.900 --> 01:55:57.920]   What we did was we went back to CME associates who had prepared the contract plans.
+[01:55:57.920 --> 01:56:08.000]   We had them revise the document, and we had chosen, I guess, a simpler solution to the
+[01:56:08.000 --> 01:56:12.780]   courtyard that would be a bit less expensive, especially in today's times where all material
+[01:56:12.780 --> 01:56:16.020]   costs and labor costs are skyrocketing.
+[01:56:16.560 --> 01:56:19.840]   So that's why we went out to bid.
+[01:56:20.400 --> 01:56:24.320]   We did get one person that bid that was reasonable.
+[01:56:24.840 --> 01:56:29.360]   However, we did have to ask for more money, and that's why we have FR-5.
+[01:56:30.180 --> 01:56:42.020]   The resolution C-2 is to give CME Associates additional funding because they had revised their plans to allow us to go back out to bid.
+[01:56:42.020 --> 01:57:02.620]   And then, just so I complete the story, C5, the resolution rejecting bids for contract 2022-54 for the municipal courtyard is because there is a very small amount of money in the courtyard project that I'm using community development block grant funding that we received a grant.
+[01:57:03.540 --> 01:57:12.340]   In our bid documents, I had missed that we did not put federal language in the document when we had gone out to bid.
+[01:57:12.340 --> 01:57:17.800]   So what we are doing is we are asking for more money tonight, which you had voted in the affirmative.
+[01:57:18.100 --> 01:57:25.840]   We are going to go out to bid and we are going to open that bid package prior to the next meeting and then award at the August 9th meeting.
+[01:57:28.580 --> 01:57:32.940]   So is this is this C2 a part of?
+[01:57:33.140 --> 01:57:40.460]   Yes. It is the revisions that were necessary to the plans so that we can go out to bid
+[01:57:40.460 --> 01:57:47.700]   and make the results less expensive than that that was opened and rejected at our June meeting.
+[01:57:48.140 --> 01:57:55.340]   Okay. Okay. I guess, and I guess I should have probably asked this at previous meetings,
+[01:57:55.340 --> 01:58:00.220]   but what was the compelling event to do the improvements in the municipal?
+[01:58:00.580 --> 01:58:10.040]   What happens in our courtyard, and our DPW director is in the audience too, there's uneven surfaces, right?
+[01:58:10.100 --> 01:58:12.460]   So we have different materials.
+[01:58:12.680 --> 01:58:13.360]   We have pavers.
+[01:58:13.580 --> 01:58:14.360]   We have concrete.
+[01:58:14.360 --> 01:58:30.460]   And we actually also have out there, what people don't see, is a heated sidewalk or a heated unit that's underneath the sidewalk and the paving areas that bring you from the front of this administration building to the curb line.
+[01:58:30.580 --> 01:58:37.480]   out on the municipal drive. So what happens is, is because of that uneven surface,
+[01:58:38.060 --> 01:58:44.260]   there's a lot of trip and falls. Our insurance company had recommended that the township take
+[01:58:44.260 --> 01:58:52.460]   the efforts to improve the courtyard so that we take the liability away from us. Now, some,
+[01:58:52.460 --> 01:58:59.940]   some of the falls out there create liability, and then the people that fall sue us.
+[01:59:00.580 --> 01:59:13.560]   In many cases, you know, I as a township engineer and our DPW director, Casey Linning, get deposed on these, I guess, depositions.
+[01:59:14.300 --> 01:59:18.100]   And sometimes we come out successful and sometimes we don't.
+[01:59:18.100 --> 01:59:34.680]   So to eliminate that liability instead of having two different services, and DPW has been out there to reset the pavers and to go above and beyond, but because it's just an aging infrastructure, we need to eliminate that condition.
+[01:59:34.680 --> 02:00:04.380]   In doing so, we actually took a little bit extra care in the courtyard to make a plaza area to increase seating so that people can enjoy the area, to update the lighting in there so that when we do have events in the courtyard, we could maybe light the knee wall that we are creating for seating for any of our special events out there for any of our holiday seasons.
+[02:00:04.380 --> 02:00:11.380]   So we took a little extra care to just say, OK, well, we're going to we're going to do some revisions out there.
+[02:00:11.500 --> 02:00:16.100]   Let's make it for the better. We are updating our sidewalk heating system out there.
+[02:00:16.100 --> 02:00:28.760]   And we are actually putting a, you know, an Old Bridge Township seal similar to the one that you see up on the wall in the center of the court so that we have an inviting place for our residents to come and sit outside and just enjoy the area.
+[02:00:28.840 --> 02:00:31.580]   Sort of like a park like atmosphere.
+[02:00:31.880 --> 02:00:42.580]   Gotcha. And the heated the heated sidewalk, you said, is that to prevent like with the snow and ice to to keep it from?
+[02:00:42.580 --> 02:01:01.740]   Yeah, it does a nice job. We have new boilers, the old one. They don't make it like they used to, but what happens is there's hoses, probably about 12 in series, that run parallel to each other out to the main municipal drive.
+[02:01:01.740 --> 02:01:09.640]   and what they do is there's heated water that creates a steam and that is what um and you'll
+[02:01:09.640 --> 02:01:15.800]   notice this winter season as in past you'll see there's sort of a dry patch in the center that
+[02:01:15.800 --> 02:01:21.980]   goes and it doesn't mean that we still salts we still sand we use that brine um we still come out
+[02:01:21.980 --> 02:01:28.940]   there and we you know plow the snow away so it but it does give it that extra you know warmth to
+[02:01:28.940 --> 02:01:38.980]   not make it icy. More of a safety. Okay. Are we good? Yes. All right. So do we have a motion for
+[02:01:38.980 --> 02:01:48.760]   this? Second. Okay. Moved by Dr. Greenberg-Belli. Second by Mr. Paschetti. Roll call. Councilperson
+[02:01:48.760 --> 02:01:55.960]   DeCaro? Yes. Councilperson De Palma? Yes. Councilperson Desai? Yes. Councilperson Garcia? Yes.
+[02:01:55.960 --> 02:01:57.840]   Councilperson Dr. Greenberg-Belli.
+[02:01:57.960 --> 02:01:58.220]   Yes.
+[02:01:58.680 --> 02:01:59.780]   Councilperson Paschetti.
+[02:02:00.020 --> 02:02:00.300]   Yes.
+[02:02:00.520 --> 02:02:01.480]   Councilperson Walker.
+[02:02:02.900 --> 02:02:03.500]   Yes.
+[02:02:04.360 --> 02:02:05.440]   President Sohar.
+[02:02:05.680 --> 02:02:10.300]   Yes, and I would just like to add that there was a lot of work that went into that project,
+[02:02:10.300 --> 02:02:15.260]   and having the senior center there, I really think it's important for our seniors
+[02:02:15.260 --> 02:02:20.840]   that they have the heated sidewalks and the new places to sit.
+[02:02:21.280 --> 02:02:24.120]   We have so many people now that attend the senior center.
+[02:02:24.220 --> 02:02:24.920]   They love it there.
+[02:02:24.920 --> 02:02:31.280]   And when I come, you know, once in a while here, I will see them sitting outside enjoying the weather and each other.
+[02:02:31.540 --> 02:02:40.760]   So I think increasing our space for them, you know, not just for them, but for everyone, but they do utilize it a lot.
+[02:02:40.920 --> 02:02:44.000]   So I do think that this was a good initiative.
+[02:02:44.140 --> 02:02:44.760]   I really do.
+[02:02:45.400 --> 02:02:45.960]   Thank you.
+[02:02:48.280 --> 02:02:51.620]   Next will be C3, Mr. DePama.
+[02:02:52.080 --> 02:03:06.440]   It just seems like my every council reminder that residents are eligible for the, if you are a disabled veteran, to have your property taxes refunded.
+[02:03:06.760 --> 02:03:12.760]   So please, if you do have questions or concerns, if you think you're eligible, please reach out to either the administration or your council person.
+[02:03:13.340 --> 02:03:15.340]   If no one has anything else, I'll move it.
+[02:03:16.080 --> 02:03:16.900]   And a second?
+[02:03:17.200 --> 02:03:17.540]   Second.
+[02:03:17.540 --> 02:03:21.220]   Okay, moved by Mr. DePalma, seconded by Mrs. Walker.
+[02:03:22.080 --> 02:03:28.160]   roll call councilperson de caro yes councilperson de palma yes councilperson desai
+[02:03:29.440 --> 02:03:36.640]   yes councilperson garcia yes councilperson dr greenberg belli yes councilperson peschetti yes
+[02:03:36.640 --> 02:03:43.680]   councilperson walker yes president sohar yes eight yeses okay next will be c4 mrs walker
+[02:03:44.560 --> 02:03:50.960]   yes this is a resolution offers or authorizing a waiver permit fees for a make-or-wish foundation
+[02:03:51.680 --> 02:03:57.520]   uh councilwoman so where myself received a letter from the make-a-wish foundation for a family in
+[02:03:57.520 --> 02:04:03.580]   old bridge asking us to waive the permit fees so we had asked the town um if they would waive the
+[02:04:03.580 --> 02:04:08.140]   fees because if they weren't we were going to pay for it uh because it was only like 80 something
+[02:04:08.140 --> 02:04:14.340]   dollars so the town's going to waive the fees i think it was a very good initiative i want to thank
+[02:04:14.340 --> 02:04:22.120]   mrs shapiro and our clerk kate were reaching out and making sure that this was something that was
+[02:04:22.120 --> 02:04:28.260]   a priority because it is they needed it it was time sensitive and um i do appreciate that when
+[02:04:28.260 --> 02:04:33.420]   a family is struggling and in need like that that's something that i really think is you know
+[02:04:33.420 --> 02:04:39.800]   important that we we do for the community so mrs walker did you make a motion i will and i'll second
+[02:04:39.800 --> 02:04:47.660]   it roll call council person to caro yes council person to palma yes council person to sigh yes
+[02:04:47.660 --> 02:04:53.000]   council person garcia yes council person dr greenberg belly yes council person paschetti
+[02:04:53.000 --> 02:04:59.020]   yes council person walker yes council president sohar yes that's eight yeses thank you next is
+[02:04:59.020 --> 02:05:06.420]   reported the township clerk so i did want to report that uh the clerk's office has seen an
+[02:05:06.420 --> 02:05:11.580]   increase in box party requests. We want to put on record that people please make sure to file
+[02:05:11.580 --> 02:05:16.900]   a timely application so that all approvals could be ascertained as well as an appearance prior to
+[02:05:16.900 --> 02:05:22.820]   the event at a council meeting. It has also come to the attention that being that summer and nicer
+[02:05:22.820 --> 02:05:28.300]   weather has come our way, there has been an increase in parties and barbecues. We ask that
+[02:05:28.300 --> 02:05:34.040]   everyone be mindful and respectful of all your neighbors and keep the noise pollution to a
+[02:05:34.040 --> 02:05:43.160]   minimum. Copies of any ordinances or any questions on any items, rules and ordinances
+[02:05:43.160 --> 02:05:48.240]   for the town, you can just contact the municipal clerk's office and we'll be able to provide
+[02:05:48.240 --> 02:05:54.000]   you with all of the requirements and documentation needed for any type of event. We will also
+[02:05:54.000 --> 02:06:00.880]   be preparing something for the mayor's PSA that he does weekly or biweekly so that we
+[02:06:00.880 --> 02:06:08.860]   We can put out all of our block party applications, all of our special event permits, and just
+[02:06:08.860 --> 02:06:12.300]   the availability of the ordinances out on our township website.
+[02:06:13.620 --> 02:06:14.100]   Okay.
+[02:06:14.720 --> 02:06:17.440]   Anyone have a question for the clerk or a comment?
+[02:06:18.200 --> 02:06:20.220]   I just want to thank you for doing a good job.
+[02:06:20.760 --> 02:06:21.500]   Appreciate it.
+[02:06:21.640 --> 02:06:22.400]   Anybody else?
+[02:06:22.920 --> 02:06:23.160]   No?
+[02:06:23.260 --> 02:06:23.600]   We're good?
+[02:06:23.700 --> 02:06:24.260]   Okay, yeah.
+[02:06:24.420 --> 02:06:28.040]   There's a lot of new people in the community, and we welcome everyone.
+[02:06:28.560 --> 02:06:31.700]   And it's just, you know, getting used to being living in Old Bridge.
+[02:06:31.880 --> 02:06:37.240]   And like the clerk said, there are, you know, permits for certain things, block parties and so on.
+[02:06:37.420 --> 02:06:40.880]   And if you have any concerns or questions, you can call the clerk's office.
+[02:06:41.040 --> 02:06:44.260]   It's a fantastic group of people in there.
+[02:06:44.380 --> 02:06:47.860]   And they're all willing to, you know, answer any questions you have.
+[02:06:48.280 --> 02:06:51.100]   And, you know, this way you know what's required.
+[02:06:51.260 --> 02:06:54.360]   And that your neighbors, again, we all live here together.
+[02:06:54.460 --> 02:06:55.080]   We love it here.
+[02:06:55.160 --> 02:06:56.940]   And we just want to respect each other.
+[02:06:57.060 --> 02:07:05.240]   So if anybody has any, you know, questions about having something, just please reach out and we'll let you know what's, you know, what's permissible and what you have to do.
+[02:07:05.660 --> 02:07:07.180]   Okay, I'll take a motion then.
+[02:07:07.180 --> 02:07:11.340]   And I just wanted to say also that most of these permits, there are no fees.
+[02:07:11.540 --> 02:07:12.280]   Right, that's another.
+[02:07:12.300 --> 02:07:14.520]   So it's not a fee for the residents.
+[02:07:14.660 --> 02:07:14.840]   No.
+[02:07:15.060 --> 02:07:21.640]   It's just so that we can notify our police department in case there's an emergency over there.
+[02:07:22.080 --> 02:07:29.100]   So our fire department knows that if they have to get through over there, that the road is, you know, blocked for a block party.
+[02:07:29.300 --> 02:07:33.620]   So it's just strictly for notifying purposes.
+[02:07:34.260 --> 02:07:35.020]   Yes, absolutely.
+[02:07:35.200 --> 02:07:36.800]   I'm glad you brought that up because it's true.
+[02:07:36.880 --> 02:07:38.540]   There are no fees involved for that.
+[02:07:39.040 --> 02:07:41.800]   So if we're okay, I'll ask for a motion.
+[02:07:42.180 --> 02:07:42.600]   Move it.
+[02:07:42.960 --> 02:07:43.300]   Okay.
+[02:07:43.300 --> 02:07:48.560]   Moved by Mr. Peschetti, seconded by Dr. Greenberg to accept our clerk's report.
+[02:07:48.840 --> 02:07:50.560]   And thank you, Kate, for a very good job.
+[02:07:52.080 --> 02:07:55.780]   Roll call, Councilperson DeCaro?
+[02:07:56.200 --> 02:07:56.520]   Yes.
+[02:07:56.740 --> 02:07:57.660]   Councilperson DePalma?
+[02:07:57.860 --> 02:07:58.160]   Yes.
+[02:07:58.300 --> 02:07:59.220]   Councilperson Desai?
+[02:07:59.580 --> 02:07:59.820]   Yes.
+[02:08:00.000 --> 02:08:00.880]   Councilperson Garcia?
+[02:08:01.280 --> 02:08:01.500]   Yes.
+[02:08:01.720 --> 02:08:03.180]   Councilperson Dr. Greenberg-Belli?
+[02:08:03.420 --> 02:08:03.720]   Yes.
+[02:08:04.040 --> 02:08:05.020]   Councilperson Pascati?
+[02:08:05.200 --> 02:08:05.460]   Yes.
+[02:08:05.760 --> 02:08:06.560]   Councilperson Walker?
+[02:08:06.880 --> 02:08:07.180]   Yes.
+[02:08:07.300 --> 02:08:08.260]   Councilperson Sohar?
+[02:08:08.440 --> 02:08:08.740]   Yes.
+[02:08:09.600 --> 02:08:11.560]   Next will be our attorney.
+[02:08:11.740 --> 02:08:12.620]   Do you have a report?
+[02:08:12.840 --> 02:08:13.980]   Not at this time, thank you.
+[02:08:14.100 --> 02:08:14.820]   Okay, thank you.
+[02:08:14.880 --> 02:08:16.920]   And next will be administrative report.
+[02:08:17.640 --> 02:08:20.720]   Wherever you are, Mr. Shah, this is Mrs. Shapiro, please.
+[02:08:20.720 --> 02:08:37.040]   Thank you, Council President. This is an administrative report dated July 12, 2022. County Route 516 detour. Middlesex County is continuing construction of drainage improvements on County Route 516 between Gobb Road and White Oak Lane.
+[02:08:37.040 --> 02:08:55.400]   Beginning on or about Monday, July 18, 2022, County Route 516 eastbound direction will be detoured using Gob Road to Throtmorton Lane and New Jersey State Highway Route 9 for a continual three-week period, weather permitting.
+[02:08:55.860 --> 02:09:03.480]   The contractor will be working an accelerated schedule of six days a week, 10 hours per day, to limit the detour disruption.
+[02:09:03.480 --> 02:09:19.040]   Please direct any questions to Lima Charlie Construction Office at 833-242-2427, attention Christopher White, Project Manager, or Middlesex County Engineering at 732-745-3283.
+[02:09:19.880 --> 02:09:23.360]   New Jersey State Highway Route 34 and Amboy Road traffic signal.
+[02:09:23.700 --> 02:09:35.640]   New Jersey Department of Transportation contractors have completed the phase one concrete work associated with the installation of the new traffic signal at the intersection of New Jersey State Highway Route 34 and Amboy Road.
+[02:09:36.160 --> 02:09:43.800]   Beginning mid-July 2022, weather permitting, NJDOT Electrical Unit will be on site to install the signal equipment.
+[02:09:44.440 --> 02:09:46.960]   Expect delays and, if possible, use alternate route.
+[02:09:46.960 --> 02:10:00.780]   Visit the township's website at www.olbridge.com and follow us on social media at facebook.com forward slash OBTown or on Twitter at OBTownNJ for continual updates.
+[02:10:01.560 --> 02:10:08.180]   Phillips Drive resurfacing on or about Wednesday, July 13th, 2022, tomorrow.
+[02:10:08.760 --> 02:10:16.520]   Weather permitting, Old Bridge Township contractors will begin milling and resurfacing of Phillips Drive from Rock Hill Road to Cottrell Road.
+[02:10:17.020 --> 02:10:22.400]   Resurfacing will require a detouring of certain sections of Phillips Drive within the Arbor's development.
+[02:10:23.080 --> 02:10:27.580]   When this occurs, parking will be limited to side streets that intersect Phillips Drive.
+[02:10:28.020 --> 02:10:34.680]   For continual updates on the project, follow us on Facebook, Twitter, and oldbridge.com forward slash projects.
+[02:10:35.280 --> 02:10:40.100]   Should you have any questions, please do not hesitate to contact the Old Bridge Township
+[02:10:40.100 --> 02:10:50.060]   Engineering Department at 732-721-5600, extension 2302. Item number four, third quarter tax payments.
+[02:10:50.280 --> 02:10:58.080]   The 2022 final 2023 preliminary tax bills will be mailed out on July 15th. The last day to pay
+[02:10:58.080 --> 02:11:03.800]   taxes without interest or penalties is August 10th. Payment received after August 10th will accrue
+[02:11:03.800 --> 02:11:11.640]   interest back to the statutory due date of august 1st division of taxation i'm sorry the division of
+[02:11:11.640 --> 02:11:17.560]   tax collection will be open monday through friday between the hours of the 8 a.m and 5 p.m during
+[02:11:17.560 --> 02:11:24.080]   the third quarter tax collection period the office will also be open between 9 a.m and 1 p.m on
+[02:11:24.080 --> 02:11:30.780]   saturday august 6th and between the hours of 8 a.m and 7 p.m on wednesday august 10th payment can be
+[02:11:30.780 --> 02:11:36.140]   made in person at the tax office at the drop box located near the front doors of the Thomas J.
+[02:11:36.140 --> 02:11:41.300]   English Administration Building by mail online through our website and through signing up for
+[02:11:41.300 --> 02:11:46.620]   automatic withdrawals. For homeowners who are in automatic withdrawal program, your taxes will be
+[02:11:46.620 --> 02:11:52.000]   withdrawn on or about August 5th. For additional information, residents should contact the Division
+[02:11:52.000 --> 02:12:01.780]   of tax collection at 732-721-5600 extension 2999. Item number five, recycling drop-off center.
+[02:12:01.780 --> 02:12:08.600]   The next paint day will be on Saturday, August 13th from 8 a.m. to 12 p.m. As a reminder,
+[02:12:08.760 --> 02:12:15.600]   the recycling center is open three days a week for items such as metal, TV, carpeting, mattresses,
+[02:12:15.920 --> 02:12:21.880]   box springs, and more. Visit oldbridge.com forward slash recycling for the full list of accepted items.
+[02:12:22.000 --> 02:12:43.760]   Item number six, appliance pickup. Residents are reminded that Township Pickup appliances every two weeks by appointment only. If you need an appliance pickup, including lawnmowers and large gym equipment, please email recycling at oldbridge.com to make an appointment or call 732-721-5600 extension 6107.
+[02:12:44.160 --> 02:12:58.540]   Item number seven, parks and recreation. Vendor applications for Saltwater Day, August 13th, and Old Bridge Day, September 25th, are posted on the township website. Please visit oldbridge.com forward slash recreation.
+[02:12:58.900 --> 02:13:05.380]   And, Council President, I just want to add item number eight, Middlesex County annual road resurfacing.
+[02:13:05.760 --> 02:13:24.320]   We just heard this afternoon that Middlesex County contractors will begin milling and resurfacing of Matawan-Morristown Road, Cliffwood Road, Ernston Road, Bordentown Avenue, on or about July 20, 2022, during nighttime operations.
+[02:13:24.660 --> 02:13:31.800]   Follow us on our social media outlets, on our website, on Facebook and Twitter to get continual information.
+[02:13:32.400 --> 02:13:40.040]   And what I'm going to do is on oldbridge.com forward slash project, I'm going to post the limits of those roadways and how they're resurfacing it.
+[02:13:40.800 --> 02:13:49.120]   Just know that they had requested that they do their operations at nighttime to try and alleviate any of the effects of traffic.
+[02:13:49.600 --> 02:14:04.900]   And one last thing. This will be discussed also at our August 9th meeting. All these roadway improvements are being done, but our 2022 annual roadway resurfacing contract is gearing up.
+[02:14:04.900 --> 02:14:18.520]   What we're doing is we're going to push that to middle of August or late August so that we're in advance of the school openings, but in the summertime, but after these, you know, projects and the closure of 516.
+[02:14:18.720 --> 02:14:25.600]   So know that there's resurfacing of about 30 township roads coming mid-August to end August.
+[02:14:26.520 --> 02:14:28.920]   That concludes the administrative report.
+[02:14:29.260 --> 02:14:30.400]   Thank you very much.
+[02:14:30.400 --> 02:14:33.640]   Does anyone have a question or a comment for Mrs. Shapiro?
+[02:14:34.640 --> 02:14:45.060]   Just to ask, you know, they will be, those road surfacing jobs will be done by school?
+[02:14:46.020 --> 02:14:46.400]   Well, no.
+[02:14:46.540 --> 02:14:53.800]   What happens is when we start our contractor, he then starts on the roads, one, that don't have any concrete work.
+[02:14:53.800 --> 02:14:59.820]   As per federal guidelines, we are required when we resurface to do the ADA ramps at the intersections.
+[02:15:00.520 --> 02:15:02.600]   So they won't all be done.
+[02:15:02.980 --> 02:15:08.040]   What we do is we prioritize the roads that are affected by the school and the surrounding areas,
+[02:15:08.260 --> 02:15:10.960]   and then we leave off the remaining four.
+[02:15:10.960 --> 02:15:17.800]   For 30 roads, it usually goes into the fall, and we usually conclude before the winter months
+[02:15:17.800 --> 02:15:20.520]   because the winter months is when our asphalt plant closes.
+[02:15:21.060 --> 02:15:22.160]   Okay, gotcha. Thank you.
+[02:15:22.560 --> 02:15:25.620]   Okay, anyone else on this side? No? Okay, on this side.
+[02:15:26.700 --> 02:15:32.180]   Okay, I just asked everyone out there, please, to have patience with this Route 516 project.
+[02:15:32.380 --> 02:15:38.620]   It is a county project, and I know it's going to be a little challenging going around that area.
+[02:15:38.800 --> 02:15:42.840]   I use it a lot myself, so I ask everyone, please, to have patience.
+[02:15:42.840 --> 02:15:50.360]   It's not something that we had anticipated, but unfortunately, it has to be now seen to fruition,
+[02:15:50.680 --> 02:15:55.020]   so we have to just have a little patience and bear with it.
+[02:15:55.180 --> 02:15:56.320]   Okay, thank you.
+[02:15:56.360 --> 02:15:58.060]   I'll take a motion to accept.
+[02:15:58.280 --> 02:15:58.680]   Move it.
+[02:15:59.220 --> 02:15:59.540]   Second.
+[02:15:59.880 --> 02:16:04.300]   Okay, moved by Dr. Greenberg-Belli, seconded by Mr. De Palma.
+[02:16:05.200 --> 02:16:05.700]   Roll call.
+[02:16:05.840 --> 02:16:06.840]   Councilperson DeCaro?
+[02:16:07.380 --> 02:16:07.840]   Yes.
+[02:16:08.220 --> 02:16:09.260]   Councilperson De Palma?
+[02:16:09.480 --> 02:16:09.800]   Yes.
+[02:16:10.000 --> 02:16:11.060]   Councilperson Desai?
+[02:16:11.360 --> 02:16:11.640]   Yes.
+[02:16:11.860 --> 02:16:12.740]   Councilperson Garcia?
+[02:16:13.080 --> 02:16:13.340]   Yes.
+[02:16:13.600 --> 02:16:15.060]   Councilperson Dr. Greenberg-Belli?
+[02:16:15.280 --> 02:16:15.600]   Yes.
+[02:16:16.020 --> 02:16:17.040]   Councilperson Pascati?
+[02:16:17.700 --> 02:16:18.180]   Yes.
+[02:16:18.440 --> 02:16:19.340]   Councilperson Walker?
+[02:16:19.820 --> 02:16:20.100]   Yes.
+[02:16:20.320 --> 02:16:21.420]   CouncilPresident Sohar?
+[02:16:21.580 --> 02:16:21.940]   Yes.
+[02:16:22.200 --> 02:16:22.540]   Yes.
+[02:16:23.340 --> 02:16:26.740]   Okay, next will be a public comment to any of an agency.
+[02:16:26.920 --> 02:16:27.840]   Oh, no, I'm sorry.
+[02:16:27.840 --> 02:16:28.480]   I apologize.
+[02:16:28.700 --> 02:16:32.340]   I have one housekeeping item that we have to do.
+[02:16:32.340 --> 02:16:47.820]   We need to make another motion and second and vote on our resolution approving the council combined minutes meetings of January 19th, 2021, January 26th, 2021,
+[02:16:48.900 --> 02:17:05.460]   April 13th, 2021, June 22nd, 2021, September 28th, 2021, October 12th, 2021, October 26th,
+[02:17:05.460 --> 02:17:14.140]   2021, November 9th, 2021, December 14th, what is going on?
+[02:17:14.240 --> 02:17:16.280]   We didn't have enough people.
+[02:17:16.560 --> 02:17:20.800]   We didn't have enough people, so can we get this completed?
+[02:17:21.040 --> 02:17:21.960]   You were off days.
+[02:17:22.500 --> 02:17:22.880]   Okay.
+[02:17:23.380 --> 02:17:24.020]   My goodness.
+[02:17:24.500 --> 02:17:35.000]   December 28th, 2021, and an executive meeting minutes of December 14th, 2021, and December 28th, 2021.
+[02:17:35.200 --> 02:17:36.120]   Do I have a motion?
+[02:17:36.660 --> 02:17:36.920]   Second.
+[02:17:37.340 --> 02:17:37.620]   Okay.
+[02:17:37.800 --> 02:17:42.020]   Moved by Dr. Greenberg, second by Mrs. Walker, and now roll call, please.
+[02:17:42.020 --> 02:17:43.480]   Councilperson DeCaro.
+[02:17:44.140 --> 02:17:51.180]   abstain council person de palma yes council person desai abstain council person garcia
+[02:17:51.180 --> 02:17:58.060]   will abstain as well council person dr greenberg bella yes council person uh pescetti yes council
+[02:17:58.060 --> 02:18:07.100]   person walker yes council president yes okay so now we have enough for to pass it okay all right
+[02:18:07.100 --> 02:18:11.980]   next is public comment on any subject matter for a maximum period of three minutes
+[02:18:13.660 --> 02:18:19.680]   the public comment portion of our meeting is to allow the public to bring the counts to the council's attention their concerns or comments
+[02:18:19.680 --> 02:18:27.600]   This section is open for any topic or items in the consent agenda in accordance with NJSA 10:4-12a and the old bridge rules of council
+[02:18:27.600 --> 02:18:31.040]   The council asks the public to limit their comments to three minutes or less
+[02:18:31.240 --> 02:18:35.220]   Only one member of the public should approach to speak it to council at a time
+[02:18:35.220 --> 02:18:40.460]   The council will respect the public's time by reframing any comment until the speaker has finished with their allotted time
+[02:18:40.660 --> 02:18:45.100]   It should be further noted that the public comment portion of our meeting is not structured
+[02:18:45.100 --> 02:18:47.180]   as a question and answer session.
+[02:18:47.180 --> 02:18:50.880]   If a member of the public has questions they seek answers to, an appointment can be made
+[02:18:50.880 --> 02:18:54.600]   with the corresponding department's office during regular business hours.
+[02:18:54.600 --> 02:18:59.640]   The Township Clerk will regulate the time during the comment portion of our meeting.
+[02:18:59.640 --> 02:19:02.460]   Is there anyone in the public who wishes to be heard?
+[02:19:02.460 --> 02:19:03.960]   Come forward please.
+[02:19:03.960 --> 02:19:05.060]   Good evening.
+[02:19:05.060 --> 02:19:11.620]   Just state your name and address for the record, please.
+[02:19:11.620 --> 02:19:16.060]   Joan Gibson, 134 Archery Court.
+[02:19:16.060 --> 02:19:17.060]   Is your mic on?
+[02:19:17.060 --> 02:19:18.060]   Is that on?
+[02:19:18.060 --> 02:19:19.060]   Hang on.
+[02:19:19.060 --> 02:19:20.060]   No worries.
+[02:19:20.060 --> 02:19:25.060]   Okay, there you go.
+[02:19:25.060 --> 02:19:28.060]   Yeah, just speak in, please.
+[02:19:28.060 --> 02:19:29.060]   Okay.
+[02:19:29.060 --> 02:19:30.060]   Can you hear me?
+[02:19:30.060 --> 02:19:31.060]   Yes.
+[02:19:31.060 --> 02:19:32.060]   Good evening.
+[02:19:32.060 --> 02:19:34.060]   Joan Gibson, 134 Archery Court.
+[02:19:34.060 --> 02:19:40.400]   um i just wanted to say that when i came home from my vacation on june 11th had a beautiful
+[02:19:40.400 --> 02:19:49.340]   vacation in nantucket i found that my cat chip had gotten stuck between the wall and my clothes dryer
+[02:19:49.340 --> 02:19:56.420]   and i didn't know where he was at first but all i heard was meow meow meow meow meow so anyway so
+[02:19:56.420 --> 02:20:02.620]   i panicked of course and i called the police thinking maybe the firemen would come but the
+[02:20:02.620 --> 02:20:11.700]   police came. So I just wanted to commend two patrol officers. One was Craig Nielsen and the
+[02:20:11.700 --> 02:20:19.140]   other one was, I'm not sure of her first name, but it was Waldron, patrol officer Waldron. So I just
+[02:20:19.140 --> 02:20:24.500]   wanted to say thank you so much. Oh, that's so nice. They just moved the dryer a little bit and
+[02:20:24.500 --> 02:20:30.840]   boy, he shot out. Oh my goodness. Oh, well, thank God he's good. Well, thank those officers. That's
+[02:20:30.840 --> 02:20:40.500]   wonderful okay yeah you're welcome yeah you're not kidding okay anyone else in the public wish
+[02:20:40.500 --> 02:20:46.100]   to be heard this evening okay seeing no hands i'll close public portion and we'll go to council
+[02:20:46.100 --> 02:20:57.260]   comments council person to carol uh yes um so i just wanted to i don't expect any answers or
+[02:20:57.260 --> 02:21:03.780]   anything tonight but um i just wanted to say that i've been um reached out uh residents have been
+[02:21:03.780 --> 02:21:11.120]   reaching out to me um with concerns um on phillips drive nothing to do with the construction or
+[02:21:11.120 --> 02:21:19.520]   anything but um they are concerned about the uh speeding between the cut through from cutrell to
+[02:21:19.520 --> 02:21:25.640]   route 9 route 9 to cutrell and i've heard it many times before so i was just wondering
+[02:21:25.640 --> 02:21:32.860]   if maybe for next agenda we can put it you know as a discussion because I don't obviously I don't
+[02:21:32.860 --> 02:21:38.940]   expect anyone to you know address it tonight but if there's any because I know that this is something
+[02:21:38.940 --> 02:21:43.900]   they've been asking for speed bumps they've asked for stop signs and I know that this is something
+[02:21:43.900 --> 02:21:51.980]   over the years that on other roads that has been asked for and there's reasons why speed bumps
+[02:21:51.980 --> 02:21:56.860]   can't be put or stop signs can't be put um but i was just wondering if there was anything
+[02:21:57.580 --> 02:22:04.300]   um in particular that we can do for the residents of phillips drive there's also two other streets
+[02:22:04.300 --> 02:22:11.340]   i had a resident reach out to me about press mill um the speeding on press mill and also on valley
+[02:22:11.340 --> 02:22:19.260]   vale so um again i'm just bringing it up for possible discussion in the future um not i don't
+[02:22:19.260 --> 02:22:27.820]   expect any answers tonight. Okay. Councilman De Palma. Yes, just I hope everyone enjoyed
+[02:22:28.540 --> 02:22:34.460]   their fourth of July Independence Day weekend. I hope everyone else enjoys the rest of their July.
+[02:22:34.460 --> 02:22:40.700]   And as always, please everyone slow down. Be careful. Seems like every time we come up here,
+[02:22:40.700 --> 02:22:44.860]   the week before, the day before, there was some accident somewhere. I mean,
+[02:22:44.860 --> 02:22:53.200]   I mean, there was two fatalities just the other day on the Gardner State Parkway, along with many other accidents that happened in town and around town.
+[02:22:53.280 --> 02:22:58.700]   So please get home safe, make sure everyone else around you gets home safe, and slow down.
+[02:22:59.000 --> 02:22:59.420]   Thank you.
+[02:23:02.700 --> 02:23:04.100]   Councilperson Desai.
+[02:23:06.100 --> 02:23:14.300]   I think we just celebrated July 4th Independence Day.
+[02:23:14.860 --> 02:23:33.660]   Now, we have few more weeks of this summer, so please enjoy and also stay safe because this ever-present COVID-19 is not relenting, does not want to go.
+[02:23:33.660 --> 02:23:40.800]   I think the COVID-19 loves us or we love him or her, whatever it is.
+[02:23:41.420 --> 02:23:44.080]   But so please stay safe.
+[02:23:44.820 --> 02:23:45.660]   Thank you.
+[02:23:47.500 --> 02:23:49.000]   Councilperson Garcia.
+[02:23:50.200 --> 02:23:51.020]   Yes, thank you.
+[02:23:51.780 --> 02:23:54.900]   I want to thank Matt from the Parks and Recreation.
+[02:23:56.240 --> 02:24:01.200]   He was persistent on getting that beach front clean for July 4th weekend.
+[02:24:02.240 --> 02:24:10.760]   From what I was told, they only clean the beach Memorial Day and Saltwater Day.
+[02:24:12.100 --> 02:24:15.080]   So I want to thank him for having them come out to the county as well
+[02:24:15.080 --> 02:24:19.160]   and cleaning that beach, Clifford Beach and Lawrence Harbor,
+[02:24:19.260 --> 02:24:20.000]   and it looked beautiful.
+[02:24:20.760 --> 02:24:22.280]   So I want to thank Matt for that.
+[02:24:22.300 --> 02:24:23.060]   He's not here tonight.
+[02:24:24.000 --> 02:24:27.280]   I also want to thank the administration for, as being the new guy,
+[02:24:27.900 --> 02:24:29.060]   I have a lot of questions.
+[02:24:30.060 --> 02:24:32.040]   And Casey knows, I'm always bugging Casey.
+[02:24:32.680 --> 02:24:36.160]   And I want to thank him as well because you guys are so receptive to all my questions.
+[02:24:36.800 --> 02:24:37.860]   So I want to thank you guys.
+[02:24:38.400 --> 02:24:39.320]   I mean, really thank you.
+[02:24:40.520 --> 02:24:45.720]   And reminder, Saltwater Day, August 13th, 2 to 10.
+[02:24:46.940 --> 02:24:50.700]   I also want to congratulate Grandma Mary on her grandson.
+[02:24:51.160 --> 02:24:52.300]   I wasn't here last month.
+[02:24:53.140 --> 02:24:54.920]   We saw a picture of him tonight.
+[02:24:55.780 --> 02:24:56.760]   Congratulations again.
+[02:24:56.860 --> 02:24:57.220]   Thank you.
+[02:24:58.100 --> 02:24:58.560]   That's all.
+[02:25:00.580 --> 02:25:02.220]   Councilperson Dr. Greenberg-Bellet.
+[02:25:02.600 --> 02:25:10.120]   Yes, I just want to mention and reach out and let you know that Pete Michelli,
+[02:25:10.520 --> 02:25:14.600]   who was the president of the Girls Old Bridge Soccer League
+[02:25:14.600 --> 02:25:17.900]   after 27 years, has retired.
+[02:25:18.540 --> 02:25:20.360]   He gave many years to the township.
+[02:25:20.500 --> 02:25:26.540]   He brought that program where it was like 100 kids to over 850 now.
+[02:25:27.540 --> 02:25:33.040]   He incorporated the Just for Kicks program for special needs kids.
+[02:25:34.280 --> 02:25:39.140]   He's, with the administrations, made much progress on those fields.
+[02:25:39.680 --> 02:25:49.780]   And for 27 years, every weekend, for the Old Bridge Girls Soccer League, that's quite a lot of dedication and commitment.
+[02:25:50.120 --> 02:25:54.600]   So I hope he has good retirement, and I know we pass it on to good hands.
+[02:25:54.760 --> 02:25:57.220]   And, you know, that program is so vital to the community.
+[02:25:57.300 --> 02:26:02.760]   It's so nice to pass there every weekend and see all the activity and everyone enjoying their families.
+[02:26:03.480 --> 02:26:05.560]   And just so everyone have a good, safe summer.
+[02:26:07.280 --> 02:26:11.020]   Council person, I'm sorry, council person.
+[02:26:12.200 --> 02:26:12.840]   Your favorite.
+[02:26:16.840 --> 02:26:17.620]   Pass, kidding.
+[02:26:18.700 --> 02:26:21.280]   I failed to mention the rest of the clerk's office
+[02:26:21.280 --> 02:26:24.420]   in the good job that they do.
+[02:26:25.080 --> 02:26:26.560]   You know, during this election,
+[02:26:26.560 --> 02:26:29.140]   we really got hammered by the county
+[02:26:29.140 --> 02:26:31.580]   with all these new rules and regulations
+[02:26:31.580 --> 02:26:33.660]   and they stressed everybody out.
+[02:26:34.400 --> 02:26:36.980]   Everybody in the clerk's office did a really good job.
+[02:26:37.280 --> 02:26:44.000]   considering uh what they had to go through so i just want to say thank you i do want to say that
+[02:26:44.000 --> 02:26:53.200]   the staff in my office did an excellent job um very impressed and just remember we have two brand
+[02:26:53.200 --> 02:26:59.920]   new people in the office so trying to train them so that they can understand the process they've
+[02:26:59.920 --> 02:27:07.040]   done an amazing job and i did want to let um you know that the payments for all the poll clerks will
+[02:27:07.040 --> 02:27:08.240]   We'll be going out on Friday.
+[02:27:12.900 --> 02:27:13.340]   Yes.
+[02:27:17.460 --> 02:27:18.420]   You too, Sue.
+[02:27:18.860 --> 02:27:19.500]   Good job.
+[02:27:20.400 --> 02:27:21.580]   Council person Walker.
+[02:27:22.960 --> 02:27:25.520]   Yes, two of our pickleball only courts are up and running.
+[02:27:25.780 --> 02:27:27.060]   As of Friday, well, five more.
+[02:27:27.500 --> 02:27:29.300]   More and more people are coming every day.
+[02:27:29.500 --> 02:27:30.380]   They're very crowded.
+[02:27:31.300 --> 02:27:32.540]   Last Sunday, they had a picnic.
+[02:27:32.680 --> 02:27:33.960]   There were only 40 people there.
+[02:27:34.100 --> 02:27:35.460]   It's becoming so popular.
+[02:27:35.820 --> 02:27:36.740]   It's unbelievable.
+[02:27:37.040 --> 02:27:41.860]   and everybody's just very thankful to the council for letting the pickable courts be built.
+[02:27:42.480 --> 02:27:45.280]   Also, I wanted to mention about volunteers in town.
+[02:27:45.700 --> 02:27:51.300]   As you know, we are a fire company, and EMS are volunteer, and they're hurting for members,
+[02:27:51.440 --> 02:27:54.260]   and every meeting I try to stress that to come out.
+[02:27:54.260 --> 02:28:00.220]   I met with the mayor, and we're trying to come up with some volunteer incentives to try to throw more volunteers
+[02:28:00.220 --> 02:28:02.040]   because it seems like people are very busy now.
+[02:28:02.100 --> 02:28:03.020]   They don't have time to volunteer.
+[02:28:03.520 --> 02:28:06.820]   We're trying to give them some kind of incentive so that they'd be willing to volunteer
+[02:28:06.820 --> 02:28:10.340]   and tonight as you saw with the presentation that's why i was asking about the volunteers
+[02:28:10.340 --> 02:28:15.860]   because maybe we could help recruit some more volunteers so once again i'd like you to ask
+[02:28:15.860 --> 02:28:20.740]   please if you have a little free time to please try to volunteer for the fire company or the ems
+[02:28:20.740 --> 02:28:25.860]   is very very rewarding my husband's been on for like 35 years it's such a wonderful brotherhood
+[02:28:25.860 --> 02:28:31.060]   in there it's a really nice experience i wish you'd consider doing it and please have a safe summer
+[02:28:33.060 --> 02:28:37.940]   no women two council president okay
+[02:28:43.620 --> 02:28:50.100]   when um councilwoman walker mentioned about uh the pickle port courts it did come to my attention
+[02:28:50.100 --> 02:28:57.140]   i've been getting a few calls that the bathrooms aren't open over there um at menina park so
+[02:28:57.140 --> 02:29:01.140]   hopefully that could we're looking into some technology that might be able to solve that
+[02:29:01.140 --> 02:29:06.500]   problem where we can lock and unlock the bathrooms remotely as opposed to having a park ranger go do
+[02:29:06.500 --> 02:29:10.340]   it so we're looking into the technology all right thanks oh thank you i forgot to mention that
+[02:29:10.340 --> 02:29:14.260]   do they open the gates of the park every day because i was thinking when they open the gates
+[02:29:14.260 --> 02:29:22.420]   of the park can they open the bathrooms because uh i've had i've received numerous complaints about
+[02:29:22.980 --> 02:29:28.260]   they go there and the bathrooms are not open but they see the people open in the gate so i just
+[02:29:28.260 --> 02:29:32.800]   thought maybe they could have the same key i don't want to say they're seniors then they have
+[02:29:32.800 --> 02:29:40.540]   to go to the bathroom more but um a lot of people are very upset when the bathrooms aren't open
+[02:29:40.540 --> 02:29:53.400]   your turn council president okay first of all i also wanted to wish pete lots of luck i've known
+[02:29:53.400 --> 02:29:59.560]   him a very long time and he has been so dedicated to the town and to that old bridge girls soccer
+[02:29:59.560 --> 02:30:05.760]   i attended his retirement dinner it was wonderful and you could see the love that people have for
+[02:30:05.760 --> 02:30:12.780]   him to be in that organization and be 27 years and still have a whole room applauding you you've
+[02:30:12.780 --> 02:30:17.700]   got to be a great guy because those are tough positions to be in dealing with everyone you
+[02:30:17.700 --> 02:30:23.140]   know and he really just had a very very special way about him and he's truly going to be missed
+[02:30:23.140 --> 02:30:29.260]   pete we do love you um secondly a rosemary rivoli she's part of she runs the uh the
+[02:30:29.260 --> 02:30:35.520]   old bridge cultural arts committee uh from township perspective and she asked me to read this
+[02:30:35.520 --> 02:30:43.020]   it's um they formed a public private partnership with the shops of old bridge the cultural arts
+[02:30:43.020 --> 02:30:50.080]   will be hosting various art educational and community themed exhibitions this week the
+[02:30:50.080 --> 02:30:58.320]   committee will be featuring a local artist, Olivia Hope Taddeo, works for an art solo exhibit
+[02:30:58.320 --> 02:31:06.600]   this Thursday, Friday, and Saturday from 7 p.m. to 9 p.m. and Sunday from 3 to 6 p.m.
+[02:31:07.120 --> 02:31:13.820]   Look for Old Bridge Arts at the Shops of Old Bridge. Visit oldbridge.com cultural arts for
+[02:31:13.820 --> 02:31:20.380]   upcoming exhibitions, themes, dates, and times for special upcoming events and presentations.
+[02:31:20.980 --> 02:31:26.200]   This committee is really a very vital active committee, and they do a great job. They're
+[02:31:26.200 --> 02:31:32.360]   trying to reach out and expand our horizons as well. This pop-up art exhibit should be really
+[02:31:32.360 --> 02:31:38.440]   nice, and it's a local talent, so if you have the opportunity, please try and stop by. I know I will.
+[02:31:38.860 --> 02:31:41.800]   It's a really nice, something different, you know.
+[02:31:41.880 --> 02:31:45.560]   So if you have the opportunity, please do come in and enjoy.
+[02:31:46.020 --> 02:31:47.000]   Thank you very much.
+[02:31:48.580 --> 02:31:50.960]   Okay, next I'll take a motion to adjourn.
+[02:31:51.100 --> 02:31:51.480]   Move it.
+[02:31:52.200 --> 02:31:52.580]   Second.
+[02:31:52.880 --> 02:31:57.500]   Okay, moved by Dr. Greenberg-Belli and seconded by Mr. De Palma.
+[02:31:57.820 --> 02:31:58.280]   Roll call.
+[02:31:58.440 --> 02:31:59.460]   Councilperson DeCaro?
+[02:31:59.800 --> 02:32:00.080]   Yes.
+[02:32:00.300 --> 02:32:01.320]   Councilperson De Palma?
+[02:32:01.520 --> 02:32:01.860]   Yes.
+[02:32:01.940 --> 02:32:02.960]   Councilperson Desai?
+[02:32:03.180 --> 02:32:03.460]   Yes.
+[02:32:03.600 --> 02:32:04.480]   Councilperson Garcia?
+[02:32:04.780 --> 02:32:05.000]   Yes.
+[02:32:05.200 --> 02:32:06.640]   Councilperson Dr. Greenberg-Belli?
+[02:32:06.780 --> 02:32:07.060]   Yes.
+[02:32:07.060 --> 02:32:08.240]   Councilperson Pascati?
+[02:32:08.380 --> 02:32:08.580]   Yes.
+[02:32:08.760 --> 02:32:10.400]   - Councilperson Walker?
+[02:32:10.400 --> 02:32:11.240]   - Yes.
+[02:32:11.240 --> 02:32:12.200]   - Council President Sohar?
+[02:32:12.200 --> 02:32:13.040]   - Yes.
+[02:32:13.040 --> 02:32:15.220]   - Meetings adjourned.
+[02:32:15.220 --> 02:32:17.380]   Next meeting is August 9th, 2022.
+[02:32:38.760 --> 02:33:08.740]   Thank you.
+[02:33:08.760 --> 02:33:38.740]   Thank you.
+[02:33:38.760 --> 02:33:40.170]   Thank you.
+output_txt: saving output to 'meetings/Old Bridge Township Council Meeting July 12th, 2022/work/whisper.part.txt'
+output_srt: saving output to 'meetings/Old Bridge Township Council Meeting July 12th, 2022/work/whisper.part.srt'
+
+whisper_print_timings:     load time =   604.32 ms
+whisper_print_timings:     fallbacks =   1 p /   4 h
+whisper_print_timings:      mel time =  2763.10 ms
+whisper_print_timings:   sample time = 35700.68 ms / 155919 runs (     0.23 ms per run)
+whisper_print_timings:   encode time = 225122.80 ms /   339 runs (   664.08 ms per run)
+whisper_print_timings:   decode time =  1403.56 ms /   391 runs (     3.59 ms per run)
+whisper_print_timings:   batchd time = 124499.30 ms / 154848 runs (     0.80 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 390900.12 ms
+ggml_metal_free: deallocating
