@@ -1,6 +1,7 @@
 # Township Council: Agenda, Council Meeting of 2021-02-09
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/25438c78-2f8b-414e-b7e5-54ffb5dc81f2/Final_Numbered_Agenda_2-9-21.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2021-02-09 Council Meeting - Transcript](2021-02-09%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

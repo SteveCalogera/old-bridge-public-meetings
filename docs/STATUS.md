@@ -1,6 +1,6 @@
 # Where every workstream stands
 
-As of **8 December 2026, about 9:20 AM Eastern**; transcription table updated 10 December 2026 (2022 added for all three boards). Rebuilt from this repository's history and from the project folder on Steve's Mac (read only, nothing changed). The old chats were not readable, so anything only they would know is listed under "Can't tell from the files".
+As of **8 December 2026, about 9:20 AM Eastern**; transcription section updated 16 December 2026 (2020 and 2021 added for all three boards). Rebuilt from this repository's history and from the project folder on Steve's Mac (read only, nothing changed). The old chats were not readable, so anything only they would know is listed under "Can't tell from the files".
 
 All work so far was committed straight to `main` from the Mac. There are no pull requests or other branches on GitHub. One unpublished branch exists only on the Mac (see Meetings library).
 
@@ -10,17 +10,13 @@ All work so far was committed straight to `main` from the Mac. There are no pull
 
 | Board | Years with transcripts | Last commit |
 |---|---|---|
-| Township Council | 2022, 2023, 2024, 2025, 2026 (97 meetings) | 2022: 10 Dec |
-| Planning Board | 2022, 2023, 2024, 2025, 2026 (55 meetings) | 2022: 10 Dec |
-| Zoning Board | 2022, 2023, 2024, 2025, 2026 (95 meetings) | 2022: 10 Dec |
+| Township Council | 2020 to 2026 (131 meetings) | 2020–2021: 16 Dec |
+| Planning Board | 2020 to 2026 (80 meetings) | 2020–2021: 16 Dec |
+| Zoning Board | 2020 to 2026 (129 meetings) | 2020–2021: 16 Dec |
 
-**In progress: Zoning Board 2023 (22 meetings)**
+Many 2020–2022 Zoom videos have no date in their YouTube title. They are dated in `config/video-dates.tsv`, which also lists second uploads that are skipped. Five early-2022 Planning and Zoning meetings missed the first time were added with 2020–2021.
 
-- The batch started 7 Dec at 6:50 PM and is **still running** on the Mac. 16 of 22 are transcribed; #17 (March 16, 2023) started at 9:10 AM today. Five more after it.
-- It stalled overnight: the May 4 meeting took 10 PM to 8:51 AM, most likely the Mac sleeping. At normal speed the rest should finish today if the Mac stays awake and plugged in.
-- Each finished meeting still has unnamed "Speaker N" labels. Nothing for 2023 Zoning is committed yet.
-
-**Next steps (process.md steps 4 and 5)**: when the batch finishes, check `batch.log` for FAILED meetings, name the remaining speakers, then publish and commit "Zoning Board: all 22 meetings of 2023 named and published". That completes 2023–2026 for all three boards.
+**Next**: earlier years (2019 and before) only if Steve asks; new meetings as they are posted.
 
 ## 2. Official records ("Meeting Minutes")
 

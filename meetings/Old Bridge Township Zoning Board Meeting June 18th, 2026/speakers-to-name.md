@@ -130,10 +130,10 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 
 - just before, Speaker 1: "…We take it as 2.15."
   - **[01:31:04]** "All right, I'm going to disagree and say 2.09 is when dismissal starts. Maybe the buses start at 2.15. We manage our whole lives. I look at the clock. No, you're not going to go out now because of how the traffic is. I know that's only a small portion of the day, but it could be a very important por"
-- just before, Speaker 7: "…Mayor Redekop: And your address, please."
+- just before, Speaker 7: "…And your address, please."
   - **[01:29:30]** "4 9 Higgins Road. Take it away Ms. Schock. Okay the first time I spoke at a first meeting here I was just too emotional and I really wasn't thinking of what I was saying I just let my emotions run but I look at all the variances that have been asked for starting from I mean there's eight variances, "
-- just before, Speaker 1: "…r Redekop: Yet. Mayor Redekop: Ma'am, when you -- Mayor Redekop: Would you tilt that -- just tilt it down. There you go."
-  - **[01:29:14]** "It's perfect. Mayor Redekop: I'm used to speaking."
+- just before, Speaker 1: "…Yet. Ma'am, when you -- Would you tilt that -- just tilt it down. There you go."
+  - **[01:29:14]** "It's perfect. I'm used to speaking."
 
 ## Speaker 54: Doreen Chevalier (public comment)
 2.3 min of speech, 9 paragraphs, first at 01:39:06. Name source: names.json.
@@ -268,8 +268,8 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 
 - just before, Speaker 59: "… and should be calculable. And if it is under the laws, then there is a density requirement in the town center district."
   - **[02:08:15]** "We'll double check that. Thank you. Thank you, Mr. Rizzo. Absolutely his best."
-- just before, Speaker 1: "…en the public portion at this time. Anyone who wants to be heard? OK, ma'am. Mayor Redekop: I'll take your word on that."
-  - **[01:29:05]** "Mayor Redekop: She's not on the road."
+- just before, Speaker 1: "…o. So I will open the public portion at this time. Anyone who wants to be heard? OK, ma'am. I'll take your word on that."
+  - **[01:29:05]** "She's not on the road."
 
 ## Speaker 3: Unidentified
 0.0 min of speech, 1 paragraphs, first at 00:06:11. Name source: names.json.
@@ -359,7 +359,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 0.0 min of speech, 1 paragraphs, first at 01:22:00. Name source: names.json.
 
 - just before, Speaker 46: "… believe that that is adequate site lights can be provided from that driveway, especially with the roadway improvements."
-  - **[01:22:00]** "Mayor Redekop: And Ed Frank?"
+  - **[01:22:00]** "And Ed Frank?"
 
 ## Speaker 31: Unidentified
 0.0 min of speech, 1 paragraphs, first at 00:18:44. Name source: names.json.

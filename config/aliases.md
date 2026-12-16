@@ -120,3 +120,106 @@ Speech recognition mishears names and places. When researching, search for every
 | Dodenhoff (Barbara) | Doggenhoff, Donenhoff |
 | Voeltz (William, engineer) | Fultz, Vaults, Volts |
 | Himmelman (David, attorney), minutes spelling | Himelman |
+| Karten (Adina), more variants | Edina Curran |
+| Cherukuri | Sherepree |
+| Hilfman | Huffman |
+| Junice | Junis |
+| Stevens (Eric) | Stephens |
+| Raffone | Rafone |
+| Swoboda (Dawn, Tax Collector/CFO) | Swapoda |
+| Gerszberg (Efrem) | Grosberg, Goldsburg |
+| Begendorf | Baggendorf, Beckendorf |
+| D'Ameron (Anthony) | D'Amore, Diamorin |
+| Dabrowski | Dobrowski, Debrowski |
+| Borsilli | Forsilli |
+| Licata | Ricotta |
+| Keys (Michelle) | Keith |
+| Brown (Edina, Councilwoman to 2021) | Adina, Adjina, Idina |
+| Paskitti, more variants | Pisciti |
+| Shah (Himanshu), more variants | Hamacho, Amacho |
+| Andrews (Rosanne) | Roseanne |
+| Volkert (William, former police chief) | |
+| Mandola (Joe, police captain) | Mandala |
+| Siboni (Gabriella, Township Clerk 2020–2021) | Siobhan |
+| Breitweiser | Breitwieser |
+| Jochnowitz (Nina), more variants | Joculis |
+| Markey (James, JCP&L) | Markley |
+| Ward (Stella, Township Clerk to Sept 2020) | |
+| Gerszberg (Efrem), more variants | Gerzberg, Gersberg, Gertzberg, Ephraim |
+| Ciamillo (Anthony) | Cianello |
+| Rihacek (Alicia) | Rohachuk, Rahacek |
+| Doctors (Herb, police) | |
+| Gatzick | Gatzik, Gattsek |
+| Gerity (emergency management) | Garrity |
+| Pahos | Pajos |
+| Tralives | Trevelis |
+| Pinck (Martin) | Pink, Payne |
+| Gerszberg, more variants | Kirshner |
+| Naeger | Nager |
+| Seckler | Settler, Sackler |
+| Meitzler (Alex, traffic) | Metzler |
+| Ahearn | Ahern, Traherne |
+| Lipari | LaPerry |
+| Serzan | Sirzan, Surzan |
+| Varrial | Bariel |
+| Widmayer | Woodmeyer |
+| Kaluhiokalani | Kluyokalani, Cullio colony |
+| Borbely (Dawn) | |
+| Steib (Michael, attorney) | Stipe |
+| Beyder (Leon) | Bader |
+| Lanfrit | Lamford, Lenfant |
+| Verderese | Verterese |
+| Gerszberg, more variants | Gerthberg, Efraim |
+| Drumm (Deanna, traffic engineer) | Drummer |
+| Aly | Ali |
+| Cyckowski, more variants | Sykowski, Tchaikovsky, Cykowski |
+| Kilduff (Virginia) | Kilda, Killed off, Kildorf |
+| Dewhurst (John) | Duhurst, Doohurst, Dewar |
+| Vitiello (Michael, attorney) | Vidiello, Videola, Vidion |
+| Clauser, more variants | Clouser |
+| Halari (Bhaskar) | Hilari |
+| Meitzler, more variants | Messler, Mettler, Melcher |
+| Tse (Natalie) | |
+| Giannakopoulos | Giorgios, Popolis |
+| Belkacemi | Takasima, Belkisemi |
+| Kwiatek | |
+| Pepsny | Pepsie |
+| Testino | |
+| Domanski | Demanski |
+| Matack (Francis) | Montauk, Maytack |
+| El-Sherbini | Shabini |
+| Silverman (Kim, Zoning vice secretary to Aug 2021) | |
+| Jahr (John, traffic engineer) | Jarr |
+| Drumm, more variants | Drum |
+| Hinterstein | Henterson |
+| Silverman, more variants | Oakman |
+| Testino, more variants | Tuskegee, Destino |
+| Kilduff, more variants | Kiddler |
+| Scogno | Scott no |
+| Vincenti (John) | Vincente |
+| Sawant (Veena, Township Planner) | Salon, Vena, Watt, Awant |
+| Gialouris | Giaouris |
+| Rivera (Anibal) | Annabelle |
+| Walker (Bruce, Zoning vice chairman to 2020) | Watt |
+| Gazerowski (attorney) | Gazzarowski, Gozerowski |
+| Barranger | Barringer |
+| Graviano (Nicholas, planner) | Graziano, Graviana |
+| Atieh | Atiyah |
+| Bloch | Block |
+| Maser (Consulting) | Mazer |
+| Balorda-Barone (Laina, engineer) | |
+| Bajohr (William) | Bajer |
+| Heilman | Hallman |
+| Zengerle | Zengerley, Zingerly |
+| Porretta | Paretta |
+| Ehlen (Barbara, planner) | Allen |
+| Eskesen | Eskison |
+| Prenderville | Frienderville |
+| Jochnowitz (Nina), more variants | Jocknewitz, Joknowicz |
+| Natenzon | |
+| Gerity (Thomas/Tom, fire marshal and emergency management), more variants | Geraghty, Garity |
+| Minogue (William) | Minot, Montague, Minnegan |
+| Kavrakis (architect) | Kafrakis, Caracas |
+| Ahearn, more variants | Rayard |
+| Gerszberg, more variants | Kurzberg |
+| Kuncewitch, more variants | Cunswitch, Kuntzwich |

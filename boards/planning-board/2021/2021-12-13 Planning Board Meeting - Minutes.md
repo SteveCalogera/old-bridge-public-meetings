@@ -1,6 +1,7 @@
 # Planning Board: Minutes, Planning Board Meeting of 2021-12-13
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d8b1aa48-45fa-45ad-b2ac-c9560a0ad3ce/2021-12-13_Planning_Board_Meeting_Minutes.pdf?disposition=inline) (146 pages)
+- **Video transcript of this meeting:** [2021-12-13 Planning Board Meeting - Transcript](2021-12-13%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

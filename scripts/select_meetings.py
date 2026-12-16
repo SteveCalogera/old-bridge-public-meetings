@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOARDS = ROOT / "config" / "boards.json"
 PLAYLIST_TSV = ROOT / "config" / "youtube-playlist.tsv"
+VIDEO_DATES = ROOT / "config" / "video-dates.tsv"
 CHANNEL = "https://www.youtube.com/channel/UCW9229bJpOSZ6Fl6yWZSQbA"
 MONTHS = {m: i for i, m in enumerate(
     "January February March April May June July August September October November December".split(), 1)}
@@ -89,6 +90,17 @@ def main():
             extra[vid] = [vid, title, dur]
     not_in_playlist = [t for _, t, _ in extra.values()]
     rows += list(extra.values())
+
+    # Videos whose title has no date (mostly 2020-2022 Zoom meetings) get their meeting date and a
+    # library title from config/video-dates.tsv; "skip" there drops a second upload of one meeting.
+    dated = {}
+    if VIDEO_DATES.exists():
+        for line in VIDEO_DATES.read_text(encoding="utf-8").splitlines():
+            p = line.split("\t")
+            if len(p) >= 4 and not line.startswith("#"):
+                dated[p[0]] = (p[1], p[3])
+    rows = [[vid, dated[vid][1] if vid in dated else title, dur]
+            for vid, title, dur in rows if dated.get(vid, ("", ""))[0] != "skip"]
 
     # remember every video's id so publish.py can link to it
     known = {}

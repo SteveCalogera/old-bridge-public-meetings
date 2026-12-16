@@ -1278,6 +1278,11 @@ Mentioned at 4 meetings.
 - **2022-09-15** [Zoning Board Meeting](2022/2022-09-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:45:14](https://youtu.be/qPWK2TjnWq4?t=6314), Zoning Board Chairman James Sullivan: "…re I do, I just want to announce to the public and those maybe watching, Matter number 06-2022Z, Reliance Auto Adult Daycare at 18 Marlboro Road, has been adjourned for the evening. Applicants requesting an adjournm…"
 - **2022-06-02** [Zoning Board Meeting](2022/2022-06-02%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [03:39:02](https://youtu.be/3YdF7GcnMHU?t=13142), Zoning Board Chairman James Sullivan: "…ic portion? Fair enough. I'm going to open up the public portion, and this is a 06-2022-Z. This is located at 18 Marlboro Road for a senior daycare facility to be built. Anyone here in the room who wanted to b…"
 
+## #5-2022Z
+Mentioned at 1 meeting.
+
+- **2022-02-17** [Zoning Board Meeting](2022/2022-02-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:51:58](https://youtu.be/qK9F04Mla_c?t=3118), Zoning Board Chairman James Sullivan: "…I'm going to go to public at this time, okay? Please. All right. This is matter 05-2022Z. This is located at 7 Sally Court for a sunroom to be attached to the rear of the home requiring a C variance. If anyon…"
+
 ## #4-2022Z
 Mentioned at 4 meetings.
 
@@ -1296,6 +1301,11 @@ Mentioned at 1 meeting.
 
 - **2023-06-01** [Zoning Board Meeting](2023/2023-06-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:46:48](https://youtu.be/R8C7zOs1WBw?t=6408), Zoning Board Chairman James Sullivan: "…e evening, if you happen to be watching at home, and for those in the audience. 1-2022Z, EOM 538R34, LLC, located in the low-density residential R30, block 11252.14, lot 21.11, physical locations, 538, route…"
 
+## #129-2021Z
+Mentioned at 1 meeting.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:25:34](https://youtu.be/f8zeY6-5x7Q?t=5134), Zoning Board Chairman James Sullivan: "…se okay hearing none uh i'm going to go to the public on this matter this is uh 129-2021z located on the corner of marlboro road and maple this is uh to build a single family home on vacant land going to requi…"
+
 ## #58-2021Z
 Mentioned at 1 meeting.
 
@@ -1311,6 +1321,12 @@ Mentioned at 7 meetings.
 - **2022-09-15** [Zoning Board Meeting](2022/2022-09-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:46:32](https://youtu.be/qPWK2TjnWq4?t=6392), Zoning Board Chairman James Sullivan: "…Thank you, Ms. C. This is 52-2021Z RD Management Corp. Located Block 16004, Lot 53, Frontage on Route 18 of Foxborough Drive. I'm seeking a major in preli…"
 - **2022-07-21** [Zoning Board Meeting](2022/2022-07-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:22:57](https://youtu.be/qTi5SGs3CI8?t=1377), Zoning Board Chairman James Sullivan: "…, there are two items that aren't going to be heard tonight. That would be item 52-2021Z. That's RD Management Corp. F. That's Frontage on Route 18 of Foxborough Drive at Block 16004, Lot 53. The applicant is…"
 - **2022-04-07** [Zoning Board Regular Meeting](2022/2022-04-07%20Zoning%20Board%20Regular%20Meeting%20-%20Transcript.md) at [00:24:05](https://youtu.be/DpadSH6E1Ow?t=1445), Zoning Board Chairman James Sullivan: "…quite familiar that's not the township one but i'm reading my own uh this is a 52-2021 z rd management court uh dash f uh this is the economic development zone 83 what's 1600 453 frontage on route 18 and foxb…"
+
+## #51-2021Z
+Mentioned at 2 meetings.
+
+- **2022-03-03** [Zoning Board Meeting](2022/2022-03-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:17:12](https://youtu.be/IDhinU60i-s?t=1032), Zoning Board Chairman James Sullivan: "…mber five it's resolutions and we have two we'll take them separately obviously 51-2021 z edward sherman mr dasty…"
+- **2022-02-17** [Zoning Board Meeting](2022/2022-02-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:27:24](https://youtu.be/qK9F04Mla_c?t=1644), Zoning Board Chairman James Sullivan: "…'s it yeah thank you okay now i'm going to go to the public on this matter it's 51-2021z it's located at 32 annie drive for patio overhang if anyone wants to be heard in this matter you can pull one of the ph…"
 
 ## #50-2021Z
 Mentioned at 13 meetings.
@@ -1329,10 +1345,20 @@ Mentioned at 13 meetings.
 - **2022-10-06** [Zoning Board Meeting](2022/2022-10-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:02:49](https://youtu.be/Uw31prj6yQ4?t=169), Zoning Board Chairman James Sullivan: "…genda. If you look, there's a third one listed for this evening. That number is 50-2021Z-OBNJ-LLC. It's the EDO1 zone. We're seeking major preliminary and final site plan for the C&D variants. The applicant h…"
 - **2022-05-05** [Zoning Board](2022/2022-05-05%20Zoning%20Board%20-%20Transcript.md) at [00:26:23](https://youtu.be/DRJHoyVe1zs?t=1583) (+1 more mention), Zoning Board Chairman James Sullivan: "…. We have one of them this evening. It's called the first and only one in. It's 50-2021Z. That's OBNJ LLC. That's in the EDO1 zone, located 69 Highway 35, Block 1069, Lot 1. This is for major preliminary and…"
 
+## #49-2021Z
+Mentioned at 1 meeting.
+
+- **2021-12-16** [Zoning Board Meeting](2021/2021-12-16%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:32:57](https://youtu.be/cGjKv5wICG0?t=1977), Zoning Board Attorney Lawrence Sachs: "…okay great mr sex go ahead thank you uh this is application uh 49-2021z uh property located block 40 lot 308 308 norwood avenue uh it's a request to permit construction of a new single family…"
+
 ## #48-2021Z
 Mentioned at 1 meeting.
 
 - **2022-04-07** [Zoning Board Regular Meeting](2022/2022-04-07%20Zoning%20Board%20Regular%20Meeting%20-%20Transcript.md) at [00:15:46](https://youtu.be/DpadSH6E1Ow?t=946), Zoning Board Chairman James Sullivan: "…them verbatim into the record. so please uh pass in your seat belts first one's 48-2021z it's padrino paving uh it's the sd's sd3 zone this is black 5000 lot 13.25 old waterworks road for contractors yard maj…"
+
+## #47-2021Z
+Mentioned at 1 meeting.
+
+- **2022-02-03** [Zoning Board Meeting](2022/2022-02-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:25:14](https://youtu.be/WAp4UgKD51A?t=1514) (+1 more mention), Zoning Board Chairman James Sullivan: "…two of them I'm seeing here, that are probably involved in this. It's named as 47-2021Z Michael Lombardo. This is a residential zone, the R9. The location is 27 Dumas Road. That's Block 15595, Lot 162. This…"
 
 ## #41-2021Z
 Mentioned at 3 meetings.
@@ -1341,36 +1367,263 @@ Mentioned at 3 meetings.
 - **2022-10-20** [Zoning Board Meeting](2022/2022-10-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:38:12](https://youtu.be/MBjQtZWHQ0Q?t=2292) (+1 more mention), Zoning Board Chairman James Sullivan: "…ing to take them in order on the agenda i'm going to call the first one in it's 41-2021 z olivia smith this is in the low density residential zone yard 20. it's block 10261 live 5 at 9 annie drive this is need…"
 - **2022-07-21** [Zoning Board Meeting](2022/2022-07-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:24:00](https://youtu.be/qTi5SGs3CI8?t=1440), Zoning Board Chairman James Sullivan: "…journed for the evening if you're here on the matter it's not going to be heard 41-2021z olivia smith that would have been the last item on the agenda that's in the r20 zone block 10261 lot 5 not located at 9…"
 
-## #34-2021Z
+## #40-2021Z
 Mentioned at 1 meeting.
+
+- **2021-10-21** [Zoning Board Meeting](2021/2021-10-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:47:04](https://youtu.be/p4lRwB9C6BU?t=2824) (+2 more mentions), Zoning Board Chairman James Sullivan: "…d members uh this is the final application for the evening i'll read it in it's 40-2021 z syed alley uh this is the r20 zone located at 15 santa fe ab it's block 24206 lot 13 it's for construction of a gazebo…"
+
+## #39-2021Z
+Mentioned at 1 meeting.
+
+- **2021-10-21** [Zoning Board Meeting](2021/2021-10-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:38:14](https://youtu.be/p4lRwB9C6BU?t=2294) (+2 more mentions), Zoning Board Chairman James Sullivan: "…pleasure. Have a good night. Good night. Second matter we have this evening is 39-2021Z. It's Mark Demanski. This is the R40 zone. The location is 118 Hawkins Road. This is block 22001, lot 7.11. Requiring t…"
+
+## #38-2021Z
+Mentioned at 1 meeting.
+
+- **2021-10-21** [Zoning Board Meeting](2021/2021-10-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:56](https://youtu.be/p4lRwB9C6BU?t=956) (+2 more mentions), Zoning Board Chairman James Sullivan: "…ke the applications as they are listed on the agenda for the first one and it's 38-2021z anthony hart this is an r40 zone located at two merit terrace this is block 11251.12 lot one requiring a c variance for…"
+
+## #37-2021Z
+Mentioned at 2 meetings.
+
+- **2021-12-02** [Zoning Board Meeting](2021/2021-12-02%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:08:25](https://youtu.be/RbNsP_jTUh8?t=505), Zoning Board Attorney Lawrence Sachs: "…Yes, thank you, Mr. Vice Chairman. Thank you. This is application 37-2021Z. The applicant is Bayshore Development, LLC. It was an application for D4 and C variances. Property located Block 61, L…"
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:26:25](https://youtu.be/d2rO0M6pGJw?t=5185), Zoning Board Chairman James Sullivan: "…Yes. Okay. We're done according to the last application for the evening. It's a 37-2021 Z. Bayshore Development Harding Road. This is an R5 zone. It's block 61 lot 484.11 located at 484 Harding Road. Reconstru…"
+
+## #36-2021Z
+Mentioned at 1 meeting.
+
+- **2021-08-05** [Zoning Board Meeting](2021/2021-08-05%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:10:46](https://youtu.be/gC8OaXjT-XU?t=646) (+1 more mention), Zoning Board Chairman James Sullivan: "…seed variance application this evening, and I'll read it into the record. It's 36-2021-Z. mohammed l sharbini uh this is located in the r6 zone at 15 pace it's black 18011 lot seven uh this is for front porch…"
+
+## #34-2021Z
+Mentioned at 3 meetings.
 
 - **2022-05-19** [Zoning Board Meeting](2022/2022-05-19%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:42](https://youtu.be/LJSRnkvUh7Y?t=942), Zoning Board Chairman James Sullivan: "…uh board members tonight uh we'll call the first one in 34-2021z it's calvary chapel amended resolution and before i asked mr dasty uh um moved to uh recite the resolution in short thi…"
+- **2021-12-16** [Zoning Board Meeting](2021/2021-12-16%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:16:34](https://youtu.be/cGjKv5wICG0?t=994) (+1 more mention), Zoning Board Chairman James Sullivan: "…n Sullivan. Yes. And for the third and probably last time this year, Mr. Sachs, 34-2021Z Calvary Chapel, Old Bridge.…"
+- **2021-11-04** [Zoning Board Meeting](2021/2021-11-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [02:45:23](https://youtu.be/cOWJ0ZVu_jw?t=9923) (+1 more mention), Zoning Board Chairman James Sullivan: "…dy okay well we're ready too because we're going to move forward this is matter 34-2021 Z Calvary Chapel oil bridge ZR120 zone the CC zone and the SD1 is a mix this is block 9000 lot 11 and 12.15 the physical…"
 
-## #29-2021Z
+## #33-2021Z
 Mentioned at 1 meeting.
 
+- **2021-07-15** [Zoning Board Meeting](2021/2021-07-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:27:40](https://youtu.be/oT61MDjIwWs?t=1660), Zoning Board Attorney Lawrence Sachs: "…Yes, thank you, Mr. Chairman. This is application 33-2021Z, applicant Inga Sequeira, Property located 58 Oakland Road, Block 13306, Lot 824. It's an application to permit the con…"
+
+## #32-2021Z
+Mentioned at 3 meetings.
+
+- **2021-12-16** [Zoning Board Meeting](2021/2021-12-16%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:27](https://youtu.be/cGjKv5wICG0?t=927), Zoning Board Chairman James Sullivan: "…Roseanne, you're muted. Yes. Thank you. Chairman Sullivan. Yes. The next one is 32-2021-Z, Elisa Riel, Lot 4312. And you're not hearing things at home double, but these are two separate…"
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:34:57](https://youtu.be/d2rO0M6pGJw?t=2097) (+1 more mention), Zoning Board Chairman James Sullivan: "…ted at 43 Sunset Avenue, single-family home. That's requiring a B-variance. And 32-2021Z, also the same, Lisa Real, Block 13, Lot 43.12, for a single-family home requiring a B-variance. richard pepsney is uh…"
+- **2021-08-05** [Zoning Board Meeting](2021/2021-08-05%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:26:03](https://youtu.be/gC8OaXjT-XU?t=1563) (+2 more mentions), Zoning Board Chairman James Sullivan: "…'s block 13, lot 4312. The other one is 4311. That number on the application is 32-2021 Z. So it's the same location. It is the same representation and a new family home. Mr. Sachs, I am correct, however, in t…"
+
+## #31-2021Z
+Mentioned at 3 meetings.
+
+- **2021-12-16** [Zoning Board Meeting](2021/2021-12-16%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:12:46](https://youtu.be/cGjKv5wICG0?t=766) (+1 more mention), Zoning Board Chairman James Sullivan: "…ions. We have three of them. We'll take them as they are written on the agenda. 31-2021 Z, Lisa Reale, lot 43.11, Mr. Sachs.…"
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:30](https://youtu.be/d2rO0M6pGJw?t=930) (+1 more mention), Zoning Board Chairman James Sullivan: "…s at Old Bridge, LLC. That was $8,500 and a notation that $8,500 has been paid. 31-2021Z, Lucifer Real, Lot 43.11. That would be for $1,250 in notation that that has been paid, and 32-ish, 2021 Z, Lisa Real,…"
+- **2021-08-05** [Zoning Board Meeting](2021/2021-08-05%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:24:16](https://youtu.be/gC8OaXjT-XU?t=1456) (+2 more mentions), Zoning Board Chairman James Sullivan: "…ll move forward to item 4 is the applications. I'll call the first one in. It's 31-2021Z. That's Lisa Riau. This is in the R5 zone located at 43 Sunset Ave. This would be the Sunset Ave in Lawrence Harbor, no…"
+
+## #30-2021Z
+Mentioned at 1 meeting.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:29:50](https://youtu.be/f8zeY6-5x7Q?t=5390) (+2 more mentions), Zoning Board Chairman James Sullivan: "…time and a happy Father's Day to all. All right, final matter for the evening, 30-2021 Z, Joseph Walker, 2 Harold Street, the R6 on Block 1, 15507, Block 811, this is for driveway expansion and planter docks…"
+
+## #29-2021Z
+Mentioned at 2 meetings.
+
 - **2022-06-16** [Zoning Board Meeting](2022/2022-06-16%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:35:33](https://youtu.be/jTKB1uz8zp4?t=2133) (+1 more mention), Zoning Board Attorney Christopher Dasti: "…floating around late this afternoon, but this is Giorgios Giannacopolis and its application 29-2021Z, and their one year to complete their construction expires tomorrow. So they have asked for a one-year extension of the…"
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:16:30](https://youtu.be/f8zeY6-5x7Q?t=4590) (+1 more mention), Zoning Board Chairman James Sullivan: "…All right, we'll move along with the next one, 29-2021Z. It's Giorgios Gina Popolis that's in the R15 zone located on Marlboro Road to build a single-family home on a vacant l…"
+
+## #26-2021Z
+Mentioned at 1 meeting.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:06:01](https://youtu.be/f8zeY6-5x7Q?t=3961) (+1 more mention), Zoning Board Chairman James Sullivan: "…All right. The next matter is 26-2021Z. This is Richard Caruso. He's in the R7 zone block 26028 lot 105, 100 Austin Avenue from above ground pool. I believe t…"
+
+## #25-2021Z
+Mentioned at 3 meetings.
+
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:30](https://youtu.be/d2rO0M6pGJw?t=930) (+1 more mention), Zoning Board Chairman James Sullivan: "…on that one, Ms. Sermon, is that correct? Yes, that is correct. The next one is 25-2021Z. It's EOM 538834 LLC, located at Oak Creek Plaza. It's in the amount of $1,875, still sufficient. 09-2021Z Fountains at…"
+- **2021-08-05** [Zoning Board Meeting](2021/2021-08-05%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:26:28](https://youtu.be/gC8OaXjT-XU?t=5188) (+1 more mention), Zoning Board Chairman James Sullivan: "…I'll call it into the record. It's 25-2021Z. It's EOM 538R34, LLC. This is located block 11252.14, lot 21.11, located at 538, route 34. This is an amendment to app…"
+- **2021-07-15** [Zoning Board Meeting](2021/2021-07-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [03:15:31](https://youtu.be/oT61MDjIwWs?t=11731), Zoning Board Chairman James Sullivan: "…okay by mr sachs yes okay yeah yeah that's fine yeah okay this is matter 25-2021z uh eom 538 route 34 llc located 538 route 34 this is an amendment to approve uh to permit uh different uses it's in the…"
 
 ## #24-2021Z
-Mentioned at 2 meetings.
+Mentioned at 4 meetings.
 
 - **2023-02-02** [Zoning Board Meeting](2023/2023-02-02%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:33:49](https://youtu.be/a1A_ISALOUk?t=2029), Zoning Board Chairman James Sullivan: "…r as they are on the agenda. The first one I'm going to read into the record is 24-2021Z. The application is called Steve Martin. It's in the general office zone, OG2. It's located Block 9000, Lot 25, 2298, R…"
 - **2022-01-06** [Zoning Board Meeting](2022/2022-01-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:29:16](https://youtu.be/EwlEEy1UY_Q?t=1756), Zoning Board Chairman James Sullivan: "…evening, uh, would be, uh, the application. I'll read it into the record. It's 24-2021Z. Steve Martin, it's in the general office OG2 zone, located block 9000, lot 25. That's 2298, route 9 south, the propose…"
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:14:48](https://youtu.be/d2rO0M6pGJw?t=888) (+1 more mention), Zoning Board Attorney Lawrence Sachs: "…that announcement now, Mr. Chairman. Application 24-2021Z, Steve Martin, property 2298, New Jersey State Highway Route 9. That application is not going to be heard tonight. I be…"
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:12:44](https://youtu.be/f8zeY6-5x7Q?t=764), Zoning Board Chairman James Sullivan: "…uh next uh completeness waiver is uh 24-2021 z steve martin it's at block 9000 lot 25 located 2298 new jersey state highway route 9 this is a completeness waivers as…"
+
+## #23-2021Z
+Mentioned at 2 meetings.
+
+- **2021-07-15** [Zoning Board Meeting](2021/2021-07-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:14:39](https://youtu.be/oT61MDjIwWs?t=879) (+1 more mention), Zoning Board Chairman James Sullivan: "…ght now and see if anybody wants to comment on this? Sure. Okay. This is matter 23-2021Z. The location is 112 Madison Avenue for a new 10 by 10 entry lawyer. If there's anyone wants to comment or questions or…"
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:07:48](https://youtu.be/f8zeY6-5x7Q?t=468), Zoning Board Chairman James Sullivan: "…Yes, we move on to item three, it's the continuance, it's 23-2021Z, Naseema and Bashar Takasima, this is at 112 Madison Avenue, that's for a new entry for you, 10 by 10, requiring a C va…"
+
+## #22-2021Z
+Mentioned at 1 meeting.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:44:47](https://youtu.be/f8zeY6-5x7Q?t=6287) (+2 more mentions), Zoning Board Chairman James Sullivan: "…Okay. I'll read this one into the record, please. 22-2021Z. This is Claudia Stewart, 50 Harvard Road. It's the R6 zone. This is Block 5000.25, Lot 31. Corner lot to enclose a car…"
+
+## #21-2021Z
+Mentioned at 1 meeting.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:48:48](https://youtu.be/f8zeY6-5x7Q?t=2928) (+2 more mentions), Zoning Board Chairman James Sullivan: "…be safe thank you thank you very much uh moving forward matter 21-2021 z uh joe britain 49 alpha avenue driveway expansion shed this is r15 zone which we require steve aaron's mr britain there…"
+
+## #20-2021Z
+Mentioned at 1 meeting.
+
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:11:27](https://youtu.be/p2dDDx2F6-s?t=4287) (+1 more mention), Zoning Board Chairman James Sullivan: "…so okay 20-2021 z this is michael and janine gallo uh 16 victorian drive this is for a 13 by 37.35 inch extension on the rear rear of the…"
+
+## #19-2021Z
+Mentioned at 1 meeting.
+
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:58:40](https://youtu.be/p2dDDx2F6-s?t=3520) (+2 more mentions), Zoning Board Chairman James Sullivan: "…f luck, have a great holiday. - Thank you, sir. - This, let's see, this matters 19-2021 Z and that's in the R5 zone, Annabelle Rivera. That's at 831 Forest Avenue. This is for an 8 by 26 deck recording of C va…"
+
+## #18-2021Z
+Mentioned at 1 meeting.
+
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:48:52](https://youtu.be/p2dDDx2F6-s?t=2932) (+1 more mention), Zoning Board Chairman James Sullivan: "…ekend week for this week. All right. Thank you. Good night. Moving right along, 18-2021Z, R5 Zone, William McGee, that's at 176 Ocean Avenue, driveway and paver walk expansion requiring a C variance, this is…"
+
+## #17-2021Z
+Mentioned at 1 meeting.
+
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:39:58](https://youtu.be/p2dDDx2F6-s?t=2398) (+2 more mentions), Zoning Board Chairman James Sullivan: "…ou need. Thank you. Okay, thank you. Have a great holiday weekend. Next we have 17-2021Z. It's Evangelia, Gia, yours. I hope I said that right. I'll ask. 40 Arvin Road. Again, this is a corner lot with three…"
+
+## #16-2021Z
+Mentioned at 2 meetings.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:32:39](https://youtu.be/f8zeY6-5x7Q?t=1959) (+1 more mention), Zoning Board Chairman James Sullivan: "…ll come up after this next week. Okay, so our first C-Variants board members is 16-2021Z. This is located in the OG1 zone. Worldwide wholesale for covering the Full Bridge, Inc. Block 2103, Lot 1, 3837, Highw…"
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:11:44](https://youtu.be/p2dDDx2F6-s?t=704), Zoning Board Chairman James Sullivan: "…thank you as well uh next item is uh continuance it's a 16-2021 z also located og1 zone this is worldwide wholesale floor coverings of ob inc uh block uh 21003 lot one located 3837 high…"
+
+## #15-2021Z
+Mentioned at 1 meeting.
+
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:35:57](https://youtu.be/p2dDDx2F6-s?t=2157) (+1 more mention), Zoning Board Chairman James Sullivan: "…portion at this point, sir, if it's okay with you, Mr. Lynch. Yes, sir. This is 15-2021Z, located at one whitetail court. It's a corner lot. They're requesting a six-foot closed offense. Anyone want to be hea…"
+
+## #14-2021Z
+Mentioned at 1 meeting.
+
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:11:44](https://youtu.be/p2dDDx2F6-s?t=704) (+2 more mentions), Zoning Board Chairman James Sullivan: "…it yours? Okay. Thank you all. We'll move on to the first C-variance then. It's 14-2021 Z. It's the R20 zone. Gregory Calkins, I hope I'm saying that right. It's block 11249 lot 56, located 56 Edgar Road. It's…"
+
+## #13-2021Z
+Mentioned at 3 meetings.
+
+- **2021-06-03** [Zoning Board Meeting](2021/2021-06-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:05:18](https://youtu.be/Ve1Gh_2O08g?t=318), Zoning Board Chairman James Sullivan: "…s escrow deficiency resolution board members. We have two, I'll call them both. 13-2021 Z AJA Legacy, Manuel Medina. That's deficient in the amount of $202.64. The second one is 03-2021 Z. That's Jayesh Patel.…"
+- **2021-05-06** [Zoning Board Meeting](2021/2021-05-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:07:44](https://youtu.be/wZPRpA5xkzQ?t=464) (+1 more mention), Zoning Board Chairman James Sullivan: "…Next item four is resolution. It's 13-2021 Z. AJA Legacy, 91 Medina, C&D variants. Mr. Sack.…"
+- **2021-04-15** [Zoning Board Meeting](2021/2021-04-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:45:50](https://youtu.be/UgnZOsu1ASk?t=2750) (+1 more mention), Zoning Board Chairman James Sullivan: "…en we'll start okay uh this is the final application for the evening this is uh application number 13-2021z aja legacy manual medina uh this located at 44 amboy road it's in the r30 zone this is for house expansion and a detach…"
+
+## #12-2021Z
+Mentioned at 4 meetings.
+
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:30](https://youtu.be/d2rO0M6pGJw?t=930) (+1 more mention), Zoning Board Chairman James Sullivan: "…going to read them all into the record, and we'll vote on the package. It's the 12-2021Z, Edward Testino, LLC. That was for $4,500. There's a notation that paid $2,500, but I guess there's still deficiency on…"
+- **2021-07-15** [Zoning Board Meeting](2021/2021-07-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:31:37](https://youtu.be/oT61MDjIwWs?t=5497) (+1 more mention), Zoning Board Chairman James Sullivan: "…can't. Okay, we're going to move right forward. of McCall this matter. This is 12-2021Z. This is Edward Testino LLC. It's the OG1 zone block 4187 lot 3.11. Located 121 route 34. This is for a multi-use build…"
+- **2021-05-20** [Zoning Board Meeting](2021/2021-05-20%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:05:45](https://youtu.be/p2dDDx2F6-s?t=345), Zoning Board Chairman James Sullivan: "…t. We'll move on with the agenda. Item number two is completeness waivers. It's 12-2021Z, Edward Testino, LLC. It's Block 6017.11, Lot 9, located at 121, Route 34. Board members, Ms. Sawant, the planner has a…"
+- **2021-04-15** [Zoning Board Meeting](2021/2021-04-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:14:21](https://youtu.be/UgnZOsu1ASk?t=861), Zoning Board Chairman James Sullivan: "…Next item on the agenda is 12-2021Z, Edward Testino, LLC, Block 4187, Lot 3.11. That's located at 121 Route 34, completeness waiver for environmental impac…"
+
+## #11-2021Z
+Mentioned at 1 meeting.
+
+- **2021-04-15** [Zoning Board Meeting](2021/2021-04-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:25:39](https://youtu.be/UgnZOsu1ASk?t=1539) (+1 more mention), Zoning Board Chairman James Sullivan: "…nd. You too. All right, next item. This is our first variance application. It's 11-2021Z, Mark Kramer Jr. It's located at 16 Creighton Circle. This is for an 18 by 22 detached garage requiring a C variance. T…"
+
+## #10-2021Z
+Mentioned at 3 meetings.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:26:08](https://youtu.be/f8zeY6-5x7Q?t=1568) (+1 more mention), Zoning Board Chairman James Sullivan: "…oard, that brings us to item five as resolutions. We have two. The first one is 10-2021Z, Two Girls Water Works Road, LLC. Mr. Seth.…"
+- **2021-05-06** [Zoning Board Meeting](2021/2021-05-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:10:49](https://youtu.be/wZPRpA5xkzQ?t=649) (+1 more mention), Zoning Board Chairman James Sullivan: "…in first and we'll see if the attorneys want to have a conversation Besides the number 10-2021Z in the SD3 zone, the application is Two Girls Waterworks Road, LLC. That's Block 6017.11, Lot 9, located on Old Waterwo…"
+- **2021-04-15** [Zoning Board Meeting](2021/2021-04-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:10:30](https://youtu.be/UgnZOsu1ASk?t=630), Zoning Board Chairman James Sullivan: "…I move this item, the next item is completeness waivers. First one is 10-2021 Z, Two Girls Water Works Road LLC. That's on all Water Works Road for completeness waivers. Is Mr. McGowan here this even…"
+
+## #9-2021Z
+Mentioned at 2 meetings.
+
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:30](https://youtu.be/d2rO0M6pGJw?t=930) (+1 more mention), Zoning Board Chairman James Sullivan: "…LC, located at Oak Creek Plaza. It's in the amount of $1,875, still sufficient. 09-2021Z Fountains at Old Bridge, LLC. That was $8,500 and a notation that $8,500 has been paid. 31-2021Z, Lucifer Real, Lot 43.…"
+- **2021-06-03** [Zoning Board Meeting](2021/2021-06-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:08](https://youtu.be/Ve1Gh_2O08g?t=908), Zoning Board Chairman James Sullivan: "…Thank you, Mr. Sachs. Finally, the last continuance is 9-2021Z. That's Fountains at Old Bridge, LLC. That's 3 Old Mill Road and 90 Spring Hill Road. That's two two-story townhouse bu…"
+
+## #8-2021Z
+Mentioned at 1 meeting.
+
+- **2021-03-18** [Zoning Board Meeting](2021/2021-03-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:24:12](https://youtu.be/B4oQFVsum2w?t=1452) (+2 more mentions), Zoning Board Chairman James Sullivan: "…Is that person? Yes, I see them up on the top right my screen this is matter uh 8-2021 z that's in the r20 zone this is inga i hope i'm saying this right sakera uh this is located at 58 oakland road a corner…"
+
+## #7-2021Z
+Mentioned at 1 meeting.
+
+- **2021-03-04** [Zoning Board Meeting](2021/2021-03-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:25:58](https://youtu.be/RT3UlrFE0-Q?t=1558) (+1 more mention), Zoning Board Chairman James Sullivan: "…Okay, next application on the evening is... I'm sorry. Oh, 07-2021-Z. That's John Bowers, DR-60, 4 Erhardt Road. This is for C-variants also. 24 by 35 detached Old Barn. uh somebody has so…"
+
+## #6-2021Z
+Mentioned at 1 meeting.
+
+- **2021-03-04** [Zoning Board Meeting](2021/2021-03-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:10:13](https://youtu.be/RT3UlrFE0-Q?t=613) (+1 more mention), Zoning Board Chairman James Sullivan: "…. That brings us to our C variances of the evening. I'll call the first one in. 6-2021Z. This is also located in the bar 20. It's a Darla Garrison, block 13005, lot 57, 129 Westerly Road. This is for 25 by 3…"
 
 ## #4-2021Z
-Mentioned at 2 meetings.
+Mentioned at 3 meetings.
 
 - **2024-11-07** [Zoning Board Meeting](2024/2024-11-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:11:54](https://youtu.be/2I4is_IsdV4?t=714), Zoning Board Chairman James Sullivan: "…dule has been confirmed. In short, that means there is no hearing this evening. 04-2021z, BAMRA warehouse project. This is the low density R120 zone. This is a constraints residential R120. Block 2500 lot 53.…"
 - **2024-09-05** [Zoning Board Meeting](2024/2024-09-05%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:17:25](https://youtu.be/c4WpupWhDO8?t=1045), Zoning Board Chairman James Sullivan: "…h. If you're hearing that matter, it's not being heard tonight. The next one is 04-2021Z Bamra warehouse project that's located on English Town Road for a mini warehouse. That matter is adjourned to also to N…"
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:07:48](https://youtu.be/f8zeY6-5x7Q?t=468), Zoning Board Chairman James Sullivan: "…us to completeness waivers, and there's two. I'll read the first one in. It's a 4-2021Z at BAMRA Home Improvements, Inc. That's at Block 25,000, Lot 53.12, located on English Town Road. It's a completeness w…"
+
+## #3-2021Z
+Mentioned at 3 meetings.
+
+- **2021-06-03** [Zoning Board Meeting](2021/2021-06-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:05:18](https://youtu.be/Ve1Gh_2O08g?t=318), Zoning Board Chairman James Sullivan: "…cy, Manuel Medina. That's deficient in the amount of $202.64. The second one is 03-2021 Z. That's Jayesh Patel. That's deficient in the amount of $261.90. Board members, does someone move those for resolution…"
+- **2021-04-01** [Zoning Board Meeting](2021/2021-04-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:06:15](https://youtu.be/CbCjqLzGGc8?t=375), Zoning Board Chairman James Sullivan: "…Item 3 as I have it as resolutions is 3-2021z Jayesh Patel. Mr. Sachs? Yes thank you Mr.…"
+- **2021-03-04** [Zoning Board Meeting](2021/2021-03-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:44:56](https://youtu.be/RT3UlrFE0-Q?t=2696), Zoning Board Chairman James Sullivan: "…Yes. All right. The first application for the evening is 3-2021Z. It's J.S.P. Patel in the R20 zone located at 3 Raven Drive for a 10 by 17 sunroom edition, which requires a CND varian…"
+
+## #2-2021Z
+Mentioned at 1 meeting.
+
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:34:07](https://youtu.be/x8OZ27EyVfo?t=2047) (+2 more mentions), Zoning Board Chairman James Sullivan: "…- Okay. The final matter for the evening is 2-2021Z. It's Michael and Jeannie Young. It's in the R6 zone. It's block 15580, a lot 539. Two Jersey Avenue with a C-variance,…"
+
+## #1-2021Z
+Mentioned at 1 meeting.
+
+- **2021-10-07** [Zoning Board Meeting](2021/2021-10-07%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:58:56](https://youtu.be/d2rO0M6pGJw?t=3536), Zoning Board Chairman James Sullivan: "…I hear none. All right. We will go to the public on this matter. It's numbers 3-1-2021. We're going to go down first and then we'll deal with But if you're, if you're someone at home who has questions or co…"
+
+## #89-2020Z
+Mentioned at 2 meetings.
+
+- **2021-03-18** [Zoning Board Meeting](2021/2021-03-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:12:57](https://youtu.be/B4oQFVsum2w?t=777) (+2 more mentions), Zoning Board Chairman James Sullivan: "…g to call them in order. They're both C applications this evening. First one is 89-2020Z. It's Steven and Denise Deke for Rose Lane for a 16 by 33 pergola. It's in the R15 PCD zones requiring a C variant. Are…"
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:13:07](https://youtu.be/x8OZ27EyVfo?t=787), Zoning Board Chairman James Sullivan: "…resolutions we have for this evening. We have one continuation. That's 89-2020Z. That's Stephen and Denise Deke. It's the New York 15 TCD zone. Four rows lane for a 16 by 33 pergola requiring a C-Van…"
+
+## #85-2020Z
+Mentioned at 2 meetings.
+
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:10:15](https://youtu.be/x8OZ27EyVfo?t=615), Zoning Board Chairman James Sullivan: "…- Yes. - Chairman Sullivan? - Yes. - Okay. - The next one is 85-2020 Z, Julio Romero. Do you have that one, Mr. Hilleman?…"
+- **2020-12-17** [Zoning Board Meeting](2020/2020-12-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:12:02](https://youtu.be/gcpnnqk3d7Y?t=4322), Zoning Board Chairman James Sullivan: "…ublic portion and I'll come back to you for final comment. Okay, this is matter number 85-2020Z located at 15 Roosevelt Avenue, Lawrence Harbor section. If you have any comments on this matter or you want to object…"
+
+## #84-2020Z
+Mentioned at 1 meeting.
+
+- **2020-12-17** [Zoning Board Meeting](2020/2020-12-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:47:51](https://youtu.be/gcpnnqk3d7Y?t=2871) (+1 more mention), Zoning Board Chairman James Sullivan: "…Thank you again. Be safe. Thank you again. All right. Next matter up forward is 84-2020-Z, Michelle Johnston. This is 26 Gramercy Road for an above ground pool on a quarter lot. R9 zone obviously seeking sea r…"
 
 ## #83-2020Z
-Mentioned at 5 meetings.
+Mentioned at 9 meetings.
 
 - **2023-05-04** [Zoning Board Meeting](2023/2023-05-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:06:02](https://youtu.be/eRMmzDRnBoQ?t=362), Zoning Board Chairman James Sullivan: "…a couple resolutions, which Mr. Dasty will put into the record. First one being 83-2020Z, 2G, poor form, LLC, major preliminary and final site plan amended. Mr. Dasty.…"
 - **2022-12-01** [Zoning Board Meeting](2022/2022-12-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:16:28](https://youtu.be/DCmZDUyTsQk?t=988) (+1 more mention), Zoning Board Chairman James Sullivan: "…- Chairman Sullivan? 83-2020Z, 2G Poor Farm, LLC, major preliminary final site plan. Mr. Dasty.…"
 - **2022-09-15** [Zoning Board Meeting](2022/2022-09-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:30:19](https://youtu.be/qPWK2TjnWq4?t=5419), Zoning Board Chairman James Sullivan: "…This is matter 83-2020 Z, 2G Port Farm Road for 35 unit residential subdivision. Anybody here in the audience this evening have comments or ques…"
 - **2022-07-21** [Zoning Board Meeting](2022/2022-07-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:28:04](https://youtu.be/qTi5SGs3CI8?t=1684) (+1 more mention), Zoning Board Chairman James Sullivan: "…ut the scheduling we can do that in the final portion of the evening 2g this is 83-2020z 2g poor farm uh llc uh located on poor farm road tonight is for major preliminary and final subdivision robert mcgowan…"
 - **2022-05-05** [Zoning Board](2022/2022-05-05%20Zoning%20Board%20-%20Transcript.md) at [01:16:35](https://youtu.be/DRJHoyVe1zs?t=4595) (+1 more mention), Zoning Board Chairman James Sullivan: "…now mr mcgown will be on the clock i'm on the clock oh i forgot this is matter 83 dash 2020z 2g poor farm road llc this is a low medium density residential r20 zone this is block 5000 lot 20 poor farm road 42 res…"
+- **2021-07-15** [Zoning Board Meeting](2021/2021-07-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:05:21](https://youtu.be/oT61MDjIwWs?t=321), Zoning Board Chairman James Sullivan: "…We have one escrow deficiency resolution it's 83 also it's the same one 83-2020-Z-2G-4th Farm Road LLC another $2,500 however it has been paid. Does someone want to move that please?…"
+- **2021-06-03** [Zoning Board Meeting](2021/2021-06-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:16:52](https://youtu.be/Ve1Gh_2O08g?t=1012) (+1 more mention), Zoning Board Chairman James Sullivan: "…t brings us to the only application we have on to the TV. Call the matter. It's 83-2020Z. It's 2G or Farm LLC located in the R20 zone. This is block 5,000, log 20, located on Port Farm Road, 40 residential su…"
+- **2021-04-01** [Zoning Board Meeting](2021/2021-04-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:04:19](https://youtu.be/CbCjqLzGGc8?t=259), Zoning Board Chairman James Sullivan: "…- Thank you. I was unaware that, is there a continuance on 83-2020-Z? - Yes. - Okay, well, I wasn't aware of that, okay.…"
+- **2021-03-04** [Zoning Board Meeting](2021/2021-03-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:02:33](https://youtu.be/RT3UlrFE0-Q?t=3753) (+2 more mentions), Zoning Board Chairman James Sullivan: "…everyone all right final application the evening 83-2020z this is an er20 zone it's well uh 2g poor farm llc it's uh block 520 uh on poor farm road with 42 residential 42 reside…"
+
+## #82-2020Z
+Mentioned at 2 meetings.
+
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:27:42](https://youtu.be/x8OZ27EyVfo?t=1662), Zoning Board Chairman James Sullivan: "…is point, right? I'm going to go to the public, okay? All right. This is matter 82-2020Z. It's located at 58 Princeton Road. It's a driveway expansion. Does anybody in the public have any commentary or questi…"
+- **2020-12-17** [Zoning Board Meeting](2020/2020-12-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:20:05](https://youtu.be/gcpnnqk3d7Y?t=1205) (+1 more mention), Zoning Board Chairman James Sullivan: "…e are three of them. I will call them again as I said in order. First one up is 82-2020 Z. It's Diane Petrillo. It's in the R6 zone, block 5000.11, lot 30. Location is 58 Princeton Road for driveway expansion,…"
+
+## #77-2020Z
+Mentioned at 1 meeting.
+
+- **2020-12-03** [Zoning Board Meeting](2020/2020-12-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:12:30](https://youtu.be/WuMeSrB3sRg?t=750) (+1 more mention), Zoning Board Chairman James Sullivan: "…s i'm gonna one final time i'm gonna open this up to the public once again it's 77-2020z the address is 7 whitewood place it's 17 by 22 edition uh my as i recall the reasoning in here was that the owner's eld…"
+
+## #75-2020Z
+Mentioned at 1 meeting.
+
+- **2020-10-15** [Zoning Board Meeting](2020/2020-10-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:30:04](https://youtu.be/buBvm2UYwe4?t=1804), Zoning Board Attorney Lawrence Sachs: "…Yes, we do. Thank you, Mr. Chairman. This is application 75-2020Z. The applicant is Casey lenning and casey and katie lenning uh property located at seven jerry lane block one nine zero…"
+
+## #68-2020Z
+Mentioned at 1 meeting.
+
+- **2020-10-15** [Zoning Board Meeting](2020/2020-10-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:33:05](https://youtu.be/buBvm2UYwe4?t=1985) (+1 more mention), Zoning Board Chairman James Sullivan: "…'m going to read this in as long as everyone else is in agreement with me. It's 68-2020 Z-382 Hampton Place, LLC. It's block 19009, lots 131.11 and 131.12. The physical location is at 25 South Street. It's for…"
 
 ## #66-2020Z
 Mentioned at 2 meetings.
@@ -1383,12 +1636,123 @@ Mentioned at 1 meeting.
 
 - **2023-05-04** [Zoning Board Meeting](2023/2023-05-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:51:27](https://youtu.be/eRMmzDRnBoQ?t=6687), Zoning Board Attorney Christopher Dasti: "…aring to this one, correct? Thank you. Mr. Higgins, you testified previously in 57-2020-Z, correct? That's correct. And is your testimony that the proofs are the exact same in this application? Yes, it'll be e…"
 
+## #46-2020Z
+Mentioned at 2 meetings.
+
+- **2020-12-17** [Zoning Board Meeting](2020/2020-12-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:15:25](https://youtu.be/gcpnnqk3d7Y?t=925), Zoning Board Chairman James Sullivan: "…here and catch your breath. Well, you guys get paid by the word, so it's okay. 46-2020Z, Heritage Old Bridge, LLC. Mr. Sachs?…"
+- **2020-09-03** [Zoning Board Meeting](2020/2020-09-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:07:13](https://youtu.be/mfsFjrH1iR0?t=433) (+1 more mention), Zoning Board Chairman James Sullivan: "…leteness waivers. And we have two this evening. We'll start with the first one. 46-2020 Z, Old Bridge Gateway Shopping Center. Jennifer Phillips Smith representing. And let me, I just have to see if I can pull…"
+
+## #45-2020Z
+Mentioned at 1 meeting.
+
+- **2020-08-06** [Zoning Board Meeting](2020/2020-08-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:53:12](https://youtu.be/D0jPy1NmgPQ?t=3192) (+1 more mention), Zoning Board Chairman James Sullivan: "…d members, moving forward, we have one more under C variances tonight. tonight, 45-2020 Z. This is DCH Investments Inc. This is 955 Route 9 North for a signed height variance and square footage requiring a C v…"
+
+## #44-2020Z
+Mentioned at 2 meetings.
+
+- **2020-12-17** [Zoning Board Meeting](2020/2020-12-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:09:27](https://youtu.be/gcpnnqk3d7Y?t=567), Zoning Board Chairman James Sullivan: "…is resolutions uh and there are three i'm going to read them in their order uh 44-2020z 2g manzo llc mr sachs the board attorney…"
+- **2020-08-06** [Zoning Board Meeting](2020/2020-08-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:08:27](https://youtu.be/D0jPy1NmgPQ?t=507), Zoning Board Vice Secretary Kim Silverman: "…oner? Yes. Chairman Sullivan? Yes. The next item is a completeness waiver. It's 44-2020Z 2G Manzo LLC.…"
+
+## #39-2020Z
+Mentioned at 1 meeting.
+
+- **2020-08-06** [Zoning Board Meeting](2020/2020-08-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:45:35](https://youtu.be/D0jPy1NmgPQ?t=2735) (+1 more mention), Zoning Board Chairman James Sullivan: "…if that's okay with you that's perfect thank you very much okay this is matter number 39 - 2020 Z located 40 Nottingham Drive here in Old Bridge Township this is for removal of one parking spot where two are necessary…"
+
+## #38-2020Z
+Mentioned at 1 meeting.
+
+- **2020-08-06** [Zoning Board Meeting](2020/2020-08-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:28:24](https://youtu.be/D0jPy1NmgPQ?t=1704), Zoning Board Chairman James Sullivan: "…id, right? Yes, I am. Okay. I'm going to open up public on this matter. This is 38-2020 Z, located at one tall Oaks Court. Could we put up the... And I assume we at this point we have no one waiting correctnes…"
+
+## #36-2020Z
+Mentioned at 2 meetings.
+
+- **2020-08-06** [Zoning Board Meeting](2020/2020-08-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:21:39](https://youtu.be/D0jPy1NmgPQ?t=1299) (+1 more mention), Zoning Board Chairman James Sullivan: "…ing and we'll do them in order as they're listed on the agenda. First matter is 36-2020-Z for Isaac Naitenson. This is a one tall court for a paver patio. It's in the R20 zone, speaking of sea variance for uh…"
+- **2020-07-16** [Zoning Board Meeting on](2020/2020-07-16%20Zoning%20Board%20Meeting%20on%20-%20Transcript.md) at [00:17:22](https://youtu.be/ESdY3yHMQjY?t=1042) (+1 more mention), Zoning Board Chairman James Sullivan: "…t. Thank you. All right, this is the first application for the evening. This is 36-2020-Z. I hope I pronounced the name correctly. Isaac Nicholson. It's for a landscape area ratio variance. it's this uh home i…"
+
 ## #31-2020Z
 Mentioned at 1 meeting.
 
 - **2026-09-03** [Zoning Board Meeting](2026/2026-09-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [02:17:20](https://youtu.be/bdDizfKsZ_Q?t=8240), Colleen McGurk, applicant's planner: "…unset. And the Zoning Board approved a subsequent floor area ratio application, 31-2020Z, that is similar to this application. SIZES AT 43 AND 45 SUNSET ARE 3,750 SQUARE FEET WITH A WIDTH OF 37.50 AND THE SID…"
 
-## #11-2020Z
+## #13-2020Z
 Mentioned at 1 meeting.
 
+- **2020-05-21** [Zoning Meeting](2020/2020-05-21%20Zoning%20Meeting%20-%20Transcript.md) at [00:09:18](https://youtu.be/SvFYNVZ9kL8?t=558) (+1 more mention), Zoning Board Chairman James Sullivan: "…gonna move forward with completeness waivers. And the first one that I have is 13-2020Z. That's VNS Power, LLC. I have, I'm holding a memo and board members, I know you've all received the same memo from Ms.…"
+
+## #11-2020Z
+Mentioned at 4 meetings.
+
 - **2022-07-21** [Zoning Board Meeting](2022/2022-07-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:16:15](https://youtu.be/qTi5SGs3CI8?t=975), Zoning Board Attorney Christopher Dasti: "…ternoon. It is an amended resolution for the Charles Goodwin application. It is application number 11-2020Z. The slight amendment to the resolution, speaking with Ms. Sawant yesterday, is that the memorializing resolution had t…"
+- **2020-07-16** [Zoning Board Meeting on](2020/2020-07-16%20Zoning%20Board%20Meeting%20on%20-%20Transcript.md) at [00:14:45](https://youtu.be/ESdY3yHMQjY?t=885), Zoning Board Chairman James Sullivan: "…e further notice. And finally, the agenda just popped up the screen, excuse me. 11-2020Z. It's waste management in New Jersey. It's in the ED01 zone. That's located at 283 State Highway 34. A major site plan…"
+- **2020-06-18** [Zoning Board Meeting](2020/2020-06-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:34:26](https://youtu.be/2H397S6KwIA?t=2066) (+2 more mentions), Zoning Board Chairman James Sullivan: "…I hope Mr. Sardo doesn't have to walk far to the desk. probably ready. This is 11-2020Z, Waste Management of New Jersey. This is block 4230, lot 14.11, 16.11, and 23, located 283 Highway 34. This is to const…"
+- **2020-05-21** [Zoning Meeting](2020/2020-05-21%20Zoning%20Meeting%20-%20Transcript.md) at [00:16:58](https://youtu.be/SvFYNVZ9kL8?t=1018), Zoning Board Chairman James Sullivan: "…all matters. Thank you. Okay. I have a second waiver. complete this waiver it's 11-2020z uh waste management um mr want has authored a memo and i'm sure everyone has it this is the subject of waste management…"
+
+## #9-2020Z
+Mentioned at 2 meetings.
+
+- **2020-08-06** [Zoning Board Meeting](2020/2020-08-06%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:53:52](https://youtu.be/D0jPy1NmgPQ?t=6832), Zoning Board Chairman James Sullivan: "…ou. I'd like to call a meeting back to order. The next manner for this evening, 9-2020 Z, St. Mary and Archangel Raphael, Coptic Orthodox Church, uh eight old road convert a retail office building into a chur…"
+- **2020-06-18** [Zoning Board Meeting](2020/2020-06-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:18:10](https://youtu.be/2H397S6KwIA?t=1090), Zoning Board Chairman James Sullivan: "…d night okay we have the next item on the agenda is a completeness waiver. It's 9-2020Z. It's St. Mary and Archangel Rayfield Coptic Orthodox Church. It's block 418611, lot 2.11. George Presler is representi…"
+
+## #7-2020Z
+Mentioned at 3 meetings.
+
+- **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:28:57](https://youtu.be/f8zeY6-5x7Q?t=1737), Zoning Board Chairman James Sullivan: "…7-2020Z, the LCP group LLC, further amended. Mr. Savage.…"
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:06:56](https://youtu.be/x8OZ27EyVfo?t=416) (+1 more mention), Zoning Board Chairman James Sullivan: "…genda plenty. There's four of them, and I'm going to read them into the record. 07-2020Z LCP group in the amount of 500. 17-2019 z that's 220 gordon llc move down to 2000. 39-2018 z oak tree plaza at ob llc t…"
+- **2020-09-03** [Zoning Board Meeting](2020/2020-09-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:23:52](https://youtu.be/mfsFjrH1iR0?t=1432), Zoning Board Chairman James Sullivan: "…evening. We'll proceed in order. And I'll call the first one in. The number is 7-2020. It's L. Pacheco, the LCP group, block 21,000, lot 20.14. The location is 1184 Marlboro Road for new single family home…"
+
+## #6-2020Z
+Mentioned at 2 meetings.
+
+- **2020-10-15** [Zoning Board Meeting](2020/2020-10-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:05:45](https://youtu.be/buBvm2UYwe4?t=345) (+1 more mention), Zoning Board Chairman James Sullivan: "…to move on to resolutions next. under item two, and we have one this evening at 6-2020Z Fountains at Old Bridge LLC. Mr. Sachs?…"
+- **2020-09-03** [Zoning Board Meeting](2020/2020-09-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [01:11:10](https://youtu.be/mfsFjrH1iR0?t=4270) (+1 more mention), Zoning Board Chairman James Sullivan: "…you, Ms. Silverman. We've reached the final application for this evening. It's number 6-2020Z Fountains at Old Bridge, LLC. 3, Old Mill Road and 90, Spring Hill Road. This is an R-20 zone for two buildings, clubho…"
+
+## #5-2020Z
+Mentioned at 2 meetings.
+
+- **2020-06-18** [Zoning Board Meeting](2020/2020-06-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:25:11](https://youtu.be/2H397S6KwIA?t=1511) (+1 more mention), Zoning Board Chairman James Sullivan: "…resolutions uh we have three this evening. I'll call the man order I've listed. 5-2020Z, Bayshore Development, LLC. Mr. Sack?…"
+- **2020-05-21** [Zoning Meeting](2020/2020-05-21%20Zoning%20Meeting%20-%20Transcript.md) at [00:57:25](https://youtu.be/SvFYNVZ9kL8?t=3445), Zoning Board Chairman James Sullivan: "…I'm gonna move right ahead. The next call, the next matter. It's 20, I'm sorry, 5-2020 Z. This is a Bayshore Development LLC, Block 1, Lot 10. So our five zone, 10 the Cliffwood Way to rebuild a single family…"
+
+## #4-2020Z
+Mentioned at 9 meetings.
+
+- **2021-12-02** [Zoning Board Meeting](2021/2021-12-02%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:11:11](https://youtu.be/RbNsP_jTUh8?t=671), Zoning Board Attorney Lawrence Sachs: "…k you mr vice chairman uh this is an application uh 69 ravine avenue llc it was application 04-2020z block 37 lot 6911 it was an application that was filed for c and b variances The board members may recall that this was…"
+- **2021-06-03** [Zoning Board Meeting](2021/2021-06-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:13:52](https://youtu.be/Ve1Gh_2O08g?t=832), Zoning Board Chairman James Sullivan: "…Okay. Okay, got it. All right, moving on. The next matter is for continuance is 4-2020Z. That's 69 Ravine Avenue, LLC. Block 37, lot 69.11, located at 69 Ravine Avenue. In addition to a single-family home re…"
+- **2021-03-04** [Zoning Board Meeting](2021/2021-03-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:10:13](https://youtu.be/RT3UlrFE0-Q?t=613), Zoning Board Chairman James Sullivan: "…ard tonight. It will be on our agenda June 3rd, 2021. The second continuance is 4-2020Z. That's 69 Ravine Avenue, LLC. It's in the R5 zone. The location is 69 Ravine Avenue. It's for an addition to a single…"
+- **2020-12-03** [Zoning Board Meeting](2020/2020-12-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:09:14](https://youtu.be/WuMeSrB3sRg?t=554), Zoning Board Chairman James Sullivan: "…le for March 4th, 2021. There will be further notice. The second continuance is 4-2020 Z. That's a 69 Ravine Avenue LLC. It's in the R5 zone. That's at 69 Ravine Avenue, Blackberry 7 lot 69.11. That's for an…"
+- **2020-09-03** [Zoning Board Meeting](2020/2020-09-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:23:52](https://youtu.be/mfsFjrH1iR0?t=1432), Zoning Board Chairman James Sullivan: "…e agenda december 3 2020 there will be further notice the second uh one is item 4-2020 z at 69 ravine avenue llc it's in the r5 zone uh its location is 69 ravine avenue and it's in addition to a single family…"
+- **2020-07-16** [Zoning Board Meeting on](2020/2020-07-16%20Zoning%20Board%20Meeting%20on%20-%20Transcript.md) at [00:14:45](https://youtu.be/ESdY3yHMQjY?t=885), Zoning Board Chairman James Sullivan: "…to be hurt it will be on the agenda of august 6th the second continuance is uh 4-2020z that's uh 69 raven avenue ravine avenue i'm sorry llc that's 69 ravine avenue That's for a C&D variance, addition to a…"
+- **2020-06-04** [Zoning Board Meeting](2020/2020-06-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:08:34](https://youtu.be/A4FYED49Xlg?t=514), Zoning Board Chairman James Sullivan: "…The first one is 4-2020 Z. That's 69 Ravine, LLC. It's located at 69 Ravine Avenue, according to a single-family home that's going to require a s…"
+- **2020-05-07** [Zoning Board Public Hearing](2020/2020-05-07%20Zoning%20Board%20Public%20Hearing%20-%20Transcript.md) at [00:25:28](https://youtu.be/OgBAwx94o8k?t=1528), Zoning Board Chairman James Sullivan: "…s continuances. We have a few of them to read into the record. The first one is 4-2020Z. That's 69 Ravine LLC. That's in the R5 zone located at 69 Ravine Avenue. It's a C&D variance. It's an addition to a si…"
+- **2020-03-05** [Zoning Meeting](2020/2020-03-05%20Zoning%20Meeting%20-%20Transcript.md) at [00:41:49](https://youtu.be/2nqlEynWUZU?t=2509) (+1 more mention), Zoning Board Chairman James Sullivan: "…This is 4-2020 Z, 69 Ravine Avenue LLC. This is in the R5 zone located at 69 Ravine Ave. In addition to a single family house, C&D varia…"
+
+## #2-2020Z
+Mentioned at 3 meetings.
+
+- **2021-04-01** [Zoning Board Meeting](2021/2021-04-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:05:17](https://youtu.be/CbCjqLzGGc8?t=317), Zoning Board Chairman James Sullivan: "…ions. I can take them together, Mr. Sachs? - Yes. - All right, the first one is 2-2020Z. That's at 2203 Route 9. That's the Route 9 LLC slash Song Lee in the amount of $556 and 16-2019 Z at 220 Gordon Road i…"
+- **2021-02-04** [Zoning Board Meeting](2021/2021-02-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:07:25](https://youtu.be/mhhurW4pFqA?t=445), Zoning Board Chairman James Sullivan: "…Board members, item number three is resolutions. We have one. It's 2-2020Z located at 2203 Route 9 LLC. It's an amended resolution. Mr. Sacks?…"
+- **2020-06-18** [Zoning Board Meeting](2020/2020-06-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:30:29](https://youtu.be/2H397S6KwIA?t=1829), Zoning Board Chairman James Sullivan: "…yes chairman sullivan yes uh the final one is 2-2020z 22203 route 9 llc…"
+
+## #17-2019Z
+Mentioned at 1 meeting.
+
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:06:56](https://youtu.be/x8OZ27EyVfo?t=416), Zoning Board Chairman James Sullivan: "…'m going to read them into the record. 07-2020Z LCP group in the amount of 500. 17-2019 z that's 220 gordon llc move down to 2000. 39-2018 z oak tree plaza at ob llc that's an amount of 5 000 and 30-2018 z 315…"
+
+## #16-2019Z
+Mentioned at 1 meeting.
+
+- **2021-04-01** [Zoning Board Meeting](2021/2021-04-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:05:17](https://youtu.be/CbCjqLzGGc8?t=317), Zoning Board Chairman James Sullivan: "…t 2203 Route 9. That's the Route 9 LLC slash Song Lee in the amount of $556 and 16-2019 Z at 220 Gordon Road in the amount of $2,000. Would somebody like to move the resolutions, please?…"
+
+## #39-2018Z
+Mentioned at 1 meeting.
+
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:06:56](https://youtu.be/x8OZ27EyVfo?t=416), Zoning Board Chairman James Sullivan: "…group in the amount of 500. 17-2019 z that's 220 gordon llc move down to 2000. 39-2018 z oak tree plaza at ob llc that's an amount of 5 000 and 30-2018 z 3150 board in town realty llc in the amount of one tho…"
+
+## #30-2018Z
+Mentioned at 1 meeting.
+
+- **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:06:56](https://youtu.be/x8OZ27EyVfo?t=416), Zoning Board Chairman James Sullivan: "…down to 2000. 39-2018 z oak tree plaza at ob llc that's an amount of 5 000 and 30-2018 z 3150 board in town realty llc in the amount of one thousand dollars board members they asked someone to move them conno…"
+
+## #24-2017Z
+Mentioned at 1 meeting.
+
+- **2021-02-04** [Zoning Board Meeting](2021/2021-02-04%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:18:09](https://youtu.be/mhhurW4pFqA?t=1089), Zoning Board Chairman James Sullivan: "…a public portion, all right? please do thank you okay thank you mr plaza matter 24-2017 z uh this is located uh block 12261 block 62 this property is uh on uh 516 if anybody uh is familiar with it it's just sh…"

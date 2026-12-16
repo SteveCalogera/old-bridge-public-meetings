@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2021-03-09
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8a955763-e25d-4a38-82d3-7ed63abc652b/Minutes_March_9__2021.pdf?disposition=inline) (27 pages)
+- **Video transcript of this meeting:** [2021-03-09 Council Meeting - Transcript](2021-03-09%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

@@ -18,8 +18,8 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 ## Speaker 22: Frank Petrino, applicant's attorney
 20.6 min of speech, 65 paragraphs, first at 00:20:22. Name source: names.json.
 
-- just before, Speaker 6: "…ed to the May 2026, but the applicant will have to provide new notice for that application. Frank Petrino: Good evening."
-  - **[00:20:22]** "Frank Petrino: Good evening. Frank Petrino: For the record, my name is Frank Petrino. I'm with the law firm of Eckert Siemens. We represent Matchaponics State, Inc. We have published a notice and served notice. We've submitted our affidavit, and I believe the board has jurisdiction to hear this matt"
+- just before, Speaker 6: "… is being carried to the May 2026, but the applicant will have to provide new notice for that application. Good evening."
+  - **[00:20:22]** "Good evening. For the record, my name is Frank Petrino. I'm with the law firm of Eckert Siemens. We represent Matchaponics State, Inc. We have published a notice and served notice. We've submitted our affidavit, and I believe the board has jurisdiction to hear this matter. That is correct. Thank you"
 - just before, Speaker 29: "… residents. If anybody wants to walk up that one side, there has to be a sidewalk and a crosswalk, like a normal street."
   - **[01:27:50]** "We'll talk to our environmental consultant, Mike Francis, who got the permit for us. If we can put a sidewalk, if there's any way that we can do it that doesn't require DEP or we'll have to go back to DEP. But I think the issuance of that permit should be a condition of final, not preliminary. We sh"
 - just before, Speaker 23: "… been practicing um land use uh engineering and been before your board and numerous times as well as uh board throughout"

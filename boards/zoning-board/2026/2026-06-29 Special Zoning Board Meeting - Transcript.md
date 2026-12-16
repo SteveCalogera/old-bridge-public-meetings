@@ -7,11 +7,11 @@
 ## Speakers
 
 **Officials and others**, ordered by how much they spoke:
-- Niall O'Brien, applicant's attorney (2,534 words)
+- Niall O'Brien, applicant's attorney (2,532 words)
 - Mr. Landgraf, applicant's planner (2,150 words)
 - Todd Giddings, applicant's engineer (1,879 words)
 - Brandon Cole (applicant) (1,867 words)
-- Zoning Board Chairman James Sullivan (1,100 words)
+- Zoning Board Chairman James Sullivan (1,094 words)
 - Keith Kost (applicant's witness) (847 words)
 - Board Engineer Rakesh Darji (291 words)
 - Board Planner Pat VanBernum (269 words)
@@ -454,11 +454,11 @@
 
 **[01:12:09](https://youtu.be/wOjuh4TmBd4?t=4329) Niall O'Brien, applicant's attorney:** I'm all right. That's what we have an affirmative testimony for you, Mr. Chairman.
 
-**[01:12:16](https://youtu.be/wOjuh4TmBd4?t=4336) Zoning Board Chairman James Sullivan:** I'm going to go to a public portion. I think everyone here is a professional, I think, on the team. I will open this up to the public, however. This is matter 7-2026Z, NFRA, MCC, LCC, for adding solar array to the existing medical center. Anyone here want to be heard on that matter? Please stand or raise your hand. Again, I believe everyone in here is on the team. So I'm going to close the public portion, Councillor? Mayor Redekop: That's correct, Mr. Chairman. Mayor Redekop: All right. Final comments, sir?
+**[01:12:16](https://youtu.be/wOjuh4TmBd4?t=4336) Zoning Board Chairman James Sullivan:** I'm going to go to a public portion. I think everyone here is a professional, I think, on the team. I will open this up to the public, however. This is matter 7-2026Z, NFRA, MCC, LCC, for adding solar array to the existing medical center. Anyone here want to be heard on that matter? Please stand or raise your hand. Again, I believe everyone in here is on the team. So I'm going to close the public portion, Councillor? That's correct, Mr. Chairman. All right. Final comments, sir?
 
-**[01:12:48](https://youtu.be/wOjuh4TmBd4?t=4368) Niall O'Brien, applicant's attorney:** Mayor Redekop: No, I think we've tried to answer all of your questions. We did submit a response to the environmental resolutions letter. We always view those response letters as continuing discussion. If your professionals have any questions or want to make any further revisions, we are easy to find and will cooperate with any measures or any improvements or changes that are deemed appropriate by your professionals and the Board.
+**[01:12:48](https://youtu.be/wOjuh4TmBd4?t=4368) Niall O'Brien, applicant's attorney:** No, I think we've tried to answer all of your questions. We did submit a response to the environmental resolutions letter. We always view those response letters as continuing discussion. If your professionals have any questions or want to make any further revisions, we are easy to find and will cooperate with any measures or any improvements or changes that are deemed appropriate by your professionals and the Board.
 
-**[01:13:15](https://youtu.be/wOjuh4TmBd4?t=4395) Zoning Board Chairman James Sullivan:** CHAIRMAN BRYANT: Very good, Mr. O'Brien. I'm just going to ask the panel for the last time if they have any questions for any of witnesses that came up forward or you have a problem with something, I would ask you to bring it up now.
+**[01:13:15](https://youtu.be/wOjuh4TmBd4?t=4395) Zoning Board Chairman James Sullivan:** Very good, Mr. O'Brien. I'm just going to ask the panel for the last time if they have any questions for any of witnesses that came up forward or you have a problem with something, I would ask you to bring it up now.
 
 **[01:13:26](https://youtu.be/wOjuh4TmBd4?t=4406) Unidentified:** No questions.
 

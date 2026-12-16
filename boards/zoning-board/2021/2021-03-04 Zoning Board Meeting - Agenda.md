@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Agenda, Zoning Board Meeting of 2021-03-04
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1198b600-e2dd-49c0-8259-88b417cf6067/03__04_2021_Zoning_Board_Meeting.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2021-03-04 Zoning Board Meeting - Transcript](2021-03-04%20Zoning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

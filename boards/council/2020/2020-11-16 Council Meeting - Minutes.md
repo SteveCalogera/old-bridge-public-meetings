@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2020-11-16
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/32ef4cc1-950b-4b3f-83bd-4a0f05b2c293/Minutes_November_16__2020.pdf?disposition=inline) (46 pages)
+- **Video transcript of this meeting:** [2020-11-16 Council Meeting - Transcript](2020-11-16%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

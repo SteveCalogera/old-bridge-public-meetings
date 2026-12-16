@@ -63,7 +63,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 - just before, Speaker 4: "…seeing no hands we will close the public portion I think yeah or address an issue"
   - **[01:00:08]** "Thank you guys for taking the time to listen to me and I appreciate the residents coming up and expressing those concerns but they're not accurate we had one burglary in that development in July it was one incident we also they were luring incident was an adult and she was approached by an individua"
 - just before, Speaker 9: "…artment, John Roble. We're continuing to grow our police department, keep Old Bridge safe. Chief Montague, take it over."
-  - **[00:16:24]** "Chief Montague: Thank you, there we go, I got it. As Chief of Police, let me begin by saying that I am extremely proud of the men and women of our department who serve and protect our residents and our community each and every day. I am especially honored when given the opportunity to enhance the de"
+  - **[00:16:24]** "Thank you, there we go, I got it. As Chief of Police, let me begin by saying that I am extremely proud of the men and women of our department who serve and protect our residents and our community each and every day. I am especially honored when given the opportunity to enhance the department with ne"
 - just before, Speaker 8: "…y perform all the duties of my position of Old Bridge Township Police Officer to the best of my ability. So help me God."
   - **[00:19:13]** "- John is badge number 304, so it's pretty amazing."
 
