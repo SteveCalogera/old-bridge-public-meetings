@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2021-12-14
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3a906e9e-210f-429d-aa56-955f56e90c71/Minutes__December__14__2021.pdf?disposition=inline) (16 pages)
+- **Video transcript of this meeting:** [2021-12-14 Council Meeting - Transcript](2021-12-14%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

@@ -1,6 +1,7 @@
 # Planning Board: Summary of Action, Planning Board Meeting of 2021-12-13
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fbe47852-ed2e-4f90-9657-5864cc61a6ad/2021-12-13_PB_Summary_of_Action.pdf?disposition=inline) (1 pages)
+- **Video transcript of this meeting:** [2021-12-13 Planning Board Meeting - Transcript](2021-12-13%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

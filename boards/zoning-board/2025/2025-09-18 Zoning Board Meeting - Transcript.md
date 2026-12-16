@@ -7,9 +7,9 @@
 ## Speakers
 
 **Officials and others**, ordered by how much they spoke:
-- George Williams, applicant's planner (5,161 words)
-- Zoning Board Chairman James Sullivan (4,514 words)
-- Matthew Weiss, applicant's attorney (4,451 words)
+- George Williams, applicant's planner (5,155 words)
+- Zoning Board Chairman James Sullivan (4,504 words)
+- Matthew Weiss, applicant's attorney (4,439 words)
 - John Vincenti, applicant's director of development (2,928 words)
 - Township Planner (Veena) (2,098 words)
 - Board Engineer Rakesh Darji (1,696 words)
@@ -329,7 +329,7 @@
 
 **[00:49:25](https://youtu.be/YDdjdD7xK3Q?t=2965) Zoning Board Chairman James Sullivan:** You're a professional planner, sir, correct? That's correct. And your license is current in this state. That is also correct. We'll take the expertise from Ms. Sawat, so I'll certainly agree with her. Thank you. I believe you've testified before this board. I've seen you before.
 
-**[00:49:39](https://youtu.be/YDdjdD7xK3Q?t=2979) Matthew Weiss, applicant's attorney:** for. And you are a good order. Look at this. Compliments all around. That's where the compliments stop. I knew it. Before we start with Mr. Williams, I just do want to clean up one thing from the last hearing. Outfront did get an updated NJDOT permit. It is dated July 15th of this year. I'm going to mark that as A7. Mr. Arbe, if just hand that out to everybody this we don't need to talk about this this would just be so that we have the proper updated permit on the record certainly NEW SPEAKER: OK, MR. WILLIAMS, WE DON'T NEED TO GO OVER YOUR EXPERIENCE, SO WHY DON'T YOU JUMP RIGHT INTO WHAT WORK YOU COMPLETED HERE IN PREPARATION FOR YOUR TESTIMONY. NEW SPEAKER: CERTAINLY.
+**[00:49:39](https://youtu.be/YDdjdD7xK3Q?t=2979) Matthew Weiss, applicant's attorney:** for. And you are a good order. Look at this. Compliments all around. That's where the compliments stop. I knew it. Before we start with Mr. Williams, I just do want to clean up one thing from the last hearing. Outfront did get an updated NJDOT permit. It is dated July 15th of this year. I'm going to mark that as A7. Mr. Arbe, if just hand that out to everybody this we don't need to talk about this this would just be so that we have the proper updated permit on the record certainly OK, MR. WILLIAMS, WE DON'T NEED TO GO OVER YOUR EXPERIENCE, SO WHY DON'T YOU JUMP RIGHT INTO WHAT WORK YOU COMPLETED HERE IN PREPARATION FOR YOUR TESTIMONY. CERTAINLY.
 
 **[00:50:52](https://youtu.be/YDdjdD7xK3Q?t=3052) George Williams, applicant's planner:** I WANT TO THANK FOR HER GENEROUS COMPLIMENTS AND THANK THE BOARD FOR THIS OPPORTUNITY. SO WE APPROACH THIS APPLICATION THE WAY WE APPROACH ALL OF OUR LAND USE APPLICATIONS AND THAT BEGINS WITH A REVIEW OF THE MUNICIPAL LAND USE DOCUMENTS, IN THIS CASE YOUR REEXAMINATION REPORT AND THE LAND DEVELOPMENT ORDINANCE, AND ALL OF THAT IN THE CONTEXT OF THE MUNICIPAL LAND USE LAW. ALSO REVIEWED OF COURSE THE SITE PLAN AND SITE PLAN APPLICATIONS THAT ARE BEFORE YOU THIS EVENING. I AND MY STAFF HAVE VISITED THE SITE ON MORE THAN ONE OCCASION, ON AT LEAST ONE OF THOSE OCCASIONS I WAS PART OF THE TEAM THAT CONDUCTED A CRANE TEST AND I'LL TALK ABOUT THAT A BIT FURTHER DOWN THE ROAD. ALSO HAD A CHANCE TO REVIEW SOME OF THE CASE LAW AND PLANNING LITERATURE IN SUPPORT OF THE APPLICATIONS WE'RE SEEKING, THE APPLICATION RELEASE WE'RE SEEKING THIS EVENING AND I DID LOOK AT THE ORDINANCE AMENDMENTS THAT IMPACT THIS PARTICULAR LAND USE. I ALSO ATTENDED THE PREVIOUS HEARINGS FOR THIS MATTER AND LAST BUT NOT LEAST, CERTAINLY NOT LEAST, I DID REVIEW MY ESTEEMED COLLEAGUES REVIEW MEMO DATED MAY 1ST.
 
@@ -503,19 +503,19 @@
 
 **[01:49:14](https://youtu.be/YDdjdD7xK3Q?t=6554) George Williams, applicant's planner:** So now that my water break is over, And I thank you for that respite. So I think Ms. Sawant captured the conundrum accurately. And that is not withstanding the history of the code evolution, the current code permits in this district, which is the only one on the highway, billboards. And so again, that was the reason for my early discussion about legislative intent. Your governing body decided for whatever reason, I understand the history, that this district is appropriate for a billboard, notwithstanding the realities of the land development pattern along this highway. The D3 court case and literature suggests the standard for granting the relief. Again, the presumption of the governing bodies of use is appropriate for this area. And our challenge was to demonstrate to this board, based on cogent testimony and exhibits, that the site can accommodate that one deviation from your conditional use standards. And again, that proportionality was just to show that while we do not meet that particular conditional use standard 500 feet, relatively speaking, the sign dimensions are such that they are considerably smaller than that which would be permitted, again, I'm arithmetically challenged, but that deviation, that delta between 500 and where we are in this zone district. WE ARE PRESENTING AN APPLICATION FOR A CONSIDERABLY SMALLER SIGN AT A LESSER DISTANCE THAN THE STRICT APPLICATION OF YOUR CODE. WE'RE ARGUING BECAUSE OF THAT, RELATIVELY SPEAKING, WE STILL MEET THE INTENT OF THE CODE, BUT MORE IMPORTANTLY, OUR ARGUMENT IS THE SITE CAN ACCOMMODATE THAT DEVIATION FROM YOUR D3 NUMBER 6 STANDARD.
 
-**[01:51:33](https://youtu.be/YDdjdD7xK3Q?t=6693) Zoning Board Chairman James Sullivan:** NEW SPEAKER: OK, sir, thank you.
+**[01:51:33](https://youtu.be/YDdjdD7xK3Q?t=6693) Zoning Board Chairman James Sullivan:** OK, sir, thank you.
 
-**[01:51:38](https://youtu.be/YDdjdD7xK3Q?t=6698) George Williams, applicant's planner:** NEW SPEAKER: Thank you, Mr. Chairman.
+**[01:51:38](https://youtu.be/YDdjdD7xK3Q?t=6698) George Williams, applicant's planner:** Thank you, Mr. Chairman.
 
-**[01:51:39](https://youtu.be/YDdjdD7xK3Q?t=6699) Zoning Board Chairman James Sullivan:** NEW SPEAKER: Do you have anything other on witnesses?
+**[01:51:39](https://youtu.be/YDdjdD7xK3Q?t=6699) Zoning Board Chairman James Sullivan:** Do you have anything other on witnesses?
 
-**[01:51:42](https://youtu.be/YDdjdD7xK3Q?t=6702) Matthew Weiss, applicant's attorney:** NEW SPEAKER: No other witnesses, Chairman. NEW SPEAKER: OK.
+**[01:51:42](https://youtu.be/YDdjdD7xK3Q?t=6702) Matthew Weiss, applicant's attorney:** No other witnesses, Chairman. OK.
 
-**[01:51:44](https://youtu.be/YDdjdD7xK3Q?t=6704) George Williams, applicant's planner:** NEW SPEAKER: Mind if I stay seated? NEW SPEAKER: Of course.
+**[01:51:44](https://youtu.be/YDdjdD7xK3Q?t=6704) George Williams, applicant's planner:** Mind if I stay seated? Of course.
 
-**[01:51:47](https://youtu.be/YDdjdD7xK3Q?t=6707) Zoning Board Chairman James Sullivan:** NEW SPEAKER: How about if I go to the public before you sum? NEW SPEAKER: Of course. NEW SPEAKER: I assume that's what you're going to do, right?
+**[01:51:47](https://youtu.be/YDdjdD7xK3Q?t=6707) Zoning Board Chairman James Sullivan:** How about if I go to the public before you sum? Of course. I assume that's what you're going to do, right?
 
-**[01:51:53](https://youtu.be/YDdjdD7xK3Q?t=6713) Matthew Weiss, applicant's attorney:** NEW SPEAKER: Yes. That would be the next step. NEW SPEAKER: Thank you.
+**[01:51:53](https://youtu.be/YDdjdD7xK3Q?t=6713) Matthew Weiss, applicant's attorney:** Yes. That would be the next step. Thank you.
 
 **[01:51:56](https://youtu.be/YDdjdD7xK3Q?t=6716) Zoning Board Chairman James Sullivan:** I have it buried under here. 2024. Yeah, thank you. For the public, we're going to open it up now, it's 49-2024Z, Outfront Media. This is the physical location of 1449 Highway 18 in Old Bridge for a multi-message sign. If there's anyone here in the room that wishes to be heard on this matter, please raise your hand or stand. I assume you're not raising your hand back there, sir, right? No. Okay. No one has. I'll close the public portion. Back to you, Mr. Weiss.
 

@@ -1,6 +1,7 @@
 # Planning Board: Agenda, Planning Board Meeting of 2021-01-05
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/105f5298-8b3f-45d8-99ad-cffd52bdbb50/2021-01-05_Planning_Board_Meeting_Agenda.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2021-01-05 Planning Board Meeting - Transcript](2021-01-05%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

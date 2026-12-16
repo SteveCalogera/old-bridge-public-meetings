@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Agenda, Zoning Board Meeting of 2020-03-05
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2ab213f2-d2df-4f42-8f2d-9f759ee5f4b5/03_05_2020__zoning_board_agenda.pdf?disposition=inline) (1 pages)
+- **Video transcript of this meeting:** [2020-03-05 Zoning Meeting - Transcript](2020-03-05%20Zoning%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

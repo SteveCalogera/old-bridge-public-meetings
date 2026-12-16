@@ -38,10 +38,10 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Zoning Board Me
 ## Speaker 8: Thomas Downings, applicant's attorney
 3.0 min of speech, 11 paragraphs, first at 00:10:44. Name source: names.json.
 
-- just before, Speaker 2: "… he's under advice of counsel, I know I have no need to tell him how to proceed on this. We'll turn it over to you, sir."
-  - **[00:10:58]** "- Okay, this is an application that Mr. Montemiro has already constructed on site, Mayor Mrakas: various. Mayor Mrakas: improvements a deck and he increased the size of the deck to square off to the size of the House and he also put in a sliding glass door, which is, which is larger than the prior s"
 - just before, Speaker 2: "…raised hands. Okay, I'm going to go back to Mr. Downs. Any final comments, sir? As we've indicated,"
   - **[00:21:10]** "this is already built. It will not appear the intent purpose of the zoning ordinance. As Mr. Montemiro indicated, his wife has got some handicaps and mobility issues, and this gives him it gives her an opportunity to at least get out and get some fresh air uh and uh it basically uh it's a typical la"
+- just before, Speaker 2: "… he's under advice of counsel, I know I have no need to tell him how to proceed on this. We'll turn it over to you, sir."
+  - **[00:10:58]** "- Okay, this is an application that Mr. Montemiro has already constructed on site, various. improvements a deck and he increased the size of the deck to square off to the size of the House and he also put in a sliding glass door, which is, which is larger than the prior sliding glass door, as I unde"
 - just before, Speaker 13: "…er you know the house is probably five feet off the ground in the back and it's more convenient for my wife just be able"
   - **[00:13:37]** "to walk out the back door onto the deck okay now will will the improvements impair the intent and purpose of the zoning ordinance and i i don't think so and it will be an increase in the tax rateable to the to the township isn't that is that correct i would imagine so yeah okay uh do you need uh the"
 

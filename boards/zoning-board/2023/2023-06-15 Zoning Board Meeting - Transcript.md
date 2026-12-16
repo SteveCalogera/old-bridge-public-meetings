@@ -11,7 +11,7 @@
 - Zoning Officer Damian Gil (2,788 words)
 - Zoning Board Attorney Brian Clancey (755 words)
 - Christopher Sherrington (applicant) (551 words)
-- Thomas Downings, applicant's attorney (540 words)
+- Thomas Downings, applicant's attorney (534 words)
 - Fady Salama (applicant) (397 words)
 - Assistant Township Planner Natalie Tse (327 words)
 - William Montemurno (applicant) (261 words)
@@ -55,7 +55,7 @@
 
 **[00:10:47](https://youtu.be/9LBM0gL-PjY?t=647) Zoning Board Chairman James Sullivan:** - Mr. Downey, good evening, sir. - Good, how are you? - I would, now that he's under advice of counsel, I know I have no need to tell him how to proceed on this. We'll turn it over to you, sir.
 
-**[00:10:58](https://youtu.be/9LBM0gL-PjY?t=658) Thomas Downings, applicant's attorney:** - Okay, this is an application that Mr. Montemiro has already constructed on site, Mayor Mrakas: various. Mayor Mrakas: improvements a deck and he increased the size of the deck to square off to the size of the House and he also put in a sliding glass door, which is, which is larger than the prior sliding glass door, as I understand it in looking at the application we're dealing with. Mayor Mrakas: impervious lot coverages as well as as well as some side yard side yard setback issues. Would you care for Mr. Montemiro to give his take on what he's doing? We can swear a minute. We can have him testify.
+**[00:10:58](https://youtu.be/9LBM0gL-PjY?t=658) Thomas Downings, applicant's attorney:** - Okay, this is an application that Mr. Montemiro has already constructed on site, various. improvements a deck and he increased the size of the deck to square off to the size of the House and he also put in a sliding glass door, which is, which is larger than the prior sliding glass door, as I understand it in looking at the application we're dealing with. impervious lot coverages as well as as well as some side yard side yard setback issues. Would you care for Mr. Montemiro to give his take on what he's doing? We can swear a minute. We can have him testify.
 
 **[00:11:42](https://youtu.be/9LBM0gL-PjY?t=702) Zoning Board Chairman James Sullivan:** Sure, Mr. Denson. And here he is.
 

@@ -1,6 +1,7 @@
 # Planning Board: Summary of Action, Planning Board Meeting of 2020-02-04
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1f10e683-919c-403d-808e-2f927ae18328/2020-02-04__planning_board_summary_of_action.pdf?disposition=inline) (1 pages)
+- **Video transcript of this meeting:** [2020-02-04 Planning Meeting - Transcript](2020-02-04%20Planning%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

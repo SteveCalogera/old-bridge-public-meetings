@@ -1,6 +1,6 @@
 # Township Council
 
-141 meetings, 2020-01-01 to 2026-12-01: 97 with a video transcript, 133 with official minutes.
+145 meetings, 2020-01-01 to 2026-12-01: 131 with a video transcript, 133 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -116,38 +116,42 @@ See also: [every recorded vote](votes.md).
 | 2022-01-11 | Council Meeting | [Transcript](2022/2022-01-11%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2022/2022-01-11%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2022/2022-01-11%20Council%20Meeting%20-%20Agenda.md) | 3 h 00 min | 4 | [YouTube](https://www.youtube.com/watch?v=c4Qdphq49FE) |
 | 2022-01-04 | Council Re-Org Meeting | [Transcript](2022/2022-01-04%20Council%20Re-Org%20Meeting%20-%20Transcript.md) |  | 1 h 30 min | 2 | [YouTube](https://www.youtube.com/watch?v=EEy_v-9rLUI) |
 | 2022-01-04 | Council Meeting |  | [Minutes](2022/2022-01-04%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2022/2022-01-04%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-12-28 | Council Meeting |  | [Minutes](2021/2021-12-28%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-12-28%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-12-14 | Council Meeting |  | [Minutes](2021/2021-12-14%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-12-14%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-11-09 | Council Meeting |  | [Minutes](2021/2021-11-09%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-11-09%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-10-26 | Council Meeting |  | [Minutes](2021/2021-10-26%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-10-26%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-10-12 | Council Meeting |  | [Minutes](2021/2021-10-12%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-10-12%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2021-12-28 | Council Meeting | [Transcript](2021/2021-12-28%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-12-28%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-12-28%20Council%20Meeting%20-%20Agenda.md) | 1 h 09 min | 2 | [YouTube](https://www.youtube.com/watch?v=ck0PeJceck4) |
+| 2021-12-14 | Council Meeting | [Transcript](2021/2021-12-14%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-12-14%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-12-14%20Council%20Meeting%20-%20Agenda.md) | 2 h 02 min | 6 | [YouTube](https://www.youtube.com/watch?v=A-D8-XwQCyk) |
+| 2021-11-09 | Council Meeting | [Transcript](2021/2021-11-09%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-11-09%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-11-09%20Council%20Meeting%20-%20Agenda.md) | 1 h 25 min | 2 | [YouTube](https://www.youtube.com/watch?v=v4yPPxkSGfM) |
+| 2021-10-26 | Council Meeting | [Transcript](2021/2021-10-26%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-10-26%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-10-26%20Council%20Meeting%20-%20Agenda.md) | 2 h 43 min | 1 | [YouTube](https://www.youtube.com/watch?v=BfdvHEwmoEw) |
+| 2021-10-12 | Council Meeting | [Transcript](2021/2021-10-12%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-10-12%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-10-12%20Council%20Meeting%20-%20Agenda.md) | 2 h 31 min | 2 | [YouTube](https://www.youtube.com/watch?v=366tTiv73oE) |
+| 2021-09-28 | Township Council Meeting | [Transcript](2021/2021-09-28%20Township%20Council%20Meeting%20-%20Transcript.md) |  | 1 h 24 min | 0 | [YouTube](https://www.youtube.com/watch?v=SLKY75umebU) |
 | 2021-09-28 | Council Meeting |  | [Minutes](2021/2021-09-28%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-09-28%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2021-09-14 | Township Council Meeting | [Transcript](2021/2021-09-14%20Township%20Council%20Meeting%20-%20Transcript.md) |  | 3 h 48 min | 0 | [YouTube](https://www.youtube.com/watch?v=bC2DJg0v89U) |
 | 2021-09-14 | Council Meeting |  | [Minutes](2021/2021-09-14%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-09-14%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2021-08-10 | Township Council Meeting | [Transcript](2021/2021-08-10%20Township%20Council%20Meeting%20-%20Transcript.md) |  | 2 h 16 min | 2 | [YouTube](https://www.youtube.com/watch?v=-030LwPJ3MQ) |
 | 2021-08-10 | Council Meeting |  | [Minutes](2021/2021-08-10%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-08-10%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-07-13 | Council Meeting |  | [Minutes](2021/2021-07-13%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-07-13%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-06-22 | Council Meeting |  | [Minutes](2021/2021-06-22%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-06-22%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-05-11 | Council Meeting |  | [Minutes](2021/2021-05-11%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-05-11%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-04-13 | Council Meeting |  | [Minutes](2021/2021-04-13%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-04-13%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-03-23 | Council Meeting |  | [Minutes](2021/2021-03-23%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-03-23%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-03-09 | Council Meeting |  | [Minutes](2021/2021-03-09%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-03-09%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-02-23 | Council Meeting |  | [Minutes](2021/2021-02-23%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-02-23%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-02-09 | Council Meeting |  | [Minutes](2021/2021-02-09%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-02-09%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-01-26 | Council Meeting |  | [Minutes](2021/2021-01-26%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-01-26%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-01-19 | Council Meeting |  | [Minutes](2021/2021-01-19%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-01-19%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2021-01-04 | Council Meeting |  | [Minutes](2021/2021-01-04%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-01-04%20Council%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2020-12-14 | Council Meeting |  | [Minutes](2020/2020-12-14%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-11-16 | Council Meeting |  | [Minutes](2020/2020-11-16%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
+| 2021-07-13 | Council Meeting | [Transcript](2021/2021-07-13%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-07-13%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-07-13%20Council%20Meeting%20-%20Agenda.md) | 2 h 03 min | 2 | [YouTube](https://www.youtube.com/watch?v=8LOqo10sVps) |
+| 2021-06-22 | Council Meeting | [Transcript](2021/2021-06-22%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-06-22%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-06-22%20Council%20Meeting%20-%20Agenda.md) | 2 h 48 min | 7 | [YouTube](https://www.youtube.com/watch?v=Nl2JDPacNEE) |
+| 2021-05-11 | Council Meeting | [Transcript](2021/2021-05-11%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-05-11%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-05-11%20Council%20Meeting%20-%20Agenda.md) | 3 h 28 min | 10 | [YouTube](https://www.youtube.com/watch?v=ilVD26hBzoI) |
+| 2021-04-13 | Council Meeting | [Transcript](2021/2021-04-13%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-04-13%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-04-13%20Council%20Meeting%20-%20Agenda.md) | 4 h 31 min | 21 | [YouTube](https://www.youtube.com/watch?v=MF37PZfMD9I) |
+| 2021-03-23 | Council Meeting | [Transcript](2021/2021-03-23%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-03-23%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-03-23%20Council%20Meeting%20-%20Agenda.md) | 3 h 21 min | 9 | [YouTube](https://www.youtube.com/watch?v=dhwxFlN70jI) |
+| 2021-03-09 | Council Meeting | [Transcript](2021/2021-03-09%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-03-09%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-03-09%20Council%20Meeting%20-%20Agenda.md) | 2 h 09 min | 14 | [YouTube](https://www.youtube.com/watch?v=BTiRo3FQWkI) |
+| 2021-02-23 | Council Meeting | [Transcript](2021/2021-02-23%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-02-23%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-02-23%20Council%20Meeting%20-%20Agenda.md) | 2 h 21 min | 18 | [YouTube](https://www.youtube.com/watch?v=d9o3m9PWBQA) |
+| 2021-02-09 | Council Meeting | [Transcript](2021/2021-02-09%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-02-09%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-02-09%20Council%20Meeting%20-%20Agenda.md) | 2 h 11 min | 8 | [YouTube](https://www.youtube.com/watch?v=9xz-P3BpQz4) |
+| 2021-01-26 | Council Meeting | [Transcript](2021/2021-01-26%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-01-26%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-01-26%20Council%20Meeting%20-%20Agenda.md) | 3 h 34 min | 7 | [YouTube](https://www.youtube.com/watch?v=mRnn1CoO3EQ) |
+| 2021-01-19 | Special Council Meeting | [Transcript](2021/2021-01-19%20Special%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-01-19%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-01-19%20Council%20Meeting%20-%20Agenda.md) | 0 h 11 min | 0 | [YouTube](https://www.youtube.com/watch?v=UiV-CM1mHTo) |
+| 2021-01-04 | Council Meeting | [Transcript](2021/2021-01-04%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2021/2021-01-04%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2021/2021-01-04%20Council%20Meeting%20-%20Agenda.md) | 0 h 53 min | 4 | [YouTube](https://www.youtube.com/watch?v=nB7wiMfxAwg) |
+| 2020-12-14 | Council Meeting | [Transcript](2020/2020-12-14%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-12-14%20Council%20Meeting%20-%20Minutes.md) | 2 h 04 min | 2 | [YouTube](https://www.youtube.com/watch?v=zu_9MYrNG9I) |
+| 2020-11-16 | Council Meeting | [Transcript](2020/2020-11-16%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-11-16%20Council%20Meeting%20-%20Minutes.md) | 2 h 53 min | 2 | [YouTube](https://www.youtube.com/watch?v=TbmZxmtRld8) |
+| 2020-10-19 | Council Meeting 10 | [Transcript](2020/2020-10-19%20Council%20Meeting%2010%20-%20Transcript.md) |  | 1 h 32 min | 1 | [YouTube](https://www.youtube.com/watch?v=8b9HCPVLIvw) |
 | 2020-10-19 | Council Meeting |  | [Minutes](2020/2020-10-19%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-10-05 | Council Meeting |  | [Minutes](2020/2020-10-05%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-09-21 | Council Meeting |  | [Minutes](2020/2020-09-21%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
+| 2020-10-05 | Council Meeting | [Transcript](2020/2020-10-05%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-10-05%20Council%20Meeting%20-%20Minutes.md) | 1 h 38 min | 1 | [YouTube](https://www.youtube.com/watch?v=jsJbqW24y_w) |
+| 2020-09-21 | Council Meeting | [Transcript](2020/2020-09-21%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-09-21%20Council%20Meeting%20-%20Minutes.md) | 3 h 41 min | 4 | [YouTube](https://www.youtube.com/watch?v=icSZYtynVWg) |
 | 2020-09-09 | Special Council Meeting |  | [Minutes](2020/2020-09-09%20Special%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-08-10 | Council Meeting |  | [Minutes](2020/2020-08-10%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-07-20 | Council Meeting |  | [Minutes](2020/2020-07-20%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-06-15 | Council Meeting |  | [Minutes](2020/2020-06-15%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-05-04 | Council Meeting |  | [Minutes](2020/2020-05-04%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-04-20 | Council Meeting |  | [Minutes](2020/2020-04-20%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-03-16 | Council Meeting |  | [Minutes](2020/2020-03-16%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-03-02 | Council Meeting |  | [Minutes](2020/2020-03-02%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-02-10 | Council Meeting |  | [Minutes](2020/2020-02-10%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-01-13 | Council Meeting |  | [Minutes](2020/2020-01-13%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-01-01 | Council Meeting |  | [Minutes](2020/2020-01-01%20Council%20Meeting%20-%20Minutes.md) |  |  |  |
+| 2020-08-10 | Council Meeting | [Transcript](2020/2020-08-10%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-08-10%20Council%20Meeting%20-%20Minutes.md) | 2 h 17 min | 3 | [YouTube](https://www.youtube.com/watch?v=iLq8pZ75BEA) |
+| 2020-07-20 | Council Meeting | [Transcript](2020/2020-07-20%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-07-20%20Council%20Meeting%20-%20Minutes.md) | 2 h 59 min | 6 | [YouTube](https://www.youtube.com/watch?v=YyZYWbHF0Qw) |
+| 2020-06-15 | Council Meeting | [Transcript](2020/2020-06-15%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-06-15%20Council%20Meeting%20-%20Minutes.md) | 2 h 48 min | 2 | [YouTube](https://www.youtube.com/watch?v=zwNggasHvOI) |
+| 2020-05-04 | Council Meeting | [Transcript](2020/2020-05-04%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-05-04%20Council%20Meeting%20-%20Minutes.md) | 3 h 03 min | 5 | [YouTube](https://www.youtube.com/watch?v=PUGk_Gx4i6A) |
+| 2020-04-20 | Council Meeting | [Transcript](2020/2020-04-20%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-04-20%20Council%20Meeting%20-%20Minutes.md) | 1 h 28 min | 0 | [YouTube](https://www.youtube.com/watch?v=3C5bI1I08ug) |
+| 2020-03-16 | Council Meeting | [Transcript](2020/2020-03-16%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-03-16%20Council%20Meeting%20-%20Minutes.md) | 3 h 25 min | 3 | [YouTube](https://www.youtube.com/watch?v=GA29uYLuZn4) |
+| 2020-03-02 | Council Meeting | [Transcript](2020/2020-03-02%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-03-02%20Council%20Meeting%20-%20Minutes.md) | 3 h 20 min | 30 | [YouTube](https://www.youtube.com/watch?v=OvLeA3il1Lg) |
+| 2020-02-10 | Council Meeting | [Transcript](2020/2020-02-10%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-02-10%20Council%20Meeting%20-%20Minutes.md) | 4 h 05 min | 30 | [YouTube](https://www.youtube.com/watch?v=OqJZtCeXRsQ) |
+| 2020-01-13 | Council Meeting | [Transcript](2020/2020-01-13%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-01-13%20Council%20Meeting%20-%20Minutes.md) | 3 h 18 min | 11 | [YouTube](https://www.youtube.com/watch?v=MAiAbz0jZSs) |
+| 2020-01-01 | Council Meeting | [Transcript](2020/2020-01-01%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2020/2020-01-01%20Council%20Meeting%20-%20Minutes.md) | 0 h 44 min | 0 | [YouTube](https://www.youtube.com/watch?v=hkxhvxQMfeg) |

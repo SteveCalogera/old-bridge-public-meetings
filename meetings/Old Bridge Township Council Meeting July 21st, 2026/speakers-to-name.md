@@ -167,7 +167,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 2.8 min of speech, 1 paragraphs, first at 01:59:58. Name source: names.json.
 
 - just before, Speaker 57: "…ue will be quite high? That's it. I know you can't answer me, but I'm sure we're all thinking the same thing. Thank you."
-  - **[01:59:58]** "Greg Clemish: Good evening, Mayor, Council President, and members of the Township Council. My name is Greg Clemish, resident of Old Bridge. Thank you for allowing me the opportunity to speak. I'm here because I am deeply concerned about the safety of everyone who lives on or travels along Gordon Roa"
+  - **[01:59:58]** "Good evening, Mayor, Council President, and members of the Township Council. My name is Greg Clemish, resident of Old Bridge. Thank you for allowing me the opportunity to speak. I'm here because I am deeply concerned about the safety of everyone who lives on or travels along Gordon Road. The posted "
 
 ## Speaker 63: Councilman Kiran Desai
 2.3 min of speech, 1 paragraphs, first at 02:25:04. Name source: names.json.
@@ -340,7 +340,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 ## Speaker 27: Unidentified
 0.0 min of speech, 1 paragraphs, first at 00:39:30. Name source: names.json.
 
-- just before, Speaker 5: "…Female Speaker: Make sure you write your name on the list over there, please."
+- just before, Speaker 5: "…Make sure you write your name on the list over there, please."
   - **[00:39:30]** "I'm here with the Board of Trustees Meeting. I'm here with the Board of Trustees Meeting. I'm here with the Board of Trustees Meeting. And I'm here with the Board of Trustees Meeting."
 
 ## Speaker 44: Unidentified

@@ -9,7 +9,7 @@ No speech from 01:36:20 to 01:46:03 (for example, a closed executive session).
 
 **Officials and others**, ordered by how much they spoke:
 - Zoning Board Chairman James Sullivan (4,247 words)
-- Jacqueline Floor, applicant's engineer (3,097 words)
+- Jacqueline Floor, applicant's engineer (3,095 words)
 - Peter Clauser, applicant's attorney (3,023 words)
 - Township Planner (Veena) (2,338 words)
 - Lawrence Sachs, applicant's attorney (1,715 words)
@@ -274,7 +274,7 @@ No speech from 01:36:20 to 01:46:03 (for example, a closed executive session).
 
 **[01:04:53](https://youtu.be/R8C7zOs1WBw?t=3893) Zoning Board Chairman James Sullivan:** get to the see if the board has any questions professionals are done board members I started my left any questions for the engineer not at this point okay how close is the dumpster going to be to the
 
-**[01:05:13](https://youtu.be/R8C7zOs1WBw?t=3913) Jacqueline Floor, applicant's engineer:** property line in the back give me one second I can scale that Female Speaker: At its closest point, it scales at 12 feet at the closest point. You see how it's angled? I took it from the closest. Thank you.
+**[01:05:13](https://youtu.be/R8C7zOs1WBw?t=3913) Jacqueline Floor, applicant's engineer:** property line in the back give me one second I can scale that At its closest point, it scales at 12 feet at the closest point. You see how it's angled? I took it from the closest. Thank you.
 
 **[01:06:07](https://youtu.be/R8C7zOs1WBw?t=3967) Zoning Board Member Leon Scogno:** Mr. Skognoff, go ahead. Yes, I did have a question. Regarding the facade of the apartments, have you mentioned anything about that? Because it seemed to be outdated to me.
 

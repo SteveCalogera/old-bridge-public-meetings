@@ -164,8 +164,8 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 ## Speaker 48: Unidentified
 0.2 min of speech, 1 paragraphs, first at 02:03:32. Name source: names.json.
 
-- just before, Speaker 1: "…airman Lauer: Good evening. Thank you. Chairman Lauer: Okay. Looking for a motion to adjourn. Chairman Lauer: I'll move."
-  - **[02:03:32]** "Chairman Lauer: Second. Chairman Lauer: Second. Chairman Lauer: All in favor? Chairman Lauer: Aye. Chairman Lauer: All in favor? Chairman Lauer: Aye."
+- just before, Speaker 1: "…Good evening. Thank you. Okay. Looking for a motion to adjourn. I'll move."
+  - **[02:03:32]** "Second. Second. All in favor? Aye. All in favor? Aye."
 
 ## Speaker 47: Unidentified
 0.1 min of speech, 1 paragraphs, first at 02:03:01. Name source: names.json.
@@ -212,8 +212,8 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 ## Speaker 49: Unidentified
 0.0 min of speech, 1 paragraphs, first at 02:03:38. Name source: names.json.
 
-- just before, Speaker 48: "…man Lauer: Second. Chairman Lauer: All in favor? Chairman Lauer: Aye. Chairman Lauer: All in favor? Chairman Lauer: Aye."
-  - **[02:03:38]** "Chairman Lauer: Aye. Chairman Lauer: It's whatever. Chairman Lauer: Thank you. Chairman Lauer: Okay, looking for a motion to adjourn."
+- just before, Speaker 48: "…Second. Second. All in favor? Aye. All in favor? Aye."
+  - **[02:03:38]** "Aye. It's whatever. Thank you. Okay, looking for a motion to adjourn."
 
 ## Speaker 22: Unidentified
 0.0 min of speech, 1 paragraphs, first at 00:57:50. Name source: names.json.

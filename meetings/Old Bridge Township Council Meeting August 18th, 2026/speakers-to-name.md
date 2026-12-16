@@ -279,7 +279,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 0.6 min of speech, 1 paragraphs, first at 02:43:01. Name source: names.json.
 
 - just before, Speaker 88: "…have can be answered if you need to bring in that person and other expertise we will be gladly Appreciate it. Thank you."
-  - **[02:43:01]** "Female Speaker: Quickly, do I have to sign my name, or can I state my name? I'm not comfortable signing my name. Oh, okay, Theresa Burns, I did want to say that I know that the Board of Ed was brought up and I just wanted to say there was a meeting tonight there, so it can be difficult to make both "
+  - **[02:43:01]** "Quickly, do I have to sign my name, or can I state my name? I'm not comfortable signing my name. Oh, okay, Theresa Burns, I did want to say that I know that the Board of Ed was brought up and I just wanted to say there was a meeting tonight there, so it can be difficult to make both meetings. I don'"
 
 ## Speaker 33: Sergeant Brian Brady (honoree)
 0.3 min of speech, 5 paragraphs, first at 00:18:47. Name source: names.json.

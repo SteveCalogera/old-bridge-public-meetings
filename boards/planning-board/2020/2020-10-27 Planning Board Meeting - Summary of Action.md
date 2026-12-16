@@ -1,6 +1,7 @@
 # Planning Board: Summary of Action, Planning Board Meeting of 2020-10-27
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a9795170-11fd-42e6-9cba-bcc83e30141a/2020-10-27__planning_board_summary_of_action.pdf?disposition=inline) (1 pages)
+- **Video transcript of this meeting:** [2020-10-27 Planning Board Meeting - Transcript](2020-10-27%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

@@ -99,7 +99,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Council Meeting
 3.9 min of speech, 3 paragraphs, first at 00:06:55. Name source: names.json.
 
 - just before, Speaker 1: "… and promotions and the swearing in of a police officer. So I will turn it over to our Chief Tom Montagna and our mayor."
-  - **[00:06:55]** "Mayor Walker: Good evening, Mayor Walker, council members, and the residents of Oldbridge. It is my pleasure tonight to introduce several members of the Old Bridge Police Department who have recently joined our department, as well as three officers who were recently promoted. On September 1st, we pr"
+  - **[00:06:55]** "Good evening, Mayor Walker, council members, and the residents of Oldbridge. It is my pleasure tonight to introduce several members of the Old Bridge Police Department who have recently joined our department, as well as three officers who were recently promoted. On September 1st, we promoted three m"
 - just before, Speaker 13: "…my ability. To the best of my ability. So help me God. So help me God."
   - **[00:16:19]** "I'd like to once again congratulate all our newly promoted officers, welcome all our new new officers and wish each of you the very best as you begin these new chapters in your career. We're proud to have you all as members of the Old Bridge Police Department. Congratulations, stay safe, and welcome"
 - just before, Speaker 9: "…Thank you, buddy. Thank you."

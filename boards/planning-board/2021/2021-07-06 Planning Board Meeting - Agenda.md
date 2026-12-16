@@ -1,6 +1,7 @@
 # Planning Board: Agenda, Planning Board Meeting of 2021-07-06
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/896271c0-b3eb-4b48-a792-5e77918538bc/2021-07-06_Planning_Board_Meeting_Agenda.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2021-07-06 Planning Board Meeting - Transcript](2021-07-06%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

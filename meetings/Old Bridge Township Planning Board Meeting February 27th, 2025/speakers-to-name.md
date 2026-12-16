@@ -65,7 +65,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Planning Board 
 - just before, Speaker 53: "… site plan dated September 5, 23, attached to the consent order entered on September 6, September 3, I should say, 2024."
   - **[02:29:34]** "Yep. Is that it? That's the concept prepared by Minow and Wasco Architects. As you can see, I hope you can tell that the access point remains the same, again, straight across of the Garden State Parkway ramp, but the angle somewhat of the entire site plan somewhat changed from straight down to like "
 
-## Speaker 13: Shree Kotdawala, applicant's engineer
+## Speaker 13: Shrinath Kotdawala, applicant's engineer
 9.4 min of speech, 12 paragraphs, first at 00:24:27. Name source: names.json.
 
 - just before, Speaker 3: "… did you get it from the internet you know just to you know to give some foundation for the document yeah these maps are"

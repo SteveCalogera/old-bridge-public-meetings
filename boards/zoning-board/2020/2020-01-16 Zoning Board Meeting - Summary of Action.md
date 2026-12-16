@@ -1,6 +1,7 @@
 # Zoning Board of Adjustment: Summary of Action, Zoning Board Meeting of 2020-01-16
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/4ca0452f-b931-4d46-a53a-2ada61248e11/01_16_2020__zoning_board_Summary_of_Action__RE.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2020-01-16 Zoning Meeting - Transcript](2020-01-16%20Zoning%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

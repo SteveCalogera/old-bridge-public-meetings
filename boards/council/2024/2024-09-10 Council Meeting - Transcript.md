@@ -12,7 +12,7 @@
 - Business Administrator (Anna) (1,052 words)
 - Council Vice President Dr. Anita Greenberg-Belli (746 words)
 - Mayor Debbie Walker (699 words)
-- Police Chief Montagna (534 words)
+- Police Chief Montagna (532 words)
 - Councilman Erik DePalma (419 words)
 - Councilwoman Jill DeCaro (271 words)
 - Councilman Kevin Garcia (225 words)
@@ -74,7 +74,7 @@
 
 **[00:16:02](https://youtu.be/_bDtnOYJFj0?t=962) Mayor Debbie Walker:** Good evening. Tonight I'm with Chief Montagna and we're so proud to have another Another officer joined the Old Bridge Police Department, John Roble. We're continuing to grow our police department, keep Old Bridge safe. Chief Montague, take it over.
 
-**[00:16:24](https://youtu.be/_bDtnOYJFj0?t=984) Police Chief Montagna:** Chief Montague: Thank you, there we go, I got it. As Chief of Police, let me begin by saying that I am extremely proud of the men and women of our department who serve and protect our residents and our community each and every day. I am especially honored when given the opportunity to enhance the department with new police officers. Tonight is one of those times. At this time, I would like to take a moment and tell you a little bit about John Robles' background. John comes to us from Long Hill Police Department, where he was an officer for five years. While with the Long Hill Police Department, he served as a patrol officer and a firearms instructor. He's a graduate of the Mercer County Police Academy and holds a bachelor's of science degree majoring in criminal justice from West Chester University. I'm pleased to present the newest member of the Obrich Township Police Department, John Robert Roble.
+**[00:16:24](https://youtu.be/_bDtnOYJFj0?t=984) Police Chief Montagna:** Thank you, there we go, I got it. As Chief of Police, let me begin by saying that I am extremely proud of the men and women of our department who serve and protect our residents and our community each and every day. I am especially honored when given the opportunity to enhance the department with new police officers. Tonight is one of those times. At this time, I would like to take a moment and tell you a little bit about John Robles' background. John comes to us from Long Hill Police Department, where he was an officer for five years. While with the Long Hill Police Department, he served as a patrol officer and a firearms instructor. He's a graduate of the Mercer County Police Academy and holds a bachelor's of science degree majoring in criminal justice from West Chester University. I'm pleased to present the newest member of the Obrich Township Police Department, John Robert Roble.
 
 **[00:17:36](https://youtu.be/_bDtnOYJFj0?t=1056) Mayor Debbie Walker:** Who's going to hold the Bible for? Do you want to hold your family up? Who's going to hold the Bible?
 

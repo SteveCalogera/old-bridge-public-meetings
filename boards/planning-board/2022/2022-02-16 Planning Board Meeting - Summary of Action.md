@@ -1,6 +1,7 @@
 # Planning Board: Summary of Action, Planning Board Meeting of 2022-02-16
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e7a697c6-5722-4a2d-ad6a-d8680f742f5f/2022-02-16_PB_Summary_of_Action.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2022-02-16 Planning Board Special Meeting - Transcript](2022-02-16%20Planning%20Board%20Special%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

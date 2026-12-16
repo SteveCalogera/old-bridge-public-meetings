@@ -12,8 +12,8 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Township Special Zoning 
   - **[00:08:08]** "No, you have it written correctly. But it's pronounced Niall? It sure is. Okay. Go ahead, sir. Thank you, Mr. Chairman. law firm of Archer and Griner for the applicant and for MCLOC. The applicant is a solar installer, solar developer, and has partnered with the with Hackensack Meridian Health, the "
 - just before, Speaker 20: "…ducing at the optimum level. So we have remote monitoring. We have a on-site staff who can take care of everything also."
   - **[00:43:40]** "In terms of the structural and mounting approach, obviously, you know, safety of construction here is important, not just to the hospital, but also to the township. Some of the board members may not be aware. The process for review for a healthcare facility is different than the process for a regula"
-- just before, Speaker 2: "… public portion, Councillor? Mayor Redekop: That's correct, Mr. Chairman. Mayor Redekop: All right. Final comments, sir?"
-  - **[01:12:48]** "Mayor Redekop: No, I think we've tried to answer all of your questions. We did submit a response to the environmental resolutions letter. We always view those response letters as continuing discussion. If your professionals have any questions or want to make any further revisions, we are easy to fin"
+- just before, Speaker 2: "…eam. So I'm going to close the public portion, Councillor? That's correct, Mr. Chairman. All right. Final comments, sir?"
+  - **[01:12:48]** "No, I think we've tried to answer all of your questions. We did submit a response to the environmental resolutions letter. We always view those response letters as continuing discussion. If your professionals have any questions or want to make any further revisions, we are easy to find and will coop"
 
 ## Speaker 20: Brandon Cole (applicant)
 11.8 min of speech, 19 paragraphs, first at 00:39:39. Name source: names.json.

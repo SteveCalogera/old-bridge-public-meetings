@@ -7,7 +7,7 @@
 ## Speakers
 
 **Officials and others**, ordered by how much they spoke:
-- Peter Clauser, applicant's attorney (3,564 words)
+- Peter Clauser, applicant's attorney (3,560 words)
 - Frank Miskovich, applicant's traffic engineer (2,170 words)
 - Township Planner (Veena) (1,797 words)
 - Board Engineer Rakesh Darji (1,781 words)
@@ -15,8 +15,8 @@
 - Gary Segal, applicant's architect (1,273 words)
 - Richard Tisdale (applicant) (747 words)
 - Planning Board Attorney Joseph Sordillo (682 words)
-- Planning Board Chairman Edward Lauer (663 words)
 - Allison Coffin, applicant's planner (658 words)
+- Planning Board Chairman Edward Lauer (657 words)
 - Councilman Erik DePalma (613 words)
 - Planning Board Member Daniel Renna (388 words)
 - Recording Secretary Maureen Porcelli (276 words)
@@ -466,8 +466,8 @@
 
 **[02:03:08](https://youtu.be/_hb64qWeGdk?t=7388) Recording Secretary Maureen Porcelli:** best. Yes. Mr. Renna? Yes. Mr. Petty? Yes. Ms. Micella? Yes. Mr. McIsaac? Yes. Mr. Brennan? Yes. Mr. Ferrara? Yes. Chairman Lauer.
 
-**[02:03:21](https://youtu.be/_hb64qWeGdk?t=7401) Peter Clauser, applicant's attorney:** Chairman Lauer: Yes. Chairman Lauer: Thank you very much, everyone. Have a lovely evening.
+**[02:03:21](https://youtu.be/_hb64qWeGdk?t=7401) Peter Clauser, applicant's attorney:** Yes. Thank you very much, everyone. Have a lovely evening.
 
-**[02:03:25](https://youtu.be/_hb64qWeGdk?t=7405) Planning Board Chairman Edward Lauer:** Chairman Lauer: Good evening. Thank you. Chairman Lauer: Okay. Looking for a motion to adjourn. Chairman Lauer: I'll move.
+**[02:03:25](https://youtu.be/_hb64qWeGdk?t=7405) Planning Board Chairman Edward Lauer:** Good evening. Thank you. Okay. Looking for a motion to adjourn. I'll move.
 
-**[02:03:32](https://youtu.be/_hb64qWeGdk?t=7412) Unidentified:** Chairman Lauer: Second. Chairman Lauer: Second. Chairman Lauer: All in favor? Chairman Lauer: Aye. Chairman Lauer: All in favor? Chairman Lauer: Aye. Chairman Lauer: Aye. Chairman Lauer: It's whatever. Chairman Lauer: Thank you. Chairman Lauer: Okay, looking for a motion to adjourn.
+**[02:03:32](https://youtu.be/_hb64qWeGdk?t=7412) Unidentified:** Second. Second. All in favor? Aye. All in favor? Aye. Aye. It's whatever. Thank you. Okay, looking for a motion to adjourn.

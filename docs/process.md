@@ -18,6 +18,7 @@ Steve says a board and a time frame ("do the Zoning Board for 2025", "add the Li
   - Dates can be `2025`, `2025-03`, `2025-03-15` or `now`.
   - For "catch up", use the day after the newest meeting already in `boards/<folder>/` (see its README), through `now`.
 - Meetings already transcribed are skipped automatically later.
+- Videos with no date in their title (common for 2020–2022 Zoom meetings) are skipped unless listed in `config/video-dates.tsv`. To add them: get each video's upload date (`yt-dlp --skip-download --print "%(upload_date)s|%(id)s|%(title)s" <url>`), match it to the board's meeting date in `boards/<board>/<year>/` (the township usually uploads the next day), and add a row with a library title that contains the date. Mark a second upload of the same meeting `skip`.
 - Tell Steve:
   - how many meetings and hours of video;
   - when it will finish: about 10 minutes of processing per hour of video;
