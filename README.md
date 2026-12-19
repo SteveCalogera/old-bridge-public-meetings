@@ -38,20 +38,24 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 ## Meetings
 
 <!-- meetings:start -->
-930 meetings across 11 boards.
+1336 meetings across 15 boards.
 
 | Board | Meetings | From | To | Transcripts | Minutes | Other records | |
 |---|---|---|---|---|---|---|---|
-| **Township Council** | 145 | 2020-01-01 | 2026-12-15 | 134 | 133 | 144 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
+| **Township Council** | 145 | 2020-01-01 | 2026-12-15 | 134 | 134 | 145 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
 | **Planning Board** | 154 | 2016-01-05 | 2026-12-10 | 85 | 73 | 281 | [Open](boards/planning-board/README.md) · [Applications](boards/planning-board/applications.md) |
-| **Zoning Board of Adjustment** | 230 | 2016-01-07 | 2026-12-17 | 130 | 97 | 397 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
-| **Library Board** | 136 | 2015-02-10 | 2026-12-09 | 0 | 129 | 126 | [Open](boards/library-board/README.md) |
-| **Environmental Commission** | 72 | 2016-01-06 | 2026-12-02 | 0 | 51 | 69 | [Open](boards/environmental-commission/README.md) |
+| **Zoning Board of Adjustment** | 230 | 2016-01-07 | 2026-12-17 | 131 | 99 | 398 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
+| **Library Board** | 137 | 2015-02-10 | 2026-12-09 | 0 | 130 | 126 | [Open](boards/library-board/README.md) |
+| **Board of Education** | 159 | 2020-01-07 | 2026-11-17 | 0 | 159 | 0 | [Open](boards/board-of-education/README.md) |
+| **Environmental Commission** | 73 | 2016-01-06 | 2026-12-02 | 0 | 51 | 70 | [Open](boards/environmental-commission/README.md) |
 | **Ethics Board** | 17 | 2022-08-04 | 2026-04-09 | 0 | 5 | 13 | [Open](boards/ethics-board/README.md) |
+| **Fire District 2** | 86 | 2020-01-07 | 2026-12-01 | 0 | 85 | 27 | [Open](boards/fire-district-2/README.md) |
+| **Fire District 3** | 70 | 2020-01-15 | 2026-02-18 | 0 | 63 | 66 | [Open](boards/fire-district-3/README.md) |
 | **Human Relations Council** | 3 | 2021-01-20 | 2021-03-10 | 0 | 2 | 3 | [Open](boards/human-relations-council/README.md) |
-| **Open Space Committee** | 18 | 2023-04-05 | 2026-12-02 | 0 | 7 | 18 | [Open](boards/open-space-committee/README.md) |
+| **Municipal Utilities Authority** | 88 | 2020-01-15 | 2026-11-16 | 0 | 74 | 58 | [Open](boards/municipal-utilities-authority/README.md) |
+| **Open Space Committee** | 18 | 2023-04-05 | 2026-12-02 | 0 | 10 | 18 | [Open](boards/open-space-committee/README.md) |
 | **Recreation Advisory Board** | 7 | 2016-01-28 | 2017-11-29 | 0 | 7 | 0 | [Open](boards/recreation-advisory-board/README.md) |
-| **Redevelopment Agency** | 112 | 2016-02-03 | 2026-10-22 | 0 | 110 | 104 | [Open](boards/redevelopment-agency/README.md) |
+| **Redevelopment Agency** | 113 | 2016-02-03 | 2026-12-17 | 0 | 110 | 105 | [Open](boards/redevelopment-agency/README.md) |
 | **Shade Tree Commission** | 36 | 2015-12-16 | 2026-01-28 | 0 | 29 | 17 | [Open](boards/shade-tree-commission/README.md) |
 <!-- meetings:end -->
 

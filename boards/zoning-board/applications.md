@@ -7,6 +7,11 @@ Mentioned at 1 meeting.
 
 - **2026-12-03** [Zoning Board Meeting](2026/2026-12-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:51:19](https://youtu.be/li4ZdShmke8?t=3079), Zoning Board Chairman James Sullivan: "…ing on February 4, 2027. There will be further notice on that as well. Finally, 29-2026Z, Rixmoor Old Bridge, LLC, that's 1030 U.S. 9, that's major preliminary and final site plan with D variants. Applicant p…"
 
+## #23-2026Z
+Mentioned at 1 meeting.
+
+- **2026-12-17** [Zoning Board Meeting](2026/2026-12-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:09:25](https://youtu.be/xABX7N0ADIw?t=565) (+1 more mention), Zoning Board Chairman James Sullivan: "…cca Holdings one, if you have an agenda in your hands, is not on. We'll move to 23-2026Z, Isaac Tendierro. That's R7 zone, block 26036, lot 17. Physical location is 44 2nd Street here in Old Bridge. Applicant…"
+
 ## #21-2026Z
 Mentioned at 2 meetings.
 

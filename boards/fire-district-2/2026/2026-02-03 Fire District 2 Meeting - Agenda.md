@@ -1,0 +1,46 @@
+# Old Bridge Fire District 2: Agenda, Fire District 2 Meeting of 2026-02-03
+
+- **Official document:** [PDF on Fire District 2's website](https://www.njfiredistricts.org/oldbridgefiredistrict2/Documents.aspx#February_3_2026_Agenda.pdf) (2 pages): open the list page and pick this meeting's file
+- **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
+- This is Fire District 2's record, converted to text unchanged.
+
+## Page 1 (text recognition)
+
+BOARD OF FIRE COMMISSIONERS
+FIRE DISTRICT #2
+TOWNSHIP OF OLD BRIDGE
+FEBRUARY 3,2026
+MEETING AGENDA
+OPENING:
+This meeting is being conducted in accordance with the provision of the Open Public Meetings Act. Notice of its
+time, date and place was published in the Home News Tribune, Asbury Park Press, and posted at the Old Bridge
+Library and the Municipal Building through the Township Clerk.
+CALL TO ORDER
+PLEDGE OF ALLEGIANCE
+ROLL CALL
+APPROVAL OF MINUTES
+CORRESPONDENCE
+CHIEF'S REPORT
+PRESIDENT'S REPORT
+FIRE OFFICIAL'S REPORT
+LIEUTENANT'S REPORT
+COMMITTEE REPORTS
+OLD BUSINESS
+1. FIREARMS POLICY. (SK)
+2. OPTICOM. (SK)
+3. ELECTION. (SK)
+4. PUBLIC NOTICES CHANGES. (SK)
+NEW BUSINESS
+1. RESOLUTION #2026-3 AUTHORIZATION FOR DISPOSAL OF SURPLUS EQUIPMENT.
+BILLS TO BE PAID
+PURCHASE ORDERS
+
+## Page 2 (text recognition)
+
+FINANCIAL REPORT
+OPEN TO THE PUBLIC
+EXECUTIVE SESSION
+ADJOURNMENT
+Original Signature & Certification of above
+By, Board Secretary
+February 3, 2026
