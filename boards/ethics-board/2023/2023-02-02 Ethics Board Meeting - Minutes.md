@@ -43,6 +43,7 @@ WHEREAS, the Township of Old Bridge requires the services of legal counsel for t
 representation of the Township's Ethics Board for the calendar year 2023; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Proposal for
 purposes of selecting legal counsel for the Township's Ethics Board and awarding a professional service
+contract for 2023; and
 WHEREAS, the Township received two (2) proposals and opened same on November 29, 2022;
 and
 WHEREAS, Christopher J. Dasti, Esq. of the Firm Dasti & Associates, submitted a proposal and
@@ -51,9 +52,9 @@ WHEREAS, Christopher J. Dasti, Esq. has received the recommendation of the Fair 
 Process Review Committee pursuant to the Fair and Open Process
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey as follows:
-BUDGET YEAR
-2967
-$3,000.00
+BUDGET YEAR  2023
+CERT NO.  2967
+AMOUNT (NOT TO EXCEED)  $3,000.00
 1. The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
@@ -67,6 +68,7 @@ Formal execution of a contract prepared by the Director of Law which is signed b
 Township Clerk.
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the Vendor with signing the mandatory affirmative action language required by
+law.
 Ethics Board Meeting February 2,2023  Page 1 of 2
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/54312966-fbe9-4982-9e89-fea1279b9399/Ethics_Board_Minutes_2-02-2023_Signed.pdf?disposition=inline#page=2) (text recognition)
@@ -92,13 +94,19 @@ Abstentions:
 OPEN SESSION
 Township Clerk/ Ethics Board Secretary administratively dismissed complaint number 2023-01. All
 named Local Government Officers, complied with all the local Finance Boards financial disclosure
+procedures.
 Complaint number 2023-02 was discussed and determined that there was No Cause.
 Therefore, complaint number 2023-2 was dismissed.
 On a motion by board member Sweet, seconded by Board member Deniz with everyone
 present in favor, for complaint# 2023-02 was dismissed.
+Roll Call Vote
 Ayes: Board Members Deniz, Novo, Sweet, Wilkinson, Olivera and Chairman Regan
+Nays:
+Abstentions:
+ADJOURNMENT
 On a motion by Board Member Sweet, seconded by Board Member Deniz, with everyone present in
 favor, the meeting was adjourned at 8:30pm.
+Roll Call:
 Ayes: Board Members Deniz, Novo, Sweet, Wilkinson, Olivera and Chairman Regan
 Nays:
 Abstentions:

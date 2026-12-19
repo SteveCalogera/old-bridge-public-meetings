@@ -49,6 +49,7 @@ Nicole Shapiro, Township Engineer, stated a request that came from Vision Old Br
 developer for the release of the performance guarantees associated with an application in front of the Old
 Bridge Township's Zoning Board. The application is called Vision Old Bridge III, LLC. The project
 included a four-story mixed-use building that houses an assisted living facility as well as independent
+living.
 Peter Klouser, Attorney for the applicant Vision Old Bridge III, stated that he reviewed the report and
 heard what Ms. Shapiro, Township Engineer, had to say with regard to the release of the performance
 guarantee and does agree with the two conditions with regard to the posting of the maintenance
@@ -60,6 +61,7 @@ Performance Guarantee, Vision Old Bridge III, Block 8002 Lot 13, 105 Old Matawan
 Application #31-2019Z.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
@@ -93,6 +95,7 @@ Consumption Liquor License# 1209-33-005 from Grillestone, LLC to Elizabeths NJ, 
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
 On a motion by Councilman DePalma, seconded by Council Vice President Dr. Greenberg-Belli
@@ -349,15 +352,18 @@ Nays: None
 Abstentions: None
 Absent from Dias: None
 Councilwoman DeCaro wanted to know if this was a pilot agreement and wanted to know the anticipated
+revenue.
 Mark Roselli, Township Attorney, stated that there is a certain way an analysis is done and that the
 township retains a consultant and advisors who help negotiate the service charge and that is the payment
 in lieu of taxes.
 Councilman DePalma wanted to make the residents aware that financial agreements are not tax
+abatements.
 Seeing no one else from the public or council wishing to be heard, the public hearing was closed.
 On a motion by Councilman Accettulli, seconded by Council Vice President Dr. Greenberg-Belli,
 with everyone present in favor, the public comment portion was closed
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 On a motion by Councilman Accettulli, seconded by Vice President Dr. Greenberg-Belli, with
@@ -445,14 +451,17 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, the public comment portion was closed
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 with everyone present in favor, Ordinance No. 25-24 entitled, Ordinance Amending Chapter 108 of
 the Code of the Township of Old Bridge Entitled "Construction Codes, Uniform" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 25-25
@@ -466,11 +475,12 @@ SECTION 2. ORDINANCE
 BE IT ORDAINED that Chapter 108 of the Code of the Township of Old Bridge, be and is hereby
 amended as follows (additions are bolded and underlined; deletions have a strikethrough):
 § 108-1 to § 108-9  No changes.
-Waiver of enforcing agency fees for other purposes.
+§ 108-10  Waiver of enforcing agency fees for other purposes.
 Pursuant to the State of New Jersey Uniform Construction Code, N.J.S.A. 52:27D-126b.
 notwithstanding the provisions section 3 of P.L. 1979, c. 121 (N.J.S.A. 53:27D-126a), or any
 standard adopted thereto to the contrary. there shall be a waiver of anv and all enforcing agency
 fees for construction contracted for or conducted by the Township of Old within its municipal
+boundaries.
 No county, municipality, or any agency or instrumentality thereof, including the Old
 Bridge Municipal Utilities Authority, shall be required to pay any municipal fee or charge in order
 to secure a construction permit for the erection or alteration of any public building or structure, or
@@ -535,18 +545,19 @@ tag on his collar, if such dog is off the premises of his owner or off the premi
 person keeping or harboring such dog. He shall take or cause to be taken into custody
 and impounded and disposed of any unattended female dog in season if such dog is off
 the premises of its owner or off the premises of any person keeping or harboring such
+dog.
 No change
 No dog taken into custody shall be released to the owner or for adoption without proof of
 a current license having been obtained as required by § 39-7. This applies to out-of-
 town dogs taken into custody in our town. The license from that town shall be
 provided as proof before release of dog to owner.
-Animal Control Officer.
+§39-16.  Animal Control Officer.
 The Township Administrator shall hire a person for a term not to extend beyond
 December 31 in the year in which such person was hired, who shall act as Animal
 Control Officer and whose duty it shall be to take into custody at any time all dogs found
 by them at large within the Township limits in violation of any of the provisions of this
 article. They shall receive such compensation as the Council shall fix by resolution.
-Operational control of animal shelter.
+§39-21.  Operational control of animal shelter.
 Operation and control of the animal shelter shall be vested in the Department of
 Health and Welfare of the Township of Old Bridge Old Bridge Township Police
 Department.
@@ -590,7 +601,7 @@ $225 including all medical expenses.
 Five months to one year old: $40 plus medical expenses
 (є b)  Over one year old: $30 plus medical expenses $175 including all medical
 expenses.
-Purebred dogs
+(2)  Purebred dogs
 (a)
 (b)  Five months to one year old: $90 plus medical expenses paid for animal.
 (G)  Over one year old: $80 plus medical expenses paid for animal.
@@ -662,7 +673,7 @@ charities to arrange for TNR if the resident is unable or unwilling to pay for t
 (4)  Once stray is spaved or neutered and has recovered it will be returned to its
 original location by Animal Control unless other factors need to be considered
 TNR Programs
-The Animal Shelter will work with programs that assist with the cost and
+(1)  The Animal Shelter will work with programs that assist with the cost and
 procedures for TNR concerning non-cat colony stravs.
 SECTION 3:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
@@ -717,7 +728,7 @@ the "Fair and Open" process:
 CME Associates  $52,599.00
 French & Parrello Associate  $58,144.00
 Remington & Vernick Engineers  $82,650.00
-No Response
+Alaimo  No Response
 WHEREAS, CME Associates Engineers located at 3141 Bordentown Avenue, Parlin, New Jersey
 08859 is a licensed New Jersey engineering firm which is recognized as capable and available to undertake
 WHEREAS, Nicole S. Shapiro, P.E., P.P., C.M.E., Township Engineer by Memorandum dated
@@ -737,9 +748,10 @@ copy of which is on file with the Township Engineer and Municipal Clerk
 2.  The award of the contract is contingent upon the issuance of the Certification of Availability
 of Funds #3194 (Capital) certifying the existence of a sufficient appropriation to fund the
 said contract.
-3.
+3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
+necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of this award
-4.
+4.  This contract is awarded without competitive bidding as a Professional Service under the
 provisions of the Local Public Contract Law N.J.S.A.40a:11-5(1)(A)(I) since the contract is
 for services performed by a person authorized by law to practice a recognized profession.
 Notice of a contract for Professional Services shall be published in the official newspaper
@@ -764,6 +776,7 @@ WHEREAS, the Township of Old Bridge wishes to purchase One (1) 2026 Ford Utility
 under State Contract #20-FLEET-01189 for the Township of Old Bridge Police Department; and
 WHEREAS, Winner Ford, having an address at 250 Haddonfield-Berlin Road, Cherry Hill, New
 Jersey 08034, has been awarded State Contract #20-FLEET-01189, for purposes of selling said vehicle;
+and
 WHEREAS, the Township of Old Bridge wishes to purchase one (1) vehicle from Winner Ford
 under State Contract #20-FLEET-01189, in the amount of $45,585.00 (Trust), in accordance with the written
 quotation received from Winner Ford on August 21, 2025, a copy of which is on file with the Finance
@@ -892,6 +905,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge has signed an amendment to the contract with the Old
 Bridge Board of Education for use of the Department of Public Works Garage Bays and an additional
 payment will be received in the amount of $19,800.00 for the Interlocal Agreement; and
@@ -921,12 +935,14 @@ Combined Council Meeting September 16, 2025,  Page 13 of 23
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/9fc50a4a-fdf5-44fb-989a-d3107e0e7bc4/September_16_2025_Signed_Regular_Meeting_Minut.pdf?disposition=inline#page=14) (text recognition)
 
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received an additional $5,000.00 for the 2025 Middlesex
 County Office on Aging Socialization/Recreation Grant and wishes to amend its CY 2025 Budget to include
 this additional amount as a revenue.
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2025 in the sum of $5,000.00 which is now available as a revenue
+from:
 2025 Middlesex County Office on Aging Socialization/Recreation Grant
 BE IT FURTHER RESOLVED that a like sum of $5,000.00 be and the same is hereby appropriated
 under the caption of:
@@ -946,6 +962,7 @@ Psychology, the fee to be paid for services rendered by the Contractor not to ex
 on the services specified in the Institute's proposal; and
 WHEREAS, Business Administrator, Anahita Feltz, is authorized by ordinance to enter into
 contracts pursuant to New Jersey law; and
+WHEREAS, The Institute for Forensic Psychology is a licensed New Jersey Institute for Forensic
 Psychology and is recognized as capable and available to undertake the aforesaid professional services;
 and
 WHEREAS, The Institute for Forensic Psychology, having an address at 5 Fir Court, Suite 2,
@@ -967,6 +984,8 @@ Availability of Funds# 3191 has been received for this contract assuring that th
 sufficient funds in the appropriation(s) to fund the purchases anticipated in the current
 budget year.
 BUDGET YEAR  2025
+CERT. NO.  3191
+AMOUNT  $25.000.00
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract contemplates
 expenditure in future budget year, such amounts are not certified and any expenditure pursuant to this
@@ -1061,11 +1080,12 @@ Combined Council Meeting September 16, 2025,  Page 15 of 23
 
 WHEREAS, eight (8) bids were received from the following bidders:
 Discover Construction LLC  $146,678.18
-Black Rock Enterprises LLC
+Black Rock Enterprises LLC  $172,271.05
 Fernandes Construction  $179,245.58
+S Brothers Inc.  $182,776.60
 Fischer Contracting Inc  $188,539.83
-$195,033.50
-Top Line Construction
+Meco Inc.  $195,033.50
+Top Line Construction  $202,108.98
 Crossroads Paving  $255,210.00
 WHEREAS, the Engineer's Estimate for the project is $158,390.45 to resurface Fern Street and
 Stevens Avenue; and
@@ -1084,7 +1104,7 @@ County of Middlesex, State of New Jersey, as follows:
 1.  Discover Construction LLC, having address at 2207 U.S. Highway 130,
 Dayton, NJ 08810, is hereby awarded Contract #2025-54 for the bid
 amount of $146,678.18 for the 2025 CDBG road reconstruction program
-within the  Township of Old Bridge, in accordance with
+within the  Township of Old Bridge, in accordance with  the bid
 specifications for said project and bid proposal submitted by said bidder.
 2.  The award of the contract is contingent upon the issuance of a Certification
 of Availability of Funds #3192 certifying the existence of a sufficient
@@ -1099,7 +1119,7 @@ signed by the Contractor and the Mayor and Township Clerk.
 B.  Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
 Compliance by the Vendor with filing of Affirmative Action  Form
-AA302 or AA201 or otherwise complying with  Action employee
+AA302 or AA201 or otherwise complying with  Affirmative  Action employee
 information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
@@ -1115,6 +1135,7 @@ Block 23001, Lot 9.11 ("SD5 Land") and Block 23001, Lots 6.12 and 10 and Block 2
 Block 23000, Lot 3 ("Cousins R-120 Lands") (collectively SD5 Land, NAPP-VAN/RVN-120 Lands and
 Cousins R-120 Lands referred to as the "Property"); and
 WHEREAS, prior to May 9, 2023, the SD5 Land was zoned Industrial M-1 Zone and then SD5
+zone; and
 WHEREAS, on May 9, 2023, through the adoption of Ordinance 2023-10, the Township re-zoned
 the SD5 Land from Zoning Designation SD5 to Zoning Designation R-120; and
 WHEREAS, following adoption of Ordinance 2023-10, Plaintiffs filed suit in the Superior Court -
@@ -1130,6 +1151,7 @@ Combined Council Meeting September 16, 2025,  Page 16 of 23
 
 WHEREAS, the Litigation has spanned over two years, during which time the parties explored the
 opportunity for an amicable resolution of Plaintiffs' challenge to the zoning regulations applicable to the
+Property; and
 WHEREAS, after having had the opportunity to examine land use changes and/or patterns that
 have emerged within the Township during the period over which the Litigation has spanned, the Township
 defendants have determined that certain zoning revisions at the Property are appropriate; and
@@ -1170,6 +1192,7 @@ Bridge To P&A Construction Inc. In The Bid Amount Of $1,502,826.00 (Capital) was
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-232
@@ -1182,6 +1205,7 @@ WHEREAS, bids were received and opened on August 28, 2025; and
 WHEREAS, the Township Council wishes to award the contract for the 2025 Annual Road
 Resurfacing program within the Township of Old Bridge; and
 WHEREAS, nine (9) bids were received from the following bidders:
+$1,516,733.50
 Black Rock Enterprises LLC  $1,567,899.50
 Discover Construction LLC  $1,589,218.73
 DLS Contracting Inc.  $1,657,625.00
@@ -1226,6 +1250,7 @@ Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or
 AA201 or otherwise complying with Affirmative Action employee
+information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
 REPORT OF THE TOWNSHIP CLERK
 No report.
@@ -1244,7 +1269,9 @@ The Old Bridge Food Bank will be accepting pasta donations during the month of S
 Donations can be dropped off at the Silver Linings front desk and/or at the Old Bridge Food Bank.
 For a list of other items needed, please visit oldbridge.com/foodbank
 2. FALL PAPER SHRED 2025
+There will be a township paper shred event in two locations on Friday, October 10, 2025. The
 shredding truck will be in Cheesequake Village from 10:00am to 11:00am, then at the Municipal
+Complex from 12:00pm to 3:00pm. This event is open to the township residents only and will be
 held rain or shine. Full details can be found at oldbridge.com/recycling.
 3. 2025 ANNUAL ROAD RESURFACING PROGRAM
 On August 28, 2025, at 1:00pm bids were received, opened, and read in public for the 2025
@@ -1369,6 +1396,7 @@ Elaine Jones, resident of Old Bridge, read a statement that she wrote about the 
 online about Charlie Kirk.
 Seeing no one else from the public wishing to be heard, on a motion by Councilman Accettulli,
 seconded by Councilman Garcia, with everyone present in favor, the public comment portion was
+closed.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -1378,6 +1406,7 @@ Business Administrator Ana Feltz stated that she meant to add to her admin repor
 Pomante, President of the South Old Bridge Volunteer Fire Department along with Sean Brown,
 Cheesequake Fire Company and Harry Davis, South Old Bridge Volunteer Fire Department met to discuss
 volunteer incentives. Ms. Feltz gave a very brief update on the Township's work with the fire companies
+over the last several weeks.
 The matters brought to administration and council were issues of recruitment and retention of volunteers
 Ms. Feltz stated it is difficult for the township to be able to do a lot financially to assist our volunteers. The
 township is looking to introduce an amendment to the current benefits ordinance at the October 14th
@@ -1448,6 +1477,7 @@ Session.
 EXECUTIVE SESSION
 On a motion by Councilman Accettulli seconded by Councilman DePalma, with everyone present in
 favor, the resolution to enter into Executive Session was approved at 10:08 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Garcia, Council Vice President Dr. Greenberg-Belli, and
 Council President Sohor
 Nays: None
@@ -1512,6 +1542,7 @@ Bridge Planning Board (the "Township defendants") alleging, among other claims, 
 requirements of R-120 Zoning imposed by Ordinance 2023-10 on the SD5 Land and the then existing R-
 120 Zoning on the NAPP-VAN/RVN 120 Lands and the Cousins 120 Lands were arbitrary, capricious and
 unreasonable as applied to the Property (the "Litigation"); and the Defendants filed answers contesting and
+denying the claims; and
 WHEREAS, the Litigation has spanned over two years, during which time the parties explored the
 opportunity for an amicable resolution of Plaintiffs' challenge to the zoning regulations applicable to the
 Property; and

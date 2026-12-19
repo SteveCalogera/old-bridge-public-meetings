@@ -6,7 +6,14 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8cc647d-035b-4d38-9548-ee39aed8cdeb/07_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-Zainab Syed  Trustee
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JULY 10, 2024
+Present:  Kevin Borsilli  President
+Rosemarie Rivoli  Secretary
+Joan George  Trustee
+Lainab Syed  Trustee
 Frank Weber  Trustee
 Martha Tropeano  Mayor's Alternate
 Christopher Parton  Attorney
@@ -37,6 +44,13 @@ Borsilli, Rosemarie Rivoli, Joan George, Frank Weber, Martha Tropeano and Zainab
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8cc647d-035b-4d38-9548-ee39aed8cdeb/07_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Rosemarie Rivoli, seconded by Zainab Syed to approve the appointment of
+Library Assistant (Laurence Harbor) Kathleen Jessen at an hourly rate of $18.86, effective July
+11, 2024. Vote Yes: Kevin Borsilli, Rosemarie Rivoli, Joan George, Frank Weber, Martha
+Tropeano and Zainab Syed
+Motion: made by Rosemarie Rivoli, seconded by Zainab Syed to approve the appointment of
+Library Assistant (Laurence Harbor) Elizabeth O'Keefe at an hourly rate of $18.86, effective
+July 11, 2024. Vote Yes: Kevin Borsilli, Rosemarie Rivoli, Joan George, Frank Weber, Martha
 Tropeano and Zainab Syed
 Motion: made by Rosemarie Rivoli, seconded by Zainab Syed to approve the appointment of
 Library Assistant (Laurence Harbor) Rhiannon Amerosa at an hourly rate of $18.86, pending
@@ -62,10 +76,15 @@ Ms. Jenkin explained the issues with the website and the vendor. Ms. Jenkin expl
 WordPress website with a lot of code layered on top of it. Because the code is proprietary to the
 vendor the Library is not able to make changes. Ms. Jenkin would like a company to duplicate the
 website and the Library would take back control. Ms. Jenkin went over quotes and noted
-2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8cc647d-035b-4d38-9548-ee39aed8cdeb/07_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Renaissance Web Solutions came with good feedback from other directors. Ms. Jenkin reported
+the one-time fee from Renaissance is $8,000. Ms. Jenkin will retrieve three references for
+Renaissance Web Solutions and report back to the Board. Mr. Borsilli requested the item be put
+on the August agenda under Technology Committee.
+Committees
+Mr. Borsilli stated the committees need to get back on track and items should be discussed before
 bringing them to the full board. Mr. Parton stated if items are not coming out of the committees
 in a reasonable amount of time the items can be put on the Agenda with notice to all Trustees.
 Priorities
@@ -87,7 +106,7 @@ Salt Water Day
 Ms. Jenkin announced she is recommending closing the Laurence Harbor Branch for Salt Water
 Day due to bathroom maintenance issues. Ms. Jenkin explained the maintenance issues the Branch
 has been experiencing. The Board agreed to close the Laurence Harbor Branch for Salt Water
-Day.
+Day-
 Board Communication - Branch Closures
 Dr. George stated she found out online that the Laurence Harbor Branch closed due to maintenance
 issues. Dr. George stated Board members should be notified if there is closure. Mr. Borsilli stated
@@ -95,6 +114,12 @@ going forward notifications are to be sent out to Trustees.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8cc647d-035b-4d38-9548-ee39aed8cdeb/07_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Staff Training Day
+Ms. Jenkin requested the Board close the Library for a Staff Training Day on Friday, December
+20, 2024. Proper signage will be displayed announcing the closing. Mr. Weber asked the language
+include online resources are available. Ms. Jenkin will provide an Agenda a month before to the
+full Board.
+Motion: made by Rosemarie Rivoli, seconded by Joan George to approve the closing of the
 Library on Friday, December 20, 2024 for the annual Staff Training Day. Vote Yes: Kevin
 Borsilli, Rosemarie Rivoli, Joan George, Frank Weber, Martha Tropeano and Zainab Syed
 Recording of Programs
@@ -104,13 +129,13 @@ Director's Report
 Laurence Harbor Bathroom
 Ms. Jenkin explained the piping issue under ground at the Laurence Harbor branch. There is a lip
 of two inches where the cast iron piping meets the PVC piping, which blocks waste from moving
-through.  Ms. Jenkin asked the Attorney to assist in determining what is the Library's
+through. Ms. Jenkin asked the Attorney to assist in determining what is the Library's
 responsibility. Mr. Parton stated that is a structural change and is the landlord's responsibility.
 Ms. Jenkin received an estimate of $14,500 and noted the floor would need to be demolished. Ms.
 Jenkin will forward the information to Amboy Bank. Mr. Weber stated he will forward OBMUA
 contact information for a second opinion.
 Financial
-Ms. Jenkin reported she sent a survey to all LMxAC Library Directors about finance. Ms. Jenkin
+Ms. Jenkin reported she sent a survey to all LMXAC Library Directors about finance. Ms. Jenkin
 read her findings from her Director's report. Ms. Jenkin reported she started looking at interest
 rates with municipal deposit banks, from the list the State puts out every year. Ms. Jenkin will
 have the list next month, because the banks would need to be in close distance for banking
@@ -121,11 +146,17 @@ we do not. Ms. Jenkin would like the Notary Policy to be revised.
 Driver
 Ms. Jenkin announced the Driver position has been advertised and is looking forward to getting
 outreach services started.
+4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8cc647d-035b-4d38-9548-ee39aed8cdeb/07_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Classes
+Ms. Jenkin reported the IT Manager and Adult Services Manager attended a workshop at Plainfield
+Library as they are a model and leader in Digital Literacy Instruction. Ms. Jenkin stated in
+September they will be adding classes and one-to-one sessions.
+Transition of Catalog
 Ms. Jenkin announced the transition of the catalog has not been good. Ms. Jenkin stated she is
-very vocal with LMxAC and is staying on top of everything.
+very vocal with LMXAC and is staying on top of everything.
 Plymouth Rocket
 Ms. Jenkin stated she would like to purchase a reservation software by Plymouth Rocket which is
 approximately $1,500 per year. This would include room reservation, calendar and event
@@ -151,6 +182,10 @@ No report.
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8cc647d-035b-4d38-9548-ee39aed8cdeb/07_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
+Finance
+No report.
+Outreach/Marketing
+No report.
 Personnel and Negotiations
 Mr. Parton announced negotiations for the non-supervisory unit will begin after the September
 meeting.
@@ -164,8 +199,8 @@ Ms. Jenkin stated most documents she sends out are uploaded to the Google Drive.
 Adjournment
 Motion: made by Rosemarie Rivoli, seconded by Martha Tropeano to adjourn the meeting at 8:26
 p.m. All in favor.
-Respectfully submitted
-Kosemani Find.
+Respectfully submitted,
+Kosenpare Kind.
 Rosemarie Rivoli, Trustee
 Library Board of Trustees
 Date Approved: August 14, 2024

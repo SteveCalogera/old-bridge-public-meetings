@@ -928,9 +928,11 @@ If any section, paragraph, clause or provision of this Ordinance shall be adjudg
 adjudication shall apply only to the section, paragraph, clause or provision so adjudged and the
 remainder shall be deemed valid and effective.
 SECTION 5: EFFECTIVE DATE
+A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the
 earlier of the following dates: (1) on the date the Mayor affixes his/her signature thereto and
 returns same to the Municipal Council by delivering it to the Municipal Clerk pursuant to
 NJSA 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the
+Ordinance pursuant to NJSA 40:69A-41 applicable when the Mayor has failed to return the
 Ordinance; whichever occurs first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this Ordinance
 shall become effective upon the Township Council's vote to override the Mayor's veto.
@@ -1043,6 +1045,7 @@ Bridge Township officials and its their agents, such as the Conservation Officer
 the extent that it falls within the powers of the Shade Tree Commission pursuant
 Article XL, $5-231 of the Code, through the regulation, planting, care and control of
 shade, ornamental and evergreen trees and shrubs in the streets, highways, public places
+of the Township and tree removal on all lands within Old Bridge.
 § 457-2  Definitions.
 ***
 ARBORIST - is a professional in the practice of arboriculture, which is the cultivation,
@@ -1155,6 +1158,7 @@ specific written approval of the governing body with consideration of the Shade 
 Commission's, or its designee's, Conservation Officer's recommendations;
 (6)-(8) No Change.
 ***
+§ 457-6  Term of permit.
 Any and all permits approved by the Shade Tree Commission appropriate Township official.
 Shade Tree Commission or governing body, as the case may be, or its their particular
 designee, shall be declared null and void if the tree removal is not completed within a reasonable
@@ -1392,6 +1396,7 @@ said year, amounting to $441,782.07 in excess of the increase in final appropria
 by the Local Government Cap Law, is advisable and necessary; and,
 WHEREAS the Township of Old Bridge hereby determines that any amount authorized hereinabove that
 is not appropriated as part of the final budget shall be retained as an exception to final appropriation in
+either of the next two succeeding years.
 NOW THEREFORE BE IT ORDAINED, by the Township Council of the Township of Old Bridge, in
 the County of Middlesex, a majority of the full authorized membership of this governing body
 affirmatively concurring, that, in the CY 2020 budget year, the final appropriations of Township of Old
@@ -1570,12 +1575,12 @@ Knights of Columbus Parking Lot,
 Thames Drive, Clover Street,
 Barton Road, Haven Road, Maple
 Street,  Marlboro  Road,
-Throckmorton  Lane,
-Avenue,  Avenue,
+Throckmorton  Lane,  Austin
+Avenue,  Park  Avenue,
 Matchaponix Road, Marsad Drive,
 Sadowski Drive, Second Street,
 West Avenue, Spring Valley Road
-culvert,  drainage
+culvert,  and  drainage
 improvements, including all work
 and materials necessary therefor
 and incidental thereto, all as shown
@@ -1662,6 +1667,7 @@ Page No 32
 continues to be, in the opinion of a nationally recognized bond counsel, consistent with the
 requirements of the Rule. In the event that the Township fails to comply with its undertaking, the
 Township shall not be liable for any monetary damages, and the remedy shall be limited to specific
+performance of the undertaking.
 SECTION 10:
 This Bond Ordinance constitutes a declaration of official intent under Treasury Regulation
 Section 1.150-2. The Township reasonably expects to pay expenditures with respect to the
@@ -1757,55 +1763,56 @@ property specially benefited thereby.
 
 ## [Page 38](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/23a7a755-1f6a-4b9a-a3bb-06c69d22be85/Minutes_February_10__2020.pdf?disposition=inline#page=38) (text recognition)
 
-adoption, as provided by the Local Bond Law.
-This Bond Ordinance shall take effect 20 days after the first publication thereof after final
-expected to be issued for payment of the cost of the Improvement is $189,900.
-incurred by the Township under this Bond Ordinance. The maximum principal amount of debt
-The Township reasonably expects to reimburse such expenditures with the proceeds of debt to be
-Improvement prior to the date that Township incurs debt obligations under this Bond Ordinance.
-Section 1.150-2. The Township reasonably expects to pay expenditures with respect to the
-This Bond Ordinance constitutes a declaration of official intent under Treasury Regulation
-SECTION 19:
-performance of the undertaking.
-Township shall not be liable for any monetary damages, and the remedy shall be limited to specific
-requirements of the Rule. In the event that the Township fails to comply with its undertaking, the
-continues to be, in the opinion of a nationally recognized bond counsel, consistent with the
-in connection with any change in law, or interpretation thereof, provided such undertaking is and
-beneficial owners of obligations of the Township and to amend such undertaking from time to time
-15c2-12 of the Securities and Exchange Commission (the "Rule") for the benefit of holders and
-undertaking to provide secondary market disclosure on behalf of the Township pursuant to Rule
-Township. The Chief Financial Officer is further authorized to enter into the appropriate
-the sale of obligations of the Township and to execute such disclosure document on behalf of the
-from time to time as necessary a financial disclosure document to be distributed in connection with
-The Chief Financial Officer of the Township is hereby authorized to prepare and to update
-SECTION 9:
-obligations and the interest thereon without limitation of rate or amount.
-ad valorem taxes upon all the taxable property within the Township for the payment of the
-shall be direct, unlimited obligations of the Township, and the Township shall be obligated to levy
-The full faith and credit of the Township are hereby pledged to the punctual payment of
-of obligations of the Township authorized by this Bond Ordinance.
-Improvement shall, be held and applied by the Township as funds applicable only to the payment
-may, and all such funds so received which are not required for direct payment of the cost of said
-obligations of the Township authorized therefor by this Bond Ordinance. Any such funds received
-payment of the cost of said Improvement or to the payment or reduction of the authorization of the
-Ordinance shall be used for financing said Improvement by application thereof either to direct
-Any funds or grant monies received for the purpose described in Section 3 of this
-indicated herein.
-under Section 20 of the Local Bond Law is included in the estimated cost of the Improvements, as
-An aggregate amount not exceeding $10,100 for items of expense listed in and permitted
-within all debt limitations prescribed by the Local Bond Law.
-Notes provided in this Bond Ordinance by $189,900 and the obligations authorized herein will be
-Township, as defined in the Local Bond Law, is increased by the authorization of the Bonds and
-Community Affairs, State of New Jersey. Such statement shows that the gross debt of the
-filed in the office of the Director, Division of Local Government Services, Department of
-and filed in the office of the Township Clerk and a complete executed duplicate thereof has been
-The Supplemental Debt Statement required by the Local Bond Law has been duly prepared
-by this Bond Ordinance, is 14.21 years.
-purpose, according to the reasonable life thereof computed from the date of the Bonds authorized
-Law, taking into consideration the respective amounts of all obligations authorized for such
-The period of usefulness of the Improvement, within the limitations of the Local Bond
-Page No 34
 Combined Meeting - February 10, 2020
+Page No 34
+The period of usefulness of the Improvement, within the limitations of the Local Bond
+Law, taking into consideration the respective amounts of all obligations authorized for such
+purpose, according to the reasonable life thereof computed from the date of the Bonds authorized
+by this Bond Ordinance, is 14.21 years.
+The Supplemental Debt Statement required by the Local Bond Law has been duly prepared
+and filed in the office of the Township Clerk and a complete executed duplicate thereof has been
+filed in the office of the Director, Division of Local Government Services, Department of
+Community Affairs, State of New Jersey. Such statement shows that the gross debt of the
+Township, as defined in the Local Bond Law, is increased by the authorization of the Bonds and
+Notes provided in this Bond Ordinance by $189,900 and the obligations authorized herein will be
+within all debt limitations prescribed by the Local Bond Law.
+An aggregate amount not exceeding $10,100 for items of expense listed in and permitted
+under Section 20 of the Local Bond Law is included in the estimated cost of the Improvements, as
+indicated herein.
+Any funds or grant monies received for the purpose described in Section 3 of this
+Ordinance shall be used for financing said Improvement by application thereof either to direct
+payment of the cost of said Improvement or to the payment or reduction of the authorization of the
+obligations of the Township authorized therefor by this Bond Ordinance. Any such funds received
+may, and all such funds so received which are not required for direct payment of the cost of said
+Improvement shall, be held and applied by the Township as funds applicable only to the payment
+of obligations of the Township authorized by this Bond Ordinance.
+The full faith and credit of the Township are hereby pledged to the punctual payment of
+the principal of and interest on the obligations authorized by this Bond Ordinance. The obligations
+shall be direct, unlimited obligations of the Township, and the Township shall be obligated to levy
+ad valorem taxes upon all the taxable property within the Township for the payment of the
+obligations and the interest thereon without limitation of rate or amount.
+SECTION 9:
+The Chief Financial Officer of the Township is hereby authorized to prepare and to update
+from time to time as necessary a financial disclosure document to be distributed in connection with
+the sale of obligations of the Township and to execute such disclosure document on behalf of the
+Township. The Chief Financial Officer is further authorized to enter into the appropriate
+undertaking to provide secondary market disclosure on behalf of the Township pursuant to Rule
+15c2-12 of the Securities and Exchange Commission (the "Rule") for the benefit of holders and
+beneficial owners of obligations of the Township and to amend such undertaking from time to time
+in connection with any change in law, or interpretation thereof, provided such undertaking is and
+continues to be, in the opinion of a nationally recognized bond counsel, consistent with the
+requirements of the Rule. In the event that the Township fails to comply with its undertaking, the
+Township shall not be liable for any monetary damages, and the remedy shall be limited to specific
+performance of the undertaking.
+SECTION 19:
+This Bond Ordinance constitutes a declaration of official intent under Treasury Regulation
+Section 1.150-2. The Township reasonably expects to pay expenditures with respect to the
+Improvement prior to the date that Township incurs debt obligations under this Bond Ordinance.
+The Township reasonably expects to reimburse such expenditures with the proceeds of debt to be
+incurred by the Township under this Bond Ordinance. The maximum principal amount of debt
+expected to be issued for payment of the cost of the Improvement is $189,900.
+This Bond Ordinance shall take effect 20 days after the first publication thereof after final
+adoption, as provided by the Local Bond Law.
 
 ## [Page 39](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/23a7a755-1f6a-4b9a-a3bb-06c69d22be85/Minutes_February_10__2020.pdf?disposition=inline#page=39) (text recognition)
 
@@ -2953,6 +2960,7 @@ Township Engineer shall not accept any stormwater management
 facilities unless and until the developer's engineers shall have
 submitted to the Township Engineer as-built drawings certifying
 that the said facilities were constructed in accordance with the
+approved plans.
 (e) During a period of maintenance immediately following the
 release of performance guarantees, it shall continue to be the
 developer's obligation, together with the surety, to adequately
@@ -3142,6 +3150,7 @@ Counsel for the Rent Stabilization Board.
 3.  This contract is awarded for a term not exceeding the current budget year. A
 Certification of Availability of Funds has been received for this contract assuring
 that there are sufficient funds in the appropriation(s) to fund the purchases
+anticipated in the current budget year.
 BUDGET YEAR  2020
 CERT NO.  2708
 AMOUNT (NOT TO EXCEED)  $3,000.00
@@ -3659,6 +3668,7 @@ It should be noted that while the Township will be responsible for maintaining t
 stormwater pipes and inlets within the roadway right-of-way of a portion of Redshaw Boulevard
 and the entire length of Stasi Court, the Homeowner's Association will be responsible for
 maintaining the stormwater pipes and inlets in drainage easements dedicated to the Homeowner's
+Association.
 4.  Passing of an Ordinance by the Township Council for dedication of the roads
 within the residential portion of the development.
 5.  Confirmation that a maintenance manual for the stormwater basin, including
@@ -3846,6 +3856,7 @@ on this issue. She asked where we want our legacy to be.
 Stephanie Earl, from Bridgewater who also works at Furryliscious spoke against the people
 here opposing pet stores. She informed everyone about regulated responsible breeders and the laws
 in place for USDA breeder policies. She feels the banning of pet stores is unfounded and is
+unnecessary.
 Maria Cucinello, from Marlboro read a letter from the director of animal services
 supporting the need for safe responsible places for people to find a pet. It identified pet stores as
 having become the most regulated and transparent ways for this to happen.

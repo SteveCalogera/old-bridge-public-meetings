@@ -1,6 +1,6 @@
 # Ethics Board
 
-15 meetings, 2022-08-04 to 2026-04-09: 0 with a video transcript, 5 with official minutes.
+17 meetings, 2022-08-04 to 2026-04-09: 0 with a video transcript, 5 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -14,6 +14,8 @@
 | 2025-10-02 | Ethics Board Meeting |  | [Agenda](2025/2025-10-02%20Ethics%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2025-04-03 | Ethics Board Meeting |  | [Agenda](2025/2025-04-03%20Ethics%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2025-01-09 | Ethics Board Meeting |  | [Agenda](2025/2025-01-09%20Ethics%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2024-12-05 | Ethics Board Meeting |  | [Agenda](2024/2024-12-05%20Ethics%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2024-01-11 | Ethics Board Meeting |  | [Agenda](2024/2024-01-11%20Ethics%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-12-07 | Ethics Board Meeting |  | [Agenda](2023/2023-12-07%20Ethics%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-10-05 | Ethics Board Meeting |  | [Agenda](2023/2023-10-05%20Ethics%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-09-07 | Ethics Board Meeting |  | [Minutes](2023/2023-09-07%20Ethics%20Board%20Meeting%20-%20Minutes.md) |  |  |  |

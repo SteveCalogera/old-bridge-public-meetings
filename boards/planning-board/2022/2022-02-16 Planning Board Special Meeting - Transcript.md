@@ -2,7 +2,7 @@
 
 **Planning Board.** **Transcript with speakers.** Status: Speakers named. Video: [YouTube](https://www.youtube.com/watch?v=hCW_n90-48M). Speech runs from 00:10:00 to 02:24:26; click any timestamp to open the video at that moment.
 
-**Official records of this meeting:** [Minutes](2022-02-16%20Planning%20Board%20Meeting%20-%20Minutes.md) · [Summary of Action](2022-02-16%20Planning%20Board%20Meeting%20-%20Summary%20of%20Action.md). The township's documents are the official record of motions and votes.
+**Official records of this meeting:** [Minutes](2022-02-16%20Planning%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2022-02-16%20Planning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2022-02-16%20Planning%20Board%20Meeting%20-%20Summary%20of%20Action.md). The township's documents are the official record of motions and votes.
 No speech from 02:13:28 to 02:19:43 (for example, a closed executive session).
 
 ## Speakers

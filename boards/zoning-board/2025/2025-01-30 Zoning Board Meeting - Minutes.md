@@ -7,16 +7,22 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e4e56c1a-f449-4420-8be9-4c08e8590b69/2025-01-30_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+Planning Department  WNSHIP  UNSH  Veena Sawant, AICP, PP
+Department of Community  BRIDGE  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Reorganization and Regular Meeting Minutes for January 30, 2025, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
-Old Bridge, NJ 08857
+Old Bridge, NJ 0885/
 I.  SALUTE TO FLAG
-IL.  SWEARING-IN
-Board Member  Benjamin Stoner.  ..ABSENT
-Alternate #1  Devinder Singh.  ... ABSENT
-Alternate #2  Dolores Gomez.  ... SWORN
+HI.  SWEARING-IN
+Board Member  Benjamin Stoner......  ABSENT
+Alternate #1  Devinder Singh...  ABSENT
+Alternate #2  Dolores Gomez...  . SWORN
 III.  ROLL CALL
 Board Members: James Sullivan, Doreen Chevalier, Leon Scogno, Benjamin Stoner, Rosanne Andrews,
 Patricia Testaverde, Louis Izzo, Delores Gomez, Devinder Singh
@@ -24,7 +30,7 @@ Professionals: Jerry Dasti, Esquire, Board Attorney; Veena Sawant, AICP, PP, Tow
 PE, PP, CME, CFM, Engineering Consultant; Daniel Holihan, Zoning Officer; Maureen Porcelli, Board Vice
 Secretary
 IV.  RESOLUTIONS
-#48-2024Z Anna May Vaccaro ("C" Variance and Design Waiver)..  MEMORIALIZED
+#48-2024Z Anna May Vaccar ("" Variance and Design Waiver)................  ..MEMORIALIZED
 Motion to Memorialize:  Louis Izzo
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno, Patricia
@@ -32,7 +38,7 @@ Testaverde, James Sullivan
 Nays:  None
 Abstain:  Dolores Gomez
 Absent:  Benjamin Stoner, Devinder Singh
-#51-2024Z Slawomir Przybyla ("C" Variances)..  .MEMORIALIZED
+#51-2024Z Slawomir Przybyla ("C" Variances)...  ..MEMORIALIZED
 Motion to Memorialize:  Louis Izzo
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno, Patricia
@@ -41,7 +47,14 @@ January 30, 2025
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e4e56c1a-f449-4420-8be9-4c08e8590b69/2025-01-30_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-(E00-1))  Expiration Date: 10/3 1/2024
+Testaverde, James Sullivan
+Nays:  None
+Abstain:  Dolores Gomez
+Absent:  Benjamin Stoner, Devinder Singh
+V.  APPLICATIONS
+#28-2022Z  Interbel Automotive Corp. (AMENDED)  "D" Variance
+Zone: Economic Development Opportunity  Certified Complete: 04/12/2024
+(EDO-1))  Expiration Date: 10/31/2024
 Block: 20001 Lot: 25 & 26  ADJOURNED*
 1706 Englishtown Road, Old Bridge
 Used car dealership license
@@ -65,11 +78,10 @@ and increased traffic and safety concerns this project will bring to their commu
 and John Kubulak, after being sworn in by Zoning Board Attorney Jerry Dasti, expressed their concerns
 regarding the impact this project will have on the environment, such as the preserve, wetlands, wildlife and
 noise. *See transcript.
-VI. GENERAL PUBLIC COMMENTS
+VI.  GENERAL PUBLIC COMMENTS
 There were no public comments.
-VII. ADJOURNMENT
+VII.  ADJOURNMENT
 Meeting adjourned with All-In-Favor vote.
-Louis zzo
 Louis Izzo
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Reorganization and Regular Meeting Minutes  Page 2 of 2

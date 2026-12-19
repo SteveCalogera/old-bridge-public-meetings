@@ -7,6 +7,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a2c2b35a-00c8-4325-a860-2090fdac1453/2024-05-16_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF  OLD
+Planning Department  OWNSHIP  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for May 16, 2024, 7:30PM
 Municipal Courtroom
@@ -24,8 +31,8 @@ Professionals Present:
 Brian Clancey, Esquire
 Daniel Holihan, Township Zoning Officer
 Maureen Porcelli, Board Vice Secretary
-III.  MINUTES
-Minutes of April 08, 2024 Meeting.........  .MEMORIALIZED
+III. MINUTES
+Minutes of April 08, 2024 Meeting ........  .............MEMORIALIZED
 Motion to Memorialize:  Doreen Chevalier
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno,
@@ -38,8 +45,15 @@ May 16, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a2c2b35a-00c8-4325-a860-2090fdac1453/2024-05-16_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Minutes of April 18, 2024 Meeting..  .............................MEMORIALIZED
+Motion to Memorialize:  Rosanne Andrews
+Second:  Leon Scogno
+Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno,
+Benjamin Stoner, Patricia Testaverde, Chairman Sullivan
+Nays:  None
+Abstain:  None
 Absent:  Michael Victoria, Devinder Singh
-Minutes of May 02, 2024 Meeting..  .. MEMORIALIZED
+Minutes of May 02, 2024 Meeting..  ......... MEMORIALIZED
 Motion to Memorialize:  Doreen Chevalier
 Second:  Leon Scogno
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno,
@@ -48,7 +62,7 @@ Nays:  None
 Abstain:  None
 Absent:  Michael Victoria, Devinder Singh
 IV.  APPLICATIONS
-#79-2023Z  Barbara A. Robinson-Ramirez  "C" Variance
+#79-20232  Barbara A. Robinson-Ramirez  "C" Variance
 Zone: Low/Medium Density Residential  Certified Complete: 12/19/2023
 (R-20)  Expiration Date: 07/31/2024
 Block: 12283 Lot: 85  *ADJOURNED
@@ -58,18 +72,29 @@ Deck
 The Applicant seeks to legitimize a 15'x 45' (approximately) deck. The deck is .25' outside of the side yard
 property line where 10' minimum is required.
 *The public hearing for this application has been adjourned to August 15, 2024, without further
+notice.
 #02-2024Z  Robert Wetchkus  "C" Variance
 Zone: Medium/ High Density Residential  Certified Complete: 03/18/2024
 (R-6)  Expiration Date: 07/16/2024
 Block: 15569 Lot: 105  APPROVED
 1 Arden Court, Old Bridge
 Fabric Canopy
+The Applicant seeks to legitimize a previously installed 21'x24' fabric canopy. The structure has been
+installed 6' from the rear property line where 10' minimum is required. The structure was also installed O'
 from the dwelling where 3' minimum is required.
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 2 of 4
 May 16, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a2c2b35a-00c8-4325-a860-2090fdac1453/2024-05-16_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+#07-2024Z  John DeCore  "C" Variance and Design Waiver
+Zone: Medium/High Density Residential  Certified Complete: 03/21/2024
+(R-5)  Expiration Date: 07/19/2024
+Block: 19 Lot: 474  APPROVED
+474 Brookside Avenue, Laurence Harbor
+Driveway and Pavers
+The Applicant seeks to legitimize a driveway resurfacing and expansion as well as a concrete and paver
+walkway. The driveway was installed 3' from the side property line where 5' minimum is required as well
 as O' from the rear yard property line where 5' minimum is required. The concrete walkway was installed
 O' from the side yard property line where 3' minimum is required. The total improvements bring the
 Minimum Landscape Area Ratio (L.A.R) to 30.79% (1,539.5 SF) where 45% (2,250 SF) is required.
@@ -95,7 +120,7 @@ The Board agreed that more detailed information would be needed regarding the co
 accessory structure. The Board is concerned about the size and height as it is almost the size of the
 house that is on the property. The Board would like the applicant to come back with plans showing
 more detail regarding the height of the structure.
-v.  GENERAL PUBLIC COMMENTS
+V.  GENERAL PUBLIC COMMENTS
 No public comments.
 VI.  ADJOURNMENT
 Meeting adjourned with All-In-Favor vote.

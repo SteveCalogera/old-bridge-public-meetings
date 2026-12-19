@@ -168,7 +168,7 @@ Mr. Desai
 Mr. Garcia
 Mr. Murphy
 Mr. Paskitti
-Dr. Greenberg-Belli
+Dr. Greenberg-Belli  × ×
 President Sohor
 Motion/Nomination  Roll Call Nomination of Rob Primiano
 PRIMIANO  LANZAFAMA  ABSTAIN  ABSENT
@@ -252,7 +252,7 @@ Mr. Paskitti
 DEPALMA  Dr. Greenberg-Belli
 President Sohor
 Motion/Nomination  Roll Call Nomination of Darin Accettulli
-ACCETTULLI  DECARO  ABSTAIN
+ACCETTULLI  DECARO  ABSTAIN  ABSENT
 Mr. Accettulli
 DECARO  Ms. DeCaro
 Mr. DePalma
@@ -545,9 +545,10 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
 approved and filed as necessary.
-Accounts Payable  $ 26,003,999.09
-$ 1,326.003.04
-Payroll Overtime
+02/06/2024  Accounts Payable  $ 26,003,999.09
+01/19/2024  Payroll  $ 1,326.003.04
+01/19/2024  Payroll Overtime  19,065.34
+02/02/2024  Payroll  $ 1,225,505.91
 LIQUOR LICENSE
 On a motion by Councilwoman DeCaro, seconded by Councilman DePalma, with everyone present
 in favor, the Resolution Approving a Person-to-Person Transfer Plenary Retail Consumption
@@ -599,6 +600,7 @@ Land Development Ordinance" By Amending §250-13 Entitled "Applications Generall
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Public Hearing will be set for February 27, 2024.
 TOWNSHIP OF OLD BRIDGE
@@ -614,7 +616,7 @@ The purpose of this Ordinance is to amend §250-13 of the Township Land Developm
 SECTION 2: §250-13 "Applications generally" of the Code of the Township of Old Bridge be and is hereby
 amended as follows (additions are bolded and underlined; deletions have strikethrough.):
 Applications
-generally. A.-F.
+generally. A.-F.  No change
 Certification of complete application.
 (1) No change.
 (2) The applicant may request, in writing, that one or more of the submission requirements set
@@ -718,6 +720,8 @@ A.  Eight-week program, per child:
 (3) High School
 B.  no changes
 C.  no changes
+no changes
+no changes
 SECTION 3: INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are
 hereby repealed to the extent of such inconsistency.
@@ -737,6 +741,7 @@ Notwithstanding any other provision hereof, this Ordinance shall not take effect
 twenty (20) days after its final passage by the Council and approval by the Mayor, where such
 approval is required, unless the Council shall have also adopted a resolution declaring an
 emergency and at least two thirds (2/3) of all the members of the council vote in favor of such
+resolution.
 Recreation Director Matt Mercurio is proposing to decrease the registration fee charged to goalies for the
 hockey program. The current Ordinance has a $500 discount. He is proposing to try to entice new
 goalies and keep existing goalies with the club throughout all levels. The goalie equipment is more
@@ -745,6 +750,7 @@ He has seen a trend of goalie shortages, without a goalie, there is no team.
 On motion by Council Vice President Dr. Greenberg-Belli, seconded by Council Paskitti, with
 everyone present in favor, Ordinance No. 24-03 entitled,Ordinance Amending the Code of the
 Township of Old Bridge, Specifically Chapter 160, Article I "Recreation Fees", §160-2 "Hockey
+League; Instruction Hockeyi was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
 Abstentions: None
@@ -765,6 +771,7 @@ SECTION 2.  ORDINANCE
 §160-2 B of Chapter 160, Article I of the Code of the Township of Old Bridge be and is hereby amended to
 read as follows [added portions are underlined and bolded; deleted portions have strikethrough]:
 § 160-2 Hockey league; instruction hockey.
+No changes
 Combined Council Meeting February 6, 2024  Page 11 of 18
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5f6db04c-7f79-481c-9b08-c9b1c799860d/February_6_2024_Minutes.pdf?disposition=inline#page=12) (text recognition)
@@ -834,6 +841,7 @@ WHEREAS, the Township previously entered into an agreement with the NJDOT
 stipulating the terms and conditions pertaining to the availability of funds; and
 WHEREAS, the NJDOT FY 2021 Local Freight Impact Fund Program agreement
 stipulated that a construction contract for the Project must be awarded by February 23, 2024;
+and
 WHEREAS, there was a delay in the bidding of the project due to the construction of
 Combined Council Meeting February 6, 2024  Page 12 of 18
 
@@ -849,12 +857,15 @@ WHEREAS, the Township is in need of additional time to advertise the bid documen
 and award the construction contract; and
 WHEREAS, the Township is requesting a six (6) month extension of time from February
 23, 2024 to August 23, 2024 for the award of the Perrine Road and Old Water Works Road
+Project.
 BE IT RESOLVED, by the Mayor and Township Council of the Township of Old Bridge,
 The Mayor and Township Council request a six (6) month extension of time
 from February 23, 2024 to August 23, 2024 for the award of a construction
 contract for the Perrine Road and Old Water Works Road Project, which is
 partially funded through the NJDOT Fiscal Year 2021 Local Freight Impact
+Program.
 Such an extension of time request is made in accordance with the terms of the
+previous agreement with the NJDOT.
 That a certified copy of this resolution shall be transmitted to Laine Rankin,
 NJDOT Director of Local Aid and Economic Development for approval, and
 concurrent approval by the Commissioner of the Department of Transportation.
@@ -862,6 +873,7 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-71
 RESOLUTION OF THE TOWNSHIP OF OLD BRIDGE, COUNTY OF MIDDLESEX, STATE OF NEW
 JERSEY APPROVING MINUTES FOR GEICK PARK COMPLETELY INCLUSIVE PLAYGROUND
+PUBLIC HEARING
 BE IT RESOLVED that the following minutes be hereby accepted and filed:
 TOWNSHIP COUNCIL minutes for Geick Park completely inclusive playground public hearing at
 Council meeting on January 16, 2024.
@@ -1184,6 +1196,7 @@ Combined Council Meeting February 6, 2024  Page 17 of 18
 EXECUTIVE SESSION/ADJOURNMENT
 On motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti, a
 resolution to adjourn and enter into Executive Session was approved at 9:22 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None

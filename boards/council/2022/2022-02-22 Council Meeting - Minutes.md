@@ -241,6 +241,7 @@ the members of the council vote in favor of such resolution.
 On a motion by Council Person Desai, seconded by Council Person Murphy, with everyone present in
 favor, Ordinance 2022-05 was adopted and approved on second reading.
 Hearing no one wishing to be heard from the public
+Roll Call
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
 Abstentions: None
@@ -268,8 +269,8 @@ A.  Eight-week program, per child:
 (3) High School
 2020
 Four-week program, per child:
-(1) Elementary:
-(2) Middle School:
+(1) Elementary:  $1,200.00
+(2) Middle School:  $1,300.00
 Camp Robin, Six-week program, per child
 (1) Resident: $235.00
 (2) Non-Resident: $385.00
@@ -363,7 +364,7 @@ properties in response to the legal notice by the developer; and
 WHEREAS, the original Performance Guarantee was posted as follows.
 Performance Bond  $590,902.32 (Irrevocable LOC No. 1910)
 10 % Cash Deposit  $62,322.48
-$623,224.80
+Total  $623,224.80
 WHEREAS, the Applicant was granted a reduction of the Performance Guarantee by 60% at the
 September 25, 2017 council meeting, as per Resolution 409-17 as follows; and
 Original Performance Bond  $560,902.32
@@ -417,6 +418,8 @@ The contract shall be kept on record and on file in the office of the Township C
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract prepared by the Director of Law which is signed by the Mayor and
 Township Clerk.
+Compliance by the vendor with signing the mandatory affirmative action language required by law.
+B. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are met.
 TOWNSHIP OF OLD BRIDGE
@@ -455,7 +458,7 @@ rehabilitation, a copy of which is on file with the Township Engineer.
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability of Funds
 Cert #2891 certifying the existence of a sufficient appropriation to fund the said contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents necessary
-to effectuate the award of this contract.
+to effectuate the award of this contract.  The Township Attorney shall review any and all
 contractual documents prepared in furtherance of this award.
 This contract is awarded without competitive bidding as a Professional Service under the
 provisions of the Local Public Contract Law N.J.S.A.40a:11-5(1)(A)(I) since the contract is for
@@ -473,6 +476,7 @@ A.  Formal execution of a contract approved by the Director of Law which is sign
 Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid.
 C.  Compliance by the vendor with signing the mandatory affirmative action language required by
+law.
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -613,6 +617,7 @@ architectural services to provide the preparation of conceptual plans, rendering
 for the Laurence Harbor Community Building; and
 WHEREAS, proposals were solicited and received from four (4) architectural firms previously approved
 under the "Fair and Open" process, as follows:
+$8,500.00
 6.  Settembrino Architects  $8,500.00
 7. Sonnenfeld & Trocchia Architects  $15,500.00
 8. USA Architects  $18,000.00
@@ -642,6 +647,7 @@ contractual documents prepared in furtherance of this award.
 provisions of the Local Public Contract Law N.J.S.A.40a:11-5(1)(A)(I) since the contract is for
 services performed by a person authorized by law to practice a recognized profession.
 5.  Notice of a contract for Professional Services shall be published in the official newspaper of the
+Township.
 6.  The contract shall be kept on record and on file in the office of the Township Clerk for public
 inspection.
 This Resolution is conditioned upon the following:
@@ -652,6 +658,7 @@ C.  Compliance by the vendor with signing the mandatory affirmative action langu
 law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting
+No contract shall be considered awarded unless, and until, the above requirements are executed.
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with everyone
 present in favor, the separated item #C-9 was moved for approval
 Council Person DePalma wants to recognize the service veterans gave for our country
@@ -708,6 +715,7 @@ was approved
 Roll Call
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dais: None
 RESOLUTION 22-70
@@ -805,11 +813,16 @@ including but not limited to, Brinley
 Drive, Grenoble Court, Jason Court,
 Pomona Boulevard, the Commons at
 Old Bridge, County Route 516 Slip
-Fela Drive,
+Fela Drive,  Drive,
+Trish's  Dartmouth Road,
+Georgetown  Iliad  Road,
+Washington Road,  Heath Court,
 Inverness Drive, Maiden Lane, Ferry
 Road, Green Street, Gaulb Road,
+Tompkins  Road, Warren  Drive,
 Carter Drive,  Kennedy Boulevard,
 Oak Street, Ridge Road, Robin Lane
+and  drainage  improvements
 including all work and
 necessary therefor and incidental
 thereto, all as shown on and in
@@ -920,7 +933,7 @@ Local Government Services, Department of Community Affairs, State of New Jersey 
 Township Clerk and is available for public inspection.
 SECTION 6:
 The following additional matters are hereby determined, declared, recited and stated:
-The Improvement described in Section 3 of this Bond Ordinance is not a current expense, and is
+(a)  The Improvement described in Section 3 of this Bond Ordinance is not a current expense, and is
 a capital improvement or property that the Township may lawfully make or acquire as general improvements, and
 no part of the cost thereof has been or shall be specially assessed on property specially benefited thereby.
 (b)  The period of usefulness of the Improvement, within the limitations of the Local Bond Law, taking
@@ -929,6 +942,9 @@ reasonable life thereof computed from the date of the Bonds authorized by this B
 (C)  The Supplemental Debt Statement required by the Local Bond Law has been duly prepared and
 filed in the office of the Deputy Township Clerk and a complete executed duplicate thereof has been filed in the
 office of the Director, Division of Local Government Services, Department of Community Affairs, State of New
+Jersey. Such statement shows that the gross debt of the Township, as defined in the Local Bond Law, is increased
+by the authorization of the Bonds and Notes provided in this Bond Ordinance by $4,464,200 and the obligations
+authorized herein will be within all debt limitations prescribed by the Local Bond Law.
 An aggregate amount not exceeding $74,000 for items of expense listed in and permitted under
 Section 20 of the Local Bond Law is included in the estimated cost of the Improvements, as indicated herein.
 SECTION 7:
@@ -969,6 +985,7 @@ President Sohor
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2b0c5a57-fc53-45c5-8134-6d1299dc172d/Minutes_February_22__2022.pdf?disposition=inline#page=14) (text recognition)
 
 February 22, 2022, Council Combined Meeting  Page 14 of 16
+Nays:
 Abstentions: None
 Second reading/public hearing is scheduled for April 5, 2022.
 ORDINANCE NO. 2022-07
@@ -1047,6 +1064,7 @@ Due to staffing issues, the Middlesex County Improvement Authority has asked us 
 curbside recycling may be delayed for the foreseeable future. Residents should keep their recyclables at the
 curb for a few days after their scheduled pick-up day. We thank everyone for their patience. Visit
 oldbridge.com/recycling for more details
+6. PAINT DAY
 The next Paint Day will be this Saturday, February 12th from 8am to 12pm at the Township Recycling Center.
 Visit oldbridge.com/recycling for the full list of acceptable items
 PUBLIC COMMENT
@@ -1083,6 +1101,7 @@ Dr. Greenberg-Belli closed thanking Ms. Mary Granahan for all her expertise and
 wished her the best in her new position.
 Mr. Murphy  Mr. Murphy spoke about a personal family matter. Council Person Murphy asked if
 the proposed plans for the building knocked down on Old Matawan Road have been
+changed.
 The Business Administrator, Mr. Himanshu Shah, stated that the Township has not
 received any notification that the proposed plans have changed and that the whole
 area is in a Re-Development Zone.
@@ -1095,7 +1114,11 @@ Mr. Himanshu Shah, Business Administrator, spoke highly of the many accomplishme
 to Old Bridge and wished her well in her future endeavors.
 On a motion by Council Person Murphy, seconded by Council Person Desai, adjournment at 9:31pm was
 carried.
+Roll Call:
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
+President Sohor
+Nays: None
+Abstentions: None
 
 ## [Page 16](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2b0c5a57-fc53-45c5-8134-6d1299dc172d/Minutes_February_22__2022.pdf?disposition=inline#page=16) (text recognition)
 

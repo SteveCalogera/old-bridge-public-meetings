@@ -86,17 +86,27 @@ def parse(md):
 
     def record(item, vote):
         typ, num, end = item
-        if any(r["number"] == num and r["type"] == typ for r in rows):
+        same = next((r for r in rows if r["number"] == num and r["type"] == typ), None)
+        if same and (same["ayes"] or same["nays"] or not (vote["ayes"] or vote["nays"])):
             return  # the same measure named twice (e.g. in a later reference)
+        if same:
+            rows.remove(same)  # named earlier next to a roll call with no names; this one has them
         p = vote["page"]
+        checks = []
+        if not (vote["ayes"] or vote["nays"]):
+            checks.append("no names read")
+        elif present and len(set(vote["ayes"] + vote["nays"] + vote["abstain"] + vote["absent"])) < len(present):
+            checks.append("fewer names than members present")
+        twice = [n for n in vote["ayes"] if n in vote["nays"] + vote["abstain"] + vote["absent"]]
+        if twice:
+            checks.append(f"{', '.join(twice)} listed twice, as voting yes and as not voting yes")
+        result = ["passed" if len(vote["ayes"]) > len(vote["nays"]) else "failed"] if vote["ayes"] or vote["nays"] else []
         rows.append({
             "date": date, "type": typ, "number": num, "title": title_after(text, end),
             "motion_by": (vote["motion"] or ("", ""))[0], "seconded_by": (vote["motion"] or ("", ""))[1],
             "ayes": "; ".join(vote["ayes"]), "nays": "; ".join(vote["nays"]),
             "abstain": "; ".join(vote["abstain"]), "absent": "; ".join(vote["absent"]),
-            "result": ("passed" if len(vote["ayes"]) > len(vote["nays"]) else "failed")
-                      + ("" if not present or len(set(vote["ayes"] + vote["nays"] + vote["abstain"] + vote["absent"])) >= len(present)
-                         else "; check: fewer names than members present"),
+            "result": "; ".join(result + [f"check: {c}" for c in checks]),
             "minutes": f"{md.parent.name}/{md.name}", "page": p[1], "pdf_page": p[2],
         })
 
@@ -146,13 +156,18 @@ def main():
     md = ["# Township Council: recorded votes", "",
           f"{len(rows)} resolutions and ordinances with a roll-call vote, taken from the official minutes in this folder.",
           "**Machine-extracted, mostly from scanned pages.** Check the linked page of the minutes before relying on a vote.",
-          "Split votes (any nay or abstention) are in bold.", "",
+          "Split votes (any nay or abstention) are in bold.",
+          "**Check** in the last column marks a roll call that is incomplete or contradicts itself. Some of these are "
+          "the township's own errors: a few minutes list the same member as voting both yes and no.", "",
           "| Date | Measure | Title | Nays | Abstained | Absent | Source |", "|---|---|---|---|---|---|---|"]
     for r in sorted(rows, key=lambda r: (r["date"], r["number"]), reverse=True):
         split = r["nays"] or r["abstain"]
         meas = f"{r['type']} {r['number']}"
         title = r["title"][:140] + ("…" if len(r["title"]) > 140 else "")
         src = f"[minutes p.{r['page']}]({r['minutes'].replace(' ', '%20')}) · [PDF]({r['pdf_page']})"
+        check = [c[7:] for c in r["result"].split("; ") if c.startswith("check: ")]
+        if check:
+            src += f" · **Check:** {'; '.join(check)}"
         md.append(f"| {r['date']} | {'**' + meas + '**' if split else meas} | {title} | {r['nays']} | {r['abstain']} | {r['absent']} | {src} |")
     none = [(m, n) for m, n in per_meeting if n == 0]
     md += ["", "## Minutes with no votes listed here", "",

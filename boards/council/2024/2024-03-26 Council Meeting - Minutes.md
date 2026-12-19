@@ -41,6 +41,7 @@ DePalma with everyone present in favor, the Minutes of the Meetings of July 11, 
 September 12, and October 10, 2023, were approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Dr. Greenberg-Belli, and
 Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: Council Persons Desai, Murphy
 BILL LIST

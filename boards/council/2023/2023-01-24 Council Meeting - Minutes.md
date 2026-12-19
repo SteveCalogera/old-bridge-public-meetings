@@ -122,6 +122,7 @@ Roll Call:
 Ayes: Council Person DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 23-46
@@ -160,6 +161,7 @@ COUNCIL APPOINTMENT
 Motion taken for appointment to the Housing Authority for an unexpired term of 1/1/2019 to 5/31/2024
 Council Person Paskitti nominated Tracy Quackenbush.
 Council Person DeCaro nominated Lance Hilfman
+Roll Call:
 Council Persons DeCaro - Lance Hilfman
 Council Persons DePalma - Tracy Quackenbush
 Council Persons Garcia - Tracy Quackenbush
@@ -167,6 +169,7 @@ Council Persons Dr. Greenberg-Belli - Tracy Quackenbush
 Council Persons Paskitti - Tracy Quackenbush
 Council Persons Walker - Tracy Quackenbush
 Council President Sohor - Tracy Quackenbush
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 23-047
@@ -182,24 +185,26 @@ Tracy Prince
 Year Dungee
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be and are
 hereby made and the composition of the board is as follows:
+Expiration
 Township
 5/31/2025  Susan McCann-
-Council
+Authority  Year  Council
 Housing  5
 1/1/2021  5/31/2026  Mayor  Ramon A Paulino-
 Authority  Year
-Housing  5
-4/15/2022  5/31/2026
-Authority  Year
-Housing  5
+Housing  5  Township
+4/15/2022  5/31/2026  Catherine Fernbach-
+Authority  Year  Council
+Housing  5  Tracy Prince
 1/07/2019  5/31/2024
-Authority  Year
+Authority  Year  Quackenbush
 Housing  5
-1/1/2020  5/31/2024
+1/1/2020  5/31/2024  Tony Paskitti
 Authority  Year
 Housing  5  Dupree
-9/13/2022  5/31/2024
+9/13/2022  5/31/2024  Denise Rovitti-
 Authority  Year  Anderson
+Department
 Housing  5  DCA
 Authority Year  Appointment Community Corrine D. Rodriguez-
 Motion taken for appointment to the Rent Stabilization (Homeowner) for term of 1/1/2023 to 12/31/2025.
@@ -407,7 +412,13 @@ Open  1  Township  Debbie
 1/1/2023  12/31/2023 Representative
 Space  Year  Council  Walker
 Member
-Greenberg-
+Open
+Space Year  Greenberg-
+Open
+1/1/2022  12/31/2024  Member
+Space  Year  Chevalier
+BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following
+appointments be and are hereby made and the composition of the board is as follows:
 Filling  Type/
 Board  Term  Unexpired  Appointment Expiration  Position  Appointed  Name
 Term of:  By:
@@ -418,8 +429,14 @@ Open  1
 1/1/2023
 Space  Year
 Open  Township
-1/1/2022  12/31/2024
-Space  Council
+1/1/2022  12/31/2024  Member  Vacant
+Space  Year  Council
+Open  Township
+1/1/2022  12/31/2024  Member  Vacant
+Space  Year  Council
+Open  Township
+1/1/2022  12/31/2024  Member  Vacant
+Space  Year  Council
 Motion taken for appointment to the Zoning Board for an unexpired term for 1/1/2022 to 12/31/2023
 Council Person Dr. Greenberg-Belli nominated Teresa Baran
 Council Person DeCaro nominated Jeanette McGuire
@@ -612,6 +629,7 @@ Page 8 of 16
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b905a76d-03b4-4553-b9c6-c250a62aef4a/Minutes_January_24_2023.pdf?disposition=inline#page=9) (text recognition)
 
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 23-54
 RESOLUTION APPROVING PROFESSIONAL SERVICES CONTRACT WITH KING, MOENCH, HIRNIAK &
 COLLINS LLP FOR ENVIRONMENTAL LITIGATION SPECIAL COUNSEL CONTRACT #2023-06PS
 WHEREAS, the Township of Old Bridge requires the services of a law firm to assist the Township
@@ -720,7 +738,7 @@ accordance with the requirements the Local Public Contracts Law, N.J.S.A. 40A:11
 59 for the rehabilitation of the DPW Men's and Women's Restroom and Locker Room; and
 WHEREAS, seventeen (17) responsive bids were received as follows:
 Harshi Construction
-Nela Carpentry and Masonry, LLC
+Nela Carpentry and Masonry, LLC  $ 248,000.00
 3.  J & M Quality Contracting, LLC  $ 272,000.00
 4.  Northeastern Interior Services, LLC  $ 296,000.00
 5.  Aero Plumbing & Heating Co., Inc.  $ 318,849.00
@@ -791,6 +809,7 @@ County Environmental Health Act (CEHA) Environmental Programs
 Public Health Nursing
 Public Health Inspection
 Epidemiology and Bioterrorism
+municipal budget expenditures by avoiding higher priced vendors for such services; and
 WHEREAS, the Township Council acknowledges that sufficient funds exist for the purpose ofthis
 resolution, per Cert. #2971
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old
@@ -816,6 +835,7 @@ OBT 75% In Kind  $17,016.75
 WHEREAS, the Old Bridge Township Council has applied for funding from the Governor's Council on
 Alcoholism and Drug Abuse through the County of Middlesex and has received further information regarding the
 funding as provided by the Middlesex County Department of Community services by letter dated October 31,
+2022; and
 WHEREAS, the FY2024 Municipal Alliance DEDR Award for Old Bridge is $22,689.00 which includes a
 base award of $19,146.00 and a supplement award of $3,543.00; and
 WHEREAS, Old Bridge is required to provide a 25% Cash Match ($5,672.25) and In Kind Match
@@ -832,15 +852,23 @@ local government and law enforcement officials, schools, nonprofit organizations
 parents, youth, and other allies in efforts to prevent alcoholism and drug abuse in communities throughout
 New Jersey; and
 WHEREAS, the Township Council of Old Bridge Township, County of Middlesex, State of New Jersey
+recognizes that the abuse of alcohol and drugs is a serious problem in our society amongst persons of all ages;
+and therefore, has an established Municipal Alliance Committee; and
 WHEREAS, the Old Bridge Township Council further recognizes that it is incumbent upon not only public
 officials but upon the entire community to take action to prevent such abuses in our community; and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of Old Bride Township, Middlesex
+County, State of New Jersey, as follows:
 1. The Old Bridge Township_Council does hereby authorize submission of a strategic plan for the Old
 Bridge Municipal Alliance grant for fiscal year 2024 as follows:
 Base Award  $19,146.00
 Supplemental  $3,543.00
+Total FY2024  $22,689.00
+OBT 25% Cash Match $5,672.25
+OBT 75% In Kind  $17,016.75
 The Old Bridge Township Council acknowledges the terms and conditions for administering the
 Municipal Alliance grant, including the administrative compliance and audit requirements.
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION 23-59
 RESOLUTION AUTHORIZING AND APPROVING SHARED SERVICES AGREEMENT
 BETWEEN THE TOWNSHIP OF OLD BRIDGE AND THE TOWNSHIP OF MARLBORO
 FOR USE OF THE MARLBORO SWIM CLUB BY OLD BRIDGE RESIDENTS
@@ -918,7 +946,7 @@ WHEREAS, copy of said declaration is filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the
 Township of Old Bridge that the Tax Collector is hereby authorized to cancel and refund taxes as detailed
 Billing to be
-Block  Qualifier  Cancelled  Amount
+Block  Lot  Qualifier  Cancelled  Amount
 10254  13.11  2020  $8,068.84  $ 8,068.84
 2021  $8,168.18  $ 8,168.18
 2022  $8,304.75  $ 8,304.75
@@ -943,6 +971,7 @@ SAFE AND SECURE COMMUNITIES GRANT PROGRAM CONTINUATION FUNDING (GRANT #23-1215)
 WHEREAS, the Township of Old Bridge Police Department has been awarded a State Subaward by the
 Office of the Attorney General, State of New Jersey to be provided by the NJ Dept. of Law &
 Public Safety, Office of the Attorney General to fund projects under the Safe and Secure Communities Grant
+Program SFY23; and
 WHEREAS, Old Bridge Township Acting Chief of Police, Donald F. Fritz Jr. agrees to comply with all
 requirements imposed by the Department of Law and Public Safety (L&PS) and the Office of Attorney General
 (OAG) concerning special requirements of all Federal, State, municipal laws and regulations and Department of
@@ -959,6 +988,7 @@ $32,400.00 for the State Fiscal Period 2023 (March 15, 2023, to March 14, 2024)
 with a Fringe Benefits local match of $235,115.00 for two law enforcement personnel addressing crime
 in a focused community-oriented manner with total salaries and fringe benefits applied to this grant
 therefore equaling $267,515.00.
+Page 13 of 16
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b905a76d-03b4-4553-b9c6-c250a62aef4a/Minutes_January_24_2023.pdf?disposition=inline#page=14) (text recognition)
 
@@ -1025,9 +1055,11 @@ present in favor, the report of the administrator was accepted.
 Roll Call:
 Ayes: Council Person DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 Nays: None
+Abstentions: None
 Absent from Dias: None
 1. CHRISTMAS TREE PICKUP
 Christmas tree pickup is ongoing throughout the month of January. Please visit oldbridge/recycling for the full
+schedule.
 2. PAINT DAY
 The next County Paint Day is scheduled for Saturday, February 11th. Residents from Middlesex County are
 welcome to drop off paint, as well as fluorescent bulbs, from 8am - 12pm at the Recycling Drop-off Center. For
@@ -1121,7 +1153,7 @@ Nays: None
 Abstentions: None
 Absent from Dias: None
 Mary R. Sohor, President
-имо
+ita  имо
 Kathryn Hutchinson, Township Clerk
 Adopted: March 14, 2023
 Council Meeting Minutes Jantary 24:2023  Page 16 of 16

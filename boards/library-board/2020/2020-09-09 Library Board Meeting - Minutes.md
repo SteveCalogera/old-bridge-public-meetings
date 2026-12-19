@@ -1,4 +1,4 @@
-# Library Board: Minutes, Library Board Meeting of 2020-10-09
+# Library Board: Minutes, Library Board Meeting of 2020-09-09
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/97e70e22-69e4-425e-bda4-f5c39bb9edf1/10_09_20_Library_Board_Minutes.pdf?disposition=inline) (6 pages)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/97e70e22-69e4-425e-bda4-f5c39bb9edf1/10_09_20_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+SEPTEMBER 9, 2020
+Present:  Frank Weber  President
+Joan George  Vice President
+Barbara Cannon  Secretary
+Rocco Celentano  Supt. of Schools' Alternate
+Sam Rizzo  Mayor's Alternate
 Zainab Syed  Trustee
 Kevin Borsilli  Trustee
 Michael Bobish  Library Director
@@ -20,7 +29,7 @@ Minutes
 Motion: made by Kevin Borsilli, seconded by Frank Weber to Approve the August 12, 2020
 Regular Board Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Sam
 Rizzo, Zainab Syed, and Frank Weber.
-Motion: made by Rocco Celentano, seconded by Frank Weber to approve the August 12, 2020  the August 12, 2020
+Motion: made by Rocco Celentano, seconded by Frank Weber to approve the August 12, 2020
 Executive Board Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Sam
 Rizzo, Zainab Syed, and Frank Weber.
 Old Business
@@ -36,6 +45,12 @@ George, Sam Rizzo, Zainab Syed, and Frank Weber.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/97e70e22-69e4-425e-bda4-f5c39bb9edf1/10_09_20_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Parking Lot Wireless Project
+Mr. Bobish advised that the expansion of Wi-Fi has been completed. The Wi-Fi range was
+expanded up to the DPW building, to the bus stop and through the gardens. Mr. Bobish stated
+that the Wi-Fi has been advertised as available to the public.
+Exterior Chrome Book Use
+Mr. Bobish informed the Board that computer devices can be tethered, and the library has them
 in stock. Mr. Bobish explained he feels there is little need at this time to lend out computer
 devices for use outside. The public demand for computer use is very light as compared to the
 demand at the initial shut down.
@@ -61,12 +76,20 @@ said the committee is looking to submit requests that are more "pay as you go" s
 rather than contract bound services. The committee will be meeting again to go through the
 responses from these vendors. Mr. Weber stated that some technology updates have already
 been addressed, such as the Wi-Fi expansion and that Mr. Bobish is currently getting quotes
-from four IT vendors, who submitted previous quotes, in a new format. Mr. Weber
+trom four IT vendors, who submitted previous quotes, in a new format. Mr. Weber
 recommended that these requests should be "time and material" requests, and that along with
 additional in-house support there would be no need for any long term maintenance contracts.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/97e70e22-69e4-425e-bda4-f5c39bb9edf1/10_09_20_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Security Procedure Update
+Mr. Bobish sent a document with procedures for disruptive incidents to the Executive Board
+members on September 2"d. He said these procedures work within the confines of the existing
+rules, as opposed to changing any rules. Mr. Bobish said he received feedback, which he plans
+to add to his document and resubmit to the Board next week in the hopes of having a meeting
+soon. Mr. Weber stated that any recommendations should go to the Policy Committee and asked
+that any Board Members who would like to serve on this committee, contact him.
+Mrs. Cannon asked Mr. Weber about a previous discussion regarding the Library's Reopening
 Plan, more specifically, the Governor's Executive Order. Mr. Weber stated that he discussed the
 Executive Order with the attorney and was informed that the limit is 25% or 25 people,
 whichever is smaller, and includes all of the staff working in the main library, the Circulation
@@ -91,7 +114,7 @@ Mr. Bobish conducted a statistical staffing analysis of the door counts and of t
 circulation transactions of the 6 months prior to the pandemic (September 2019 through February
 2020). He identified peak usage patterns and evaluated typical staffing patterns for those times
 to see if they matched. He said he submitted his report, including staffing recommendations to
-the Personnel Committee and the Executive Board on September 4"h and requested a follow up
+the Personnel Committee and the Executive Board on September 4" and requested a follow up
 meeting with the Personnel Committee for further discussion and review. Dr. George advised
 that the Personnel Committee will meet as soon as all of the committee members are available.
 DSS Reorganization Report
@@ -101,6 +124,13 @@ information in them.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/97e70e22-69e4-425e-bda4-f5c39bb9edf1/10_09_20_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Strategic Planning Report
+Dr. George suggested that the director meet with the Executive Board to define what needs to be
+done next. Mr. Bobish agrees that the assistance of the board would be beneficial in completing
+the strategic plan.
+Motion: made by Joan George, seconded by Barbara Cannon to table items A thru C under New
+Business until the October 8" meeting with the condition that the Director and the committee
+continues their efforts to move things forward. Vote Yes: Kevin Borsilli, Barbara Cannon,
 Rocco Celentano, Joan George, Sam Rizzo, Zainab Syed, and Frank Weber.
 Directors Report
 Dr. George commented on the Security Incident Procedures document submitted by the Director.
@@ -130,15 +160,20 @@ and to look at certain holidays in order to clarify them.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/97e70e22-69e4-425e-bda4-f5c39bb9edf1/10_09_20_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Technology
+No report. An update on technology was given by Mr. Borsilli earlier in the meeting.
+Personnel
+Motion: made by Joan George, seconded by Frank Weber to approve the recall of Marcy Kagan
+to the position of part-time Library Assistant, effective September 1, 2020. Vote Yes: Kevin
 Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Sam Rizzo, Zainab Syed, and Frank
-Weber.
 Motion: made by Joan George, seconded by Frank Weber to approve the recall of Amy
 Trombetta to part-time Library Assistant, effective September 14, 2020. Vote Yes: Kevin
 Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Sam Rizzo, Zainab Syed, and Frank
+Weber.
 Finance
 No report.
 Action on bills
-There was a discussion on the revision to the August 12"h bill listing. Mr. Weber said the date
+There was a discussion on the revision to the August 12th bill listing. Mr. Weber said the date
 the Board takes the action should be the date you report the list for and that revising a previously
 approved bill list makes it confusing. He said to take the vote, but wants this to be clarified. Mr.
 Borsilli explained that we are approving the revision of the amount that was paid in August not
@@ -160,6 +195,14 @@ Monday through Saturday, and has dedicated time in the mornings for seniors. She
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/97e70e22-69e4-425e-bda4-f5c39bb9edf1/10_09_20_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
+are scheduling appointments for computer use at 1-hour increments, offering curbside service
+and allowing patrons to browse within the library. She mentioned that all patrons are required to
+have their temperatures taken and wear a mask upon entering the library, and they have not had
+any issues with any patrons. She offered to meet with the Board at any time to discuss Monroe's
+services.
+Library Staff Member Marilyn Lubin said she would like to return to work in the Youth Services
+department and feels she can offer many services and programs utilizing Zoom. She said she
+would like to see this department open.
 Library Staff Member Marcy Kagan thanked everyone for the opportunity to speak. She
 expressed her concerns for the limited services being offered and feels that more library
 programs can be made available. She said that she would be able to provide more at full-time
@@ -175,7 +218,7 @@ Motion: made by Rocco Celentano, seconded by Frank Weber to adjourn the meeting 
 p.m. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Sam Rizzo,
 Zainab Syed, and Frank Weber.
 Respectfully submitted,
-Barna I. Canno
+Barna I. Cannon
 Barbara Cannon, Secretary
 Library Board of Trustees
 Date Approved: October 14, 2020

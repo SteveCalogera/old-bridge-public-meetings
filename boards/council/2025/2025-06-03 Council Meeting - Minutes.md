@@ -40,6 +40,7 @@ unaware of the requirements to notice to the affected property owners. They aske
 the June 24th meeting.
 Performance Guarantee Reduction - Oaks at Glenwood - Phase 1D, Block(s): 7111. 7112. 7113 Lot(s):
 1-20. 1-7. 2-4. Aster Circle. Application #54-17P (Postponed from May 13. 2025, without additional
+noticing)
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
 with everyone present in favor, the public comment portion was opened
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, Council Vice
@@ -127,6 +128,7 @@ Township Engineer and Veena Sawant, Township Planner both discussed in more deta
 frontage and location of the properties in question.
 Mark Roselli, Township Attorney stated for the record that the proprietor of Vingo Wine & Spirits did
 submit a letter to the Township Clerk's office with no objection to the new restaurant selling liquor at the
+location of the on-site consumption license in the old Friendly's building.
 Combined Council Meeting June 3, 2025  Page 2 of 15
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aafc6edc-15fb-41d3-9d29-d84e8ff1e15b/June_3_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
@@ -134,11 +136,13 @@ Combined Council Meeting June 3, 2025  Page 2 of 15
 Councilman Paskitti stated that Vingo Wines is a package goods store and no consumption is allowed on
 the property. The new restaurant will have consumption on the premises. He also wanted to mention
 that the owner of Vingo Wines has no issues with the new restaurant having liquor sales.
+BILL LIST
 On a motion by Councilman Murphy, seconded by Councilman Paskitti, with everyone present in
 favor, the bill list in the amount of $24,465,562.54 was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-156
@@ -181,6 +185,7 @@ ordinance.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
 with everyone present in favor, Ordinance No. 25-17 Fixing The Salaries Of Certain Officers And
@@ -277,8 +282,8 @@ to read as follows [added portions are underlined and bolded; deleted portions h
 § 160-30 Fees for Before and After School Day-Care Program.
 The fees for the Before and After School Day-Care Program shall be as follows:
 Elementary After School (Program "A"), per child, per month:
-(1) Five days per week:
-(2) Four days per week:
+(1) Five days per week:  $350 $370
+(2) Four days per week:  $330 $350
 (3) One to three days per week: $260
 B. Before School (Program "B"), per child, per month:
 (1) Five days per week:
@@ -314,6 +319,7 @@ Notwithstanding any other provision hereof, this Ordinance shall not take effect
 after its final passage by the Council and approval by the Mayor, where such approval is required, unless
 the Council shall have also adopted a resolution declaring an emergency and at least two thirds (2/3) of all
 the members of the council vote in favor of such resolution.
+CONSENT AGENDA
 On a motion by Councilman Paskitti, seconded by Councilman Accettulli, with everyone present
 in favor, the consent agenda was brought forward for consideration and for items for separation.
 A separate vote will be taken to adopt the following resolutions individually.
@@ -353,6 +359,7 @@ received from Elite Vehicle Solutions, having an address at 4168 Dunroamin Road,
 Jersey 07727, under State Contract #17-Fleet-00749, in the amount not to exceed $11,956.92
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #3171 certifying the existence of a sufficient appropriation to fund the said
+contract.
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution
 is an express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
@@ -535,6 +542,7 @@ RESOLUTION ACCEPTING OLD BRIDGE TOWNSHIP PLANNING BOARD'S RECOMMENDATION
 AND DESIGNATING BLOCK 8005, LOTS 9.11 AND 11.11 AND BLOCK 9000, LOT 8 ON THE TAX
 MAP OF THE TOWNSHIP OF OLD BRIDGE AS A NON-CONDEMNATION AREA IN NEED OF
 REDEVELOPMENT PURSUANT TO N.J.S.A. 40A:12A-1 ET SEQ. AND AMENDING MANNINO PARK
+TRACT REDEVELOPMENT AREA
 WHEREAS, the Local Redevelopment and Housing Law, N.J.S.A. 40A: 12A-1 et seq., as amended
 and supplemented (the "Redevelopment Law"), authorizes municipalities to determine whether certain
 parcels of land in the municipality constitute areas in need of redevelopment and rehabilitation; and
@@ -649,6 +657,7 @@ Property Tax Billing For The 3rd Quarter Of 2025i was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti and Council
 Vice President Dr. Greenberg-Belli and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO.25-160
@@ -760,6 +769,7 @@ John De Cruz requested a private meeting with the council members and a police c
 issues he has with the town. Mark Roselli, Township Attorney, asked Mr Cruz to send an email to the
 business administrator indicating that he was at the meeting and stated what issues he needs to discuss.
 The business administrator can determine who the appropriate personnel would be to have the
+discussion.
 Maryann Sweet stated that everyone has the right to fly whatever flag they want. She goes on to say that
 her grandfather fought in World War Il and stated that he would never say that he fought for the politics of
 exclusion, he fought for the rights to keep America free.
@@ -845,11 +855,14 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-165
 RESOLUTION TO EXCLUDE PUBLIC
 (N.J.S.A. 10:4-12:13)
+BE IT RESOLVED by the Township Council of the Township of Old Bridge that the public shall be
 excluded from this meeting pursuant to N.J.S.A. 10:4-13 for attorney client privileged matters and contract
 negotiations for the discussion of the following matter or matters:
 COLLECTIVE BARGAINING AGREEMENTS - MOA FOR TEAMSTERS LOCAL UNION 469 NON
 PROFESSIONALS 2025-2028 AND TEAMSTERS LOCAL UNION 469 PROFESSIONALS 2025-2028
 BE IT FURTHER RESOLVED that this meeting:
+Shall not reconvene this evening; or
+Shall reconvene in public session upon conclusions of the discussions
 and that the minutes or other record of these discussion shall be available to be disclosed to the public
 when the need for its exclusion from the public no longer exists as determined by vote of the governing
 body at a public session.
@@ -908,6 +921,7 @@ The Teamsters Local 469 Professionals was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-167

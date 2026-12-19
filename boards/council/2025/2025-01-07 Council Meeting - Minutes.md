@@ -20,6 +20,7 @@ loss of a very dear friend this past week, Philip McGovern, who worked for the P
 very active in town. He will be missed by many. Council President Sohor also asked for a moment of
 silence for all that have perished in New Orleans. Mayor Walker wanted to remember Phil Teranova for
 his vital contributions in starting the Before and After Program in Old Bridge in 1989 and schoolteacher in
+town.
 Council President Sohor asked Council Person Paskitti for our prayer.
 Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance
 with the Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting
@@ -37,9 +38,9 @@ ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS
 TO CULTURAL ARTS
 WHEREAS, the following members are being appointed to the Cultural Arts Committee by Mayor Eleanor
 Walker:
-Expiration  Appointed By:
+Expiration  Position  Appointed By:
 Cultural Arts  3 Years 1/1/2025  12/31/2027  Evelyn Rosario
-Cultural Arts  12/31/2027  Angela Cuozzo
+Cultural Arts  3 Years  1/1/2025  12/31/2027  Angela Cuozzo
 ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS TO
 ENVIRONMENTAL COMMISSION
 EXECUTIVE ORDER 2025-002
@@ -58,6 +59,7 @@ EXECUTIVE ORDER 2025-003
 ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS
 TO HISTORICAL COMMISSION
 WHEREAS, the following members are being appointed to the Historical Commission by Mayor Eleanor
+Walker:
 Type/
 Board  Term  Appt.  Expiration  Position  Appointed By: Name
 Historical  3 Years 1/1/2025  12/31/2027  Class A  Mayor  Richard Pucciarelli
@@ -75,11 +77,12 @@ ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS
 TO PLANNING BOARD
 WHEREAS, the following members are being appointed to the Planning Board by Mayor Eleanor Walker:
 Board
-Planning
+E2312025  Players Alleyinted By:
+Planning  Mayor's  Gary Hagopian
 Board
-Planning
+Planning  Kasey Lenning
 Board
-Planning  ==E
+Planning  ==E  Tina Masella
 Board
 Planning  Edward Ferrara
 ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS TO
@@ -89,6 +92,9 @@ ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS
 TO SHADE TREE COMMISSION
 WHEREAS, the following members are being appointed to the Shade Tree Commission by Mayor
 Eleanor Walker:
+AP1I2025  Position Appointed By:
+Gina Talamo
+12/31/2029  William Hoban
 ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS TO
 RECREATION ADVISORY
 EXECUTIVE ORDER 2025-008
@@ -97,7 +103,7 @@ TO RECREATION ADVISORY
 WHEREAS, the following members are being appointed to the Recreation Advisory Board by Mayor
 Eleanor Walker:
 Expiration
-Recreation  12/31/2025  Associate  Mayointed By:  Gina Talamo
+Recreation  1/1/2025  12/31/2025  Associate  Mayointed By:  Gina Talamo
 APPOINTMENTS - MAYOR WITH COUNCIL CONSENT
 Library Board
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
@@ -114,7 +120,7 @@ MAYORAL APPOINTMENTS WITH ADVICE AND CONSENT OF THE TOWNSHIP COUNCIL
 BE IT RESOLVED that the following appointments are made by Mayor Eleanor Walker with the
 advice and consent of the Township Council:
 Term Start Date  Term End Date
-Library Board  Gina Talamo
+Library Board  12/31/2028  Gina Talamo
 (Unexpired Term)
 APPOINTMENTS - MAYOR WITH COUNCIL CONSENT
 Redevelopment Commission
@@ -199,11 +205,14 @@ THE TOWNSHIP CLERK AS TAX ASSESSMENT OFFICER
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey that the Township Clerk, Kathryn Hutchinson be and is
 hereby designated as the Tax Assessment Officer for the Township of Old Bridge for the year 2025.
+Chief Financial Officer
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
 with everyone present in favor, the appointment of the Chief Financial Officer, Dawn Swoboda,
+was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias:
 Combined Council Meeting January 7, 2025  Page 3 of 40
 
@@ -239,6 +248,7 @@ hereby designated as the Tax Search Officer for the Township of Old Bridge for t
 Municipal Housing Liaison
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Garcia, with
 everyone present in favor, the appointment of the Municipal Housing Liaison, Veena Sawant was
+approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -255,6 +265,7 @@ NOW THEREFORE BE IT RESOLVED, by the Governing Body of the Township of Old Bridg
 the County of Middlesex, and the State of New Jersey that Veena Sawant is hereby appointed by the
 Governing Body of the Township of Old Bridge as the Municipal Housing Liaison for the administration of
 the affordable housing program, pursuant to and in accordance with Sections 250-68 of the Township of
+Old Bridge's Municipal Code.
 Ethical Standards Board
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Garcia, with
 everyone present in favor, the below listed appointments of the Ethics Board were approved.
@@ -273,7 +284,7 @@ OLD BRIDGE TOWNSHIP ETHICAL STANDARDS BOARD
 WHEREAS, the following members are being appointed to the Ethical Standards Board:
 Filling  Type/
 Board  Unexpired  Appointment Expiration  Position  Appointed  Name
-Term of:
+Term of:  By:
 Ethics  5  Township  Guniz
 Board  1/1/2025  1/31/2029  Member  Deniz
 Year  Council
@@ -394,7 +405,7 @@ Councilwoman DeCaro
 Councilman DePalma
 Councilman Desai
 Councilman Garcia
-Councilman Murphy
+Councilman Murphy  xxx
 Councilman Paskitti
 Council Vice President
 SOHOR  Dr. Greenberg-Belli
@@ -628,15 +639,17 @@ Councilman Murphy
 Councilman Paskitti
 Council Vice President
 ACCETTULLI  Dr. Greenberg-Belli
+× ×
 Council President Sohor
 Motion/Nomination  Roll Call Nomination Of Erik DePalma
 DEPALMA  ABSTAIN  ABSENT
 Councilman Accettulli
 Councilwoman DeCaro
+× ×
 Councilman DePalma
 Councilman Desai
 Councilman Garcia
-Councilman Murphy
+Councilman Murphy  xxxx
 Councilman Paskitti
 DEPALMA  Council Vice President
 Combined Council Meeting January 7, 2025  Page 9 of 40
@@ -781,45 +794,56 @@ WHEREAS, the following members are being appointed to the Rent Stabilization Boa
 Filling  Type/
 Board  Term  Unexpired  Appointment  Expiration  Position  Appointed  Name
 Term of:  By:
-Township  Glenda
-1/1/2025  12/31/2027  Tenant
+Rent  Township  Glenda
+Stabilization 3 Year  1/1/2025  12/31/2027  Tenant
 Council  Paige
-Alternate  Township  Ellen
-1/1/2025  12/31/2027  Council  Stoever
+Board
+Rent  Alternate  Township  Ellen
+Stabilization  3 Year  1/1/2025  12/31/2027  Council  Stoever
 Tenant
-Township  Gina
-1/1/2025  12/31/2027 Landlord
+Board
+Rent  Township  Gina
+Stabilization 3 Year  1/1/2025  12/31/2027 Landlord
 Council  Talamo
+Board
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following
 appointments be and are hereby made and the composition of the board is as follows:
 Filling  Type/
 Board  Term  Unexpired Appointment Expiration  Position  Appointed  Name
 Term of:  By:
-Township  Elizabeth
-1/1/2024  12/31/2026  Tenant
+Rent  Township  Elizabeth
+Stabilization  1/1/2024  12/31/2026  Tenant
 Year  Council  Sapp
-Township  Theresa
+Board
+Rent  Township  Theresa
 1/1/2023  12/31/2025  Tenant  Council
 Year  Vidal
-Township  Glenda
-1/1/2025  12/31/2027  Tenant
+Board
+Rent  Township  Glenda
+Stabilization  1/1/2025  12/31/2027  Tenant
 Year  Council  Paige
-Township  Tony
+Board
+Rent  Township  Tony
 1/1/2023  12/31/2025 Homeowner  Council  Paskitti
 Year
-12/31/2027  Alternate  Township  Ellen
-1/1/2025  Tenant  Council  Stoever
-Year
-Township  Gina
+Board
+Rent  Alternate  Township  Ellen
+1/1/2025  12/31/2027
+Year  Tenant  Council  Stoever
+Board
+Rent  Township  Gina
 1/1/2025  12/31/2027  Landlord
 Year  Council  Talamo
-Township  Diana
+Board
+Rent  Township  Diana
 1/1/2023  12/31/2025  Landlord  Penn
 Year  Council
-Township  Leon
-1/1/2023  12/31/2025  Homeowner
-Council  Scogno
-Alternate  Township  Mary Ann
+Board
+Rent  Township  Leon
+Stabilization  1/1/2023  12/31/2025  Homeowner
+Year  Council  Scogno
+Board
+Rent  Alternate  Township  Mary Ann
 Stabilization Year  1/1/2023  12/31/2025
 Homeowner  Council  Sweet
 Township  Vincent
@@ -874,10 +898,10 @@ Type/
 Board  Term Appt. Expiration Position  Appointed  Name
 By:
 Zoning Board of  Board  Township  James
-4 Year 1/1/2025 12/31/2028  Member
+4 Year 1/1/2025 12/31/2028  Member  Sullivan
 Adjustment  Council
-Zoning Board of  Board
-4 Year 1/1/2025 12/31/2028
+Zoning Board of  Board  Delores
+4 Year 1/1/2025 12/31/2028  Gomez
 Adjustment  Member
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the preceding
 appointments be and are hereby made and the composition of the board shall be as follows:
@@ -1057,18 +1081,21 @@ RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE AUTHORIZING
 THE PAYMENT OF BILLS, CLAIMS AND STATEMENTS AGAINST THE TOWNSHIP OF OLD
 BRIDGE IN THE TOTAL AMOUNT OF $2,147,610.37
 WHEREAS, the Business Administrator is responsible for approving all vouchers subject to
+preaudit and control; and
 WHEREAS, the Director of Finance is responsible for the preaudit, disbursement and control over
 all expenditures to ensure that budget appropriations are not exceeded; and
 WHEREAS, the finance committee of the Township Council are satisfied that with respect to the
 bill listing detailed below, there is a corresponding detailed bill or voucher supporting each payment and
 confirmation that goods or services have been received or rendered; and
 WHEREAS, the Township Council therefore desires to approve payment of the bills, claims and
+statements of the Township of Old Bridge as stated herein.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
+hereby approved and filed as necessary.
 Amount
-12/31/2024  756,202.03
+12/31/2024  Accounts Payable  756,202.03
 12/20/2024  Payroll  $ 1,232,543.75
 12/20/2024  Payroll Overtime  158,864.59
 Total  $ 2,147,610.37
@@ -1163,10 +1190,10 @@ Public Awareness notices
 NOW, THEREFORE, BE IT RESOLVED by the Mayor and Township Council of the Township of
 Old Bridge hereby designate the following as the newspapers to receive notices of the Township of Old
 Bridge pursuant to the Act aforesaid:
-Newspaper  Area of Publication
-Neptune, NJ  Circulated in Old Bridge, NJ
-Circulated in Old Bridge, NJ
-Circulated in Old Bridge, NJ
+Newspaper  Area of Publication  Circulation
+Asbury Park Press  Neptune, NJ  Circulated in Old Bridge, NJ
+Home News Tribune  Neptune, NJ  Circulated in Old Bridge, NJ
+Star Ledger  Newark, NJ  Circulated in Old Bridge, NJ
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-17
 RESOLUTION AUTHORIZING THE TAX COLLECTOR TO CHARGE INTEREST AND SETTING
@@ -1247,7 +1274,7 @@ Flagstar Bank  Santander Bank  BCB Community Bank
 NJ Cash Management Fund  Affinity Federal Credit Union  Manasquan Bank
 Also, the following brokerage firms and dealers with whom the designated officials may deal, should be
 included:
-Wells Fargo  PNC Capital Markets  Chase Manhattan Bank
+First Albany Corp.  Wells Fargo  PNC Capital Markets  Chase Manhattan Bank
 Each month, the Chief Financial Officer shall prepare a report for the Township Council that consists of
 the following:
 A summary of all investments made or redeemed
@@ -1257,6 +1284,7 @@ Income earned on deposits and investments
 • Market value of investments and disclosure and how the value was determined
 • A listing of accounts or deposits that do not earn interest.
 The approved cash management policy is an integral part of this document. A copy of the Plan is
+attached.
 Combined Council Meeting January 7, 2025  Page 18 of 40
 
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a20f2df2-bb55-4561-bc79-4e4b60305db5/January_7_2025_Minutes.pdf?disposition=inline#page=19) (text recognition)
@@ -1330,7 +1358,7 @@ Governmental Unit Deposit Protection Act (GUDPA). The Chief Financial Officer mu
 annual certification from the banks. The various vehicles of investment include the following
 Bonds or other obligations of the United States of America or obligations guaranteed by
 the United States of America. This includes instruments such as Treasury bills, notes,
-Combined Council Meeting January 7, 2025
+Combined Council Meeting January 7, 2025  Page 19 of 40
 
 ## [Page 20](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a20f2df2-bb55-4561-bc79-4e4b60305db5/January_7_2025_Minutes.pdf?disposition=inline#page=20) (text recognition)
 
@@ -1338,8 +1366,10 @@ Government money market mutual funds.
 Any federal agency or instrumentality obligation authorized by Congress that matures
 within 397 days from the date of purchase and has a fixed rate of interest not dependent
 on any index or external factors. This eliminates derivatives, indexed rate, or rate reset
+obligations.
 Bonds or other obligations of the local unit or school districts of which the local unit is a
 Any other obligations with maturities not exceeding 397 days, as permitted by the
+Division of Investments.
 Local government investment pools, such as New Jersey CLASS, and the New Jersey
 Arbitrage Rebate Management Program.
 New Jersey State Cash Management Fund.
@@ -1385,6 +1415,8 @@ for the year. By keeping a log of this money as it is deposited each day, the mo
 immediately utilized for investment purposes.
 The banking services and investment purchases are exempted from the bidding provisions of the
 Local Contracts Law. However, hiring of investment advisors is still subject to requirements of
+hiring professionals.
+Assuring Compliance
 The Cash Management Plan of the Township of Old Bridge shall be subject to the Annual Audit
 conducted pursuant to N.J.S. 40A:5-4.
 The official charged with the custody of the monies of the Township shall deposit them as designated by
@@ -1524,7 +1556,7 @@ Township of Old Bridge as Bond Counsel.
 Availability of Funds #3127 has been received for the contract assuring that there are sufficient
 funds in the appropriations) to fund the purchases anticipated in the current budget year.
 4. The availability of a sufficient appropriation to fund the contract authorized in this resolution is an
-express and mandatory condition of the award of this contract.
+express and mandatory condition of the award of this contract.  To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
 expenditure pursuant to this contract is wholly contingent upon the municipal governing body
 establishing an appropriation from which such future purchases will be paid
@@ -1597,6 +1629,8 @@ and available to undertake such work; and
 WHEREAS, CAFS of Old Bridge is a licensed New Jersey forestry firm; and
 WHEREAS, CAFS has received the recommendation of the Fair and Open Process Review
 Committee pursuant to the Fair and Open Process; and
+WHEREAS, the Township Council wishes to approve Contract #2025-05PS with CAFS for
+purposes of providing the aforesaid professional forestry service for the Township of Old Bridge for 2025 in
 an amount not to exceed $25,000.00 (Trust).
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
@@ -1747,6 +1781,7 @@ is an express and mandatory condition of the award of the contract. To the exten
 contract contemplates expenditures in future budget year, such amounts are not certified
 and any expenditure pursuant to this contract is wholly contingent upon the municipal
 governing body establishing an appropriation from which such future purchases will be
+paid.
 5.  This is contract for professional services and according to New Jersey Public Contract law,
 the Township Clerk shall publish a statement of reasons for awarding of the contract, to
 wit: Grant Consulting Services for the Township of Old Bridge.
@@ -1924,6 +1959,7 @@ Township Clerk shall publish a statement of reasons for awarding of the contract
 Defender for the Township of Old Bridge.
 This Resolution is conditioned upon the following:
 Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
+Township Clerk.
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the Vendor with signing the mandatory affirmative action language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
@@ -1942,6 +1978,7 @@ service contract for 2025; and
 WHEREAS, the Township received one (1) proposal and opened same on December 4, 2024; and
 WHEREAS, Christopher J. Dasti, Esq. of the Firm Dasti & Staiger, P.C. submitted a proposal and
 is a licensed New Jersey law attorney and is recognized as capable and available to undertake such work;
+and
 WHEREAS, Christopher J. Dasti, Esq. has received the recommendation of the Fair and Open
 Process Review Committee pursuant to the Fair and Open Process
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
@@ -2013,6 +2050,7 @@ is an express and mandatory condition of the award of the contract.
 contract contemplates expenditures in future budget year, such amounts are not certified
 and any expenditure pursuant to this contract is wholly contingent upon the municipal
 governing body establishing an appropriation from which such future purchases will be
+paid.
 5.  This is contract for professional services and according to New Jersey Public Contract law,
 the Township Clerk shall publish a statement of reasons for awarding of the contract, to
 wit: Risk Management Consultant for the Township of Old Bridge
@@ -2113,6 +2151,7 @@ is an express and mandatory condition of the award of this contract. To the exte
 contract contemplates expenditures in future budget year, such amounts are not certified
 and any expenditure pursuant to this contract is wholly contingent upon the municipal
 governing body establishing an appropriation from which such future purchases will be
+paid
 This is a contract for professional services and according to New Jersey Public Contract
 Law; the Township Clerk shall publish a statement of reasons for awarding of the contract,
 to wit: Labor Counsel for the Township of Old Bridge.
@@ -2244,6 +2283,7 @@ Council approve a contract for compensation of Mark Roselli, Esq. as Director of
 and Kenneth W. Lozier, Esq. as Assistant Director of Law/Assistant Township Attorney and the firm Roselli
 Griegel Lozier, PC, for the year ending December 31, 2025.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old
+Bridge as follows:
 The Township Council of Old Bridge Township hereby approves a contract for the compensation
 of Mark Roselli, Esq., as Director of Law/Township Attorney and Kenneth W. Lozier, Esq., as
 Assistant Township, and the law firm of Roselli Griegel Lozier, P.C. in the usual form in an amount
@@ -2345,6 +2385,7 @@ located at 1400 Main Street, Sayreville, New Jersey 08872 in an amount not to ex
 $30,000.00 for Township veterinary services, in accordance with its proposal and fee schedule, a
 copy of which is on file in the office of the Township Clerk.
 2. The award of contract is contingent upon the issuance of a Certificate of Availability of Funds
+#3143 certifying the existence of a sufficient appropriation to fund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract documents necessary
 to effectuate the award of this contract. The Township Attorney shall review any and all
 contractual documents prepared in furtherance of the award
@@ -2368,6 +2409,7 @@ WHEREAS, the Township of Old Bridge requires the services of a Financial Advisor
 2025; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Request for Proposals for
 purposes of selecting a Bond Counsel and they were received and opened on December 4, 2024; and
+WHEREAS, proposals were received by the Township: and
 WHEREAS, Phoenix Advisors, LLC has submitted its qualifications and proposal to the Township
 of Old Bridge in accordance with the Township Code, a copy of which is on file in the Office of the Municipal
 Clerk, and meets all the requirements for the position of Financial Advisor Consultant; and
@@ -2414,6 +2456,7 @@ BATEMAN, KUNZMAN, DAVIS, LEHRER & FLAUM, P.C. AS SPECIAL COUNSEL FOR
 AFFORDABLE HOUSING RELATED MATTERS
 WHEREAS, the Township of Old Bridge requires the services of Special Counsel for the purpose
 of providing legal counsel in connection with affordable housing related matters required by P.L. 2024, c.2;
+and
 WHEREAS, the firm Di Francesco, Bateman, Kunzman, Davis, Lehrer & Flaum, P.C. is recognized
 as capable and available to undertake such work and previously appointed as Special Counsel for the
 Township for affordable housing related matters; and
@@ -2499,7 +2542,7 @@ BE IT FURTHER RESOLVED that the Township Council of the Township of Old Bridge h
 authorizes the Purchasing Department to purchase from an approved Middlesex County Cooperative
 Program, Somerset County  Cooperative Purchasing Program, Educational Services
 Commission of New Jersey, Hunterdon County Educational Services Commission, Township of
-Combined Council Meeting January 7, 2025
+Combined Council Meeting January 7, 2025  Page 35 of 40
 
 ## [Page 36](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a20f2df2-bb55-4561-bc79-4e4b60305db5/January_7_2025_Minutes.pdf?disposition=inline#page=36) (text recognition)
 
@@ -2663,6 +2706,7 @@ Pennsylvania 19008, under Hunterdon County COOPERATIVE #HCESC-CAT-23-07, in the
 amount not to exceed $75,959,94.
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #3147 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -2699,6 +2743,7 @@ necessary to effectuate the award of this contract. The Township Attorney shall 
 and all contractual documents prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
 Formal execution of a Contract approved by the Director of Law that is signed by the Mayor
+and Township Clerk.
 Said contractor meeting all necessary conditions of the bid specifications
 No contract shall be considered awarded unless and until the above requirements are executed.
 TOWNSHIP OF OLD BRIDGE
@@ -2754,6 +2799,7 @@ Councilwoman DeCaro:
 Councilwoman DeCaro stated she was for the cost-of-living adjustments for police officers and
 does not want to defund the Police Department. She wanted to say that she appreciates and
 wishes Old Bridge Law Enforcement all the best. Councilwoman DeCaro wished everyone a
+great 2025.
 > Councilman DePalma:
 Councilman DePalma wished everyone a happy and healthy 2025. He closed with imploring
 the police officers to be safe this year and thanked them for all their service.

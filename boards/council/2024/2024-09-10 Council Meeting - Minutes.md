@@ -45,6 +45,7 @@ APPROVAL OF MINUTES
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 with everyone present in favor, Resolution entitled Resolution Approving Regular Combined
 Council Meeting Minutes of August 13, 2024", was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -84,7 +85,7 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Date  Amount
+Date  Type  Amount
 9/10/2024  Accounts Payable  $ 24,898,965.45
 8/16/2024  Payroll
 1,263,270.54
@@ -138,6 +139,7 @@ accordingly. The zoning in this section shall not be construed or interpreted to
 permitted uses, permitted accessory uses. bulk requirements and/or any other
 requirements of any other zone in the Township.
 Combined Council veeling Seplember 10, 2024
+Page 2 or 19
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3c71bba6-2187-4192-8e5d-048eac5c344b/September_10__2024_Signed_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
@@ -178,7 +180,7 @@ Land Development Ordinance, provided they do not conflict with any provisions of
 ordinance.
 E.  Permitted accessory uses in accordance with Chapter 250 Land Development Ordinance:
 Refuse and recycling enclosures:
-Recreational facility:
+(2)  Recreational facility:
 Other recreational amenities such as, basketball courts, tot lots, dog run and
 play area and similar uses intended to be used by the residents of the entire
 inclusionary housing development and their guests:
@@ -212,7 +214,7 @@ Maximum density  10 du/acre
 *Excluding nature trails, paths and bikeways
 ** For the entire inclusionary development
 G. General Requirements:
-The area shall be developed with a mix of multi-family, townhouse, stacked
+(1)  The area shall be developed with a mix of multi-family, townhouse, stacked
 townhouse, and quadruplexes dwellings not to exceed a total of 124 residential
 buildings containing a total of 1.056 units, excluding accessory structures such
 as garage buildings, clubhouse and cabana.
@@ -333,7 +335,7 @@ ping including but not limited
 to concrete, paver block and similar material. Wood platforms shall not
 be permitted.
 (6)  Refuse and recyclables.
-Each multifamily complex must provide bins and/or compactors in a
+(a)  Each multifamily complex must provide bins and/or compactors in a
 convenient location or locations in a common area as drop-offs for storing
 recyclables until collection occurs. The holding area shall provide for truck
 access and loading and shall be suitably scr  and set back
@@ -663,7 +665,7 @@ power and the location on the land. The plan shall include an emergency backup p
 highway entry and interior roads, including routes between highway access and parking lots.
 Approved state permits must be furnished if required.
 (17) (Reserved)
-Combined Council Meeting September 10, 2024
+Combined Council Meeting September 10, 2024  Page 9 of 19
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3c71bba6-2187-4192-8e5d-048eac5c344b/September_10__2024_Signed_Minutes.pdf?disposition=inline#page=10) (text recognition)
 
@@ -782,6 +784,8 @@ the south, NJSH Route 9 to the east and NJSH Route 18 to the northwest; and
 WHEREAS, as part of Globel Tech's approval and the construction of the project, Globel Tech is
 proposing water service by connecting to the existing main within Marlboro Road with a 8" inch DIP water
 main onsite to service six (6) warehouses; and
+WHEREAS, The Warehouses are anticipating to require a 4" inch fire service and a 3" inch
+domestic service. Public Fire hydrants exist along the surrounding roads. The project also calls for
 proposed 8" inch main; and
 WHEREAS, Old Bridge Municipal Utilities Authority owns and operates the municipal water
 system which will service the project. An existing main is present within Marlboro Road along the property
@@ -878,11 +882,13 @@ WHEREAS, eleven (11) bids were received from the following bidders:
 Discover Construction, LLC  $1,297,441.02
 $1,342,903.50
 P & A Construction Inc.  $1,373,688.00
-Lucas Brothers
+Lucas Brothers  $1,390,000.00
 Black Rock Enterprises, LLC  $1,420,420.20
-Z Brothers Concrete
-Fischer Contracting Inc.
-10. DLS Contracting Inc.
+Z Brothers Concrete  $1,450,281.00
+Fischer Contracting Inc.  $1,495,989.72
+$1,501,400.50
+S Brothers Inc.  $1,515,271.40
+10. DLS Contracting Inc.  $1,524,476.60
 11. Stavola Contracting Co
 $1,832,614.31
 WHEREAS, the Township Engineer's estimate was $1,345,556.50 for resurfacing 29 Township
@@ -901,7 +907,8 @@ specifications for said project and bid proposal submitted by said bidder.
 2.  The award of the contract is not contingent upon the issuance of a
 Certification of Availability of Funds Capital Bonds will be used to fund the
 said contract.
-3.
+3.  The Mayor and Township Clerk are hereby authorized to sign the
+contract documents necessary to effectuate the award of this contract.
 prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract prepared by the Director of Law that is
@@ -1083,6 +1090,7 @@ and wishes to amend its CY 2024 Budget to include this additional amount as a re
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the following insertion of
 Combined Council Nieeting September 10, 2024
+Page 15 of 19
 
 ## [Page 16](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3c71bba6-2187-4192-8e5d-048eac5c344b/September_10__2024_Signed_Minutes.pdf?disposition=inline#page=16) (text recognition)
 
@@ -1175,6 +1183,7 @@ B. Issuance of a Certificate of Availability of Funds as aforesaid.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
 REPORT OF THE TOWNSHIP CLERK
 No report.
+REPORT OF THE ATTORNEY
 Township Attorney Lozier stated that it took a long time to revise the "Festivals; Mass Gatherings"
 ordinance and involved the input of many departments. He thanked everyone involved for their input over
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
@@ -1323,6 +1332,8 @@ was approved.
 Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-237

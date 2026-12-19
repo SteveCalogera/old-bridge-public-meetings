@@ -57,6 +57,7 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-89
 AUTHORIZING THE PAYMENT OF BILLS, CLAIMS AND STATEMENTS AGAINST THE TOWNSHIP
 OF OLD BRIDGE IN THE TOTAL AMOUNT OF $2, 619,173.86
+WHEREAS, the Business Administrator is responsible for approving all vouchers subject to
 preaudit and control; and
 WHEREAS, the Director of Finance is responsible for the preaudit, disbursement and control over
 all expenditures to ensure that budget appropriations are not exceeded; and
@@ -87,6 +88,7 @@ There were no items for separation.
 Roll Call On The Full Consent Agenda
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Walker
 and Council President Sohor
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-90
@@ -212,8 +214,9 @@ Combined Council Meeting March 14, 2023,  Page 3 of 7
 
 sufficient funds in the appropriation(s) to fund the purchases anticipated in the current
 budget year.
-BUDGET YEAR
-CERT. NO.
+BUDGET YEAR  2022
+CERT. NO.  2981
+AMOUNT  $1,408.00
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an express
 and mandatory condition of the award of this contract. To the extent this contract contemplates expenditures
 in future budget year, such amounts are not certified and any expenditure pursuant to this contract is wholly
@@ -248,6 +251,7 @@ connection with certain labor related matters on June 14, 2022; and
 WHEREAS, township Council approved an amendment in the amount of $40,000.00 to the
 contract with Apruzzese, McDermott, Mastro & Murphy P.C. for legal services related to labor related
 matters for a total amount not to exceed $45,000.00 for the period from January 1, 2022 to December 31,
+2022; and
 WHEREAS, Business Administrator, Himanshu Shah, is authorized by ordinance to enter into
 contracts pursuant to New Jersey law; and
 WHEREAS, Robert Merryman, Esq., a licensed New Jersey Attorney and is recognized as

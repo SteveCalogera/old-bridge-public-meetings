@@ -162,12 +162,13 @@ BE IT RESOLVED by the Council Members of the Township of Old Bridge, County of M
 the budget hereinbefore set forth is hereby adopted and shall constitute an appropriation for the purposes
 stated of the sums therein set forth as appropriations, and authorizations of the amount of:
 (a) $38,646,240.00 (Item 2 below) for municipal purposes, and
-(Item 3 below) for school purposes in Type I School Districts only (N.J.S.A. 18A:9-2) to be
-_ (Item 4 below) to be added to the certificate of amount to be raised by taxation for local
+(b) S  (Item 3 below) for school purposes in Type I School Districts only (N.J.S.A. 18A:9-2) to be
+raised by taxation and
+(c) $_  _ (Item 4 below) to be added to the certificate of amount to be raised by taxation for local
 school purposes in  Type II School Districts only (N.J.S.A. 18A:9-3) and certification to the County
 Board of Taxation of the following summary of general revenues and appropriations
-(Sheet 43) Open Space, Recreation, Farmland and Historic Preservation Trust Fund Levy
-(Sheet 44) Arts and Culture Trust Fund Levy
+(d) $.  (Sheet 43) Open Space, Recreation, Farmland and Historic Preservation Trust Fund Levy
+(e) $  (Sheet 44) Arts and Culture Trust Fund Levy
 (f) $4,058,543.00(Item 5 Below) Minimum Library Tax
 SUMMARY OF REVENUES
 1. General Revenues  Surplus Anticipated  08-100  $13,000,000.00
@@ -256,6 +257,7 @@ THE APPROPRIATION
 BE IT ORDAINED, BY THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE, IN
 THE COUNTY OF MIDDLESEX, NEW JERSEY (not less than two-thirds of all members thereof
 affirmatively concurring) AS FOLLOWS:
+SECTION 1:
 The improvement described in Section 3 of this Bond Ordinance (the "Improvement") is hereby
 authorized to be undertaken by the Township of Old Bridge, in the County of Middlesex, New Jersey (the
 "Township") as a general improvement. For the said Improvement there is hereby appropriated the
@@ -317,6 +319,7 @@ in the Office of the Clerk.
 including but not limited to,  Section 20
 Brookside Avenue, Chestnut
 Court, Emma Court, Hickory
+Court, Montana Court,
 Pennsylvania Drive, Heathrow
 Lane, Stratton Road, Winding
 Brook Drive, Cedar Avenue,
@@ -400,6 +403,7 @@ including but not limited to
 rackbody dump truck, single axle
 dump truck and senior bus for the
 Department of Public Works.
+$6,105,000  $5,086,600
 The estimated maximum amount of Bonds or Notes to be issued for the purpose of
 financing a portion of the cost of the Improvement is $5,086,600.
 The estimated cost of the Improvement is $6,105,000 which amount represents the initial
@@ -437,6 +441,7 @@ specially benefited thereby.
 The period of usefulness of the Improvement, within the limitations of the Local Bond Law,
 taking into consideration the respective amounts of all obligations authorized for such purpose, according
 to the reasonable life thereof computed from the date of the Bonds authorized by this Bond Ordinance, is
+14.84 years.
 The Supplemental Debt Statement required by the Local Bond Law has been duly prepared
 and filed in the office of the Township Clerk and a complete executed duplicate thereof has been filed in
 the office of the Director, Division of Local Government Services, Department of Community Affairs, State
@@ -478,6 +483,7 @@ the date that Township incurs debt obligations under this Bond Ordinance. The To
 expects to reimburse such expenditures with the proceeds of debt to be incurred by the Township under
 this Bond Ordinance. The maximum principal amount of debt expected to be issued for payment of the
 cost of the Improvement is $5,086,600
+SECTION 11:
 Combined Council Meeting April 8, 2025
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7852c8fb-448e-4f67-a024-c2fb7de7c3fb/April_8_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=8) (text recognition)
@@ -497,6 +503,7 @@ Council President Sohor asked if anyone from the public wished to be heard on th
 Seeing no one who wished to be heard, the Public Hearing was closed.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 25-08
@@ -538,6 +545,7 @@ Various arena facility improvements  $75,000  $71,200  15 years
 including replacement of boilers at the Arena,
 including all work and materials necessary
 therefore and incidental thereto.
+$75,000  $71,200
 The estimated maximum amount of Bonds or Notes to be issued for the purpose of
 financing a portion of the cost of the Improvement is $71,200.
 The estimated cost of the Improvement is $75,000 which amount represents the initial
@@ -634,6 +642,7 @@ favor, the Special Meeting Minutes of November 14, 2024, and the Regular Combine
 Meeting Minutes of February 11, 2025, were approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: Councilman Murphy
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -697,6 +706,7 @@ served, or are serving, in the United States Armed Services; and
 WHEREAS, the Program would allow for the purchase of a banner honoring a current or former
 member of the Unites States Armed Forces which would be displayed on Township lampposts located in
 the Township municipal complex and parks; and
+WHEREAS, the Program will be overseen and executed by the Township Department of
 Administration with assistance from the Department of Public Works, as needed to hang and remove
 banners; and
 WHEREAS, the hardware and/or brackets necessary for the hanging of the banners shall be
@@ -717,7 +727,7 @@ criteria to qualify for a banner and the application process, and shall be respo
 banner applications and choosing the honorees for the program in accordance with the Program's
 guidelines and criteria.
 SECTION 2.  IMPLEMENTATION OF PROGRAM.
-The Township Department of Administration shall be responsible for advertising, soliciting and
+(1)  The Township Department of Administration shall be responsible for advertising, soliciting and
 processing applications for banners, as well as sponsorships and donations
 (2)  The initial cost of a banner for the Program will be $110 and may be adjusted accordingly
 by the Business Administrator, without further need of amendment of this ordinance, based
@@ -741,6 +751,7 @@ SECTION 5.  COPIES OF ORDINANCE
 Copies of said full Ordinance are on file in the Office of the Municipal Clerk and are available for
 inspection and/or for any member of the general public who wants a copy of the ordinance, free of
 charge, at the Municipal Clerk's Office located in the Township Municipal Building during regular business
+hours.
 SECTION 6. EFFECTIVE DATE
 A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of
 the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the
@@ -801,6 +812,7 @@ strikethrough]:
 § 10-15. Multi-way stop intersections.
 Pursuant to the provisions of N.J.S.A. 39:4-140, the intersections described are hereby designated
 as Multi-way stop intersections. Stop signs shall be installed as provided therein.
+Intersection
 Spring Hill Road & Old Mill Road  Spring Hill Road
 Spring Hill Road & Old Mill Road  Old Mill Road
 SECTION 3: INCONSISTENT ORDINANCES
@@ -818,7 +830,7 @@ tenth day following presentment to the Mayor of the Ordinance pursuant to NJSA 4
 when the Mayor has failed to return the Ordinance; whichever occurs first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this Ordinance
 shall become effective upon the Township Council's vote to override the Mayor's veto.
-Combined Council Meeting April 8, 2025
+Combined Council Meeting April 8, 2025  Page 12 of 18
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7852c8fb-448e-4f67-a024-c2fb7de7c3fb/April_8_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=13) (text recognition)
 
@@ -844,6 +856,7 @@ disabled as of the date of same, and
 WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
+Billing to be
 4000.17 45
 Elio M. Bustamante
 15512 618  2025  $ 2,753.75  $ 722.24
@@ -878,13 +891,14 @@ New Jersey recognizes that the abuse of alcohol and drugs is a serious problem i
 persons of all ages and therefore has established Municipal Alliance Committee; and
 WHEREAS, the Township Council of the Township of Old Bridge further recognizes that it is
 incumbent upon not only public officials but upon the entire community to take action to prevent such abuses
+in our community; and
 WHEREAS, the Township Council of the Township of Old Bridge has determined that it is
 appropriate to apply for and accept grant funding for FY 2026 from the Governor's Council on Alcoholism
 and Drug Abuse through the County of Middlesex; and
 WHEREAS, the County of Middlesex has determined to award the Township the sum of $24,689.00
 to be used for Municipal Alliance activities, subject to the Township providing matching funds in the amount
 of Cash Match $6,172.25 and in-kind services in the amount of 18,516.75; and
-Combined Council Meeting April 8, 2025
+Combined Council Meeting April 8, 2025  Page 13 of 18
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7852c8fb-448e-4f67-a024-c2fb7de7c3fb/April_8_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=14) (text recognition)
 
@@ -898,6 +912,7 @@ the Township's participation with County of Middlesex Municipal Alliance for pay
 acceptance of Grant funds for fiscal year 2025-2026 in the amount of:
 GCSUD GRANT FUND
 CASH MATCH (Twp.)
+IN KIND (Twp.)  $18,516.75
 A copy of which is on file in Office of the Township Clerk and is hereby approved and the Mayor
 and Municipal Clerk are authorized to execute said agreement on behalf of the Township of Old Bridge.
 The Township Council of the Township of Old Bridge acknowledges the terms and
@@ -1015,6 +1030,9 @@ Carol, an Old Bridge resident, spoke about clearcutting the entire property, loc
 185 to 191, and that 76 mature trees were cut down with some of them being over a hundred years old.
 She further stated the stumps that were left created an unsightly appearance. Carol closed by asking that
 the tree ordinance be amended.
+Nina, an Old Bridge resident, commented she is the first licensed wildlife rehabilitator specialist in
+Middlesex County, and stated if anybody has any concerns about wildlife, they can reach out to her by
+way of the animal shelter. She also wished everyone a happy Passover, Easter and Spring.
 Combined Council Meeting April 8, 2025  Page 15 of 18
 
 ## [Page 16](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7852c8fb-448e-4f67-a024-c2fb7de7c3fb/April_8_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=16) (text recognition)
@@ -1073,6 +1091,7 @@ with everyone present in favor, the resolution to adjourn and enter Executive Se
 was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Absent from Dais: None
 Combined Council Meeting April 8, 2025  Page 16 of 18
 
@@ -1104,13 +1123,17 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 DePalma, with everyone present in favor, Resolution No. 25-124 entitled, "Resolution
 Ratifying And Approving Memorandum Of Agreement Between The Township Of Old Bridge
 And The American Federation Of State, County, And Municipal Employees ("AFSCME") was
+approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti,
 Council Vice President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 25-124
 RESOLUTION APPROVING AND RATIFYING MEMORANDUM OF AGREEMENT BY AND BETWEEN
 THE TOWNSHIP OF OLD BRIDGE AND THE AMERICAN FEDERATION OF STATE, COUNTY, AND
+MUNICIPAL EMPLOYEES ("AFSCME")
 WHEREAS, the collectively negotiated agreement between the Township of Old Bridge and the
 American Federation of State, County, and Municipal Employees (hereinafter referred to as "AFSCME")
 expired on December 31, 2024; and

@@ -551,6 +551,7 @@ fund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract
 documents necessary to effectuate the award of this contract.  The Township
 Attorney shall review any and all contractual documents prepared in furtherance of
+the award.
 This is a contract for professional services and in accordance with New Jersey
 Public Contracts Law; the Township Clerk shall publish a statement of the reasons
 for awarding the contract, to wit: Township Forester consultant and Conservation
@@ -644,6 +645,7 @@ existence of a certain appropriation to fund the said contract.
 the contract documents necessary to effectuate the award of this
 contract. The Township Attorney shall prepare any and all
 contractual documents prepared in furtherance of this
+award.
 Moved by Councilman Merwin, seconded by Councilman Razzoli and so ordered
 on the following roll call vote:
 AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy,
@@ -1401,6 +1403,7 @@ is called upon by the owner to make an inspection and, having made said inspecti
 determines that the unit inspected is in such a condition as to require denial of a certificate
 and must therefore be reinspected, an additional fee, equivalent to the initial inspection fee,
 shall be charged.
+***
 SECTION 4. INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are
 hereby repealed to the extent of such inconsistency.
@@ -1425,6 +1428,7 @@ C. Notwithstanding any other provision hereof, this Ordinance shall not take eff
 twenty (20) days after its final passage by the Council and approval by the Mayor, where
 such approval is required, unless the Council shall have also adopted a resolution declaring
 an emergency and at least two thirds (2/3) of all the members of the council vote in favor
+of such resolution.
 Moved by Councilman Paskitti, seconded by Councilwoman Walker and so ordered
 on the following roll call vote:
 AYES:  Councilmembers DePalma, Greenberg-Belli, Paskitti, Razzoli, Walker and

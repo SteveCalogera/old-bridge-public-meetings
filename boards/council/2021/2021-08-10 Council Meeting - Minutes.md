@@ -116,6 +116,7 @@ President Sohor
 Mayor Henry stated that after a thorough interview process, Mayor has chosen Mr. Kasey Williams
 Lennings Jr to fill the seat of Director of Public Works. Mayor is convinced that Mr. Lennings has the
 credentials to successfully take on this position. Mr. Lennings also has the support of his peers and
+coworkers. Mr. Lennings has never walked away from a problem he has faced and believes he will not fail
 in this position. Mayor also stated that Mr. Lennings has integrity and will be a tremendous asset to the
 management team. Mr. Lennings has big shoes to fill and Mayor believes that he will fill them well. Mr.
 Lennings is present to address council to address any questions. Mayor asked that at the conclusion of
@@ -221,7 +222,7 @@ Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
 Motion  Mr. Murphy
-Mr. Paskitti
+Mr. Paskitti  XXXXX
 Second  Mr. Razzoli
 Ms. Walker
 President Sohor
@@ -230,6 +231,7 @@ President Sohor asked for a motion to open this portion of the meeting to the pu
 consent agenda.
 Resolution Removed
 No resolutions requested
+C-1 (21-259)
 Dr. Greenberg- Belli  No resolutions requested
 C-2 (21-260), C-7 (21-265)
 Mr. Murphy  No resolutions requested
@@ -434,6 +436,7 @@ Bridge has been completely satisfactory; and
 WHEREAS, Township Engineer, Nicole Shapiro, PE, PP, CME issued a memo indicating that the Engincers
 estimate was $489,316.00 and based on lowest bid and previous work performed for Old Bridge Township she
 recommends that a contract be awarded to Lancha Construction Corp. as they are the lowest responsible bidder;
+and
 WHEREAS, Township Business Administrator and Township Attorney have reviewed the bids and recommend
 that a contract be awarded to the lowest responsible bidder; and
 WHEREAS, Township Council wishes to award the contract for 2021 Annual Curb Replacement Program within
@@ -642,6 +645,7 @@ Ms. Brown
 Mr. DePalma
 Dr. Greenberg- Belli
 Motion  Mr. Merwin
+XXXXXX
 Second  Mr. Murphy
 Mr. Paskitti
 Mr. Razzoli
@@ -880,7 +884,7 @@ Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXXX
 Mr. Paskitti
 Mr. Razzoli
 Motion  Ms. Walker
@@ -1044,6 +1048,8 @@ ACCEPTANCE OF GRANT FUNDS AND PARTICIPATION IN THE PROGRAM ADMINISTERED
 BY THE STATE OF NEW JERSEY, DEPARTMENT OF LAW AND PUBLIC SAFETY - FOR THE
 BODY-WORN CAMERA GRANT PROGRAM FOR STATE FISCAL YEAR 2021
 WHEREAS, on July 13, 2021, the Township Council of the Township of Old Bridge adopted resolution 21-
+246 "Resolution Authorizing The Township Of Old Bridge's Acceptance Of Grant Funds And Participation In The
+Program Administered By The State Of New Jersey, Department Of Law And Public Safety - For The Body-Worn
 WHEREAS, as the Township of Old Bridge has been awarded a grant from the State of New Jersey,
 Department of Law and Public Safety, Office of the Attorney General to receive funding from the SFY21 Body-Worn
 Camera Grant Program; and
@@ -1072,6 +1078,7 @@ Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
+XXXXXX
 Mr. Murphy
 Mr. Paskitti
 Mr. Razzoli
@@ -1193,6 +1200,7 @@ If any section, paragraph, clause or provision of this ordinance should be adjud
 adjudication should apply only to the section, paragraph, clause or provision so adjudged and the remainder
 should be deemed valid and effective.
 SECTION 5: EFFECTIVE DATE
+A. Except as set forth at subparagraphs B and C hereof, this Ordinance should take effect on the
 earlier of the following dates: (1) on the date the Mayor affixes his /her signature thereto and returns same to the
 Municipal Council by delivering it to the Municipal Clerk pursuant to NJSA 40A:69A-41 or (2) on the tenth day
 following presentment to the Mayor of the Ordinance pursuant to NJSA 40:69A-41 applicable when the Mayor
@@ -1202,6 +1210,7 @@ Ordinance should become effective upon the Township Council's vote to override t
 C. Notwithstanding any other provision hereof, this Ordinance should not take effect less than twenty
 (20) days after its final passage by the Council and approval by the Mayor, where such approval is required,
 unless the Council should have also adopted a resolution declaring an emergency and at least two thirds (2/3) of
+the members of the council vote in favor of such resolution.
 Motion/  Roll Call To Adopt On First Reading
 Second  YAY  NAY  ABSTAIN  ABSENT  ABSENT
 DAIS

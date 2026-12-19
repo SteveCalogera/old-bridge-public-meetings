@@ -7,33 +7,38 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fc9597a4-0e30-4efa-b93d-47727c924270/Final_Numbered_Agenda__5-10-22.pdf?disposition=inline#page=1) (text recognition)
 
+This meeting is being held in conformance with the Open Public Meetings Act. Notice has been
+given to the newspaper and notice of the meeting has been posted in public places. Next open public
+meeting of the Council will be held on: May 24, 2022
+ANSHIP OF OLD  BRID
 AGENDA
 OLD BRIDGE TOWNSHIP COUNCIL
 DATE: Tuesday, May 10, 2022 - 7:30 PM
 COUNCIL COMBINED MEETING
 1. SALUTE TO FLAG, INVOCATION BY COUNCIL MEMBER AND
 QUORUM ROLL CALL
-2. PROCLAMATION/CERTIFICATES
+2.  PROCLAMATION/CERTIFICATES
 Declaring May Older Americans Month
 ADM
 3. HEARING
 Block Party Request On Cedargrove Place Between Phillips Drive and
 Rockhill Road-August 6, 2022
 CLK
-4.  APPOINTMENT
+4. APPOINTMENT
 22-118
 Appointment to Ethics Board-Teal Vaugh
 CLK
-5. APPROVAL OF MINUTES OF PREVIOUS MEETING
+APPROVAL OF MINUTES OF PREVIOUS MEETING
 22-119
 Resolution Approving Combined Council Special Meeting Minutes of  CLK
 January 20, 2022 and Council Combined Meeting Minutes of April 5, 2022
-22-120  6. BILL LIST
+22-120  6.  BILL LIST
 Resolution Authorizing the Payment of Bills, Claims and Statements Against FIN
 the Township of Old Bridge in the Total Amount of $9,436,976.15
-7.  PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE
+PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE
 ORDINANCES FOR SECOND READING
-2022-11 H- 1  Ordinance Of The Township Of Old Bridge, County Of Middlesex, State of  CLK
+H- 1  Ordinance Of The Township Of Old Bridge, County Of Middlesex, State of  CLK
+2022-11
 New Jersey, Amending The "Redevelopment Plan For The Intersection Of
 Jake Brown Road And US Highway 9 And White Oak Lane and Jake Brown
 
@@ -52,5 +57,14 @@ Jake Brown Road And US Highway 9 And White Oak Lane and Jake Brown
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fc9597a4-0e30-4efa-b93d-47727c924270/Final_Numbered_Agenda__5-10-22.pdf?disposition=inline#page=3) (text recognition)
 
-*Respect for Individuals*Dedication to Helping Taxpayers*
-*Highest Standards of Integrity* Innovation*Teamwork*
+Redevelopment Pursuant To N.J.S.A. 40a: 12a-1 Et Seq. (Global Landfill
+Study Area)
+11. REPORT OF THE TOWNSHIP CLERK, TOWNSHIP ATTORNEY AND
+ADMINISTRATIVE REPORT
+12. PUBLIC COMMENT ON ANY SUBJECT MATTER FOR A MAXIMUM
+PERIOD OF THREE (3) MINUTES
+13. COUNCIL MEMBER COMMENTS
+14. ADJOURNMENT
+Our Common Bond
+*Respect for Individuals* Dedication to Helping Taxpayers*
+*Highest Standards of Integrity*Innovation*Teamwork*

@@ -69,5 +69,5 @@ Monchik, Mulvey and Weber
 Nays:
 Abstentions:
 Darrin Accettulli, Chairperson
-utche  von
+athseni  utche  von
 Kathryn Hutchinson, Board Secretary

@@ -56,6 +56,7 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, the public comment portion was closed
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Absent from Dias: None
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
 with everyone present in favor, Resolution No. 25-195 entitled "Resolution Approving A Person-
@@ -144,7 +145,7 @@ preaudit and control by the Director of Finance and after review by the finance 
 hereby approved and filed as necessary
 Amount
 07/15/2025  Accounts Payable  3,044,829.88
-1,297,777.54
+Payroll  1,297,777.54
 07/02/2025  Payroll Overtime  48,900.75
 4,391,508.17
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
@@ -165,6 +166,7 @@ with everyone present in favor, Ordinance No. 25-19 entitled "Ordinance Amending
 The Code Of The Township Of Old Bridge Entitled "Housing" By Rescinding Article Il Entitled
 "Affordable Housing" And Replacing With A New Article II Entitled "Lead Based Paint Hazards and
 Abatement", was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -218,8 +220,10 @@ DUST WIPE SAMPLING
 A sample collected by wiping a representative surface and tested in accordance with a method
 approved by the United States Department of Housing and Urban Development ("HUD") and as
 conducted pursuant to N.J.A.C. 5:28A-2.3.
+DWELLING
 A building containing a room or rooms, or suite, apartment, unit, or space, that is rented and
 occupied, or intended to be rented and occupied, for sleeping and dwelling purposes by one or more
+persons.
 DWELLING UNIT
 A unit within a building that is rented and occupied, or intended to be rented and occupied, for
 sleeping and dwelling purposes by one or more persons.
@@ -275,6 +279,7 @@ PERIODIC LEAD-BASED PAINT INSPECTION
 The initial inspection of all applicable dwelling units at the earlier of two years from the effective
 date of P.L. 2021, c. 182 (July 22, 2022), or tenant turnover, and thereafter the earlier of three years or
 upon tenant turnover, consistent with N.J.A.C. 5:28A-2.1, for the purposes of identifying lead-based paint
+hazards in dwellings subject to this article.
 REMEDIATION
 Interim controls or lead abatement work undertaken in conformance with this article and N.J.A.C.
 5:28A to address lead-based paint hazards.
@@ -351,7 +356,7 @@ minimum of 24 business hours in advance of the scheduled inspection. Business ho
 through Friday, 9:00 a.m. through 5:00 p.m., excluding holidays.
 D. The Township Housing/Code Enforcement Officer, designee, or certified lead evaluation contractor
 responsible for inspecting single-family, two-family, and multiple rental dwellings pursuant to this chapter
-Combined Council Meeting July 15, 2025
+Combined Council Meeting July 15, 2025  Page 5 of 19
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/33d79a57-15d5-459d-9764-6bc94e4b2768/Council_Meeting_Minutes_July_15_2025.pdf?disposition=inline#page=6) (text recognition)
 
@@ -373,7 +378,7 @@ evaluation contractor of choice.
 C. If the Township restricts the owner from directly hiring a private lead evaluation contractor, the
 Township shall provide written notice to the owner that a Township-facilitated inspection or inspection
 through another vendor is required with applicable fees.
-Remediation; certification.
+§ 235-24  Remediation; certification.
 A. If an inspection determines that a lead-based paint hazard exists, then the owner of the dwelling unit
 must remediate the lead-based paint hazard by using abatement or lead-based paint hazard control
 methods approved in accordance with the provisions of the Lead Hazard Control Assistance Act, N.J.S.A
@@ -1008,6 +1013,7 @@ Consenting To Sale And Continuation Of Affordable Housing Restrictions For Oak T
 Apartments, 600 Highway 34, Block 11252.14, Lot 21.13 (Formerly Part Of Lot 21.11)" were
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -1077,6 +1083,7 @@ form attached hereto, and the Mayor and Clerk are hereby authorized to execute s
 behalf of the Township of Old Bridge, subject to the final terms and conditions of same being fully
 negotiated and approved by the Township Attorney and CGP&H, the Township's Affordable Housing
 Administrative Agent.
+TOWNSHIP OF OLD BRIDGE
 RESOLUTION CONSENTING TO SALE AND CONTINUATION OF AFFORDABLE HOUSING
 RESTRICTIONS FOR OAK TREE PLAZA APARTMENTS, 600 HIGHWAY 34, BLOCK 11252.14, LOT
 21.13 (FORMERLY PART OF LOT 21.11)
@@ -1198,6 +1205,7 @@ Township. Detective Keith Mandriota and Police Officer James Erikson both retire
 1, 2025, after 19 years and 26 years of service with the Old Bridge Police Department. We extend
 our sincerest appreciation for their service, and we wish them all the best as they begin this well-
 deserved new chapter.
+PUBLIC COMMENT
 On a motion by Councilman Desai, seconded by Council Vice President Dr. Greenberg-Belli, with
 everyone present in favor, the public comment portion was opened.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
@@ -1266,6 +1274,7 @@ Babe Ruth State Championships, noting their impressive comeback in the
 final game. He also recognized the Old Bridge Soccer Club Thunder for their
 postseason achievements in Tampa, commending all young athletes for
 their dedication and hard work and emphasizing the evolution of sports
+training.
 Councilman Desai  Councilman Desai congratulated Girls On The Run group for their
 achievement, extended gratitude to the two retired police officers and wished
 everyone an enjoyable rest of summer.

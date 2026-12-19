@@ -82,6 +82,9 @@ NAYS:  None
 ABSENT:  Councilmember Razzoli
 ABSTAIN:  Councilmember Brown
 Prior to the roll call vote the following discussion took place:
+Councilwoman Greenberg-Belli explained her feelings on this issue regarding global human rights
+and her wish to stand with Israel. She stated that we will be joining twenty-eight other towns who are working
+together to condemn efforts to delegitimize the state of Israel and confront hate and anti-Semitism.
 RESOLUTION NO 422-2019
 RESOLUTION CALLING FOR STUDY COMMISSION TO REVIEW
 THE OPEN PUBLIC RECORDS ACT
@@ -471,6 +474,7 @@ Homeowners Association.
 Reimbursement
 $325,000
 0.53%
+Insurance
 _$10,051,158
 Public Works  Uniform Construction
 16.50%
@@ -559,7 +563,7 @@ FUND BALANCE ANALYSIS 2016-2021
 2,560,866
 2016  2017  2018  2019  2020  2021
 • 1-Jan • Used in Budget  • Cash Fund Balance
-Council Mecting March 23. 202T
+Council Mecting March 23. 202T  OC 11 11d
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/81d1b5f1-ccc7-40c6-a29d-6de3ffa9fdc0/Minutes_March_23__2021.pdf?disposition=inline#page=12) (text recognition)
 
@@ -568,7 +572,7 @@ $325,000
 $150,000  $150,000
 $100,000
 $75,000  $80,000
-2019
+2019  2021
 MISCELLANEOUS REVENUES 2016-2021
 $6,833,593
 $4,575,351  $4,455,611
@@ -816,9 +820,10 @@ Receipts from Delinquent Taxes  15-499  $ 1,225,000.00
 Amount to be raised by taxation for municipal purposes (Item6(a), Sheet 11)
 07-190  $35,357,064.00
 3.
-Item 6, Sheet 41  $
+Item 6, Sheet 41  07-195  $
 Item 6(b), Sheet 11 (N.J.S.A. 40ª:4-14)  07-191  $
 Total Amount to be raised by taxation for Schools in Type I Districts  $
+only
 4. To be added to the Certificate for amount to be raised by taxation for schools in Type II School Districts
 Only:
 Item 6(b), Sheet 11 (N.J.S.A. 403:4-14)  07-191  $
@@ -1114,6 +1119,7 @@ Range Refurbishment; Courtyard Landscaping & Hardscaping; HVAC Upgrades, New
 Power Feed Cables & Replacement of 3 Electric Breaker Panels at the Administration
 Building; Replacement of Hot Water Heater-Public Works; Replacement of Transformer-
 TV Studio; Replacement of Bleachers at the Ice Rink
+Furniture
 Furniture & Equipment for Police Substation; Tables & Benches at the Ice Rink
 • Parks Improvements
 Development of Cottrell Farm Park; Central Park Basketball Court Resurfacing; Laurence
@@ -1313,7 +1319,7 @@ Liberty Street  Whole Street
 Lorton Road  Whole Street
 Matchaponix Road  Part - Arizona Avenue to Township Border
 Oak Street  Part - NJ State Highway 18 to Dwelling #85
-2021 Capital Impr  Page 1 of 1
+2021 Capital Impr  ent Project List  Page 1 of 1
 Comed Meeting March 23, 2021  Page 28 of 50
 
 ## [Page 29](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/81d1b5f1-ccc7-40c6-a29d-6de3ffa9fdc0/Minutes_March_23__2021.pdf?disposition=inline#page=29) (text recognition)
@@ -1529,6 +1535,7 @@ therefor and incidental thereto, all
 as shown on and in accordance
 with the plans and specifications
 therefor on file in the Office of the
+Clerk.
 (vii)  Various park  150,000  142,500  15 years
 improvements, including but not
 limited to establish playground on  Including
@@ -1588,7 +1595,7 @@ benefited thereby.
 taking into consideration the respective amounts of all obligations authorized for such purpose, according to
 the reasonable life thereof computed from the date of the Bonds authorized by this Bond Ordinance, is 13.73
 years.
-The Supplemental Debt Statement required by the Local Bond Law has been duly prepared
+(c)  The Supplemental Debt Statement required by the Local Bond Law has been duly prepared
 and filed in the office of the Deputy Township Clerk and a complete executed duplicate thereof has been filed
 in the office of the Director, Division of Local Government Services, Department of Community Affairs, State
 of New Jersey. Such statement shows that the gross debt of the Township, as defined in the Local Bond Law,
@@ -1641,10 +1648,11 @@ YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg-
+Belli
 Mr. Merwin  Gabriella Siboni, RMC
 Mr. Murphy  Township Clerk
 Mr. Paskitti
-Mr. Razzoli
+Motion  Mr. Razzoli
 Ms. Walker
 President Sohor
 H-5 BOND ORDINANCE FOR 2021 VARIOUS ARENA IMPROVEMENTS
@@ -1681,9 +1689,10 @@ bond anticipation notes of the Township are hereby authorized to be issued in th
 not exceeding $123,500 pursuant to the provisions of the Local Bond Law (the "Bond Anticipation
 Notes" or "Notes").
 SECTION 3:
-The Improvements hereby authorized and the purposes for which obligations are to
+(a)  The Improvements hereby authorized and the purposes for which obligations are to
 be issued, the estimated cost of each Improvement and the appropriation therefor, the estimated
 maximum amount of bonds or notes to be issued for each Improvement and the period of usefulness
+of each improvement are as tollows:
 Estimated
 Appropriation  Maximum  Average
 and Estimated  Amount of  Period of
@@ -1729,7 +1738,7 @@ The following additional matters are hereby determined, declared, recited and st
 and is a capital improvement or property that the Township may lawfully make or acquire as general
 improvements, and no part of the cost thereof has been or shall be specially assessed on property
 specially benefited thereby.
-The period of usefulness of the Improvement, within the limitations of the Local Bond Law,
+(b)  The period of usefulness of the Improvement, within the limitations of the Local Bond Law,
 taking into consideration the respective amounts of all obligations authorized for such purpose,
 according to the reasonable life thereof computed from the date of the Bonds authorized by this
 Bond Ordinance, is 15 years.
@@ -1838,7 +1847,7 @@ Midget Minor  $1,625  $1,870.00  $1,750  $2,015.00
 Midget Major  $1,625  $1,870.00  $1,750  $2,015.00
 (1) Instructional Hockey
 Session  Resident  Nonresident
-Fee
+Fee  Fee
 First Session  $350  $400
 Second Session  $350  $400
 Section 3.  Inconsistent Ordinances
@@ -1877,7 +1886,7 @@ Council Meeting March 23. 2021  Page 38 of 50
 
 ## [Page 39](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/81d1b5f1-ccc7-40c6-a29d-6de3ffa9fdc0/Minutes_March_23__2021.pdf?disposition=inline#page=39) (text recognition)
 
-Copies of Ordinance
+Section 5.  Copies of Ordinance
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
@@ -1899,8 +1908,9 @@ Roll Call To Adopt On Second Reading  Adopted on Second
 ABSTAIN ABSENT
 Mr. DePalma  XXX
 Dr. Greenberg-
-Gabriella Siboni, RMC
-Township Clerk
+Second  Mr. Murphy
+Mr. Paskitti  Gabriella Siboni, RMC
+Mr. Razzoli  Township Clerk
 Motion  Ms. Walker
 President Sohor
 H-7 ORDINANCE AMENDING CHAPTER 10 "TRAFFIC", SECTION 10-19.7B. OF THE
@@ -2109,7 +2119,7 @@ Old Bridge, f 5-21 "Order of business; agenda" establishing a revision in the or
 SECTION 2. ORDINANCE
 Chapter 5, Article III, § 5-21 "Order of business; agenda," is hereby amended as follows [added portions are
 underlined and bolded; deleted portions have strikethrough]:
-Page 42 of 50
+meil Meeting March 25, 2021  Page 42 of 50
 
 ## [Page 43](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/81d1b5f1-ccc7-40c6-a29d-6de3ffa9fdc0/Minutes_March_23__2021.pdf?disposition=inline#page=43) (text recognition)
 
@@ -2212,10 +2222,11 @@ MIDDLESEX, STATE OF NEW JERSEY TO ADD NEW § 13 ENTITLED «SELF-INSURANCE
 FUND"
 BE IT ORDAINED by the Township of Old Bridge of the County of Middlesex and State of New
 Jersey that the Revised General Ordinances of the Township of Old Bridge be amended as follows:
+Section 1.  Purpose
 The Old Bridge Township Council has decided to establish a self-insured fund to handle its obligations for the
 workers compensation benefits to its employees. N.J.S.A. 40A 10-13 authorizes the governing body of a local
 unit to create and appropriate money for such fund.
-Addition of $351-13 "Self-Insurance Fund"
+Section 2.  Addition of $351-13 "Self-Insurance Fund"
 Chapter 351, Personnel Policies, Section 13, Self-Insurance Fund, of the Revised General Ordinances of the
 Township of Old Bridge is hereby added as follows (Additions are bolded and underlined; deletions have
 strikethrough):
@@ -2240,7 +2251,7 @@ with a confidential secretary, appointed by the Business administrator. The secr
 shall serve at the pleasure of the commission. The Commissioners shall serve without
 compensation. The compensation, if any, shall be established and authorized by the
 governing body.
-In order to maintain the efficient, professional and actuarially sound operation of the
+i11.  In order to maintain the efficient, professional and actuarially sound operation of the
 fund, the Township will contract with a qualified Third-Party Administrator ("TPA")
 to assist the Township and the commission in the proper design and administration
 of the Plan. Subject to consultation and review by the governing body, the
@@ -2432,11 +2443,14 @@ applicants will secure assistance. The program was established to provide tempor
 assistance, for up to six months, to low and moderate income households that have had a substantial reduction
 in income or became unemployed due to the COVID-19 pandemic. For more information and to apply for
 assistance, please visit www.oldbridge.com/rentalassistance. Applications are due by Wednesday March, 31.
+2021.
 4. NEW JERSEY DEPARTMENT OF COMMUNITY AFFAIRS will also be launching the second
 phase of its Coronavirus Emergency Rental Assistance Program (CVERAP). This program will be accepting
 pre-applications for assistance for rental arrears and temporary assistance for future rent to low- and
 moderate-income households
 5. CDBG SMALL BUSINESS GRANT - ROUND 2 The second round of the CDBG Small Business
+within Old Bridge Township that have been severely impacted by the COVID-19 pandemic to apply for
+assistance. For more information and to fill out an application, please visit oldbridge.com/ smallbusinessgrant.
 6. THE ANNUAL MIDDLESEX COUNTY PAPER SHRED will be held on Saturday, March 27th
 from 9am - 12pm at the Municipal Complex. Residents can bring their confidential documents to be
 shredded on site. This event is rain or shine.
@@ -2461,6 +2475,7 @@ an online Public Information Center meeting yesterday to inform local residents,
 and the general public of the Local Concept Development Study for the Old Bridge-Matawan Road (CR 516)
 Bridge 3B40 over Lake Lefferts. The purpose of this Public Information Center meeting was to inform the
 public of the condition of the bridge and to solicit public input and comment on the project purpose and
+need.
 Couneil Meeting March 25, 2021  Page 48 of 50
 
 ## [Page 49](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/81d1b5f1-ccc7-40c6-a29d-6de3ffa9fdc0/Minutes_March_23__2021.pdf?disposition=inline#page=49) (text recognition)

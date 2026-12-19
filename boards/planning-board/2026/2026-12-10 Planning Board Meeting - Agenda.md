@@ -1,10 +1,11 @@
 # Planning Board: Agenda, Planning Board Meeting of 2026-12-10
 
-- **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/908e4238-4cd3-4134-b2da-1e7e5e300906/2026-12-10-Planning-Board-Meeting-Agenda.pdf?disposition=inline) (2 pages)
+- **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/edb7cb23-0ea7-42cf-adc2-047727823697/2026-12-10-Planning-Board-Meeting-Agenda.pdf?disposition=inline) (2 pages)
+- **Video transcript of this meeting:** [2026-12-10 Planning Board Meeting - Transcript](2026-12-10%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
-## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/908e4238-4cd3-4134-b2da-1e7e5e300906/2026-12-10-Planning-Board-Meeting-Agenda.pdf?disposition=inline#page=1)
+## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/edb7cb23-0ea7-42cf-adc2-047727823697/2026-12-10-Planning-Board-Meeting-Agenda.pdf?disposition=inline#page=1)
 
 Planning Department
 Department of Community
@@ -91,7 +92,7 @@ Certified Complete: 1/14/2026
 Expiration Date: 12/31/2026
 *CARRIED FROM 10/22/2026*
 
-## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/908e4238-4cd3-4134-b2da-1e7e5e300906/2026-12-10-Planning-Board-Meeting-Agenda.pdf?disposition=inline#page=2)
+## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/edb7cb23-0ea7-42cf-adc2-047727823697/2026-12-10-Planning-Board-Meeting-Agenda.pdf?disposition=inline#page=2)
 
 Old Bridge Township Planning Board Regular Meeting Agenda
 

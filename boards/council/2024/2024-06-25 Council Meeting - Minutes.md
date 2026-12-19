@@ -32,6 +32,7 @@ Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, and Council
 President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Performance Guarantee Reduction Oaks at Glenwood Phase 1C - K. Hovnanian at Old Bridge,
 LLC - Aster Circle - Blocks 7111, 7119-7123 Lots 21, 1-42, 1-9, 1-10, 1-12 Application #54-17P
@@ -90,7 +91,7 @@ Consumption Licenses, paid the fee and no objections have been received to the r
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
 July 1, 2024 - June 30, 2025
-July 1, 2024
+Effective date:  July 1, 2024
 Licensee:  Jersey Girls
 Route 35 Associates
 1103 Route 35
@@ -137,6 +138,7 @@ On a motion by Councilman Paskitti, seconded by Councilman Murphy, with everyone
 favor, the resolution entitled,Resolution Renewing Plenary Retail Consumption License, With
 Restrictions, for Grillstone, LLC License Number 1209-33-005-019 for the 2024-2025 License Term'
 was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, and Council
 President Sohor
 Nays: None
@@ -199,6 +201,7 @@ present in favor, the resolution entitled, "Resolution Granting Application For 
 Consumption License Renewal for Red Zebra LLC A Gentlemans Club License Number 1209-33-
 009-000 for the 2024-2025 License Term with Conditions" was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, and Council
+Nays: None
 Abstentions: Council Person Murphy
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -225,6 +228,7 @@ Food Establishments and Food and Beverage Vending Machines" dated January
 On a motion by Councilman Desai, seconded by Councilman Accettulli, with everyone present in
 favor, the bill list in the amount of $12,731,147.24 was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, and Council
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -245,7 +249,8 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
 approved and filed as necessary.
-Accounts Payable
+06/25/2024  Accounts Payable  $ 11,375,584.58
+Payroll Overtime  38,733.11
 Total  $ 12,731,147.24
 Combined Council Meeting June 25, 2024  Page 4 of 16
 
@@ -388,11 +393,13 @@ and determined in §250-78E(3) and §250-78E(4) respectively, of this ordinance,
 are 50%, 75% and 80%, respectively, of the preconstruction peak runoff rates. The
 percentages apply only to the postconstruction stormwater runoff that is attributable to
 the portion of the site on which the proposed development or project is to be
+constructed; or
 [4] No change.
+No change.
 E. Calculation of Stormwater Runoff and Groundwater Recharge:
 (1) Stormwater runoff shall be calculated in accordance with the following:
 (a) The design engineer shall calculate runoff using one of the following methods:
-Combined Council Meeting June 25, 2024
+Combined Council Meeting June 25, 2024  Page 6 of 16
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2cc69c3a-a405-420f-b1e1-969620a5733a/June_25_2024_Minutes.pdf?disposition=inline#page=7) (text recognition)
 
@@ -574,7 +581,7 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
-SECTION 6:
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions
 of N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is
@@ -623,6 +630,7 @@ SECTION 3:  § 388-1 Definitions.
 FAIR RENTAL
 The prevailing rental applicable to each dwelling unit in the Township as of October 18, 1976, and
 as may be increased in accordance with this article.
+Increases.
 (1) For those tenants who received a rent increase during the first six months of 1976, the
 fair rental shall be the prevailing rate on October 18, 1976, and may be increased in
 accordance with this article.
@@ -633,6 +641,7 @@ rent increase given during the first nine months of 1976 for that type of dwelli
 and may be increased in accordance with the provisions of this article.
 (3) For all other tenants, the fair rental shall be the prevailing rental on October 18, 1976,
 and may be increased in accordance with this article.
+***
 SECTION 4:  § 388-2 Establishment of rents.
 A.  Percentage of increase.
 (1) The fair rental, as defined above, may not be increased at the expiration of a lease or
@@ -655,9 +664,9 @@ on an annual oasis based upon the recommendation of the Fair Rent Committee.
 SECTION 5:  § 388-3 Fees-on washing machines Certain fees prohibited.
 No landlord shall charge a fee or security deposit to any tenant for each washing machine and
 dryer which said tenant has in his apartment any of the following items:
-Each washing machine and dryer in a tenant's dwelling unit.
+(1)  Each washing machine and dryer in a tenant's dwelling unit.
 (2)  Installation or removal of a satellite dish.
-A separate key deposit.
+(3)  A separate key deposit.
 SECTION 6:  § 388-3.1 Fees on satellite dishes. § 388-3.1 be and is hereby repealed.
 SECTION 7:  § 388-6 Fees on keys. Intentionally left blank.
 No landlord shall charge a separate key deposit to any tenant.
@@ -755,6 +764,7 @@ No separations were motioned.
 Roll Call Vote On The Full Consent Agenda:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, and Council
 President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -864,10 +874,11 @@ NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Br
 be and is hereby authorized to issue the applicants a renewal of their Plenary Retail Consumption
 License for the 2024-25 license period (July 1, 2024-June 30, 2025) as listed below.
 CONSUMPTION LICENSES:
-OLD BRIDGE HOLDING II
+Licensee:  OLD BRIDGE HOLDING II
 3801 US Highway 9
 Old Bridge, NJ 08857
 1209-33-007-011
+CLASG INC
 Licensee:  PINE TAVERN
 151 Route 34
 Matawan, NJ 07747
@@ -909,6 +920,7 @@ RESOLUTION NO. 24-177
 RESOLUTION FOR THE CANCELLATION OF REAL ESTATE TAXES FOR VARIOUS PROPERTIES
 WHICH WERE DELETED FROM THE TAX ROLLS FOR 2024
 WHEREAS, the following properties have been deleted from the Tax Rolls by the Assessor for the
+Tax Year 2024, and
 WHEREAS, prior to said deletion, tax amounts were billed for the first half of 2024 on said
 properties pursuant to State billing guidelines, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
@@ -1026,8 +1038,10 @@ with wishing everyone a safe 4h of July.
 EXECUTIVE SESSION/ADJOURNMENT
 On motion by Councilman Accettulli, seconded by Councilman De Palma, with everyone present in
 favor, the resolution to adjourn and enter into Executive Session at 8:50 pm was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Murphy, Paskitti, and Council
 President Sohor
+Nays: None
 Abstentions: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
@@ -1043,6 +1057,8 @@ BE IT FURTHER RESOLVED that this meeting:
 and that the minutes or other records of these discussions shall be available to be disclosed to the public
 when the need for its exclusion from the public no longer exists as determined by vote of the governing
 body at a public session.
+Mary A late
+Mary Sohor Council President
 KathaNitelion
 Kathryn Hutchinson, Township Clerk
 Adopted August 13, 2024

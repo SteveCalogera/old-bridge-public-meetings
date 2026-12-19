@@ -40,6 +40,7 @@ excluded from this meeting pursuant to N.J.S.A. 10:4-13 for matters regarding
 Litigation Matters:
 Affordable Housing Litigation-Attorney Client Privilege Communication
 BE IT FURTHER RESOLVED that this meeting:
+( ) Shall not reconvene this evening; or
 (X) Shall reconvene in public session upon conclusions of the discussions.
 and that the minutes or other records of these discussions shall be available to be disclosed to the public
 when the need for its exclusion from the public no longer exists as determined by vote of the governing
@@ -118,6 +119,7 @@ the Amended FHA, it is in the best interests of the Township to enter into the M
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
 All of the above WHEREAS clauses are incorporated into the operative clauses of this
+Resolution.
 The Mediation Agreement with FSHC, following the form attached hereto, subject to final
 approval by the Township Special Affordable Housing Council, Township Attorney, and Township
 Administrator, is hereby authorized and approved subject to all reservations of rights set forth above.

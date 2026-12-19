@@ -479,6 +479,7 @@ Councilman Murphy congratulated the Township Clerk, Stella Ward. He said that he
 her and that he is keeping her phone number. He also spoke about the upcoming election and wondered
 why there are fewer polling locations during this big Presidential election.
 Councilman Paskitti said that he will miss the Township Clerk too. He also spoke on the elections
+and urged everyone to email him if they were interested, at tpaskitti(@oldbridge.com.
 Councilman Razzoli said that the Governor must have an agenda to allow all of these voting
 restrictions. He informed everyone that we can only vote by mail, and he suggested that we use the
 County drop box located in front of the municipal building. He also congratulated the Township Clerk,
@@ -1736,7 +1737,7 @@ pursuant to this chapter.
 no closer than 10 feet to a front lot line.
 (d)  Each EVCS space shall count towards three required parking space for the purposes
 of zoning compliance.
-If the overall parking count is not reduced below the required parking stalls per the
+(e)  If the overall parking count is not reduced below the required parking stalls per the
 parking ordinance Schedule F and Section 250-55, a review by the Planning and
 Engineering Department to obtain Administrative approval will performed. A
 reduction in parking will require site plan approval.
@@ -1748,7 +1749,7 @@ landscaping where appropriate.
 following requirements for on-site electric vehicle charging stations for new developments
 and any development that require site plan approval when located on properties listed in
 Section 250-55C (2).
-Locations: Electric Vehicle Charging Stations shall be located on municipal parking
+(a)  Locations: Electric Vehicle Charging Stations shall be located on municipal parking
 lots, commuter parking lots and within any parking lot associated with a non-
 residential/ commercial development located along highway corridors such as Route
 2, Route 18, and Route 35.
@@ -1783,7 +1784,7 @@ operation, as applicable; include relevant safety information and contact
 information for equipment malfunctions; and state that the charging station space
 is reserved for charging purposes only, which is to be defined as occurring when a
 vehicle is connected to the EVSE for electric charging purposes.
-Parking signage related to electric vehicle parking and charging stations in public
+(b)  Parking signage related to electric vehicle parking and charging stations in public
 parking facilities or on public streets shall accurately reflect the Township Code
 provisions as applied to days and times of parking enforcement under this Chapter.
 If there is a conflict between on-street parking signage and associated electric
@@ -2841,6 +2842,7 @@ Razzoli and so ordered on the following roll call vote:
 AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy, Paskitti, Razzoli,
 Walker and President Sohor
 NAYS:  None
+esident Mary R. Soh
 latel I
 Stella Ward, Township Clerk
 nc:

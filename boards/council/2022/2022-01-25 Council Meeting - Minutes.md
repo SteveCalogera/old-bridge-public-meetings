@@ -27,8 +27,10 @@ with the Open Public Meetings Act. Notice has been given to the newspaper and no
 posted in public places. Next open public meeting of the Council will be held on: February 8, 2022, at 7:30 p.m.
 Roll call by Acting Clerk Maureen Doloughty showed the following answering present: Councilmembers
 DePalma, Desai, Greenberg-Belli, Paskitti, Walker and President Sohor. Councilmen Garcia and Murphy were
+absent.
 PRESENTATIONS
 Amending Old Bridge Township Code Chapter 250-105 entitled "Professional Planning Review Fees and Escrow"
+Ordinance
 Township Planner Veena Sawant appeared before Council to discuss proposed changes to the Fee Ordinance for
 the Planning and Zoning Board. The change is not in terms of the fees charged to the applicant but related to the
 processes. Last year there were changes in the office and since then a lot of processes have been streamlined
@@ -112,6 +114,7 @@ Township Attorney Roselli- If the Ordinance is adopted tonight, then the Townshi
 responsibilities such as securing a 3r party provider and going out to bid. If the Ordinance is not adopted, then it
 will go out to referendum and be placed on the ballot in November. The compressed timeframe that the Township
 is under does not provide for answers and data for the residents and the Township Council as Mr. Desai touched
+upon.
 Adina Karten - Ms. Karten canvassed and collected signatures for petition. This action plan is a free-market
 initiative that will allow multiple companies to compete with one another. This would allow lower rates. This is not
 the same project that the Township previously participated in. Ms. Karten would like the Council to take the 1500
@@ -122,6 +125,7 @@ Jochnowitz supports the Ordinance.
 Mike Curatolo - Mr. Curatolo shared a personal story that brought him to the Township meeting tonight because
 of this Ordinance. Middlesex County has received an "F" in smog pollution. Mr. Curatollo hopes that by the
 Council passing the Ordinance it will bring the grade up. His family has reduced their carbon footprint and many
+others can reduce their carbon footprint by passing this Ordinance.
 Hearing no one else wishing to be heard, Council President Sohor closed the public portion of the hearing.
 No comments from Council, no motion made to adopt. The matter will be placed on the ballot in November.
 ORDINANCE NO. 2022-02
@@ -143,6 +147,7 @@ and equipment; and
 WHEREAS, the cost of providing basic public services such as water treatment and snow removal can
 increase with climate change; and
 WHEREAS, resources for first responders can be strained when climate change related extreme weather
+events arise; and
 WHEREAS, it is less expensive to plan for and mitigate the impacts of climate change, rather than respond
 to emergencies when they happen; and
 WHEREAS, many of the costs associated with the impacts of climate change or mitigating those impacts
@@ -150,6 +155,7 @@ will be borne by state and local budgets, putting further strain on overstressed
 WHEREAS, studies show the feasibility of creating an energy system that is 100% renewable energy, while
 creating jobs and improving public health; and
 WHEREAS, many municipalities currently lack the professional expertise and resources to mitigate climate
+change; and
 WHEREAS, the United States was signatory to the Paris agreement that is working to strengthen the global
 response to the threat of climate change; and
 WHEREAS, the Council and the Mayor ("Mayor") of the Township of Old Bridge ("Township") are interested
@@ -176,6 +182,7 @@ Law, the Government Energy Aggregation Act, and the Electric Discount and Energy
 WHEREAS, the Township is interested that the energy provided by CEA entirely come from renewable
 energy sources as soon as practicable, and the CEA will therefore include provisions requiring the inclusion of
 renewable energy in the request for proposals for electric generation services and energy aggregation services;
+and
 WHEREAS, the Township will only award contracts for said electric generation service and energy
 aggregation services to electric power suppliers that are deemed qualified; and
 WHEREAS, state regulations at N.J.A.C. § 14:4-6.9 governs rates for services provided to residential and
@@ -185,11 +192,13 @@ required under the state's renewable portfolio standards at N.J.A.C. 14:8-2; and
 WHEREAS, N.J.S.A. 48:3-93.1 et seq. requires the Program to be established by ordinance.
 NOW, THEREFORE, BE IT ORDAINED and enacted by the Council of the Township of Old Bridge, in the
 County of Middlesex, New Jersey, that the Revised General Ordinances of the Township of Old Bridge be amended
+as follows:
 Section 1. Purpose
 The Old Bridge Township Council has decided to establish a Community Energy Aggregation Program ("CEA")
 for residential and non-residential customers.
 Section 2. Addition of Chapter 101: Community Energy Aggregation
 Chapter 101 is hereby added as follows:
+§ 101-1 Authorization.
 The Township of Old Bridge ("The Township") hereby establishes a Community Energy Aggregation Program for
 residential and non-residential customers, in accordance with the provisions of the Government Energy Aggregation
 Act, N.J.S.A. 48:3-93.1 et seq., and the rules promulgated thereunder, N.J.A.C. 14:4-6.1, et seq.
@@ -218,7 +227,7 @@ for electricity generating services must state that no contract will be awarded 
 program participants of:
 50% from program inception through December 31, 2022.
 60% from January 1, 2023, through December 31, 2023;
-70% from January 1, 2024, through December 31, 2025.
+...  70% from January 1, 2024, through December 31, 2025.
 80% from January 1, 2026, through December 31, 2027.
 90% from January 1, 2028, through December 31, 2029; and
 100% after December 31, 2029.
@@ -264,6 +273,7 @@ OLD BRIDGE FOR CALENDAR YEARS 2022-2024
 WHEREAS, pursuant to N.J.S.A. 40:69a-1801, the Township Council is obligated to fix the compensation of the
 Mayor, Council Members, Municipal Clerk and staff; all Department Heads and certain other officers and employees
 of the Township of Old Bridge whose positions fall outside of the Administrative Departments of the Township or
+whose salary is required by law to be set by ordinance; and
 WHEREAS, pursuant to N.J.S.A. 40:69A-43a, the salaries of all other employees of the Administrative Departments
 January 25, 2022, Council Combined Meeting  Page 4 of 12
 
@@ -273,7 +283,7 @@ of the Township shall be established by the Mayor subject to any pertinent contr
 general limits of the Municipal Budget.
 NOW, THEREFORE, BE IT ORDAINED, by the Township Council of the Township of Old Bridge, County of
 Middlesex State of New Jersey as follows:
-The salaries of the hereinafter designated Township Officers and Employees are attached hereto as
+SECTION I.  The salaries of the hereinafter designated Township Officers and Employees are attached hereto as
 Schedule "A".
 SECTION II. Unless otherwise noted, said salaries shall be retroactive to January 1, 2022.
 SECTION III. All provisions of any contract between the Township of Old Bridge and bargaining units shall be
@@ -290,15 +300,15 @@ Council President  $7,000.00  $7,000.00  $7,000.00
 Council Member  $6,000.00  $6,000.00  $6,000.00
 Director - Department of Administration/ CFO  $181,462.00  $185,091.00  $190,644.00
 Director - Department of Community Development/Township
-$160,170.00  $163,373.00  $168,274.00
+Engineer  $160,170.00  $163,373.00  $168,274.00
 Director - Department of Finance  $146,481.00  $149,411.00
-Director - Department of Parks & Recreation  $125,397.00  $129,159.00
+Director - Department of Parks & Recreation  $122,938.00  $125,397.00  $129,159.00
 Director - Public Works  $123,116.00  $125,578.00  $129,345.00
-Chief of Police
+Chief of Police  $167,774.00  $171,129.00  $176,263.00
 Municipal Clerk  $112,198.00  $114,442.00  $117,875.00
-Municipal Court Administrator
-Municipal Judge
-Tax Assessor
+Municipal Court Administrator  $88,167.00  $89,930.00  $92,628.00
+Municipal Judge  $70,199.00  $72,305.00
+Tax Assessor  $133,738.00 $136,413.00 $140,505.00
 Effective January 1 of Respective Year
 *Retroactive to January 1, 2022
 CONSENT AGENDA
@@ -317,6 +327,7 @@ government or ordinance providing that the municipality shall be divided into wa
 representation districts for the purpose of the election or appointment of any municipal officers; and
 WHEREAS, it shall constitute the exclusive method whereby the boundaries of the wards, or other similar
 representation districts, in municipalities shall be fixed and determined by a Board of Ward Commissioners;
+and
 WHEREAS, in accordance with N.J.S.A. 40:44-11, the members of the Board of Ward Commissioners are
 the members of the County Board of Elections together with the Municipal Clerk; and
 WHEREAS, in accordance with N.J.S.A. 40:44-12, each Ward Commissioner shall be entitled to be
@@ -326,18 +337,21 @@ performance of their duties may employ a surveyor or engineer and such other ass
 necessary to aid them in the discharge of their duties; and
 WHEREAS, the Board of Ward Commissioners has set the following compensation for the individuals
 listed to be paid by the municipality as follows:
-Compensation
-April Bengivenga
+Name  Compensation
+April Bengivenga  $635.00
 January 25, 2022, Council Combined Meeting  Page 5 of 12
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fccdf8af-5153-4d2f-b966-bb02b509a1af/Minutes_January_25__2022.pdf?disposition=inline#page=6) (text recognition)
 
-Maureen Doloughty
+Maureen Doloughty  $635.00
 Acting Municipal Clerk
-Daniel Frankel
-Mohamed Jallon
-Thomas Lynch
-Beatrice Moskowitz
+Sylvia Engel  $635.00
+Daniel Frankel  $635.00
+Mohamed Jallon  $635.00
+Donald Katz  $635.00
+Thomas Lynch  $450.00
+Beatrice Moskowitz  $635.00
+Maria Tani  $50.00
 NOW, THEREFORE, BE IT RESOLVED, the Township Council of the Township of Old Bridge, that the
 compensation noted above is hereby authorized.
 TOWNSHIP OF OLD BRIDGE
@@ -362,8 +376,8 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 of Middlesex, State of New Jersey that Final Change Order #1 for Contract #2021-34 is hereby authorized as set
 torth in the attached Final Change Order.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order#1 is as follows:
-$381,381.00
-ORDER #1 FINAL- decrease
+ORIGINAL CONTRACT  $381,381.00
+ORDER #1 FINAL- decrease  <$17,626.68>
 TOTAL CONTRACT AMOUNT  $363,754.32
 TOWNSHIP OF OLD BRIDGE
 FINAL CHANGE ORDER #1
@@ -389,8 +403,9 @@ received bids for Contract #2021-55 for the 2021 CDBG ROAD RECONSTRUCTION projec
 of Old Bridge; and
 WHEREAS, bids were received and opened on January 6, 2022; and
 WHEREAS, nineteen (19) bids were received from the following bidders:
-1. Crossroads Paving
-$251,069.50
+1. Crossroads Paving  $229,322.00
+2. Meco  $246,805.73
+S. Brothers Inc.  $251,069.50
 4.  Fischer Construction Inc 10  $257,611.53
 5. S&G Paving Inc.  $258,715.10
 January 25, 2022, Council Combined Meeting  Page 6 of 12
@@ -504,6 +519,7 @@ WHEREAS, the Township of Old Bridge has decided it is in the best interest of th
 in the settlement of the Opioid litigation settlement agreement reached with Janssen on July 21, 2021, hereinafter
 "Janssen Settlement"; and
 WHEREAS, Township of Old Bridge has already registered for participation in the settlement agreement;
+and
 WHEREAS, the settlement includes three of the largest pharmaceutical distributors: McKesson, Cardinal
 Health and AmerisourceBergen and manufacturer Janssen Pharmaceuticals, Inc. and parent company Johnson &
 Johnson (collectively, "J&J"); and
@@ -641,7 +657,9 @@ No report from the Township Attorney
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Greenberg-Belli, seconded by Council Person Walker the report of the
 Administrator was accepted
+Roll Call:
 Ayes: Council Persons DePalma, Desai, Dr. Greenberg-Belli, Paskitti, Walker and Council President Sohor
+Nays: None
 1.COMMUNITY DEVELOPMENT BLOCK GRANT DEVELOPMENT ANNUAL ACTION PLAN
 The Township will hold a public hearing to discuss and consider the Township's Community Development Block
 Grant 2022 Annual Action Plan. It is estimated to be $259,589.00 for fiscal year 2022. Will be held on February
@@ -693,6 +711,7 @@ registration is required.
 Everyone exposed to the virus is asked to monitor symptoms and get tested at one of the above locations. For
 current and the most up to date Covid-19 information visit the Township website at www.oldbridge.com. The
 need for testing is considerably down and at some point, some of the above sites will not be in operation if not
+enough people need the services.
 Mr. Desai noted that on Saturdays and Sundays there are too many people at Purity Diagnostics and requests
 that the police visit the location on those days. Administrator Shah noted that the police are going out to the
 location routinely.
@@ -704,6 +723,7 @@ but the Township does not get that much in return for what is paid. If the servi
 Ms. Walker does not see much return from the County and that the Township asked for help with bulk pick up and
 the County said no. Will try and speak with them again and feels the County should provide something as the
 taxpayers provide the County with plenty of money. Ms. Walker and President Sohor are meeting with the County
+and will see what happens.
 Mayor Henry noted that the Township can do better when it comes to recycling. A lot of things are thrown away
 that should not be thrown away. A lot can be repurposed. Mayor Henry would like to reconsider the thinking on
 recycling.
@@ -717,6 +737,7 @@ Nina Jacknowitz - Ms. Jacknowitz stated that it has been two years since Covid-1
 Recently Susan Tisiker from Senator Thompson's office passed away. She bridged a gap for people to get what
 they needed from food, shelter, social security benefits and unemployment. She is now asking Council, in
 memory of Susan, to consider wearing masks when not speaking and remind the community of the importance of
+wearing a mask.
 Michael Martini - Mr. Martini stated that speeding on Morristown Road has gotten worse and compared it to a
 racetrack. There have been numerous accidents and his mailbox has been knocked down. He sees Police
 Officers sitting in the vacant Quick Check parking lot and requested they show a presence on the road.

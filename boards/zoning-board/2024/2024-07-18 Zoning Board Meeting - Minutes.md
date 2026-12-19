@@ -7,12 +7,19 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/08e373dd-f9dd-4d6f-9640-af9fafb97f4a/2024-07-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+Planning Department  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
+ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for July 18, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-L.  SALUTE TO FLAG
-m.  ROLL CALL
+I.  SALUTE TO FLAG
+II.  ROLL CALL
 Board Members Present:
 Doreen Chevalier  Leon Scogno  Benjamin Stoner
 Patricia Testaverde  James Sullivan  Devinder Singh, Alt. #2
@@ -25,7 +32,7 @@ Maureen Porcelli, Board Vice Secretary
 III.  EXECUTIVE SESSION
 Discussion of legal matter with Counsel.
 IV.  MINUTES
-Minutes of June 20, 2024, Meeting...............  .. MEMORIALIZED
+Minutes of June 20, 2024, Meeting..  .... MEMORIALIZED
 Motion to Memorialize:  Leon Scogno
 Second:  Patricia Testaverde
 Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
@@ -38,10 +45,16 @@ July 18, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/08e373dd-f9dd-4d6f-9640-af9fafb97f4a/2024-07-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+V.  RESOLUTIONS
+#50-2023Z All American Ford (Major Preliminary and Final Site Plan with a "D" Variances ..MEMORIALIZED
+Motion to Memorialize:  Patricia Testaverde
+Second:  Doreen Chevalier
+Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
+Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Rosanne Andrews, Louis Izzo, Michael Victoria
-#10-2024Z Burim Arapi  MEMORIALIZED
+#10-2024Z Burim Arapi ..  .............. MEMORIALIZED
 Motion to Memorialize:  Patricia Testaverde
 Second:  Leon scogno
 Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
@@ -49,7 +62,7 @@ Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Rosanne Andrews, Louis Izzo, Michael Victoria
-#13-2024Z Satbir Sing.  MEMORIALIZED
+#13-2024Z Satbir Sing..  .. MEMORIALIZED
 Motion to Memorialize:  Benjamin Stoner
 Second:  Leon Scogno
 Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
@@ -73,13 +86,22 @@ July 18, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/08e373dd-f9dd-4d6f-9640-af9fafb97f4a/2024-07-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-Hyes.
+Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
+Devinder Singh, James Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Rosanne Andrews, Louis Izzo, Michael Victoria
+#18-2024Z Taryn Popleik  ..... MEMORIALIZED
+.....
+Motion to Memorialize:  Patricia Testaverde
+Second:  Doreen Chevalier
+Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
 Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Rosanne Andrews, Louis Izzo, Michael Victoria
 VI.  APPLICATIONS
-#50-2021Z  OBNJ LLC  Major Preliminary and Final Site Plan with "C"
+#50-20212  OBNJ LLC  Major Preliminary and Final Site Plan with "C"
 Zone: Economic Development Opportunity  and "D" Variances
 (EDO-1)  Certified Complete: 06/13/2022
 Block: 1069 Lot: 1  Expiration Date: 08/30/2024
@@ -89,7 +111,7 @@ Apartment addition
 The Applicant proposes an addition to the first floor of the existing two-story building and an addition to
 the second floor for additional apartment units.
 *This application has been adjourned to the public hearing on September 5, 2024, with further notice.
-#60-2023Z  Pension Road, LLC  Bifurcated "D" Variance
+#60-20232  Pension Road, LLC  Bifurcated "D" Variance
 Zone: Low Density/Severe Environmental  Certified Complete: 12/11/2023
 Constraints Residential (R-120)  Expiration Date: 07/31/2024
 Block: 23000 Lot: 5.12 & 5.13  *ADJOURNED
@@ -100,7 +122,7 @@ The Applicant proposes to build one flex space/warehouse and one self-storage wa
 ancillary parking area.
 *The Applicant has made a request for adjournment. The public hearing date for this application is
 to be determined. This application is adjourned with further notice.
-#75-2023Z  Louis Bertuccio  Design Waiver
+#75-20232  Louis Bertuccio  Design Waiver
 Zone: Medium/ High Density Residential  Certified Complete: 03/21/2024
 (R-6)  Expiration Date: 07/19/2024
 Block: 15586 Lot: 706  *ADJOURNED
@@ -113,6 +135,15 @@ July 18, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/08e373dd-f9dd-4d6f-9640-af9fafb97f4a/2024-07-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+*This application has been adjourned to the public hearing on October 17, 2024, with further notice.
+#15-20242  Salvatore Trinceri  "C" Variance
+Zone: Medium/High Density Residential  Certified Complete: 04/19/2024
+(R-6)  Expiration Date: 08/17/2024
+Block: 26007 Lot: 37  APPROVED*
+23 Steinhardt Avenue, Old Bridge
+Covered Front Porch
+The Applicant proposes to build a 5' × 26' enlarged front yard covered porch. The covered porch is
+proposed 20' from the front yard property line where 25' is required
 *The Applicant, Salvatore Trinceri and his mother, Patricia Trinceri were sworn in. Mr. Trinceri testified
 that he would like to build a front covered porch so that he can sit outside as well as display Halloween
 decorations. He stated the covered porch would help protect the decorations from the rain. Mr. Trinceri was
@@ -125,8 +156,8 @@ Motion to Approve:  Doreen Chevalier
 Second:  Leon Scogno
 Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
 Devinder Singh, James Sullivan
-Nays:
-Abstain:
+Nays:  None
+Abstain:  None
 Absent:  Rosanne Andrews, Louis Izzo, Michael Victoria
 #16-2024Z  Clyde Siriram  "C" Variances and Design Waiver
 Zone: Medium/High Density Residential  Certified Complete: 04/19/2024
@@ -152,7 +183,14 @@ July 18, 2024
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/08e373dd-f9dd-4d6f-9640-af9fafb97f4a/2024-07-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
-Devider omgi, sames ounvan
+Siriram agreed to both conditions. A question and comment period was opened up to the public, however,
+there were no questions or comments.
+The application was heard and approved.
+C Variances:
+Motion to Approve:  Patricia Testaverde
+Second:  Leon Scogno
+Ayes:  Doreen Chevalier, Leon Scogno, Benjamin Stoner, Patricia Testaverde,
+Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Rosanne Andrews, Louis Izzo, Michael Victoria
@@ -168,7 +206,6 @@ VII. GENERAL PUBLIC COMMENTS
 There were no public comments
 VIII. ADJOURNMENT
 Meeting adjourned with All-In-Favor vote
-Jer
 Leon G. Scogno
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 5 of 5

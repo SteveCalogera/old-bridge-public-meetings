@@ -47,7 +47,10 @@ New Jersey.
 APPROVAL OF MINUTES OF PREVIOUS MEETING
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Piskitti, with
 everyone present in favor, the Combined Regular Council Meeting Minutes of March 28, 2023,
+were approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Walker, and Council
+President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -111,6 +114,7 @@ Mayor Henry stated that he wants to echo Mr. Shah's statements saying that this 
 employees responsible for all the success in Old Bridge. The Mayor stated that the Township cannot get
 things done without a team and we have assembled a great team in Old Bridge. He further stated that the
 Township needs to be competitive with other towns and highly recommends that you adopt this salary
+Ordinance.
 Council Person DeCaro stated that she didn't think anybody doubts the importance of any of the
 employees in the Township. Ms. DeCaro stated that some of the increases as of tonight's meeting are
 more and some are staying the same. She further stated that she has not heard or seen any type of
@@ -159,11 +163,14 @@ WHEREAS, pursuant to N.J.S.A. 40:69a-180(c), the Township Council is obligated t
 compensation of the Mayor, Council Members, Municipal Clerk, and staff; all Department Heads
 and certain other officers and employees of the Township of Old Bridge whose positions fall
 outside of the Administrative Departments of the Township or whose salary is required by law to
+be set by ordinance; and
 WHEREAS, pursuant to N.J.S.A. 40:69A-43a, the salaries of all other employees of the
 Administrative Departments of the Township shall be established by the Mayor subject to any
 pertinent contractual obligations and within the general limits of the Municipal Budget.
 NOW, THEREFORE, BE IT ORDAINED by the Township Council of the Township of Old
-The salaries of the hereinafter designated Township Officers and Employees are
+Bridge, County of Middlesex State of New Jersey as follows:
+Section 1.  The salaries of the hereinafter designated Township Officers and Employees are
+attached hereto as Schedule "A".
 Section 2.  Unless otherwise noted, said salaries shall be retroactive to January 1, 2023.
 And.
 Section 3.  All provisions of any contract between the Township of Old Bridge
@@ -176,7 +183,7 @@ subsection, clause or provisions so adjudicated, and the remainder of the ordina
 and effective.
 SCHEDULE A"
 TITLE  2023  2024
-** $15,000.00  ** $15,000.00
+Mayor  ** $15,000.00  ** $15,000.00
 Council President  ** $ 7,000.00  ** $7,000.00
 Council Member  ** $6,000.00  ** $6,000.00
 Director - Department of Administration/CFO  $200,000.00  $206,000.00
@@ -196,6 +203,7 @@ On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-
 Belli, with everyone present, the consent agenda was brought forward for
 consideration and for items for separation.
 Council Person DePalma requested that item #C-2 be removed from the Consent
+Agenda
 A separate vote will be taken to adopt those items removed from the consent agenda.
 Roll Call On The Balance of the Consent Agenda with the removal of C-2
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Walker
@@ -209,6 +217,7 @@ Combined Council Meeting April 11, 2023,  Page 3 of 7
 
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-107
+RESOLUTION AUTHORIZING A CHAPTER 159 FOR THE 2023
 RECYCLING TONNAGE GRANT IN THE AMOUNT OF $116,123.76
 WHEREAS, N.J.S.A. 40A:4-87 provides that the Director of the Division of Local Government
 Services may approve the insertion of any special item of revenue in the budget of any county or
@@ -230,7 +239,7 @@ resolution electronically to the Director of Local Government Services.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-109
 RESOLUTION BY COUNCIL AUTHORIZING THE CANCELLATION AND REFUND OF REAL ESTATE
-TAXES FOR THE YEAR 2022 & 2023 ON BLOCK 12000.22 LOT 8
+TAXES FOR THE YEAR 2022 & 2023 ON BLOCK 12000.22 LOT 8  FOR A 100%
 DISABLED VETERAN
 WHEREAS, N.J.S.A.54:4-3.32 ET SEQ. authorizes an exemption from local
 property taxation the property of any veteran who has been declared by the United States Veterans
@@ -238,7 +247,7 @@ Administration to be 100% disabled as of the date of same, and
 WHEREAS, copy of said declaration is filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the
 Township of Old Bridge that the Tax Collector is hereby authorized to cancel and refund taxes as detailed
-Refund
+Billing to be  Refund
 Block  Lot  Qualifier  Cancelled  Amount
 12000.22  2022  $2,532.42  $ 2,534.42
 2023  $4,065.29  $ 2302.65
@@ -267,6 +276,7 @@ WHEREAS, Township Engineer, Nicole Shapiro, P.E. has requested approval of this 
 Change Order; and
 WHEREAS,  the original contract price of $305,852.20 will be decreased in the amount by
 $36,314.40 resulting in a combined decreased contract amount of $269,537.80, a decrease of 11.87%;
+and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 County of Middlesex, State of New Jersey that Change Order #1 (FINAL) for Contract #2022-53 is hereby
 authorized as set forth in the attached Change Order.
@@ -293,6 +303,7 @@ RESOLUTION APPROVING LOSAP LISTINGS FOR OLD BRIDGE FIRST AID
 AND RESCUE SQUAD EMERGENCY MEDICAL SERVICE, INC. FOR 2019
 WHEREAS, the Township of Old Bridge has put in place an Emergency Services Volunteer
 Length of Service Program (LOSAP) for volunteer emergency personnel; and
+WHEREAS, pursuant to N.J.S.A.40A: 14-191, emergency service organizations participating in
 a LOSAP must annually certify to the sponsoring agency a list of all volunteer members who are
 qualified for credit under the LOSAP program for the previous year: and
 WHEREAS, a certified listing has been provided from the Old Bridge First Aid And Rescue
@@ -354,6 +365,7 @@ Combined Council Meeting April 11, 2023,  Page 5 of 7
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Walker, and Council
 President Sohor.
 Nays: None
+Abstentions: None
 Absent from Dais: None
 1. CDBG FY 2023 DRAFT ANNUAL ACTION PLAN PUBLIC COMMENT PERIOD APRIL 1, 2023,
 THROUGH APRIL 30, 2023

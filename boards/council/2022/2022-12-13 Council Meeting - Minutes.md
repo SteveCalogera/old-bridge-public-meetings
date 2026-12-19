@@ -47,6 +47,7 @@ present in favor, the Meeting Minutes of October 25, 2022 and Executive Meeting 
 September 27, 2022, were approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Walker, and
 Council President Sohor
+Nays:
 Abstentions:
 Absent from Dias:
 TOWNSHIP OF OLD BRIDGE
@@ -85,9 +86,10 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
 approved and filed as necessary.
-Accounts Payable  $21,586,921.10
-$ 1,065,017.76
-Payroll Overtime
+Date  Type  Amount
+12/13/2022  Accounts Payable  $21,586,921.10
+11/23/2022  Payroll  $ 1,065,017.76
+11/23/2022  Payroll Overtime  31,905.37
 12/9/2022  Payroll  $ 1,103,773.59
 12/9/2022  Payroll Overtime  36,128.37
 TOTAL  $23,823,746.19
@@ -274,6 +276,8 @@ Council Person DePalma asked for item number C-14
 Council Person Walker asked for item number C-2
 On a motion by Council Person DePalma, seconded by Council Person Greenberg-Belli, with
 everyone present in favor, Resolution No. 22-294, the separated item #C-2 was approved. Council
+Person walker abstained.
+Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
 Abstentions: Walker
@@ -297,6 +301,7 @@ Reported Compensation from Fire District #2
 Commissioner - Stipend Amount
 Jesse Cotugno -
 Joseph Dunn -
+Nicholas Guigno -
 On a motion by Council Person Greenberg-Belli, seconded by Council Person DePalma, with
 everyone present in favor, Resolution No. 22-305, the separated item #C-13 was approved.
 Council person DeCaro wanted to everyone to know that one of the meeting conflicts with board of
@@ -348,6 +353,7 @@ everyone present in favor, Resolution No. 22-306, the separated item #C-14 was a
 thanked administration for getting this grant money.
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Walker, and Council
 Nays: None
+Abstentions:
 Absent from Dias:
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-306
@@ -384,7 +390,8 @@ WHEREAS, copy of said declaration is filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the
 Township of Old Bridge that the Tax Collector is hereby authorized to cancel and refund taxes as detailed
 Billing to be
-$ 4,571.98
+Cancelled
+$4,571.98  $ 4,571.98
 Edward Brodzinski, JR
 29 West Ave
 100% Disabled Veteran
@@ -405,9 +412,9 @@ review by the governing body wherein the Fire District is located; and
 WHEREAS, the compensation for members of the Board is set forth in Schedule A to the resolution.
 NOW THEREFORE, be it RESOLVED by the Commissioners of Fire District No. 3 in the Township
 of Old Bridge, County of Middlesex, as follows:
-The Commissioners shall receive the compensation set forth on the attached schedule
+(1)  The Commissioners shall receive the compensation set forth on the attached schedule
 subject to review by the governing body of the municipality.
-A copy of this resolution shall be forwarded to the governing body of the municipality upon
+(2)  A copy of this resolution shall be forwarded to the governing body of the municipality upon
 adoption.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-296
@@ -458,9 +465,11 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex and State of New Jersey as follows:
 1.  It does hereby approve the purchase of five (5) vehicle light systems and equipment in
 accordance with the bid quotation received from General Sales Administration T/A Major Police
+Supply, located at 47 North Dell Avenue, Kenvil, New Jersey 07847, pursuant to State Contract
 #17-Fleet-00760, in total amount of $108,655.35 (Trust).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #2947 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -485,10 +494,14 @@ and Hunterdon County Cooperative #HCESC-CAT-22-09 for the Township of Old Bridge
 WHEREAS, PMC Associates Wireless Communications having an address at 8 Crown Plaza, Unit
 106, Hazlet, New Jersey 07730, has been awarded State Contract #83900, NJ State approved Co-
 Op#34HUNCCP and Hunterdon County Cooperative #HCESC-CAT-22-09, for purposes of selling and
+WHEREAS, the Township of Old Bridge wishes to purchase and install cameras, integrated
+speakers and related computer mounting system with switches for the Department jail facilities from PMC
+Associates under State Contract #83900, State approved Co-Op#34HUNCCP and Hunterdon county
 Cooperative #HCESC-CAT-22-09 in the amount of $31,153.80, in accordance with the written quotation
 464470 received from PMC Associates on November 16, 2022, a copy of which is on file with the Finance
 WHEREAS, N.J.S.A.40A:11-12 permits the purchase of goods and services without advertising for
 bids when purchased under contract for goods or services entered on behalf of the State by the Division of
+Purchase and Property in the Department of the Treasury.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey as follows:
 It does hereby approve the purchase and installation of cameras, integrated speakers and
@@ -499,6 +512,7 @@ written quotation 464470 received from PMC Associates on November 16, 2022, loca
 Crown Plaza, Unit 106, Hazlet, New Jersey 07730.
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #2948 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -531,6 +545,7 @@ County of Middlesex, State of New Jersey:
 That the Council accepts the award of the FFY22 Emergency Management Performance Grant
 Program (EMPG),  Emergency Management Agency Assistance Subgrant (EMAA) in the amount
 of up to $10,000.00 Federal Funds from the New Jersey State Police, Office of Emergency
+Management.
 Page 8 of 13
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/946e955b-0688-485a-aaef-223215671fe5/Minutes_December_13__2022.pdf?disposition=inline#page=9) (text recognition)
@@ -548,6 +563,7 @@ NOW AUTHORIZING AN EXTENSION OF CONTRACT #2021-51 TO
 MCCLOSKEY MECHANICAL CONTRACTORS FOR HVAC & BOILER CONTRACTOR
 WHEREAS, the Township of Old Bridge previously awarded Contract #2021-51 for HVAC & Boiler
 contractor services on a time and material basis to McCloskey Mechanical Contractors and Unitemp Inc.;
+and
 WHEREAS, the bid specifications for Contract #2021-51 authorized the Township to extend the
 term of the contract for up to an additional one (1) year period, under the same terms, conditions and price
 of the original contract, in accordance with N.J.S.A.40A: 11-15; and
@@ -556,6 +572,7 @@ each Contractor that the Township desired to exercise this option to extend the 
 twelve (12) month period beginning December 1, 2022, and expiring on November 30, 2023, under the
 same terms, conditions, and price of the original Contract; and
 WHEREAS, McCloskey Mechanical, Inc. acknowledged its desire to accept the extension of the
+contract under the same price, terms, and conditions, by countersigning the October 14, 2022 letter on
 October 17, 2022; and
 WHEREAS, Unitemp Inc. failed to acknowledge its desire to accept the extension of the contract
 under the same price, terms, and conditions, by countersigning the October 14, 2022 letter; and
@@ -615,6 +632,7 @@ WHEREAS, the Township Council has determined that the services of the contractor
 performed in an effective and efficient manner and therefore desires to grant the twelve (12) month
 extension of the contract to the contractor, under the same price, terms, and conditions
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
+County of Middlesex and State of New Jersey, as follows:
 McCloskey Mechanical Contractors (Primary), having offices at 445 Lower
 Landing Road, Blackwood, New Jersey 08012, is hereby awarded a twelve (12)
 month extension of Contract #2021-51, from December 1, 2022 to November 30
@@ -746,8 +764,10 @@ when the need for its exclusion from the public no longer exists as determined b
 body at a public session. Formal Action will be taken.
 On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor the meeting re-entered open/public session at 9:29pm.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Walker, and
 Council President Mary Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with

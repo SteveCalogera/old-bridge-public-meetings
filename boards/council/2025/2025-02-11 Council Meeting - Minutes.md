@@ -90,6 +90,7 @@ Group, performed all field observations of the bonded site improvements.
 Council Vice President Dr. Greenberg-Belli asked if anyone from the public or council wished to be heard
 on this matter.
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
+BILL LIST
 On a motion by Councilman DePalma, seconded by Councilman Accettulli, with everyone present
 in favor, the bill list in the amount of $3,738,516.85, was approved.
 Roll Call:
@@ -115,11 +116,14 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
+hereby approved and filed as necessary.
+Type
 02/11/2025  Accounts Payable  2,495,530.68
 01/31/2025  Payroll  1,185,322.44
 01/31/2025  Payroll Overtime
 $ 3,738,516.85
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
+READING
 On a motion by Councilman DePalma, seconded by Councilman Accettulli, with everyone present
 in favor, Ordinance No. 25-01 entitled, "Ordinance Amending Chapter 5, Article XIlI Of The Code Of
 The Township Of Old Bridge Entitled "Department Of Police" By Amending §5-97 "Testing
@@ -127,9 +131,11 @@ Procedures For Entry Level Officers; Applications; Qualifications", was approved
 Council Vice President Dr. Greenberg-Belli asked if anyone from the public or council wished to be
 heard on this matter.
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti and Council
 Vice President Dr. Greenberg-Belli
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Combined Council Meeting February 11, 2025  Page 2 of 15
 
@@ -157,6 +163,7 @@ and Fireman's Retirement System of New Jersey as to his or her eligibility for m
 in the retirement system.
 (c) Is able to read, write and speak the English language well and intelligently.
 (d) Is of good moral character and has not been convicted of any criminal offense involving
+moral turpitude.
 (e) Is appointed without political influence from anyone (state, local or federal)
 (f) Has the mental stability, free of any abnormalities, needed to satisfactorily perform the job
 of a police officer.
@@ -289,7 +296,7 @@ JERSEY AMENDING CHAPTER 10 VEHICLES AND TRAFFIC, SECTION 10-14 AND 10-16 OF
 TOWNSHIP CODE REGARDING STOP AND YIELD INTERSECTIONS
 BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of Middlesex,
 State of New Jersey as follows:
-SECTION 1:
+SECTION 1:  PURPOSE
 The purpose of this Ordinance is to provide locations of intersections under 'Stop' & 'Yield'
 SECTION 2:  ORDINANCE
 Chapter 10 "Vehicles and Traffic", Section 10-14 & Section 10-16 of Chapter 10 of the Code of the
@@ -349,7 +356,7 @@ ORDINANCE AMENDING THE CODE OF THE TOWNSHIP OF OLD BRIDGE, SPECIFICALLY
 ARTICLE VIII "DAY-CARE PROGRAM" SECTION 160-31 "FEES FOR FULL-DAY SUMMER CAMP"
 BE IT ORDAINED, by the Township Council of the Township of Old Bridge, County of Middlesex and
 State of New Jersey as follows:
-SECTION 1.
+SECTION 1.  PURPOSE
 This ordinance amends Article VII! "Day-Care Programs," Section 160-31 "Fees for Full-Day Summer
 Camp" of the Code of the Township of Old Bridge, pursuant to the recommendation of the coordinator of
 said day-care programs.
@@ -359,6 +366,7 @@ Bridge be amended to read as follows [added portions are underlined and bolded; 
 strikethrough]:
 § 160-31 Fees for Full Day Summer Camp
 The tuition fees for the Full Day Summer Camp shall be as follows:
+2025
 Eight-week program, per child:
 (1) Elementary:  $1,000.00  $2,000.00
 (2) Middle School:  $2,050.00  $2,150.00
@@ -436,7 +444,7 @@ flagpoles thereon to preserve public decorum and respect for these flags within 
 WHEREAS, the Township flagpoles are not intended to serve as a forum for free expression.
 NOW THEREFORE BE IT ORDAINED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
-SECTION 1
+SECTION 1  POLICY
 The policy of the Township of Old Bridge regarding the display of the United States Flag, the Flag of the
 State of New Jersey and the Prisoner of War/Missing in Action Flag at the Township Municipal Complex
 and other municipal property that have flagpoles located thereon shall be in accordance with United States
@@ -544,6 +552,7 @@ Combined Council Meeting February 11, 2025  Page 8 of 15
 WHEREAS, in accordance with the Redevelopment Law, and as memorialized by way of a
 Resolution adopted on April 2, 2003, the Planning Board recommended to the Township Council that the
 Additional Redevelopment Area be considered as an area in need of redevelopment; and
+WHEREAS, the Township Council considered the Planning Board's recommendation at its
 regularly scheduled public meeting on April 28, 2003; and
 WHEREAS, on April 28, 2003, the Township Council accepted the recommendation of the
 Planning Board and adopted a Resolution declaring that the Additional Redevelopment Area be and is
@@ -750,7 +759,7 @@ A. To the extent required, execution of the appropriate contract documents to by
 signed by the appropriate Township Officials.
 B. Issuance of a Certificate of Availability of Funds as aforesaid.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
-Combined Council Meeting February 11, 2025
+Combined Council Meeting February 11, 2025  Page 11 of 15
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6eff2ac5-9fbe-435c-8221-32e87eb890a1/February_11_2025_Minutes.pdf?disposition=inline#page=12) (text recognition)
 
@@ -759,9 +768,11 @@ On a motion by Councilman DePalma, seconded by Council Vice President Dr. Greenb
 Belli, with everyone present in favor, Item #C-5, Resolution No. 25-75 entitled, "Resolution
 Supporting "Have A Heart" Clear The Shelter Campaign February 14 Through March 15
 For 2025" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti and
 Council Vice President Dr. Greenberg-Belli
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-75
@@ -826,6 +837,9 @@ WHEREAS, the Local Redevelopment and Housing Law, N.J.S.A. 40A: 12A-1 et seq., a
 and supplemented (the "Redevelopment Law"), authorizes municipalities to determine whether certain
 parcels of land in the municipality constitute areas in need of redevelopment and rehabilitation; and
 WHEREAS, to determine whether certain parcels of land constitute areas in need of redevelopment
+under the Redevelopment Law, the Township Council ("Township Council") of the Township of Old Bridge
+(the "Township") must authorize the Planning Board of the Township (the "Planning Board") to conduct a
+preliminary investigation of the area and make recommendations to the Township Council; and
 WHEREAS, the Township Council, by way of Resolution No. 144-04, dated February 23, 2004,
 authorized the Planning Board to conduct to cause a preliminary investigation as to whether the property
 known as Mannino Park, identified as Block 8005, Lots 1 and 6, (the "Initial Study Area") was an area in
@@ -855,11 +869,13 @@ preliminary investigation and to hold a public hearing to determine whether the 
 hereinabove should be expanded to include Block 8005, Lots 9.11 and 11.11 and Block 9000, Lot 8, such
 that these properties meet the criteria for designation as a non-condemnation area in need of
 redevelopment pursuant to the Redevelopment Law pursuant to N.J.S.A. 40A: 12A-5 and in accordance
+with the investigation and hearing process set forth at N.J.S.A. 40A: 12A-6
 NOW, THEREFORE, BE IT RESOLVED that the Township Council hereby directs the Old Bridge
 Township Planning Board to conduct the necessary investigation and to hold a public hearing to determine
 whether Block 8005, Lots 9.11 and 11.11 and Block 9000, Lot 8 qualify for designation as a non
 condemnation area in need of redevelopment and to further determine if the Initial Study Area should
 therefore be amended to include these properties under the criteria and public hearing process set forth at
+N.J.S.A. 40A: 12A-1, et seq.; and
 BE IT FURTHER RESOLVED that the Planning Board shall submit its findings and
 recommendations to the Township Council in the form of a Resolution with supportive documentation.
 BE IT FURTHER RESOLVED that a certified copy of this Resolution be forwarded to the Township

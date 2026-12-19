@@ -23,10 +23,12 @@ present but away from the dais.
 OATH OF OFFICE
 The oath of Office was administered by the Township attorney Mr. Roselli to the new Township Clerk, Kathryn
 Hutchinson.
+APPOINTMENTS
 On a motion by Council Person Walker, seconded by Council Person Greenberg Belli the appointment
 of Kathy Vesey was carried
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dais: Council Person Murphy
 TOWNSHIP OF OLD BRIDGE
@@ -37,17 +39,17 @@ WHEREAS the following members are being appointed to the Rent Stabilization Boar
 Type/
 Board Term Appt. Expiration  Position  Appointed  Name
 Rent
-1/1/2022 12/31/2024  Township
+1/1/2022 12/31/2024  Homeowner  Township
 Stabilization Year  Council  Cathy Vesey
 Board
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following
 appointments be and are hereby made and the composition of the board is as follows:
 Type/
-Term Appt. Expiration  Name
+Board  Term Appt. Expiration  Name
 Stabilization Years  5/11/202 12/31/2023  Enid Crespo
 Stabilization
-Years 4/11/202 12/31/2023  Homeowner  Vincent Ranieri
-Stabilization
+Years 4/11/202 12/31/2023  Homeowner  Township  Vincent Ranieri
+Stabilization  Council
 Board
 Rent
 Township
@@ -97,9 +99,10 @@ MEMBERS TO THE RECREATION ADVISORY COMMITTEE
 WHEREAS the following members are being appointed to the Recreation Advisory Committee:
 Type/
 Unexpired  Appointed
-Board Term  Term of:
-Recreation  2
-Committee  Years
+Board Term  Term of:  Appt. Expires  Position
+Recreation  2  Committee  Township
+Committee  Years  1/1/2022 12/31/2023
+Council  Metzger
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be and are
 hereby made and the composition of the board is as follows:
 Board Term Unexpired  Appt. Expiration  Position
@@ -190,10 +193,10 @@ NOW THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bri
 of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and against the
 Township evidenced by the bill listing as approved by the Business Administrator after preaudit and control by the
 Director of Finance and after review by the finance committee, be and are hereby approved and filed as necessary.
-Accounts Payable  $1,696,029.17
+02/08/2022  Accounts Payable  $1,696,029.17
 $1,108,226.06
 Payroll Overtime
-$2,835,373.66
+TOTAL  $2,835,373.66
 A hearing was held on the release of a performance bond for Avalon Bay, CLK Communities, Inc., for block
 1700 lots 5, 6.11, 28.11, 28.111 and 28.112
 Ms. Nicole Shapiro, Old Bridge Township Engineer, gave an overview of the project. Ms. Shapiro stated that
@@ -303,6 +306,7 @@ February 8, 2022, Council Combined Meeting  Page 5 of 9
 5.
 BUDGET YEAR  2022
 CERT NO.  n/a
+AMOUNT NOT TO EXCEED
 The availability of a sufficient appropriation to fund the contract authorized in this resolution is
 an express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
@@ -408,6 +412,7 @@ The Recreation Director stated that the program operates from a trust account, s
 Council Person Paskitti thanked the Recreation Director for a job well done.
 Council president Sohor expressed the benefit of having a full day camp option that has hours from 7am through
 6pm for working parents.  Council President Sohor thanked the Recreation Director for the job he does while
+keeping costs down.
 The Township Attorney, Mr. Mark Roselli, stated that the proposed Ordinance can be moved for first reading
 FIRST READING ORDINANCE
 On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-Belli, the first
@@ -434,7 +439,7 @@ Be It Ordained that Sections 160-31 of Article VIll of the Code of the Township 
 as follows [added portions are underlined and bolded; deleted portions have strikethrough]:
 § 160-31 Fees for Full Day Summer Camp.
 The tuition fees for the Full Day Summer Camp shall be as follows:
-2022
+2020  2022
 A.  Eight-week program, per child:
 (1) Elementary:  $1,700.00  $1,800.00
 (2) Middle School:  $1,850.00  $1,950.00
@@ -569,12 +574,14 @@ Beginning this month, JCP&L contractors will be performing line clearance tree t
 All tree removals are performed in accordance with JCP&L's easement rights or otherwise with the written consent
 of the property owner. Please contact Wesley Martorana-Forestry at 732-232-7721 if you have any questions or
 concerns.
+3. FIRST QUARTER TAX PAYMENTS
 The Township Division of Tax Collection will be open Monday through Friday, between the hours of 8:00am and
 5:00pm during the first quarter tax collection period, and from 8:00am to 7:00pm on Thursday, February 10th. This
 is the last date to pay taxes without interest or penalties. Payments received after this date will accrue interest
 back to the statutory due date of February 1st. The office is accepting payments in person, at the drop box located
 near the front doors of the Thomas J. English Administration Building, by mail, online through our website, and by
 signing up for automatic withdrawal. For additional information, residents should contact the Division of Tax
+Collection at 732-721-5600 x2999
 4. OLD BRIDGE TOWNSHIP APP
 Old Bridge Township is thrilled to announce our new app for mobile devices. Stay up to date with access to
 news, notices, and events. You can download the app for free on Google Play or the Apple App Store.

@@ -1,6 +1,6 @@
 # Library Board
 
-137 meetings, 2015-02-10 to 2026-12-09: 0 with a video transcript, 128 with official minutes.
+136 meetings, 2015-02-10 to 2026-12-09: 0 with a video transcript, 129 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -52,7 +52,7 @@
 | 2023-09-13 | Library Board Meeting |  | [Minutes](2023/2023-09-13%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-09-13%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-08-09 | Library Board Meeting |  | [Minutes](2023/2023-08-09%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-08-09%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-07-19 | Library Board Meeting |  | [Minutes](2023/2023-07-19%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-07-19%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2023-06-14 | Library Board Meeting |  | [Agenda](2023/2023-06-14%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2023-06-14 | Library Board Meeting |  | [Minutes](2023/2023-06-14%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-06-14%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-05-10 | Library Board Meeting |  | [Minutes](2023/2023-05-10%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-05-10%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-04-12 | Library Board Meeting |  | [Minutes](2023/2023-04-12%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-04-12%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-03-08 | Library Board Meeting |  | [Minutes](2023/2023-03-08%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-03-08%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
@@ -85,8 +85,7 @@
 | 2020-12-09 | Library Board Meeting |  | [Minutes](2020/2020-12-09%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2020/2020-12-09%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2020-11-13 | Library Board Meeting |  | [Minutes](2020/2020-11-13%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2020/2020-11-13%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2020-10-14 | Library Board Meeting |  | [Minutes](2020/2020-10-14%20Library%20Board%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-10-09 | Library Board Meeting |  | [Minutes](2020/2020-10-09%20Library%20Board%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2020-09-09 | Library Board Meeting |  | [Agenda](2020/2020-09-09%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2020-09-09 | Library Board Meeting |  | [Minutes](2020/2020-09-09%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2020/2020-09-09%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2020-08-12 | Library Board Meeting |  | [Agenda](2020/2020-08-12%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2020-07-08 | Library Board Meeting |  | [Minutes](2020/2020-07-08%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2020/2020-07-08%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2020-06-10 | Library Board Meeting |  | [Minutes](2020/2020-06-10%20Library%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2020/2020-06-10%20Library%20Board%20Meeting%20-%20Agenda.md) |  |  |  |

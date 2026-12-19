@@ -151,6 +151,7 @@ Regular Combined Council Meeting Minutes of June 27, 2023.
 Ayes: Council Persons DeCaro, Desai, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-206
@@ -188,12 +189,17 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
 approved and filed as necessary.
+CONSENT AGENDA
 On a motion by Council Person Greenburg-Belli, seconded by Council Person DePalma
 The consent agenda was brought forward for consideration and for items for
+separation.
 Council Person DeCaro requested item #C9, Council President Sohor requested items C-1, 2, 3,
+and 4 be separated
 A separate vote will be taken to adopt this resolution individually.
 Roll Call Vote on the balance on the consent agenda.
 Ayes: Council Persons DeCaro, Desai, DePalma, Dr. Greenberg-Belli, Paskitti, Walker, and Council
+President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Combined Council Meeting September 12, 2023  Page 3 of 12
@@ -218,7 +224,7 @@ an item of revenue in the budget of the year CY 2023:
 2023 Lead Assistance Grant
 BE IT FURTHER RESOLVED that a like sum of $24,000.00 be and the same is hereby appropriated and
 is now available as revenue under the caption of:
-2023 Lead Assistance Grant
+2023 Lead Assistance Grant  $24,000.00
 BE IT FURTHER RESOLVED, that the Director of Finance forward a certified copy of this
 resolution electronically to the Director of Local Government Services.
 TOWNSHIP OF OLD BRIDGE
@@ -318,6 +324,7 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-215
 RESOLUTION AUTHORIZING PURCHASE AND INSTALLATION OF FENCE AT THE OLD BRIDGE
 ANIMAL SHELTER UNDER ESCNJ #65MCESCCPS-20/21-37 IN THE AMOUNT OF $45,876.00
+(TRUST)
 WHEREAS, the Township of Old Bridge wishes to purchase and install a fence at the Old Bridge
 Animal Shelter, Township of Old Bridge from Fox Fence, a division of Rosando Fence Co., Inc., under
 ESCNJ #65MCESCCPS-20/21-37; and
@@ -331,6 +338,7 @@ exceed $45,876.00 (trust), in accordance with the written quotation received fro
 WHEREAS, N.J.S.A.40A:11-11 and N.J.S.A. 40A:11-12 permits the purchase of goods and
 services without advertising for bids when purchased under contract for goods or services entered on behalf
 of the State by the Division of Purchase and Property in the Department of the Treasury or from cooperative
+pricing system.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey as follows:
 1. Approve a contract for the purchase and installation of a fence at the Old Bridge Animal
@@ -447,9 +455,11 @@ WHEREAS, said Director may also approve the insertion of an item of appropriatio
 amount; and
 WHEREAS, the Township of Old Bridge received an additional $4,000.00 for the 2023 Middlesex
 County Office on Aging Information & Assistance Grant and wishes to amend its CY 2023 Budget to include
+this additional amount as a revenue
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2023 in the sum of $4,000.00 which is now available as a revenue
+from:
 2023 Middlesex County Office on Aging Information & Assistance Grant
 BE IT FURTHER RESOLVED that a like sum of $4,000.00 be and the same is hereby appropriated
 under the caption of:
@@ -475,6 +485,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received an additional $4,000.00 for the 2023 Middlesex
 County Office on Aging Physical Activity Grant and wishes to amend its CY 2023 Budget to include this
 additional amount as a revenue.
@@ -515,6 +526,7 @@ County Office on Aging Socialization/Recreation Grant and wishes to amend its CY
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2023 in the sum of $10,000.00 which is now available as a revenue
+from:
 2023 Middlesex County Office on Aging Socialization/Recreation Grant
 BE IT FURTHER RESOLVED that a like sum of $10,000.00 be and the same is hereby
 appropriated under the caption of:
@@ -599,6 +611,7 @@ began installing four (4) single High Performance LED Sports Lighting on 20-foot
 surrounding the Mannino Park Pickleball Courts on Thursday, August 24, 2023. Construction
 included the installation of concrete footings for the light poles & fixtures, conduit, and wiring
 Construction was completed on Wednesday, September 6, 2023, with the lights operating from dusk
+to 10pm.
 CONSOLIDATED ANNUAL PERFORMANCE AND EVALUATION REPORT
 PROGRAM YEAR 2022
 The Township of Old Bridge hereby gives notice that it has completed its Consolidated Annual
@@ -615,7 +628,7 @@ through September 27, 2023. Written comments will be accepted and can be address
 Shapiro, Assistant Business Administrator, at the same address and must be received before 4:30 pm
 September 27, 2023. The Township intends to submit its Report to the U.S. Department of Housing
 and Urban Development on or about September 28, 2023.
-Combined Council Meeting September 12, 2023
+Combined Council Meeting September 12, 2023  Page 9 of 12
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e7990ddf-11d3-4943-bb3c-08404960ce9c/Minutes_September_12__2024.pdf?disposition=inline#page=10) (text recognition)
 
@@ -628,6 +641,8 @@ Our annual Old Bridge Day will be held on Saturday, September 23r from 12pm to 5
 Municipal Complex. The event features live entertainment, food, games, performances from local
 groups, vendor tables, and the opportunity to meet with Township and local government officials.
 6.PARKS AND RECREATION
+The Fall Parks and Recreation Brochure is now available, and registration begins on Tuesday,
+September 12 at 6pm. For more information and to download the brochure please visit
 www.oldbridge.com/recreation or call 732-721-5600 x4999.
 7.MUNICIPAL ALLIANCE
 On behalf of the Mayor's Health & Wellness Council, the Old Bridge Police Department, Old Bridge
@@ -639,6 +654,9 @@ Council President Sohor opened the meeting to public comment on any subject matt
 An Old Bridge Resident stated that at the last Council Meeting one resident went too far and insinuated that
 Zoning Board Members took kickbacks.  As a member of the Zoning Board, she wants proof of the
 accusations. She believes in Freedom of Speech but not false accusations. She wants this resident to be
+An Old Bridge Resident also had comments regarding the August 8, 2023 Meeting. She, too, is a member
+of the Zoning Board and her family has lived in Od Bridge since 1932. She I here to do what is best for Old
+Bridge. She resets the comment, and she wants a retraction of this statement or legal representation from
 the Council for the defamation of her character.
 An Old ridge Resident, retired NYPD Sergeant, and First Responder at 911, stated that she volunteers on
 the Zoning Board. Her integrity has been attached by a woman who is present at the meeting. This woman
@@ -658,6 +676,7 @@ The owner of the pizzeria stated to him that there have bn issues with getting a
 Board. He wants the Planning Board to be reminded that it is hard enough to get a business running in this
 economy. We could take steps to be a more "Business Friendly Old Bridge".
 Seeing no one else wishing to speak, Council President Sohor closed the meeting to public comment.
+COUNCIL COMMENTS
 Council Person DeCaro responded to comments made regarding her campaign
 for Mayor. She thanked Anahita and Matt for the wonder Senior Center and the
 work they do. She stated that Friday Night Lights is in full swing. The first official

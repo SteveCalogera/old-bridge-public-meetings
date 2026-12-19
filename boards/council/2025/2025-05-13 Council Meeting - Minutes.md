@@ -37,6 +37,7 @@ COUNCIL APPOINTMENT
 Appointing a Member to the Old Bridge Housing Authority
 On a motion by Councilman Paskitti, the appointment of Antonio Carvalho as Board Member to
 the Old Bridge Housing Authority, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -50,25 +51,28 @@ to the expiration of the current term; and
 WHEREAS, the Township Council desires to fill this vacancy by nominating and appointing
 Antonio L. Carvalho, as a member of the Housing Authority of Old Bridge, for the following term:
 Unexpired
-Appointed By
-Antonio L. Carvalho
+Board  Term  Appt  Expiration  Position  Appointed By  Name
+Term of
+Housing  Township
+6/1/2025  5/31/2030
+Authority  Year  Council  Antonio L. Carvalho
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the foregoing
 appointment be and is hereby made, resulting in the composition of the Housing Authority of Old Bridge
 to be as follows:
 Board  Term  Unexpired
 Term of
 Housing  5 Year
-Authority
+Authority  Antonio L. Carvalho
 Housing  5 Year
 Authority
 Housing  5 Year
-Authority
+Authority  Catherine Fernbach
 Housing  5 Year
 Authority
 Housing  5 Year
 Authority
 Housing
-5 Year  Denise Rovitti
+5 Year  5/31/2029  Township Council  Denise Rovitti
 Authority
 Housing  5 Year  DCA  Department of
 Authority  Appointment  Community Affairs
@@ -125,9 +129,9 @@ preaudit and control by the Director of Finance and after review by the finance 
 hereby approved and filed as necessary.
 Date  Amount
 Accounts Payable  11,557,358.00
-Payroll  1,161,647.86
+04/25/2025  Payroll  1,161,647.86
 04/25/2025  Payroll Overtime  42,454.23
-1,256,826.37
+Payroll  1,256,826.37
 Payroll Overtime  49,692.18
 Total  $ 14,067,978.64
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
@@ -158,6 +162,7 @@ Redevelopment Plan For The Intersection Of Jake Brown Road And Hwy 9 And The Int
 Of White Oak Lane And Jake Brown Road", was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -309,6 +314,7 @@ And Employees Of The Township Of Old Bridge For Calendar Year 2025", was approve
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Paskitti, Council Vice President Dr.
 Greenberg-Belli and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Public Hearing will be held on June 3, 2025.
 TOWNSHIP OF OLD BRIDGE
@@ -474,7 +480,7 @@ This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is signed by the
 Mayor and Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid
-C.
+C.  Compliance by the vendor with signing the mandatory affirmative action language required
 by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201 or
 otherwise complying with affirmative action employee information reporting
@@ -563,6 +569,8 @@ Combined Council Meeting May 13, 2025  Page 8 of 17
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0db6d3ce-3220-4dd7-b189-ee7cdaee254a/May_13_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=9) (text recognition)
 
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 25-147
 RESOLUTION AUTHORIZING THE PURCHASE OF AN INTERNATIONAL 2026 HV507 SFA SINGLE
 AXLE DUMP TRUCK CHASSIS FROM AT NORTHERN NJ LLC FOR THE DEPARTMENT OF PUBLIC
 WORKS THROUGH NJ CO-OP #65MCESCCPS - BID #23/24-04
@@ -636,8 +644,11 @@ Combined Council Meeting May 13, 2025  Page 9 of 17
 
 A.  To the extent required, execution of a contract approved by the Director of Law
 which is signed by the Mayor and Township Clerk or other appropriate Township
+official.
 B.  Issuance of a certificate of Availability of Funds as aforesaid.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 25-149
 RESOLUTION AUTHORIZING THE PURCHASE OF FOAMSTREAM L12 FROM TURF EQUIPMENT &
 SUPPLY COMPANY FOR THE DEPARTMENT OF PUBLIC WORKS UNDER ESCNJ 65MCESCCPS-
 CO-OP 22/23-12 IN THE AMOUNT OF $44,903.52 (CAPITAL)
@@ -664,6 +675,7 @@ amount of $44,903.52, copies of which are on file with the Department of Finance
 ESCNJ 65MCESCCPS- CO-OP 22/23-12
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3161 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3.  The Mayor and Township Clerk or other appropriate Township official are hereby
 authorized to sign the contract documents necessary to effectuate the award of this
 contract. The Township Attorney shall review any and all contractual documents prepared
@@ -671,6 +683,7 @@ in furtherance of this award
 This Resolution is conditioned upon the following:
 A.  To the extent required, execution of a contract approved by the Director of Law
 which is signed by the Mayor and Township Clerk or other appropriate Township
+official.
 B.  Issuance of a certificate of Availability of Funds as aforesaid
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
@@ -685,7 +698,7 @@ WHEREAS, eight (8) bids were received from the following bidders:
 Innovational Construction & Design, Inc.  $112,000.00
 2.  Skopye LLC  $114,000.00
 3.  George Konstas Painting & Construction LLC  $145,000.00
-Maruti Construction LLC
+Maruti Construction LLC  $148,000.00
 Nela Carpentry & Masonry LLC  $150,000.00
 Daskon Group LLC  $181,000.00
 Tri-Form Construction Inc  $208,200.00
@@ -998,6 +1011,7 @@ with everyone present in favor, the report of the Administrator was accepted.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 1. AWARDING CONSTRUCTION OF THE POLICE DEPARTMENT OFFICE RENOVATION TO
 INNOVATIONAL CONSTRUCTION & DESIGN INC
@@ -1066,6 +1080,7 @@ with everyone present in favor, the public comment portion was closed.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 COUNCIL COMMENTS
 Councilman Accettulli  Councilman Accettulli thanked the Police Department and Public Works

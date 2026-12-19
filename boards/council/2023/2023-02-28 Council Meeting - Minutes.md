@@ -41,6 +41,7 @@ paid for by the advertisers in the magazine. No Township funds are used
 given to the Township. The organizations that were chosen to receive the funds were the Municipal Alliance and
 Camp Robin. Pat thanked everyone for their business.
 Matt Mercurio, Director of Parks & Recreation accepted the two checks for the Municipal Alliance and Camp
+Robin.
 2023 Restructuring Proposal for Parks and Recreation and Social Services Department
 Mayor Henry discussed the Camp Robin and Municipal Alliance program restructuring. The new programs will
 still be under Parks and Recreation but will be directly administered through Ms. Anna Feltz. Anna Feltz is the
@@ -56,6 +57,7 @@ Matt Mercurio, Director of Parks, and Recreation stated to Ms. DeCaro that they 
 programs that have been run in the past as well as grow with new programs
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Paskitti, with everyone
 present in favor, the bill list in the amount of $22,957,377.49 was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker, and
 Council President Sohor
 Nays:
@@ -65,6 +67,7 @@ RESOLUTION NO.23-79
 RESOLUTION AUTHORIZING THE PAYMENT OF BILLS, CLAIMS AND STATEMENTS AGAINST THE
 TOWNSHIP OF OLD BRIDGE IN THE TOTAL AMOUNT OF $ 22,957,377.49
 WHEREAS, the Business Administrator is responsible for approving all vouchers subject to preaudit and
+control; and
 WHEREAS, the Director of Finance is responsible for the preaudit, disbursement and control over all
 expenditures to ensure that budget appropriations are not exceeded; and
 WHEREAS, the finance committee of the Township Council are satisfied that with respect to the bill listing
@@ -91,8 +94,12 @@ Block 22000 Lots 21 and 22 - 1976 Englishtown Road - 06-18P (carried from 2-14-2
 On a motion by Council Person Murphy, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, the release of the above stated performance bond was approved.
 Open to the Public
+Public Comment: Seeing no hands the public comment portion was closed.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Nays:
+Abstentions:
 Nicole Shapiro, Township Engineer stated that this was an application called DMK development Old Bridge
 LLC and it came in front of our planning board in 2018 for the Tractor Supply Company. The property is located
 on Englishtown Road, south of Texas Road. The total performance guarantee on the project was $27,960.00 of
@@ -107,6 +114,7 @@ present in favor, Ordinance 2023-02 entitled "Calendar Year 2023 Ordinance To Es
 Budget Appropriation Limits And A Cap Bank (N.J.S.A. 40a: 4-45.14)" was approved
 Public Comment: Seeing no hands the public comment portion was closed.
 Mr. Shah, Township Administrator gave a brief description of the ordinance.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
 Abstentions:
@@ -225,6 +233,7 @@ Combined Council Meeting - February 28, 2023,  Page 3 of 11
 
 Public Comment:
 Resident: expressed her concern about the make-up of the turf at Mannino Park.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
 Nays:
@@ -254,11 +263,14 @@ BE IT ORDAINED by the Township Council of Old Bridge Township, New Jersey that C
 Code is hereby revised as follows (additions are bolded and underlined; deletions have strikethrough):
 Chapter 457: Tree Removal
 § 457-2 Definitions.
+***
 TREE ESCROW FUND - A fund established by the governing body for the administration and promotion of tree
 and shrubbery resource sustainability projects, the purchasing of equipment used for the maintenance of
 trees and shrubbery by the Township, and practices which may be consistent with the Community Stewardship
 Incentive Program as outlined within the New Jersey Shade Tree and Community Forestry Assistance Act, P.L.
 1996, Chapter 135.
+§ 457-8 Fees.
+No Change.
 Tree Fund. A Tree Fund shall be established and maintained by Old Bridge to receive and disburse
 replacement tree contributions. Appropriations from the Tree Fund shall be authorized by the governing
 body in accordance with the municipal tree planting plan, in addition to the purchasing of equipment
@@ -377,6 +389,7 @@ BE IT FURTHER RESOLVED that the Old Bridge Township Police Department shall deve
 implement a full training plan and policy for the maintenance and use of the acquired property; and
 BE IT FURTHER RESOLVED that the Old Bridge Township Police Department shall provide a quarterly
 accounting of all property obtained through the 1033 Program which shall be available to the public upon
+request; and
 BE IT FURTHER RESOLVED that this resolution shall take effect immediately upon its adoption and
 shall be valid to authorize requests to acquire "DEMIL A" property and "DEMIL B through Q" property that may
 be made available through the 1033 Program during the period of time for which this resolution authorizes, with
@@ -409,6 +422,7 @@ Township of Old Bridge detailed hereinabove by Stavola Asphalt Company Inc. for 
 #34-14ZA for Block 5001, Lot 13.12 be and is hereby released subject to the applicant paying all
 outstanding escrow fees, if any.
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO.23-84
 RESOLUTION AUTHORIZING EXCEPTION TO PURCHASING PROCEDURES AND
 APPROVAL FOR PAYMENT TO CONNELL CONSULTING FOR TRAINING
 COURSE FOR POLICE DEPARTMENT OF OLD BRIDGE TOWNSHIP
@@ -426,6 +440,7 @@ amount of $447.00 to Connell Consulting, 257 Oak Ridge Road, Clark, NJ 07066, fo
 on November 1, 2022, and October 27, 2022, which was done prior to authorization from the Purchasing
 Department.
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO 23-85
 RESOLUTION APPROVING PURCHASE OF
 VEHICLE LIGHTING SYSTEM AND RELATED EQUIPMENT FOR
 OLD BRIDGE POLICE DEPARTMENT FROM GENERAL SALES ADMINISTRATION T/A MAJOR POLICE
@@ -484,6 +499,7 @@ Salary & Wages  $  10,000.00
 Other Expenses  31,000.00
 TOTAL ARENA UTILITY BUDGET  $  41,000.00
 TOTAL  41,000,00
+SEPARATED ITEMS
 On a motion by Council Person DeCaro, seconded by Council Person Walker, with everyone
 present in favor, items C1 and C2 were adopted.
 Council Person DeCaro asked about the cost for the project and if that included the artificial turf to
@@ -510,6 +526,7 @@ connection with the Mannino Park project; and
 WHEREAS, Nicole S. Shapiro, P.E., P.P., C.M.E., Township Engineer by Memorandum dated February
 3, 2023 has recommended that the Township Council award a contract to French & Parrello Associates for
 necessary construction administration and observation services for the Mannino Park synthetic turf athletic fields
+project; and
 WHEREAS, the Township Council wishes to authorize a contract with French & Parrello Associates for
 purposes of providing the aforesaid professional engineering services to the Township of Old Bridge
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County
@@ -518,7 +535,7 @@ A contract for professional services is authorized to be entered into with Frenc
 Associates located at 1800 NJ-34, Suite 101, Wall Township, New Jersey 07719 in the amount
 not to exceed $84,800.00 (Capital) for Construction Administration and Observation services for
 the Mannino Park synthetic turf athletic fields project in accordance with the firm's written proposal
-Combined Council Meeting - February 28, 2023,
+Combined Council Meeting - February 28, 2023,  Page 7 of 11
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f20f4643-b740-4a19-a4e9-d7e4fdb3f7ed/Minutes_February_28_2023.pdf?disposition=inline#page=8) (text recognition)
 
@@ -545,20 +562,22 @@ D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA2
 complying with affirmative action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO.23-81
 RESOLUTION AWARDING CONTRACT #2023-37 FOR
 CONSTRUCTION AND INSTALLATION OF SYNTHETIC TURF FIELD
+AT MANNINO PARK
 WHEREAS, the Township of Old Bridge solicited bids for the construction and installation of a synthetic
 turf athletic field at Mannino Park (hereinafter the "Project"); and
 WHEREAS, seven bids were received and opened on January 31, 2023; and
 WHEREAS, bids were received from the following perspective contractors, that included a Base Bid, plus
 Alternate Bids, as follows:
-Precise Construction Inc.  $3,997,211.00
+Precise Construction Inc.  $3,997,211.00  588,000.00
 Athletic Fields of America  $4,540,795.00
 The Landtek Group  $4,643,270.00  212,000.00  6,125,270.00
 Grade Construction  $4,836,191.23  227,200.00
 6,577,021.30
-Black Rock Enterprises LLC  $5,101,500.00  220,000.00
-Zenith Construction Services  $5,875,000.00 570,000.00
+Black Rock Enterprises LLC  $5,101,500.00  220,000.00  6,701,500.0^
+Zenith Construction Services  $5,875,000.00 570,000.00  200,000.00  7,285,000.0
 Flanagan's Contracting Group  $6,373,253.00 560,400.00
 WHEREAS, Township Engineer, Nicole S. Shapiro, PE, PP, CME has reviewed the bid submissions and
 by Memorandum Dated February 3, 2023, has recommended that the Contract #2023-373 be awarded to Precise
@@ -602,6 +621,7 @@ roads that need addressing being addressed
 Nicole Shapiro, Township Engineer wanted to make aware to Old Bridge residents that they can go
 to www.oldbridge.com/projects and the presentation is there if anyone wants to view it.
 Council Person Murphy asked Ms. Shapiro, Township Engineer, for a copy of the list of roads that
+are need of repairs.
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
 Walker and Council President Sohor
 Abstentions:
@@ -634,6 +654,7 @@ Mr. Roselli, Township Attorney explained what a General Development Plan (GDP) i
 Council Person DeCaro asked if the new affordable units will be dispersed among all the market
 rate apartments?
 Ms. Sawant, Township Planner stated that the affordable units will be dispersed throughout the
+development.
 Council Person DePalma thanked Ms. Sawant, Township Planner for her excellent work and stated
 that this plan is a true inclusionary development.
 Council Person Walker mentioned that it is terrible that the Township is stuck with developments
@@ -669,8 +690,10 @@ everyone present in favor, the report of the administrator was accepted.
 Council Person Walker asked Mr. Shah, Township Administrator if the lighting at Mannino Park project will that
 also include the lighting at the Pickleball courts?
 Mr. Shah, Township Administrator, stated to Ms. Walker that it is not part of this project.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Nays:
 Abstentions:
 1. MANNINO PARK SYNTHETIC TURF ATHLETIC FIELDS
 On January 31, 2023, bids from seven (7) contractors were received for the Mannino Park Synthetic Turf
@@ -711,6 +734,7 @@ Employee: took the opportunity to thank Mayor Henry and those Council Members wh
 Support Event at the Palms Plaza. It was a great event, and just wanted to mention that the Police Department
 are big sponsors in the township with the little leagues, the food bank, and scholarships to the schools. A lot of
 the money raised at the Sip and Support event goes towards those things in town. Thank you very much, it was
+a great event.
 A Resident stated that her daughter has Down Syndrome and has been a participant for 35 years with Camp
 Robin. The resident stated that this has become a shock to all the special needs community because nothing
 was mentioned nor was any parent informed about this change. She feels that segregation sounds like the perfect
@@ -719,10 +743,12 @@ She suggests that you re-study this decision and reach the conclusion that our c
 Recreation with the other children. Lastly, the resident stated that apartments that are being built should be
 provided for families with children that have special needs because housing does not exist for them. I sincerely
 ask you to please ask the developers to allocate a certain number of apartments particularly for kids and
+individuals with disabilities with wider hallways, lower countertops.
 A Resident stated that she also wanted to echo what the other two moms had said also being a special needs
 mom. She stated that she will try to work collaboratively with the district, the township and that she is the President
 of our SEPTA. She further stated that the changes came as a surprise to her because her son will go under one
 spectrum, but my daughter is now under another. Lastly, she stated that it is very upsetting to know that my
+daughter is now a community service.
 Combined Council Meeting - February 28, 2023,  Page 10 of 11
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f20f4643-b740-4a19-a4e9-d7e4fdb3f7ed/Minutes_February_28_2023.pdf?disposition=inline#page=11) (text recognition)
@@ -737,6 +763,7 @@ for the wonderful time that was had at the Sip and Support event. Council Person
 DeCaro recognized Black History Month. Ms. DeCaro would love it if we had a
 Township created Diversity Equity Inclusion Committee and have a collaborative
 experience with our school district and the Township to create more awareness and
+knowledge.
 Mr. DePalma  Mr. DePalma stated that the PBA event was great and that he was looking forward to
 future events with the PBA. Mr. DePalma further stated that he had the pleasure of
 going to the Arts Festival at the Carl Sandberg School. He closed by congratulating

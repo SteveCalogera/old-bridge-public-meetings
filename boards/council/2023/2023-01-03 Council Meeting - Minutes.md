@@ -79,7 +79,9 @@ EXECUTIVE ORDER 2023-009
 AN ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS
 TO PLANNING BOARD
 WHEREAS, the following members are being appointed to the Planning Board by Mayor Owen Henry:
-Board  Term  Appt.  Expiration
+Type/
+Board  Term  Appt.  Expiration  Position  Appointed  Name
+By:
 Planning  1 year 1/1/2023 12/31/2023  Mayor's
 Board  Mayor  Steve Mamakas
 Designee
@@ -94,7 +96,8 @@ AN ACTION MADE BY THE MAYOR OF THE TOWNSHIP OF OLD BRIDGE APPOINTING MEMBERS
 TO CULTURAL ARTS COMMITTEE
 WHEREAS, the following members are being appointed to the Cultural Arts Committee by Mayor Owen
 Henry:
-Term Appt. Expiration
+Board
+Term Appt. Expiration  Appointed
 Cultural 3 Years 1/1/2021 12/31/2024  ву:
 Martha Tropeano
 3 Years 1/1/2023 12/31/2025  Kabina Maharjan
@@ -124,8 +127,8 @@ TO LIBRARY BOARD
 WHEREAS, the following members are being appointed to the Library Board by Mayor Owen Henry:
 Board  Name
 Library
-Estee Spiegel
-Library
+1/2/2022 12/31/2023 Designse  Estee Spiegel
+Library  1/1/2022  12/31/2027  Library Board
 Board  Rosemarie Rivoli
 Minutes January 03,2023  Page 2 of 35
 
@@ -258,6 +261,7 @@ Ms. Walker
 President Sohor
 On a motion by Council Person Dr. Greenberg-Belli, with everyone present in favor, the appointment
 to the Ethics Board was approved
+ROLL CALL:
 Ayes: Council Person DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
 and Council President Sohor
 Abstain:
@@ -265,14 +269,17 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO 23-03
 RESOLUTION APPOINTING MEMBERS TO THE ETHICAL STANDARDS BOARD
 WHEREAS, the following members are being appointed to the Ethical Standards Board:
-Type/
+Filling  Type/
 Board Term  Unexpired  Appointment Expiration  Position  Appointed
 Ethics  5  Township  Roger
 1/1/2023  12/31/2027  Member
 Board  Year  Council  Regan
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following
 appointments be and are hereby made and the composition of the board is as follows:
-Ethics  5
+Filling
+Board Term  Unexpired  Appointment Expiration  Position  Appointed
+Term of:
+Ethics  5  Township  Lynn
 1/1/2021  12/31/2025  Member
 Board  Year  Council  Olivera
 Ethics  5  Township  Mary Ann
@@ -295,8 +302,8 @@ RESOLUTION NO 23-04
 RESOLUTION APPOINTING MEMBERS TO THE OPEN SPACE COMMITTEE
 WHEREAS, the following members are being appointed to the Open Space Committee:
 Filling  Type/
-Unexpired  Appointment  Expiration  Appointed  Name
-By:
+Board Term  Unexpired  Appointment  Expiration  Position  Appointed  Name
+Term of:  By:
 Council
 Open  1  Township  Debbie
 1/1/2023  12/31/2023  Representative
@@ -645,33 +652,36 @@ Zoning Board of  Board  Township
 Adjustment  Member  Council
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following
 appointments  be and  are  hereby  made  and  the  compositio  of the  board  IS
-Board  Term  Appt.  Expiration  Position  Name
-Zoning Board of
+Type/
+Board  Term  Appt.  Expiration  Position  Appointed  Name
+By:
+Zoning Board of  Board  Township
 4 Year 1/1/2021  12/31/2024  Ben Stoner
-Adjustment
-Zoning Board of
+Adjustment  Member  Council
+Zoning Board of  Board  Township
 4 Year  1/1/2021  12/31/2024  James Sullivan
-Adjustment
-Zoning Board of  4 Year  Roseann
+Adjustment  Member  Council
+Zoning Board of  4 Year  Board  Township  Roseann
 1/1/2022  12/31/2025
-Adjustment  Andrews
-Zoning Board of  Patricia
+Adjustment  Member  Council  Andrews
+Zoning Board of  Board  Township  Patricia
 4 Year  1/1/2022  12/31/2025
-Aajustment  Testaverde
-Zoning Board of
+Aajustment  Member  Council  Testaverde
+Zoning Board of  Alternate  Township
 2 Year  1/1/2022  12/31/2023  Vacant
-Adjustment
-Zoning Board of  4 Year  1/1/2023  Doreen
+Adjustment  Council
+Zoning Board of  4 Year  1/1/2023  Board  Township  Doreen
 Adjustment  12/31/2026
-Chevalier
-Zoning Board of  4 Year  1/1/2023  12/31/2026  Leon Scogno
-Adjustment
-Zoning Board of  2 Year  1/1/2023
-12/31/2024  Vacant
-Adjustment
-Zoning Board of  4 Year  1/1/2020
+Member  Council  Chevalier
+Zoning Board of  4 Year  1/1/2023  Board  Township  Leon Scogno
+Adjustment  12/31/2026  Member
+Council
+Zoning Board of  2 Year  Alternate  Township
+1/1/2023  12/31/2024  Vacant
+Adjustment  Council
+Zoning Board of  4 Year  1/1/2020  Board  Township
 12/31/2023  James Conner
-Adjustment
+Adjustment  Member  Council
 Minutes January 03,2023  Page 12 of 35
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/4d43bb42-9173-4368-9fc2-44351641ca95/Minutes_January_03_2023.pdf?disposition=inline#page=13) (text recognition)
@@ -806,8 +816,11 @@ Mr. Paskitti
 Ms. Walker
 President Sohor
 On a motion by Council Person Walker the Council appointment to the Planning Board was
+ROLL CALL:
 Ayes: Council Person DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
 and Council President Sohor
+Nays:
+Abstain:
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 23-08
 RESOLUTION APPOINTING MEMBERS TO THE PLANNING BOARD
@@ -883,6 +896,7 @@ Board  Term Appt. Expiration  Position  Appointed
 By:
 Redevel  Class A Member
 1 Year 1/1/2023 12/31/2023 of the Governing  Township  Kevin Garcia
+opment  Council
 Body
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the preceeding
 appointments be and are hereby made and the composition of the board is as follows:
@@ -917,6 +931,8 @@ Officer was approved
 ROLL CALL:
 Ayes: Council Person DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy Paskitti, Walker
 and Council President Sohor
+Nays:
+Abstain:
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 23-10
 RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE APPOINTING THE
@@ -926,6 +942,7 @@ County of Middlesex and State of New Jersey that the Tax Collector, Dawn Swoboda
 designated as the Tax Search Officer for the Township of Old Bridge for the year 2023.
 On a motion by Council Person Paskitti, seconded by Council Person DePalma, with everyone
 present in favor the appointment of the Township Clerk as Tax Assessment Officer was approved
+ROLL CALL:
 Ayes: Council Person DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
 and Council President Sohor
 Nays:
@@ -939,6 +956,7 @@ Tax Assessment Officer for the Township of Old Bridge for the year 2023.
 On a motion by Council Person DePalma, seconded by Council Person Desai, with everyone
 present in favor, the appointment of the Business Administrator as Public Agency Compliance
 Officer was approved.
+ROLL CALL:
 Ayes: Council Person DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
 and Council President Sohor
 Nays:
@@ -1001,6 +1019,7 @@ NOW, THEREFORE, BE IT RESOLVED that the following temporary appropriation be mad
 certified copy of this resolution be transmitted to the Chief Financial Officer for their records.
 TEMPORARY BUDGET CALCULATION
 (N.J.S.A. 40A:4-19)
+Total CY 2022
 Current Appropriations  $63,220,054.00
 Arena Utility  580,026.00
 Parking Utility  238,228.00
@@ -1090,7 +1109,7 @@ WHEREAS, proposals were received by the Township: and
 WHEREAS, Gibbons, PC has submitted its qualifications and proposal to the Township of Old
 Bridge in accordance with the Township Code, a copy of which is on file in the Office of the Municipal Clerk,
 and meets all the requirements for the position of Bond Counsel; and
-Minutes January 03,202
+Minutes January 03,202  Page 18 of 35
 
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/4d43bb42-9173-4368-9fc2-44351641ca95/Minutes_January_03_2023.pdf?disposition=inline#page=19) (text recognition)
 
@@ -1141,6 +1160,7 @@ WHEREAS, the Township received and opened proposals on November 29, 2022; and
 WHEREAS, Triad Associates submitted its proposal, a copy of which is on file in the office of the
 Township Clerk; and
 WHEREAS, Triad Associates received the recommendation of the Fair and Open Process Review
+Committee; and
 WHEREAS, the Township Council wishes to approve Contract #2023-04PS with Triad Associates
 for purposes of providing the aforesaid professional consulting services for the Township's CDBG program
 for 2023 in an amount not to exceed $35,000.00 and in compliance with the fee schedule submitted with the
@@ -1188,6 +1208,8 @@ capable and available to undertake such work; and
 WHEREAS, CAFS of Old Bridge is a licensed New Jersey forestry firm; and
 WHEREAS, CAFS has received the recommendation of the Fair and Open Process Review
 Committee pursuant to the Fair and Open Process; and
+WHEREAS, the Township Council wishes to approve Contract #2023-05PS with CAFS for
+purposes of providing the aforesaid professional forestry service for the Township of Old Bridge for 2023 in
 an amount not to exceed $25,000.00 (Trust).
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
@@ -1214,6 +1236,7 @@ RESOLUTION APPROVING PROFESSIONAL SERVICES CONTRACT WITH
 MILLENNIUM STRATEGIES LLC FOR GRANT CONSULTING SERVICES
 FOR THE TOWNSHIP OF OLD BRIDGE YEAR 2023 CONTRACT #2023-08PS
 WHEREAS, the Township of Old Bridge requires the services of a professional Grant Consulting
+Services; and
 the Township of Old Bridge issued publicly advertised Request for Proposals for
 purposes of selecting a Grant Consulting Services and awarding a professional services contract with the
 consultant for 2023; and
@@ -1266,6 +1289,7 @@ reporting.
 D.  Issuance of a Certificate of Availability of Funds as aforesaid
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 23-21
 RESOLUTION CONSENTING TO THE APPOINTMENT OF TIMOTHY J. McNICHOLS, ESQ. AS
 MUNICIPAL PROSECUTOR FOR THE TOWNSHIP OF OLD BRIDGE
 UNDER CONTRACT #2023-11PS
@@ -1291,6 +1315,7 @@ McNichols, Esq. as Municipal Prosecutor for Old Bridge Township for the year end
 31, 2023
 2.
 hereby authorized to execute said contract with Timothy J. McNichols, Esq. and the firm Dasti,
+Murphy, McGuckin, P.C. with offices located at 506 Hooper Avenue, Toms River, New Jersey
 08731 in an amount not to exceed $40,000.00 in accordance with the proposal on file with the
 Office of the Township Clerk.
 3.  The scope of work to be performed by Timothy J. McNichols, Esq. shall be: Municipal Prosecutor
@@ -1403,6 +1428,7 @@ Legal Counsel for the Rent Stabilization Board
 Availability of Funds #2957 has been received for this contract assuring that there are sufficient
 funds in the appropriation(s) to fund the purchases anticipated in the current budget year.
 BUDGET YEAR  2023
+CERT NO  2957
 The availability of a sufficient appropriation to fund the purchases authorized in this  AMOUNT (NOT TO EXCEED)
 resolution is an express and mandatory condition of the award of this contract. To the
 extent this contract contemplates expenditures in future budget year, such amounts
@@ -1415,7 +1441,8 @@ the Old Bridge Township Rent Stabilization Board.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract prepared by the Director of Law which is signed by the Mayor and
 Township Clerk.
-C.
+Issuance of a Certificate of Availability of Funds as aforesaid.
+C.  Compliance by the Vendor with signing the mandatory affirmative action language required by law.
 D.
 complying with Affirmative Action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -1448,6 +1475,7 @@ Carlin, Ward, Ash & Heart LLC: Representation of Township in special tax
 appeal matters.
 A Certification of Availability of Funds #2960 has been received for this contract assuring
 that there are sufficient funds in the appropriation(s) to fund the purchases anticipated in the current budget
+year.
 BUDGET YEAR  2023
 CERT. NO  2960
 AMOUNT (NOT TO EXCEED)  $15,000.00
@@ -1465,7 +1493,7 @@ This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is
 signed by the Mayor and Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid
-C.
+C.  Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
 D.
 reporting.
@@ -1509,6 +1537,8 @@ This Resolution is conditioned upon the following
 Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
 Township Clerk
 B. Issuance of a Certificate of Availability of Funds as aforesaid
+Compliance by the vendor with signing the mandatory affirmative action language required by law.
+D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
@@ -1634,6 +1664,9 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey as follows:
 A contract for professional services is hereby approved for the 2023 calendar year with Phoenix
 Advisors, LLC with offices located at 625 Farnsworth Avenue, Bordentown, NJ 08505, as Financial
+Advisor Consultant for the Township of Old Bridge Contract #2023-34PS in an amount not to
+exceed $10,000.00 pursuant to the proposal on file in the Office of the Township Clerk.
+The scope of the work to be performed by the law firm of Phoenix Advisors, LLC: Representation
 of the Township of Old Bridge as Financial Advisor Consultant.
 8. This contract is awarded for a term not exceeding the current budget year. A Certification of
 Availability of Funds #2964 has been received for the contract assuring that there are sufficient
@@ -1731,7 +1764,7 @@ the Division of Local Government Services.
 • Repurchase agreements (repos) of fully collateralized securities which comply with N.J.S.A. 40A:5.
 The following government Unit Depository Protection Act approved banks are authorized depositories for
 the deposit of funds:
-Amboy Bank  Bank of America, NA
+Amboy Bank  Bank of America, NA  TD Bank, NA
 Columbia Savings Bank  Investor Savings Bank  Peapack-Gladstone Bank
 Kearny Federal Savings  Provident Bank
 Lakeland Bank (1st Constitution)  Capital One Bank
@@ -1878,6 +1911,7 @@ year. By keeping a log of this money as it is deposited each day, the money can 
 utilized for investment purposes
 The banking services and investment purchases are exempted from the bidding provisions of the
 Local Contracts Law. However, hiring of investment advisors is still subject to requirements of
+Assuring Compliance
 The Cash Management Plan of the Township of Old Bridge shall be subject to the Annual Audit conducted
 pursuant to N.J.S. 40A:5-4.
 The official charged with the custody of the monies of the Township shall deposit them as designated by the
@@ -1982,6 +2016,7 @@ or upon the expiration of the vendors State Contract, whichever event first occu
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 23-36
 RESOLUTION AUTHORIZING THE TAX COLLECTOR TO CANCEL CERTAIN CREDITS
+AND DELINQUENCIES OF REAL PROPERTY TAXES
 WHEREAS, N.J.S.A. 40A:5-17.1 provides that the governing body of a municipality may, by Resolution,
 authorize the cancellation of any property tax/utility refund or delinquency of less than ten dollars ($10.00)
 without further action on part of the governing body.
@@ -2020,6 +2055,7 @@ WHEREAS, we agree that this resolution will remain in effect until properly amen
 SHBP and/or SEHBP. We recognize that while we participate with the SHBP and/or SEHBP, we are
 responsible for providing the payment for post-retirement medical coverage as listed in the attached
 Chapter 48 Resolution Addendum for all employees who qualify for this coverage while this resolution is in
+force.
 WHEREAS, we understand that we are required to provide the New Jersey Division of Pensions & Benefits
 (NJDPB) complete copies of all contracts, ordinances, and resolutions that detail post-retirement medical
 payment obligations we undertake. We also recognize that we may be required to provide the NJDPB with
@@ -2043,8 +2079,14 @@ Sayrebrook Veterinary Hospital
 Sayreville, New Jersey 08872
 WHEREAS, the Fair and Open Process Review Committee reviewed the proposals and finds that
 Sayrebrook Veterinary Hospital is the most qualified to provide the required services to the Township of Old
+WHEREAS, the Committee recommends that the Township Council approve a Contract #2023-
+31PS with Sayrebrook Veterinary Hospital as supervising veterinarian for the Township of Old Bridge for
+calendar year 2023 in accordance with its proposal and fee schedule on file with the Office of the Township
+Clerk.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
+A contract for professional services is hereby approved for Sayrebrook Veterinary Hospital located
+at 1400 Main Street, Sayreville, New Jersey 08872 in an amount not to exceed $27,500.00 for Township
 veterinary services, in accordance with its proposal and fee schedule, a copy of which is on file in the office
 of the Township Clerk.
 1. The award of contract is contingent upon the issuance of a Certificate of Availability of Funds #2965
@@ -2126,6 +2168,7 @@ Program that would allow the Township of Old Bridge to obtain Woodbridge Opioid 
 Program services for the victims of opioid overdoses within the Township of Old Bridge; and
 WHEREAS, the Woodbridge Department of Health and Human Services has been approved to
 receive funding to cover the Administrative fees associated with this program and funding to support the fee
+of $300.00 per response by a Recovery Specialist to a Township of Old Bridge resident; and
 WHEREAS, in the event the funding is discontinued or funding is used up before the expiration of
 this agreement for the Administration fees and the Recovery Specialists the Township of Woodbridge shall
 charge and the Township of Old Bridge shall pay a prorated Administrative fee for the remaining period of the
@@ -2176,7 +2219,9 @@ Process Review Committee pursuant to the Fair and Open Process; and
 WHEREAS, the Mayor has negotiated a contract with Cleary, Giacobbe, Alfieri & Jacobs for the
 purposes set forth herein and has recommended that the Township Council approve a contract with Cleary,
 Giacobbe, Alfieri & Jacobs for Special Labor Counsel for the Township of Old Bridge for the year ending
+December 31, 2023.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge as
+follows:
 The Township Council of Old Bridge Township hereby approves a contract with Cleary, Giacobbe,
 Alfieri & Jacobs as Special Labor Counsel for Old Bridge Township for the year ending December
 31, 2023, in accordance with its proposal and fee schedule, a copy of which is on file with the
@@ -2189,7 +2234,9 @@ Labor Counsel for the Township of Old Bridge
 4. This contract is awarded for a term not to exceed the current budget year. A Certification of
 Availability of Funds #2958 has been received for this contract assuring that there are sufficient
 funds in the appropriation(s) to fund the contract anticipated in the current budget year.
-AMOUNT (NOT TO EXCEED)
+BUDGET YEAR  2023
+CERT NO.  2958
+AMOUNT (NOT TO EXCEED)  $20,000.00
 The availability of a sufficient appropriation to fund the contract authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
@@ -2206,6 +2253,7 @@ Compliance by the Vendor with signing the mandatory affirmative action language 
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
+TOWNSHIP OF OLD BRIDGE
 RESOLUTION APPROVING PROFESSIONAL SERVICES
 CONTRACT #2023-23PS WITH APRUZZESE, MCDERMOTT, MASTRO & MURPHY
 AS SPECIAL LABOR COUNSEL FOR THE TOWNSHIP OF OLD BRIDGE
@@ -2236,14 +2284,16 @@ file with the Township Clerk.
 Apruzzese, McDermott, Mastro & Murphy with offices located at 25
 Independence Blvd #3, Warren, NJ 07059 in an amount not to exceed
 $20,000.00, in accordance with its proposal on file at the Office of the
+Township Clerk.
 3.  The scope of work to be performed by Apruzzese, McDermott, Mastro &
 Murphy shall be: Special Labor Counsel for the Township of Old Bridge.
 4.  This contract is awarded for a term not to exceed the current budget year.
 A Certification of Availability of Funds #2959 has been received for this
 contract assuring that there are sufficient funds in the appropriation(s) to
 fund the contract anticipated in the current budget year.
-BUDGET YEAR
-AMOUNT (NOT TO EXCEED)
+BUDGET YEAR  2023
+CERT NO  2959
+AMOUNT (NOT TO EXCEED)  $20,000.00
 The availability of a sufficient appropriation to fund the contract authorized
 in this resolution is an express and mandatory condition of the award of this
 contract. To the extent this contract contemplates expenditures in future
@@ -2262,6 +2312,7 @@ Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or
 AA201, or otherwise complying with Affirmative Action employee information
+reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed
 PUBLIC COMMENT
 No comments from the public. Council President Sohor closed the public portion.

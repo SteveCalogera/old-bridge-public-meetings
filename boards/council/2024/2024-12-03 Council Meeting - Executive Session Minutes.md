@@ -13,6 +13,7 @@ December 3, 2024
 EXECUTIVE SESSION
 On motion by Council Vice President Dr. Greenberg-Belli seconded by Councilman Accettulli, with
 everyone present in favor, to approve the resolution to adjourn and enter into Executive Session at 8:36
+pm.
 Ayes: Council Persons Accettulli, DePalma, Murphy, Council Vice President Dr. Greenberg-Belli and
 Council President Sohor
 Abstentions: None

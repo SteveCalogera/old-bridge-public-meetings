@@ -161,9 +161,11 @@ use would lead to inconsistencies with the existing zoning regulations. He
 also stated that it would not negatively impact the zoning plan as it is
 specifically designated to exclude such usage. He compared it to placing
 commercial properties in residential neighborhoods, which would
+substantiate a detrimental change.
 Council Vice President  Council Vice President Dr. Greenberg-Belli mentioned that the proposed
 Dr. Greenberg-Belli  project is incompatible with neighboring uses and acknowledged that while
 hotels and motels might be allowed in the zone, they would not be suitable
+for the site's size.
 Councilman DePalma  Councilman DePalma added that although the OG-1 zone allows for
 various uses, the specific site constraints limit any development
 significantly. He insisted that certain uses cannot be realistically applied to

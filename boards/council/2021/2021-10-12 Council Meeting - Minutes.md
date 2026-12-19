@@ -52,6 +52,7 @@ Reopening guidelines and a calendar of classes/programs were put out for members
 Facebook, the website and through wellness calls
 • Members can come in for classes/programs and must leave after each class
 • Class space and materials/equipment are cleaned and sanitized after every class
+Members can make appointments to have their Id's updated and for assistance with social
 services
 Residents interested in joining the center can make appointments to come in and register
 Currently Members must sign up for classes in advance
@@ -324,6 +325,7 @@ standard mini loader with bucket and grapple rake to enhance the department equi
 Works Department; and
 WHEREAS, Cherry Valley Tractor Sales having an address of 35 Route 70 West, Marlton, New
 Jersey 08053-3099 is an approved N.J. State Co-Op #65MCESCCPS - under bids 18/19-22 & 18/19-25;
+and
 WHEREAS, Township wishes to purchase a Toro Dingo TX1000 wide track standard mini loader
 with bucket and grapple rake for the Township's Public Works Department in an amount not to exceed
 $45,226.00 (Capital) pursuant to the October 6, 2021, Quote 21-10621 submitted by Cherry Valley
@@ -492,6 +494,7 @@ Township. Business Administrator Shah noted that the developer is building the g
 first ten years the developer will continue to operate the golf course. There will be a set of fees to be paid
 to the Township on an annual basis. The Township will have a guarantee of revenue from the operation of
 the golf course. The Township is not interested in overseeing the operations of a golf course and running
+it.
 Council President Sohor opened for Council Comments
 Council Person Paskitti-Wanted to know if changing the ER Zone will impact other ER Zones in the
 Township. Township Planner Veena noted that there are other ER Zones, but the ER Zone is not changing
@@ -557,10 +560,12 @@ December. Please visit oldbridge.com/recycling for more intormation.
 4. Fall T.V. Pick Up
 There will be a town wide pick up of T.V.'s on October 14th. T.V.s of any size/kind will be picked up
 Contact the recycling department at 732-271-5600 ext. 6107 or email recycling@oldbridge.com to make
+an appointment.
 5. Before and After School Program
 Currently there are 455 children in the program with 10 children on the wait list down from 96 children. As
 employees are hired, kids will be removed from the wait list. Still actively pursuing applications for various
 positions. Please visit oldbridge.com or contact the Before and After School Program at 732-721-5600
+ext. 2295.
 8. Halloween Spooktacular
 The Halloween Spooktacular will be held on Saturday, October 30 from 11:00 A.M. to 2:00 P.M. at the
 Municipal Complex. There will be a DJ, face painting, pumpkin picking, and much more for the family to

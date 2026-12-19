@@ -100,11 +100,11 @@ Utilities Authority. Council Person DeCaro brought forth John Murphy. Council Pe
 brought forth James Blair.
 The vote was as follows:
 Council Person Accettulli
-Council Person DeCaro
+Council Person DeCaro  John Murphy
 Council Person Desai
 Council Person DePalma
 Council Person Garcia
-Council Person Murphy
+Council Person Murphy  John Murphy
 Council Person Paskitti
 Council Vice President Dr. Greenberg-Belli
 Council President Sohor
@@ -114,9 +114,10 @@ Dr. Greenberg-Beli brought forth Edward Casserly.
 The vote was as follows:
 Council Person Accettulli
 Council Person DeCaro  Kevin Ahearn
+Council Person Desai
 Council Person DePalma  Edward Casserly
 Edward Casserly
-Council Person Murphy
+Council Person Murphy  Kevin Ahearn
 Council Person Paskitti  Edward Casserly
 Council Vice President Dr. Greenberg-Belli  Edward Casserly
 Council President Sohor  Edward Casserly
@@ -219,14 +220,18 @@ of the Governing
 Council  Garcia
 Body
 Class B  Mayor  Kenneth J.
-Redevelopment 5 Year 1/1/2021
-Farina Esq
-Redevelopment  5 Year 1/1/2021
-Redevelopment  5 Year 1/1/2021
-Redevelopment 5 Year 1/1/2020
-Redevelopment 5 Year 1/1/2020
-Cosentino
-Redevelopment 5 Year 1/1/2020 12/31/2024
+Redevelopment 5 Year 1/1/2021  12/31/2025
+Commissioner  w/Council  Farina Esq
+Redevelopment  5 Year 1/1/2021  Vincent
+Forrester
+Redevelopment  5 Year 1/1/2021  Joseph
+Dunn
+Redevelopment 5 Year 1/1/2020  Vacant
+Class B  Mayor  Anthony
+Redevelopment 5 Year 1/1/2020  12/31/2024
+Commissioner  w/Council  Cosentino
+Redevelopment 5 Year 1/1/2020 12/31/2024  Class B  Mayor  Glenn
+Commissioner w/Council D'Antuono
 Zoning Board of Adjustment
 The Township Clerk called for nominations for the position of Zoning Board of Adjustment 4-year
 term. Council Person Paskitti brought forth Louis Izzo. Council Person DeCaro brought forth Kevin Ahearn.
@@ -245,12 +250,12 @@ The Township Clerk called for nominations for the position of Zoning Board of Ad
 1 for a 2-year Unexpired Term. Council Person DePalma brought forth Michael Victoria. Council Person
 DeCaro brought forth Kevin Ahearn. There were no other nominations.
 The vote was as follows:
-Council Person Accettulli
+Council Person Accettulli  Abstain
 Council Person DeCaro  Kevin Ahearn
-Council Person Desai
+Council Person Desai  Absent
 Council Person DePalma  Michael Victoria
 Council Person Garcia  Michael Victoria
-Council Person Murphy
+Council Person Murphy  Abstain
 Council Person Paskitti  Michael Victoria
 Council Vice President Dr. Greenberg-Belli Michael Victoria
 Council President Sohor  Michael Victoria
@@ -284,10 +289,13 @@ RESOLUTION NO. 24-47
 RESOLUTION APPOINTING MEMBERS TO THE ZONING BOARD OF ADJUSTMENT
 WHEREAS, the following members are being appointed to the Zoning Board of Adjustment:
 Type/
+Appt. Expiration
+Township
 4 Year. 112024 12812027 Boar Meacef
-Zoning Board of  Alt #1 Board
+Zoning Board of  Alt #1 Board  Township
 1/1/2024 12/31/2025
-Zoning Board of
+Zoning Board of  Alt #2 Board  Township  Devinder
+1/1/2024 12/31/2025
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the preceding
 appointments be and are hereby made and the composition of the board shall be as follows:
 Type/
@@ -372,14 +380,24 @@ Class III Member
 1 Year  1/1/2024  12/31/2024  of the Governing  Township  Eric DePalma
 Council
 Body
-4 Year  1/1/2024  12/31/2027  Class IV  Joseph Daniel
-Mayor
-Renna
-4 Year  1/1/2024  12/31/2027  Class IV  Mayor  Ed Laurer
-4 Year  1/1/2023  12/31/2026  Class IV  Mayor  Keith Mclssac
+Planning  4 Year  1/1/2024  Joseph Daniel
+12/31/2027  Class IV  Mayor
+Board  Renna
+Planning  4 Year  1/1/2024
+12/31/2027  Class IV  Mayor  Ed Laurer
+Board
+Planning  4 Year  1/1/2023  12/31/2026
+Class IV  Mayor  Keith Mclssac
+Board
+Planning
 4 Year  1/1/2023  12/31/2026  Class IV  Mayor  Joseph Pedi
-4 Year  1/1/2021  12/31/2024  Class IV  Mayor  Tina Massella
+Board
+Planning  4 Year
+1/1/2021  12/31/2024  Class IV  Mayor  Tina Massella
+Board
+Planning
 4 Year  1/1/2022  12/31/2025  Class IV  Mayor  Barbara Cannon
+Board
 Planning
 1 Year  1/1/2024  12/31/2024  Mayor Designee  Mayor  Gary Hagopian
 Board
@@ -471,6 +489,7 @@ Thanked the Township Professional for the presentation and expressed that this i
 project.
 • Mayor Eleanor Walker:
 Thanked the Township Professional for the presentation and expressed her full support for the
+project.
 • Anahita Feltz, Business Administrator:
 Combined Council Meeting January 16, 2024  Page 7 of 21
 
@@ -660,6 +679,7 @@ signage, ramps and sidewalks from the parking lot and circular drive to the new 
 2. These swings are handicap accessible even for wheelchairs? Ms. Shapiro stated that they
 are accessible because they are wider, lower and have an overhead harness. Mr. Roselli
 clarified that the participants would have to be taken out of their wheelchair and put into
+the larger swing seat.
 3. We have a strong special education community such as SEPTA (Special Education PTA)
 and SEPAC (Special Education Parent Advisory Council). Will you bereaching out to them
 for any kind of guidance or input?
@@ -703,6 +723,7 @@ are successful in obtaining the grant, we continue to the design process? Mrs. S
 stated yes.
 2. NJDEP GA would then review the bid documents prior to going out to bid for approval?
 Ms. Shapiro stated yes.
+3. They review the details such as the construction materials being used to construct the
 everything? Mrs. Shapiro stated yes.
 4. Is there flexibility in the equipment or the play items selected?
 Ms. Shapiro stated yes.
@@ -737,7 +758,7 @@ meeting. She thanked the Township for including our kids and agreed with everyth
 by Public Commentor #1. Toms River, Field of Dreams is a great example of a park to visit
 that has a lot of accessible features. She concluded by thanking the Township again.
 Township Response to Commentor #2 Question 1: Applause.
-Combined Council Meeting January 16, 2024
+Combined Council Meeting January 16, 2024  Page 11 of 21
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/72c614ca-3310-4bae-b113-436eec92b6d6/January_16_2024_Signed_Minutes.pdf?disposition=inline#page=12) (text recognition)
 
@@ -907,6 +928,7 @@ WHEREAS, N.J.S.A. 40A: 14-88 requires the salaries of members of the Board of Co
 of Fire Districts to be reviewed and approved annually by the governing body; and
 WHEREAS, the Township Council has reviewed the proposed annual compensation for the
 members of the Board of Fire Commissioners of Old Bridge Fire District No. 2 as follows:
+President  $5,000
 Secretary  $5,000
 Treasurer  $5,000
 Purchasing  $5,000
@@ -939,7 +961,7 @@ Black Rock Enterprises LLC  $426,765.00
 Diamond Construction  $429,185.00
 10. AJM Contractors Inc  $463,203.00
 11. Seacoast Construction Inc  $494,490.00
-$552,164.00
+12. AA Berms LLC  $552,164.00
 13. PMY Construction Corp.  $599,626.00
 WHEREAS, Township Engineer, Nicole Shapiro, PE, PP, CME, has reviewed past experience of the
 apparent low bidder, Crossroads Paving, and has determined that their performance in the past based on
@@ -1018,6 +1040,7 @@ RESOLUTION RESCINDING RESOLUTION #23-265 WHICH MEMORIALIZED THE RELEASE OF PERFO
 GUARANTEE FOR RENAISSANCE APARTMENTS BLOCK 16000, LOT 1
 WHEREAS, Applicant, Renaissance Apartments was to utilize the property for construction of a
 three story, 150-unit apartment complex as well as parking lot, drainage structures, sanitary sewers and
+utility services; and
 WHEREAS, Applicant Renaissance Apartments requested the release of one hundred percent
 (100%) of the Performance Guarantee and a hearing was held on November 13, 2023 wherein the release
 WHEREAS, subsequently, Township Engineer Nicole Shapiro determined the cash portion of the
@@ -1054,8 +1077,8 @@ WHEREAS, Township Engineer Nicole Shapiro having reviewed the previous resolutio
 prior to the release of funds and determined there was an error in the cash portion of the resolution which
 is now reflected correctly below; and
 WHEREAS, the original Performance Guarantee was posted as follows:
-90% Performance Bond #0717601
-10% Cash Portion (revised)
+90% Performance Bond #0717601  $43,848.00
+10% Cash Portion (revised)  $ 4,872.00
 Total (revised)  $48,720.00
 WHEREAS, based on the above, the Engineering Department recommends that the above-
 mentioned Performance Guarantee be released subject to the following conditions:
@@ -1065,8 +1088,9 @@ Combined Council Meeting January 16, 2024  Page 16 of 21
 
 ## [Page 17](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/72c614ca-3310-4bae-b113-436eec92b6d6/January_16_2024_Signed_Minutes.pdf?disposition=inline#page=17) (text recognition)
 
+amounts;
 Perimeter Landscape Maintenance Bond  $7,308.00 (cash)
-Off-site Maintenance Bond
+Off-site Maintenance Bond  $3,994.84
 On-site Maintenance Bond  $122,264.00 (Bond # 800038823)
 NOW, THEREFORE, BE IT RESOLVED, by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey that the Performance Guarantee with respect to Renaissance
@@ -1075,6 +1099,7 @@ On motion by Council Person Murphy seconded by Council Person Paskitti Resolutio
 54 was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
 and Council President Sohor
+Nays: None
 Absent from Dias: Council Person Desai
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 24-54
@@ -1196,6 +1221,7 @@ Combined Council Meeting January 16, 2024  Page 18 of 21
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/72c614ca-3310-4bae-b113-436eec92b6d6/January_16_2024_Signed_Minutes.pdf?disposition=inline#page=19) (text recognition)
 
 an agreement for the shared service with the First Aid Squads for the use of fuel pumps and purchase of
+fuel; and
 WHEREAS, the Township Council of the Township of Old Bridge has determined that the entry into
 the Shared Services Agreement is in the best interest of the residents and taxpayers of the Township of Old
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,

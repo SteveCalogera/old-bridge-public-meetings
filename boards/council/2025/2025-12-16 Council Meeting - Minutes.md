@@ -20,12 +20,15 @@ Council Vice President Dr. Greenberg-Belli asked for a moment of silence for tho
 antisemitic attack in Australia. Also, for the devastating slaughter of two students and nine injured at
 Brown University. Please keep their families and the victims in your heart and in your prayers.
 Council President Sohor asked Councilman Paskitti for our prayer. Councilman Paskitti administered the
+prayer.
 Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance with the
 Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been
 posted in public places. Next open public meeting of the Council will be held on Thursday, January 1,
 2026, at 12:00 p.m.
 Roll call showed the following answering present: Council Persons Accettulli, DeCaro, DePalma,
 Desai, Garcia, Murphy, Paskitti, Council Vice President Dr. Greenberg-Belli and Council President
+Sohor
+Absent:
 PROCLAMATIONS/PRESENTATIONS
 Auxiliary Officer Retirement
 Lieutenant Doctors, on behalf of Chief Thomas Montagna, presented a plaque in appreciation and to
@@ -48,6 +51,7 @@ Council.
 PUBLIC HEARING - (No Motion was given)
 Performance Guarantee Release - Oak Tree Plaza, EOM 538 Rt 34 LLC - Block: 11252.14 Lot:
 21.11, Application #39-18Z Carried To The December 16, 2025, Meeting No Additional Noticing
+Required
 Mark Roselli, Township Attorney, stated that the hearing will be continued and that the former property
 owner confirmed that he would do a certain amount of cleanup work and had agreed to do it prior to the
 proceeding with the hearing on the release of the performance bond.
@@ -63,6 +67,7 @@ postpone the hearing today until she could get a chance to verify that the work 
 Mark Roselli, Township Attorney, stated that there will not be a hearing unless and until Nicole has an
 opportunity to review the work that was supposed to be done on that property. Mr. Roselli advised the
 client Mr. Klauser that we are going to continue the hearing until the next regularly scheduled council
+meeting of January 13, 2026, without there being any further notice requirements
 Combined Council Meeting December 16, 2025  Page 1 of 20
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ee644885-02f7-4d33-9954-8eecdaeea8bc/December-16%2C-2025-Signed-Regular-Meeting-Minutes.pdf?disposition=inline#page=2) (text recognition)
@@ -122,6 +127,7 @@ APPROVAL OF MINUTES
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 with everyone present in favor, the Regular Combined Council Meeting Minutes of October 28,
 2025, were approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -141,6 +147,8 @@ On a motion by Councilman Murphy, seconded by Councilman DePalma, with everyone 
 favor, the bill list in the amount of $17,481,918.28 was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-295
@@ -160,8 +168,9 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary
+Amount
 Accounts Payable  $16,070,014.38
-Payroll  $ 1,365,152.99
+12/05/2025  Payroll  $ 1,365,152.99
 12/05/2025  Payroll Overtime
 Total  $17,481,918.28
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
@@ -214,7 +223,7 @@ hereby amended to read as follows (additions are bolded and underlined; deletion
 § 160-30 Fees for Before and After School Day-Care Program.
 The fees for the Before and After School Day-Care Program shall be as follows:
 Elementary After School (Program "A"), per child, per month:
-(1) Five days per week:
+(1) Five days per week:  $390
 (2) Four days per week:  $370
 (3) One to three days per week: $360
 B.  Before School (Program 'B"), per child, per month:
@@ -223,10 +232,11 @@ B.  Before School (Program 'B"), per child, per month:
 (2) Four days per week:  $330  $300
 (3) One to three days per week: $320  $290
 C.  Combination Before and After School (Program C"), per child, per month:
-(1) Five days per week:
-(2) Four days per week:
+2025/2026
+(1) Five days per week:  $450
+(2) Four days per week:  $420
 (3) One to three days per week: $400
-No changes
+D-F  No changes
 INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are hereby
 repealed to the extent of such inconsistency.
@@ -384,6 +394,7 @@ purposes stated herein, subject to final review and approval by the Township Att
 State Park located on Block 3230, Lots) 1 the "property" on the tax Map of Old Bridge county of Middlesex,
 State of New Jersey. This area is located adjacent to the rear of #2, #4A-D, #6, #8, #10A-D, #12, #14, #16
 #18A-D, #20, #22, #24, #26, #28, #30, #32, & #34 Haven Drive within Block 3500 Lot 13 (hereinafter
+collectively called "Work Area") within the Township.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 25-299
 RESOLUTION CANCELING OF VARIOUS OUTSTANDING GRANT BALANCES TOTALING
@@ -405,6 +416,7 @@ Vegetable Garden-Silver Linings  $  703.43
 $ 170,058.11  $ 73,591.54
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the above listed grants totaling $170,058.11 in receivables and $73,591.54 in appropriations be
+canceled.
 Combined Council Meeting December 16, 2025  Page 6 of 20
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ee644885-02f7-4d33-9954-8eecdaeea8bc/December-16%2C-2025-Signed-Regular-Meeting-Minutes.pdf?disposition=inline#page=7) (text recognition)
@@ -447,6 +459,7 @@ Social Security - Other Expenses  $50,000.00
 Salary Adjustment - Salaries & Wages  $50,000.00
 $212,500.00  $212,500.00
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 25-301
 RESOLUTION AUTHORIZING EXTENSION OF CONTRACT #2024-68 FOR
 ELECTRICAL CONTRACTOR SERVICES; TIME & MATERIAL BASIS TO SAL ELECTRICAL CO. INC.
 ($135.00 PER HOUR PRIMARY UNDER 600 VOLT & $185.00 PER HOUR SECONDARY OVER 600
@@ -532,6 +545,7 @@ of Contract #2024-69, from January 1, 2026 through December 31, 2026 under the s
 price, terms, and conditions, and in accordance with the terms of an Amendment to
 Contract to be executed by the parties.
 3.  No Certification of Availability of funds is necessary since this extension of contract is on a
+Time and Material basis only
 4.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of the award.
@@ -558,6 +572,7 @@ alarm monitoring, inspections and service calls to Complete Security System Inc.
 WHEREAS, the bid specifications for Contract #2024-66 authorized the Township to extend the
 term of the contract for up to an additional one (1) year period, under the same terms, conditions and price
 of the original contract, in accordance with N.J.S.A.40A: 11-15; and
+WHEREAS, by letter dated November 21, 2025 the Township Director of Finance, Dawn Swoboda,
 notified the Contractor that the Township desired to exercise this option to extend the Contract for an
 additional twelve (12) month period beginning January 1, 2026 through December 31, 2026 under the same
 terms, conditions, and price of the original contract; and
@@ -732,7 +747,7 @@ $65,000  $36,798.44  - $28,201.56
 Project
 Geick Park Camp Robin Building Public Facilities Project (#907)
 Initial Budget  Revised Budget  Change
-$206,404.63  + $177,222.03
+$29,182.60  $206,404.63  + $177,222.03
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old
 Bridge, in the County of Middlesex, New Jersey that the Mayor be and is authorized and directed to
 submit the Township of Old Bridge's Substantial Amendment to the US Department of Housing and
@@ -866,7 +881,7 @@ undertake a preliminary investigation to determine whether the subject parcels m
 of an area in need of redevelopment as defined in the LRHL; and
 WHEREAS, by way of Resolution No. 25-133, adopted on April 22, 2025, the Council authorized
 the Township of Old Bridge Planning Board ("Board") to undertake a preliminary investigation of the area
-consisting of twenty-nine (29) properties, Block 22000, Lot 25.11;
+consisting of twenty-nine (29) properties, Block 22000, Lot 25.11;  Block 23000,  Lots 1, 2, 3, 4, 5.11
 5.12, 5.13, 7, 8, 9, 10.11, 10.12 & 11; and Block 23001, Lots 1, 2, 3.11, 3.12, 4, 5, 6.11, 6.12, 7, 8, 9.11
 10, 11, 12.11 and 12.12, located along Englishtown Road, Pension Road, and John Wall Road
 ("Raceway Park and Adjacent Parcels Study Area") to determine if the Raceway Park and Adjacent
@@ -1002,6 +1017,7 @@ site-specific amendment to the Water Quality Management Plan (WQMP) to expand se
 the Middlesex County Utilities Authority (MCUA) to include Block 4185 Lot 13.11
 NOW, THEREFORE, BE IT RESOLVED on this 16th day of December 2025, by the Township
 Council of the Township of Old Bridge that:
+The Township of Old Bridge hereby consents to Claremont Property Acquisitions Inc.'s request to
 Subject Property into the applicable WQMP
 2.  This consent shall be submitted to the NJDEP pursuant to N.J.A.C. 7:15-3.5(g)6.
 TOWNSHIP OF OLD BRIDGE
@@ -1039,11 +1055,15 @@ WHEREAS, Council of the Township of Old Bridge has applied for funding to the Go
 Council on Substance Use Disorder through the County of Middlesex.
 NOW, THEREFORE, BE IT RESOLVED by the Township of Old Bridge, County of Middlesex,
 State of New Jersey hereby recognizes the following:
-1.
+1.  The Township Council does hereby authorize submission of a strategic plan by December 8,
+2025 as required for the Old Bridge Municipal Alliance Committee grant for fiscal year 2027 in
 the amount of:
 GCSUD GRANT FUND  $ 24,128.00
+Cash Match  6,032.00
+In-Kind  $ 18,096.00
 The Township Council acknowledges the terms and conditions for administering the
 Municipal Alliance grant, including the administrative compliance and audit requirements.
+APPROVED:
 Eleanor Walker, Mayor
 Combined Council Meeting December 16, 2025  Page 15 of 20
 
@@ -1172,6 +1192,8 @@ Dr. Greenberg-Belli, seconded by Councilman Accettulli, with everyone present in
 public comment portion was closed.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 Combined Council Meeting December 16, 2025  Page 17 of 20
 
@@ -1346,6 +1368,6 @@ and that the minutes or other records of these discussions shall be available to
 when the need for its exclusion from the public no longer exists as determined by vote of the governing
 body at a public session.
 Mary Sohor, President
-Adopted: March 3, 2026
+Adopted: March 3, 2026  achin site hus
 Kafhryn Hutopinson, Township Clerk
 Combined Council Meeting December 16, 2025  Page 20 of 20

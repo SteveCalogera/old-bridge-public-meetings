@@ -34,7 +34,7 @@ when the need for its exclusion from the public no longer exists as determined b
 body at a public session.
 A formal discussion was held regarding the Sommers property cleanup. No Formal Action will be taken.
 Mary Sohor, Council President
-uten
+ath w  uten
 Kafhryn Hutchinson, Township Clerk
 Adopted: October 14, 2025
 I-varnie Saccinn Baptina Minutee Annuct 12 2024

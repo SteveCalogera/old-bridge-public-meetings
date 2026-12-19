@@ -24,6 +24,8 @@ posted in public places. Next open public meeting of the Council will be held on
 7:30 p.m.
 Roll call showed the following answering present: Council Persons Accettulli, DePalma, Desai,
 Merwin, Paskitti, Razzoli, Von Stetten, Council Vice President Dr. Greenberg-Belli and Council
+President Sohor
+Absent: none
 PROCLAMATIONS/PRESENTATIONS
 International Women's Day Proclamation
 Mayor Walker highlighted the strong representation of women in leadership positions throughout the
@@ -86,7 +88,12 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary
+03/17/2026  Accounts Payable  $ 14,838,370.15
+03/13/2026  Payroll  $ 1,271,889.50
+Payroll Overtime
+$ 16,204,292.97
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
+READING
 On a motion by Councilman DePalma, seconded by Councilman Von Stetten, with everyone
 present in favor, the public hearing portion for Ordinance No. 26-02 entitled Ordinance Of The
 Township Of Old Bridge Amending Chapter 250 Of The Code Of The Township Of Old Bridge
@@ -104,6 +111,8 @@ Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
 Absent from Dias: None
+TOWNSHIP OF OLD BRIDGE
+ORDINANCE NO. 26-02
 ORDINANCE OF THE TOWNSHIP OF OLD BRIDGE AMENDING CHAPTER 250 OF THE CODE OF
 THE TOWNSHIP OF OLD BRIDGE ENTITLED "OLD BRIDGE TOWNSHIP LAND DEVELOPMENT
 ORDINANCE" BY AMENDING §250-50 ENTITLED "ACCESSORY BUILDINGS AND STRUCTURES"
@@ -140,6 +149,7 @@ may also be permitted in the front yard which abuts the street that the house do
 face of a corner lot. All accessory buildings and structures 100 square feet, or less, in gross
 floor area and on lots less than 5,000 square feet, the side yard and rear yard requirement may
 be further reduced to one foot provided there are no utilities within the shed
+D-F No change
 Aboveground and in-ground pools on single-familv lots are specifically permitted to
 encroach into the minimum required rear yard or side vard accessory structure setback
 or front yard which abuts the street that the house does not face of a corner lot, provided
@@ -187,6 +197,7 @@ with everyone present in favor, Ordinance No. 26-07 entitled &Ordinance To Estab
 Municipal Budget Appropriation Limits And A Cap Bank (N.J.S.A. 40a: 4-45.14)", was approved.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -231,6 +242,7 @@ ORDINANCES FOR FIRST READING
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Von Stetten,
 Ordinance No. 26-10 entitled,iOrdinance Amending Chapter 108 Of The Code Of The Township Of
 Old Bridge Entitled "Construction Codes, Uniform' By Amending §108-4 Entitled "Fees" was
+approved.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: Councilman Paskitti
@@ -384,7 +396,7 @@ prorated. Above $100.000, the fee on the amount exceeding $100.000 shal
 in the amount of $22 per $1.000 of estimated cost prorated.
 (W)  Residential drver: $75.
 (x)  Installation of a residential radon svstem: $150.
-Minimum building subcode fee shall be $100.
+(x)  Minimum building subcode fee shall be $100.
 The training fee shall be collected at the rate in effect at the time of permit issuance as per
 N.J.A.C. 5:23-4.19(b).
 (G)  Protetype processing shall receive a plan review credit of 20%.
@@ -396,7 +408,7 @@ Certificate of clearance (lead): $100.
 (d) Annual permit fee shall be as specified in N.J.A.C. 5:23 4.20(c)5.
 (e)  Variation application: $500 (building codes).
 Temporary certificate of occupancy: $200 and in accordance with § 250-88.
-A nonrefundable deposit of $200 shall be submitted with all permit applications for  new
+(Q)  A nonrefundable deposit of $200 shall be submitted with all permit applications for  new
 construction, additions or major renovations as per N.J.A.C. 5:23-4.18(a)1.
 (10) Permit update fees: $50 per hour (or portion thereof) per subcode.
 B.C.  Plumbing subcode fees.
@@ -511,6 +523,9 @@ Notwithstanding any other provision hereof, this Ordinance shall not take effect
 days after its final passage by the Council and approval by the Mayor, where such approval is
 required, unless the Council shall have also adopted a resolution declaring an emergency and at
 east two thirds (2/3) of all the members of the council vote in favor of such resolution.
+On a motion by Councilman Paskitti, seconded by Councilman Von Stetten, Ordinance No. 26-09
+entitled, Ordinance Amending Chapter 30 Of The Code Of The Township Of Old Bridge Entitled
+"Alcoholic Beverages" By Amending §30-8 Entitled "Limitations On Transfers And Issuances Of
 New Licenses", was approved.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
@@ -555,7 +570,7 @@ would properly walk from the nearest entrance of the premises from which transfe
 entrance of the premises to which transfer is sought.
 No new licenses or transfers of existing licenses shall hereafter be issued or transferred to premises
 within 750 feet of a private or public school, church, synagogue or place of worship
-For special reasons shown, the Township Council may grant a variance to allow departure from
+E D.  For special reasons shown, the Township Council may grant a variance to allow departure from
 the above regulations but only by affirmative vote of at least 2/3 of the full authorized membership of the
 Council. Notice of hearing concerning the issuance or transfer shall be given by certified mail, return receipt
 requested, to all owners of licensed premises within 2,000 1000 feet in all directions of the premises which
@@ -629,12 +644,16 @@ neighboring properties in response to the legal notice by the developer; and
 WHEREAS, the original Performance Guarantee posted was as follows:
 90% Performance Bond:  $255,902.18 (Bond #K41783898)
 10% Cash Deposit:
-$284,335.75
+Total:  $284,335.75
 WHEREAS, it is recommended that the release is as follows;
+Surety Bond:  $255,902.18
+Remaining:  Zero
 Cash Deposit: $28,433.57
+Remaining:  Zero
 WHEREAS, the Township Council voted to release the Performance Guarantee, conditioned on
 the applicant complying with the condition requested by the Township Engineer and now desire to
 memorialize the action taken at its February 24, 2026 meeting authorizing the release of the Performance
+Guarantee.
 Combined Council Meeting March 17, 2026  Page 9 of 17
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1cf44562-2108-47ad-9b9e-0c9788adb110/March-17-2026-Signed-Regular-Meeting-Minutes.pdf#page=10) (text recognition)
@@ -801,6 +820,7 @@ New Jersey 08807, pursuant to Bergen County Cooperative BC-C-BID-25-022, Quote #
 in the amount not to exceed $14,898.00 (Capital).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #3242 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -820,9 +840,9 @@ WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
 Block  Lot  Qual
-18050  23
-Kaan Akyol
-18014  17
+18050  23  2025  $ 1,381.08
+Kaan Akyol  2026  $ 3,656.35  $ 1,828.18
+18014  17  2026  $ 4,018.56  $ 1,865.76
 Victor Vasquez
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-118
@@ -869,6 +889,7 @@ WHEREAS, the Township of Old Bridge as a contracting unit may, without advertisi
 purchase any materials, supplies, equipment or services under any contract or contracts for such materials,
 supplies, equipment or services from vendors entered into on behalf of the New Jersey State Approved Co-
 op contract #24 FLEET-103120 pursuant to the provision of N.J.S.A. 40A:11-11 and N.J.S.A. 40A:11-12;
+and
 WHEREAS, the Township of Old Bridge wants to purchase a 2026 Ford F-250 Super Cab 4x4 pick-
 up truck for the Department of Public Works under New Jersey State approved Co-op #24 FLEET-103120
 in the amount of $54,210.00 (Grant/Capital); and
@@ -885,6 +906,7 @@ It does hereby approve a contract with Winner Ford having an address of 250 Hadd
 Berlin Road, Cherry Hill, New Jersey 08034 for the purchase of a 2026 Ford F-250 Super
 Cab 4x4 pick-up truck for the Department of Public Works under #24 FLEET-103120 for a
 total amount of $54,210.00 (Grant/Capital) pursuant to the quote submitted by Winner
+Ford.
 The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3245 certifying the existence of a sufficient appropriation to fund the said
 contract.
@@ -1004,8 +1026,10 @@ WHEREAS, Mannino Park Bocce Court Alternate #1 bid includes but not limited to; 
 prep & earthwork, fencing, sidewalks, Bocce courts, scoreboards, curbing, drainage, ADA parking; and
 WHEREAS, bids were received and opened on February 18, 2026; and
 WHEREAS, Seven (7) bids were received from the following bidders:
-1. Precise Construction Inc.
-2. P-G Picerno Giordano Const.
+1. Precise Construction Inc.  Base bid  $937,070.00
+Alt #1  $132,515.00
+Total  $1,069,585.00
+2. P-G Picerno Giordano Const.  Base bid  $999,208.75
 Alt #1  $205,800.00
 Total  $1,205,008.75
 3. Z-Tech Contracting, LLC  Base bid  $1,054,328.65
@@ -1183,6 +1207,7 @@ enjoyable holiday season.
 ADJOURNMENT
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli, with
 everyone present in favor, the meeting was adjourned at 8:26 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None

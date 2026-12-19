@@ -7,12 +7,19 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3e0988e3-66a5-4755-863f-68eae4b0e54d/2024-06-06_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF  OLD
+Planning Department  TOWNSHIP  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for June 06, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-SALUTE TO FLAG
+I.  SALUTE TO FLAG
 II.  ROLL CALL
 Board Members Present:
 Rosanne Andrews  Doreen Chevalier  Leon Scogno
@@ -24,7 +31,7 @@ Brian Clancey, Esquire
 Veena Sawant, AICP, PP, Township Planner
 Rakesh Darji, PE, PP, CME, CFM, Engineering Consultant
 Maureen Porcelli, Board Vice Secretary
-Minutes of May 16, 2024, Meeting............  .. MEMORIALIZED
+Minutes of May 16, 2024, Meeting...........  ..... MEMORIALIZED
 Motion to Memorialize:  Leon Scogno
 Second:  Doreen Chevalier
 Ayes:  Rosanne Andrews, Doreen Chevalier, Leon Scogno, Benjamin Stoner,
@@ -37,10 +44,16 @@ June 06, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3e0988e3-66a5-4755-863f-68eae4b0e54d/2024-06-06_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+mI.  RESOLUTIONS
+#02-2024Z Robert Wetchkus ("C" Variance) ..  MEMORIALIZED
+Motion to Memorialize:  Rosanne Andrews
+Second:  Leon Scogno
+Ayes:  Rosanne Andrews, Doreen Chevalier, Leon Scogno, Benjamin Stoner,
+Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Louis Izzo, Patricia Testaverde, Michael Victoria
-#07-2024Z John DeCore ("C" Variance and Design Waiver)  MEMORIALIZED
+#07-2024Z John DeCore ("C" Variance and Design Waiver) .  .. MEMORIALIZED
 Motion to Memorialize:  Doreen Chevalier
 Second:  Benjamin Stoner
 Ayes:  Rosanne Andrews, Doreen Chevalier, Leon Scogno, Benjamin Stoner,
@@ -48,7 +61,7 @@ Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Louis Izzo, Patricia Testaverde, Michael Victoria
-#06-2024Z Timothy Harootunian ("C" Variances) .  MEMORIALIZED
+#06-2024Z Timothy Harootunian ("C" Variances) ......  ..... MEMORIALIZED
 Motion to Memorialize:  Doreen Chevalier
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Doreen Chevalier, Leon Scogno, Benjamin Stoner,
@@ -57,7 +70,7 @@ Nays:  None
 Abstain:  None
 Absent:  Louis Izzo, Patricia Testaverde, Michael Victoria
 IV.  APPLICATIONS
-#50-2023Z  All American Ford  Major Preliminary and Final Site Plan with a
+#50-20232  All American Ford  Major Preliminary and Final Site Plan with a
 Zone: Economic Development Opportunity  "D" Variance
 (EDO-3)  Certified Complete: 11/17/2023
 Block: 16000 Lots: 4, 6.11 & 15.11  Expiration Date: 08/31/2024
@@ -72,6 +85,13 @@ June 06, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3e0988e3-66a5-4755-863f-68eae4b0e54d/2024-06-06_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+#46-2022Z  1799 Realty, LLC  Major Preliminary and Final Site Plan
+Zone: Economic Development Opportunity  With "C" and "D" Variances
+(EDO-3)  Certified Complete: 12/13/2023
+Block: 10258 Lot: 11  Expiration Date: 07/31/2024
+1799 Highway 9 Old Bridge  *WITHDRAWN
+40 Room Motel
+(John J. Sullivan, Jr. Esq.)
 The Applicant proposes to demolish the existing gasoline station and repair shop and replace it with a 40-
 room motel and related site improvements.
 *This applicant has withdrawn their application without prejudice.
@@ -84,7 +104,7 @@ Removal of Underground Storage Tank
 (Russell Anderson, Esquire)
 The Applicant proposes to remove an underground storage tank and install an aboveground storage tank.
 *The application was heard and approved. See attached transcript.
-#11-2024Z  Carol Baker  "C" and "D" Variances
+#11-20242  Carol Baker  "C" and "D" Variances
 Zone: Low Density Residential Zone  Certified Complete: 03/28/2024
 (R-30)  Expiration Date: 07/26/2024
 Block: 11238.13 Lot: 1.13  *ADJOURNED
@@ -111,6 +131,9 @@ June 06, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3e0988e3-66a5-4755-863f-68eae4b0e54d/2024-06-06_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+VI. ADJOURNMENT
+Meeting adjourned with an all-in favor vote.
+Deso
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 4 of 4
 June 06, 2024

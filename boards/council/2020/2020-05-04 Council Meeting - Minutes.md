@@ -23,6 +23,7 @@ Armed Forces and First Responders and all those who have given the ultimate sacr
 who have passed during the Covid-19 pandemic crisis. Mayor Henry also wished to recognize the
 passing of the Honorable Mayor Paul Smith of Union Beach, the mother of a personal friend, Lena
 Kowalinski and Marion Constanza, also a close friend. The moment of silence was followed by a
+short prayer.
 Stella Ward, Township Clerk, announced that pursuant to the Open Public Meetings Act this
 meeting has been advertised in the Home News Tribune and that the next public meeting would be
 held on Monday, June 20, 2020 at 7:30 p.m. in the municipal complex.
@@ -112,6 +113,7 @@ WHEREAS, the Business Administrator has the responsibility of approving all vouc
 to preaudit and control; and
 WHEREAS, the Director of Finance is responsible for the preaudit, the disbursement of all
 monies and the control over all expenditures to ensure that the budget appropriations are not exceeded;
+and
 WHEREAS, the finance committee of the Township Council has satisfied themselves in respect
 to the bill listing of May 4, 2020 that there exists a detailed bill or voucher supporting each payment and
 there is indication that goods or services have been received or rendered.
@@ -190,6 +192,7 @@ Combined Meeting - May 4, 2020
 Page No. 5
 Councilwoman Greenberg-Belli wished all well and thanked first responders and those in the medical
 field working so hard to combat coronavirus. All were urged to stay strong and look forward to more
+positive times and getting back to a more normal future.
 Councilman Merwin also wished everybody a Happy Mother's Day.
 Councilman Murphy spoke regarding the Old Matawan Road matter and how he had planned a
 meeting to discuss the plans of the project to anyone interested. Unfortunately, that was at the
@@ -452,6 +455,7 @@ Plan, 2020 Annual Action Plan, and Analysis of Impediments Update documents, inc
 understandings and assurances contained therein to the fullest extent of the funding allowed and
 determined by the Department of Housing and Urban Development to act as the authorized
 representative of the Township of Old Bridge and to provide such additional information as may be
+required.
 That the Mayor and such other appropriate and responsible officials be and they are authorized
 and directed to execute on behalf of the Township of Old Bridge such certification and certifications as
 may occur.
@@ -859,6 +863,7 @@ BE IT FURTHER RESOLVED that any second quarter tax payments received after June 
 BE IT FURTHER RESOLVED that the Municipal Clerk shall notify the Director of the
 Division of Local Government Services in the Department of Community Affairs regarding the adoption
 of this resolution, not later than the third business day next following the Council's adoption of this
+resolution.
 Moved by Councilman Razzoli, seconded by Councilwoman Greenberg-Belli and so ordered on the following
 roll call vote:
 AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy, Paskitti,
@@ -961,6 +966,8 @@ Roselli explained the Municipal Land Use Law noticing requirements for such an a
 Alicia Rihacek, a former Historical Commission member spoke regarding internet connections being
 an issue and possibly expanding providers throughout the Township. Ms. Rihacek also thanked
 Council for the work on the Cottrell Farm.
+his dealings with the Code Enforcement Department and the length of time it took to obtain a permit.
+Administrator Shah offered assistance in getting Mr. Rybka in touch with the Construction Official.
 Motion was made to close to public comment by Councilwoman Greenberg-Belli, seconded by
 Councilman Razzoli and so ordered on the following roll call vote:
 AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy, Paskitti,
@@ -1103,6 +1110,7 @@ Councilwoman Greenberg-Belli stated that she was glad that Councilman DePalma br
 military appreciation month as she is in awe and very appreciative for our military and how much our
 military does for us. Mrs. Greenberg-Belli also announced that the Old Bridge Police Department is
 on the pathway for accreditation from the Association of Chiefs of Police again and thanked them for
+their efforts. Mrs. Greenberg-Belli also wished a Happy Mother's Day to all.
 Councilman DePalma spoke regarding the Lakeside Marathon that raised $2,200 to get food to first
 responders, the hospital and food bank. With the schools closed, Mr. DePalma also thanked all the
 teachers, parents and everyone for their efforts during this difficult time. Happy Mother's Day and
@@ -1120,5 +1128,5 @@ ABSENT:  None
 ABSTAIN: None
 Mary Sohor, Council President
 Approved as to form only.
-Rth
+Rth  lite he
 Stella Ward, Township Clerk

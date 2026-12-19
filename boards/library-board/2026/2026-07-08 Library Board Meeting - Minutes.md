@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/016ee986-d820-4531-aeee-0e55baf98ae0/07-08-2026-Library-Board-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JULY 8, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Rosemarie Rivoli  Secretary
+Teresa Rafferty  Trustee
+Thomas Daily  Trustee
 Lynn Brennan  Mayor's Alternate
 Christopher Parton  Attorney
 Pham Condello  Acting Library Director
@@ -35,7 +44,14 @@ Frank Weber. Lynn Brennan abstained.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/016ee986-d820-4531-aeee-0e55baf98ae0/07-08-2026-Library-Board-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-lalamo and Frank Weber
+Personnel
+Motion: made by Lynn Brennan, seconded by Gina Talamo to accept the resignation of
+Library Assistant (IT) Olivia Cividanes effective July 31, 2026. Vote Yes: Lynn Brennan,
+Tom Daily, Teresa Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
+Motion: made by Teresa Rafferty, seconded by Tom Daily to approve the appointment of
+Per Diem Library Assistant Olivia Cividanes at an hourly rate of $19.52 effective August
+1, 2026. Vote Yes: Lynn Brennan, Tom Daily, Teresa Rafferty, Rosemarie Rivoli, Gina
+Talamo and Frank Weber
 Out-of-Title Stipend
 Motion: made by Rosemarie Rivoli, seconded by Frank Weber to approve the 10% Out-
 of-Title work stipend for Jaclyn Kulesa effective July 9, 2026. Vote Yes: Lynn Brennan,
@@ -63,11 +79,17 @@ It was agreed the Acting Director would look into repairing the air conditioning
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/016ee986-d820-4531-aeee-0e55baf98ae0/07-08-2026-Library-Board-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-cleaning. mrs. condeno stated ne creaning service is di une torary up untu so minutes ocrore
+Harbor Branch. There was a discussion regarding the next phase of the bathroom renovations. It
+was recommended the new toilets be ADA compliant. Mrs. Condello will follow up with the
+contractor.
+Old Business
+Overnight Cleaning
+It was clarified the cleaning contract that was voted on last month did not include overnight
+cleaning. Mrs. Condello stated the cleaning service is at the Library up until 30 minutes before
 closing.
 Statistics
 Mr. Weber thanked Mrs. Condello for including statistics in the monthly packet. There was a
-discussion regarding foot traffic at the Laurence Harbor Branch. Mr. Weber reviewed the passport  Mr. edes passed
+discussion regarding foot traffic at the Laurence Harbor Branch. Mr. Weber reviewed the passport
 statistics and stated the Library's average is higher than the national average. Mr. Weber suggested
 advertising the Library's passport service in Staten Island.
 Library Parking
@@ -90,6 +112,12 @@ area. Mrs. Condello stated she will move forward with the lighting project.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/016ee986-d820-4531-aeee-0e55baf98ae0/07-08-2026-Library-Board-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Laurence Harbor - Cleaning
+It was reported that an extra day of cleaning is being done at the Laurence Harbor Branch by the
+custodian.
+Atrium
+It was reported TC Landscaping will be starting the Atrium project within three to four weeks.
+HVAC
 Mrs. Condello stated there is an outstanding bill for unfinished work. Mrs. Condello contacted
 Unitemp and that its rationale for the billing was sound. The Library's contract with Unitemp
 expires in August. The Library is receiving quotes for a new HVAC service.
@@ -113,10 +141,15 @@ Tell Us Your Story
 Mrs. Condello announced a webpage has been created for "Tell Us Your Story" for members of
 the community to share memories of Old Bridge Township, in celebration of the 50th anniversary
 of the renaming of the town to "Old Bridge".
-4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/016ee986-d820-4531-aeee-0e55baf98ae0/07-08-2026-Library-Board-Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Cottrell Park Event
+The Library will have a table at the Cottrell Park Event on July 11.
+Fines and Fees
+Mr. Weber asked if the fines and fees line item includes passport income. Mr. Daily confirmed
+passport income is included.
+Puzzle Exchange
 Mrs. Brennan asked if the Library has a puzzle exchange. Mrs. Condello confirmed the Library
 does have a program.
 Committee Reports
@@ -131,8 +164,8 @@ Technology - No report.
 Adjournment
 Motion: made by Gina Talamo, seconded by Rosemarie Rivoli, to adjourn the meeting at 8:05
 p.m. Vote: All in favor
-Respeetfully submitted,
-Kosuperi Kind
+Respeetfully submitted.
+Koreane Kindl
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: September 9, 2026

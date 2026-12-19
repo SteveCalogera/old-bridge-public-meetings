@@ -7,6 +7,12 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/885388d7-24d2-42c8-9397-1509e3867cf9/2021-10-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+BRIDG  Township of Old Bridge
+Department of Community Development
+Planning Department
+OLESEX COUNTD
+Old Bridge Zoning Board of Adjustment Minutes of October 7, 2021
+MINUTES OF THE MEETING
 SALUTE TO FLAG
 STATEMENT - OPEN PUBLIC MEETINGS ACT:
 Adequate notice of this meeting of the Old Bridge Township Zoning Board has been provided in accordance
@@ -23,34 +29,42 @@ ALSO PRESENT:
 Larry Sachs, Esquire  Damian Gil  Gary Lovallo  Veena Sawant, PP, AICP
 RESOLUTIONS:
 Escrow Deficiency Resolutions:
-#12-2021Z  Edward Testino LLC  $4,500.00 (paid $2,500)
+#12-20212  Edward Testino LLC  $4,500.00 (paid $2,500)
 #25-2021Z  EOM 538 Route 34 LLC (Oak Tree Plaza)  $1,875.00
 #09-2021Z  Fountains @ Old Bridge LLC  $8,500.00 (paid $8,500)
 #31-2021Z  Lisa Reale (Lot 43.11)  $1,250.00
 #32-2021Z  Lisa Reale (Lot 43.12)  $1,250.00
 ALL RESOLUTIONS MEMORIALIZED
 Motion to memorialize: John Dewhurst
-Virginia Kilduff
-John Dewhurst, James Connor, Virginia Kilduff, Leon Scogno, Ben Stoner,
+Second:  Virginia Kilduff
+Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Leon Scogno, Ben Stoner,
 James Sullivan
-Abstain:
+Nays:  none
+Abstain:  none
 Absent:  Doreen Chevalier
-One Old Bridge Plaza •  Old Bridge, New Jersey 08857 • (732) 721-5600 Ext. 2365 • Fax (732) 607-7941
+One Old Bridge Plaza • Old Bridge, New Jersey 08857 • (732) 721-5600 Ext. 2365 • Fax (732) 607-7941
 Website: www.oldbridge.com
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/885388d7-24d2-42c8-9397-1509e3867cf9/2021-10-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-Absent:  Doreen Chevalier
-#25-2021Z  EOM 538 Route 34 LLC (Oak Tree Plaza) RESOLUTION MEMORIALIZED
-Motion to memorialize: James Sullivan
-Second:  Ben Stoner
+Resolutions:
+#12-2021Z  Edward Testino LLC  RESOLUTION MEMORIALIZED
+Motion to memorialize: Ben Stoner
+Second:  Virginia Kilduff
 Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Ben Stoner, James Sullivan
 Nays:  none
 Abstain:  Leon Scogno
 Absent:  Doreen Chevalier
-#09-2021Z  Fountains @ Old Bridge LLC  RESOLUTION MEMORIALIZED
+#25-20212  EOM 538 Route 34 LLC (Oak Tree Plaza) RESOLUTION MEMORIALIZED
+Motion to memorialize: James Sullivan
+Second:  Ben Stoner
+Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Ben Stoner, James Sullivan
+Nays:
+Abstain:  Leon Scogno
+Absent:  Doreen Chevalier
+#09-20212  Fountains @ Old Bridge LLC  RESOLUTION MEMORIALIZED
 Motion to memorialize: John Dewhurst
-Second:
+Second:  James Connor
 Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Ben Stoner, James Sullivan,
 Daniel Cyckowski
 Nays:  none
@@ -58,18 +72,18 @@ Abstain:  Leon Scogno
 Absent:  Doreen Chevalier
 CONTINUATIONS:
 #04-2020Z  69 Ravine Avenue LLC  C & D Variances
-B1: 37 Lot: 69.11  Certified Complete: 1/27/2020
+BI: 37 Lot: 69.11  Certified Complete: 1/27/2020
 69 Ravine Ave.  Expiration Date: 6/5/2020 10/31/2021
 Addition to SF House  (H 3/5/2020, NHA 6/4/2020, NHA 7/16/2020)
 (Bill Bajohr, Esquire)  (NHA 12/3/2020, NHA 3/4/2021)
 CARRIED TO DECEMBER 16, 2021 WITH
 FURTHER NOTICE
-MINUTES:  August 5, 2021...  ..APPROVED
+MINUTES:  August 5, 2021..  APPROVED
 Motion to approve:  James Sullivan
 Second:  Virginia Kilduff
 Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Leon Scogno, Ben Stoner,
 James Sullivan
-Nays:  none
+Nays:
 Abstain:  none
 Absent:  Doreen Chevalier
 Old Bridge Zoning Board Minutes  Page 2
@@ -77,16 +91,23 @@ October 7, 2021
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/885388d7-24d2-42c8-9397-1509e3867cf9/2021-10-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+DISCUSSION:
+2022 Zoning Board Meeting Schedule...  .... CARRIED TO OCTOBER 21, 2021
+APPLICATIONS:
+#31-2021Z  Lisa Reale*  D Variance
+Zone: R5 Zone  Certified Complete: 6/14/2021
 B1: 13 Lot: 43.11  Expiration Date: 10/4/2021
 43 Sunset Avenue  Extended: October 31, 2021
 Single-Family House
 (Richard J Pepsny, Esquire)  APPROVED
 Motion to approve:  James Sullivan
-Virginia Kilduff
-John Dewhurst, James Connor, Virginia Kilduff, Leon Scogno, Ben Stoner,
+Second:  Virginia Kilduff
+Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Leon Scogno, Ben Stoner,
 James Sullivan, Daniel Cyckowski
+Nays:  none
+Abstain:  none
 Absent:  Doreen Chevalier
-#32-2021Z  Lisa Reale*  D Variance
+#32-20212  Lisa Reale*  D Variance
 Zone: R5 Zone  Certified Complete: 6/14/2021
 B1: 13 Lot: 43.12  Expiration Date: 10/4/2021
 45 Sunset Avenue  Extended: October 31, 2021
@@ -96,8 +117,8 @@ Motion to approve:  Virginia Kilduff
 Second:  Ben Stoner
 Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Leon Scogno, Ben Stoner,
 James Sullivan, Daniel Cyckowski
-Nays:  none
-Abstain:  none
+Nays:
+Abstain:
 Absent:  Doreen Chevalier
 #37-2021Z  Bayshore Development (Harding Road) D (FAR) & C Variance
 Zone: R5 Zone
@@ -118,16 +139,23 @@ October 7, 2021
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/885388d7-24d2-42c8-9397-1509e3867cf9/2021-10-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+C Variance:
+Motion to approve:  John Dewhurst
+Second:  James Connor
+Ayes:  John Dewhurst, James Connor, Virginia Kilduff, Ben Stoner, James Sullivan,
+Daniel Cyckowski
+Nays:  Leon Scogno
+Abstain:  none
 Absent:  Doreen Chevalier
 #24-2021Z  Steve Martin  D (Use) Variance & Major Preliminary &
 Zone: OG-2, Office General  Final Site Plan
-B1: 9000 Lot 25
-2298 NJSH Route 9  CARRIED TO NOVEMBER 4, 2021 WITH
-Proposed used car dealership & auto repair  FURTHER NOTICE
+BI: 9000 Lot 25
+2298 NISH Route 9  CARRIED TO NOVEMBER 4, 2021 WITH
+Proposed used car dealership & auto repair FURTHER NOTICE
 (Michael J. Vitiello, Esq)
 *Escrow deficient
 ADJOURNMENT:  ADJOURNED BY AN "ALL IN FAVOR" VOTE
-Jam Can
+Jan Cous
 James Connor
 Secretary to Zoning Board of Adjustment
 Old Bridge Zoning Board Minutes  Page 4

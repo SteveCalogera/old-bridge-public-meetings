@@ -76,6 +76,8 @@ Recommendations, as evidenced by the group affidavit form of the governing body 
 WHEREAS, such resolution of certification shall be adopted by the Governing Body no later
 than forty-five days after the receipt of the annual audit, pursuant to N.J.A.C. 5:30-6.5; and
 WHEREAS, all members of the governing body have received and have familiarized
+themselves with, at least, the minimum requirements of the Local Finance Board of the State of New
+Jersey, as stated aforesaid and have subscribed to the affidavit, as provided by the Local Finance
 WHEREAS, failure to comply with the regulations of the Local Finance Board of the State of
 New Jersey may subject the members of the local governing body to the penalty provisions of N.J.S.A
 52:27BB-52, to wit:
@@ -98,6 +100,7 @@ approximately $305,000. Old Bridge scored 38-1/2 points out of a possible 42 poi
 BILL LIST
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person DePalma, with
 everyone present in favor, the bill list in the amount of $32,059,318.62 was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Walker, and Council President
 Sohor
 Nays: None
@@ -142,6 +145,7 @@ Seeing no one the public hearing was closed.
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person DePalma, with
 everyone present in favor, to Release the Performance Guarantee for 99 Bridge (formerly
 Renaissance Apartments) Block 16000, Lot 1, 99 Old Amboy Road - Benster Old Bridge, LLC (10-
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Walker, and Council President
 Nays: None
 Abstentions: None
@@ -186,7 +190,7 @@ SECTION 4. PARTIAL INVALIDITY If any section, paragraph, clause or provision of 
 be adjudged invalid, such adjudication shall apply only to the section, paragraph, clause or provision so
 adjudged and the remainder shall be deemed valid and effective.
 SECTION 5. EFFECTIVE DATE
-Combined Council Meeting November 13, 2023
+Combined Council Meeting November 13, 2023  Page 3 of 23
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/770e48e5-ab4c-4b43-9100-f419ad697c8c/Minutes_November_13__2023.pdf?disposition=inline#page=4) (text recognition)
 
@@ -258,7 +262,7 @@ TO THE OAKS I DEVELOPMENT, SCHULMEISTER ROAD AND ASTER CIRCLE, REGULATING THE
 USE OF SAID ROADWAYS
 BE IT ORDAINED By the Township Council of the Township of Old Bridge, County of Middlesex,
 State of New Jersey as follows:
-SECTION 1:
+SECTION 1:  PURPOSE
 The purpose of this Ordinance is to grant permission to the Old Bridge Township Police Department
 to effectively make the provisions of Subtitle One Chapter 5A of Title 39 (theiAct) with various traffic
 regulations applicable to the property commonly known as OAKS I DEVELOPMENT which allows the
@@ -379,9 +383,11 @@ sufficient appropriations to fund the said contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the
 contract documents necessary to effectuate the award of this contract.
 The Township Attorney shall review any and all contractual documents
+prepared in furtherance of this award.
 4.  This contract is awarded without competitive bidding as a Professional Service
 under the provisions of the Local Public Contract Law (N.J.S.A. 40a: 11-5(1) (A)(I)
 since the contract is for services performed by a person authorized by law to
+practice a recognized profession.
 Combined Council M  eting November 13, 2023  Page 6 of 23
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/770e48e5-ab4c-4b43-9100-f419ad697c8c/Minutes_November_13__2023.pdf?disposition=inline#page=7) (text recognition)
@@ -472,6 +478,7 @@ supply, delivery, and installation of the Mannino Park LED Entrance Sign pursuan
 WHEREAS, N.J.S.A. 40A: 11-11 and N.J.S.A. 40A: 11-12 permit the purchase of goods and services
 without advertising for bids when purchased under contract for goods or services entered on behalf of the
 State by the Division of Purchase and Property in the Department of the Treasury or from cooperative
+pricing system.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, and State of New Jersey, as follows:
 A contract with KC Sign & Awnings having an address at 142 Conchester Highway, Aston,
@@ -543,7 +550,7 @@ the Township's participation with County of Middlesex Municipal Alliance for pay
 and authorize acceptance of Grant funds for fiscal year 2024-2025 in the amount of:
 GCADA GRANT FUND  $24,689.00
 CASH MATCH (Twp.)
-IN KIND (Twp.)
+IN KIND (Twp.)  $18,516.75
 A copy of which is on file in Office of the Township Clerk, be and is hereby approved and
 the Mayor and Municipal Clerk are authorized to execute said agreement on behalf of the
 Township of Old Bridge.
@@ -732,8 +739,8 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey that Change Order #1 for Contract #2023-37 to Precise
 Construction Inc. is hereby authorized as set forth in the attached Change Order #1.
 BE IT FURTHER RESOLVED that the modified cost of services after Change Order#1 is as follows:
-ORIGINAL CONTRACT
-CHANGE ORDER #1
+ORIGINAL CONTRACT  $5,446,491.00
+CHANGE ORDER #1  PLUS  $ 158,316.00
 TOTAL AMOUNT  $5,604,807.00
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO.23-248
@@ -778,6 +785,7 @@ Old Bridge Police Department in accordance with the bid quotation received from 
 Associates having an address at 8 Crown Plaza, Unit 106, Hazlet, New Jersey 07730, under
 State Contract #A83900 and Hunterdon County Cooperative #HCESC-CAT-22-09, in the
 amount not to exceed $104,31.46
+Page 12 of 23
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/770e48e5-ab4c-4b43-9100-f419ad697c8c/Minutes_November_13__2023.pdf?disposition=inline#page=13) (text recognition)
 
@@ -829,6 +837,7 @@ Availability of Funds # 3019 has been received for this contract assuring that t
 sufficient funds in the appropriation(s) to fund the purchases anticipated in the current
 budget year.
 BUDGET YEAR
+CERT. NO.
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract contemplates
 expenditures in future budget year, such amounts are not certified and any expenditure pursuant to this
@@ -842,6 +851,7 @@ Formal execution of a contract approved by the Director of Law which is signed b
 Mayor and Township Clerk
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the Vendor with signing the mandatory affirmative action language required
+by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with Affirmative Action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed
@@ -934,7 +944,8 @@ invoices are as follows;
 Inv# 171371
 Inv# 171590
 Inv# 172680
-Inv# 173178
+12/31/2021  Inv# 173178
+Inv# 174556
 The request to increase the amount of the Contract by $27,072.99 is for said services listed above,
 thereby increasing the amount of the original contract from $75,000.00 for a total contract amount of
 $102,072.99; and
@@ -1016,7 +1027,7 @@ WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #
 HVAC & Boiler Contractor services on a time and material basis; and
 WHEREAS, two (2) bids were received and opened on November 3, 2023 as follows:
 McCloskey Mechanical Contractors  $109.00 per hour
-$120.00 per hour
+PDM Group  $120.00 per hour
 WHEREAS, the Township Council desires to award said contract for an HVAC & Boiler contractor
 on a time and material basis to the lowest responsible bidder for HVAC & Boiler Contractor; and
 WHEREAS, the Director of Finance has recommended that a contract be awarded to McCloskey
@@ -1109,7 +1120,7 @@ and received bids for Contract #2023-44 for the 2023 CDBG ROAD RECONSTRUCTION pr
 Township of Old Bridge; and
 WHEREAS, bids were received and opened on September 26, 2023; and
 WHEREAS, ten (10) bids were received from the following bidders:
-$136,811.85
+MECO Inc.  $136,811.85
 2.  Black Rock Enterprises  $145,000.00
 3.  AJM Contractors, Inc.  $147,390.00
 4.  Lucas Brothers, Inc.  $149,000.00
@@ -1169,7 +1180,7 @@ were received as requested by September 28, 2023 for the purpose of selecting Pr
 construction inspection services; and
 WHEREAS, through the Fair and Open Process a review of the three proposals received are
 qualifying proposals from the following three firms;
-Remington & Vernick Engineers
+Remington & Vernick Engineers  $6,400.00
 French & Parrello Associates  $21,168.00
 WHEREAS, Remington & Vernick Engineers presented its proposal for Construction Inspection
 services dated September 28, 2023, to Nicole S. Shapiro, P.E., P.P., C.M.E., Township Engineer in
@@ -1183,6 +1194,7 @@ undertake such work and were previously qualified under the Township's fair and 
 Call" Professional Consulting Engineers under Contract #2023-13PS; and
 WHEREAS, the Township Council wishes to authorize a contract with Reminton & Vernick
 Engineers for purposes of providing the aforesaid professional engineering services to the Township of Old
+Bridge.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 1.  A contract for professional services is authorized to be entered into with Remington &
 Vernick Engineers located at 3 Jocama Boulevard, Suite 2, Old Bridge, NJ 08857, in the
@@ -1209,6 +1221,7 @@ A.  Formal execution of a contract approved by the Director of Law which is sign
 Mayor and Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid
 C.  Compliance by the vendor with signing the mandatory affirmative action language required
+by law.
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with affirmative action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -1289,7 +1302,7 @@ of reinforced concrete driveway aprons, as required; stormwater upgrades; painti
 bars and resetting or replacement of traffic signs. This work encompasses resurfacing of approximately
 7,775 linear feet (1.47 miles) of roadway located east of Bordentown Avenue (CR 615) and South of Ernston
 Road (CR 673).
-Combined Council Meeting November 13, 2023
+Combined Council Meeting November 13, 2023  Page 20 of 23
 
 ## [Page 21](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/770e48e5-ab4c-4b43-9100-f419ad697c8c/Minutes_November_13__2023.pdf?disposition=inline#page=21) (text recognition)
 
@@ -1435,6 +1448,7 @@ Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli,, Walker, and Council
 Nays: None
 Abstentions: None
 Absent from Dias: Council Persons Desai, Murphy, Paskitti
+Mary A vehr
 Mary R. Shor, President
 thin Nutchinse.
 ‹athryn Hutchinson, Township Cler

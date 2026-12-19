@@ -7,12 +7,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d2e1f7c6-5ec0-4455-b073-947b7bf5223c/2024-03-21_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OLD
+Planning Department  TOWNSHIP  Veena Sawant, AICP, PP
+Department of Community  BRIDGE  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
+ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for March 21, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
 SALUTE TO FLAG
-II.  ROLL CALL
+HI.  ROLL CALL
 Board Members Present:
 Rosanne Andrews  Doreen Chevalier  Louis Izzo
 Leon Scogno  Patricia Testaverde  Benjamin Stoner
@@ -23,8 +31,8 @@ Professionals Present:
 Brian Clancey, Esquire
 Daniel Holihan, Township Zoning Officer
 Maureen Porcelli, Board Vice Secretary
-RESOLUTIONS
-#69-2023Z Candido Carrasco (Design Waiver) ..  ...MEMORIALIZED
+mI.  RESOLUTIONS
+#69-20232 Candido Carrasco (Design Waiver) ..  ...........MEMORIALIZED
 Motion to Memorialize:  Ms. Andrews
 Second:  Mr. Izzo
 Ayes:  Ms. Andrews, Ms. Chevalier, Mr. Izzo, Mr. Scogno, Mr. Stoner,
@@ -37,7 +45,15 @@ March 21, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d2e1f7c6-5ec0-4455-b073-947b7bf5223c/2024-03-21_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-nosent.  Mir. victoria
+#52-2023Z Extra Space Storage (Major Preliminary and Final Site Pan with"C" and
+"D" Variances) ...  ...... MEMORIALIZED
+Motion to Memorialize:  Mr. Scogno
+Second:  Mr. Izzo
+Ayes:  Ms. Andrews, Ms. Chevalier, Mr. Izzo, Mr. Scogno, Mr. Stoner,
+Ms. Testaverde, Mr. Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Mr. Victoria
 IV.  APPLICATIONS
 #79-2023Z  Barbara A. Robinson-Ramirez  "C" Variance
 Zone: Low/Medium Density Residential  Certified Complete: 12/19/2023
@@ -53,7 +69,7 @@ property line where 10' minimum is required.
 Zone: Medium/High Density Residential  Certified Complete: 12/29/2023
 (R-5)  Expiration Date: 04/27/2024
 Block: 8 Lot: 1  APPROVED
-8 Cliffwood Way, Old Bridge
+8 Chittwood Way, Old Bridge
 New Single-Family Home
 (Joseph D. Coronato Jr., Esquire)
 The Applicant proposes to demolish an existing single-family dwelling and construct a new single-family
@@ -77,6 +93,13 @@ March 21, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d2e1f7c6-5ec0-4455-b073-947b7bf5223c/2024-03-21_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+property line where 10' is required as well as 3' from the side yard property line where 10' is also required.
+The applicant also seeks to legitimize a 10'x 12' gazebo that was installed 2' from the side yard property
+line where 3' is required
+V.  GENERAL PUBLIC COMMENTS
+There were no public comments.
+VI.  ADJOURNMENT
+Meeting adjourned with an All-in favor vote.
 Leon G. Scogno
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 3 of 3

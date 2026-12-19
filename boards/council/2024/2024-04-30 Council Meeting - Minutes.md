@@ -163,7 +163,7 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Accounts Payable  $ 18,885,475.64
+04/30/2024  Accounts Payable  $ 18,885,475.64
 04/12/2024  Payroll  1,220,528.00
 04/12/2024  Payroll Overtime  26,490.00
 04/26/2024  Payroll  1,319,564.83
@@ -179,6 +179,7 @@ Seeing no one from the public or council wishing to be heard, the public hearing
 Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -210,6 +211,7 @@ with everyone present in favor, Ordinance No. 24-08 entitled, i Ordinance Amendi
 Of The Township Code Entitled "Stormwater Quality" By Adding A New Article X Entitled "Salt
 Storage-Privately Owned" was adopted.
 Council President Sohor asked if anyone from the public or council wished to be heard on the
+matter.
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
@@ -229,6 +231,7 @@ To prevent stored salt and other solid de-icing materials from being exposed to 
 establishing requirements for the storage of salt and other solid de-icing materials on properties not
 owned or operated by the municipality (privately-owned), including residences, in Old Bridge Township to
 protect the environment, public health, safety and welfare, and to prescribe penalties for failure to comply.
+9432-51 Definitions.
 For the purpose of this article, the following terms, phrases, words and their derivations shall have the
 meanings stated herein unless their use in the text of this article clearly demonstrates a different meaning
 When consistent with the context, words used in the present tense include the future, words used in the
@@ -245,6 +248,7 @@ structures require a door or other means of sealing the access way from wind dri
 A fabric frame structure is a permanent structure if it meets the following specifications:
 1.  Concrete blocks, jersey barriers or other similar material shall be placed around the
 interior of the structure to protect the side walls during loading and unloading of de-icing
+materials;
 The design shall prevent stormwater run-on and run through, and the fabric cannot leak;
 The structure shall be erected on an impermeable slab;
 The structure cannot be open sided; and
@@ -396,6 +400,7 @@ SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby
 repealed to the extent of such inconsistency.
 SECTION 4: PARTIAL INVALIDITY
+If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such
 remainder shall be deemed valid and effective.
 SECTION 5: COPIES OF ORDINANCE
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public
@@ -424,12 +429,14 @@ Notwithstanding any other provision hereof, this Ordinance shall not take effect
 (20) days after its final passage by the Council and approval by the Mayor, where such approval is
 required, unless the Council shall have also adopted a resolution declaring an emergency and at
 least two thirds (2/3) of all the members of the council vote in favor of such resolution.
+CONSENT AGENDA
 On a motion by Councilman Paskitti, seconded by Councilman Accettulli, with everyone present
 in favor, the consent agenda was brought forward for consideration and for items for separation.
 There were no separations.
 Roll Call Vote for full Consent Agenda:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-127
@@ -451,11 +458,11 @@ Incorporated herein and a copy of which is on file with the Finance Department; 
 WHEREAS, the eighteen different vehicle models and costs are more specifically listed below;
 Ford Police Utility 202-2024 per/veh  $133,667.25
 Chevy Tahoe Police 2021-2024 per/veh
-Tahoe K9 Veh 2016 per/veh  $ 11,286.17
-Tahoe K9 Veh 2016 per/veh
-Ford Edge 2015-2023 per/veh  $ 37,603.02
-$ 37,858.80
-$244,333.95
+Tahoe K9 Veh 2016 per/veh  $11,286.17  $ 11,286.17
+Tahoe K9 Veh 2016 per/veh  $13,987.77  $ 13,987.77
+Ford Edge 2015-2023 per/veh  $ 5,371.86  $ 37,603.02
+Explorer 2018  $12,619.60  $ 37,858.80
+TOTAL  $244,333.95
 WHEREAS, N.J.S.A.40A: 11-12 permits the purchase of goods and services without advertising
 for bids when purchased under contract for goods or services entered on behalf of the State by the
 Division of Purchase and Property in the Department of the Treasury.
@@ -537,6 +544,7 @@ the property of any veteran who has been declared by the United States Veterans 
 WHEREAS, copy of said declaration is filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel and refund taxes as detailed below:
+$ 2,240.56
 100% Disabled Veteran
 Exempt as of December 14, 2023
 Combined Council Meeting April 30, 2024  Page 8 of 13
@@ -573,6 +581,7 @@ at 194 East Bergen Place, Red Bank, NJ 07701, in an amount not to exceed $72,000
 "Contractor") pursuant to the Fair and Open Process required by Municipal Regulation 004-006 to provide
 municipal auditing services for the Township of Old Bridge; the purpose of representation of the Township
 in connection with certain auditing related matters; and
+WHEREAS, pursuant to the terms of the Contract executed by the Firm, the fee to be paid for
 services rendered by the Contractor not to exceed $72,000.00 based on the services specified in the
 Firm's proposal; and
 WHEREAS, Township Finance Director, Dawn Swoboda and Township Business Administrator,
@@ -596,13 +605,19 @@ The additional scope of the work to be performed by attorney's, Holman, Frenia, 
 P.C., shall be review of 1099 forms for the years 2021, 2022, and 2023 for accuracy in
 addition to the original representation for the Township to provide municipal auditing
 services.
+This contract is awarded for a term exceeding the current budget year. A Certification of
+Availability of Funds # 3065 has been received for this contract assuring that there are
+sufficient funds in the appropriation(s) to fund the purchases anticipated in the current
+budget year.
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract contemplates
 expenditures in future budget year, such amounts are not certified and any expenditure pursuant to this
 contract is wholly contingent upon the municipal governing body establishing an appropriation from which
+such future purchases will be paid.
 This is a contract for professional services and according to New Jersey Public Contract
 Law the Township Clerk shall publish a statement of reasons for awarding of the contract,
 to wit: Municipal Auditor for Township of Old Bridge to provide municipal auditing
+services.
 Combined Council Meeting April 30, 2024  Page 9 of 13
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/584854b8-b0da-429f-986f-9ea31e17628d/April_30_2024_Mintues.pdf?disposition=inline#page=10) (text recognition)
@@ -633,6 +648,7 @@ County of Middlesex, New Jersey as follows:
 1. The Township Council does hereby request permission of the Director of the Division of
 Local Government Services to pay expenditures for the Youth Police Academy required
 by N.J.S.A. 40A:5-29.
+The Township Clerk of the Township of Old Bridge, County of Middlesex is hereby
 directed to forward two (2) certified copies of this Resolution to the Director of the
 Division of Local Government Services
 TOWNSHIP OF OLD BRIDGE
@@ -642,7 +658,11 @@ EQUIPMENT AND VEHICLES THROUGH THE MUNICIBID WEBSITE
 WHEREAS, the Township of Old Bridge is desirous of utilizing the online Municibid Website for
 public auction to sell certain surplus equipment and vehicles that are no longer needed for public use by
 the Township of Old Bridge; and
+WHEREAS, the New Jersey State Contract for Online Auction Services has been awarded to
+Municibid and is authorized for use by local governments under State Contract 19-GNSV1-00696; and
+WHEREAS, the Township of Old Bridge Council previously approved the use of an on-line
 auction system through Municibid by way of resolution; and
+WHEREAS, the Township of Old Bridge Department of Public Works will participate in one (1)
 2024, on the Municibid Website to sell certain surplus vehicles and equipment in their as-is condition
 without express or implied warranties; and
 WHEREAS, the list of equipment is attached hereto as Schedule A and incorporated herein; and
@@ -707,6 +727,7 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, the report of the Administrator was accepted.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Absent from Dias: None
 REPORT OF THE ADMINISTRATOR
 SECOND QUARTER TAX PAYMENTS The Township Division of Tax Collection will be open

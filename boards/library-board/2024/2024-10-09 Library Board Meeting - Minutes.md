@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b7f803d-ad1b-48f9-a57c-a75acfe049c3/10_09_2024_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+OCTOBER 9, 2024
+Present:  Kevin Borsilli  President
+Sara Marino  Vice President
+Rosemarie Rivoli  Secretary
 Joan George  Trustee
 Frank Weber  Trustee
 Zainab Syed  Trustee
@@ -36,6 +43,11 @@ Disbursement report.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b7f803d-ad1b-48f9-a57c-a75acfe049c3/10_09_2024_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Kevin Borsilli, seconded by Rosemarie Rivoli, to approve the October 9, 2024
+bill listing in the amount of $238,633.42. Vote Yes: Kevin Borsilli, Rocco Celentano, Joan
+George, Sara Marino, Rosemarie Rivoli, Zainab Syed, Martha Tropeano and Frank Weber
+Budget
+Mr. Borsilli announced the Draft Budget was sent out in the monthly packet. The Draft Budget
 was reviewed by the Finance Committee. The Committee recommends to move forward with the
 Budget. Ms. Jenkin stated there was increase of $200,000.00 in the municipal appropriation. Ms.
 Jenkin pointed out she received the calculation for 2025 and the Library will be receiving another
@@ -66,6 +78,12 @@ information to Board Members.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b7f803d-ad1b-48f9-a57c-a75acfe049c3/10_09_2024_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Hoopla Flex
+Ms. Jenkin explained the Library has the generic version of Hoopla. Ms. Jenkin stated if they are
+going to increase their investment in eBooks they would like to do that through Hoopla. Ms.
+Jenkin said for an additional $6,000 the Library staff would be selecting the most popular titles. It
+was the consensus of the Board to move forward with Hoopla Flex for an additional $6,000.
+Personnel Manual
 Dr. George asked for an update regarding the revision of the personnel manual. Mr. Parton said
 he is in the process of editing the manual. Mr. Parton stated he will forward it to the Personnel
 Committee before the next meeting.
@@ -73,7 +91,7 @@ Director's Report
 Request for Proposals
 Ms. Jenkin announced they have received two RFP's for the architectural services to obtain a
 proposal for the bathroom renovation and the creation of a server closet. Ms. Jenkin stated the
-deadline is Friday, October 11h. There was a discussion regarding the municipal allocation and
+deadline is Friday, October 11". There was a discussion regarding the municipal allocation and
 it being used for the maintenance of the building.
 Idea Farm
 Ms. Jenkin reported a staff meeting for the Idea Farm was held. Ms. Jenkin would like a public
@@ -93,6 +111,10 @@ consider doing a survey to see how important being part of a consortium is to re
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b7f803d-ad1b-48f9-a57c-a75acfe049c3/10_09_2024_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Cross Training
+Ms. Jenkin stated she will be adding some Library Assistant hours per month for cross-training.
+Lighting Proposal
+Ms. Jenkin announced a lighting proposal will be forwarded to Buildings and Grounds.
 Vacuum Cleaners
 Ms. Jenkin reported all of the vacuum cleaners needed to be replaced.
 Technology Tower
@@ -118,6 +140,11 @@ No report.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b7f803d-ad1b-48f9-a57c-a75acfe049c3/10_09_2024_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Outreach/Marketing
+It was discussed the new ILS system will have the option to access 9-digit zip codes. Mr. Weber
+stated this information would be helpful for providing services to South Old Bridge.
+Personnel and Negotiations
+No report.
 Policy
 No report.
 Technology
@@ -126,12 +153,13 @@ Adjournment
 Motion: made by Rosemarie Rivoli, seconded by Frank Weber to adjourn the meeting at 8:26
 p.m. All in favor.
 Respectfully submitted,
-oremane
+osemari find:
 Rosemarie Rivoli, Trustee
 Library Board of Trustees
 Date Approved: November 13, 2024
 Transcribed from tape by Linda Reynolds
 Reviewed by: Rosemarie Rivoli
+5
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b7f803d-ad1b-48f9-a57c-a75acfe049c3/10_09_2024_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 

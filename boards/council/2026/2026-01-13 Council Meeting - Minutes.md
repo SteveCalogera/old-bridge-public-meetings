@@ -204,6 +204,8 @@ Township Clerk shall publish a statement of reasons for awarding of the contract
 Auditor for the Township of Old Bridge for calendar year 2026
 This resolution is conditioned upon the following:
 A. Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
+Township Clerk.
+B. Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the vendor with signing the mandatory Affirmative action language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201 or otherwise
 complying with affirmative action employee information reporting.
@@ -332,6 +334,7 @@ resolution is an express and mandatory condition of the award of this contract. 
 extent this contract contemplates expenditures in future budget year, such amounts are
 not certified and any expenditure pursuant to this contract is wholly contingent upon the
 municipal governing body establishing an appropriation from which such future purchases
+will be paid.
 4.  This is a contract for professional services and according to New Jersey Public Contract
 Law the Township Clerk shall publish a statement of reasons for awarding of the contract
 to wit: backup generator and electrical services for the municipal complex at the Township
@@ -411,7 +414,7 @@ which would expire 5/31/2026; and
 WHEREAS, the Township Council desires to fill this vacancy by nominating and appointing
 Michael Giasi, for the unexpired term of Catherine Furnbach to run from December 31, 2025 until May 31,
 2026 as a member of the Housing Authority of Old Bridge; and
-Board  Expiration
+Board  Expiration  Appointed
 Housing
 5/31/2026  Commissioner  Michael Giasi
 Authority
@@ -620,9 +623,11 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
-SECTION 6:
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions
+of N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is
+further directed to publish notice of passage thereof and file a copy of this Ordinance as finally adopted with
 the County Planning Board as required by N.J.S. 40:55D-16 and with the Township Tax Assessor.
 SECTION 7: EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier
@@ -701,9 +706,11 @@ the members of the council vote in favor of such resolution.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti, with
 everyone present in favor, Ordinance No. 26-04 entitled, &Ordinance Fixing The Salaries Of Certain
 Officers And Employees Of The Township Of Old Bridge For Calendar Year 2026" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Public Hearing Set For January 27, 2026.
 TOWNSHIP OF OLD BRIDGE
@@ -850,6 +857,7 @@ encouraged others, including the mayor, to see the site and consider preserving 
 Preston, a lifelong Old Bridge resident, shared information about a missing Rutgers student, Mortimer
 Wartman, and provided tip-line details, social media pages, and information about an upcoming vigil. He
 thanked the council, law enforcement, and community workers for their service and wished everyone a
+happy new year.
 Seeing no one else from the public wishing to be heard, on a motion by Councilman DePalma,
 seconded by Councilman Razzoli, with everyone present in favor, the public comment portion was
 COUNCIL COMMENTS
@@ -918,6 +926,7 @@ inappropriate conduct at public meetings, stressing the importance of
 mutual respect toward board members, professionals, and residents. She
 encouraged residents to seek accurate information directly from township
 sources and concluded by wishing everyone a healthy and positive new
+year.
 Council President Sohor  Council President Sohor expressed appreciation for the Old Bridge Police
 Department in recognition of National Law Enforcement Appreciation Day,
 noting the recent hiring of three new officers and commending the
@@ -938,8 +947,9 @@ Vice President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
+May kSchn
 Mary Sohor, President
 Adopted: April 7, 2026
 vanano Nutchinson
 Kathryn Hutchinson, Township Clerk
-Combined Council Meeting January 13, 2026
+Combined Council Meeting January 13, 2026  Page 14 of 14

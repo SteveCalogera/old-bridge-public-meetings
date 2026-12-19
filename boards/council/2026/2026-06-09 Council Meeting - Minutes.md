@@ -36,6 +36,7 @@ APPROVAL OF MINUTES
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 the Regular Combined Council Meeting Minutes Of April 28, 2026 And May 5, 2026 And The
 Executive Session Meeting Minutes Of April 28, 2026, were approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -49,6 +50,7 @@ OF APRIL 28, 2026
 BE IT RESOLVED that the following minutes be hereby accepted approved and filed:
 BOROUGH COUNCIL Regular Combined Council Meeting Minutes Of April 28, 2026 And May 5,
 2026 And The Executive Session Meeting Minutes Of April 28, 2026.
+BILL LIST
 On a motion by Councilman Von Stetten, seconded by Councilman DePalma, with everyone
 present in favor, the bill list in the amount of $6,927,062.52, was approved.
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
@@ -95,6 +97,7 @@ favor, the public hearing portion was closed.
 On a motion by Councilman Accettulli, seconded by Councilman DePalma, Ordinance No. 26-13
 entitled "Ordinance Amending Chapter 273 Of The Township Code Entitled "Lunch Wagons,
 Mobile" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Razzoli, Von Stetten, Council Vice President
 Dr. Greenberg-Belli, Council President Sohor
 Nays: Councilman Paskitti
@@ -111,7 +114,7 @@ The purpose of this ordinance is to amend Chapter 273, "Lunch Wagon, Mobile" of 
 amending §273-4 "Conditions for issuance of permit," to include a grammatical amendment.
 SECTION 2. § 273-4 Conditions for issuance of permit
 §273-4 A-O.  No changes.
-Food truck operators shall not distribute any menus, flyers, handbills or similar types
+§ 273-4 P  Food truck operators shall not distribute any menus, flyers, handbills or similar types
 advertising at the site where the food truck is located and operates. Operators are encouraged to use online
 digital menus and/or social media to display menus. Operators are encouraged to provide physical menus
 only upon request and are responsible for removing any physical menus that are not disposed of and/ or
@@ -208,6 +211,7 @@ Combined Council Meeting June 9, 2026  Page 3 of 30
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 26-14
 ORDINANCE AMENDING THE CODE OF THE TOWNSHIP OF OLD BRIDGE
+SPECIFICALLY, ARTICLE VIII "DAY-CARE PROGRAM"' §160-30 "FEES FOR
 BEFORE AND AFTER SCHOOL DAY-CARE PROGRAM
 SECTION 1.
 This ordinance amends certain fees related to Article VIII "Day-Care Program," §160-30 "Fees for Before
@@ -223,17 +227,17 @@ Elementary After School (Program "A"), per child, per month:
 2025/2026  2026/2027
 (1) Four to Five days per week:
 (2) Four days per week:
-(23) One to three days per week:
+(23) One to three days per week:  $360  $384
 Before School (Program "B"), per child, per month:
 2025/2026  2026/2027
-(1) Four to Five days per week:
-(2) Four days per week:
-(23) One to three days per week:
+(1) Four to Five days per week:  $310  $270
+(2) Four days per week:  $300
+(23) One to three days per week:  $290  $240
 C.  Combination Before and After School (Program "C"), per child, per month:
 2025/2026  2026/2027
-(1) Four to Five days per week:
-(2) Four days per week:
-(23) One to three days per week:
+(1) Four to Five days per week:  $450  $504
+(2) Four days per week:  $420
+(23) One to three days per week:  $400  $448
 No changes
 E.  An administrative fee of $5 shall be charged each month per child.
 E.F.  For parents who pick up after our program has ended at 6:00 p.m.: a fee of $5 per five  minutes
@@ -258,9 +262,11 @@ days after its final passage by the Council and approval by the Mayor, where suc
 unless the Council shall have also adopted a resolution declaring an emergency and at least two thirds
 (2/3) of all the members of the council vote in favor of such resolution.
 ORDINANCE APPROVING A FINANCIAL AGREEMENT WITH BH MANZO BOULEVARD URBAN
+RENEWAL, LLC
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
 with everyone present in favor, the public hearing portion was opened for Ordinance No. 26-15
 entitled Ordinance Approving A Financial Agreement With BH Manzo Boulevard Urban Renewal,
+LLC".
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
 with everyone present in favor, the public hearing portion was closed.
@@ -308,6 +314,7 @@ adopting a redevelopment plan pertaining solely to Project Site within the Runyo
 (hereinafter called the "Manzo Boulevard 1 Redevelopment Plan" or "Plan"), that is located within the
 northwestern section of Runyon Redevelopment Area and illustrated on the Township Tax Map sheet of the
 Township of Old Bridge, inclusive of any and all streets, "paper" streets, private drives, and rights-of-way;
+and
 WHEREAS, the Agency designated BH Manzo Boulevard Urban Renewal, LLC
 redevelopment entity, with the responsibility under the Act to implement the Manzo Boulevard 1
 Redevelopment Plan; and
@@ -517,6 +524,7 @@ SECTION 4. INCONSISTENT ORDINANCES All ordinances or parts of ordinances inconsi
 conflict with this ordinance are hereby repealed to the extent of such inconsistency.
 SECTION 5. PARTIAL INVALIDITY If any section, paragraph, clause or provision of this ordinance shall
 be adjudged invalid, such adjudication shall apply only to the section, paragraph, clause or provision so
+adjudged and the remainder shall be deemed valid and effective.
 SECTION 6. EFFECTIVE DATE
 A.  • Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of
 the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the
@@ -594,7 +602,7 @@ by the Chief Financial Officer and the Mayor of the Township and shall be under 
 and attested by the Township Clerk.  Such officers are hereby authorized to execute and deliver all
 documents necessary or convenient in connection with the issuance, sale and delivery of the Special
 Emergency Notes.
-The Township reasonably expects to commence the purpose described in the
+SECTION 6.  The Township reasonably expects to commence the purpose described in the
 ordinance referred to in Section 1 hereof, and to advance all or a portion of the costs in respect thereof,
 prior to the issuance of Special Emergency Notes hereunder. To the extent such costs are advanced, the
 Township further reasonably expects to reimburse such expenditures from the proceeds of the Special
@@ -631,7 +639,7 @@ Funds #3266 certifying the existence of sufficient appropriation to fund the sai
 to sign the contract documents necessary to effectuate the purchase of the aforesaid basketball
 court improvements at Old Bridge Mannino Park.
 This Resolution is conditioned upon the following:
-Combined Council Meeting June 9, 2026
+Combined Council Meeting June 9, 2026  Page 9 of 30
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8d28044e-5c8d-4826-b101-69e72452f64b/June-9%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=10) (text recognition)
 
@@ -680,6 +688,7 @@ WHEREAS, N.J.S.A.40A: 11-12 permits the purchase of goods and services without a
 bids when purchased under contract for goods or services entered on behalf of the State by the Division of
 Purchase and Property in the Department of the Treasury; and
 WHEREAS, the Township of Old Bridge wishes to upfit five (5) police patrol vehicles with
+appropriate lighting and other equipment; and
 WHEREAS, Elite Vehicle Solutions, having an address at 4168 Dunroamin Road, Wall, New Jersey
 07727, has been awarded New Jersey State Contract #17-Fleet-00749, for purposes of upfitting police
 vehicles with appropriate lighting and other equipment; and
@@ -719,12 +728,13 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $146,114.37 for the 2026 Clean Communities
 Grant and wishes to amend its CY 2026 Budget to include this additional amount as a revenue
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the following insertion of
 an item of revenue in the budget of the year CY 2026:
-2026 Clean Communities Grant
+2026 Clean Communities Grant  $146,114.37
 BE IT FURTHER RESOLVED that a like sum of $146,114.37 be and the same is hereby
 appropriated and is now available as revenue under the caption of:
 2026 Clean Communities Grant  $146,114.37
@@ -787,6 +797,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex and State of New Jersey that the Chief Finance Officer be and they are hereby
 authorized to cancel the checks detailed above; and
 BE IT FURTHER RESOLVED that the funds from the cancelled checks be turned over to the
+Township of Old Bridge.
 ITEMS REMOVED FROM CONSENT AGENDA
 RESOLUTION CALLING UPON THE STATE OF NEW JERSEY, THE NEW JERSEY DEPARTMENT
 OF THE TREASURY, THE NEW JERSEY LEGISLATURE, HEALTHCARE REGULATORS,
@@ -817,6 +828,7 @@ Healthcare Costs Impacting Municipal And School District Budgets" was approved.
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-180
@@ -849,6 +861,7 @@ WHEREAS, local officials are often left with limited control over the underlying
 escalating costs while still being required to maintain essential public services and balanced budgets; and
 WHEREAS, municipalities and boards of education share a common interest in preserving quality
 healthcare coverage while restoring affordability, transparency, accountability, and long-term financial
+sustainability; and
 WHEREAS, for the above reasons, the Mayor and Township Council of the Township of Old Bridge
 are demanding assistance from the State of New Jersey, through its applicable Departments and Divisions,
 along with all appropriate public and private stakeholders, by undertaking a comprehensive review of the
@@ -897,6 +910,7 @@ this resolution reflects the Township's continued opposition for the second time
 Councilman Merwin stated that it was his understanding that the project had already received approvals
 from the Federal Energy Regulatory Commission, the New York Department of Environmental
 Conservation, and the New Jersey Department of Environmental Protection. He added that the only
+remaining authority capable of stopping the project would be the Governor, which could involve significant
 legal costs.
 Council Vice President Dr. Greenberg-Belli asked where New Jersey's natural gas supply currently
 comes from and whether it passes through other states before reaching the state. She questioned why
@@ -916,6 +930,7 @@ On a motion by Councilman DePalma, seconded by Councilman Von Stetten, with ever
 present in favor, Item #C-6, Resolution No. 26-181 entitled, "Resolution Opposing Williams
 Transco's Northeast Supply Enhancement Project (NESE)" was approved.
 Ayes: Council Persons Accettulli, DePalma, Merwin, Razzoli, Von Stetten and Council President
+Sohor
 Nays: Councilman Paskitti
 Abstentions: Council Vice President Dr. Greenberg-Belli
 Absent from Dias: None
@@ -935,6 +950,7 @@ Environmental Protection based upon concerns related to water quality, wetlands 
 species, and other environmental considerations; and
 WHEREAS, although Williams Transco previously allowed its federal authorization for the project
 to expire in 2024, the company subsequently sought and obtained renewed federal approvals to move the
+project forward; and
 WHEREAS, the Township of Old Bridge has opposed and continues to oppose the NESE Project,
 as the environmental, ecological, and community impacts associated with the project have not changed
 and continue to pose substantial risks to the Raritan Bay, marine habitats, fisheries, coastal communities,
@@ -1251,6 +1267,7 @@ project provides important affordable housing credits, it is equally important t
 raised regarding treatment of the residents. He asked if such a provision could be included immediately
 so the issue could be addressed without delaying the project.
 Assistant Township Attorney Ken Lozier responded that while penalties or enforcement provisions related
+to tenant complaints would likely not be acceptable to the developer, adding a clause identifying a
 Council-appointed liaison for complaints could potentially be discussed. He cautioned that delaying
 approval could jeopardize the developer's financing timeline. He stated he could speak with the Township
 Attorney Mark Roselli to explore adding such a sidebar provision without disrupting the financing process.
@@ -1265,9 +1282,11 @@ On a motion by Councilman Paskitti, seconded by Councilman Accettulli, with ever
 in favor, Item #C-13, Resolution No. 26-188 entitled, "Resolution Authorizing The Execution Of A
 Payment In Lieu Of Taxes Agreement Between The Township And Old Bridge Preservation, LLC With
 Respect To The Old Bridge Rotary Senior Housing Development" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-188
@@ -1303,19 +1322,19 @@ in the County of Middlesex, State of New Jersey, as follows:
 The Township Council finds and determines that it is in the best interest of the Township to
 approve the Agreement for Payment in Lieu of Taxes between the Township and Old Bridge
 Preservation, LLC; and
-The Township Council hereby adopts this Resolution pursuant to and in conformity with the
+(2)  The Township Council hereby adopts this Resolution pursuant to and in conformity with the
 HMFA Law, with the intent that the New Jersey Housing and Mortgage Finance Agency rely
 upon the determinations herein in evaluating the Sponsor's financing applications; and
-The Township Council does hereby adopt this Resolution with the further intent and purpose
+(3)  The Township Council does hereby adopt this Resolution with the further intent and purpose
 that from the date of financial closing, the proposed Project, including both the land and
 improvements, shall be exempt from real property taxation as provided in the HMFA Law,
 provided that the Sponsor makes PILOT payments to the Township in the amounts and
 manner set forth in the Agreement attached hereto as Exhibit "A"; and
-The Mayor of the Township of Old Bridge is hereby authorized and directed to execute, on behalf
+(4)  The Mayor of the Township of Old Bridge is hereby authorized and directed to execute, on behalf
 of the Township, the Agreement for Payment in Lieu of Taxes in substantially the form annexed
 hereto as Exhibit "A", which provides for an annual service charge equal to 7.5% of Project
 Revenues; and
-The Township Council acknowledges and agrees that the actual PILOT payments to be made
+(5)  The Township Council acknowledges and agrees that the actual PILOT payments to be made
 by the Sponsor shall be determined pursuant to the executed Agreement.
 This Resolution shall take effect immediately.
 DISCUSSION ITEMS
@@ -1707,6 +1726,7 @@ developments. She also questioned the township's handling of a $4 million emerge
 it should have been anticipated and budgeted as part of a regular cycle. Ms. Hlava emphasized that it is
 the council's responsibility to listen respectfully and stated that comments suggesting residents came for
 no reason or were baited were condescending and insulting. She concluded by urging the council to
+treat community members with respect.
 Ruth, a resident of Old Bridge for 38 years, expressed concern that the township had not publicly
 recognized Pride Month, noting that several neighboring communities had done so. She referenced a
 2022 proclamation by former Mayor Henry acknowledging contributions of the LGBTQ+ community and
@@ -2044,6 +2064,7 @@ Combined Council Meeting June 9, 2026  Page 29 of 30
 ADJOURNMENT
 On a motion by Councilman Accettulli, seconded by Councilman Von Stetten, with everyone present
 in favor, the meeting was adjourned at 11:04 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None

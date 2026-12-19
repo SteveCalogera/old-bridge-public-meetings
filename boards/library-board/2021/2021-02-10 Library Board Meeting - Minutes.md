@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+FEBRUARY 10, 2021
+Present:  Barbara Cannon  President
+Joan George  Vice President
+Maria Nowak  Treasurer
+Zainab Syed  Secretary
+Rocco Celentano  Supt. of Schools' Alternate
 Sam Rizzo  Mayor's Alternate
 Frank Weber  Trustee
 Kevin Borsilli  Trustee
@@ -31,13 +40,19 @@ Motion: made by Maria Nowak, seconded by Zainab Syed to approve the January 13, 
 Regular Board Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan
 George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed and Frank Weber.
 Personnel
-Motion: made by Joan George, seconded by Frank Weber to approve the recall of Library Page
-Jeffrey Sherman, effective February 12, 2021. Vote Yes: Kevin Borsilli, Barbara Cannon,
+More Shed y for Cere ary 12, 202y. Fate Ves: Kevin Bossi, Barbara Library Page
 Rocco Celentano, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed and
 Frank Weber.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Sam Rizzo, seconded by Zainab Syed to approve the recall of Library Page
+Andre Eldred, effective February 11, 2021. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco
+Celentano, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and Zainab Syed. Vote
+No: Frank Weber.
+Dr. George asked the Director to confirm what Andre's schedule would be. Mrs. Cohen stated
+that he is scheduled to work three days per week, but is willing to work more.
+Motion: made by Joan George, seconded by Frank Weber to approve the Ratification of
 Agreement between Old Bridge Township Public Library Board of Trustees and AFSCME
 Council 73 Local 3231-001. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan
 George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed and Frank Weber.
@@ -52,7 +67,7 @@ Old Business
 Virtual Programming Update
 Mrs. Cohen spoke of the Library partnering with the Mosaic Society of Old Bridge, on two
 programs for Black History month, a play reading and discussion on Washington D.C.,
-scheduled for February 20th and 21st  ! These have been posted on the Library's Face Book page.
+scheduled for February 20"h and 21s. These have been posted on the Library's Face Book page.
 Fulltime Librarian, Dena Price has scheduled a virtual "Antiques Roadshow" for March 10th and
 is working on a Zoom program for "Home/Victory Gardening for the spring. Fulltime Librarian,
 Jackie Kulesa is working on monthly "Take Home Activity Kits for Kids", which will contain
@@ -67,12 +82,19 @@ Mrs. Cohen informed the Board that ServPro removed all of the computer items fro
 Laurence Harbor branch and any equipment that could be utilized at the Central Library, has
 been incorporated. Mrs. Cohen stated that the security camera and the Sensource door counter
 are still at the Laurence Harbor Branch. Mrs. Cohen indicated she feels both would be useful at
-2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+the Central Library. She is contacting ServPro to see if they can remove those items. Mrs.
+Cohen advised the board that she has a meeting with AdvantaClean on February 11th at the
+Laurence Harbor branch for an estimate to remove furniture and other fixtures.
+Technology Consultant for Library Needs
+Mr. Borsilli explained that he spoke to a technology firm that is looking at the four quotes that
+the Board had originally received. They are looking at all of the details from each quote, but
+were not given the price. Mr. Borsilli stated that they will determine what they think is
+necessary, what steps should be taken and what the Board could expect as far as fair pricing on
 those recommendations. Mr. Borsilli plans to hear back from the technology firm by tomorrow
-or Friday, February 12"h and anticipates getting the Technology Committee together to review
+or Friday, February 12'h and anticipates getting the Technology Committee together to review
 the firm's results then reach out to one of the firms. Mr. Weber confirmed with the attorney that
 if the amount is under the threshold of $17,500 that it does not need to go out to bid.
 Mr. Borsilli will inform the Board once he has more details, hopefully within the next week.
@@ -107,11 +129,20 @@ be hired and the reopening committee can work with what is in place. Mr. Weber s
 Maintenance Mart contract was extended for last year and he is not aware if the Township
 renewed the contract. Mrs. Cohen spoke with the owner of Maintenance Mart, Joe Moy. He does
 not want to keep a cleaning person onsite for the Library's hours of operation. Mr. Weber
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+suggested the library should look into building their own custodial staff. Mrs. Nowak requested
+that Mrs. Cohen forward the top three resumes to the Personnel Committee for review and they
+should provide a recommendation to the board for hire. Mr. Weber stated that if a custodial
+recommendation is ready by next week, when the technology recommendation is ready, then the
+Board can act on both items then.
+Discussion of Renewals
+Splendor Design Group
 Mrs. Nowak opened the discussion with the renewal of Splendor Design for $975.00 for a 3-
-does not se any updates that may have been made. Mrs. Cohen advised that most updates
+month period. Splendor Design makes updates to the Library website. Mrs. Nowak stated that
+she does not see any updates that may have been made. Mrs. Cohen advised that most updates
 are done behind the scenes. The Library website is hosted by the State Library for free and that
 the Library's website is a word-press website designed by Splendor Design, which requires
 constant plug-ins and updates to the software. Those are handled by Splendor Design who then
@@ -145,6 +176,14 @@ public school students. Mrs. Cannon feels that this service is necessary, especi
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+many are dependent on internet due to the pandemic. Dr. George suggested having a future
+discussion to determine if the service should be expanded and if a fee should be imposed. Mrs.
+Cohen will look into finding usage patterns before the pandemic vs. current usage.
+Amended Bill Listing
+Motion: made by Frank Weber, seconded by Annette Kwiecinski to amend the bill listing to
+include two of the bills previously removed (Splendor Design and Mobile Beacon) to bring the
+February 10, 2021 bill listing to $156,993.38. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco
+Celentano, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed and Frank
 Weber.
 Museum Passes
 Mrs. Cohen stated that the previous Director did not renew any museum passes since museums
@@ -174,6 +213,15 @@ Mrs. Cohen announced that the Library received the state aid check for 2020 yest
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
+Statistics
+Mr. Weber thanked Mrs. Cohen for the statistics she provided. Mr. Weber elaborated on the
+circulation of books and how they impacted the statistics. He stated that in October, 4200 items
+were borrowed from the curbside service, the highest month for circulation since the pandemic.
+He explained that it was due to the start-up of the circulation of books throughout the consortium
+and he was concerned that the Board was not made aware of this by the previous director.
+Another contributing factor to the October surge in circulation was in the months of November
+and December there were only about twenty working days between holidays and closings due to
+staff members testing positive with COVID-19. He feels that Library patrons took out more
 items instead of the steady one or two items, causing the appearance of a surge in circulation
 statistics for October.
 Committee Reports
@@ -199,15 +247,21 @@ Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed and Frank Weber.
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=7) (text recognition)
 
+The board came out of executive session at 9:02 p.m. The following action was taken:
+Motion: made by Frank Weber, seconded by Rocco Celentano to approve the recall of Library
+Assistant, Prudence D'Ambrosio, effective Thursday, February 11, 2021. Vote Yes: Kevin
+Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Annette Kwiecinski, Maria Nowak,
+Sam Rizzo, Zainab Syed and Frank Weber.
+Adjournment
 Motion: made by Frank Weber, seconded by Rocco Celentano to adjourn the meeting at 9:07
 p.m. Vote: All in favor.
 Respectfully submitted,
-Z
 Zainab Syed, Secretary
 Library Board of Trustees
 Date Approved: March 10, 2021
 Transcribed from tape by Irene Maag and Linda Reynolds
 Reviewed by: Nancy Cohen and Zainab Syed
+7
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/aa7a5780-fe9b-4418-b237-12004bd0e02f/02_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=8) (text recognition)
 

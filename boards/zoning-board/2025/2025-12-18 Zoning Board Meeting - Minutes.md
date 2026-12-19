@@ -7,6 +7,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/61c3a113-d107-439b-b184-b0b5e998eefb/2025-12-18-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF OLD
+Planning Department  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_ Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for December 18, 2025, 7:30PM
 Municipal Courtroom
@@ -18,14 +25,14 @@ Board Members: Rosanne Andrews, Louis Izze, Leon Scogno, Carmella Spinelli,
 Patricia Testaverde, Devinder Singh, Dolores Gomez, James Sullivan
 Professionals: Joseph Mackoline, Esquire, Board Attorney; Daniel Holihan, Township Zoning Officer; Maureen
 Porcelli, Board Vice Secretary
-III.  MINUTES
-Minutes of December 04, 2025, Meeting .......  MEMORIALIZED
+m.  MINUTES
+Minutes of December 04, 2025, Meeting.  ..MEMORIALIZED
 Motion to Memorialize:  Leon Scogno
 Second:  Carmella Spinelli
 Ayes:  Leon Scogno, Carmella Spinelli, Patricia Testaverde, Devinder Singh,
 James Sullivan
-Nays:  None
-Abstain:  None
+Nays:
+Abstain:
 Absent:  Rosanne Andrews, Louis Izzo, Dolores Gomez
 IV. SWEARING IN OF PROFESSIONALS
 #27-2023Z  Vision Old Bridge, LLC  Bifurcated "D" Variance
@@ -43,6 +50,15 @@ December 18, 2025
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/61c3a113-d107-439b-b184-b0b5e998eefb/2025-12-18-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+#33-2024Z  Community Bible Fellowship Church  Major Preliminary and Final Site Plan with "C"
+Zone: TCD R40 (Town Center Design)  and "D" Variances
+Block: 14263 Lot: 9.12  Certified Complete: 03/21/2025
+442 Cottrell Rd., Old Bridge  Expiration Date: 12/31/2025
+House of Worship  ADJOURNED*
+(Peter H. Klouser, Esquire)
+The Applicant proposes to demolish the existing structures on the property and construct a House of
+Worship.
+*This application has adjourned to the public hearing on February 19, 2026, with further notice.
 #33-2025Z  Brad Nickles  "C" Variance
 Zone: R-6 (Medium High Density  Certified Complete: 08/15/2025
 Residential)  Expiration Date: 12/31/2025
@@ -73,19 +89,27 @@ Zone: R-12 (Medium Density Residential)  Certified Complete: 10/17/2025
 Block: 16003 Lot: 19  Expiration Date: 02/14/2026
 38 Mariposa Place, Old Bridge  APPROVED*
 Driveway & Pool house
-The Applicant proposes to legitimize the construction of a 12'x15' pool house and a 25'x25' driveway that
+The Applicant proposes to legitimize the construction of a 12'x15' pool house and a 25'×25' driveway that
 were constructed by the previous owner without permits.
-The application summarized the application explaining that they are seeking to legitimize a pool house and
-widened driveway constructed by the previous owner without permits. The variance and design waiver are
+reapplication ay consted they the can us baner that yar sekin vailage it design houser are
 Old Bridge Township Zoning Board Meeting Minutes  Page 2 of 4
 December 18, 2025
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/61c3a113-d107-439b-b184-b0b5e998eefb/2025-12-18-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-Nays:  None
-Abstain:  None
+required due to insufficient setbacks. Township officials confirmed the applicant's lack of responsibility
+for the unpermitted work and recognized the applicant's cooperation. The board clarified HOA involvement
+and confirmed receipt of a letter of no interest from the applicant's HOA. A public portion was opened,
+there were no public comments or oppositions, and the public portion was closed.
+*This application was heard and approved by the following roll call vote:
+Motion to Approve:  Patricia Testaverde
+Second:  Carmella Spinelli
+Ayes:  Leon Scogno, Carmella Spinelli, Patricia Testaverde, Devinder Singh,
+James Sullivan
+Nays:
+Abstain:
 Absent:  Rosanne Andrews, Louis Izzo, Dolores Gomez
-#44-2025Z  Melissa Martin  «C" Variance
+#44-2025Z  Melissa Martin  "C" Variance
 Zone: R-5 (Medium High Density  Certified Complete: 10/17/2025
 Residential)  Expiration Date: 02/14/2026
 Block: 1080 Lot: 107.11  APPROVED*
@@ -103,8 +127,8 @@ Motion to Approve:  Leon Scogno
 Second:  Devinder Singh
 Ayes:  Leon Scogno, Carmella Spinelli, Patricia Testaverde, Devinder Singh,
 James Sullivan
-Nays:  None
-Abstain:  None
+Nays:
+Abstain:
 Absent:  Rosanne Andrews, Louis Izzo, Dolores Gomez
 VII.  GENERAL PUBLIC COMMENTS
 There were no public comments.
@@ -115,5 +139,8 @@ December 18, 2025
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/61c3a113-d107-439b-b184-b0b5e998eefb/2025-12-18-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+2 saull:
+Maureen A. Porcelli
+Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Meeting Minutes  Page 4 of 4
 December 18, 2025

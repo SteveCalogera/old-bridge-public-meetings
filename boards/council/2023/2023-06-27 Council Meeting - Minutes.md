@@ -36,6 +36,7 @@ President Sohor stated that the brief recess was necessary because the Township 
 minutes late
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with everyone
 present in favor, re-entered open session at 6:11 pm.
+LIQUOR LICENSES
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Garcia with everyone
 present in favor, Resolution No. 23-161 Granting Application For Plenary Retail Consumption License
 Renewal For Route 35 Associates License Number 1209-33-035-008 For The 2023-2024 License Term With
@@ -47,6 +48,7 @@ Council President Sohor opened the meeting to public comment on the License Rene
 Seeing no hands, Council President Sohor closed the meeting to public.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-161
+RESOLUTION GRANTING APPLICATION FOR PLENARY RETAIL CONSUMPTION LICENSE RENEWAL
 FOR ROUTE 35 ASSOCIATES LICENSE NUMBER 1209-33-035-008 FOR THE 2023-2024 LICENSE TERM
 WITH CONDITIONS
 WHEREAS, the applicant listed below has applied to the Township of Old Bridge, in the County of
@@ -79,6 +81,7 @@ Renewal For Sideline Lounge, Inc. Club 516 License Number 1209-33-004-002 For Th
 Term With Conditions In The Township Of Old Bridge was approved.
 Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Greenberg-Belli, Paskitti, Walker and President
+Sohor.
 Nays: None
 Abstentions:
 Absent from Dias:
@@ -125,7 +128,7 @@ WHEREAS, the applicants listed below have applied to the Township of Old bridge,
 Middlesex and State of New Jersey for the renewal of their Plenary Retail Consumption License for the 2023-24
 license period (July 1, 2023 -June 30, 2024); and
 WHEREAS, they have complied with the rules governing the renewal of Alcoholic Beverage
-Consumption License, paid the fee and no objections have been received to the renewal of the license.
+Consumption License, paid the fee and no objections have been received to the renewal of the license.  NOW,
 THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge be and is hereby
 authorized to issue the applicant a renewal of their Plenary Consumption License for the 2022-23 license period
 (July 1, 2022-June 30, 2023) as listed below.

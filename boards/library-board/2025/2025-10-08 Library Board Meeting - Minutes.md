@@ -6,7 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8c570e4-f813-464d-910e-855c27d7bf29/10_8_2025_LIBRARY_BOARD_MINUTES.pdf?disposition=inline#page=1) (text recognition)
 
-rranK WeDer  Trustee
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+OCTOBER 8, 2025
+Present:  Sara Marino  President
+Rosemarie Rivoli  Secretary
+Joan George  Trustee
+Gina Talamo  Trustee
+Frank Weber  Trustee
 Martha Tropeano  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
 Christopher Parton  Attorney
@@ -32,11 +40,18 @@ period of October 9, 2025 and pending resolution of criminal proceedings. Vote Y
 Celentano, Sara Marino, Rosemarie Rivoli, Martha Tropeano, Frank Weber, Joan George and Gina
 Talamo
 Regular Minutes
-star: mard by lang True. steres: by sera Maniano, Sara vatio, Rosemarie, 2025,
+Motion: made by Martha Tropeano, seconded by Sara Marino, to approve the September 10, 2025
+Regular Board Meeting Minutes. Vote Yes: Rocco Celentano, Sara Marino, Rosemarie Rivoli,
 Martha Tropeano and Frank Weber Abstained: Joan George and Gina Talamo
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8c570e4-f813-464d-910e-855c27d7bf29/10_8_2025_LIBRARY_BOARD_MINUTES.pdf?disposition=inline#page=2) (text recognition)
 
+Executive Minutes
+Motion: made by Martha Tropeano, seconded by Sara Marino, to approve the September
+10, 2025 Executive Session Minutes. Vote Yes: Rocco Celentano, Sara Marino, Rosemarie
+Rivoli, Martha Tropeano and Frank Weber Abstained: Joan George and Gina Talamo
+Personnel
+Motion: made by Martha Tropeano, seconded by Gina Talamo to accept the resignation of Library
 Assistant (Circulation) Ariana Janus, effective October 14, 2025. Vote Yes: Rocco Celentano,
 Sara Marino, Rosemarie Rivoli, Martha Tropeano, Frank Weber, Joan George and Gina Talamo
 Motion: made by Sara Marino, seconded by Rocco Celentano to approve the appointment of Per
@@ -67,6 +82,12 @@ Renovation/Server Closet Construction with Magic Touch Construction in the amoun
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8c570e4-f813-464d-910e-855c27d7bf29/10_8_2025_LIBRARY_BOARD_MINUTES.pdf?disposition=inline#page=3) (text recognition)
 
+$524,036.50. Vote Yes: Martha Tropeano, Rocco Celentano, Sara Marino, Rosemarie Rivoli and
+Gina Talamo Vote No: Joan George and Frank Weber
+Mrs. Talamo asked if the plumbing issues are included with the bathroom renovation. Ms. Jenkin
+confirmed plumbing is included
+New Business
+Boilers
 The new HVAC company has been rectifying most of the Library's air balancing issues. Ms.
 Jenkin reported Unitemp will also be handling the Metasys System.
 Ms. Jenkin reported all three overflow valves need replacement. Two of the boilers are original to
@@ -96,6 +117,12 @@ again.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8c570e4-f813-464d-910e-855c27d7bf29/10_8_2025_LIBRARY_BOARD_MINUTES.pdf?disposition=inline#page=4) (text recognition)
 
+Fire Drill
+Ms. Jenkin reported she will be scheduling the annual fire drill.
+Baker and Taylor
+Ms. Jenkin reported the Library's major book supplier Baker & Taylor has gone under. Ms. Jenkin
+reported all libraries are scrambling to find another provider. Ms. Jenkin stated she is asking staff
+to bulk up on the Library's eBooks. Ms. Jenkin explained how this change impacts staff.
 Chilton's Database
 Ms. Jenkin asked the Board for their opinion on subscribing to the Chilton's Database. Ms. Jenkin
 stated the database cost $5,500 and gives access to all Chilton manuals. Ms. Jenkin would like to
@@ -118,11 +145,17 @@ alerted of a Library closing.
 Banned Books
 Ms. Talamo indicated she received phone calls from parents regarding the Newsletter and Banned
 Books. Ms. Talamo asked for clarification on Banned Books. Ms. Jenkin explained Banned Books
-are books that were most challenged across the country at any given year. Ms. Jenkin stated every  ost challenged across
+are books that were most challenged across the country at any given year. Ms. Jenkin stated every
 Library throughout the State is celebrating Banned Books week.
+4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8c570e4-f813-464d-910e-855c27d7bf29/10_8_2025_LIBRARY_BOARD_MINUTES.pdf?disposition=inline#page=5) (text recognition)
 
+Committee Reports
+Buildings & Grounds
+No report.
+Finance
+No report.
 Outreach/Marketing
 Ms. Rivoli reported she had a discussion with Mayor Walker regarding a vacant building on
 Marlboro Road and the possibility of it housing a library branch. Ms. Rivoli stated the building is
@@ -137,7 +170,7 @@ Adjournment
 Motion: made by Rosemarie Rivoli, seconded by Sara Marino to adjourn the meeting at 8:47 p.m.
 All in favor.
 Respectfully submitted,
-Kosemane Kindl
+Rosemari Kind
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: November 12, 2025

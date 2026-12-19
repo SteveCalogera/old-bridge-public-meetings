@@ -22,6 +22,7 @@ Roll call by Ms. Hutchinson showed the following answering present: Councilmembe
 Desai, Garcia, Greenberg-Belli, Murphy, Paskitti, Walker and President Sohor.
 Acting Business Administrator, Nicole Shapiro
 Absent: Himanshu Shah
+PRESENTATIONS
 Recognition for Jr. Knights Hockey
 Mayor Owen Henry recognized the Old Bridge 14U Jr. Knights Hockey Team for their accomplishments this
 Declaring April Autism Awareness Month
@@ -61,15 +62,15 @@ members present voting in the affirmative the following member is being appointe
 Unexpired
 Expiration Position  Appointed By
 Housing
-5 Year  4/15/22 5/31/26
+5 Year  4/15/22 5/31/26  Township Council
 Authority
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be and are
 hereby made and the composition of the board is as follows:
 Unexpired
-Board  Term  Appt
+Board  Term  Appt  Position  Appointed By
 Term of
-Housing
-5 Year  1/1/21
+Housing  Township
+5 Year  1/1/21  Susan McCann
 Authority
 Housing
 5 Year  1/1/21  5/31/2026  Mayor  Ramon A Paulino
@@ -190,7 +191,7 @@ Business Administrator after preaudit and control by the Director of Finance and
 committee be hereby approved and filed as necessary.
 April 26, 2022  Accounts Payable  $23,660,604.80
 April 14, 2022  1,057,745.47
-April 14, 2022  Payroll OT
+April 14, 2022  Payroll OT  34,996.80
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND READING
 On a motion by Council Person Walker, seconded by Council Person DePalma, with everyone present in
 favor, the amendments to Ordinance 2022-09 were approved.
@@ -366,6 +367,7 @@ for the Police and contractors.
 Council President Sohor also thanked everyone for all their time spent on Ordinance 22.12
 On a motion by Council Person DePalma, seconded by Council Person Walker, with everyone present in
 favor, Ordinance 2022-12 was adopted and approved on second reading.
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
 and Council President Sohor
 Nays: Council Person Desai
@@ -451,6 +453,7 @@ FOR CONTRACT #2020-68 WITH TRI FORM CONSTRUCTION, INC. FOR  PATIENT RENOVATDKE A
 BUILDING DEPARTMENT RENOVATIONS AND HVAC PATHOGEN CONTROLS
 WHEREAS, the Township Council of the Township of Old Bridge previously authorized Contract #2020-
 68 to Tri-Form Construction for the Building Department renovations and HVAC pathogen controls the Township
+of Old Bridge; and
 WHEREAS, USA Architects has provided a change order for a reduction based on the final costs and
 allowances for Tri Form Construction, Inc. in the amount of $3,558.64; and
 WHEREAS, the Township Engineer has reviewed the quote from Tri-Form Construction, Inc. and USA
@@ -521,6 +524,7 @@ CHANGE ORDER #1  $<41,105.00>
 TOTAL AMOUNT  $429,895.00
 BE IT FURTHER RESOLVED that the Mayor and Clerk of the Township of Old Bridge are hereby
 authorized to execute such written contract documents as may be approved or necessary in form by the Township
+Attorney.
 TOWNSHIP OF OLD BRIDGE
 CHANGE ORDER
 CHANGE ORDER NO. One (1)FINAL  DATE: April 20, 2022
@@ -556,7 +560,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 of Middlesex, State of New Jersey that Final Change Order #1 for Contract #2020-44 to MECO, Inc. is hereby
 authorized as set forth in the attached Change Order.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order is as follows:
-ORIGINAL CONTRACT
+ORIGINAL CONTRACT  .... $1,326.889.60
 CHANGE ORDER #1  - $ <14,897.00>
 TOTAL AMOUNT  $1,311,992.60
 BE IT FURTHER RESOLVED that the Mayor and Clerk of the Township of Old Bridge are hereby
@@ -567,7 +571,7 @@ CHANGE ORDER
 CHANGE ORDER NO. One (1) FINAL  DATE: April 19, 2022
 CONTRACT: #2020-44
 CONTRACTOR: MECO, Inc.
-Gentleman: In accordance with the specification for the above Contract, you are hereby advised
+Gentleman: In accordance with the specification for the above Contract, you are hereby advised  of the following
 changes in contract quantities; or in the case of supplementary work, agree to its performance at the prices state.
 Location of Proposed Change: Decrease in amount of original contract.
 Nature and Reason of Change: This change order reflects adjustments to contract quantities to successfully complete
@@ -594,7 +598,7 @@ WHEREAS, the original Performance Guarantee was posted as follows:
 Bonded site improvements:
 90% Performance Bond  $4,654.80 (LOC #1867 Amboy Bank)
 10 % Cash Deposit  $ 517.20
-$5,172.00
+Total  $5,172.00
 WHEREAS, the Applicant made a prior request for release on December 14, 2015, but failed to attend
 the hearing and further action was taken; and
 WHEREAS, based on the above, the Engineering Department recommends that the White Oak Lane LLC
@@ -750,6 +754,8 @@ language required by law
 C.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201,
 or otherwise complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION 22-116
 RESOLUTION OF THE TOWNSHIP OF OLD BRIDGE, COUNTY OF MIDDLESEX, STATE OF NEW JERSEY
 APPROVING A PERSON-TO-PERSON LIQUOR LICENSE TRANSFER LIQUOR LICENSE # 1209-33-022-
 007 FROM RUBY TUESDAY OPERATIONS LLC TO RUBY TUESDAY INC., DEBTOR IN POSSESSION
@@ -865,8 +871,11 @@ documents incidental thereto.
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with everyone
 present in favor, the separated item #C-9 was moved for approval
 Council Person DePalma stated that anyone who is a 100 percent disabled Veteran to please utilize this program
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
 and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-113
@@ -880,6 +889,7 @@ date of same, and
 WHEREAS, copy of said declaration is filed with the Tax Assessor.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge that the Tax
 Collector is hereby authorized to cancel and refund taxes as detailed below:
+Cancelled
 Benjamin Franklin Zimmerman
 300 Herbert Ave
 100% Disabled Veteran
@@ -912,8 +922,10 @@ REPORT OF THE ADMINISTRATOR - Nicole Shapiro, Acting Business Administrator
 April 26,2022, Council Combined Meeting  Page 13 of 14
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Murphy the report of
 the administrator was accepted
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Nays:
 Abstentions:
 1. SECOND QUARTER TAX PAYMENTS
 The Township Division of Tax Collection will be open Monday through Friday, between the hours of 8:00am and
@@ -921,6 +933,7 @@ The Township Division of Tax Collection will be open Monday through Friday, betw
 Saturday, May 7th, and between 8:00am and 7:00pm on Tuesday, May 10m. May 10h is the last day to pay taxes
 without interest or penalties. Payments received after this date will accrue interest back to the statutory due date
 of May 1s. For additional information, residents should contact the Division of Tax Collection at 732-721-5600
+x2999.
 2. SPRING VALLEY ROAD CULVERT EXTENSION
 On April 13th at 11:30 am, eleven (11) bids were received, opened, and read in public for the Spring Valley Road
 Culvert Improvements, Contract #2022-38. Construction includes widening of a section of Spring Valley Road to
@@ -936,7 +949,7 @@ The Public Information Center (PIC) Meeting No. 2 Presentation recording and sli
 selecting "Get Involved" from the main menu on the Bridge Study Website: www.cr516bridgeoverlakelefferts.com
 Other Bridge Study information and documents are available to view on the project website. Written comments
 on the conceptual alternatives and the recommended PPA will be accepted through close of the public comment
-which ends on Friday, April 29th Comments and questions
+which ends on Friday, April 29th Comments and questions  may  be submitted by email to
 cr516bridgeoverlakelefferts@gmail.com or by fax at 732-745-8858 or 732-431-7765.
 4. 2022 CDBG ANNUAL ACTION PLAN
 The Township of Old Bridge has prepared a Draft 2022 Annual Action Plan for CDBG Programs in accordance with
@@ -951,6 +964,7 @@ comments via email to NShapiro@oldbridge.com.
 The Old Bridge Township Parks and Recreation Department is seeking camp staff for our three summer camp
 programs that include Half Day, Full Day and Camp Robin. Please apply on the Township website at
 oldbridge com/recreation. Should you have any questions please contact the Parks and Recreation office at
+x4999.
 6. EARTH DAY CLEAN UP
 Volunteers from the Silver Linings Center did a great job cleaning up Veterans Park in honor of Earth Day on
 Friday, April 22nd. Any non-profit organizations who are interested in participating in Mayor Henry's Clean Team
@@ -962,18 +976,22 @@ Recycling@OldBridge.com
 Council Person DePalma mentioned the Medication Take Back happening this weekend at the Municipal Center
 and for those who have expired medication or medication you're not going to use there is a drop box in the
 Municipal Building. There is an event this weekend Saturday from 10am to 2pm at the Recreation Building.
+PUBLIC COMMENTS
 Mary Justy, 27 Pomona Boulevard, stated that she lives near the lake and that the tidiness in that area needs to
+be addressed.
 Nina Jochnowitz, West Greystone Road, thanked Kasey, Director of Public Works and his team who helped clear
 out garbage and debris on West Greystone Road
 Patricia Testaverde stated that she was unhappy with the conduct at the last Township Council meeting. Ms
 Testeverti is unhappy with a certain Council Person who votes to sell property for a warehouse while on the Board
 of Education and is now in disagreement of the building of the warehouse.
-Ms. DeCaro discussed the Board of Education's involvement regarding the sale of school
+COUNCILMEMBER COMMENTS
+Ms. DeCaro  Ms. DeCaro discussed the Board of Education's involvement regarding the sale of school
 owned property for the building of warehouses. Ms. DeCaro stated that on April 7, 2022
 she went to a Tricky Tray to help raise money for high school scholarships. Ms. DeCaro
 wanted to recognize the Old Bridge Indoor Percussion for winning the silver in the
 Nationals in Ohio. Ms. DeCaro wanted to thank Mr. Shan, Business Administrator and
 Mr. Roselli, Township Attorney and Kathryn Hutchinson, Township Clerk for being sc
+welcoming.
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/caefb268-34f8-4971-a730-49c757840457/Minutes_April_26__2022.pdf?disposition=inline#page=14) (text recognition)
 
@@ -1017,6 +1035,7 @@ Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murph
 Council President Sohor
 Nays: None
 Abstentions: None
+Mack
 Mary R. Sohor, President
 the unt chinen
 Approved July 12, 2022

@@ -54,7 +54,11 @@ financial standing. He further stated that the township surplus and fund balance
 rating agencies view of the townships' position favorable. In closing, he added that there were no comments
 or formal recommendations.
 APPROVAL OF MINUTES
+On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma, with
+everyone present in favor, Resolution Approving Regular Combined Council Meeting Minutes of
+January 1, 2024, February 6, 2024, April 9, 2024, May 14, 2024, June 11, 2024, June 25, 2024, and
 July 9, 2024, were approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -154,6 +158,9 @@ B. Purpose. The purpose of this zone is to permit inclusionary development conta
 mix of townhouse, stacked townhouse, quadraplex, and multifamily dwellings within the
 AE-1_District, which is part of an approved General Development Plan (GDP), Oaks at
 Glenwood, and the Township's second round affordable housing obligation'. The AF-1
+District only addresses the residential component of the approved GDP. This zone
+contains approximately 237 acres of land located to the west of New Jersey State
+Highway (NJSH) Route 9. The inclusionary development will consist of 1,056 dwellings,
 of which 918 dwellings will be market-rate family rental units and 138 dwellings will be
 affordable family rentals. Thirteen percent of the affordable units will be very-low- income
 affordable units.
@@ -184,7 +191,7 @@ housing units shall comply with the affordable housing requlations set forth in 
 Land Development Ordinance, provided they do not conflict with any provisions of this
 ordinance.
 E.  Permitted accessory uses in accordance with Chapter 250 Land Development Ordinance:
-Refuse and recycling enclosures:
+(1)  Refuse and recycling enclosures:
 (2)  Recreational facility:
 (3)  Other recreational amenities such as, basketball courts, tot lots, dog run and
 play area and similar uses intended to be used by the residents of the entire
@@ -329,6 +336,7 @@ be suitably screened.
 permitted by 6 250-58,6 G(3)x above, and around the recreational amenities.
 detention basins, or otherwise required for safety or by other governmental
 approvals,
+(5)
 Pall Paties shall not project further than 10 feet from the rear building wall in any
 dwelling unit.
 (b)  Patios shall be limited to grade level hardscaping including but not limited
@@ -357,7 +365,7 @@ public street when the building does not face such street.
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/80a873f1-56d6-4e5e-a2a9-5442d953f761/August_13__2024_Signed_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
 development that abuts non-residential uses or zone.
-Inclusionary Housing requirements
+(2)  Inclusionary Housing requirements
 (a)  There shall be a total of 1,056 rental units, of which no more than 918 shall
 be market-rate family dwelling units and at least 138 dwelling units shall be
 affordable to very-low, low and moderate-income households.
@@ -383,7 +391,8 @@ successor requlations or laws.
 At the main entrance to the development, one freestanding sign, which
 may state th  e name of the development, and the street address, Such a
 sion shall not exceed 60 feet in area and six (6) feet in height.
-(b)
+(b)  At each entrance, other than the main entrance, one freestanding sign,
+which mav state the name of the development, and the street address.
 height.
 (c)  At the sales or rental office of the development. one freestanding sign.
 which may be externally illuminated, advertising the office, Such a sign
@@ -421,12 +430,12 @@ along both sides of the street
 exception of: (1) the dimensional standards for 90-degree stall angles under
 §250-77(A)(1)(a): (2) the island parking lengths under 6250-77(A)(1)(f): and (3)
 the loading requirements under 6250-77(B).
-Parking facilities may be located in any vard space including the front vard but
+(0)  Parking facilities may be located in any vard space including the front vard but
 shall not be closer than ten (10) feet from the property line.
-Parking. Parking shall be in compliance with the Residential Site Improvement
+(c)  Parking. Parking shall be in compliance with the Residential Site Improvement
 Standards (RSIS).
 (5)  Architectural treatment.
-The principal building facades shall consist of any combination of brick,
+(a)  The principal building facades shall consist of any combination of brick,
 finished masonry, stone, Hardie® Plank or similar material, wood, and vinyl
 approved by the Planning Office.
 
@@ -709,6 +718,9 @@ WQMP rules at N.J.A.C. 7:15-3.5 as the method of incorporating unplanned facilit
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/80a873f1-56d6-4e5e-a2a9-5442d953f761/August_13__2024_Signed_Minutes.pdf?disposition=inline#page=11) (text recognition)
 
+WHEREAS, the Township Council has reviewed the request and believes it is in conformance
+with local zoning and master planning and that it is in the best interest of the Township of Old Bridge to
+recommend approval of this property for placement into the Lower Raritan-Middlesex County Water
 Quality Management Plan;
 NOW, THEREFORE, BE IT RESOLVED on this 13th day of August 2024, by the Township Council of
 the Township of Old Bridge that:
@@ -765,6 +777,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $158,318.73 for the 2024 Clean Communities
 Grant and wishes to amend its CY 2024 Budget to include this additional amount as a revenue.
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
@@ -773,6 +786,7 @@ an item of revenue in the budget of the year CY 2024:
 2024 Clean Communities Grant  $158,318.73
 BE IT FURTHER RESOLVED that a like sum of $158,318.73 be and the same is hereby
 appropriated and is now available as revenue under the caption of:
+Page 1 of 25
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/80a873f1-56d6-4e5e-a2a9-5442d953f761/August_13__2024_Signed_Minutes.pdf?disposition=inline#page=12) (text recognition)
 
@@ -890,8 +904,9 @@ WHEREAS, the Township Engineering office solicited a request for proposals "RFP"
 to three previously approved firms under the Fair and Open Process for the year 2024; and
 WHEREAS, through the Fair and Open Process a review of the two proposals that were received
 are qualify proposals from the following two firms;
-Settembrino Architects
-no response
+Settembrino Architects  $19,000.00
+El Associates  $29,600.00
+3. USA Architects  no response
 WHEREAS, Township Engineer Nicole S Shapiro, has reviewed the proposals and issued a memo
 dated August 2, 2024, recommending the contract be awarded to Settembrino Architects for the DPW
 project under Contract #2024-02PS in an amount not to exceed $19,000.00; and
@@ -1007,6 +1022,7 @@ WHEREAS, there is a need to provide recreation and leisure services for individu
 WHEREAS, the Recreational Opportunities for Individuals with Disabilities (ROID) Grant supports
 projects that will provide these services to people with disabilities in our community by offering the ROID
 WHEREAS, the Old Bridge Department of Recreation wishes to provide individuals with
+disabilities the services being offered under this grant program; and
 WHEREAS, the Township of Old Bridge desires to submit a grant application to the Department
 of Community Affairs on behalf of the Old Bridge Department of Recreation for the FY2025 Recreational
 Opportunities for Individuals with Disabilities Grant Program in an amount not to exceed $20,000.00
@@ -1026,6 +1042,8 @@ BE IT FURTHER RESOLVED that the Council President and Clerk are hereby authorize
 the grant agreement on behalf of the Township of Old Bridge and that their signature constitutes
 acceptance of the terms and conditions of the grant agreement and approves the execution of the grant
 agreement.
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 24-207
 RESOLUTION BY COUNCIL AUTHORIZING THE CANCELLATION AND REFUND OF REAL ESTATE
 TAXES FOR THE YEAR 2023, 2024, & 2025 FOR A 100% DISABLED VETERAN(S)
 WHEREAS, N.J.S.A.54:4-3.32 ET SEQ. authorizes an exemption from local property taxation the
@@ -1035,8 +1053,10 @@ WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
 Billing to be
+Block Lot Qual
 1070  111
-Edward Lesoine  2024
+$ 2,978.25
+Edward Lesoine  2024  $ 2,903.04
 2025  $ 1,962.19
 13003.12 48  2024  $6,936.99  $4,193.23
 Thomas Fischer  2025  $5,267.89
@@ -1190,6 +1210,7 @@ express or implied warranties; and
 WHEREAS, the list of equipment is attached hereto as Schedule A and incorporated herein; and
 WHEREAS, advertisement of the online sale of surplus equipment and vehicles will be published
 in the local approved official newspaper not less than seven (7) days prior to the auction date of August 26,
+2024; and
 WHEREAS, publication of the auction will be made by the Municipal Clerk of the Township of Old
 Bridge on August 14, 2024 for the August 26, 2024 through August 30, 2024 auction.
 NOW, THEREFORE, BE IT RESOLVED, by the Township Council of the Township of Old Bridge,
@@ -1224,8 +1245,10 @@ SRW with plow assembly and upgrades for Department of Public Works, Township of 
 Bridge in accordance with the bid quotation received from All American Ford of Paramus
 having an address of 375 Route 17 South, Paramus, New Jersey 07652, pursuant to State Co-
 Op #65MCESCCPS, Contract Bid # ESCNJ 23/24-11in the amount not to exceed $64,927.00
+(Capital).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds # 3080 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -1271,7 +1294,7 @@ item of revenue in the budget of the year CY 2024:
 2024 Recycling Enhancement Grant
 BE IT FURTHER RESOLVED that a like sum of $10,000.00 be and the same is hereby
 appropriated and is now available as revenue under the caption of:
-2024 Recycling Enhancement Grant
+2024 Recycling Enhancement Grant  $10,000.00
 BE IT FURTHER RESOLVED that the Director of Finance forward a certified copy of this
 resolution electronically to the Director of Local Government Services.
 TOWNSHIP OF OLD BRIDGE
@@ -1665,6 +1688,7 @@ that each and every minority should be respected. He expressed
 disappointment that he was not permitted to raise the flag of India on the
 flagpole at Town Hall and stated that he rented a portable flagpole to raise the
 flag, and mentioned he may look for an alternate venue to raise the flag in the
+future.
 Mr. Garcia  Councilman Garcia extended condolences to Frank Stefanelli's family. He
 welcomed the two new officers and stated that he hopes they have long and
 safe careers. He also said he looks forward to seeing everyone at National

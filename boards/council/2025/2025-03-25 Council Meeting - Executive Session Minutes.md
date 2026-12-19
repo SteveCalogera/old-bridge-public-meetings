@@ -15,6 +15,8 @@ On motion by Councilman Murphy, seconded by Councilman Paskitti, with everyone p
 favor, the resolution to adjourn and enter Executive Session at 8:05pm was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Murphy, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-115

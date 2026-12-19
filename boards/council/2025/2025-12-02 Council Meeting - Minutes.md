@@ -157,12 +157,13 @@ WHEREAS, the finance committee of the Township Council are satisfied that with r
 bill listing detailed below, there is a corresponding detailed bill or voucher supporting each payment and
 confirmation that goods or services have been received or rendered; and
 WHEREAS, the Township Council therefore desires to approve payment of the bills, claims and
+statements of the Township of Old Bridge as stated herein.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Type
+Type  Amount
 12/02/2025  Accounts Payable  $2,153,192.07
 11/21/2025  Payroll  $1,231,894.12
 11/21/2025  Payroll Overtime
@@ -175,6 +176,7 @@ Day-Care Program" was approved.
 Ayes: Council Persons Accettulli, DePalma, Desai, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Public Hearing Set For December 16, 2025.
 TOWNSHIP OF OLD BRIDGE
@@ -209,10 +211,10 @@ B.  Before School (Program "B"), per child, per month:
 (3) One to three days per week: $320
 C.  Combination Before and After School (Program "C"), per child, per month:
 2025/2026
-(1) Five days per week:
-(2) Four days per week:
+(1) Five days per week:  $450
+(2) Four days per week:  $420
 (3) One to three days per week: $400
-No changes
+D-F.  No changes
 SECTION 3.  INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are hereby
 repealed to the extent of such inconsistency.
@@ -271,6 +273,7 @@ Grant and wishes to amend its CY 2025 Budget to include this additional amount a
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2025 in the sum of $15,000.00 which is now available as a revenue
+from:
 FY 2026 Pedestrian Safety Grant
 BE IT FURTHER RESOLVED that a like sum of $15,000.00 be and the same is hereby
 appropriated under the caption of:
@@ -286,6 +289,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $54,997.14 for the National Opioid Settlement
 and wishes to amend its CY 2025 Budget to include this additional amount as a revenue
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
@@ -306,6 +310,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $7,000.00 for the 2025 Drive Sober or Get Pulled
 Over Year End Holiday Crackdown Grant and wishes to amend its CY 2025 Budget to include this additional
 amount as a revenue.
@@ -355,6 +360,7 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-290
 RESOLUTION AUTHORIZING AN EXTENSION OF CONTRACT #2024-59 AWARDED TO
 MOOSEWOOD TREE SERVICE FOR SNOW REMOVAL SERVICES ON TOWNSHIP ROADWAYS
+FOR ZONES 2A & 2B
 WHEREAS, the Township of Old Bridge previously awarded contract #2024-59 to Moosewood
 Tree Service for snow removal in Zones 2A & 2B of Township roadways as designated within the Township;
 WHEREAS, the bid specifications for Contract #2024-59 authorized the Township to extend the
@@ -509,6 +515,9 @@ Township of Old Bridge; and
 WHEREAS, pursuant to the terms of the Contract executed by Discover Construction LLC, the fee
 to be paid for services rendered by the Contractor not to exceed $146,678.18 based on the services
 specified in Discover Construction LLC proposal; and
+WHEREAS, Township Engineer, Nicole S. Shapiro, P.E., P.P., C.M.E., by way of request dated
+November 24, 2025, has requested Final Change Order #1 decrease the amount of the Contract by
+$40,221.48 thereby decreasing the amount of the original contract by approximately 27.42% for a total
 contract amount of $106,456.70; and
 WHEREAS, Change Order #1 (Final) reflects adjustments to actual as-built final quantities required
 during the project; and
@@ -533,6 +542,7 @@ CONTRACT: #2025-54
 CONTRACTOR: DISCOVER CONSTRUCTION LLC.
 Gentleman:  In accordance with the specification for the above Contract, you are hereby advised of the following
 changes in contract quantities; or in the case of supplementary work, agree to its performance at
+the prices stated
 Location of Proposed Change: Decrease in amount of original contract.
 Nature and Reason of Change: This change order reflects adjustments to actual contract items based on as built
 quantities for the project.
@@ -596,6 +606,7 @@ to our food bank clients. 120 clients received groceries and everything they nee
 Thanksgiving meal. We would like to thank Kristin Agunbiade, Food Bank Manager, Leah Marke,
 Food Bank Coordinator, Parks staff, and all of our Food Bank volunteers for their hard work that day
 as well as for their continuous, year-round efforts to make sure that our food bank is stocked and that
+our residents in needs do not go hungry.
 We would also like to thank all of our community partners - our schools, businesses, private
 residents, and our very own PBA and SOA - for their support and generous donations not only during
 the holidays, but all year long. We are thankful for each and every one of you!

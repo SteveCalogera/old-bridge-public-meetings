@@ -24,6 +24,7 @@ posted in public places. Next open public meeting of the Council will be held on
 Roll call showed the following answering present: Council Persons Accettulli, DePalma, Desai,
 Merwin, Paskitti, Razzoli, Von Stetten, Council Vice President Dr. Greenberg-Belli and Council
 President Sohor
+Absent: none
 PROCLAMATIONS/PRESENTATIONS
 Auxiliary Officers James Doran And Peter Cartwright Retirement And Years Of Service
 Chief Montagna recognized two auxiliary officers, Peter Cartwright and James Durant for their service to
@@ -109,6 +110,7 @@ with everyone present in favor, Resolution Approving A Person To Person, Plenary
 Consumption, Liquor License Number 1209-33-002 From ALMS Caterers, LLC. To LIB Caterers,
 LLC., the public hearing portion for was opened.
 Seeing no one from the public or council wishing to be heard, a motion to close the public hearing
+was made by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli, with
 everyone present in favor.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
 with everyone present in favor, Resolution Approving A Person To Person, Plenary Retail
@@ -191,7 +193,9 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
+Date  Type  Amount
 04/28/2026  Accounts Payable  $ 14,965,632.48
+0411012026  $ 1,243,627.36
 Payroll Overtime $ 27,594.60
 04/24/2026  $ 1,312,319.01
 04/24/2026  Payroll Overtime  42,242.80
@@ -214,6 +218,7 @@ The Code Of The Township Of Old Bridge Entitled "Construction Code, Uniform" By 
 §108-4 Entitled "Fees", was approved.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -222,6 +227,7 @@ ORDINANCE AMENDING CHAPTER 108 OF THE CODE OF THE TOWNSHIP OF OLD BRIDGE
 ENTITLED "CONSTRUCTION CODES, UNIFORM" BY AMENDING §108-4 ENTITLED "FEES"
 BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of Middlesex
 and State of New Jersey as follows (additions are bolded and underlined; deletions have strikethrough):
+SECTION 1:  PURPOSE
 The purpose of this Ordinance is to amend Chapter 108 of the Code of the Township of Old Bridge,
 entitled "Construction Codes, Uniform," specifically §108-4 entitled "Fees" to reflect the recently adopted
 code revisions and additions to the State mandated Uniform Construction Code (NJAC 5:23).
@@ -246,7 +252,7 @@ protection, electrical and plumbing. Annual permit fees shall be non-refundable.
 Fees for annual permits shall be as follows:
 One to 25 workers (including foremen): $933 per work: each additional
 worker over 25. $329 per worker.
-Prior to the issuance of the annual permit, a training registration fee of $ 140.00
+(G)  Prior to the issuance of the annual permit, a training registration fee of $ 140.00
 per subcode and a list of not more than three individuals to be trained per
 subcode shall be submitted by the applicant to the municipal construction
 official, who shall forward the fee and list to the Department of Community
@@ -335,7 +341,7 @@ Pool: $100.
 Wall signs: $2/square foot surface area.
 [2]  Freestanding sign: $250.
 [3]  Minimum fee for sign: $100
-Installation of elevator: $30 per $1,000 of cost of construction.
+(n)  Installation of elevator: $30 per $1,000 of cost of construction.
 (0)  Installation of chair lift: $150.
 (P)  Asbestos removal permit: $100125.
 (9)  Lead abatement: $100125
@@ -422,7 +428,7 @@ Combined Council Meeting April 28, 2026  Page 6 of 16
 
 (e)  Fire alarm device changes (each): $50.
 Annunciator: $75.
-Cellular Communicator: $75.
+(g]  Cellular Communicator: $75.
 (3) - (10)  No changes.
 (11)  Flammable or combustible liquid tank installations:
 (a)  Up to 275 gallons: $125175/tank.
@@ -526,6 +532,7 @@ Purpose. Pursuant to N.J.S.A. 54:4-3.30 a veteran who has been certified by the 
 States Veterans Administration as an honorably discharged veteran with a service-
 connected disability evaluated as 100% and not so evaluated solely because of
 hospitalization or surgery and recuperation shall be exempt from taxation upon filing of a
+proper claim.
 B.  Filing with the Tax Assessor.
 (1)  The Township will allow for either a veteran or surviving spouse of a veteran
 to obtain municipal property tax relief upon proper claim pursuant to
@@ -574,10 +581,10 @@ Combined Council Meeting April 28, 2026  Page 8 of 16
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e73efa33-ad99-4fa0-8474-d1cbd8e4e1de/April-28-2026-Signed-Regular-Meeting-Minutes.pdf#page=9) (text recognition)
 
-INCONSISTENT ORDINANCES
+SECTION 3:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby
 repealed to the extent of such inconsistency.
-PARTIAL INVALIDITY
+SECTION 4:  PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such
 adjudication shall apply only to the section, paragraph, clause or provision so adjudged and the
 remainder shall be deemed valid and effective.
@@ -586,12 +593,13 @@ A copy of said full ordinance is on file in the Office of the Municipal Clerk fo
 acquisition. Copies of said ordinance are available to any member of the general public who requests a
 copy of the ordinance, free of charge, at the Municipal Clerk's Office located in the Township Municipal
 Building, Monday through Friday, 8:30 a.m. to 4:30 p.m.
-SECTION 6:
+SECTION 6:  EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the
 earlier of the following dates: (1) on the date the Mayor affixes his/her signature thereto and
 returns same to the Municipal Council by delivering it to the Municipal Clerk pursuant to N.J.S.A
 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the Ordinance pursuant
 to N.J.S.A. 40:69A-41 applicable when the Mayor has failed to return the Ordinance; whichever
+occurs first.
 If the Mayor vetoes the Ordinance (in the manner set forth at N.J.S.A. 40:69A-41), this Ordinance
 shall become effective upon the Township Council's vote to override the Mayor's veto.
 C.  Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty
@@ -604,10 +612,12 @@ with everyone present in favor, the public hearing portion for Ordinance No. 26-
 By Amending §145-3, Entitled "Definitions" was opened.
 Seeing no one from the public or council wishing to be heard, a motion to close the public hearing
 was made by Councilman DePalma, seconded by Councilman Paskitti, with everyone present in
+favor.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Von Stetten,
 with everyone present in favor, Ordinance No. 26-12 entitled "Ordinance Amending Chapter 145 Of
 The Code Of The Township Of Old Bridge Entitled "Ethics" By Amending §145-3, Entitled
 "Definitions", was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
@@ -631,8 +641,8 @@ OFFICER
 A.  Any person, whether compensated or not, whether part-time or full-time, whe is one of the following:
 Mayor.
 (2)  Member of the Township Council.
-Business Administrator.
-Department head.
+(3)  Business Administrator.
+(4)  Department head.
 (5)  Chief of Police.
 Deputy Chief of Police:
 Ф£Ф  Tax Assessor.
@@ -648,17 +658,18 @@ Combined Council Meeting April 28, 2026  Page 9 of 16
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e73efa33-ad99-4fa0-8474-d1cbd8e4e1de/April-28-2026-Signed-Regular-Meeting-Minutes.pdf#page=10) (text recognition)
 
 (15)  Zoning Board of Adjustment member.
-Zening Beard of Adjustment Atterney.
+116)  Zening Beard of Adjustment Atterney.
 Rent Beard member.
 Rent Board Attorney.
 Construction Code Officer.
+PRESSE
 Plumbing Inspector.
 Municipal Utilities Autherity member.
 Municipal Utilities Authority Engineer.
-Municipal Utilities Authority Attorney:
-Municipal Utilities Authority Executive Director:
-Library Beard member.
-Director of Tewnship Library.
+(23)  Municipal Utilities Authority Attorney:
+(24)  Municipal Utilities Authority Executive Director:
+(25)  Library Beard member.
+(26)  Director of Tewnship Library.
 (27)  Ethical Standards Board.
 128)  Housing Autherity.
 (29)  Cable TV Committee.
@@ -672,11 +683,12 @@ school board.
 elected to any Township office:
 serving on a Township agency which has the authority to enac
 ordinances, approve development applications or grant zoning
+Variances:
 who is a member of an independent Township authority: or
 who is a managerial executive emplovee of the Township, as defined by
 N.J.A.C. 5:35-2.1, but shall not mean any employee of a school district
 or member of a school board.
-INCONSISTENT ORDINANCES
+SECTION 3:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby
 repealed to the extent of such inconsistency.
 SECTION 4:  PARTIAL INVALIDITY
@@ -694,6 +706,7 @@ earlier of the following dates: (1) on the date the Mayor affixes his/her signat
 returns same to the Municipal Council by delivering it to the Municipal Clerk pursuant to N.J.S.A.
 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the Ordinance pursuant
 to N.J.S.A. 40:69A-41 applicable when the Mayor has failed to return the Ordinance; whichever
+occurs first.
 B.  If the Mayor vetoes the Ordinance (in the manner set forth at N.J.S.A. 40:69A-41), this Ordinance
 shall become effective upon the Township Council's vote to override the Mayor's veto
 C.  Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty
@@ -756,6 +769,10 @@ RESOLUTION AUTHORIZING THE TOWNSHIP OF OLD BRIDGE THROUGH THE
 OLD BRIDGE TOWNSHIP POLICE DEPARTMENT TO PARTICIPATE IN THE DEFENSE LOGISTICS
 AGENCY, LAW ENFORCEMENT SUPPORT OFFICE, 1033 PROGRAM TO ENABLE THE OLD
 BRIDGE TOWNSHIP POLICE DEPARTMENT TO REQUEST AND ACQUIRE
+EXCESS DEPARTMENT OF DEFENSE EQUIPMENT
+WHEREAS, the United States Congress authorized the Defense Logistics Agency (DLA) Law
+Enforcement Support Office (LESO) 1033 Program to make use of excess Department of Defense
+personal property by making that personal property available to municipal, county and State law
 enforcement agencies (LEAs); and
 WHEREAS, DLA rules mandate that all equipment acquired through the 1033 Program remain
 under the control of the requesting LEA; and
@@ -909,9 +926,11 @@ With Everyone Present In Favor, Item #C-3, Resolution No. 26-144 Entitled, Resol
 Township Council Of The Township Of Old Bridge, County Of Middlesex, New Jersey Authorizing
 Morris Habitat For Humanity, Inc. To Affirmatively Market Homes With A Preference For United
 States Military Veteransi was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-144
@@ -977,6 +996,7 @@ at the drop box located near the front doors of the Thomas J. English Administra
 mail, online through our website, and through signing up for automatic withdrawal. For
 homeowners who are in our automatic withdrawal program, your taxes will be withdrawn on or
 about May 5, 2026. For additional information, residents should contact the Old Bridge Division of
+Tax Collection at (732) 721-5600 x2999.
 2. COMMUNITY DEVELOPMENT BLOCK GRANT PROGRAM FISCAL YEAR 2026
 The Township of Old Bridge will hold a second public hearing to discuss and review the Township of
 Old Bridge Draft 2026 Annual Action Plan for CDBG Programs. The Draft 2026 Annual Action Plan
@@ -991,6 +1011,7 @@ Engineering@oldbridge.com. On May 21. 2026, a public hearing will be held on the
 Annual Action Plan at 3:00 p.m. in the Old Bridge Township Administration Building located
 at One Old Bridge Plaza, Old Bridge, NJ 08857, on Conference Room 217, on the second
 floor. Interested parties may attend the hearing and present their comments on the Draft
+Plan.
 PARKS AND RECREATION 2026 HALF DAY SUMMER CAMP REGISTRATION
 The Old Bridge Township Parks and Recreation half day summer camp will be held from June 29mh
 to July 31s (no camp on July 3rd). Registration opens on Monday, May 11th at 6:00pm. Please have
@@ -1018,6 +1039,7 @@ Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: Desai
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-149

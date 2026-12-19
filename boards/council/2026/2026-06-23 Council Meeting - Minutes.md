@@ -21,6 +21,7 @@ prayer.
 Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance with the
 Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been
 posted in public places. Next open public meeting of the Council will be held on Tuesday, July 21, 2026,
+at 7:30 p.m.
 Roll call showed the following answering present: Council Persons DePalma, Merwin, Paskitti,
 Razzoli, Von Stetten, Council Vice President Dr. Greenberg-Belli and Council President Sohor
 Council Person Desai arrived at 7:50pm.
@@ -42,6 +43,7 @@ Retail Consumption License Renewal For Sideline Lounge, Inc., License Number 120
 For The 2026-2027 License Term With Conditions, was approved.
 Ayes: Council Persons DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice President Dr.
 Greenberg-Belli and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -83,6 +85,7 @@ Retail Consumption License Renewal For Sarthi Corporation, License Number 1209-3
 For The 2026-2027 License Term With Conditions, was approved.
 Ayes: Council Persons DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice President Dr.
 Greenberg-Belli and Council President Sohor
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-190
@@ -116,6 +119,7 @@ department and on the list of inspections received up on the dais. Redds Tavern 
 Council renew their 2026-2027 liquor license term.
 Seeing no one from the public or council wishing to be heard, a motion to close the public hearing
 was made by Councilman DePalma, seconded by Councilman Von Stetten, with everyone present
+in favor.
 Councilman Merwin stated that there is an ABC violation in the report proposing a 26-day suspension and
 what is that referenced too.
 Kate Hutchinson, Township Clerk, stated that it was a violation from 2024.
@@ -170,6 +174,7 @@ the Regular Combined Council Meeting Minutes And Executive Session Meeting Minut
 19, 2026, were approved.
 Ayes: Council Persons DePalma, Merwin, Paskitti, Von Stetten, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: Razzoli
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -179,10 +184,12 @@ SESSION MEETING MINUTES OF MAY 19, 2026
 BE IT RESOLVED that the following minutes be hereby accepted approved and filed:
 BOROUGH COUNCIL Regular Combined Council Meeting Minutes And Executive Session Meeting
 Minutes Of May 19, 2026.
+BILL LIST
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Von Stetten,
 with everyone present in favor, the bill list in the amount of $17,142,225.78, was approved.
 Ayes: Council Persons DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Combined Council Meeting June 23, 2026  Page 3 of 27
@@ -207,7 +214,8 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Accounts Payable  $ 15,725,906.52
+Type  Amount
+06/23/2026  Accounts Payable  $ 15,725,906.52
 06/23/2026  Payroll®  $ 1,374,894.24
 06/23/2026  Payroll Overtime  41,425.02
 Total  $ 17,142,225.78
@@ -234,9 +242,11 @@ Ms. Seitz asked about the anticipated timeframe for completion of the cleanup.
 Mr. Roselli stated that the cleanup process began prior to his tenure with the Township and has been
 complicated by changes in NJDEP requirements. He estimated that, once the required plans are
 approved by NUDEP, the site could be capped and the cleanup completed within approximately three to
+five years.
 Ms. Seitz asked whether the property would be receiving a tax abatement.
 Mr. Roselli stated that tax considerations are part of the redevelopment process
 Paul Moravek asked how the property would be divided between developable and preserved areas and
+how much would be dedicated to the park.
 Ms. Sawant reiterated that the entire site is approximately 250 acres, of which approximately 60 acres are
 developable. Approximately 200 acres is anticipated to be dedicated to the park
 Nina Jochnowitz asked whether older trees on the property could be preserved. Ms. Sawant explained
@@ -356,8 +366,10 @@ in the northeastern portion of the Township, near its municipal boundary with th
 west of Cheesequake Creek; and located along State Route 34, Old Road and Joseph Court. Six (6) of the
 parcels are privately-owned vacant lands; two (2) of the parcels are publicly owned; and the remaining
 three (3) of the parcels are currently developed as commercial uses (hereinafter the "Redevelopment
+Area"); and
 WHEREAS, the Township Council of the Township of Old Bridge desires to adopt the Trekton
 Square Redevelopment Plan and to amend the Township's Zoning Map accordingly, by adoption of this
+ordinance.
 NOW THEREFORE BE IT ORDAINED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey as follows
 SECTION 1.
@@ -438,9 +450,9 @@ $250.
 (r) Sheds under over 200 square feet: 125.
 (S) - (t)  No changes.
 (u)  Solar installation, residential racking system: $250
-No changes.
+(V) - (Y)  No changes.
 C. - G. No changes.
-INCONSISTENT ORDINANCES
+SECTION 3:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
 to the extent of such inconsistency.
 SECTION 4:  PARTIAL INVALIDITY
@@ -505,7 +517,7 @@ Association of Chiefs of Police (NUSACOP)  Township of Old Bridge Police
 Department. A minimum score of 75% must be obtained in order to qualify for
 next phase, written test. The independent agency is to administer a test to comply with
 the current ADA regulations.
-Written test, 50%: to be administered by an outside agency in compliance with
+(b)  Written test, 50%: to be administered by an outside agency in compliance with
 the standards and quidelines set forth by the New Jersey Police  Training
 Commission. A minimum score of 75% must be attained in order to qualify for
 the next phase, oral board.
@@ -698,6 +710,7 @@ Roll Call on remainder of Consent Agenda with the removal of Item C-1, C-9, C-12
 Ayes: Council Persons DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-195
@@ -726,6 +739,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey that Change Order #2 Final for Contract #2024-37 to Messercola
 Excavating Co., Inc., is hereby authorized as set forth in the attached Change Order #2 Final.
 BE IT FURTHER RESOLVED that the modified cost of services after Change Order #2 FINAL is
+as follows:
 ORIGINAL CONTRACT  $488,394.00
 CHANGE ORDER #1 INCREASE  $ 37,975.70
 TOTAL AMOUNT  $486,369,70
@@ -1087,6 +1101,7 @@ New Jersey 07601 is hereby awarded a twenty-four (24) month extension of Contrac
 of an Amendment to Contract to be executed by the parties.
 The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3268 certifying the existence of a sufficient appropriation to fund the said
+contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review any
 and all contractual documents prepared in furtherance of the award.
@@ -1169,6 +1184,7 @@ WHEREAS, said Director may also approve the insertion of an item of appropriatio
 amount; and
 WHEREAS, the Township of Old Bridge received $3,200.00 for the 2026 USTA Eastern Growing
 Tennis Together Grant and wishes to amend its CY 2026 Budget to include this additional amount as a
+revenue.
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the following insertion of
 an item of revenue in the budget of the year CY 2026:
@@ -1198,6 +1214,7 @@ ALL AMERICAN FORD OF PARAMUS
 WHEREAS, the Township of Old Bridge wishes to purchase One (1) 2026 Ford
 F-150 Police Responder vehicle for the Police Department of Old Bridge from All American Ford of Paramus
 under State approved Bergen County Cooperative BC-BID-24-43/Co-Op #CK-04; and
+WHEREAS, All American Ford of Paramus, having an address of 375 Route 17 South, Paramus,
 New Jersey 07652, has been awarded under Bergen County Cooperative BC-BID-24-43/Co-Op #CK-04
 for purposes of selling said vehicle; and
 under Bergen County Cooperative BC-BID-24-43/Co-Op #CK-04 the aforesaid One (1) 2026 Ford F-150
@@ -1305,6 +1322,7 @@ Councilman DePalma asked whether, upon approval of the resolution, the Engineeri
 would coordinate with the County regarding the installation of appropriate truck route signs.
 Ms. Shapiro confirmed that all appropriate signs will be discussed with the County.
 Council Vice President Dr. Greenberg-Belli stated that signage in areas experiencing the highest
+volume of truck traffic would be beneficial.
 Council President Sohor thanked Ms. Shapiro and the Engineering Department for their work on the
 resolution and for prioritizing the concerns of Township residents.
 Mayor Walker stated that the Township has received numerous complaints regarding truck traffic on
@@ -1443,6 +1461,7 @@ Veterans Park Tennis, Basketball And Handball Courts In The Amount Of $4,800.00
 Councilman Von Stetten, wanted to urge council to vote yes on this resolution because the fencing is
 needed to protect some of the updates that have happened there with the basketball court, handball
 court, and new pickleball courts that will be are going up there. It will also help prevent some issues with
+parking.
 Councilman Merwin asked that he thought that fencing work was done by the Public Works Department.
 Anahita Feltz, Business Administrator, stated that the fencing project was extensive in scope, which
 was the reason the Township elected to outsource the work.
@@ -1452,9 +1471,11 @@ On a motion by Councilman Merwin, seconded by Councilman Von Stetten, Item #C-12
 Resolution No. 26-205 entitled, "Resolution Authorizing A Change Order For The Purchase And
 Installation Of Fencing For Veterans Park Tennis, Basketball And Handball Courts In The Amount Of
 $4,800.00 (Capital)i was approved.
+Roll Call:
 Ayes: Council Persons DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO.: 26-205
@@ -1564,11 +1585,13 @@ Combined Council Meeting June 23, 2026  Page 22 of 27
 
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3272 certifying the existence of a sufficient appropriation to fund the said
+contract.
 The availability of a sufficient appropriation to fund the purchases authorized in this
 resolution is an express and mandatory condition of the award of this contract. To the
 extent this contract contemplates expenditures in future budget year, such amounts are
 not certified and any expenditure pursuant to this contract is wholly contingent upon the
 municipal governing body establishing an appropriation from which such future purchases
+will be paid.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract.  The Township Attorney shall review
 any and all contractual documents prepared in furtherance of this award
@@ -1588,6 +1611,7 @@ destructive activity at several Township parks. She noted incidents involving in
 pickleball courts at Mannino Park without utilizing the facilities, thereby preventing residents from accessing
 them; vandalism and suspected arson-related activity at Veterans Park; graffiti on the pavilion at Geick
 Park; and illegal dumping of garbage and other debris, including a door and bus seats, at the Fifth Street
+playground.
 Ms. Feltz further reported that racial and antisemitic messages had been found written on playground
 equipment, which she stated was unacceptable and contrary to the values of the community. She noted
 that these incidents were particularly concerning given the significant investments made by the Township
@@ -1598,6 +1622,7 @@ working to identify those responsible and hold them accountable for damages to T
 Ms. Feltz urged residents to remain vigilant and immediately report any suspicious activity, vandalism, or
 damage to Township property to the Old Bridge Police Department. She emphasized that protecting the
 Township's parks is a shared responsibility and encouraged residents to work together to ensure that these
+community spaces remain safe, welcoming, and enjoyable for all.
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Von Stetten,
 with everyone present in favor, the report of the Administrator was accepted.
@@ -1678,6 +1703,7 @@ up in July of 2025. However, there were still a couple of ongoing issues with de
 property, and the person who lives at 1233 Englishtown Road is still operating a business on that
 residential property. Mr. Moravec stated to council that either the town's ordinance needs some
 adjustment or the town's fines need to be adjusted. Mr. Moravec wished everyone a happy 4h of July
+and celebration of the 250 Anniversary of the founding of our great nation.
 Mark Roselli, Township Attorney stated to Mr. Moravec the penalty provision. The penalties that
 municipalities can impose are set by state statute and we currently have the maximum that you're
 allowed. The assessment, however, is in the discretion of the judge. The prosecutor can make
@@ -1797,6 +1823,7 @@ contribute to emotional dependency, addictive behaviors, and reduced
 retention of information and critical-thinking skills. Councilman Razzoli also
 reminded residents of the St. Ambrose Carnival, scheduled for June 23
 through June 27. He concluded by wishing everyone a happy and safe 4th
+of July.
 Councilman Von Stetten  Councilman Von Stetten thanked the residents who addressed the Council
 and stated that their comments raised several issues for further
 consideration. He reported that the Parks and Recreation Committee had
@@ -1830,6 +1857,7 @@ Council President Sohor  Council President Sohor congratulated all graduates and
 success in their future endeavors, with hopes that they achieve their goals
 and aspirations. She wished everyone a safe and happy Fourth of July and
 encouraged residents to celebrate the holiday and the community
+responsibly.
 Combined Council Meeting June 23, 2026  Page 26 of 27
 
 ## [Page 27](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c2fc86c2-34af-4ca8-9932-389138502d0d/June-23%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=27) (text recognition)
@@ -1859,6 +1887,7 @@ Shall reconvene in public session upon conclusions of the discussions
 and that the minutes or other record of this discussion shall be available to be disclosed to the public when
 the need for its exclusion from the public no longer exists as determined by vote of the governing body at
 a public session.
+Nary I
 Mary Sopor, President
 Adopted: August 18, 2026
 takin Nutchinsa

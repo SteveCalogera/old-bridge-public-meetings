@@ -6,9 +6,18 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/17e61565-8669-4bd0-8418-725ba621d147/08_18_2021_Libary_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+AUGUST 18, 2021
+Present:  Barbara Cannon  President
+Joan George  Vice President
+Maria Nowak  Treasurer
+Frank Weber  Trustee
+Annette Kwiecinski  Trustee
 Kevin Borsilli  Trustee
 Sam Rizzo  Mayor's Alternate
-lisha McEachem  Interim Library Director
+Felisha McEachern  Interim Library Director
 Irene Maag  Executive Assistant for Finance
 Absent:  Zainab Syed  Secretary
 Rocco Celentano  Supt. of Schools' Alternate
@@ -35,7 +44,14 @@ Kwiecinski, Maria Nowak and Frank Weber. Sam Rizzo abstained.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/17e61565-8669-4bd0-8418-725ba621d147/08_18_2021_Libary_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-opecial Meerng Minutes. vote res: nevin borsım, baroara cannon, Joan deorge, mana
+Motion: made by Joan George, seconded by Kevin Borsilli to approve the July 19, 2021 Special
+Meeting Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Annette
+Kwiecinski and Frank Weber. Maria Nowak and Sam Rizzo abstained.
+Motion: made by Joan George, seconded by Kevin Borsilli to approve the July 19, 2021
+Executive Meeting Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Annette
+Kwiecinski and Frank Weber. Maria Nowak and Sam Rizzo abstained.
+Motion: made by Maria Nowak, seconded by Kevin Borsilli to approve the July 22, 2021
+Special Meeting Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Maria
 Nowak and Frank Weber. Annette Kwiecinski and Sam Rizzo abstained.
 Motion: made by Maria Nowak, seconded by Kevin Borsilli to approve the July 22, 2021
 Executive Meeting Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Maria
@@ -46,7 +62,8 @@ Librarian Felisa Giovanniello (Adult Services), effective September 1, 2021. Vot
 Borsilli, Barbara Cannon, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and
 Frank Weber.
 Motion: made by Kevin Borsilli, seconded by Annette Kwiecinski, to accept the resignation of
-Barara Cainon, Doaia kirge,A incie Kwi effeti,e lara 23% vak, Samo tezos: K Fran B Welter.
+Library Assistant Lydia Kircher (Passports), effective July 23, 2021. Vote Yes: Kevin Borsilli,
+Barbara Cannon, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber.
 Motion: made by Kevin Borsilli, seconded by Annette Kwiecinski, to accept the resignation of
 Library Page Andre Eldred, effective August 8, 2021. Vote Yes: Kevin Borsilli, Barbara
 Cannon, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber.
@@ -61,10 +78,16 @@ Motion: made by Annette Kwiecinski, seconded by Kevin Borsilli, to approve the n
 appointment of Substitute Librarian Jennifer Fitzgerald, effective August 19, 2021 at an hourly
 rate of $31.80. Vote Yes: Kevin Borsilli, Barbara Cannon, Annette Kwiecinski, Sam Rizzo and
 Frank Weber. Vote No: Joan George and Maria Nowak
-2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/17e61565-8669-4bd0-8418-725ba621d147/08_18_2021_Libary_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Motion: made by Kevin Borsilli, seconded by Sam Rizzo, to approve the new appointment of
+Substitute Library Page Andre Eldred, effective August 19, 2021 at an hourly rate of $12.00.
+Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Annette Kwiecinski, Maria Nowak,
+Sam Rizzo and Frank Weber.
+Finance
+Mrs. Nowak announced she reviewed the bills and noted all her questions were answered
+satisfactorily.
 Motion: made by Maria Nowak, seconded by Kevin Borsilli, to approve the August 11, 2021
 bill listing in the amount of $165,991.24. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan
 George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber.
@@ -92,7 +115,13 @@ Abstained: Maria Nowak
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/17e61565-8669-4bd0-8418-725ba621d147/08_18_2021_Libary_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
-motion: made by nevın borsım, seconded by annene Awiecinski to mandate startto wear
+New Business
+Memo from the Supervisory and Non-Supervisory Unions
+Mrs. Cannon opened the floor to discuss the memo from the Supervisory and Non-Supervisory
+Unions. The consensus was that the public would be highly encouraged and thanked for using
+masks, while employees would be required to wear them in non-private spaces. Signage will be
+posted at the Main Entrance encouraging patrons to wear masks.
+Motion: made by Kevin Borsilli, seconded by Annette Kwiecinski to mandate staff to wear
 masks inside the Library, unless they are alone in a personal office, and patrons will be highly
 encouraged to wear masks. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Annette
 Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber.
@@ -111,11 +140,10 @@ Youth Services
 Ms. McEachern stated that Youth Services continues to offer weekly take-home crafts for all
 ages as well as other virtual activities for patrons.
 Committee Reports
-Buldings & Grounds
+Buildings & Grounds
 Ms. McEachern announced the new cleaning service began on August 1, 2021. The cleaning
-service coordinates with the Custodian to ensure the entire bulding is cleaned. Ms. McEachern
+service coordinates with the Custodian to ensure the entire building is cleaned. Ms. McEachern
 explained scheduling and weekly cleaning routines will need to be worked out with the new
-Director.
 Finance
 Mrs. Nowak informed the Board that the Draft 2021 Budget will be ready for the September 8,
 2021 Board Meeting.
@@ -123,6 +151,12 @@ Mrs. Nowak informed the Board that the Draft 2021 Budget will be ready for the S
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/17e61565-8669-4bd0-8418-725ba621d147/08_18_2021_Libary_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Outreach/Marketing
+No report.
+Personnel/Negotiations
+Dr. George announced a committee meeting will be held to discuss the upcoming union
+negotiations.
+Policy
 No report.
 Technology
 Mr. Borsilli stated that PC Visions had completed the review of the Library networks and the
@@ -146,8 +180,12 @@ work as Interim Director.
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/17e61565-8669-4bd0-8418-725ba621d147/08_18_2021_Libary_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
-Loan George, Vice President
+Adjournment
+Motion: made by Joan George, seconded Annette Kwiecinski to adjourn the meeting at 8:05
+p.m. All in favor
+Respectfully submitted
+Joan George, Vice President
 Library Board of Trustees
-Date Approved: September 8, 2021
+Date Approved: September 8, 202T
 Transcribed from tape by Irene Maag and Linda Reynolds
 Reviewed by: Felisha McEachern and Joan George

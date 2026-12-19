@@ -26,7 +26,9 @@ No Old Business
 NEW BUSINESS:
 Perry Simone was sworn in as a new member to the Environmental Commission
 On a motion by Commissioner Colavito, seconded by Commissioner Azzarello, with everyone
+present in favor the minutes of January 10, 2024 were approved.
 Ayes: Commissioners Azzarello, Colavito, Greenspan, Vice Chair Person Renna and Chairperson
+D'Antuono
 Nays: None
 Abstentions: None
 ADJOURNMENT

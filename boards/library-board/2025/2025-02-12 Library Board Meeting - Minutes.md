@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7befb0c4-0c9e-4cc3-abe8-6896c3524c46/02_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+FEBRUARY 12, 2025
+Present:  Sara Marino  President
+Joan George  Trustee
+Frank Weber  Trustee
 Gina Talamo  Trustee
 Martha Tropeano  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
@@ -27,7 +34,8 @@ Motion: made by Sara Marino, seconded by Joan George to come out of executive se
 at 7:30 pm. All in favor.
 Action was taken on item F under personnel.
 Regular Minutes
-1250n: made bar Macha Tropeane, conded by Rocco Centano, to parve the a Talans.
+Motion: made by Martha Tropeano, seconded by Rocco Celentano, to approve the January 8,
+2025 Regular Board Meeting Minutes. Vote Yes: Rocco Celentano, Sara Marino, Gina Talamo,
 Martha Tropeano and Frank Weber. Vote No: Joan George
 Motion: made by Marth Tropeano, seconded by Rocco Celentano to approve the January 8, 2025
 Executive Session Minutes. Vote Yes: Rocco Celentano, Sara Marino, Gina Talamo, Martha
@@ -35,6 +43,12 @@ Tropeano and Frank Weber. Vote No: Joan George
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7befb0c4-0c9e-4cc3-abe8-6896c3524c46/02_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Personnel
+Motion: made by Sara Marino, seconded by Gina Talamo to accept the resignation of Part-time
+Staff Librarian Cheryl Litwinczuk (Adult Services) effective February 16, 2025. Vote Yes:
+Rocco Celentano, Joan George, Sara Marino, Gina Talamo, Martha Tropeano and Frank Weber.
+Motion: made by Sara Marino, seconded by Gina Talamo to approve the appointment of Full-
+time Staff Librarian Cheryl Litwinczuk (Adult Services) at an annual salary of $64,694.27
 effective February 17, 2025. Vote Yes: Rocco Celentano, Joan George, Sara Marino, Gina
 Talamo, Martha Tropeano and Frank Weber.
 Motion: made by Sara Marino, seconded by Gina Talamo to approve the appointment Per Diem
@@ -66,6 +80,11 @@ Abstained: Joan George
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7befb0c4-0c9e-4cc3-abe8-6896c3524c46/02_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Director's Report
+Idea Farm Survey
+Ms. Jenkin reported on the feedback of the Idea Farm Survey. Dr. George mentioned she would
+like to see a survey for residents who do not use the library. There was a discussion about surveys
+and marketing.
 RFID
 Ms. Jenkin reported the RFID project is scheduled to being on March 10" and should last
 approximately six weeks.
@@ -73,7 +92,7 @@ Library Garden
 Ms. Jenkin reported she is waiting to hear back from the fire marshal on the capacity for the garden.
 The garden has two exits that access the parking lot and four doors to the inside of the Library.
 Draft Budget
-Ms. Jenkin will submit the Draft Budget to the Finance Committee by February 21s.
+MS. Jenkin will submit the Draft Budget to the Finance Committee by February 21s
 Library Document Station
 Ms. Jenkin reported the new document station has been installed and is very popular.
 Laurence Harbor
@@ -91,6 +110,10 @@ Mr. Weber asked Ms. Jenkin to send the Draft Budget once completed to himself an
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/7befb0c4-0c9e-4cc3-abe8-6896c3524c46/02_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Outreach/Marketing
+No report.
+Personnel and Negotiations
+No report.
 Policy
 No report.
 Technology
@@ -105,7 +128,9 @@ Adjournment
 Motion: made by Frank Weber, seconded by Rocco Celentano to adjourn the meeting at 8:11
 p.m. All in favor.
 Respectfully submitted,
-Keeperi Find
+Kind.
+oremane
+Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: March 12, 2025
 Transcribed from tape by Linda Reynolds

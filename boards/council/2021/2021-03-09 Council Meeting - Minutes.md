@@ -188,6 +188,10 @@ BILL LIST
 On a motion by Council Person Razzoli, seconded by Council Person DePalma, with everyone
 present in favor the bill list in the amount of $1,821,523.50 was approved.
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker and
+Council President Sohor
+Nays: None
+Abstain: None
+Absent from the Dias: None
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8a955763-e25d-4a38-82d3-7ed63abc652b/Minutes_March_9__2021.pdf?disposition=inline#page=4) (text recognition)
 
@@ -295,6 +299,7 @@ Second  Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
+xxxx xxx
 Mr. Paskitti
 Motion  Mr. Razzoli
 Ms. Walker
@@ -497,6 +502,7 @@ Council. These include negative and divisive resolutions related to medical
 marijuana, immigrants, school and business openings amid the pandemic, voting
 rights, COVID vaccines and many more. Most of this appears to be political
 posturing and does absolutely nothing to improve the quality of life for the
+residents of Old Bridge.
 Please think about our community and work to make it an inclusive, respectful
 community where everyone feels welcome, and no one is discriminated against
 Michelle Mann  Dear Council Members and Old Bridge Residents,
@@ -1003,7 +1009,7 @@ WHEREAS, copy of said declaration is filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel and refund taxes as detailed below:
 Qual  Billing to be  Refund  Exempt  Deed
-Name  Address  Block  Lot  Year  Amount  Date
+Name  Address  Block  Lot  Year  Amount  Date  Date
 Cancelled
 Daniel  758 Darlington Dr 14262.13  148  C0140  2020  $3,248.37  $3,248.37  1/1/20  5/13/20
 McGrath  2021  $2,576.11  $1,288.06
@@ -1016,6 +1022,7 @@ Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
 Second  Mr. Razzoli
+× x
 Ms. Walker
 President Sohor
 Council Person Merwin noted that Item No. C-11 was separated because he sought clarification on
@@ -1296,7 +1303,7 @@ Belli
 Mr. Merwin
 Mr. Murphy  Gabriella Siboni, RMC
 Motion  Mr. Paskitti  Township Clerk
-Second  Mr. Razzoli
+Second  Mr. Razzoli  xxxx
 Ms. Walker
 President Sohor
 Roll Call To Adopt On Second Reading  Adopted on Second
@@ -1338,6 +1345,7 @@ allows what is required and allows the order of business first. Council Person M
 make sure that the public could speak.
 On a motion by Council Person Razzoli, seconded by Council Person Merwin, to approve Ordinance
 2021-10 on 1s Reading. Public Hearing will be held on March 23, 2021.
+Roll Cali
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Merwin, Razzoli, Walker, and Council
 President Sohor
 Nays: Paskitti
@@ -1416,7 +1424,8 @@ tenth day following presentment to the Mayor of the Ordinance pursuant to NJSA 4
 when the Mayor has failed to return the Ordinance; whichever occurs first.
 If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this Ordinance
 shall become effective upon the Township Council's vote to override the Mayor's veto
-C.
+C.  Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty
+required, unless the Council shall have also adopted a resolution declaring an emergency and at least
 two thirds (2/3) of all the members of the council vote in favor of such resolution.
 Motion/  Roll Call To Adopt On First Reading Ordinance 2021-10  Adopted on First
 Second  Reading
@@ -1450,6 +1459,7 @@ County has been hosting Free Rabies Clinics for Middlesex County Residents. Ther
 Saturday, March 13th at Jamesburg Fire House, 82 West Railroad Avenue from 1:00 PM to 2:00 PM for
 Cats only and from 2:00 PM-3:30 PM for Dogs Only and from 3:30 PM to 4:00 PM for both Cats and
 Dogs. There is also a clinic scheduled at Helmetta Public Works Garage at 51 Main Street on March 23rd
+from 6:00 PM to 8:00 PM. This information is available on Oldbridge.com.
 April 14" is the deadline to submit "Change of Party Affiliation Declaration Forms for the Primary
 Election". May 18h is the Voter Registration Deadline. The forms are available on Oldbridge.com or you
 can contact the Clerk's Office with questions.
@@ -1562,4 +1572,5 @@ Absent from Dias: None
 May F/Sohor, Council President
 Approved as to form only.
 Approved by Council on October 14, 2025
+10<
 Kathryn Hutchinson, Township Clerk

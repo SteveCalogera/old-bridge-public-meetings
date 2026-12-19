@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/db2c4dbf-5b21-460f-8f43-65c5630cc14e/07_17_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JULY 17, 2025
+(Rescheduled from July 9, 2025)
+Present:  Sara Marino  President
+Rosemarie Rivoli  Secretary
 Joan George  Trustee
 Frank Weber  Trustee
 Martha Tropeano  Mayor's Alternate
@@ -26,7 +33,7 @@ Motion: made by Rosemarie Rivoli, seconded by Rocco Celentano to go into executi
 Motion: made by Rocco Celentano, seconded by Rosemarie Rivoli to come out of
 executive session at 7:41 p.m. All in favor. No action was taken.
 Regular Minutes
-Motion: made by Rocco Celentano, seconded by Martha Tropeano, to approve the June 11, 2025  11, 2025
+Motion: made by Rocco Celentano, seconded by Martha Tropeano, to approve the June 11, 2025
 Regular Board Meeting Minutes. Vote Yes: Rocco Celentano, Rosemarie Rivoli, Sara Marino,
 Martha Tropeano and Frank Weber Abstained: Joan George
 Personnel
@@ -36,6 +43,12 @@ Rivoli, Martha Tropeano and Frank Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/db2c4dbf-5b21-460f-8f43-65c5630cc14e/07_17_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Rosemarie Rivoli, seconded by Martha Tropeano to go into executive session
+at 7:50 pm to discuss matters of personnel. Vote Yes: Rocco Celentano, Sara Marino, Rosemarie
+Rivoli and Martha Tropeano Vote No: Joan George and Frank Weber
+Motion: made by Rocco Celentano, seconded by Rosemarie Rivoli to come out of executive
+session at 7:54 pm. All in favor. The following action was taken.
+Motion: made by Martha Tropeano, seconded by Sara Marino to approve the new appointment of
 part-time Facilities Maintainer/Driver Paul Giglio at an hourly rate of $21.29 contingent upon
 background check. Vote Yes: Rocco Celentano, Sara Marino, Rosemarie Rivoli, Martha
 Tropeano Vote No: Joan George and Frank Weber
@@ -65,6 +78,11 @@ Maintenance Agreement with Unitemp for one year in the amount of $10,305.00.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/db2c4dbf-5b21-460f-8f43-65c5630cc14e/07_17_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Vote Yes: Rocco Celentano, Joan George, Sara Marino, Rosemarie Rivoli and Martha Tropeano
+Vote No: Frank Weber
+Director's Report
+Professional Development
+Ms. Jenkin reported she will be attending the Library Director Journal Summit in Colorado.
 Library Garden
 Ms. Jenkin reported she will be receiving the first estimate for the garden area tomorrow.
 Annual Report
@@ -78,7 +96,7 @@ Internal Knowledge Management System
 Ms. Jenkin reported they are making progress on an Internal Knowledge Management System
 called an Intranet. Ms. Jenkin stated the Library will be using SharePoint.
 Adult Services
-Ms. Jenkin reported the new Managing Librarian for Adult Services started on July 14"h.
+Ms. Jenkin reported the new Managing Librarian for Adult Services started on July 14".
 Newsletter
 Ms. Jenkin reported the newsletter has had a 29% increase in users.
 External Drives
@@ -87,6 +105,11 @@ new computers do not have the option of CD's or DVD's.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/db2c4dbf-5b21-460f-8f43-65c5630cc14e/07_17_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Audit
+Ms. Jenkin reported the audit has been completed. Ms. Jenkin stated the auditor recommended the
+Director have online access to the Library's bank accounts.
+Complaints
+Ms. Jenkin stated there were a number of complaints in the last month. Ms. Jenkin stated there
 was a double-booking of the meeting room. Ms. Jenkin explained they attempted to move the
 performer to another area of the Library. The performer was not comfortable and wanted to be
 paid for their time. The Director checked with the Attorney to make sure the contract was not an
@@ -115,14 +138,18 @@ No report.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/db2c4dbf-5b21-460f-8f43-65c5630cc14e/07_17_2025_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Policy
+No report.
+Technology
+No report.
 Board Comments
 Mr. Weber and Dr. George expressed their concerns of Board attendance. Ms. Rivoli stated she
 feels there has been a lot progress in the past two years and thanked the Director.
 Adjournment
 Motion: made by Rosemarie Rivoli, seconded by Rocco Celentano to adjourn the meeting at 8:38
 p.m. All in favor.
-Respectfully submitted
-Tosemari t
+Respectfully submitted,
+Kosemare Kindl
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: August 6, 2025

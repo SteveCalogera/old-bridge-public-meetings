@@ -49,6 +49,7 @@ BACKGROUND
 Table 01: PARCEL INFORMATION
 S. No. Block Lot Lot Aren (in aeres)  Full Address
 20.2  2093 U.S. HWY
+Jake Brown Ro
 Key Map
 The Study Area includes 16 parcels and occupic
 proximately 823 acre
@@ -177,6 +178,7 @@ Owing to disagreements on the level of contribution requested by Habitat for Hum
 Township, the Old Bridge Redevelopment Agency terminated the Redevelopment Agreement and Habitat for
 Humanity's redeveloper designation for the 200 Laurence Parkway Redevelopment Area through a resolution
 adopted on October 26, 2017.
+On February 28, 2019, the Old Bridge Redevelopment Agency designated Costanza Builders as the new
 redeveloper for this property but were ultimately removed for funding issues.
 PROPOSED PLAN
 • The use permitted in the AH-2 Zone shall be, for-sale, single-
@@ -253,11 +255,11 @@ NOW THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bri
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and against the
 Township evidenced by the bill listing as approved by the Business Administrator after preaudit and control by the
 Director of Finance and after review by the finance committee, be and are hereby approved and filed as necessary.
-Date
+Date  Type  Amount
 Accounts Payable  $2,607,357.88
-6/25/2021  $892,178.27
+6/25/2021  Payroll  $892,178.27
 6/25/2021  Payroll Overtime  $46,184.31
-7/8/2021  $834,278.85
+7/8/2021  Payroll  $834,278.85
 7/8/2021  Payroll Overtime  $37,026.63
 TOTAL  $4,417,025.94
 Motion/  Roll Call
@@ -494,7 +496,7 @@ Ms. Brown
 Second  Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXX XX XX
 Mr. Paskitti
 Motion  Mr. Razzoli
 Ms. Walker
@@ -522,6 +524,7 @@ County of Middlesex and State of New Jersey that the Shared Services Agreement b
 Woodbridge and the Township of Old Bridge for the provision of the Opioid Overdose Recovery Program is
 authorized and accepted and the Mayor and Clerk are hereby authorized to execute said agreement on behalf of the
 Township of Old Bridge with the Township of Woodbridge for shared services in regard to Opioid Overdose
+Recovery Program.
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d34c805d-8f72-46c3-89ec-a5882924e04a/Minutes_____July_13__2021.pdf?disposition=inline#page=14) (text recognition)
 
@@ -586,6 +589,7 @@ RESOLUTION CONSENTING TO INCREASE FUNDING OF CONTRACT FOR LEGAL
 REPRESENTATION OF THE OLD BRIDGE PLANNING BOARD BY JOSEPH SORDILLO, ESQ.
 OF THE LAW FIRM OF DIFRANCESCO, BATEMAN, KUNZMAN, DAVIS, LEHRER & FLAUM,
 P.C. IN THE MATTER KNOWN AS RD MANAGEMENT CORP-F V. OLD BRIDGE TOWNSHIP
+PLANNING BOARD DOCKET NO. MID-L-001827-20
 WHEREAS, Joseph Sordillo, Esq., a licensed New Jersey Attorney with the law firm of DiFrancesco, Bateman,
 Kunzman, Davis, Lehrer & Flaum, P.C. with principal offices at 15 Warren Boulevard, Warren, New Jersey 07059,
 was previously approved to represent the Old Bridge Township Planning Board in the matter known as RD
@@ -610,8 +614,9 @@ Township Planning Board in the litigation matters referenced hereinabove.
 3. This contract is awarded for a term not exceeding the current budget year a Certification of
 Availability of Funds #2846 has been received for this contract assuring that there are sufficient
 funds in the appropriation(s) to fund the matter anticipated in the current budget year.
-Budget Year
+Budget Year  2021
 Certification Number
+Amount  $5,000.00
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an express and
 mandatory condition of the award of this contract. To the extent this contract contemplates expenditures in future
 budget year, such amounts are not certified and any expenditure pursuant to this contract is wholly contingent upon
@@ -865,7 +870,7 @@ Ms. Brown
 Mr. DePalma
 Dr. Greenberg- Belli
 Second  Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXX
 Motion  Mr. Paskitti
 Mr. Razzoli
 Ms. Walker
@@ -980,6 +985,7 @@ Motion  Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
+XXXXXXXX
 Mr. Paskitti
 Mr. Razzoli
 Ms. Walker

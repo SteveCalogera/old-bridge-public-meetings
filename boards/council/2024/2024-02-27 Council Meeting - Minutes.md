@@ -71,7 +71,7 @@ bill listing detailed below, there is a corresponding detailed bill or voucher s
 confirmation that goods or services have been received or rendered; and
 WHEREAS, the Township Council therefore desires to approve payment of the bills, claims and
 statements of the Township of Old Bridge as stated herein.
-Combined Council Meeting February 27, 2024
+Combined Council Meeting February 27, 2024  Page 1 of 19
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/eef783ef-c7cf-48bc-af30-810fae56f44b/February_27_2024_Signed_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
@@ -79,6 +79,12 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County or Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
+approved and filed as necessary.
+Type  Amount
+02/27/2024  Accounts Payable  $ 14,126,934.94
+02/16/2024  Payroll  $ 1,292,613.65
+01/19/2024  Payroll Overtime  17,812.15
+$15,437,360.74
 BUDGET INTRODUCTION
 Mayor Walker Thanked CFO Dawn Swoboda, Vicky Carey and all the Department Heads for the
 work putting the Budget together.
@@ -97,6 +103,7 @@ Ordinance for parking. A presentation for Capital Improvements will be held on A
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Council Person
 DePalma, with everyone present in favor, the Resolution to Approve the Introduction of the
 Budget for the Year 2024 was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Muphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Abstentions: None
@@ -228,6 +235,7 @@ Issuance of $6,345,100 Bonds or Notes of the Township for Financing Part of the 
 was approved. The public hearing will be held on April 9, 2024.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Muphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 24-05
@@ -346,17 +354,20 @@ snow plow  and  salter,  dump
 bodies,  walkway salter, mobile
 columns and upgrade equipment
 for State electronic plan.
-1,025,000  973,600  15 years
+(V)  Various  facilities  1,025,000  973,600  15 years
 improvements, including but not  Including
 limited to construction of a campus  $10,000
-wide generator,  section 20
+wide generator,  installation of  section 20
 electric locking bathroom doors at
+Mannino and  Veterans
 replacement of roof at
 Veterans Park building, installation
 swipe access control
 systems, lobby security upgrades
+Public  Works  Building,
 electronic panel upgrades in Civic
 Center, replacement of exterior
+doors  throughout  municipal
 complex and installation of a fence
 at Recycling Center, including all
 work  and  materials  necessary
@@ -421,6 +432,7 @@ Ordinance to the extent of any inconsistency herewith. The resolution in the for
 Finance Board showing full detail of the amended capital budget and capital program as approved by the
 Director, Division of Local Government Services, Department of Community Affairs, State of New Jersey is
 on file with the Township Clerk and is available for public inspection.
+SECTION 6:
 The following additional matters are hereby determined, declared, recited and stated:
 The Improvement described in Section 3 of this Bond Ordinance is not a current expense
 and is a capital improvement or property that the Township may lawfully make or acquire as general
@@ -438,6 +450,7 @@ Law, is increased by the authorization of the Bonds and Notes provided in this B
 $6,345,100 and the obligations authorized herein will be within all debt limitations prescribed by the Local
 An aggregate amount not exceeding $85,000 for items of expense listed in and permitted
 under Section 20 of the Local Bond Law is included in the estimated cost of the Improvements, as indicated
+SECTION 7:
 Any funds or grant monies received for the purpose described in Section 3 of this Ordinance shall
 be used for financing said Improvement by application thereof either to direct payment of the cost of said
 Improvement or to the payment or reduction of the authorization of the obligations of the Township
@@ -477,12 +490,14 @@ present in favor, the Bond Ordinance Providing an Appropriation of $275,000 for 
 Utililty Improvements in and by the Township of Old Bridge, in the County of Middlesex, New
 Jesey and Authorizing the Issuance of $261,200 Bonds or Notes of the Township for Financing
 Part of the Appropriation was approved. The Public Hearing will be held on April 9, 2024.
-Combined Council Meeting February 27, 2024
+Combined Council Meeting February 27, 2024  Page 7 of 19
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/eef783ef-c7cf-48bc-af30-810fae56f44b/February_27_2024_Signed_Minutes.pdf?disposition=inline#page=8) (text recognition)
 
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Muphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 24-06
@@ -589,15 +604,19 @@ such undertaking from time to time in connection with any change in law, or inte
 such undertaking is and continues to be, in the opinion of a nationally recognized bond counsel, consistent
 with the requirements of the Rule. In the event that the Township fails to comply with its undertaking, the
 Township shall not be liable for any monetary damages, and the remedy shall be limited to specific
+performance of the undertaking
+SECTION 10:
 This Bond Ordinance constitutes a declaration of official intent under Treasury Regulation Section
 The Township reasonably expects to pay expenditures with respect to the Improvement prior to
 the date that Township incurs debt obligations under this Bond Ordinance. The Township reasonably
 expects to reimburse such expenditures with the proceeds of debt to be incurred by the Township under
 The maximum principal amount of debt expected to be issued for payment of the
+cost of the Improvement is $261,200.
 On a motion by Council Person Desai, seconded by Council Person Murphy, with everyone
 present in favor, the Bond Ordinance Providing Funding for Parking Lot Improvements for the
 Parking Utility for the Township of Old Bridge and Appropriating $50,000 for Such Purpose was
 approved. The Public Hearing will be held on April 9, 2024.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Muphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -676,6 +695,7 @@ accompanying documents so required by the approving board.
 application to the approving board. The approving board shall have 45 days after receipt of
 a written appeal to determine if the application is complete. The board shall affirm, modify or
 reverse the decision of the administrative officer.
+H.-M. No changes.
 SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
 to the extent of such inconsistency.
@@ -704,6 +724,7 @@ of the following dates: (1) on the date the Mayor affixes his/her signature ther
 to the Municipal Council by delivering it to the Municipal Clerk pursuant to
 N.J.S.A. 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the Ordinance
 pursuant to N.J.S.A. 40:69A-41 applicable when the Mayor has failed to return the Ordinance;
+whichever occurs first
 If the Mayor vetoes the Ordinance (in the manner set forth at N.J.S.A. 40:69A-41), this Ordinance
 shall become effective upon the Township Council's vote to override the Mayor's veto
 Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty
@@ -713,6 +734,7 @@ at least two thirds (2/3) of all the members of the council vote in favor of suc
 On a motion by Council Person Desai, seconded by Council Vice President Dr. Greenberg-Belli,
 with everyone present in favor, Ordinance No. 24-02 Amending the Code of the Township of Old
 Bridge, Specifically Article VIII "Day Care Program" Section 160-31 "Fees for Full Day Summer
+Camp" was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Muphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Absent from Dias: None
@@ -769,6 +791,7 @@ Bridge, Specifically Article VIll "Day Care Program" Section 160-31 Fees for Ful
 Camp" was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Muphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -786,22 +809,22 @@ SECTION 2:  ORDINANCE
 §160-2 B of Chapter 160, Article I of the Code of the Township of Old Bridge be and is hereby amended to
 read as follows [added portions are underlined and bolded; deleted portions have strikethrough]:
 § 160-2 Hockey league; instruction hockey.
-A.
+A.  No changes
 B.  Fees. Pursuant to the recommendation of Old Bridge Township's Director of Recreation, fees for
 the instructional hockey and hockey league programs are set as follows:
-Hockey league.
+(1)  Hockey league.
 Program  Resident Fee*  Nonresident Fee*
-Mite-C  $1,725
+Mite-C  $1,725  $1,870
 Mite-B  $1,870  $2,015
 Squirt  $2,845  $2,990
 Peewee  $2,990  $3,135
 Bantam  $3,135  $3,280
 Midget Minor  $1,870  $2,015
 Midget Major  $1,870  $2,015
-Instructional hockey.
+(2)  Instructional hockey.
 Session  Resident Fee  Nonresident Fee
-First session  $400
-Second session  $400
+First session  $350  $400
+Second session  $350  $400
 Mites reduced from full ice to cross-ice.
 Midgets short season ending December 1, 2016.
 The above fees will be reduced by $500 for goalies for Squirt through Midget levels All
@@ -830,6 +853,7 @@ D. Notwithstanding any other provision hereof, this Ordinance shall not take eff
 (20) days after its final passage by the Council and approval by the Mayor, where such approval
 is required, unless the Council shall have also adopted a resolution declaring an emergency
 and at least two thirds (2/3) of all the members of the council vote in favor of such resolution.
+CONSENT AGENDA
 On a motion by Council Person Paskitti, seconded by Council Vice President Dr. Greenberg-Belli
 the consent agenda was brought forward for consideration and for items for separation.
 Council Person DePalma requested item #C-1, separated.
@@ -890,7 +914,7 @@ County of Middlesex and State of New Jersey as follows:
 1. The Old Bridge Township Police Department shall and is hereby authorized to accept the Safe and
 Secure Communities Program Grant Funding (Grant#24-1215) in the State Subaward amount of
 $45, 150.00 for the State Fiscal Period 2024 (March 15, 2024 to March 14, 2025)
-Combined Council Meeting February 27, 2024
+Combined Council Meeting February 27, 2024  Page 13 of 19
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/eef783ef-c7cf-48bc-af30-810fae56f44b/February_27_2024_Signed_Minutes.pdf?disposition=inline#page=14) (text recognition)
 
@@ -1020,14 +1044,14 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, New Jersey, that in accordance with N.J.S.A. 40A:4-20, an emergency temporary
 appropriation be and same is hereby made for in the amount of $595,500.00 and that said emergency
 temporary appropriation shall be provided in full in the CY 2024 budget.
-Other Expenses
+Other Expenses  $ 548,000.00
 TOTAL CURRENT BUDGET  $ 548,000.00
 ARENA UTILITY BUDGET
 Salary & Wages  $  20,000.00
 Social Security  $  2,000.00
 Other Expenses  25,000.00
 TOTAL ARENA UTILITY BUDGET  47,500.00
-595,500.00
+TOTAL  595,500.00
 On a motion by Council Person DePalma, seconded by Council Person DeCaro Resolution No. 24-
 81 Awarding Contract #2024-38 to DeSantis Construction, Inc. for Old Bridge Police Department
 Parking Lot Expansion Bid Amount of $275,825.84 (Capital) was tabled.
@@ -1068,6 +1092,7 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-82
 APPROVING AN AMENDMENT TO CONTRACT #2024-01PS FOR PROFESSIONAL SERVICES WITH
 CGP&H LLC INCREASING CONTRACT FOR ADDITIONAL $34,437.69 FOR THE TOWNSHIP OF OLD
+BRIDGE
 WHEREAS, by Resolution #24-11, on January 1, 2024, the Township Council awarded a contract
 to CGP&H LLC for Professional Services to act as an Administrative Agent Consultant for the Affordable
 Housing Program in the Township of Old Bridge for the months of January 1, 2024, through December 31,
@@ -1140,6 +1165,7 @@ NOW, THEREFORE, the governing body/board resolves that:
 1. Mayor Eleanor Walker or the successor to the Office of Mayor is hereby authorized to:
 make application for such a loan and/or such a grant,
 provide additional application information and furnish such documents as may be required,
+and
 act as the authorized correspondent of the above-named applicant;
 2. The applicant agrees to provide its matching share to the Green Acres funding request, if a match
 is required, in the amount of $503,454.00;
@@ -1225,6 +1251,7 @@ Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 OPEN PUBLIC MEETING LAW
 RESOLUTION NO. 24-91

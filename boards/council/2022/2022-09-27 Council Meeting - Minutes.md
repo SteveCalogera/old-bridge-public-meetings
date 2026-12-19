@@ -10,6 +10,10 @@
 COMBINED MEETING OF THE TOWNSHIP COUNCIL OF THE
 TOWNSHIP OF OLD BRIDGE
 September 27, 2022
+A Combined Meeting of the Township Council of the Township of Old Bridge was held on Tuesday,
+September 27, 2022. The meeting was called to order by Council Vice-President Walker who asked all present
+to participate in the flag salute. Vice-President Walker asked for a moment of silence for all those who are
+protecting our freedom both here and abroad and all first responders.
 Mayor Henry asked for a moment of silence for the death of a township employee Ms. Beth Cunningham.
 Himanshu Shah, Business Administrator, stated that Elizabeth Cunningham, whom he called Super Beth on
 speed skates, passed away on September 8, 2022. Beth Cunningham was dedicated and a very hard-working
@@ -86,6 +90,8 @@ license years and there has been no objections received from the Police Departme
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, and Council Vice-
 Nays: None
 Absent from Dias: None
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO 22-211
 RESOLUTION RENEWING PLENARY RETAIL CONSUMPTION LICENSE,
 LIQUOR LICENSE #1209-33-007-, KOI OLD BRIDGE GROUP, LLC
 WHEREAS, the applicant listed below has applied to the Township of Old Bridge, in the County of
@@ -107,6 +113,7 @@ On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person DeP
 everyone present in favor, the resolution approving liquor license renewal for plenary retail
 consumption license no. 1209-33-007 for the 2022-2023 license year was approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, and Council Vice-
+President Walker
 Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -131,8 +138,12 @@ On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Des
 present in favor, the resolution approving the person to person liquor transfer from KOI Old Bridge
 Group to Old Bridge Holdings II, LLC was approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, and Council Vice-
+President Walker
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 22-213
 RESOLUTION OF THE TOWNSHIP OF OLD BRIDGE, COUNTY OF MIDDLESEX,
 STATE OF NEW JERSEY APPROVING A PERSON-TO-PERSON LIQUOR LICENSE
 TRANSFER LIQUOR LICENSE # 1209-33-007-008 FROM KOI
@@ -185,7 +196,7 @@ of Middlesex, State of New Jersey, that all bills, claims and statements summari
 Township evidenced by the bill listing as approved by the Business Administrator after preaudit and control by the
 Director of Finance and after review by the finance committee, be and are hereby approved and filed as necessary.
 Accounts Payable  $11,776,878.12
-$ 1,049,402.22
+09/16/2022  Payroll  $ 1,049,402.22
 09/16/2022  Payroll Overtime  $  31,841.44
 TOTAL  $12,858,121.78
 APPROVAL OF MINUTES OF PREVIOUS MEETING
@@ -193,6 +204,7 @@ On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Pas
 present in favor, the combined regular council meeting minutes of July 12, 2022 were approved
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council Vice-President Walker
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-249
@@ -238,14 +250,15 @@ E.  A certificate of sales tax authority shall be submitted.
 The sale of flowers or plants shall be limited to a period within 48 hours of fourteen (14) calendar days
 before of the occurrence of any national holiday or religious holiday.
 The sale of flowers or plants shall not be permitted within 2,000 feet of any florist shop.
-Written notarized permission of the property owner is required for any sales of plants or flowers on
+H.G  Written notarized permission of the property owner is required for any sales of plants or flowers on
+private property.
 Approval of the location is required by the Zoning Officer and Department of Police. The Zoning Officer
 or Department of Police may deny a permit to any person or entity upon making a determination that the
 proposed location presents a danger to health, safety or welfare.
 A hearing of any denial of a permit shall be allowed upon request of an unsuccessful applicant if such
 request for hearing is made within five days of the denial of any permit. The Township Administrator or his or her
 designee shall conduct the said hearing.
-No signs or banners are permitted attracting business to the licensed location
+K.J.  No signs or banners are permitted attracting business to the licensed location
 Ł.K.  No other merchandise shall be offered for sale, such as but not limited to dolls, stuffed animals,
 paintings, furniture.
 AA.L  No such sales are permitted upon municipal lands.
@@ -274,16 +287,21 @@ members of the council vote in favor of such resolution.
 On a motion by Council Person Paskitti seconded by Council Person DePalma, with everyone present in
 favor, to adopt the amendment of Ordinance 2022-24 the title was to read --
 was adopted.
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, and Council Vice-
+President Walker
 Nays: None
+Abstentions: None
 Absent from Dais: None
 On a motion by Council Person Paskitti seconded by Council Person DePalma, with everyone present in
 favor, ordinance 2022-24 was adopted.
 Ms. Sawant, Township Planner spoke about ordinance 2022-24. Stating that the area was already slated for
 non-residential development as part of an approved GDP. However, when the GDP was approved there were
 no bulk standards. By creating the ED04 we can create bulk standards and the application process can be
+reviewed thoroughly.
 OPEN TO THE PUBLIC
 Hearing no one from the public wishing to be heard Council Vice-President Walker asked for Council
+Comment.
 COUNCIL COMMENT
 Council Person DeCaro asked if this is specific to the one area?
 Veena, Township Planner said that is correct.
@@ -391,7 +409,7 @@ skating, bowling, martial arts, CrossFit, cycling, yoga studios, boxing
 and and similar uses;
 [4]  Theaters for the performing arts, sports etc.; movie theaters and similar
 events (excluding adult entertainment);
-Amusement parks;
+15]  Amusement parks;
 Funeral homes:
 Day-care facilities, including child-care and adult-care centers;
 Animal day cares, kennels, hospitals and clinics, but not including the
@@ -444,7 +462,7 @@ permitted in any of the yards except, for the front yard. Such areas shall be sc
 landscaping and a six-foot high fence.
 Signage: Signage shall comply with all sections of the Land Development Ordinance
 related to signage.
-Buffers:
+(e)  Buffers:
 A minimum twenty-five (25) foot landscaped buffer shall be required to
 shield Texas Road from parking lot illumination headlight glare and
 fumes.  . Any other street right-of-way shall have a fifteen-foot-wide
@@ -465,7 +483,7 @@ that are proposed. The required parking for light industrial uses, mini-
 warehousing, and wholesale stores and showroom uses shall be
 provided at a minimum of 0.2 spaces per 1,000 square feet and a
 maximum of 2.5 spaces per 1,000 square feet.
-No parking area or off-street loading space shall be located closer than
+13]  No parking area or off-street loading space shall be located closer than
 twenty-five (25) feet to any rear and side lot line.
 14]  Parking areas and commercial buildings shall be separated by a
 minimum distance of ten (10) feet.
@@ -603,7 +621,7 @@ person shall permit any person to engage in any lawful activity in connection wi
 A separate license shall be required for each day and each location in which 500 1000 or more people
 assemble or can reasonably be anticipated to assemble.  The fee for each license shall be $250.00 and
 paid to the Township of Old Bridge.  The Township has the authority to waive any fees that may be required
-Chapter 169.
+under  Chapter 169.
 §169-2 Conditions for issuance of license.
 Before the issuance of a license, the applicant shall first:
 No changes
@@ -664,9 +682,11 @@ signature thereto and returns same to the Municipal Council by delivering it to 
 NUSA 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the Ordinance pursuant to NJSA
 40:69A-41 applicable when the Mayor has failed to return the Ordinance; whichever occurs first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this Ordinance should become
+effective upon the Township Council's vote to override the Mayor's veto.
 C. Notwithstanding any other provision hereof, this Ordinance should not take effect less than twenty (20) days
 after its final passage by the Council and approval by the Mayor, where such approval is required, unless the
 Council should have also adopted a resolution declaring an emergency and at least two thirds (2/3) of the
+members of the council vote in favor of such resolution.
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Walker, with everyone
 present in favor, Ordinance 2022-28 was opened to the public for comment.
 OPEN TO THE PUBLIC
@@ -733,12 +753,14 @@ Figure Skating Instructional Lessons
 September 27, 2022, Council Combined Meeting  Page 11 of 20
 Program  Resident Fee  Nonresident
 8 -week session  $40  $75  $50  $125
+12 week session  $60  $75
 SECTION 3: INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are hereby repealed to
 the extent of such inconsistency.
 SECTION 4: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this Ordinance shall be adjudged invalid, such adjudication shall
 apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid and
+effective.
 SECTION 5:  EFFECTIVE DATE
 A.  Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of the
 following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal
@@ -789,6 +811,7 @@ Dynamic Engineering written consent for site specific amendment to the WQMP to e
 the Middlesex County Utilities Authority (MCUA) to include Block 6303 Lot 9 & 10 in the Township of Old Bridge;
 WHEREAS, this property is designated and part of the Township of Old Bridge Runyon Redevelopment
 Area and sewer service in this area furthers the goals of the Township 's Master Plan and Land Development
+Ordinance; and
 WHEREAS, Middlesex County requires written consent from Old Bridge Township for the proposed site
 specific amendment to the Water Quality Management Plan (WQMP) to expand sewer service area of the
 Middlesex County Utilities Authority (MCUA) to include Block 6303 Lots 9 &10.
@@ -827,6 +850,11 @@ State Contract #T3121 a Microsoft Enterprise Software Maintenance Agreement for 
 accordance with the written quotation received from CDW-G, LLC on August 18, 2022, with a price not to exceed
 $143,862.03 ($47,954.01annually) a copy of which is on file with the Finance Department, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County
+of Middlesex, State of New Jersey, as follows:
+CDW-G, LLC located at CDW Government Inc., 75 Remittance Drive, Suite
+1515, Chicago, Illinois 60675-1515 is hereby awarded a contract for thirty-six
+(36) months in the amount not to exceed $143,862.03 ($47,954.01 annually) for
+the purchase of Microsoft Enterprise Software Maintenance Agreement for
 computing needs under State Contract #T3121.
 2.  The award under State Contract #T3121 is contingent upon the issuance of a
 Certification of Availability of
@@ -933,6 +961,7 @@ of Middlesex, State of New Jersey that Final Change Order #1 for Contract #2021-
 EXCAVATING, Inc. is hereby authorized as set forth in the attached Change Order.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order is as follows:
 .. $313,139.50
+CHANGE ORDER #1 .  Minus  <23,630.40>
 TOTAL AMOUNT  $289,509.10
 BE IT FURTHER RESOLVED that the Mayor and Clerk of the Township of Old Bridge are hereby
 authorized to execute such written contract documents as may be approved or necessary in form by the Township
@@ -1062,6 +1091,7 @@ Recycling@OldBridge.com for more information and to make an appointment.
 The Old Bridge John Piccolo Ice Arena opens to the public on Monday, October 10th. Fall Recreation classes
 also start that week. Please go to oldbridge.com/recreation for all updated public session information.
 PUBLIC COMMENT
+Maryann Sweet, Cheesequake Village, thanked Mayor Owen Henry and everyone who had anything to do with
 Council for everything they do for us
 DISCUSSION ORDINANCE(S)
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Paskitti, with everyone
@@ -1127,7 +1157,7 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 and acquisition. Copies are available for inspection or acquisition during regular weekday working hours and
 arrangements have been made for the publication of said proposed Ordinance in pamphlet or other similar form
 which will be available for purchase from the Township Clerk.
-SECTION 6:
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption of this
 Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions of N.J.S
 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further directed
@@ -1189,7 +1219,7 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 and acquisition. Copies are available for inspection or acquisition during regular weekday working hours and
 arrangements have been made for the publication of said proposed Ordinance in pamphlet or other similar form
 which will be available for purchase from the Township Clerk.
-EFFECTIVE DATE
+SECTION 6:  EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of the
 following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal
 Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or (2) on the tenth day
@@ -1368,6 +1398,7 @@ On a motion by Council Person, Dr. Greenberg-Belli, seconded by Council Person P
 present in favor the meeting was adjourned at 9:55pm.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti and Council Vice-
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Mary R. Sohor, President
 hitchinsen

@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2025-01-28
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0e6f0dbe-237e-4e00-bd5a-ec599b635245/Regular_Combined_Council_Meeting_Mintues_Janua.pdf?disposition=inline) (21 pages)
+- **Video transcript of this meeting:** [2025-01-28 Council Meeting - Transcript](2025-01-28%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
@@ -86,13 +87,13 @@ COUNCIL REPRESENTATIVE TO THE SHADE TREE COMMISSION
 WHEREAS, the following members are being appointed to the Shade Tree Commission:
 Type/
 Term Appt.  Expiration Position  Appointed Name
-1 Year 1/1/2025 12/31/2025  Township Dr. Anita Greenberg-
+1 Year 1/1/2025 12/31/2025  Member of the  Township Dr. Anita Greenberg-
 Governing Body Council
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the preceding
 appointments be and are hereby made and the composition of the board is as follows:
 Board  Appointed Name
 Shade  5
-Tree  1/1/2022  12/31/2025  Member  Nancy Jasko
+Tree  1/1/2022  12/31/2025  Member  Mayor  Nancy Jasko
 Years
 Shade  5
 Tree  Years  1/1/2023  12/31/2027  Member  Mayor  Joseph M. Adelfio
@@ -180,6 +181,7 @@ Absent from Dias: None
 Appointing Members to the Zoning Board of Adjustment
 On a motion by Council President Sohor, the appointment of Benjamin Stoner as Board Member
 to the Old Bridge Zoning Board of Adjustment, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Garcia, Council Vice President Dr. Greenberg-Belli,
 and Council President Sohor
 Nays: Councilman Paskitti
@@ -187,9 +189,11 @@ Abstentions: Councilwoman DeCaro
 Absent from Dias: None
 On a motion by Council Vice President Dr. Greenberg-Belli, the appointment of Devinder Singh to
 an unexpired term as Alternate #1 to the Old Bridge Zoning Board of Adjustment, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: Councilwoman DeCaro
+Abstentions: None
 Absent from Dias: None
 On a motion by Councilman Paskitti, with everyone present in favor, the appointment of Dolores
 Gomez, to an unexpired term as Alternate #2 to the Old Bridge Zoning Board of Adjustment, was
@@ -324,6 +328,7 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
+Amount
 01/28/2025  Accounts Payable  $  14,592,730.29
 01/03/2025  Payroll  $  1,152,580.01
 01/03/2025  Payroll Overtime  $  41,895.62
@@ -340,6 +345,7 @@ Public Hearing set for February 11, 2025.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Council Vice President Dr.
 Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: Councilman Paskitti
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 25-01
@@ -360,7 +366,9 @@ BE IT ORDAINED that Chapter 5, Article XIII, §5-97 "Testing procedures for entr
 applications; qualifications" be and is hereby amended as follows (additions are bolded and underlined;
 deletions have a strikethrough):
 § 5-97 Testing procedures for entry level officers; applications; qualifications.
+Eligibility.
 (1) No person shall be appointed as a member of the Old Bridge Township Police Department
+unless he or she:
 (a) Is a citizen of the United States and a resident of New Jersey and meets the age
 requirements pursuant to N.J.S.A. 40A: 14-127.
 (b) Is sound in body and of good health sufficient to satisfy the Board of Trustees of the Police
@@ -393,6 +401,8 @@ repealed to the extent of such inconsistency.
 SECTION 4. PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such
 adjudication shall apply only to the section, paragraph, clause or provision so adjudged and the remainder
+shall be deemed valid and effective.
+SECTION 5. EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the
 earlier of the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same
 to the Municipal Council by delivering it to the Municipal Clerk pursuant to NJSA 40A:69A-41 or (2) on the
@@ -489,6 +499,7 @@ Intersections" was approved on First Reading.
 Public Hearing set for February 11, 2025.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, Council President Sohor
+Nays: None
 Abstentions: None
 Combined Council Meeting January 28, 2025  Page 7 of 21
 
@@ -584,6 +595,7 @@ the extent of such inconsistency.
 SECTION 4: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this Ordinance shall be adjudged invalid, such adjudication shall
 apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid
+and effective.
 SECTION 5:  EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of
 the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the
@@ -706,7 +718,7 @@ School Yr.  Total Fees  % Increase  sincrease
 2025-2026  $45,260.99  8.00%  $3,620.88
 2026-2027  $48,881.86  8.00%  $3,910.55
 2027-2028  $52,792.41  8.00%  $4,755.74
-2028-2029
+2028-2029  $57,548.16  8.00%  $4,755.75
 + ($532.55) adj.
 WHEREAS, The BOE shall provide the Township with monthly invoices, September through June,
 equal to one-tenth (1/10) of the total annual fees. For the 2024-2025 school year, the BOE shall invoice the
@@ -763,15 +775,17 @@ Insurance Consultant for the Township of Old Bridge.
 This contract is awarded for a term not to exceed the current budget year. A certification
 of Availability of Funds #3133 has been received for the contract assuring that there are
 sufficient funds in the appropriation(s) to fund the purchases anticipated in the current
+budget year.
 The availability of a sufficient appropriation to fund the contract authorized in this
 resolution is an express and mandatory condition of the award of this contract. To the
-Combined Council Meeting January 28, 2025
+Combined Council Meeting January 28, 2025  Page 11 of 21
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0e6f0dbe-237e-4e00-bd5a-ec599b635245/Regular_Combined_Council_Meeting_Mintues_Janua.pdf?disposition=inline#page=12) (text recognition)
 
 extent this contract contemplates expenditures in future budget year, such amounts are
 not certified and any expenditure pursuant to this contract is wholly contingent upon the
 municipal governing body establishing an appropriation from which such future
+purchases will be paid.
 5.  This is a contract for professional services and according to New Jersey Public Contract
 law, the Township Clerk shall publish a statement of reasons for awarding of the contract,
 to wit: Health Insurance Consultant for the Township of Old Bridge
@@ -797,6 +811,7 @@ to perform inspection services for the Perrine Road and Old Water Works Road Imp
 Contract #2024-49 awarded to Meco, Inc.; and
 WHEREAS, the Township Engineering Office solicited proposals for inspection services for the
 Old Water Works Road Improvement project and three (3) engineering firms submitted proposals on
+January 15, 2025:
 CME Associates
 Environmental Resolutions, Inc.
 French & Parrello Associates
@@ -804,6 +819,7 @@ WHEREAS, CME Associates located at 1460 Route 9 South, Howell, New Jersey 07731,
 licensed New Jersey engineering firm which is recognized as capable and available to undertake such
 WHEREAS, the Township Council wishes to authorize a contract with CME Associates for
 purposes of providing the aforesaid professional engineering inspection services to the Township of Old
+Bridge.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey as follows:
 A contract 2025-13PS for professional services is authorized to be entered into with CME
@@ -813,6 +829,7 @@ Road and Old Water Works Road Improvement project, in accordance with the terms 
 Its proposal, a copy of which is on file with the Township Engineer.
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3152 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of this award.
@@ -845,9 +862,9 @@ awarded to Meco, Inc.; and
 WHEREAS, the Township Engineering Office solicited proposals for inspection services for the
 Old Water Works Road Improvement project and three (3) engineering firms submitted proposals on
 January 15, 2025:
-CME Associates
-Remington & Vernick
-Environmental Resolutions, Inc.
+CME Associates  $13,124.00
+Remington & Vernick  $16,825.00
+Environmental Resolutions, Inc.  $51,220.00
 French & Parrello Associates  No Response
 WHEREAS, CME Associates located at 1460 Route 9 South, Howell, New Jersey 07731, is a
 licensed New Jersey engineering firm which is recognized as capable and available to undertake such
@@ -862,6 +879,7 @@ Works Road Improvement project, in accordance with the terms of its proposal, a 
 which is on file with the Township Engineer.
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3151 certifying the existence of a sufficient appropriation to fund the said
+contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of this award
@@ -919,6 +937,7 @@ disabled as of the date of same, and
 WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
+Billing to be
 1082  192.11  2024  $1,914.22  $1,914.22
 Ramos, Nicholas  2025  $2,528.39
 12281  21  2024  $2,480.40
@@ -946,6 +965,7 @@ Social Services, Matthew Mercurio, attached hereto and incorporated herein;
 NOW, THEREFORE BE IT RESOLVED by the Old Bridge Township Council of the Township of
 Old Bridge, County of Middlesex, State of New Jersey that the Township Council does hereby approve
 the revised minutes for Geick Park completely inclusive playground public hearing at Council meeting on
+December 17, 2024, as set forth above.
 RESOLUTION APPROVING MEMORANDUM OF UNDERSTANDING BETWEEN THE COUNTY OF  POT OLD BRIDE FOR E OF BETEL LEANT
 MIDDLESEX AND THE TOWNSHIP OF OLD BRIDGE FOR USE OF SPECIALIZED EQUIPMENT
 WHEREAS, the County of Middlesex Department of Public Safety and Health is interested in
@@ -1074,6 +1094,7 @@ On a motion by Councilman DePalma, seconded by Councilman Paskitti, with everyon
 favor, Item #C-6, Resolution No. 25-60 entitled, "Resolution Authorizing The Purchase And
 Installation Of A Park Pavillion At Geick Park For The Department Of Parks And Recreation Under
 State Approved Co-Op ESCNJ #65MCESCCPS-24/25-01 In The Amount Of $221,916.00 (Capital)" was
+approved.
 Roll Call:
 Ayes: Council Persons Accettulli, DeCaro DePalma, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
@@ -1239,6 +1260,7 @@ everyone in favor, Council agreed to extend the meeting past 11 pm.
 Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Absent from Dias: None
 On a motion by Councilman Paskitti, seconded by Councilwoman DeCaro, with everyone
 present in favor, Resolution No. 25-66 entitled, "Resolution Establishing The Fourth Round

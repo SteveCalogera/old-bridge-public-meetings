@@ -64,8 +64,10 @@ On a motion by Council Person Paskitti, seconded by Council Person Dr. Greenberg
 everyone present in favor, the bill list in the amount of $18,061,068.49 was approved.
 Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker, and
+Council President Sohor
 Nays: None
 Abstentions:
+Absent from Dias:
 Combined Council Meeting June 13, 2023,  Page 1 of 29
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6842f587-822b-4399-bcc3-a8aa5d599046/Minutes_June_13__2023.pdf?disposition=inline#page=2) (text recognition)
@@ -125,6 +127,7 @@ building or accessory structure located in a non-residential zoning district tha
 100 s.f. (square feet) or less in area, the side and rear yard setback requirements
 may be reduced to 20' unless the property line in question abuts a residential zone
 or a residentially developed property.
+***
 SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
 to the extent of such inconsistency.
@@ -287,6 +290,7 @@ WHEREAS, the Township Council of the Township of Old Bridge desires to adopt the
 Road 2 Redevelopment Plan and to amend the Township's Zoning Map by adoption of this ordinance.
 NOW THEREFORE BE IT ORDAINED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey as follows:
+SECTION 1.
 Combined Council Meeting June 13, 2023,  Page 4 of 29
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6842f587-822b-4399-bcc3-a8aa5d599046/Minutes_June_13__2023.pdf?disposition=inline#page=5) (text recognition)
@@ -488,7 +492,7 @@ of N.J.S.A. 40:55D-53 as state above.
 SECTION 3:  INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this ordinance are hereby
 repeated to the extent of such inconsistency.
-PARTIAL INVALIDITY
+SECTION 4:  PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this Ordinance shall be adjudged invalid, such
 adjudication shall apply only to the section, paragraph, clause or provision so adjudged and the remainder
 shall be deemed valid and effective.
@@ -672,13 +676,13 @@ Combined Council Meeting June 13, 2023,
 The number of chickens permitted shall be five (5) female chickens, per 5,000
 square feet of lot size, with the minimum lot size being 10,000 square feet, but in
 no case shall there be more than 15 chickens.
-No person shall keep a rooster or a male chicken on any residential lot of less than
+(2)  No person shall keep a rooster or a male chicken on any residential lot of less than
 five (5) acres
 No person who rents the property where chickens are proposed to be kept or
 maintained may obtain a Zoning Permit without first receiving written permission
 from an owner of the property. Such written permission shall be provided to the
 Zoning Officer at the time of application.
-On properties where the owner is keeping the chickens, the Zoning Permit shall
+(4)  On properties where the owner is keeping the chickens, the Zoning Permit shall
 terminate in the case of change in ownership. On properties that are rented, and
 the tenants are keeping the chickens, the Zoning Permit shall terminate on change
 Applicants for a Zoning Permit for the keeping of chickens shall present, as part
@@ -696,7 +700,7 @@ chicken run that provides a minimum of five (5) square feet per adult bird. The 
 shall be attached to the coop such that chickens are at no time outside of both the
 coop and run.  The shelter/coop and run shall be treated as an accessory structure
 and for purposes of this section shall not exceed 2% of the subject property or 600
-square feet
+square feet  ever is smaller.
 (9  The chicken  shall be bird, rat, and predator proof, and designed to be
 visually compatible with the residential area.
 Chain link, metal wire, poultry, or mesh fence shall fully enclose the chicken run
@@ -710,25 +714,25 @@ structure setbacks for  the zone in which it is located, as set forth in 250 Att
 , Appendix E, Sched  le of Area, Height and Yard Requirements, of the Old Bridge
 Township Land Deve  opment Ordinance, as amended from time to time. In no
 case, however, shall  icken shelter/coop and chicken run be located less than
-ing property line. In the case of a corner property, the
+ten (10) feet from an  ing property line. In the case of a corner property, the
 e treated as a front yard for purposes of this section.
 The chicken shelter/coop shall comply with applicable impervious and building
 coverage standards for the zone.
 13)  'he fenced chicken run shall be well drained so that there is no accumulation of
 moisture.  the coop floor  shall be raised a minimum of six (6) inches above the
-The floors and walls of the chicken shelter or coop shall be
+surrounding grade  The floors and walls of the chicken shelter or coop shall be
 condition, with all droppings collected at least weekly.
 Droppings shall be kept in a covered and secured metal container until disposed
 of or transported oft-premises.
 (14)  All chicken feed shall be kept in a covered and secured metal container off of the
 ground and inside the coop or other structure as may be the case.
-Permits shall be obtained for the chicken shelter/coop: construction, electric, and
+(15)  Permits shall be obtained for the chicken shelter/coop: construction, electric, and
 plumbing, as applicable. Electric lines shall be installed underground. Electrical
 connections to a coop must be installed pursuant to a permit and be permanent in
 nature (Temporary connections are prohibited).
 (16)  If, for any reason, an applicant no longer wishes to keep and/or raise chickens,
 they shall be removed from the property in a humane manner.
-The Zoning Officer and/or Code Enforcement Officer shall have the right to
+(7)  The Zoning Officer and/or Code Enforcement Officer shall have the right to
 periodically inspect the premises to ascertain compliance with these regulations.
 (18)  Chickens shall be kept  and maintained at all times in a humane manner and in
 accordance with good agricultural practices. The Animal Control Officer/Cruelty
@@ -793,6 +797,7 @@ ENTITLED "REQUIREMENTS FOR LICENSES"
 BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of Middlesex
 and State of New Jersey as follows (additions are bolded and underlined; deletions have strikethrough):
 SECTION 1: PURPOSE
+The purpose of this Ordinance is to add/amend certain regulations included in Chapter 527, §527-5 of the
 Township Code, entitled "Requirements for licenses" to protect against excessive travel time, distance
 and cost to the public for recovery of vehicles towed in the Township of Old Bridge.
 SECTION 2: ORDINANCE
@@ -880,6 +885,7 @@ Public comment: Seeing no hands the public comment portion was closed.
 Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
+Nays:
 Abstentions: None
 Combined Council Meeting June 13, 2023,  Page 12 of 29
 
@@ -898,15 +904,18 @@ NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Br
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License for the
 2023-24 license period (July 1, 2023-June 30, 2024) as listed below.
 GRILLESTONE, LLC
+2658 ROUTE 516
 OLD BRIDGE, NJ 08857
-1209-33-005-017
-1. Digital Surveillance to continue
+Licensee#  1209-33-005-017
+Conditions:  1. Digital Surveillance to continue
 2. No Go-Go Dancing
 On a motion by Council Person Walker, seconded by Council Person DePalma, with everyone
 present in favor the Resolution Authorizing A Person-To-Person Liquor License 1209-33-034 from
 Route 18 Liquor, LLC to AM Maple Street, LLC was approved.
 Kate Hutchinson, Township Clerk stated that they met all requirements by State law & all Township
+Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
+President Sohor
 Nays:
 Abstentions: None
 TOWNSHIP OF OLD BRIDGE
@@ -1031,9 +1040,11 @@ $266,795.00 (Capital/Trust) pursuant to the May 20, 2023, Quote 1414721 submitte
 Altec Industries Inc., Sourcewell Contract #110421-ALT.
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #2999 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3.  The Mayor and Township Clerk or other appropriate Township official are hereby
 authorized to sign the contract documents necessary to effectuate the award of this
 contract. The Township Attorney shall review any and all contractual documents prepared
+in furtherance of this award
 This Resolution is conditioned upon the following:
 To the extent required, execution of a contract approved by the Director of Law
 which is signed by the Mayor and Township Clerk or other appropriate Township
@@ -1062,6 +1073,7 @@ OLD BRIDGE, NJ 08857
 Licensee:  OLD BRIDGE LODGE 485 LOYAL ORDER OF MOOSE
 1221 ENGLISHTOWN RD
 OLD BRIDGE, NJ 08857
+1209-31-042-001
 Licensee:  THE ORDER OF THE FRIENDLY SONS OF THE SHILLELAGH INC.
 PO BOX 317,
 OLD BRIDGE, NJ 08857
@@ -1277,9 +1289,9 @@ County of Middlesex, State of New Jersey that Change Order #1 for Contract #2022
 Contracting LLC is hereby authorized as set forth in the attached Change Order #1.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order is as
 follows:
-ORIGINAL CONTRACT
-CHANGE ORDER #1 .  PLUS
-TOTAL AMOUNT
+ORIGINAL CONTRACT  .. $272,000.00
+CHANGE ORDER #1 .  PLUS  $ 7,131.11
+TOTAL AMOUNT  $279,131.11
 BE IT FURTHER RESOLVED that the Mayor and Clerk of the Township of Old Bridge are hereby
 authorized to execute such written contract documents as may be approved or necessary in form by the
 Township Attorney.
@@ -1288,7 +1300,7 @@ CHANGE ORDER
 CHANGE ORDER NO. One (1)  DATE: May 25, 2023
 CONTRACT: #2022-59
 CONTRACTOR: J&M Quality Contracting LLC.
-In accordance with the specification for the above Contract, you are hereby advised of the following
+Gentleman:  In accordance with the specification for the above Contract, you are hereby advised of the following
 changes in contract quantities; or in the case of supplementary work, agree to its performance at
 the prices state.
 Location of Proposed Change: Increase in amount of original contract.
@@ -1349,7 +1361,7 @@ Township of Old Bridge; and
 WHEREAS, Gentilini Chevrolet, having an address at 2703 Fire Road, Egg Harbor Township, NJ
 08234, has been awarded State Contract #20-FLEET-01393, for purposes of selling said vehicles; and
 WHEREAS, the Township of Old Bridge wishes to purchase three (3) Ford Escape Hybrid Vehicles
-under State Contract #20-FLEET-01393,
+under State Contract #20-FLEET-01393,  the aforesaid vehicles in the amount of $132,431.16
 (Trust/Capital), in accordance with the written quotation #EST8044 received from Gentilini Motors on May
 31, 2023, a copy of which is on file with the Finance and Clerks Department; and
 WHEREAS, N.J.S.A.40A: 11-12 permits the purchase of goods and services without advertising for
@@ -1384,6 +1396,7 @@ WHEREAS, pursuant to N.J.S.A. 52:27D-437.16(b)(1), a municipality that maintains
 local agency for the purpose of conducting inspections and enforcing laws, ordinances, and regulations
 concerning buildings and structures, is required to inspect for lead-based paint hazards in certain
 specified single-family, two-family, and multiple rental dwellings, at the time periods set forth in the
+statute; and
 WHEREAS, pursuant to N.J.S.A. 52:27D-437.16(b)(2) a municipality that does not maintain such
 a permanent local agency must hire a lead evaluation contractor, certified to provide lead paint inspection
 services by DCA, or enter a shared services agreement as permitted by law, for the purpose of
@@ -1438,6 +1451,7 @@ WHEREAS, said Director may also approve the insertion of an item of appropriatio
 amount; and
 WHEREAS, the Township of Old Bridge received $77,000.00 for the 2023 Local Recreational
 Improvement Grant and wishes to amend its CY 2023 Budget to include this additional amount as a
+revenue.
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the following insertion of
 an item of revenue in the budget of the year CY 2023:
@@ -1453,6 +1467,7 @@ Council Person DeCaro wanted clarification on the Clean Communities Grant.
 Mr. Shah, Township Administrator, stated to Ms. DeCaro that Old Bridge Township gets an annual award
 of this specific Recycling and Clean Community Grant. It is a fee from the garbage disposal that they collect
 and redistributed to the town.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
 Nays:
@@ -1539,7 +1554,7 @@ This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is signed by the
 Mayor and Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid
-C.
+C.  Compliance by the Vendor with signing the mandatory affirmative action language required
 by law.
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with Affirmative Action employee information reporting
@@ -1576,6 +1591,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $1,399,000.00 for the NJDOT Transportation
 Alternatives Set-Aside Program for the Cottrell Farm Park Pedestrian Safety Improvements and wishes to
 amend its CY 2023 Budget to include this additional amount as a revenue.
@@ -1594,6 +1610,7 @@ Council President Sohor separated Resolution 2023-153 because it's a resolution 
 submission of an application requesting funding for the 2024 NJDOT Municipal Aid Grant Program in the
 amount of $1,042,372.45 for resurfacing Princeton Road. President Sohor wanted to thank all who
 collaborated and applied for this municipal grant.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
 Nays:
@@ -1620,7 +1637,7 @@ and sign such documents electronically or as may be required for this purpose; a
 WHEREAS, this application is for site work and specifications, for the Princeton Road which
 contains a total length of 7,775 liner fee (1.47 miles) and pavement width of 36 feet wide. The pavement
 is exhibiting several types of distress due to the high traffic volumes; and
-Combined Council Meeting June 13, 2023,
+Combined Council Meeting June 13, 2023,  Page 22 of 29
 
 ## [Page 23](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6842f587-822b-4399-bcc3-a8aa5d599046/Minutes_June_13__2023.pdf?disposition=inline#page=23) (text recognition)
 
@@ -1769,7 +1786,7 @@ merging it with their two newly created lots. It's still going to be open space 
 responsible for maintenance.
 Kasey Lenning, Director of Public Works stated to Ms. DeCaro that the property is not useful, and it wouldn't
 be utilized for recreation in the future because it's a wooded lot with a small strip along the roadway that
-Combined Council Meeting June 13, 2023,
+Combined Council Meeting June 13, 2023,  Page 24 of 29
 
 ## [Page 25](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6842f587-822b-4399-bcc3-a8aa5d599046/Minutes_June_13__2023.pdf?disposition=inline#page=25) (text recognition)
 
@@ -1859,6 +1876,7 @@ REPORT OF THE TOWNSHIP CLERK
 On a motion by the Council Person Dr. Greenberg-Belli, seconded by Council Person Walker, with
 everyone present in favor, the report of the Township Clerk was accepted.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Walker, and Council
+Nays: None
 Abstentions: None
 Absent from Dais: None
 Kate Hutchinson, Township Clerk spoke about the Primary Election and the amazing staff that helped on
@@ -1921,7 +1939,7 @@ Kyle Fuentes
 Woodless Dorsainvil
 Jordan Corona
 Andrew Weiss
-Combined Council Meeting June 13, 2023,
+Combined Council Meeting June 13, 2023,  Page 26 of 29
 
 ## [Page 27](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6842f587-822b-4399-bcc3-a8aa5d599046/Minutes_June_13__2023.pdf?disposition=inline#page=27) (text recognition)
 
@@ -1972,6 +1990,7 @@ being locked and that the lights are keep on until 10pm.
 Kasey Lenning, Director of Public Works stated that as far as maintenance the township doesn't perform
 any maintenance before 8 am. Mr. Lenning stated that residents have expressed concerns about the noise.
 He further stated that signage is posted asking residents to not use power equipment on the courts for
+liability reasons and to be good stewards to our neighbors.
 Council Person DeCaro stated to Ms. Babbitt they will be looking into having a nurse available so that
 Hannah will be able to participate in the camp.
 Council Person DeCaro stated with regards to the budgetary issues she is interested in hearing more
@@ -1993,6 +2012,7 @@ Combined Council Meeting June 13, 2023,  Page 27 of 29
 ## [Page 28](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6842f587-822b-4399-bcc3-a8aa5d599046/Minutes_June_13__2023.pdf?disposition=inline#page=28) (text recognition)
 
 Council Person Garcia stated everyone have a good night and that he would see everyone in a couple of
+weeks.
 Council Person Dr. Greenberg-Belli first stated that Old Bridge is a very active and caring town and that
 there are many positive activities that have gone on in the past few weeks. Council Person Greenberg-
 Belli would like to thank Annette Maxwell for graciously donating and planting a tree in Old Bridge in
@@ -2048,9 +2068,11 @@ $150,000.00 is add new police officers to public safety. Mayor Henry wanted to m
 Mark Roselli, Township Attorney thought it would be appropriate for the Mayor since its Administration Mr.
 Shah worked with the Mayor to elaborate to set the record straight and to make it clear that there's nothing
 amiss and was never anything amiss with regards to the mishandling of Mr. Shah, Township Administrator's
+EXECUTIVE SESSION:
 ENTER INTO EXECUTIVE SESSION
 On a motion by the Council Person Dr. Greenberg-Belli, seconded by Council Person Walker, with
 everyone present in favor, the Council entered Executive Session at 9:26pm.
+Roll Call:
 Ayes: Councilmembers DeCaro, DePalma, Garcia, Greenberg-Belli, Paskitti, Walker, and Council
 President Sohor
 Nays: None

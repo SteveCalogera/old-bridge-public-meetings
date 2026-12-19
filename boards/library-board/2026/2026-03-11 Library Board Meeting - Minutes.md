@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d3a73c93-4f16-4fa4-b478-12fe9a5f7bdc/03-11-2026---Library-Board-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+MARCH 11, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Rosemarie Rivoli  Secretary
+Thomas Daily  Trustee
+Teresa Rafferty  Trustee
 Lynn Brennan  Mayor's Alternate
 Christopher Parton  Attorney
 Dawn Jenkin  Library Director
@@ -37,6 +46,13 @@ Rosemarie Rivoli, Gina Talamo and Frank Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d3a73c93-4f16-4fa4-b478-12fe9a5f7bdc/03-11-2026---Library-Board-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Thomas Daily, seconded by Teresa Rafferty to ratify the February 17, 2026
+emergency motion terminating employment of Employee #1505, effective February 17, 2026.
+Vote Yes: Lynn Brennan, Thomas Daily, Teresa Rafferty, Rosemarie Rivoli, Gina Talamo and
+Frank Weber
+Motion: made by Rosemarie Rivoli, seconded by Teresa Rafferty to accept the resignation of Irene
+Maag, Executive Assistant for Finance, effective April 2, 2026. Vote Yes: Lynn Brennan,
+Thomas Daily, Teresa Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
 Motion: made by Teresa Rafferty, seconded by Thomas Daily to approve the 10% out-of-title
 work stipend on a per diem basis to Felisha Fleming from March 18, 2026 up to and including
 March 26, 2026 as the point of contact in absence of the Library Director. Vote Yes: Lynn
@@ -58,16 +74,24 @@ listing in the amount of $469,210.92. Vote Yes: Lynn Brennan, Thomas Daily, Tere
 Rosemarie Rivoli, Gina Talamo and Frank Weber
 Old Business
 Facilities
-Ms. Jenkin gave an update on the new Facility Manager and the current projects, including
+MS. Jenkin gave an update on the new Facility Manager and the current projects, including
 obtaining estimates from cleaning services. Discussion followed regarding building cleaning.
 Atrium Renovation / QPA
 Ms. Jenkin thanked Harry Brennan for the Atrium drawings and provided a brief history of the
 garden. Ms. Jenkin stated the garden is overgrown and unmanageable and reviewed proposed
 renovations plans.
+2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d3a73c93-4f16-4fa4-b478-12fe9a5f7bdc/03-11-2026---Library-Board-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-prennan, nomas pany, teresa anery, rosemane nivon, uma falamo ana rrank weber
+One proposal exceeded the bid threshold, prompting the use of the Township's QPA through a
+Shared Services Agreement. Ms. Jenkin reported she submitted the drawing and the overview of
+the project to the municipality last week to begin collaboration. Ms. Jenkin requested Board
+approval for an expenditure not to exceed $53,000 using the Township's QPA to secure a
+landscaper. Mr. Parton recommended that a walk-through be mandatory.
+Motion: made by Rosemarie Rivoli, seconded by Lynn Brennan to approve the renovation of the
+garden with an expenditure up to $53,000 through the Township's QPA. Vote Yes: Lynn
+Brennan, Thomas Daily, Teresa Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
 Director's Report
 2025 Year in Review
 Ms. Jenkin reviewed highlights from the report included in the monthly board packet.
@@ -80,7 +104,7 @@ Ms. Jenkin announced there is an online comic book database called Comics Plus. 
 subscription costs $3,000 annually and will be added to online services.
 A database called JSTOR will also be added. The cost of the database is $700 annually.
 National Library Week
-National Library Week is the week of April 19th. Plans will be forthcoming.
+National Library Week is the week of April 19". Plans will be forthcoming.
 Renovation Updates
 It was reported the bathroom renovation is halfway through to completion. Construction on the
 server closet renovation started today. The new circulation desk has been receiving positive
@@ -90,11 +114,14 @@ Amboy Bank reported an attempted compromise of a $15,000 vendor check to the Adm
 Staff.
 Finance Office Furniture
 New furniture was ordered for the Finance Office at a cost of approximately $6,000.
-3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d3a73c93-4f16-4fa4-b478-12fe9a5f7bdc/03-11-2026---Library-Board-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
-mmergency viessaging
+Copier Contract
+The Library copier contract is in the process of being re-evaluated.
+Library Carts
+New carts have been purchased.
+Emergency Messaging
 The Library's Emergency Messaging is now live. Patrons may sign-up on the Library's website.
 Friday Programming
 Strong attendance was reported for Friday programs, including 85 attendees at the Weird NJ
@@ -115,11 +142,17 @@ Policy
 No report.
 Technology
 No report.
+4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d3a73c93-4f16-4fa4-b478-12fe9a5f7bdc/03-11-2026---Library-Board-Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Adjournment
+Motion: made by Rosemarie Rivoli, seconded by Thomas Daily to adjourn the meeting at 8:31
+p.m. All in favor.
+Respectfully submitted,
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: April 8, 2026
 Transcribed from tape by: Linda Reynolds
 Reviewed by: Gina Talamo
+5

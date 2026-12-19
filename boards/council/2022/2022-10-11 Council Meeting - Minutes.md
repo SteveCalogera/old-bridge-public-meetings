@@ -68,6 +68,7 @@ Greenberg-Belli, with everyone present in favor, the combined regular council me
 August 9, 2022, September 13, 2022, and September 27, 2022 were approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 
@@ -102,8 +103,9 @@ NOW THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bri
 of Middlesex, State of New Jersey, that all bills, claims, and statements summarized herein and against the
 Township evidenced by the bill listing as approved by the Business Administrator after preaudit and control by the
 Director of Finance and after review by the finance committee, be and are hereby approved and filed as necessary.
-Accounts Payable
-Payroll
+Date  Type  Amount
+10/11/2022  Accounts Payable  $2,311,414.11
+09/30/2022  Payroll  $1,086,118.44
 09/30/2022  Payroll Overtime  $  50,458.25
 TOTAL  $3,447,990.80
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND READING
@@ -136,7 +138,9 @@ The purpose of this Ordinance is to add certain regulations included in §164 of
 Code entitled "Fences" pursuant to the recommendations of the Township Planner.
 SECTION 2: §164-10 "Nonresidential Fences" of the Code of the Township of Old Bridge be and is hereby
 amended as follows (additions are bolded and underlined; deletions have strikethrough.):
-Nonresidential Fences
+§164-10  Nonresidential Fences
+No change
+No change
 Page 2 of 10
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0b6357bd-2a6e-453b-b42f-8cd06c49426f/Minutes_October_11_2022.pdf?disposition=inline#page=3) (text recognition)
@@ -145,6 +149,7 @@ September 27, 2022, Council Combined Meeting  Page 3 of 10
 Fences at nonresidential properties shall be 75% open and not exceed 10 feet in height. Fences at
 nonresidential properties (including farm uses) may not exceed ten (10) feet in height. Fences may
 be solid up to six feet in height but must be open beyond six feet.
+XXX
 SECTION 3:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed to the
 extent of such inconsistency.
@@ -290,6 +295,7 @@ Township Attorney Mark Roselli also stated It brings our code in compliance with
 was in effect in 2007 and further amendment done 2010 so any one hire after 2010 will have to comply.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Second Reading Public Hearing set for October 25, 2022.
@@ -349,6 +355,7 @@ on July 1, 1993, shall be grandfathered, and the amount in effect on that date s
 become the employee's absolute dollar limitation.
 [2] Employees hired on or after July 1, 1982, but before July 1, 1993. Total
 supplemental compensation for accumulated unused sick time shall not exceed the lesser of the
+Page 5 of 10
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0b6357bd-2a6e-453b-b42f-8cd06c49426f/Minutes_October_11_2022.pdf?disposition=inline#page=6) (text recognition)
 
@@ -371,6 +378,8 @@ compensation equal to the accumulated unused vacation time for the year of separ
 over of five days of unused vacation from the preceding year, subject to the limitations of § 351-5C, which is
 credited on the effective date of separation. Supplemental compensation for unused vacation shall be computed
 at the employee's daily rate of pay as of the effective date of separation.
+(e) [1] In the event of death of an employee, payment of supplemental compensation in the form
+of accumulated unused vacation time as permitted in subparagraph (d) above shall be paid to the estate of
 the employee.
 (fe) In the event an employee is dismissed for cause, no payment for supplemental
 compensation for accumulated sick or vacation time shall occur.
@@ -474,6 +483,7 @@ formally approving the application and authorizing the appropriate Township offi
 documents electronically or as may be required for this purpose; and
 WHEREAS, this application is for Topographic & Planimetric Survey, site work, civil design, plans, and
 specifications, permitting, bidding and award phases for the Cottrell Farm Park site to develop Pedestrian Safety
+Improvements; and
 WHEREAS, the scope of the work includes but is not limited to a complete design phase, clearing site,
 tree protection, lighting, electrical system, sidewalks, bike paths, curbing, drainage, traffic markings, tree planting
 and inspection fees; and
@@ -510,7 +520,9 @@ WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #
 Removal on Township Roadways in Zones 6A, 7A, 7B, and 9; and
 WHEREAS, one bid (1) bid was received and opened on October 4, 2022
 Frank Galbraith & Son Excavation and Demolition LLC
-Class 2 trucks  $248.00 per hr.
+Zone 6A  No Bid
+Zone 7A  No Bid
+Zone 7B  Class 2 trucks  $248.00 per hr.
 Class 3 trucks  $290.00 per hr.
 Zone 9 Class 2 trucks  $248.00 per hr.
 Backhoe  $398.00 per hr.
@@ -574,6 +586,7 @@ REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Desai, seconded by Council Person Walker, with everyone present in
 favor, the report of the Administrator was accepted
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
+Nays: None
 Absent from Dias: None
 Business Administrator Mr. Shah provided the following updates to Council.
 1. PROPERTY TAX REIMBURSEMENT "SENIOR FREEZE" FORMS
@@ -635,11 +648,17 @@ Page 9 of 10
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0b6357bd-2a6e-453b-b42f-8cd06c49426f/Minutes_October_11_2022.pdf?disposition=inline#page=10) (text recognition)
 
 September 27, 2022, Council Combined Meeting  Page 10 of 10
+ADJOURNMENT
 On a motion by Council Person, walker, seconded by Council Person Dr. Greenberg-Belli, with everyone
 present in favor the meeting was adjourned at 9;26pm.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
+President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 Mary R. Sohor, President
+bathin ditchinsen
 Kathryn Hutchinson, Township Clerk
 Adopted October 25, 2022
 Page 10 of 10

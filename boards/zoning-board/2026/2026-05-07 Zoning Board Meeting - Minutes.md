@@ -7,18 +7,25 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/bb3f9668-c9d6-4ba6-bc22-54ebd83d5e54/2026-05-07-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF
+Planning Department  BRIDGE  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for May 07, 2026, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-I.  SALUTE TO FLAG
-IL.  ROLL CALL
+SALUTE TO FLAG
+ROLL CALL
 Board Members: Rosanne Andrews, Dolores Gomez, Louis Izzo, Leon Scogno, Carmella Spinelli,
 Devinder Singh, Catherine Furnbach, James Sullivan
-Professionals: Pat Varga, Esquire; Veena Sawant, AICP, PP., Township Planner; Maureen Porcelli, Board
+Professionals: Pat Varga, Esquire; Veena Sawant, AICP, PP., Township Planner; Maureen Porcelli, Beard
 Secretary; Daniel Holihan, Township Zoning Officer
-II.  SWEARING IN OF PROFESSIONALS
+III.  SWEARING IN OF PROFESSIONALS
 IV.  APPLICATIONS
 #03-2026Z  Josephine Sabatino  Multiple "C" Variances
 Zone: (R-9) Medium High Density  Certified Complete: 02/04/2026
@@ -42,6 +49,15 @@ May 07, 2026
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/bb3f9668-c9d6-4ba6-bc22-54ebd83d5e54/2026-05-07-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Leon Scogno,
+Carmella Spinelli, Catherine Furbach, James Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Devinder Singh
+#05-2026Z  John Rodrigues  Design Waiver
+Zone: (R-6) Medium High Density  Certified Complete: 03/18/2026
+Residential  Expiration Date: 07/16/2026
+Block: 18044 Lot: 14  APPROVED
 21 Stoneybrook Drive, Old Bridge
 Driveway
 The applicant is proposing to expand the current driveway to the property line.
@@ -84,12 +100,20 @@ May 07, 2026
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/bb3f9668-c9d6-4ba6-bc22-54ebd83d5e54/2026-05-07-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+portion was opened and a neighbor of the property asked if the proposed new use would be residential with
+tenants or used as a rental property. The applicant's attorney responded that the approval of the application
+would simply permit a single-family residence and that the board's approval would not specify whether it
+would be owner occupied or a rental. No other members of the public offered comments or objections, and
+the public portion was closed.
+*This application was heard and approved by the following roll call vote:
+Motion to Approve:
+Second:  Carmella Spinelli
 Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Carmella Spinelli,
 James Sullivan
 Nays:  Leon Scogno, Catherine Furnbach
-Abstain:  None
+Abstain:
 Absent:  Devinder Singh
-#23-2025Z  BJ's Wholesale Club  Major Preliminary and Final Site Plan with &C"
+#23-2025Z  BJ's Wholesale Club  Major Preliminary and Final Site Plan with "C"
 Zone: C-R (Regional Commercial Shopping)  and "D" Variances
 Block: 4185 Lot: 2.11  Certified Complete: 10/17/2025
 1007 US HWY 9  Expiration Date: 05/31/2026
@@ -122,8 +146,16 @@ May 07, 2026
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/bb3f9668-c9d6-4ba6-bc22-54ebd83d5e54/2026-05-07-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+V.  RESOLUTIONS
+#03-2026Z Josephine Sabatino (Multiple "C" Variances)..........................MEMORIALIZED
+Motion to Memorialize:  Dolores Gomez
+Second:  Rosanne Andrews
+Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Carmella Spinelli,
+Catherine Furnbach, James Sullivan
+Nays:
+Abstain:  Leon Scogno
 Absent:  Devinder Singh
-#05-2026Z John Rodrigues (Design Waiver) .  MEMORIALIZED
+#05-2026Z John Rodrigues (Design Waiver) ..  ..MEMORIALIZED
 Motion to Memorialize:  Louis Izzo
 Second:  Dolores Gomez
 Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Leon Scogno,
@@ -131,12 +163,13 @@ Carmella Spinelli, Catherine Furnbach, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Devinder Singh
-#35-2025Z Colleen Flynn ("D" Variance) .  ADJOURNED*
+#35-2025Z Colleen Flynn ("D" Variance)..  .....ADJOURNED*
 *This resolution was adjourned and will be memorialized at the public hearing on May 21, 2026.
 VI.  GENERAL PUBLIC COMMENTS
 There were no public comments.
 VII.  ADJOURNMENT
 Meeting adjourned with All-In-Favor vote
+Alaude.
 Maureen A. Porcelli
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Meeting Minutes  Page 4 of 4

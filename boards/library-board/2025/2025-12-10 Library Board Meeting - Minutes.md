@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/62f55b60-95ca-4c85-8184-692e774c77bc/12_10_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+DECEMBER 10, 2025
+Present:  Rosemarie Rivoli  Secretary
+Joan George  Trustee
+Gina Talamo  Trustee
+Zainab Syed  Trustee
+Martha Tropeano  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
 Christopher Parton  Attorney
 Dawn Jenkin  Library Director
@@ -34,6 +43,14 @@ session at 7:12 p.m. All in favor. No action was taken.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/62f55b60-95ca-4c85-8184-692e774c77bc/12_10_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Social Worker Discussion
+Social Worker Lesley Moore of South Brunswick Public Library gave an overview on how social
+workers have been implemented into public libraries. Board members asked questions and
+thanked Ms. Moore for her time. Ms. Jenkin said she will start working on a job description.
+Personnel
+Motion: made by Martha Tropeano, seconded by Gina Talamo to approve the medical leave of
+absence from February 9, 2026 thru May 1, 2026 for Employee #1494. Vote Yes: Joan George,
+Rosemarie Rivoli, Gina Talamo, Martha Tropeano, Rocco Celentano and Zainab Syed
 Motion: made by Martha Tropeano, seconded by Gina Talamo to approve the medical leave of
 absence from December 9, 2025 thru December 31, 2025 for Employee #1400. Vote Yes: Joan
 George, Rosemarie Rivoli, Gina Talamo, Martha Tropeano, Rocco Celentano and Zainab Syed
@@ -64,6 +81,11 @@ Ms. Rivoli announced a visit is planned to tour the vacant building on Marlboro 
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/62f55b60-95ca-4c85-8184-692e774c77bc/12_10_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+New Business
+Board Member
+Ms. Tropeano announced she is resigning from the Board. Ms. Tropeano thanked the Mayor for
+the opportunity to serve and said she enjoyed working with everyone.
+Superintendent
 Mr. Celentano announced the new Superintendent of Schools is Dr. Vincent Sasso. Dr. Sasso is
 interested in building a strong relationship between the schools and the library.
 Book Kits
@@ -72,7 +94,7 @@ lot of excitement.
 Artificial Intelligence Training
 Ms. Jenkin announced AI Training will be implemented in to Staff Development Day on Friday,
 December 19" from 10 a.m. - 12 p.m. Ms. Jenkin stated all Board Members are welcome to attend
-the presentation. Mr. Celentano will be conducting an AI presentation for parents in January. The
+the presentation. Mr. Celentano will be conducting an Al presentation for parents in January. The
 Library will have monthly Al programs.
 Director's Report
 Comment Cards
@@ -90,6 +112,12 @@ QPA Meeting
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/62f55b60-95ca-4c85-8184-692e774c77bc/12_10_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+The Director has a QPA meeting tomorrow with the Township's Business Administrator and Chief
+Financial Officer.
+Public Announcement System
+Ms. Jenkin reported the PA system is still not working. Ms. Jenkin stated the vendor and
+manufacturer are working on a resolution.
+Committee Reports
 Buildings & Grounds
 No report.
 Finance

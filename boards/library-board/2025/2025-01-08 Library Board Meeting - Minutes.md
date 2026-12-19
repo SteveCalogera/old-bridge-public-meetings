@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2e2ea96b-4ce6-45c0-bc39-97276b01cfa6/01_08_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JANUARY 8, 2025
+Present:  Sara Marino  President
+Maria Nowak  Treasurer
+Rosemarie Rivoli  Secretary
 Joan George  Trustee
 Frank Weber  Trustee
 Gina Talamo  Trustee
@@ -35,9 +42,15 @@ Talamo and Martha Tropeano. Vote No: Joan George, Maria Nowak, Frank Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2e2ea96b-4ce6-45c0-bc39-97276b01cfa6/01_08_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+The Office of President goes to Sara Marino.
+Nominations for Office of Vice President
+Maria Nowak nominated Frank Weber for Vice President, Joan George seconded the
+nomination.
+Sara Marino nominated David Cittadino for Vice President, Rosemarie Rivoli seconded the
 nomination.
 There were no other nominations.
-Vote Nor Roc eber avo, Sara Mario, Cose, MarRivol, ina Tarano and Martha Tropeano
+Vote for Frank Weber: Vote Yes: Joan George, Maria Nowak and Frank Weber
+Vote No: Rocco Celentano, Sara Marino, Rosemarie Rivoli, Gina Talamo and Martha Tropeano
 Vote for David Cittadino: Vote Yes: Rocco Celentano, Joan George, Sara Marino, Maria
 Nowak, Rosemarie Rivoli, Gina Talamo and Martha Topeano Vote No: Frank Weber
 The Office of Vice President goes to David Cittadino.
@@ -60,6 +73,12 @@ Rosemarie Rivoli, Gina Talamo, Martha Tropeano and Frank Weber
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2e2ea96b-4ce6-45c0-bc39-97276b01cfa6/01_08_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+The Office of Treasurer goes to Maria Nowak.
+Executive Session
+Motion: made by Rocco Celentano, seconded by Martha Tropeano to go into executive session
+at 7:10 p.m. to discuss matters of personnel and negotiations. All in favor
+Motion: made by Rosemarie Rivoli, seconded by Frank Weber to come out of executive
+session at 7:18 pm. All in favor.
 Action was taken on items C and D under personnel.
 Regular Minutes
 Motion: made by Martha Tropeano, seconded by Frank Weber, to approve the December 18,
@@ -83,9 +102,15 @@ Rivoli, Gina Talamo, Martha Tropeano and Frank Weber
 Motion: made by Sara Marino, seconded by Martha Tropeano to approve the 2025 Individual
 Employment Agreement retroactive to January 1, 2025 for Irene Maag, Executive Assistant for
 Finance. Vote Yes: Rocco Celentano, Joan George, Sara Marino, Maria Nowak, Rosemarie
+Rivoli, Gina Talamo, Martha Tropeano and Frank Weber
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2e2ea96b-4ce6-45c0-bc39-97276b01cfa6/01_08_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Finance
+Bill Listing
+Ms. Jenkin noted the Treasurer was unavailable to review the bills. Mrs. Marino agreed to review
+the bills and sign the checks.
+Motion: made by Rosemarie Rivoli, seconded Sara Marino to approve the January 8, 2025 bill
 listing in the amount of $342,808.42. Vote Yes: Rocco Celentano, Sara Marino, Rosemarie Rivoli
 and Martha Tropeano Vote No: Maria Nowak Abstained: Joan George, Gina Talamo and Frank
 Weber
@@ -112,6 +137,11 @@ newspaper clippings.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2e2ea96b-4ce6-45c0-bc39-97276b01cfa6/01_08_2025_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Museum Pass Program
+Ms. Jenkin announced the Museum Pass Program administrative software company went out of
+business. Ms. Jenkin reported the Library will be using Museum Key.
+Meeting
+MS. Jenkin will be attending a meeting about Climate Adaptation in Libraries.
 Patron Communication
 Ms. Jenkin announced there has been a significant increase in patron communication. Ms. Jenkin
 announced comment cards are now on the Library's website.
@@ -137,6 +167,11 @@ No report.
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2e2ea96b-4ce6-45c0-bc39-97276b01cfa6/01_08_2025_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
+Finance
+Mr. Weber thanked Dr. George for requesting the Director to negotiate bank interest rates. Mr.
+Weber pointed out bank interest has increased by approximately $60,000 in recent months.
+Outreach/Marketing
+There was a discussion regarding a South Old Bridge branch.
 Personnel and Negotiations
 Mrs. Marino announced the Director's evaluation should be completed by next Wednesday.
 Policy
@@ -146,8 +181,8 @@ Ms. Jenkin announced she is waiting to have a planning meeting regarding the RFI
 Adjournment
 Motion: made by Martha Tropeano, seconded by Frank Weber to adjourn the meeting at 8:36
 p.m. All in favor.
-Respectitty submitted,
-Kosemare Kin
+Respectity submitted,
+Kosenpare Kindl
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: February 12, 2025

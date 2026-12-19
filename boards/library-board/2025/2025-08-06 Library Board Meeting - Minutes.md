@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c4e5b01b-04e1-47da-bb51-924427c0db3a/8_06_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+AUGUST 6, 2025
+(Rescheduled from August 13, 2025)
+Present:  Sara Marino  President
+Maria Nowak  Treasurer
 Rosemarie Rivoli  Secretary
 Joan George  Trustee
 Gina Talamo  Trustee
@@ -36,6 +43,12 @@ Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c4e5b01b-04e1-47da-bb51-924427c0db3a/8_06_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Executive Minutes
+Dr. George requested her name be removed as being present for the executive session.
+Motion: made by Martha Tropeano, seconded by Sara Marino, to approve the June 17, 2025
+Executive Session Minutes as amended. Vote Yes: Rocco Celentano, Sara Marino, Rosemarie
+Rivoli, Gina Talamo and Marth Tropeano Vote No: Joan George Abstained: Maria Nowak and
+Frank Weber
 Personnel
 It was reported the resigning Library Pages have requested to be added to the substitute list which
 will be on the September Agenda.
@@ -60,9 +73,15 @@ Dr. George announced she will not be voting on a bill list until the 2025 budget
 Motion: made by Maria Nowak, seconded by Sara Marino to approve the August 6, 2025 bill
 listing in the amount of $257,170.84. Vote Yes: Rocco Celentano, Sara Marino, Maria Nowak,
 Rosemarie Rivoli, Gina Talamo, Martha Tropeano and Frank Weber Vote No: Joan George
+2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c4e5b01b-04e1-47da-bb51-924427c0db3a/8_06_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+New Business
+Youth Services Seating
+Ms. Jenkin reported there was a complaint regarding the old seating in the Children's Area. Ms.
+Jenkin stated new furniture was to be part of the Phase Four of the renovation. Ms. Jenkin would
+like the replace four chairs immediately for under $8,000.
 Library Pages
 Ms. Jenkin explained since the three Library Pages have resigned, there will be a shortage of
 Library Pages until the September meeting. Ms. Jenkin requested a special meeting before the
@@ -86,10 +105,15 @@ Ms. Jenkin reported they continue to work on cleaning up the Library's physical 
 HVAC
 Ms. Jenkin reported she has been working with the vendor that handles the management part of
 the HVAC System. Ms. Jenkin stated an Air Balancer is scheduled to come in to resolve some
-issues.
+Issues.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c4e5b01b-04e1-47da-bb51-924427c0db3a/8_06_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Podium
+Ms. Jenkin reported the new podium for the meeting room has been delivered.
+Library of Things
+Ms. Jenkin reported the Library of Things is growing. Ms. Jenkin stated the start of Children's
+Library of things is in progress. Ms. Jenkin reported the program is popular.
 Strategic Plan
 Ms. Jenkin reported they are beginning the Strategic Plan with a community survey. Ms. Jenkin
 stated she's reached out to their municipal counterparts to see if they would like to partner with
@@ -112,9 +136,14 @@ No report.
 Outreach/Marketing
 No report.
 Personnel and Negotiations
+4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c4e5b01b-04e1-47da-bb51-924427c0db3a/8_06_2025_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+No report.
+Policy
+No report.
+Technology
 No report.
 Public Comments
 A patron commented she and her family come to enjoy the library often. The Board thanked the
@@ -123,13 +152,13 @@ Adjournment
 Motion: made by Maria Nowak, seconded by Gina Talamo to adjourn the meeting at 8:07 p.m.
 All in favor.
 Respectfully submitted,
-oremane  Kivel
+Kivel
+oremane
 Rosematie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: September 10, 2025
 Transcribed from tape by Linda Reynolds
 Reviewed by: Rosemarie Rivoli
-5
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c4e5b01b-04e1-47da-bb51-924427c0db3a/8_06_2025_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 

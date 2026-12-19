@@ -70,12 +70,17 @@ TO FILL AN UNEXPIRED TERM
 WHEREAS, the following member is being appointed to the Zoning Board of Adjustment to fill an
 unexpired term as stated below:
 Original/
-Type/
+Initial  Type/
 Board  Term  Appt.  Expiration  Position Appointed  Name
+Date of
+4 Year
 Zoning Board of  Township  Charles A
-Adjustment  Council  Mannino
+(Unexpired  1/1/2026 9/15/2026 12/31/2029
+Adjustment  Member  Council  Mannino
+Term)
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the preceding
 appointment be and is hereby made and the composition of the board shall be as follows:
+Type/
 Board  Term  Appt.  Expiration  Position  Appointed  Name
 By:
 Zoning Board of  Board  Township
@@ -106,8 +111,11 @@ Adjustment  #2  Council
 Recreation Committee
 On a motion by Councilman Von Stetten, with everyone present in favor, the appointment of
 Steven Ferrante as a Member to the Recreation Committee was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-232
@@ -243,6 +251,7 @@ everyone present in favor.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
 with everyone present in favor, Performance Guarantee Release - Oak 18, LLC. - Block 19013 Lot
 3, 4, 5 (69-2020P & 50-2024P) was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli and Council President Sohor
 Nays: None
@@ -322,6 +331,7 @@ leagues; Mr. Mercurio clarified that one adult cricket league at Veterans Park, 
 township but now privately operated and not for profit, falls under that category. Private and commercial
 leagues remain subject to the revised rental rates. He also noted that the picnic pavilion fees remain
 significantly lower than surrounding municipalities, with East Brunswick charging $300-$400 for similar
+rentals.
 Several Council members expressed appreciation for Mr. Mercurio's work on maintaining township parks,
 managing capital improvements, and keeping fees fair while balancing financial responsibilities. They
 commended the Recreation Department for providing diverse recreational opportunities and ensuring that
@@ -393,7 +403,7 @@ organization:
 (a i)  Room rental charge: $20
 (• I)  Per-hour supervisor charge: $5 17 per hour.
 (€ Ш)  Setup rate: $20.
-Breakdown/cleanup fee: $20.
+(diV)  Breakdown/cleanup fee: $20.
 (e y)  Special note: One adult chaperon will be required for each 15 participants.
 Special police may be required, depending on the affair, at the discretion
 of the Director of Parks and Recreation.
@@ -449,6 +459,7 @@ Section 7.  Partial Invalidity
 If any section, paragraph, clause, or provision of this ordinance shall be adjudged invalid, such adjudication
 shall apply only to the section, paragraph, clause, or provision so adjudged and the remainder shall be
 deemed valid and effective.
+Section 8.  Copies of Ordinance
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
@@ -538,20 +549,20 @@ Dwelling units are mixed vertically; however, no more than one unit is permitted
 TRACT - shall mean the entirety of the property identified as Block 17000 Lot 7.11.
 E.  Permitted principal uses:
 Townhouses as defined in this section; and
-Stacked townhouses as defined in this section; and
-Any combination of the above
+(2)  Stacked townhouses as defined in this section; and
+(3)  Any combination of the above
 F.  Permitted accessory uses:
-Parking areas and lots as required by Chapter 250;
-Loading areas as required by Chapter 250;
-Signage as permitted by Chapter 250, except as otherwise permitted in this section;
-Refuse and recycling facilities, buildings and/or enclosures as regulated by Chapter 250;
-Maintenance buildings and/or storage sheds;
-Satellite antennas as regulated by Chapter 250 and/or federal law;
+(1)  Parking areas and lots as required by Chapter 250;
+(2)  Loading areas as required by Chapter 250;
+(3)  Signage as permitted by Chapter 250, except as otherwise permitted in this section;
+(4)  Refuse and recycling facilities, buildings and/or enclosures as regulated by Chapter 250;
+(5)  Maintenance buildings and/or storage sheds;
+(G)  Satellite antennas as regulated by Chapter 250 and/or federal law;
 Fences and walls as regulated by Chapter 250;
-Roadways, driveways and utilities as regulated by Chapter 250;
-Swimming pools, playgrounds, tot lots and other recreational facilities intended to be used
+(8)  Roadways, driveways and utilities as regulated by Chapter 250;
+(9)  Swimming pools, playgrounds, tot lots and other recreational facilities intended to be used
 by the occupants of the inclusionary housing development in this zone and their guests;
-Dog parks and dog playgrounds for residents with pets.
+(10)  Dog parks and dog playgrounds for residents with pets.
 Clubhouse intended to be used by the occupants of the inclusionary housing development
 in this zone and their guests;
 (12)  Work space or meeting space for residents;
@@ -585,26 +596,28 @@ Combined Council Meeting September 15, 2026  Page 8 of 31
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f659c996-c1cb-42df-a5eb-fccbc2ddf973/September-15%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=9) (text recognition)
 
-The minimum landscape area shall be 0.35.
-The maximum building height shall be 3 stories/ 46 feet.
-The minimum parking setback from the Tract perimeter shall be 25 feet.
+(6)  The minimum landscape area shall be 0.35.
+(7)  The maximum building height shall be 3 stories/ 46 feet.
+(8)  The minimum parking setback from the Tract perimeter shall be 25 feet.
 H.  Principal Building requirements
 The maximum number of dwelling units: sixteen (16) units per stacked townhouse building
 and ten (10) units per townhouse building
-No more than 2 affordable units shall be vertically stacked
-The maximum length of buildings shall be 200 feet.
-Maximum number of bedrooms per unit: four (4) bedrooms.
-A loft, den or office space, if included on the second floor of a unit, shall be counted as a
-Minimum building facade articulation.
-Townhouse buildings shall provide an offset of two feet for every four dwelling units
+(2)  No more than 2 affordable units shall be vertically stacked
+(3)  The maximum length of buildings shall be 200 feet.
+(4)  Maximum number of bedrooms per unit: four (4) bedrooms.
+(5)  A loft, den or office space, if included on the second floor of a unit, shall be counted as a
+bedroom.
+(6)  Minimum building facade articulation.
+(a)  Townhouse buildings shall provide an offset of two feet for every four dwelling units
 All townhouse buildings should be designed with architectural features that minimize
 the impact of any long expanse of wall by employing techniques such as variation in
 color, materials, articulation and rooflines.
-The minimum distance between buildings shall be 25 feet.
-The minimum building setbacks from curb faces and internal streets that are private shall
-Each townhouse shall contain a minimum of one garage space and one parking space
+(c)  The minimum distance between buildings shall be 25 feet.
+(7)  The minimum building setbacks from curb faces and internal streets that are private shall
+be 10 feet.
+(8)  Each townhouse shall contain a minimum of one garage space and one parking space
 within the driveway that fronts the dwelling unit.
-A privacy fence shall be permitted along the extension of the party wall on to the rear side
+(9)  A privacy fence shall be permitted along the extension of the party wall on to the rear side
 of the dwelling and shall be perpendicular to the building. Such a fence shall be a
 maximum of six (6) feet in height.
 (10) Patios. Patios shall not project further than 10 feet from the rear building wall and shall be
@@ -614,7 +627,7 @@ similar material. Wood platforms shall not be permitted.
 requirement. Section 250-51B of the LDO related to building height shall not apply to this
 zone.
 Permitted Accessory Structures.
-Dog park/run
+(7)  Dog park/run
 [1] Such structures/uses shall be setback a minimum of 25 feet from the lot line
 [2] Fencing around the dog park shall be a minimum of four feet and shall not exceed
 eight feet and shall be chain-link or similar open material.
@@ -661,26 +674,26 @@ Combined Council Meeting September 15, 2026  Page 9 of 31
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f659c996-c1cb-42df-a5eb-fccbc2ddf973/September-15%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=10) (text recognition)
 
-Section 250-52A and G
-Decorative and/or supporting structures or walls supporting signs, regardless of whether lit,
+(1)  Section 250-52A and G
+(2)  Decorative and/or supporting structures or walls supporting signs, regardless of whether lit,
 shall not be included in the calculation of sign area.
-All other signage for the inclusionary housing development shall comply with §250-52F(3).
+(3)  All other signage for the inclusionary housing development shall comply with §250-52F(3).
 Additional provisions
-The zoning regulations set forth herein shall supersede any regulations to the contrary
+(1)  The zoning regulations set forth herein shall supersede any regulations to the contrary
 elsewhere in the ordinance
-The regulations set forth herein shall apply to the Tract as a whole, not to individual lots
+(2)  The regulations set forth herein shall apply to the Tract as a whole, not to individual lots
 which may be created therein.
-The Tract shall be permitted to be consolidated or subdivided into one or more lots
-The Tract and any lots therein shall be permitted to contain one or more buildings or uses.
-The Tract shall be permitted to be developed in one or more phases consistent with
-All dimensional and other requirements set forth herein shall apply to the Tract as it exists
+(3)  The Tract shall be permitted to be consolidated or subdivided into one or more lots
+(4)  The Tract and any lots therein shall be permitted to contain one or more buildings or uses.
+(5)  The Tract shall be permitted to be developed in one or more phases consistent with
+(G)  All dimensional and other requirements set forth herein shall apply to the Tract as it exists
 at the time of the adoption of these regulations, and conforming conditions that are
 rendered nonconforming as a result of changes to the Tract perimeter, such as road
 widening, dedications, conservation easements, or other purposes, shall not be
 considered nonconforming and shall not require variance or other relief on future
 applications for the full duration that these regulations remain in effect.
 (7)  Any streets) within the Tract shall be private.
-N.
+N.  Design standards.
 In addition to the design standards otherwise set forth in Article X of the Land Development
 Ordinance, the following design standards shall apply to all developments in the IH3 Zoning
 District. Where standards contained herein conflict with the standards otherwise set forth in
@@ -720,10 +733,10 @@ Parking shall be provided in accordance with New Jersey State Residential Site
 Improvement Standards (RSIS). Any deviation shall be considered a de minimis
 exception from RSIS, not a variance.
 (6) Architectural treatment.
-The principal building facades shall consist of any combination of brick, finished
+(a)  The principal building facades shall consist of any combination of brick, finished
 masonry, stone, Hardie® Plank or similar material, wood, and vinyl approved by the
 Planning Office.
-Variation in the mass of the building is encouraged. This may be achieved by using
+(b)  Variation in the mass of the building is encouraged. This may be achieved by using
 various architectural strategies that may include setbacks, voids in the building
 facade, or varied building material to reduce the effect of the massing in all or some
 of the facades of the building.
@@ -756,6 +769,8 @@ of this Ordinance to the County Planning Board, and to all others entitled there
 provisions of N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon,
 the Township Clerk is further directed to publish notice of passage thereof and file a copy of this
 Ordinance as finally adopted with the County Planning Board as required by N.J.S. 40:55D-16 and with
+the Township Tax Assessor.
+SECTION 8: EFFECTIVE DATE
 A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of
 the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the
 Municipal Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or (2) on the
@@ -829,6 +844,7 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, Ordinance No. 26-24 entitled, "Ordinance Amending Chapter 5
 "Administration Of Government," Article X "Department Of Public Works" Of The Code Of The
 Township Of Old Bridge Amending § 5-75 "Public Works Director" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -859,6 +875,7 @@ employment, notwithstanding he or she is serving for a fixed term, during good b
 and efficiency and shall not be removed therefrom for political or other reasons except for
 good cause, upon written charges filed with the Municipal Clerk and after a public, fair and
 impartial hearing. The person may be retired when he or she shall have attained 70 vears of
+age.
 SECTION 3. INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
 to the extent of such inconsistency.
@@ -972,7 +989,10 @@ WHEREAS, French & Parrello Associates, will prepare and attach the appropriate s
 documentation including inspection logs, findings of periodic monitoring visits and submission of the next
 Biennial Certification Form due July 25, 2028 regarding NJDEP PI #657263, Soil Remediation Action Permit
 #RAP180001, FPA No. 8468.005P4; and
+WHEREAS, at the request of the Township's Department of Engineering, French & Parrello
+Associates submitted its proposal dated August 20, 2026 detailing additional required services associated
 with the Remedial Action Protectiveness/Biennial Certification in the amount of $3,000.00.
+NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
 A contract for professional engineering services that will specifically
 include a Licensed Site Remediation Professional for Remedial Action
@@ -1033,6 +1053,7 @@ A. Formal execution of a contract prepared by the Director of Law which is signe
 Township Clerk.
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the vendor with signing the mandatory affirmative action language required by
+law.
 B. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201 or otherwise
 complying with affirmative action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are met.
@@ -1060,6 +1081,7 @@ of Old Bridge in an amount not to exceed $12,000.00 under Contract #2026-29PS, i
 accordance with the proposal on file with the Township Clerk.
 2  The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3280 certifying the existence of a sufficient appropriation to fund the said
+contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review any
 and all contractual documents prepared in furtherance of this award
@@ -1082,6 +1104,7 @@ RESOLUTION AUTHORIZING AMENDMENT TO PROFESSIONAL SERVICES CONTRACT WITH
 PHOENIX ADVISORS LLC, A DIVISION OF FIRST SECURITY MUNICIPAL ADVISORS, INC.
 FINANCIAL CONSULTING SERVICES CONTRACT #2026-34PS
 FOR THE TOWNSHIP OF OLD BRIDGE
+WHEREAS, by Resolution #26-59 on January 13, 2026, the Township Council awarded a contract
 for Professional Services of Financial Consulting for the calendar year 2026 for the Township of Old Bridge
 Contract #2026-34PS (hereinafter "Contract") to Phoenix Advisors, A Division Of First Security Municipal
 Advisors, Inc. with offices located at 2000 Waterview Drive, Suite 101, Hamilton, New Jersey 08691 in an
@@ -1117,6 +1140,7 @@ January 1, 2026 through December 31, 2026, pursuant to the proposal on file at t
 This contract is awarded for a term exceeding the current budget year. A Certification of
 Availability of Funds #3279 has been received for this contract assuring that there are
 sufficient funds in the appropriation(s) to fund the purchases anticipated in the current
+budget year.
 The availability of a sufficient appropriation to fund the purchases authorized in this
 resolution is an express and mandatory condition of the award of this contract. To the
 extent this contract contemplates expenditures in future budget year, such amounts are
@@ -1140,6 +1164,7 @@ RESOLUTION NO. 26-241
 RESOLUTION AUTHORIZING AN AMENDMENT TO PROFESSIONAL SERVICES CONTRACT WITH
 DIFRANCESCO, BATEMAN, KUNZMAN, DAVIS, LEHRER & FLAUM AFFORDABLE HOUSING
 SPECIAL COUNSEL CONTRACT YEAR 2025 INCREASE $25,165.57 FOR THE TOWNSHIP OF OLD
+BRIDGE
 WHEREAS, by Resolution #25-42, the Township Council awarded a Contract for the services of
 Special Counsel for Affordable Housing for the calendar year 2025 for the Township of Old Bridge 2025
 Contract (hereinafter "Contract") to DiFrancesco, Bateman, Kunzman, Davis, Lehrer & Flaum with offices
@@ -1149,7 +1174,7 @@ located at 15 Mountain Boulevard, Warren, New Jersey 07059 in an amount not to e
 WHEREAS, Township Planning Officer, Veena Sawant, has become aware of an outstanding
 invoice for services already rendered by Special Counsel during the month of June 2025 totaling
 $25,165.57. The invoice is as follows;
-July 16, 2025
+July 16, 2025  Inv.# 196938  $25,165.57
 The request to increase the amount of the Contract by $25,165.57 is for said service listed above,
 thereby increasing the amount of the original contract from $17,500.00 for a total contract amount of
 WHEREAS,  the Township Business Administrator and Township  Director of Finance
@@ -1165,18 +1190,18 @@ Kunzman, Davis, Lerher & Flaum with offices located at 15 Mountain Boulevard, Wa
 as Special Counsel for the Township of Old Bridge for Affordable Housing under the same terms and
 conditions of the original contract, pursuant to an Amendment to said contract, a copy of which is on file
 with the Township Clerk.
-Combined Council Meeting September 15, 2026
+Combined Council Meeting September 15, 2026  Page 16 of 31
 
 ## [Page 17](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f659c996-c1cb-42df-a5eb-fccbc2ddf973/September-15%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=17) (text recognition)
 
 2.  The scope of work having already been provided by DiFrancesco, Bateman, Kunzman,
 Davis, Lehrer & Flaum as Special Counsel for the Township of Old Bridge for Affordable Housing - Special
 This contract is amended to reflect an increase of $25,165.57 awarded for payment of
-outstanding invoice #196938 services rendered during the month of June 2025.
+outstanding invoice #196938 services rendered during the month of June 2025.  A Certification of
 Availability of Funds #3274 has been received for this increase assuring that there are sufficient funds in
 the appropriation(s) to fund the contract anticipated in the current budget year.
 The availability of a sufficient appropriation to fund the contract authorized in this resolution
-is an express and mandatory condition of the award of this contract.
+is an express and mandatory condition of the award of this contract.  To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any expenditure
 pursuant to this contract is wholly contingent upon the municipal governing body establishing an
 appropriation from which such future purchases will be paid.
@@ -1271,7 +1296,7 @@ disabled as of the date of same, and
 WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
-Block  Lot  Qual
+Block  Lot  Qual  Cancelled
 17009  2026  $ 4,933.95  $ 332.06
 2027  $ 8,458.25
 4185  32  2026  $ 3,476.55  $ 243.19
@@ -1326,6 +1351,7 @@ Township Engineer Nicole Shapiro explained that the funding was for required tax
 associated with the Township's revaluation process. She stated that the tax map must be updated to
 reflect additions made over the past several years and then submitted to the State for approval. The
 revisions have been ongoing for the last three years, and the updated tax map was approved by the State
+last month.
 On a motion by Councilman Von Stetten, seconded by Council Vice President Dr. Greenberg-Belli,
 with everyone present in favor, Item #C-5, Resolution No. 26-239 entitled, Resolution Authorizing
 An Amendment To Professional Services Contract With CME Associates For Tax Map Revisions
@@ -1508,6 +1534,7 @@ between the number assigned by the state and the lower number advocated by the t
 effectively create a surplus of affordable housing credits. He explained that since the township argued its
 obligation should be approximately 315 units rather than 673 units, a favorable ruling could result in a
 surplus of more than 300 units that could potentially be applied toward future affordable housing
+obligations.
 Councilman Merwin then asked whether there was any indication of what the fifth round of affordable
 housing obligations might require.
 Attorney Roselli stated that there is currently no way to know, noting that affordable housing laws and
@@ -1664,6 +1691,7 @@ township staff had undertaken extensive work to challenge those assumptions and 
 housing obligation calculations. He commended Business Administrator Veena Sawant and other
 township professionals for their efforts in reviewing State data, identifying inaccuracies, and pursuing
 alternative compliance measures that would help protect the character of the community while meeting
+affordable housing requirements.
 Councilman Razzoli stated that, in his view, the Mount Laurel doctrine and subsequent affordable housing
 requirements have increasingly affected municipalities throughout New Jersey. He expressed concern
 over what he characterized as a housing crisis and argued that affordable housing mandates place
@@ -2159,6 +2187,7 @@ President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
+nur1
 Mary Sohor, President
 Adopted: November 10, 2026
 athryn Hutchinson, Township Cler

@@ -88,7 +88,8 @@ June 14, 4U22, Council Combined Meeting
 Page 2 of 22
 Business Administrator after preaudit and control by the Director of Finance and after review by the finance
 committee be hereby approved and filed as necessary.
-June 14, 2022  Accounts Payable  $3,000,819.95
+June 14, 2022  Amount
+Accounts Payable  $3,000,819.95
 May 27, 2022  Payroll
 $1,037,995.32
 May 27, 2022  Payroll OT  $41,375.09
@@ -184,6 +185,7 @@ On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person DeP
 everyone present in favor, the adoption of said ordinance was approved
 Ayes: Council Persons DeCaro, DePalma, Desai, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Abstentions:
 Absent from Dais:
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 2022-14
@@ -214,6 +216,7 @@ incorporated herein by reference, for approval of a long term tax exemption for 
 WHEREAS, the Entity also submitted to the Mayor a form of financial agreement (the "Financial
 Agreement"), with the Application, establishing the rights, responsibilities and obligations of the Entity with respect
 to the proposed tax exemption; and
+WHEREAS, the Mayor submitted the Application and Financial Agreement to the Township Council with
 Agreement on file with the Township Clerk; and
 WHEREAS, in order to enhance the economic viability of and opportunity for a successful project, the
 Township desires to approve the Application, subject to certain modifications to the Application and modifications
@@ -243,6 +246,7 @@ OPEN TO THE PUBLIC
 COUNCIL COMMENT
 Hearing no one wishing to speak from the public or Council, Council President called for a motion and
 second for adoption of said ordinance
+Roll Call
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Paskitti, with everyone
 present in favor and one abstention, the adoption of said ordinance as amended was approved
 Ayes: Council Persons DeCaro, DePalma, Desai, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
@@ -331,9 +335,9 @@ based upon the actions of the Board, is no longer needed for the school board's 
 to convey the properties to the entity in accordance with N.J.S.A. 40A: 12-13 (c) and N.J.S.A. 40A:12A-8
 NOW THEREFORE, BE IT ORDAINED by the Township Council of the Township of Old Bridge, County
 of Middlesex and State of New Jersey as follows:
-The recitals set forth above are incorporated by reference and made a part hereof as though more
+Section 1.  The recitals set forth above are incorporated by reference and made a part hereof as though more
 fully set forth at length.
-Pursuant to N.J.S.A. 40A: 12-13
+Section 2.  Pursuant to N.J.S.A. 40A: 12-13
 referred to as Block 7000, Lot 4.14 on the Tax Map of the Township of Old Bridge and comprised of approximately
 6 acres and no associated improvements thereon, is not needed for any municipal purpose and pursuant to
 N.J.S.A. 40A:12-13 (c) and N.J.S.A. 40A: 12A-8 (g), the Township of Old Bridge is hereby authorized to sell Block
@@ -341,7 +345,7 @@ N.J.S.A. 40A:12-13 (c) and N.J.S.A. 40A: 12A-8 (g), the Township of Old Bridge i
 Segme Old Bridge GC Urban Renewal LLC is a duly incorporated urban renewal corporation, a redeveloper
 pursuant to the Local Redevelopment and Housing Law and that this sale in being made in conjunction with the
 Redevelopment Plan.
-Pursuant to N.J.S.A. 40A: 12-13 (c) and based upon the recitals set forth herein, it is hereby
+Section 3.  Pursuant to N.J.S.A. 40A: 12-13 (c) and based upon the recitals set forth herein, it is hereby
 determined that the real property more commonly referred to as Block 9000, Lot 42.14 on the Tax Map of the
 Township of Old Bridge and comprised of approximately 25 acres and no associated improvements thereon, is
 no longer needed for a public purposed and pursuant to N.J.S.A. 40A: 12-13 (c) and N.J.S.A. 40A: 12A-8 (g), the
@@ -350,7 +354,7 @@ Renewal LLC for the nominal sum of $1, on the basis that Old Bridge Board of Edu
 subject parcel is not needed for the construction of a public school and the Board agreed to release all of its rights
 title and interest in and to the subject property, as part of a contract of sale with Segme Old Bridge GC Urban
 Renewal LLC or an affiliate of same
-By virtue of and upon transfer of Block 9000, Lot 42.14 to Segme Old Bridge GC Urban Renewal
+Section 4.  By virtue of and upon transfer of Block 9000, Lot 42.14 to Segme Old Bridge GC Urban Renewal
 LLC as authorized by this ordinance, the Township of Old Bridge hereby acknowledges that the condition of the
 Old Bridge Planning Board's resolution of approval for Oaks I Development, memorialized on February 1, 2005,
 and any corresponding Developer's Agreement pertaining to such resolution, relating to the Restrictive Covenant
@@ -418,6 +422,7 @@ SECTION 2: AMENDMENT TO SECTION 5-95 "COMPOSITION"
 Chapter 5, Article XIII, Section 5-95 A. Personnel. (1) (d) Sergeants is hereby amended as follows [added
 portions are underlined and bolded; deleted portions have strikethrough]:
 § 5-95 Composition.
+Personnel.
 (1) The Department of Police shall consist of the following sworn personnel, within the guidelines of the
 (a) No change
 (b) No change
@@ -429,10 +434,12 @@ All ordinances or parts of ordinances inconsistent with or in conflict with this
 repealed to the extent of such inconsistency.
 If any section, paragraph, clause, or provision of this ordinance shall be adjudged invalid, such
 adjudication shall apply only to the section, paragraph, clause, or provision so adjudged and the remainder shall
+SECTION 5: EFFECTIVE DATE
 A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of
 the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal
 Council by delivering it to the Municipal Clerk pursuant to NJSA 40A:69A-41 or (2) on the tenth day following
 presentment to the Mayor of the Ordinance pursuant to NJSA 40:69A-41 applicable when the Mayor has failed to
+return the Ordinance; whichever occurs first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this Ordinance shall
 become effective upon the Township Council's vote to override the Mayor's veto.
 C. Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty (20)
@@ -450,6 +457,7 @@ Council designate this area in need of redevelopment. The entire redevelopment a
 it allows three (3) permitted uses: open space, passive recreation which means walking, biking and trails and
 lastly solar energy. Ms. Sawant highly recommend that Council move this up to first reading.
 Mark Roselli, Township Attorney, explains to the new council members what happens to the redevelopment for
+this area.
 Himanshu Shah, Township Administrator wanted to reiterate that currently we're collecting no tax if the property
 has a value on the books and under the statute required. We are paying for the school and county and that we
 are not collecting.  It is a negative impact and if Council allows this to go forward it will generate some revenue
@@ -458,6 +466,7 @@ the Township Council consider moving forward with introduction of the ordinance.
 COUNCIL COMMENTS
 Council Person DePalma, believes this is a great project bringing a negative to a positive. The residents will
 receive a reduction in their energy bills, and it is a absolute win-win not only for the township but also for the
+residents.
 Council Person DeCaro stated that it is a great idea and a definite needed project.
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f4073927-c344-40b1-b7dc-882014ffd9df/Minutes_June_14__2022.pdf?disposition=inline#page=7) (text recognition)
@@ -972,6 +981,8 @@ Resolutions, Inc., "ERI" (hereinafter "Firm") pursuant to the Fair and Open Proc
 Regulation 004-006; and
 WHEREAS, pursuant to the terms of the Contract executed by the Firm, the fee to be paid for services
 rendered by the Contractor not to exceed $13,250.00 based on the services specified in the Firm's proposal;
+WHEREAS, Nicole Shapiro, Township Engineer, has requested that the Mayor and Township Council
+approve an amendment to the contract for additional work to be performed by the Firm in connection with Phase
 with the Engineer's request for proposal, dated May 25, 2022; and
 WHEREAS, the Engineer is requesting additional survey services, base map preparation and wetland
 delineation to aid the Township Engineer in preparing construction plans for roadway improvements to
@@ -1250,6 +1261,7 @@ The availability of a sufficient appropriation to fund the purchases authorized 
 express and mandatory condition of the award of this contract.  To the extent this contract contemplates
 expenditures in future budget year, such amounts are not certified and any expenditure pursuant to this contract
 is wholly contingent upon the municipal governing body establishing an appropriation from which such future
+This is a contract for professional services and according to New Jersey Public Contract Law the
 Township of Old Bridge for labor related matters.
 This Resolution is conditioned upon the following
 Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
@@ -1265,6 +1277,7 @@ RESOLUTION NO 2022-165
 RESOLUTION AUTHORIZING THE EXECUTION OF AN AGREEMENT WITH MIDDLESEX COUNTY TO
 RECEIVE FUNDS UNDER THE STATE OF NEW JERSEY GOVERNOR'S COUNCIL ON ALCOHOLISM AND
 DRUG ABUSE GRANT FOR THE MUNICIPAL ALLIANCE AND PROVIDE FOR MATCHING FUNDS IN THE
+AMOUNT OF $22,689.00
 WHEREAS, the Governor's Council on Alcoholism and Drug Abuse established the Municipal Alliances
 for the Prevention of Alcoholism and Drug Abuse in 1989 to educate and engage residents, local government
 and law enforcement officials, schools, nonprofit organizations, the faith community, parents, youth and other
@@ -1331,6 +1344,10 @@ which is also on file with the Clerk of the Township of Old Bridge (the "Applica
 WHEREAS, the Entity also submitted to the Mayor a form of financial agreement (theFinancial
 Agreement"), with the Application, establishing the rights, responsibilities and obligations of the Entity with respect
 to the proposed tax exemption; and
+WHEREAS, the Mayor submitted the Application and Financial Agreement to the Township Council with
+his recommendation for approval, subject to the final the form of the Financial Agreement incorporating certain
+revisions/changes deemed necessary and appropriate by the Township Attorney and Township Administrator;
+and
 WHEREAS, to enhance the economic viability of and opportunity for a successful project, the Township
 Council desires to approve the Application, pursuant to N.J.S.A. 40A:20-8, subject to the final form of the Financial
 Agreement incorporating revisions/changes deemed necessary and appropriate by the Township Attorney and
@@ -1342,6 +1359,7 @@ The Application, as defined above, submitted by Segme Old Bridge GC Urban Renewa
 a long-term tax exemption pursuant to N.J.S.A. 40A:20-1 et. seq. for the Project Area, is hereby
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with everyone
 present in favor, Item #C-11, was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
 Nays: None
@@ -1416,6 +1434,7 @@ Mark Roselli, Township Attorney stated this is a bill tht needs to be opposed by
 Himanshu Shah, Township Administrator recommended that Council pass a resolution opposing this bill.
 President Sohor, said that we need to draw up an resolution but also stay on top of this as we might need to
 continue to express the Township's concerns with the State agencies.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
 Nays:

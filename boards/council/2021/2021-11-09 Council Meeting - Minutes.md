@@ -150,6 +150,7 @@ November 9, 2021, Council Combined Meeting  Page 3 Of 10
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, Ordinance 2021-23 was adopted and approved on second reading.
 Hearing no one wishing to be heard from the public
+Roll Call
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
@@ -265,7 +266,7 @@ WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #
 HVAC & Boiler Contractor plumbing services on a time and material basis; and
 WHEREAS, two (2) bids were received and opened on October 27, 2021 as follows:
 McCloskey Mechanical Contractors
-Unitemp, Inc.
+Unitemp, Inc.  $130.00/ hour
 WHEREAS, the Township Council desires to award said contract for an HVAC & Boiler contractor
 on a time and material basis to the lowest responsible bidder for HVAC & Boiler Contractor; and
 WHEREAS, the Business Administrator and Director of Finance have recommended that a
@@ -292,6 +293,7 @@ This Resolution is conditioned upon the following:
 A. Formal execution of a contract approved by the Director of Law that is signed by the Contractor,
 the Mayor and Township Clerk.
 B. Compliance by the Vendor with signing the mandatory affirmative action language required by
+law.
 C. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -307,6 +309,8 @@ Alternate:  Sherifah Samsudeen
 Council Person DePalma noted that Item No. C-6 was separated to make sure that those that fall
 into this category know they have the ability to have their taxes refunded to them.
 On a motion by Council Person DePalma, seconded by Council President Sohor, to approve
+Resolution 21-332.
+Roll Call
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
 Nays: None
 Absent from Dais: None
@@ -351,8 +355,9 @@ the Township of Old Bridge; and
 WHEREAS, bids were received and opened on October 28, 2021; and
 WHEREAS, twelve (12) bids were received from the following bidders:
 Lancha Construction Corp.  $595,562.80
-$654,653.00
-Black Rock Enterprises, LLC
+Nava Construction, LLC
+S. Batata Construction  $654,653.00
+Black Rock Enterprises, LLC  $671,537.00
 Z Brothers Concrete  $672,031.98
 DeSantis Construction, Inc.  $694,995.98
 Meco, Inc.  $705,423.50
@@ -457,9 +462,11 @@ etc. Residents can contact Public Works at 732-721-5600 ext. 6140 to schedule a 
 pick up came to an end last week, but will be picking up again with the holiday season approaching
 On a motion by Council Person Paskitti, seconded by Council Person Greenberg-Belli the report
 of the Administrator was accepted
+Roll Call:
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
 President Sohor
 Nays: None
+Abstentions: None
 Absent from the Dias: None
 Council President Sohor opened public comment.
 PUBLIC COMMENT
@@ -530,6 +537,7 @@ Ms. Walker  Knows the Township is looking to build two pickleball courts at Mann
 but would like to see six built and that the Township should look into this.
 Someone should reach out to the school to fix the courts. Thanked Veterans
 from the bottom of her heart. Her dad is a Veteran and proud of him and his
+service.
 Council President  Thanked Casey and Anna for their time and effort on the coat drive. Those who
 Sohor  came out tonight regarding pickleball should attend the next Board of Education
 meeting and let them know about their tennis courts. Can't say enough about

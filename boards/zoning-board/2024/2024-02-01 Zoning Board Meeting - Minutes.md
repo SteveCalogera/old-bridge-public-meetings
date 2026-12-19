@@ -7,16 +7,23 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5102c259-a303-46ae-b5a3-4e60edb93941/2024-02-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF  OLD
+Planning Department  TOWNSHIP  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for February 1, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-I.  SALUTE TO FLAG
+SALUTE TO FLAG
 SWEARING-IN
 Mr. Cheney swore in the following member that were appointed by the Old Bridge Township Council.
-Alternate #1  Michael Victoria ..  ..SWORN
-III.  ROLL CALL
+Alternate #1  Michael Victoria ...  ..................SWORN
+mI.  ROLL CALL
 Board Members Present:
 Rosanne Andrews  Patricia Chevalier  Louis Izzo
 Leon Scogno  Benjamin Stoner  James Sullivan
@@ -28,7 +35,7 @@ Jeffrey Cheney, Esquire
 Veena Sawant, AICP, PP, Township Planner
 Maureen Porcelli, Board Vice Secretary
 IV.  RESOLUTIONS
-#58-2023Z Ralph Edwards ("C" Variance) ...  ..MEMORIALIZED
+#58-2023Z Ralph Edwards ("C" Variance) ....  .....MEMORIALIZED
 Motion to Memorialize:  Doreen Chevalier
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno,
@@ -40,7 +47,16 @@ February 1, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5102c259-a303-46ae-b5a3-4e60edb93941/2024-02-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-#74-2023Z Mikhail Libin ("C" Variance .  MEMORIALIZED
+Absent:  Patricia Testaverde, Devinder Singh
+#65-2023Z Marjorie Jodrey ("C" Variance) ...  .. MEMORIALIZED
+Motion to Memorialize:  Rosanne Andrews
+Second:  Louis Izzo
+Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno,
+Benjamin Stoner, Michael Victoria, James Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Patricia Testaverde, Devinder Singh
+#74-2023Z Mikhail Libin ("C" Variance .  .. MEMORIALIZED
 Motion to Memorialize:  Benjamin Stoner
 Second:  Louis Izzo
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno,
@@ -48,8 +64,8 @@ Benjamin Stoner, Michael Victoria, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Patricia Testaverde, Devinder Singh
-V.  MINUTES
-Minutes of January 18, 2024, Meeting .  .ADOPTED
+v.  MINUTES
+Minutes of January 18, 2024, Meeting .  ....ADOPTED
 Motion to Adopt:  Leon Scogno
 Second:  Doreen Chevalier
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno,
@@ -77,6 +93,14 @@ February 1, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5102c259-a303-46ae-b5a3-4e60edb93941/2024-02-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Abstain:  None
+Absent:  Patricia Testaverde, Devinder Singh
+VII.  APPLICATIONS
+#27-2023Z  Vision Old Bridge, LLC  "D" Variance
+Zone: Town Center District -  Certified Complete: 04/20/2023
+Neighborhood Business District (TCD-1B)  Expiration Date: 04/30/2024
+Block: 12261 Lot: 64  ADJOURNED*
+3963 County Route 516, Old Bridge
 Multi-Family Residential
 (Peter H. Klouser, Esquire)
 The Applicant proposes to demolish the existing garden center and construct a single, multi-family building
@@ -91,14 +115,14 @@ Self-Storage
 (John P. Wyciskala, Esquire)
 The Applicant proposes to construct an additional 3-story self-storage building measuring approximately
 71,000 SF.
-* John P. Wyciskala Esq. is here representing the applicant. Matthew Kunsman an Engineer was sworn in
+*John P. Wyciskala Esq. is here representing the applicant. Matthew Kunsman an Engineer was sworn in
 and summarizes the application. Professionals were sworn in.
 *This application has been carried to the public hearing on Monday April 8, 2024.
 VIII. GENERAL PUBLIC COMMENTS
 No comments
 IX.  ADJOURMENT
 Meeting adjourned with an All-in favor vote.
-gee
+gre
 Leon Scogno
 Secretary to the Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 3 of 4

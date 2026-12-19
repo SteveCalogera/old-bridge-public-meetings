@@ -6,11 +6,19 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b890f2d9-e3b0-4b4b-ae33-332184502e90/2020-10-24_Shade_Tree_Commission_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+TOWNSHIP OF OLD BRIDGE
+SUNSHIP OF DES  BRID  SHADE TREE COMMISSION
+OFFICE OF THE CONSERVATION OFFICER
+GARY LOVALLO CTE, CF, CA, AF
+ONE OLD BRIDGE PLAZA
+OLD BRIDGE, NJ 08857
+732-525-5656 OFFICE 732-525-3202 FAX
 OBForester@gmail.com
+LESBY COUNTE
 Chairperson -
 Vice Chair - Gina Talamo
 Commission Members- Joseph Adelfio, David Carbone, Bill Hoban, Lori Stapleton
-Other Attendees - Ellen Connor, Anita Greenberg-Belli, CO G. Lovallo, Daniel Holihan
+Other Attendees - Ellen Connor, Anita Greenberg-Belli, CO G. Lovallo, Daniel Holinan
 CALL TO ORDER
 Shade Tree Commission was called to order by the Vice Chair on Saturday, October 24, 2020 at 9:15am.
 ROLL CALL
@@ -36,8 +44,14 @@ that 809 Forest Avenue remove all of the trees. This is a civil dispute and no f
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b890f2d9-e3b0-4b4b-ae33-332184502e90/2020-10-24_Shade_Tree_Commission_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+29 Ellen Circle & 44 Valley Vale Drive - a notice was sent to the resident at 29 Ellen Circle to have the
+overhanging branches removed within 20 days of the receipt of the notice. The resident is out of town
+and the notice will be addressed upon his return. G. Lovallo reported that the risk is real and the
+problem needs to be addressed.
+21 Harvard Road - Resident submitted a tree removal permit on June 12, 2020. The application is on
+hold until the Notice of Violation dated June 20, 2019 is satisfied.
 Site Plan Review - Fountains at Old Bridge LLC
-Located at Springhill Road backing up to Route 34, G. Lovallo will await further action of the
+• Located at Springhill Road backing up to Route 34, G. Lovallo will await further action of the
 applicant before he completes his review.
 OLD BUSINESS
 Scholarship - A motion was made by G. Talamo to award the Old Bridge Township Shade Tree
@@ -48,7 +62,7 @@ NAYS: None
 NEW BUSINESS
 No new business
 ADJOURNMENT
-Meeting was adjourned at 9:47 pm
+Meeting was adjourned at 9:47pm
 Moved by Gina Talamo seconded by Joe Adelfio and so ordered on the following roll call vote:
 AYES: Gina Talamo, Gary Lovallo, David Carbone, Joe Adelfio
 NAYS: None

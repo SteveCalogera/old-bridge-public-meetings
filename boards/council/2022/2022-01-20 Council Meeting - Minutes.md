@@ -154,6 +154,7 @@ rendered by the Zoning Board, that being the grant of a use variance and the rat
 40:55D-17 and Township Code §250-18, the
 parties could easily divine the basis of the appeal; that the Appellant subsequently retained counsel,
 who articulated the basis for the appeal and that there was no real prejudice to the Applicant; that
+there was no
 need for the Appellant to either provide a transcript of the Zoning Board hearing for Council or to
 make a deposit because a written transcript of the Zoning Board hearing on July 15, 2021 was
 included as part of the official meeting minutes of the Zoning Board for that hearing and therefore

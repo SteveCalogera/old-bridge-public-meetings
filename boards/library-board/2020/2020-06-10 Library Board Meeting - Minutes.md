@@ -6,6 +6,14 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0785e78b-1149-4415-a3b3-8b91753ff1d0/06_10_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JUNE 10, 2020
+Present:  Frank Weber  President
+Joan George  Vice President
+Maria Nowak  Treasurer
+Barbara Cannon  Secretary
 Sam Rizzo  Mayor's Alternate
 Rocco Celentano  Supt. of Schools' Alternate
 Zainab Syed  Mayor's Alternate
@@ -37,6 +45,15 @@ as Netconnect which is based in Staten Island. Mr. Bobish went over all three ve
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0785e78b-1149-4415-a3b3-8b91753ff1d0/06_10_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=2) (text recognition)
 
+their experience. Mr. Bobish stated he recommends Ingatiuz. Mr. Bobish stated the Township
+uses Ignatiuz and has a contract with them. Mr. Borsilli suggested the Township's Business
+Administrator Mr. Shah be contacted to include the Library into the services they provide the
+Township. Mr. Borsilli stated if the service is bulked it could be more cost effective for both the
+Library and Township. Mr. Parton stated it could be done easily through a shared services
+agreement. Mr. Weber requested Mr. Bobish contact the vendor asking if they would be
+receiving the same rate as the Township.
+Motion: made by Joan George, seconded by Frank Weber to table the approval of an IT Vendor
+until the July meeting. Vote Yes: Frank Weber, Joan George, Maria Nowak, Barbara Cannon,
 Sam Rizzo, Rocco Celentano, Zainab Syed, Kevin Borsilli and Annette Maxwell.
 Director's Six-month Performance Evaluation
 Dr. George announced she will be sending the Director's evaluation forms out tomorrow. Dr.
@@ -66,9 +83,18 @@ him know.
 Dr. George asked if they can vote on parts of the plan rather than the entire plan. Dr. George
 stated she has heard the curbside service may start soon. Dr. George stated there needs to be
 more details from the Governor. Mrs. Cannon stated additional staff will be needed for curbside
+2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0785e78b-1149-4415-a3b3-8b91753ff1d0/06_10_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=3) (text recognition)
 
+service. Mr. Parton indicated they would need to comply with the union contract provisions as
+far as bringing staff back in to work. Dr. George stated the Director should be able to determine
+what levels of staffing will be needed. Dr. George said the Personnel Committee should have
+some input.
+Mr. Bobish pointed out eMedia downloads are up about 35% from last year. Mr. Bobish stated
+the service has been popular. Mr. Bobish stated most of the of the items in Phase 1 are
+completed.
+Motion: made by Rocco Celentano seconded by Barbara Cannon to approve the Curbside
 Service that has been presented to the Board and with some modifications that the committee
 may agree to. Vote Yes: Frank Weber, Joan George, Maria Nowak, Barbara Cannon, Sam
 Rizzo, Rocco Celentano, Zainab Syed, Kevin Borsilli and Annette Maxwell.
@@ -104,6 +130,14 @@ area barriers as proposed by Fast Signs in the amount of $6,005 dated May 21, 20
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0785e78b-1149-4415-a3b3-8b91753ff1d0/06_10_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=4) (text recognition)
 
+Frank Weber, Maria Nowak, Barbara Cannon, Sam Rizzo, Rocco Celentano, Zainab Syed, Kevin
+Borsilli and Annette Maxwell. Joan George abstained
+Reopening Plan
+Mr. Borsilli suggested the Library Board not wait to pass a reopening plan in the event the
+Governor makes a last minute announcement. Mr. Borsilli recommended approving the plan so
+they are ready if the Governor makes an announcement that Libraries can open.
+Mr. Bobish stated he will look into extending the Library's wi-fi further out into the parking lots.
+Mr. Celentano said a plan was developed on May 26 and suggested it be agreed tonight that if
 they get word the Library can open then an emergency meeting be called to put forward the plan.
 Motion: made by Joan George, seconded by Rocco Celentano to table all the aspects of the
 reopening plan other than the Curbside Service with the provision when something changes out
@@ -135,6 +169,11 @@ Outreach/Marketing
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0785e78b-1149-4415-a3b3-8b91753ff1d0/06_10_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=5) (text recognition)
 
+No report.
+Personnel/Negotiations
+No report.
+Policy
+Mr. Weber asked Library Attorney Christopher Parton to comment on the condition of current
 policies. Mr. Parton stated all executive orders supersede everything. Mr. Parton explained at
 this point the polices cannot provide more restriction that would violate an executive order, nor
 can they ignore a restriction that is required by an executive order. Mr. Parton advised now
@@ -167,6 +206,14 @@ service they are known for, and is very concerned for their safety. Mrs. Meyer s
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0785e78b-1149-4415-a3b3-8b91753ff1d0/06_10_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=6) (text recognition)
 
+like reassurance that any protocols approved for the public will be followed with no exceptions.
+Mrs. Meyer asked a policy be made to guide staff when patrons push back against any of those
+protocols. Mrs. Meyer thanked the Director for his guidance and they all look forward to getting
+back to work.
+Resident Bob Meyer stated the staff should not be responsible for cleaning surfaces of the
+Library. Mr. Meyer feels more gloves and masks should be ordered. Mr. Meyer stated staff
+should not have to deal with an unruly patron and security should be looked into.
+Part-time Librarian Felisa Giovanniello thanked everyone for all the hard work being put into
 returning safely. Mrs. Giovanniello stated she feels more face masks should be ordered. Mrs.
 Giovanniello asked to please make sure protective gear is available for all staff at all times.
 Managing Librarian Cynthia Robbins thank the Board for the proactive decisions on employee
@@ -184,7 +231,7 @@ Motion: made by Kevin Borsilli, seconded by Joan George to adjourn the meeting a
 Vote Yes: Frank Weber, Joan George, Maria Nowak, Barbara Cannon, Sam Rizzo, Rocco
 Celentano, Zainab Syed, Kevin Borsilli and Annette Maxwell.
 Respectfully submitted,
-Barna J. Cannon
+Barna I. Carn
 Barbara Cannon, Secretary
 Library Board of Trustees
 Date Approved: July 8, 2020

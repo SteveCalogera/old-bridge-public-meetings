@@ -37,6 +37,7 @@ A discussion ensued regarding the CBA's for PBA 127 And SOA 127A. The MOA's will
 ratified when Council re-enters open session.
 Formal Action will be taken
 Many Sonor, Council President
+tans
 Kathryn Hutchinson, Township Clerk
 Adopted: April 22, 2025
 Executive Session Meetina Minutes February 25. 2025

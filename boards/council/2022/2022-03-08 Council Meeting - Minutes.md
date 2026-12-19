@@ -27,6 +27,7 @@ Furnbach to the Housing Authority Commission was approved.
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dais: Council Person Murphy
 A verbal appointment nomination was made for Catherine Furnbach to be memorialized with a formal resolution
 at the next Council meeting on April 5, 2022
@@ -91,6 +92,7 @@ reading/introduction of the below listed Ordinance was approved.
 Roll Call Vote
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Nays:
 Abstentions: None
 Absent from Dias: Council Person Murphy
 Second reading/public hearing is scheduled for April 5, 2022.
@@ -126,6 +128,7 @@ earlier of the following dates (1) on the date the Mayor affixes his/her signatu
 returns same to the Municipal Council by delivering it to the Municipal Clerk pursuant to NJSA
 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of Ordinance pursuant
 to NJSA 40A:69A-41 applicable when the Mayor has failed to return the Ordinance, whichever
+occurs first.
 B.  If the Mayor vetoes the Ordinance (in the manner set forth at 40A:69A-41), this Ordinance
 shall become effective upon the Township Council's vote to override the Mayor's veto.
 C.  Notwithstanding any other provision hereof, this Ordinance shall not take effect less than
@@ -500,6 +503,7 @@ BONDS OR NOTES OF THE TOWNSHIP FOR FINANCING PART OF THE
 APPROPRIATION."
 heretofore finally adopted.  The average period of usefulness stated in said ordinance is 14.73 years
 $3,900,000* bonds, being a portion of the bonds authorized by an ordinance entitled: (Ord. No.
+2020-05)
 BOND ORDINANCE PROVIDING AN APPROPRIATION OF $5,985,000 FOR VARIOUS
 IMPROVEMENTS IN AND BY THE TOWNSHIP OF OLD BRIDGE, IN THE COUNTY OF
 MIDDLESEX, NEW JERSEY AND AUTHORIZING THE ISSUANCE OF $4,735,000
@@ -539,6 +543,7 @@ $189,900 BONDS OR NOTES OF THE TOWNSHIP FOR FINANCING PART OF THE
 APPROPRIATION."
 heretofore finally adopted. The average period of usefulness stated in said ordinance is 14.21 years
 $100,000* bonds, being a portion of the bonds authorized by an ordinance entitled: (Ord. No.
+2021-05)
 "BOND ORDINANCE PROVIDING AN APPROPRIATION OF $130,000 FOR VARIOUS
 ARENA UTILITY IMPROVEMENTS IN AND BY THE TOWNSHIP OF OLD BRIDGE, IN
 THE COUNTY OF MIDDLESEX, NEW JERSEY AND AUTHORIZING THE ISSUANCE OF
@@ -571,12 +576,15 @@ $15,000* in each of the years 2022 through 2024, inclusive; $20,000* in the year
 2025; $25,000* in the year 2026; and $30,000* in each of the years 2027 through
 2033, inclusive.
 The combined maturity schedule for the Bonds is as follows:
+Principal  Principal
+Year  Amount*  Year  Amount*
 2022  $ 615,000  2028  $1,230,000
 2023  615,000  2029  1,230,000
 2024  615,000  2030  1,230,000
 2025  1,020,000  2031  1,230,000
 2026  1,025,000  2032  1,230,000
 2027  1,230,000  2033  1,230,000
+Subject to adjustment.
 The Bonds maturing on or prior to October 1, 2029 shall not be subject to redemption prior to their
 respective maturity dates. The Bonds maturing on or after October 1, 2030 shall be subject to redemption prior
 to their respective maturity dates, on or after October 1, 2029 at the option of the Township, either in whole or in
@@ -617,6 +625,7 @@ is the registered owner of the Bonds, payments of the principal of and interest 
 to Cede & Co., as nominee of DTC in accordance with the provisions of the DTC Letter of Representations to be
 executed by the Township and DTC. Disbursal of such payments to the DTC participants is the responsibility of
 DTC, and disbursal of such payments to the beneficial owners of the bonds is the responsibility of the DTC
+participants.
 Section 5. The Bonds shall be signed by the Mayor and the Township Director of Finance, by their manual
 or facsimile signatures, and the corporate seal of the Township shall be affixed thereto, or imprinted or reproduced
 thereon and shall be attested by the manual or facsimile signature of the Clerk or Deputy Clerk of the Township
@@ -793,6 +802,7 @@ interested in participating should contact the Clean Communities Coordinator at 
 emailing: recyclina@oldbridae.com
 7. SPRING LEAF COLLECTION
 Spring leaf pick-up will begin on Monday, April 11th in all wards. Please visit oldbridae.com/recycling for the full
+schedule.
 PUBLIC COMMENT
 Charlie Kratovil, Editor of New Brunswick Today
 Mr. Kratovil stated that he is very concerned about the rewarding process that took place in December 2021 and

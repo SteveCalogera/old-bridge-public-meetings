@@ -19,6 +19,7 @@ made the ultimate sacrifice. Councilman Paskitti administered the Council prayer
 Township Clerk Siboni announced that this meeting was being held in conformance with the
 Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been
 posted in public places. Next open public meeting of the Council will be held on: January 4, 2022, at 7:30
+P.M.
 Roll call by Ms. Siboni showed the following answering present: Councilmembers DePalma,
 Greenberg-Belli, Paskitti, Razzoli, Walker and President Sohor. Councilmembers Brown, Merwin, and
 Murphy were absent.
@@ -128,6 +129,7 @@ On a motion by Council Person Paskitti, seconded by Council Person Greenberg-Bel
 item no. C-2.
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Paskitti, Razzoli, Walker and
 Council President Sohor
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-360
@@ -232,10 +234,13 @@ Mayor Henry had two plaques to present to outgoing Council Members Merwin and Br
 thanked them for their service and support of the Administration especially on the major issues. Mayor
 Henry wished them good health and success in their future endeavors.
 President Sohor asked if any members of Council had any questions pertaining to the Administrator
+Report.
 Council Person Paskitti asked if there were any costs to residents for testing. Administrator Shah
 indicated that there are no costs at the high school site but was not sure about the other locations. Most
 testing is covered under insurance and the Cares Act. Residents can go onto social media to register in
+advance for testing.
 Council President Sohor noted that the Township has been very proactive, and the Township will ensure
+that the residents are being taken care of.
 Administrator Shah further noted that he is in communication with the County to set up a site in the south
 Old Bridge area and is looking to see if a location can be secured in the beach front area on the other side
 of Route 35.

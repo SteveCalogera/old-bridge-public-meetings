@@ -6,6 +6,18 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/dfd7dde4-77ff-4d16-837a-63023aa33ade/02-17-26---Library-Board-Minutes---Emerg.-Meeting.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE EMERGENCY MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+FEBRUARY 17, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Thomas Daily  Trustee
+Teresa Rafferty  Trustee
+Debbie Walker  Mayor
+Lynn Brennan  Mayor's Alternate
+Rocco Celentano  Supt. Of Schools' Alternate
+Christopher Parton  Attorney
 Dawn Jenkin  Library Director
 Linda Reynolds  Executive Assistant for Personnel
 Absent:  Rosemarie Rivoli  Secretary
@@ -35,5 +47,14 @@ Mayor Walker. Abstained: Frank Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/dfd7dde4-77ff-4d16-837a-63023aa33ade/02-17-26---Library-Board-Minutes---Emerg.-Meeting.pdf?disposition=inline#page=2) (text recognition)
 
+Adjournment
+Motion: made by Frank Weber, seconded by Tom Daily to adjourn the meeting at 7:50 p.m. All
+in favor.
+Respectfully submitted,
+asempare
+Rosemarie Rivoli, Secretary
+Library Board of Trustees
+Date Approved: April 8, 2026
+Transcribed from tape by: Linda Reynolds
 Reviewed by: Rocco Celentano
 2

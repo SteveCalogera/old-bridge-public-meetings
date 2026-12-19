@@ -516,6 +516,8 @@ Certification of Availability of Funds #2720 certifying the existence
 of a sufficient appropriation to fund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign
 contract documents necessary to effectuate the award of this
+The Township Attorney shall prepare any and all
+contractual documents prepared in furtherance of this award.
 4.  Notice of the award of a contract for Professional Services shall be
 published in the official newspaper of the Township.
 The contract shall be kept on record and on file in the office of the
@@ -568,7 +570,7 @@ Certification of Availability of Funds #2719 certifying the existence
 of sufficient appropriation to fund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign the
 contract documents necessary to effectuate the award of this
-The Township Attorney shall review any and all
+contract.  The Township Attorney shall review any and all
 contractual documents prepared in furtherance of this award.
 This contract is awarded without competitive bidding as a
 Professional Service under the provisions of the Local Public
@@ -695,6 +697,7 @@ NAYS:  None
 RESOLUTION NO 137-2020
 AUTHORIZING CHAPTER 159 IN THE AMOUNT OF $30,000.00 FOR THE
 MIDDLESEX COUNTY COMPLETE COUNT CENSUS 2020 GRANT
+WHEREAS, N.J.S.A. 40A:4-87 provides that the Director of the Division of Local
 Government Services may approve the insertion of any special item of revenue in the budget
 of any county or municipality when such item shall have been made available by law and the
 amount thereof was not determined at the time of the adoption of the budget;
@@ -1018,6 +1021,7 @@ are met:
 (1)-(5) No change.
 (0)
 Automotive gasoline stations and Retail gasoline stations with mini mart or  convenience store open 24 hours a day.
+(a)
 property line or residential zone.  Any such structure shall not be located within 250 ft of any residential
 (b)
 Any such use shall not be located within 1,000 feet of another similar or  same use.
@@ -1133,7 +1137,7 @@ Any breeder from which the pet shop purchased a dog or cat, whether or not
 the pet shop offered the animal for sale;
 12]  Any breeder that bred a dog or cat that the pet shop purchased from a broker,
 whether or not the pet shop offered the animal for sale; and
-Any broker from which the pet shop purchased an animal, whether or not the pet
+13]  Any broker from which the pet shop purchased an animal, whether or not the pet
 shop offered the animal for sale.
 (b)  If a breeder whose identity the pet shop is required to report pursuant to §39-44
 (E)(1)(a)[1] or [2] is required to be licensed in the state in which the breeder is located, the

@@ -87,6 +87,7 @@ Council continued with C-2-Resolution Appointing Municipal Clerk for Township of
 due to a Vacancy in Office.
 On a motion by Council Person Walker seconded by Council Person DePalma to Appoint
 Municipal Clerk for Township of Old Bridge Due to a Vacancy in Office.
+Roll Call Vote
 Ayes: Council Persons DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
@@ -178,6 +179,7 @@ January 11, 2022, Council Combined Meeting  Page 3 of 13
 On a motion by Council Person Greenberg-Belli, seconded by Council Person Paskitti to move
 forward with the balance of the Consent Agenda, a Roll Call to approve the Balance of Consent
 Agenda was presented
+Roll Call Vote
 Ayes: Council Persons DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
 Nays: None
@@ -195,6 +197,7 @@ obtained preliminary and final site plan approval for Block 8005, Lot 4.11 on Ja
 the "Property"O, by resolutions memorialized August 21, 2003 (Application No. 83-01Z), April 1, 2004
 (Application No. 83-01Z), and April 7, 2011 (Application No. 15-09Z), which approval included a twenty
 percent (20%) set aside for affordable housing units that were included in the Township's Third Round
+Housing Element and Fair Share Plan; and
 WHEREAS, Northwood Manor applied for and received extensions of the approvals on July 21,
 2016, December 21, 2017, and January 10, 2019; and
 WHEREAS, the Property was previously in the sewer service area and had previously obtained a
@@ -215,6 +218,7 @@ NOW, THEREFORE, BE IT RESOLVED on this 11th day of January 2022, by the Township
 Council of the Township of Old Bridge that:
 1. The Township of Old Bridge hereby consents to the Northwood Manor at Old Bridge, LLC site
 specific plan amendment, prepared by Kleinfelder, for the purpose of its incorporation into the
+applicable WQM plan(s).
 2. This consent shall be submitted to the NJDEP pursuant to N.J.A.C. 7:15-3.5(g)6.
 Motion/ Second  Roll Call
 YAY NAY ABSTAIN ABSENT  ABSENT
@@ -305,6 +309,7 @@ RESOLUTION NO. 22-039
 RESOLUTION APPROVING RIGHT OF ENTRY AGREEMENT
 BETWEEN OLD BRIDGE TOWNSHIP AND LIMA CHARLIE CONSTRUCTION, INC. FOR THE USE OF
 PORTION OF MATAWAN ROAD (MIDDLESEX COUNTY ROUTE 516) AND IRONWOOD LANE AS
+STAGING AREA
 WHEREAS, Lima Charlie Construction, Inc., a contractor selected by Middlesex County to
 facilitate drainage improvements Old Bridge-Matawan Road/Middlesex County Route 516 between White
 Oak Lane and Gaub Road, has requested utilizing certain Township property for a staging area for
@@ -414,6 +419,7 @@ protection equipment and supplies, construction materials, lighting supplies, be
 and cold weather equipment and supplies, respirators, binoculars, and any other supplies or equipment of
 a non-military nature identified by the LEA, if it shall become available in the period of time for which this
 resolution authorizes, based on the needs of the Old Bridge Township Police Department;
+Motion/  Roll Call
 Second
 YAY NAY ABSTAIN ABSENT  ABSENT
 DAIS
@@ -432,7 +438,9 @@ Acting Clerk Maureen Doloughty advised that the issuance of dog licenses will be
 tags not arriving yet. Hoping to have by February 1st. Call the Clerk's Office before coming in to obtain a
 license to ensure that the tags have been received.
 On a motion by Council Person Greenberg-Belli, seconded by Council Person Paskitti the report
+of the Acting Township Clerk was accepted
 Ayes: Council Persons DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
+Nays: None
 REPORT OF THE ATTORNEY
 No report from the Township Attorney
 REPORT OF THE ADMINISTRATOR
@@ -469,6 +477,7 @@ Council Person Walker is very happy that the traffic signal project is coming to
 involved for their hard work
 On a motion by Council Person Greenberg-Belli, seconded by Council Person DePalma the report
 of the Administrator was accepted
+Ayes: Council Persons DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 Nays: None
 COMMENT ON ANY SUBJECT MATTER FOR A MAXIMUM PERIOD OF THREE (3) MINUTES
 Charles Kratovil
@@ -510,8 +519,9 @@ Mr. DePalma  Asked for drivers to slow down while driving and remain safe. As fo
 light on Route 34, thanked Business Administrator Shah for moving this project
 forward and it can get resolved soon.
 Mr. Garcia  Stay warm, be safe, and slow down on Route 35.
-Thanked Acting Clerk Maureen Doloughty for her assistance. Thanked the Road
+Dr. Greenberg-Belli  Thanked Acting Clerk Maureen Doloughty for her assistance. Thanked the Road
 Department with clean-up from the first storm. No complaints and everyone was
+happy.
 Ms. Walker  Happy about the light on Route 34. Thanked the Township Engineer for all her
 hard work.
 Council President
@@ -541,6 +551,8 @@ record of the Zoning Board by written transcript. Council has received the follo
 9.) Review memo by Township Planner
 10.) Memo by Fire Subcode Official
 11.) Resolution by Zoning Board
+12.) Traffic report submitted by the Engineer of the Applicant
+13.) Community Impact Statement by the Applicant's Planner
 Township Attorney Roselli noted that Council will listen to the arguments that are presented by each party.
 There will be no live witnesses or additional testimony. Decisions that need to be made will be based on
 the record that was generated by the Zoning Board. Prior to the hearing being heard by Council, Township
@@ -551,7 +563,7 @@ Applicant. The original hearing was on July 15, 2021, a Notice was submitted on 
 Appellant, Mr. Cerra. The Notice did not include the grounds of the Appeal. Per Municipal Ordinance § 250-
 18A as well as N.J.S.A. 40:55-D 17A states that the Notice must identify the grounds of the Appeal. The
 Appeal noted that the Township Planner and Engineer recommended that the variance application not be
-Page 10 of 13
+January 11, 2022, Council Combined Meeting  Page 10 of 13
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a604da59-18b9-432b-a6fc-eb1492e835d3/Minutes_January_11__2022.pdf?disposition=inline#page=11) (text recognition)
 
@@ -571,11 +583,13 @@ The Appellant's Attorney, Mr. Gasiorowski disputed the allegations as to the Mot
 is an interested party as he is a Township Resident who owns property in the Township. His client obtained
 videos of the meeting and the Clerk's Office did not inform his client that he was not in compliance. As to
 the Notice, no issue was raised upon the submission of the appeal. Being before Council tonight shows the
+Notice was sufficient.
 Council had no comments at this time.
 Appellant's Atty. Mr. Gasiorowski noted that the Township's Planner stated this was not an approved use
 nor did it reflect the Master Plan of 2017 and its Re-Examination in 2020. The Master Plan clearly points
 out the OG Zone. The Township Planner noted in testimony of the Zoning Board meeting that there is an
 abundance of rental properties and if residential units were to be permitted than the Master Plan would
+have stated that.
 Township Attorney Roselli noted that the process Council is to follow is set forth in the Ordinance and
 Statute and doesn't contemplate a Motion to Dismiss. The only issue before Council is the granting of a "D"
 Variance by the Zoning Board. Township Attorney Roselli noted as to the Motion to Dismiss that the

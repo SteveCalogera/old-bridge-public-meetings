@@ -60,6 +60,7 @@ Absent from Dais: None
 ORDINANCE FOR FIRST READING
 On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor the first reading/introduction of the below listed Ordinance was
+Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
 Walker and Council President Sohor
 Nays: None
@@ -115,14 +116,16 @@ a proposed that contains an undeveloped lot area of less than 40,000 square feet
 to 50% of the lot area may be exempt area. The exempt area shall be calculated as a
 contiguous, circular area from a fixed point within the footprint of the existing or
 proposed primary residential structure on the property. The exempt area should
+be positioned to minimize any adverse environmental impacts.
 (2) (4)  For any new residential development that contains an with a proposed undeveloped
 area of 40,000 square feet or greater, up to 20,000 square feet in area may be exempt
 area for each lot. The exempt area shall be calculated as a contiguous, circular area
 from a fixed point within the footprint of the existing or proposed primary residential
 structure on the property. The exempt area should be positioned to minimize any
-(3)(5)
-(4) (6)
-(5)(Z
+adverse environmental impacts.
+(3)(5)  No Change.
+(4) (6)  No Change.
+(5)(Z  No Change.
 (6)(8)  No Change.
 No Change.
 SECTION 3:  INCONSISTENT ORDINANCES
@@ -276,6 +279,7 @@ Combined Council Meeting - 2/14/2023  Page 4 of 20
 BUDGETARY ORDINANCES FOR FIRST READING
 On a motion by Council Person Walker, seconded by Council Person Paskitti, with everyone
 present in favor, the ordinance was adopted on first reading.
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
 Walker and Council President Sohor
 Nays: None
@@ -318,6 +322,7 @@ BE IT FURTHER ORDAINED, that a certified copy of this ordinance upon adoption, w
 recorded vote included thereon, be filed with said Director within 5 days after such adoption.
 On a motion by Council Person Walker, seconded by Council Person DePalma, with everyone
 present in favor, the below stated ordinance was adopted on first reading.
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
 Walker and Council President Sohor.
 Nays: None
@@ -348,22 +353,24 @@ down payment (the "Down Payment") required by the Local Bond Law of the State of
 constituting Chapter 2 of Title 40A of the New Jersey Statutes, as amended and supplemented (the
 "Local Bond Law"). The Down Payment is now available by virtue of provision in one or more previously
 adopted budgets for down payments for capital improvement purposes.
+SECTION 2:
 In order to finance the additional cost of the Improvement not covered by application of the Down
 Payment, negotiable bonds of the Township are hereby authorized to be issued in the principal amount
 of $5,091,200 pursuant to the provisions of the Local Bond Law (the "Bonds"). In anticipation of the
 issuance of the Bonds and to temporarily finance said Improvement or purposes, negotiable bond
 anticipation notes of the Township are hereby authorized to be issued in the principal amount not
 exceeding $5,091,200 pursuant to the provisions of the Local Bond Law (the "Bond Anticipation Notes"
+or "Notes").
 SECTION 3:
 (a) The Improvements hereby authorized and the purposes for which obligations are to
 be issued, the estimated cost of each Improvement and the appropriation therefor,
 the estimated maximum  amount of bonds or notes to be issued for each
 Improvement and the period of usefulness of each improvement are as follows:
 Appropriation and
-Estimated Cost and
-including Section 20
+Estimated Cost and  Average
+including Section 20  Period of
 Bonds or Notes  Usefulness
-$320,000/  $304,000  10 years
+curb  $320,000/  $304,000  10 years
 improvements along the following
 roads, including but not limited to
 Annmar Drive, Arbutus Way and  section 20
@@ -371,9 +378,10 @@ Wendy Drive, including all work
 and materials necessary therefor
 and incidental thereto, all as
 shown on and in accordance with
-and specifications
+the  plans  and specifications
 therefor on file in the Office of the
-(i)  drainage  635,400/  603,500  40 years
+Clerk.
+(i)  Various  drainage  635,400/  603,500  40 years
 improvements, including but not  Including
 limited to Stevens Avenue Pipe  $25,400
 Replacement  Phase  section 20
@@ -445,10 +453,10 @@ system, dumpster, mini paving
 box, hooklift V box salter, switch
 and go dump bodies, snow plow
 and salter and mobile columns.
-1,111,000  1,055,200  15 years
+(V)  Various  facilities  1,111,000  1,055,200  15 years
 improvements, including but not  Including
 to construction of a  $11,000
-generator,  section 20
+campus  wide  generator,  section 20
 renovations to bathrooms and
 kitchen at Camp Robin Building,
 acquisition of kilns and hood for
@@ -459,9 +467,9 @@ Bureau and Police OIC office,
 including new carpet tiles, paint
 and equipment,  upgrades to
 training room, installation of door
-throughout
+swipe  access  throughout
 campus, replacement of steel
-Center and
+doors  at Civic  Center and
 repaving at the Recycling Center,
 including all work and materials
 necessary therefor and incidental
@@ -604,7 +612,7 @@ PARKING UTILITY FOR THE TOWNSHIP OF OLD BRIDGE AND APPROPRIATING
 $50,000 FOR SUCH PURPOSE.
 BE IT ORDAINED BY THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE, IN
 THE COUNTY OF MIDDLESEX AND STATE OF NEW JERSEY, AS FOLLOWS:
-The Township of Old Bridge, in the County of Middlesex, New Jersey, authorizes
+Section 1.  The Township of Old Bridge, in the County of Middlesex, New Jersey, authorizes
 improvements for the parking utility, including but not limited to upgrades to lighting at the Westminster
 Commuter Lot and upgrades to the license plate reader, for the Township of Old Bridge to be funded
 from the sources specified in Section 2 of the Ordinance.
@@ -615,7 +623,7 @@ hereof, the Township determines the purpose described in Section 1 hereof is not
 and is an improvement which the Township of Old Bridge may lawfully make as a general improvement.
 All ordinances or parts of ordinances which are inconsistent with the terms of this
 Ordinance be and the same are hereby repealed to the extent of their inconsistency.
-This Ordinance shall take effect immediately upon due passage and publication
+Section 5.  This Ordinance shall take effect immediately upon due passage and publication
 On a motion by Council Person Garcia, seconded by Council Person DePalma, with everyone
 present in favor, the below stated ordinance was adopted on first reading.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
@@ -691,10 +699,12 @@ The capital budget of the Township is hereby amended to conform with the provisi
 Ordinance to the extent of any inconsistency herewith. The resolution in the form promulgated by the
 Local Finance Board showing full detail of the amended capital budget and capital program as approved
 by the Director, Division of Local Government Services, Department of Community Affairs, State of New
+Jersey is on file with the Township Clerk and is available for public inspection.
 Combined Council Meeting - 2/14/2023  Page 10 of 20
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d20d65d0-4bfa-4151-92de-359e27a176d5/Minutes_February_14_2023.pdf?disposition=inline#page=11) (text recognition)
 
+SECTION 6:
 The following additional matters are hereby determined, declared, recited and stated:
 (a) The Improvement described in Section 3 of this Bond Ordinance is not a current expense,
 and is a capital improvement or property that the Township may lawfully make or acquire as
@@ -777,7 +787,7 @@ SECTION 2: ORDINANCE
 BE IT ORDAINED that Chapter 527 "Wreckers and Towing", §527-5A(2) (a)[6] of the Code of the
 Township of Old Bridge be and is hereby amended to read as follows [additions are bolded and
 underlined; deletions have strikethrough; amendments to introduce ordinance are italicized]:
-"Requirements for Licenses." shall be amended as follows:
+Section 527-5.  "Requirements for Licenses." shall be amended as follows:
 No person or entity shall be eligible for the issuance of a license unless the following requirements are
 A. Towing equipment and wrecker requirements.
 [Amended 3-2-2020 by Ord. No. 2020-07]
@@ -799,6 +809,7 @@ SECTION 4: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such
 adjudication shall apply only to the section, paragraph, clause or provision so adjudged and the
 remainder shall be deemed valid and effective.
+SECTION 5: EFFECTIVE DATE
 A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on
 the earlier of the following dates: (1) on the date the Mayor affixes his/her signature thereto and
 returns same to the Municipal Council by delivering it to the Municipal Clerk pursuant to NJSA
@@ -958,6 +969,7 @@ not to exceed $5,000.00; and
 WHEREAS, Environmental Resolution Inc. Engineers are a licensed New Jersey engineering
 firm which is recognized as capable and available to undertake such work; and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old
+Bridge, County of Middlesex, State of New Jersey, as follows:
 A contract for professional services for engineering and a Licensed Site
 Remediation Professional for the importation of fill/ soil on future projects,
 is authorized be entered into with Environmental Resolution Inc
@@ -1036,6 +1048,7 @@ TOTAL  518,300.00
 RESOLUTION NO.23-71
 RESOLUTION APPROVING THE CY2022 RESERVE BUDGET TRANSFERS IN THE AMOUNT OF
 $1,500.00 IN THE CURRENT FUND PERMITTED DURING THE FIRST THREE MONTHS OF
+CY2023
 WHEREAS, it has become necessary to expend for various purposes which are specified in
 the budget, an amount in excess of the respective sums appropriated therefore, and
 WHEREAS, there is an excess in certain other appropriations which are specified in the
@@ -1058,6 +1071,7 @@ RESOLUTION NO. 23-72
 RESOLUTION QUALIFYING CONSULTANTS FOR VARIOUS PROFESSIONAL CONSULTING
 SERVICES FOR THE CALENDAR YEAR 2023 FOR THE TOWNSHIP OF OLD BRIDGE
 WHEREAS, the Township of Old Bridge requires various Professional Services of
+Professional Consulting Firms for the Calendar year 2023; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Proposals
 which were due January 31, 2023 for the purpose of selecting Professional Consultants: and
 WHEREAS, the Fair and Open Process Review Committee received qualifying proposals from
@@ -1077,6 +1091,7 @@ RESOLUTION RESCINDING RESOLUTION NO.23-62 For SUBMISSION AND ACCEPTANCE OF
 2023 FEDERAL GRANT AWARD FOR SAFE AND SECURE COMMUNITIES PROGRAM
 CONTINUING FUNDING (GRANT #23-1215)
 WHEREAS, Resolution No.23-62 was adopted by the Township Council on January 24, 2023;
+and
 WHEREAS, said resolution was required for purposes of submitting and accepting the 2023
 Federal Grant Award for Safe and Secure Communities Program Continuation Funding (Grant 23-
 1215); and
@@ -1097,6 +1112,7 @@ WHEREAS, on January 31, 2023, one proposal was received The Institute for Forens
 Psychology and opened; and
 WHEREAS, The Institute for Forensic Psychology, having an address at 5 Fir Court, Suite 2
 Dakland, New Jersey 07436 submitted a proposal, a copy of which is on file in the office of the Municipal
+Clerk; and
 WHEREAS, The Institute for Forensic Psychology (IFP) has provided high quality psychological
 services to public safety and criminal justice agencies since 1972 and psychological examinations of
 public safety recruits, promotional candidates, special teams candidates and problem personnel
@@ -1140,7 +1156,7 @@ The award of contract is contingent upon the issuance of a Certificate of
 Availability of Funds #2972 certifying the existence of a sufficient
 appropriation to fund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract
-documents necessary to effectuate the award of this contract.
+documents necessary to effectuate the award of this contract.  The
 Township Attorney shall review any and all contractual documents
 prepared in furtherance of the award.
 This is a contract for professional services and in accordance with New
@@ -1263,8 +1279,10 @@ Combined Council Meeting - 2/14/2023  Page 18 of 20
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Paskitti, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, the report of the administrator was accepted.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
 Walker and Council President Sohor
+Nays:
 Abstentions:
 Mr. Himanshu Shah presented the following report:
 1. PSE&G GAS INFRASTRUCTURE UPGRADES
@@ -1288,6 +1306,7 @@ We are happy to announce Old Bridge is one of the top 5 towns in Middlesex Count
 $100,000 to help enhance waste reduction and fund recycling programs. For reporting year 2020, Old
 Bridge will receive a $116,123.75 grant for various recycling initiatives that include the curbside
 recycling program, the recycling drop-off center, Hazardous Waste Day, paper shred events and
+more.
 4. ANCHOR PROGRAM
 We remind residents that the extended deadline to apply for the ANCHOR PROGRAM is Tuesday
 February 28th. For a full list of qualifications and details on how to apply please visit the New Jersey
@@ -1339,7 +1358,7 @@ Seeing no one else wishing to speak, Council President Sohor closed the meeting 
 COUNCILMEMBER COMMENTS
 Condolences to the families of the neighboring Council members.
 Happy Valentines Day.
-Happy Valentines Day.
+Mr. DePalma  Happy Valentines Day.
 There are a lot of children out, so please drive safely and slow down.
 Happy Valentines Day.
 Be safe. With the warmer weather, we are all saving on heating!
@@ -1358,6 +1377,7 @@ On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-B
 everyone present in favor, the meeting was adjourned at 10:00pm.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti,
 Walker and Council President Sohor
+Abstentions: None
 Mary R/ Sohor, President
 Kathryn Hutchinson, Township Clerk
 Combined Council Meeting - 2/14/2023  Page 20 of 20

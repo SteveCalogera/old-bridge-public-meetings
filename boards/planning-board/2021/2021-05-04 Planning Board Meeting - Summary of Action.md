@@ -1,6 +1,7 @@
 # Planning Board: Summary of Action, Planning Board Meeting of 2021-05-04
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb4de5b7-c8b1-4308-82bb-134ae12dc7fb/2021-05-04_PB_Summary_of_Action.pdf?disposition=inline) (14 pages)
+- **Video transcript of this meeting:** [2021-05-04 Planning Board Meeting - Transcript](2021-05-04%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** 2 of 14 pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
@@ -173,6 +174,12 @@ Township of Old Bridge
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb4de5b7-c8b1-4308-82bb-134ae12dc7fb/2021-05-04_PB_Summary_of_Action.pdf?disposition=inline#page=4) (text recognition)
 
+Dawn Borbely
+From:  Keith Brennan
+Sent:  Tuesday, April 27, 2021 8:07 AM
+To:  Veena Sawant; Kim Silverman; Dawn Borbely; Damian Gil
+Cc:  Patrick Reardon; Matt W Mcgowan; Nicole Shapiro; Tom Hart; Keith Brennan
+Subject:  Wood haven Phase 6 - App# 05-2021P
 Upon review I find the revised plans dated 2/26/21 SATISFACTORY at this time. Please note I defer APPROVAL of Fire
 Hydrant Locations to the Fire Official.
 Sincerely,
@@ -180,6 +187,7 @@ KEITH BRENNAN
 Fire Sub Code Official
 Township of Old Bridge
 732-721-5600, ext. 2412
+1
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb4de5b7-c8b1-4308-82bb-134ae12dc7fb/2021-05-04_PB_Summary_of_Action.pdf?disposition=inline#page=5)
 

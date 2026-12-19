@@ -55,8 +55,10 @@ JERSEY APPROVING THE REGULAR COMBINED COUNCIL MEETING MINUTES OF APRIL 30, 2024
 BE IT RESOLVED that the following minutes be hereby accepted approved and filed:
 BOROUGH COUNCIL Regular Combined Council Meeting Minutes of April 30, 2024 & October
 8, 2024.
+BILL LIST
 On a motion by Councilman Murphy, seconded by Councilman Accettulli, with everyone present in
 favor, the bill list in the amount of $13,883,874.24 was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
@@ -84,10 +86,11 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Accounts Payable
-1,173,113.36
-Payroll Overtime
-$ 13,883,874.24
+Date  Type  Amount
+10/22/2024  Accounts Payable  12,666,552.11
+10/11/2024  Payroll  1,173,113.36
+10/11/2024  Payroll Overtime  44,208.77
+Total  $ 13,883,874.24
 CONSENT AGENDA
 On a motion by Council Vice President Dr. Grenberg-Belli, seconded by Council Person Accettulli,
 the consent agenda was brought forward for consideration and for items for separation.
@@ -278,8 +281,10 @@ WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
 Billing to be
-Byrd, Barry
-2025
+Franco, Daniel
+12261 65  2023  $ 4,156.10  $ 4,156.10
+Byrd, Barry  2024  $13,556.70  $10,031.81
+2025  $ 6,778.35
 15524 189  2024  $ 3,031.05  $ 684.66
 Thomas, Anthony  2025  $ 4,509.13
 TOWNSHIP OF OLD BRIDGE
@@ -314,6 +319,7 @@ This Resolution is conditioned upon the following:
 A. Formal execution of a contract approved by the Director of Law which is signed by the
 Mayor and the Township Clerk.
 B. Compliance by the Vendor with signing the mandatory affirmative action language
+required by law.
 C. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with Affirmative Action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -465,7 +471,7 @@ less than $60.00 (sixty dollars) per hour, not to exceed $240.00 (two hundred fo
 on the designated Saturday to offset the Municipality's staffing costs; and
 WHEREAS, the County will award a contract to an approved paint hauler to provide the Packing
 Containers in which to load, remove and recycle/ dispose of paint and paint related products; and
-Combined Council Meeting October 22, 2024
+Combined Council Meeting October 22, 2024  Page 7 of 11
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2b0c1fec-dc0e-4c96-81b7-e6d92feb0c24/October_22_2024_Signed_Minutes.pdf?disposition=inline#page=8) (text recognition)
 
@@ -543,6 +549,7 @@ Page 8 of 11
 
 BE IT FURTHER RESOLVED that a copy of this resolution and agreement shall be forwarded to
 the Director of the Division of Local Government Services in accordance with N.J.S.A. 40A:65-4 (3) b.
+REPORT OF THE TOWNSHIP CLERK
 Township Clerk Hutchinson reported an election page was created on the township website. It has a link
 to the Middlesex County Board of Elections page, as well as general election information, polling
 locations, links for the voter registration application, vote by mail removal request, and information on
@@ -553,6 +560,7 @@ every town's number and the methodology used to determine those numbers. Municip
 January 2025 to adopt a resolution accepting the numbers.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 with everyone present in favor, the report of the Administrator was accepted.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -605,12 +613,14 @@ Combined Council Meeting October 22, 2024  Page 9 of 11
 Ms. DeCaro  Councilwoman DeCaro congratulated Officer Caola and his family. She stated a
 common question from residents is how to remove themselves from the vote by
 mail ballot. Councilwoman DeCaro wished everyone a safe and Happy
+Halloween.
 Mr. DePalma  Councilman DePalma commented that the Pink Out Event last week was a
 success. He thanked Jacob & Amy from the Tv studio for coming out and doing
 a segment on the event for all the residents. Councilman DePalma further
 stated the event was something a little different. The Township was able to
 highlight some of the great things happening in Old Bridge and in our schools.
 Councilman DePalma wished a safe and Happy Halloween, and a Happy
+Veterans Day.
 Mr. Desai  Councilman Desai wished a everyone a Happy Halloween and a Happy Diwali.
 He further stated it is very important we vote in the upcoming election on
 November 5th. Councilman Desai closed with informing the public that early
@@ -642,9 +652,11 @@ is being disseminated on social media. People really have to understand and
 look into information for themselves. If you want to vote for someone for a
 council position or the Board of Education, please make sure you see what their
 platform is and what they stand for. President Sohor wished everyone a great
+Diwali and Happy Halloween.
 EXECUTIVE SESSION/ADJOURNMENT
 On motion by Council Vice President Dr. Greenberg-Belli seconded by Councilman DePalma, with
 everyone in favor, to approve the resolution to adjourn and enter into Executive Session at 8:20
+pm.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Murphy, Paskitti, and Council
 Nays: None
 Abstentions: None

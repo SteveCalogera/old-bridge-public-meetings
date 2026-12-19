@@ -1,6 +1,7 @@
 # Township Council: Executive Session Minutes, Council Meeting of 2025-01-28
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c9d01564-00e7-4f75-9bcb-9bd2485a2fe0/1-28-25-Signed-Executive-Meeting-Minutes.pdf?disposition=inline) (1 pages)
+- **Video transcript of this meeting:** [2025-01-28 Council Meeting - Transcript](2025-01-28%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** all pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
@@ -9,6 +10,7 @@
 EXECUTIVE SESSION MEETING MINUTES OF THE TOWNSHIP COUNCIL OF THE
 TOWNSHIP OF OLD BRIDGE
 January 28, 2025
+EXECUTIVE SESSION
 On motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma, with
 everyone present in favor, the resolution to adjourn and enter into Executive Session at 9:23pm was
 approved.
@@ -49,6 +51,7 @@ On motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman 
 everyone in favor, the resolution to re-enter into Open Session was approved at 10:59 pm.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Mary Sohor, Council President

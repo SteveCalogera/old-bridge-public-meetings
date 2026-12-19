@@ -42,6 +42,7 @@ Council President Sohor
 Absent: Desai
 RESOLUTION 22-267
 RESOLUTION APPROVING GOVERNING BODY CERTIFICATION OF THE
+ANNUAL AUDIT
 WHEREAS, N.J.S.A. 40A: 5-4 requires the governing body of every local unit to have made an annual
 audit of its books, accounts and financial transactions; and
 WHEREAS, the Annual Report of Audit for the year 2021 has been filed by a Registered Municipal
@@ -108,7 +109,10 @@ BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of 
 of New Jersey, that all bills, claims and statements against the Township, that the bill listing as approved by the
 Business Administrator after preaudit and control by the Director of Finance and after review by the finance
 committee be hereby approved and filed as necessary.
-Payroll Overtime
+$10,756,457.21
+$1,099,072.33
+Payroll Overtime  $ 58,571.90
+TOTAL  $11,914,101.44
 ORDINANCES FOR SECOND READING.
 On a motion by Council Person Paskitti, seconded by Council Person DePalma, the Ordinance 2022-32
 Rescinding the Lambertson Tract, Rose Tract, and a Certain Adjoining Lot - Redevelopment Plan for
@@ -127,6 +131,7 @@ WHEREAS, on April 24, 2006, the Township Council of Old Bridge Township adopted 
 Tract, Rose Tract and a Certain Adjoining Lot Redevelopment Plan for 218 Acres" as the redevelopment plan for
 Township owned property more commonly known as the Rose Farm, Lambertson Farm and adjacent 9.96 acre
 municipal parcel and more commonly referred to as the "Old Bridge Golf Course" (hereinafter the "2006 Plan");
+and
 WHEREAS, The Lambertson Tract, Rose Tract and a Certain Adjoining Lot Redevelopment Plan for 218
 Acres" was written for an interested "conditional" developer KBM Group, that failed to pursue and develop the
 proposed golf course in accordance with the 2006 Plan; and
@@ -193,6 +198,7 @@ Subdivision, Oaks at Glenwood, Lots 7 & 3.11, Block 6303, Lots 3.11 & 1.11, Bloc
 WHEREAS, Regency Centers Acquisition, LLC made application to the Old Bridge Township Planning
 Board for Amended Preliminary Site Plan Approval (Phase I and Phase 2), and Final Major Site Plan Approval
 (Phase 1 only) with "C" Variances for The Property and received a resolution of approval memorialized on
+February 24, 2022; and
 WHEREAS, Regency Centers Acquisition, LLC purchased The Property on March 1, 2022, and is, as
 of this date, the owner of record of same; and
 WHEREAS, the location of Portaluca Road as shown on the original Final Maps was abandoned and a
@@ -241,6 +247,7 @@ power to lay off the Township Clerk, Deputy Clerk or any other employee appointe
 Council shall be exercised solely by the Township Council. Whenever the Mayor deems it necessary or
 appropriate to lay off any employee, he or she shall inform the Township Council of the intended layoff action at
 least 10 days prior to such action taking effect.
+B. Resignation.
 (1) Procedure. An employee may resign from his position by tendering a written resignation to his department
 head, who in turn shall forward it to the Township Administrator. Unless there are disciplinary charges pending
 against the employee, the Township Administrator shall notify the employee in writing of the acceptance of his
@@ -268,13 +275,15 @@ the employee's rate of one half of the daily rate of pay as of the effective dat
 accumulated unused sick time shall not exceed the lesser of the amount due for
 accumulated unused sick time up to a maximum of 280 days less the days of
 accumulated unused sick time repurchased by the Township or the absolute dollar
+limitation of $30,000
 [a] Exception. Employees who have more than $30,000 of accrued unused sick time
 on July 1, 1993, shall be grandfathered, and the amount in effect on that date shall
 become the employee's absolute dollar limitation.
 [2] Employees hired on or after July 1, 1982, but before July 1, 1993. Total
-supplemental compensation for accumulated unused sick time shall not exceed the
+supplemental compensation for accumulated unused sick time shall not exceed the  lesser
 of the amount due for accumulated unused sick time up to a maximum of 100  days less the days of
 accumulated unused sick time repurchased by the Township  or the absolute dollar limitation
+of $15,000.
 [a] Exception. Employees who have more than $15,000 of accrued unused sick time
 on July 1, 1993, shall be grandfathered, and the amount in effect on that date
 shall become the employee's absolute dollar limitation
@@ -300,9 +309,11 @@ of accumulated unused vacation time as permitted in subparagraph (d) above shall
 the estate of the employee.
 (fe) In the event an employee is dismissed for cause, no payment for supplemental
 compensation for accumulated sick or vacation time shall occur.
-Dismissal or demotion. A permanent employee may be dismissed from the service or
+C. D.  Dismissal or demotion. A permanent employee may be dismissed from the service or  demoted for
 cause. The causes for removal from the service shall include, but not be limited
-Suspension. An employee of the Township may be suspended:
+(1) - (9).  No changes.
+D. E.  Suspension. An employee of the Township may be suspended:
+(1) - (2).  No changes.
 SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed to the
 extent of such inconsistency.
@@ -325,6 +336,7 @@ members of the council vote in favor of such resolution.
 ORDINANCE FOR FIRST READING
 On a motion by Council Person Murphy, seconded by Council Person Paskitti with everyone present in
 favor, Ordinance 2022-35 was introduced & passed on first reading
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker, and
 Council President Sohor
 Nays:
@@ -370,7 +382,7 @@ Redevelopment Plan and to amend the Township's Zoning Map by adoption of this or
 NOW THEREFORE BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of
 Middlesex and State of New Jersey as follows:
 SECTION 1.
-Council Meeting Minutes  October 25, 2022
+Council Meeting Minutes  October 25, 2022  Page 5 of 18
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a3494b81-41fd-4bf3-89fb-8d7de64e3f2c/Minutes_October_25__2022.pdf?disposition=inline#page=6) (text recognition)
 
@@ -565,6 +577,8 @@ On a motion by Council Person Walker, seconded by Council Person Murphy with eve
 favor, Ordinance 2022-37 was introduced & passed on first reading.
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker, and
 Council President Sohor
+Nays:
+Absent: Desai
 Public Hearing set for November 14, 2022
 ORDINANCE NO.2022-37
 ORDINANCE AMENDING THE CODE OF THE TOWNSHIP OF OLD BRIDGE, SPECIFICALLY ARTICLE IV
@@ -601,6 +615,7 @@ SECTION 3: INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are hereby repealed to
 the extent of such inconsistency.
 SECTION 4: PARTIAL INVALIDITY
+If any section, paragraph, clause or provision of this Ordinance shall be adjudged invalid, such adjudication shall
 apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid and
 effective.
 SECTION 5:  EFFECTIVE DATE
@@ -657,6 +672,7 @@ permit.
 b. Transaction fee
 A fee shall be charged when utilizing a mobile application for daily parking fees payment in the amount
 between $.15 and $1.00 which shall be determined by the amount charged by the mobile application
+provider.
 § 325-2 Parking without payment of fee illegal.
 A. It shall be unlawful for a motor vehicle to be parked in the Old Bridge Park and Ride Facility at Route Nine
 and Ernston Road or the Inverness Park & Ride lot without payment of the established fee.
@@ -679,6 +695,7 @@ the extent of such inconsistency.
 SECTION 4: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this Ordinance shall be adjudged invalid, such adjudication shall
 apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid and
+effective
 SECTION 5: EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of the
 following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal
@@ -700,6 +717,7 @@ On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-B
 with everyone present in favor, the balance of the consent agenda was approved
 Roll Call Vote on the balance of the consent agenda with removal of item #C-2, C-4:
 Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
+RESOLUTION 22-270
 RESOLUTION AWARDING CONTRACT #2022-52 TO PRECISE CONSTRUCTION
 FOR THE COTTRELL FARM PARK SITE IMPROVEMENTS - PHASE II
 WITHIN THE TOWNSHIP OF OLD BRIDGE
@@ -714,8 +732,8 @@ WHEREAS, five (5) bids were received from the following bidders:
 Precise Construction Inc.  $1,897,501.00
 Picerno Giordano Construction  $2,192,056.50
 Down to Earth Landscaping, Inc.  $2,483,646.25
-Zenith Construction Services, Inc.
-Z-Tech Contracting, LLC
+Zenith Construction Services, Inc.  $2,889,067.00
+Z-Tech Contracting, LLC  $2,980,387.11
 WHEREAS, the Township Engineer has reviewed said bids and issued a memorandum on October 18, 2022, and
 has recommended that a contract be awarded to Precise Construction Inc.  as they submitted the lowest
 responsible bid. Additionally, the contractor was awarded the Cottrell Farm Park Site Improvements - Phase I
@@ -764,14 +782,15 @@ WHEREAS, bids were received and opened on October 14, 2022; and
 WHEREAS, nineteen (19) bids were received from the following bidders:
 1. Messer cola Excavating Co. Inc.  $435,312.19
 William J. Guarani, Inc  $497,113.50
-Z Brothers Concrete Contractors
+Z Brothers Concrete Contractors  $524,869.45
 Fernandes Construction, Inc.  $592,722.50
 Avellano Construction Inc.  $621,028.00
 Salmon Brothers, Inc.  $693,298.00
 Vulcan Construction Inc.  $701,478.00
 Your Way Construction Inc.  $716,176.80
-10. Duror Construction Inc.
-11. MSP Construction Corporation
+Nava Construction LLC  $756,018.50
+10. Duror Construction Inc.  $797,829.00
+11. MSP Construction Corporation  $803,054.00
 12. Blackrock Enterprises, LLC  $827,450.00
 13. CMS Construction, Inc.  $827,621.00
 14. Shauger Property Services, Inc.  $857,944.63
@@ -877,6 +896,9 @@ UNDER SOURCEWELL #010521-LTS-04
 WHEREAS, the Township of Old Bridge wishes to purchase playground equipment for the Central Park
 playground and the Genoa Park playground for the Department of Parks and Recreation, Township of Old Bridge
 under Sourcewell Contract#010521-LTS-04; and
+WHEREAS, PlayPower LT Farmington, Inc., having an address at 878 E. US Hwy 60, Monett, Mo. 65708,
+has been awarded under Sourcewell #010521-LTS-04 for purposes of selling and installing said equipment; and
+WHEREAS, the Township of Old Bridge wishes to purchase from PlayPower LT Farmington under
 Sourcewell #010521-LTS-04 the aforesaid equipment in the amount of $71,964.13 (Capital), in accordance with
 the written quotation received on June 28, 2022, from PlayPower LT Farmington, for the Genoa Park project,
 Quote #R034220017 a copy of which is on file with the Finance Department; and
@@ -1126,6 +1148,7 @@ Messercola Excavating Co. Inc was the lowest qualified bidder. Construction incl
 the following roads: Arthur Street, Creighton Circle, Crescent Road, Fernwood Place, Gordon Road, Hickory
 Court, Leaf Lane, Ledge Terrace, Morgan Avenue, Pension Road, Schoolhouse Lane, Stevens Avenue and West
 Alton Place. Award of this contract is included on tonight's consent agenda. Construction is scheduled for Fall
+2022.
 5. COUNTY ROUTE 516 PEDESTRIAN SAFETY IMPROVEMENTS
 Old Bridge Township has received $350,000 from the Federal Transportation Alternatives (TAP) grant to construct
 nearly 2/3 mile of new sidewalk along the southerly side of County Route 516 from Higgins Road to Bennett Road
@@ -1145,18 +1168,24 @@ OldBridge.com/Recycling for the list of accepted items.
 The Township is happy to announce the installation of electric vehicle charging stations at 3 different locations
 the Municipal Complex, the Inverness Park & Ride, and the Westminster Park & Ride. To date, 33 vehicles have
 charged at our new charging locations. The reduction in emissions from the power provided is comparable to
+planting 38 trees and letting them grow for 10 years.
+9. COAT DRIVE
 The Old Bridge Food Bank and the Department of Public Works will be hosting its 2nd annual coat drive on
 Saturday, November 5th from 9am-12pm at the Recycling Center. Join us in helping residents in need stay warm
 this winter by donating new or gently used coats, hats, scarves, and gloves. This will be a drive-thru drop on sc
 all you need to do is drive up and we will take care of the rest! For more information, please visit
+oldbridge.com/publicworks or oldbridge.com/foodbank.
+10. PARKS AND RECREATION
 The John Piccolo Ice Arena is now open for public skating. Please check the website for dates and times. The
 Annual Halloween event will take place in the Municipal Parking Lot on Saturday, October 29h from 11am-2pm.
 For more details on all Parks and Recreation events, please visit oldbridge.com/recreation
+11. BEST PRACTICES
 The best practices inventory instituted by the State of New Jersey requires all municipalities to respond annually
 to the best practices questionnaire issued by the Division of Local GovernmentServices. The state aid final
 payment is subject to completion of the survey. The 2022 inventory requires response to 56 questions that
 ncludes 31 core competencies, 11 best practices and 13 unscored survey questions. To receive full state aid
 municipalities must have a minimum score of 24. The Township of Old Bridge will receive full aid with a score of
+35.
 Mayor Henry advised that Old Bridge will receive a prestigious award for the Silver Linings Virtual
 Community that was implemented during COVID. They will receive this award at the NJ League of
 Municipalities Conference in November.
@@ -1164,6 +1193,7 @@ DISCUSSION ORDINANCE
 On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-Belli, with everyone
 present in favor, Ordinance 2022-39 was approved on first reading. Public Hearing and second reading
 to be held on November 14, 2022.
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
 Nays: None
@@ -1237,6 +1267,7 @@ necessary and appropriate after consultation with Township Counsel.
 4.  The Clerk of the Township is hereby authorized and directed, upon execution of the Financial
 Agreement by the Mayor, to attest to the signature of the Mayor.
 This Ordinance shall take effect as provided by law.
+PUBLIC COMMENTS
 Ron Zastocki spoke to Council on the Route 9 barriers: he suggested that a video might be helpful, with residents
 who have those skills - he thanked the high school for their efficient staff. He also spoke about the Hunting
 There is a just under a 200-acre tract by Marlboro Road.  It currently has posted "No

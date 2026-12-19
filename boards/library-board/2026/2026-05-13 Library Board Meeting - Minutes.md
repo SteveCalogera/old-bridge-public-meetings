@@ -6,7 +6,14 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a296f2a7-9549-4cff-b88f-7a76cbdac050/05-13-2026-Library-Board-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-110000
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+MAY 13, 2026
+Present:  Rosemarie Rivoli  Secretary
+Teresa Rafferty  Trustee
+Thomas Daily  Trustee
+Rocco Celentano  Supt. of Schools' Alternate
 Lynn Brennan  Mayor's Alternate
 Christopher Parton  Attorney
 Dawn Jenkin  Library Director
@@ -36,6 +43,13 @@ Celentano and Tom Daily
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a296f2a7-9549-4cff-b88f-7a76cbdac050/05-13-2026-Library-Board-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Personnel
+Motion: made by Lynn Brennan, seconded by Teresa Rafferty to approve the appointment of Per
+Diem Librarian Neil Ostrander at an hourly rate of $35.82, effective May 26, 2026. Vote Yes:
+Lynn Brennan, Teresa Rafferty, Rosemarie Rivoli, Rocco Celentano and Tom Daily
+Motion: made by Rocco Celentano, seconded by Tom Daily to approve the extension of unpaid
+leave for Employee #1494 with an updated return date of May 26, 2026. Vote Yes: Lynn Brennan,
+Teresa Rafferty, Rosemarie Rivoli, Rocco Celentano and Tom Daily
 Motion: made by Lynn Brennan, seconded by Teresa Rafferty to approve the appointment of
 Library Assistant Angel Franyutti-Cintron at an hourly rate of $19.91 pending a successful
 background check. Vote Yes: Lynn Brennan, Teresa Rafferty, Rosemarie Rivoli, Rocco Celentano
@@ -65,7 +79,12 @@ thermostats and boilers. Additional pending projects were also discussed.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a296f2a7-9549-4cff-b88f-7a76cbdac050/05-13-2026-Library-Board-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-settembrno arenneds in te anot o ozvo pres eaeee vrea
+New Business
+Bathroom Renovations
+Discussions were held regarding the bathroom renovations. Ms. Jenkin presented the North Toilet
+Room Renovation proposal from Settembrino Architects.
+Motion: made by Teresa Rafferty, seconded by Rocco Celentano to approve the proposal from
+Settembrino Architects in the amount of $27,500 plus reimbursable expenses for the North Toilet
 Room Renovations. Vote Yes: Lynn Brennan, Teresa Rafferty, Rosemarie Rivoli, Rocco
 Celentano and Tom Daily
 Meeting Announcement
@@ -92,9 +111,15 @@ of 2026, and answered questions from Board Members.
 Pending Projects
 Discussion included exterior power washing, window cleaning, carpet and upholstery cleaning,
 high dusting, duct cleaning, and security camera upgrades.
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a296f2a7-9549-4cff-b88f-7a76cbdac050/05-13-2026-Library-Board-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Library Garden
+The Director announced she will be meeting with Township officials to discuss plans for the
+renovation of the Library's garden.
+Lighting Project
+Ms. Jenkin stated the lighting project still needs to be completed and will require assistance from
 the QPA.
 Roof and Soffit Repair
 The Director provided an update on the roof and soffits and stated the matter would be discussed
@@ -116,19 +141,24 @@ Ms. Jenkin said it has been pleasure working with everyone. The Board wished Ms.
 Committee Reports
 Buildings & Grounds - No report.
 Finance - No report.
+4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a296f2a7-9549-4cff-b88f-7a76cbdac050/05-13-2026-Library-Board-Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Outreach/Marketing - No report
+Personnel and Negotiations - No report.
+Policy - No report.
+Technology - No report.
+Public Comments
 Friends of the Library President Estee Spiegel, thanked Ms. Jenkin for her service.
 Board Comments
 Mr. Celentano thanked Ms. Jenkin on behalf of Old Bridge Township Public Schools for her
 service as Library Director. Ms. Rivoli also thanked Ms. Jenkin for her service and wished her all
-the best.
 Adjournment
 Motion: made by Tom Daily, seconded by Rocco Celentano to adjourn the meeting at 8:17 p.m.
 All in favor.
-Respectfully submitted,
-vasemare
+Respectfully stibmitted,
+¡asempare
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: June 10, 2026

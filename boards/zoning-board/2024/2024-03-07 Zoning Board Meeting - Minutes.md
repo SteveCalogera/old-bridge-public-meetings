@@ -7,13 +7,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f3ebf553-59a4-4d91-b444-1f8da0e9a82e/2024-03-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-LONING DOAN OT AUDITIUL
+OF  OLD
+Planning Department  BRIDGE  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  TEST HY COUS  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
+ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for March 07, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-I.  SALUTE TO FLAG
-ROLL CALL
+L.  SALUTE TO FLAG
+HI.  ROLL CALL
 Board Members Present:
 Rosanne Andrews  Doreen Chevalier  Louis Izzo
 Leon Scogno  Patricia Testaverde  James Sullivan
@@ -25,8 +32,8 @@ Brian Clancey, Esquire
 Veena Sawant, AICP, PP, Township Planner
 Rakesh Darji, PE, PP, CME, CFM, Engineering Consultant
 Maureen Porcelli, Board Vice Secretary
-III.  MINUTES
-Minutes of February 01, 2024, Meeting .......  . ADOPTED
+II.  MINUTES
+Minutes of February 01, 2024, Meeting .......  .. ADOPTED
 Motion to Adopt:  Mr. Scogno
 Second:  Ms. Andrews
 Ayes:  Ms. Andrews, Ms. Chevalier, Mr. Izzo, Mr. Scogno,
@@ -39,10 +46,17 @@ March 07, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f3ebf553-59a4-4d91-b444-1f8da0e9a82e/2024-03-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+IV.  RESOLUTIONS
+#60-2022Z Abilio and Elizabeth Teixeira ("D" Variance) AMENDED...........................MEMORIALIZED
+Motion to Memorialize:  Mr. Izzo
+Second: Ms.  Andrews
+Ayes:  Ms. Andrews, Ms. Chevalier, Mr. Izzo, Mr. Scogno, Ms. Testaverde,
+Mr. Singh, Mr. Sullivan
+Nays:  None
 Abstain:  None
 Absent:  Mr. Stoner, Mr. Victoria
 V. APPLICATIONS
-. #50-2021Z  OBNJ LLC  Major Preliminary and Final Site Plan with "C"
+. #50-2021Z  OBNJ. LLC  Major Preliminary and Final Site Plan with "C"
 Zone: Economic Development Opportunity  and "D" Variances
 (EDO-1)  Certified Complete: 06/13/2022
 Block: 1069 Lot: 1  Expiration Date: 06/30/2023
@@ -51,7 +65,7 @@ Apartment addition  WITHOUT FURTHER NOTICE
 (Salvatore Alfieri, Esquire)
 The Applicant proposes an addition to the first floor of the existing two-story building and an addition to
 the second floor for additional apartment units.
-#52-2023Z  Extra Space Management  Major Preliminary and Final Site Plan with
+#52-20232  Extra Space Management  Major Preliminary and Final Site Plan with
 Zone: Regional Commercial  "D" Variance
 (CR)  Certified Complete: 10/09-2023
 Block: 4185 Lot: 1  Expiration Date: 02/06/2024
@@ -78,6 +92,15 @@ March 07, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f3ebf553-59a4-4d91-b444-1f8da0e9a82e/2024-03-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Mr. Sullivan
+Nays:  None
+Abstained:  Mr. Singh
+Absent:  Mr. Stoner, Mr. Victoria
+D (4) Variance
+Motion to Approve:  Ms. Andrews
+Second:  Mr. Scogno
+Ayes:  Ms. Andrews, Ms. Chevalier, Mr. Izzo, Mr. Scogno, Ms. Testaverde,
+Mr. Sullivan
 Nays:  None
 Abstained:  Mr. Singh
 Absent:  Mr. Stoner, Mr. Victoria
@@ -118,7 +141,15 @@ March 07, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f3ebf553-59a4-4d91-b444-1f8da0e9a82e/2024-03-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
-#50-2023Z  All American Ford  Major Preliminary and Final Site Plan with a
+#69-20232  Candido Carrasco  Design Waiver
+Zone: Zone (R-6)  Certified Complete: 11/13/2023
+Block: 15584 Lot: 600  Expiration Date: 03/12/2024
+214 Cindy Street  APPROVED
+Extended Driveway
+The Applicant seeks to legitimize a 12.5'x 24' driveway expansion that was previously done without
+Zoning approval. The driveway was installed O' from the side yard property line where 5' minimum is
+required.
+#50-20232  All American Ford  Major Preliminary and Final Site Plan with a
 Zone: Economic Development Opportunity  "D" Variance
 (EDO-3)  Certified Complete: 11/17/2023
 Block: 16000 Lots: 4, 6.11 & 15.11  Expiration Date: 03/16/2024
@@ -135,8 +166,7 @@ Home based landscaping business
 The Applicant proposes to operate a landscaping business in the rear of the subject property. The Applicant
 owns said property and resides in the single-family home on the property.
 VI.  GENERAL PUBLIC COMMENTS
-Residents Michelle Carrero, Kathy Miller and Robert Ferrero expressed their concerns about the parking,
-traffic, noise, and safety on Old Amboy Road with regards to the big trucks and trailers frequenting All
+etie, noise and scary on a Ambly and Riber pare o the bie their cod eries fre the pinking
 American Ford.
 VII. ADJOURNMENT
 Meeting adjourned with All-In-Favor Vote
@@ -145,6 +175,7 @@ March 07, 2024
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f3ebf553-59a4-4d91-b444-1f8da0e9a82e/2024-03-07_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Leon G. Scogno
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 5 of 5
 March 07, 2024

@@ -13,6 +13,8 @@ September 16, 2025
 EXECUTIVE SESSION
 On motion by Council Vice President Dr. Anita Greenberg-Belli, seconded by Councilman
 DePalma, with everyone present in favor, the resolution to enter Executive Session at 10:08pm
+was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Garcia, Council Vice President Dr. Greenberg-Belli,
 and Council President Sohor
 Nays: None

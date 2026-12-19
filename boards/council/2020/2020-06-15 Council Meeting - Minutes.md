@@ -100,7 +100,7 @@ ESCNJ CO-OP 18/19-25...  ..24
 RESOLUTION NO 185-2020 AUTHORIZING THE PURCHASE AND
 INSTALLATION OF A DUMP TRUCK BODY FOR THE PUBLIC WORKS
 DEPARTMENT THROUGH NJ APPROVED CO-OP #65MCESCCPS, BID #ESCNJ
-18/19-42...........
+18/19-42...........  .25
 RESOLUTION NO 186-2020 AUTHORIZING THE PURCHASE OF ONE (1) 2020
 FORD F350 TRUCK FOR THE OEM AND ONE (1) 2021 FORD UTILITY
 INTERCEPTOR FOR THE POLICE DEPARTMENT OF THE TOWNSHIP OF
@@ -438,48 +438,48 @@ were quarantined due to the Corona Virus.
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5a07a66d-ad46-4f46-8f81-28e86c4f5262/Minutes_June_15__2020.pdf?disposition=inline#page=11) (text recognition)
 
-President Sohor opened this matter to the public. Seeing no hands she closed the public portion.
-is open and is just being transferred to new owners.
-Township Clerk, Stella Ward informed everyone that the business is located on Route 34
-this time.
-Councilman Paskitti asked if Old Bridge Bar & Liquors is currently open and operating at
-Township Clerk, Stella Ward replied that everything needed has been done satisfactorily.
-Mr. Hinduja Sanjog called in on behalf of Upbeat Spirits, LLC.
-Prior to the roll call vote the following discussion took place:
-None  NAYS:
-Razzoli, Walker, President Sohor
-Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy, Paskitti,  AYES:
-ordered on the following roll call vote:
-Moved by Councilman Paskitti, seconded by Councilwoman Greenberg-Belli and so
-24 B Route 34, South Amboy, New Jersey 08879, effective July 1, 2020.
-This license, subject to all its terms and conditions, is hereby transferred to Upbeat Spirits, LLC.,
-license certificate to the new ownership as follows:
-License to Upbeat Spirits, LLC., and does hereby direct the Township Clerk to endorse the
-Bridge does hereby approve, effective July 1, 2020, the transfer of Plenary Retail Consumption
-NOW, THEREFORE BE IT RESOLVED that the Township Council of the Township of Old
-2. This system will need to have the capacity to retain these images for seven days.
-cover the front and rear exits.
-1. Install and maintain a surveillance system which covers the interior of the bar and also
-Conditions:
-obtained in connection with the license business;
-all funds used in the purchase of the license and the licensed business and all additional financing
-WHEREAS, the applicant has disclosed and the issuing authority reviewed the source if
-local ordinances and conditions consistent with Title 33;
-by Title 33 of the New Jersey Statures, regulations promulgated thereunder, as well as pertinent
-WHEREAS, the applicant is qualified to be licensed according to all standard established
-have been paid and the license has been properly renewed for the current license term;
-WHEREAS, the submitted application form is complete in all respects, the transfer fees
-Upbeat Spirits, LLC., premises located at 24 B Route 34, South Amboy, N.J. 08879;
-Retail Consumption License # 1209-33-036-009 Vrajesh, Inc., T/A Old Bridge Bar & Liquors to
-WHEREAS, an application has been filed for a Person to Person Transfer of Plenary
-Old Bridge Bar & Liquors To Upbeat Spirits, LLC
-PERSON TO PERSON TRANSFER License # 1209-33-036-009 Vrajesh, Inc., T/A
-RESOLUTION NO 173-2020
-Bridge)
-Inc., T/A Old Bridge Bar & Liquors to Upbeat Spirits, LLC (Location: 24B Route 34, Old
-H-1 Person to Person Liquor License Transfer Liquor License #1209-33-036-009 Vrajesh,
+Combined Meeting - June 15, 2020
 Page No 7
-Combined Meeting - June 15, 2020.
+H-1 Person to Person Liquor License Transfer Liquor License #1209-33-036-009 Vrajesh,
+Inc., T/A Old Bridge Bar & Liquors to Upbeat Spirits, LLC (Location: 24B Route 34, Old
+Bridge)
+RESOLUTION NO 173-2020
+PERSON TO PERSON TRANSFER License # 1209-33-036-009 Vrajesh, Inc., T/A
+Old Bridge Bar & Liquors To Upbeat Spirits, LLC
+WHEREAS, an application has been filed for a Person to Person Transfer of Plenary
+Retail Consumption License # 1209-33-036-009 Vrajesh, Inc., T/A Old Bridge Bar & Liquors to
+Upbeat Spirits, LLC., premises located at 24 B Route 34, South Amboy, N.J. 08879;
+WHEREAS, the submitted application form is complete in all respects, the transfer fees
+have been paid and the license has been properly renewed for the current license term;
+WHEREAS, the applicant is qualified to be licensed according to all standard established
+by Title 33 of the New Jersey Statures, regulations promulgated thereunder, as well as pertinent
+local ordinances and conditions consistent with Title 33;
+WHEREAS, the applicant has disclosed and the issuing authority reviewed the source if
+all funds used in the purchase of the license and the licensed business and all additional financing
+obtained in connection with the license business;
+Conditions:
+1. Install and maintain a surveillance system which covers the interior of the bar and also
+cover the front and rear exits.
+2. This system will need to have the capacity to retain these images for seven days.
+NOW, THEREFORE BE IT RESOLVED that the Township Council of the Township of Old
+Bridge does hereby approve, effective July 1, 2020, the transfer of Plenary Retail Consumption
+License to Upbeat Spirits, LLC., and does hereby direct the Township Clerk to endorse the
+license certificate to the new ownership as follows:
+This license, subject to all its terms and conditions, is hereby transferred to Upbeat Spirits, LLC.,
+24 B Route 34, South Amboy, New Jersey 08879, effective July 1, 2020.
+Moved by Councilman Paskitti, seconded by Councilwoman Greenberg-Belli and so
+ordered on the following roll call vote:
+AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy, Paskitti,
+Razzoli, Walker, President Sohor
+NAYS:  None
+Prior to the roll call vote the following discussion took place:
+Mr. Hinduja Sanjog called in on behalf of Upbeat Spirits, LLC.
+Township Clerk, Stella Ward replied that everything needed has been done satisfactorily.
+Councilman Paskitti asked if Old Bridge Bar & Liquors is currently open and operating at
+this time.
+Township Clerk, Stella Ward informed everyone that the business is located on Route 34
+is open and is just being transferred to new owners.
+President Sohor opened this matter to the public. Seeing no hands she closed the public portion.
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5a07a66d-ad46-4f46-8f81-28e86c4f5262/Minutes_June_15__2020.pdf?disposition=inline#page=12) (text recognition)
 
@@ -788,6 +788,7 @@ graduating class of 2020 and read a Proclamation reserved for Jordan Totten, an 
 School senior who sits at the top of her class. She is ranked number one in her school, with
 numerous academic and athletic achievements throughout her school career. She sets a high
 example of excellence, and he wished her much success in her future endeavors. He added how
+her achievements are mirrored by the majority of students in our town. He also commented on
 the opening of outdoor dining throughout town. He praised the departments for going above and
 beyond to accomplish this for our local businesses.
 Steve Mamakas, with the Economic Development Agency spoke about the tough road
@@ -915,6 +916,7 @@ DOCKET NO. MID-L-001827-20
 WHEREAS, the Township of Old Bridge Zoning Board of Adjustment requires
 the extension of services of legal representation in the matter known as RD Management
 Corp-F vs the Old Bridge Township Planning Board, Docket No. MID-L-001827-20;
+and
 WHEREAS, Joseph Sordillo, Esq., a licensed New Jersey Attorney with the
 lawfirm of DiFrancesco, Bateman, Kunzman, Davis, Lehrer & Flaum, P.C. with
 principal offices at 15 Warren Boulevard, Warren, New Jersey 07059, was previously
@@ -999,6 +1001,7 @@ amount of $10,000.00, for the Old Bridge Township Department of Emergency Manage
 the purposes set forth herein above for the period of July 1, 2019 to June 30, 2020.
 BE IT FURTHER RESOLVED that the appropriate Township Officials be and are
 hereby authorized to sign any and all grant award documents on behalf of the Township of Old
+Bridge.
 Moved by Councilwoman Greenberg-Belli, seconded by Councilman Paskitti and so
 ordered on the following roll call vote:
 AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Paskitti,
@@ -1315,6 +1318,7 @@ Branchburg, New Jersey 08876 is hereby approved for the purchase of one (1) Toro
 Commercial Mower Model 30695 and attachments for the Township's Public
 Works Department in an amount not to exceed $32,210.85 pursuant to the April 14,
 2020 quotation submitted by Storr Tractor Company, ESCNJ Approved Co-Op
+18/19-25.
 2.  The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #2731 certifying the existence of a sufficient appropriation
 to fund the said contract.
@@ -1821,7 +1825,7 @@ is signed by the Contractor and the Mayor and Township Clerk.
 Compliance by the Vendor with signing the mandatory affirmative
 action language required by law.
 Compliance by the Vendor with filing of Affirmative Action
-AA302  or AA201,  or otherwise complying with
+Form  AA302  or AA201,  or otherwise complying with
 Affirmative Action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
 Moved by Councilwoman Greenberg-Belli, seconded by Councilman Razzoli and so
@@ -2101,6 +2105,9 @@ program and Senior Freeze program.
 
 Combined Meeting - June 15, 2020
 Page No 42
+BE IT FURTHER RESOLVED that a certified copy of this Resolution be sent to Gov. Phil
+Murphy, Senate President Stephen Sweeney, Assembly Speaker Craig Coughlin, State Senator
+Samuel D. Thompson and State Assemblymen Robert D. Clifton and Ronald S. Dancer.
 Moved by Councilman Razzoli, seconded by Councilwoman Walker and so ordered on
 the following roll call vote:
 AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy, Paskitti,

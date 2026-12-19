@@ -155,32 +155,37 @@ Agency  advise and
 consent
 WHEREAS, the following Class A member is hereby being appointed to the Old Bridge
 Redevelopment Agency from among the membership of Township Council:
-Board Term Appt. Expiration Position  Name
+Type/
+Board Term Appt. Expiration Position  Appointed  Name
+By:
 Class A Member
-Redevelopment 1 Year 1/1/2026 12/31/2026 of the Governing  Mary Sohor
-Agency
+Redevelopment 1 Year 1/1/2026 12/31/2026 of the Governing  Township
+Agency  Council  Mary Sohor
 Body
 BE  ES  OLVE  by the  Township  Council of the  Township  at the  preceding
 appointments  be and  are  hereby  made  and  the  compositio  of the  boa
-Board Term Appt. Expiration Position  Name
+Type/
+Board Term Appt. Expiration Position  Appointed  Name
+By:
 Class A Member
-Redevelopment 1 Year 1/1/2026 12/31/2026 of the Governing  Mary Sohor
-Agency  Body
-Redevelopment  Class B
+Redevelopment 1 Year 1/1/2026 12/31/2026 of the Governing  Township  Mary Sohor
+Agency  Council
+Body
+Redevelopment  Class B  Mayor
 5 Year 1/1/2026 12/31/2030 Commissioner  Kevin Garcia
-Agency
-Redevelopment  Class B
+Agency  w/Council
+Redevelopment  Class B  Mayor
 5 Year 1/1/2026 12/31/2030 Commissioner  Vincent Forrester
-Agency
-Class B
+Agency  w/Council
+Class B  Mayor
 Redevelopment 5 Year 1/1/2026 12/31/2030 Commissioner  Joseph Dunn
-Agency
-Redevelopment  Class B
+Agency  w/Council
+Redevelopment  Class B  Mayor
 5 Year  1/1/2025  12/31/2029  Nancy Shean-Weber
-Agency  Commissioner
-Redevelopment  12/31/2029  Class B
+Agency  Commissioner  w/Council
+Redevelopment  12/31/2029  Class B  Mayor
 5 Year  1/1/2025  Anthony Cosentino
-Agency  Commissioner
+Agency  Commissioner  w/Council
 Redevelopment  Class B  Mayor
 5 Year  1/1/2025  12/31/2029  Kenneth J. Farina
 Agency  Commissioner  w/Council
@@ -285,8 +290,10 @@ Municipal Housing Liaison
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Council Person Paskitti,
 with everyone present in favor, the appointment of Township Planner, Veena Sawant, as Municipal
 Housing Liaison, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -868,6 +875,7 @@ Abstentions: None
 Absent from Dias: None
 On a motion by Councilman Paskitti, the appointment of Patricia Testaverde, as a Board Member
 to the Zoning Board of Adjustment with a term to expire 12/31/2029, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Paskitti, Von Stetten, Council Vice President Dr.
 Greenberg-Belli, Council President Sohor
 Nays: Councilman Razzolli
@@ -880,6 +888,7 @@ Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 On a motion by Council Vice President Dr. Greenberg-Belli, with everyone present in favor, the
 appointment of Devinder Singh, as Alternate Member #1 to the Zoning Board of Adjustment with a
@@ -905,11 +914,13 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-16
 RESOLUTION APPOINTING MEMBERS TO THE ZONING BOARD OF ADJUSTMENT
 WHEREAS, the following members are being appointed to the Zoning Board of Adjustment:
-Board  Appt. Expiratio Position  Name
+Board  Term  Appt. Expiratio Position  Name
 Zoning Board of  1/1/202 12/31/202  Roseanne
+4 Year
 Adjustment  Andrews
 1/1/202 12/31/202
 Zoning Board of  Patricia
+4 Year
 Adjustment  Testaverde
 4 Year Term
 Zoning Board of  1/1/202 12/31/202  Board  Township
@@ -927,7 +938,7 @@ Board  Term  Appt.  Appointed
 Zoning Board of  Township  Benjmain
 4 Year
 Adjustment  Council  Stoner
-Zoning Board of  James Sullivan
+Zoning Board of  Township  James Sullivan
 4 Year
 Adjustment  Council
 Zoning Board of  Township  Roseanne
@@ -986,6 +997,7 @@ everyone present in favor, the bill list in the amount of $2,116,972.33 was appr
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-18
@@ -1005,10 +1017,10 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Accounts Payable
-$1,268,674.42
-Payroll Overtime  $ 217,513.80
-$2,116,972.33
+12/31/2025  Accounts Payable  $ 630,784.11
+12/19/2025  Payroll  $1,268,674.42
+12/19/2025  Payroll Overtime  $ 217,513.80
+Total  $2,116,972.33
 REPORT OF THE TOWNSHIP CLERK
 No report.
 REPORT OF THE TOWNSHIP ATTORNEY
@@ -1022,6 +1034,7 @@ items for separation.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Reorganization Meeting January 1, 2026  Page 15 of 38
 
@@ -1076,6 +1089,7 @@ Public Awareness notices.
 WHEREAS, in accordance with P.L. 2025, c.72 the Township of Old Bridge from March 1, 2026
 until December 31, 2026 will publish a prescribed notice informing the public of the state sponsored portal
 and Township website link located at www.oldbridge.com/page/legal-public-notices for all published legal
+notices.
 NOW, THEREFORE, BE IT RESOLVED by the Mayor and Township Council of the Township of
 Old Bridge hereby designate the following as the newspapers to receive notices of the Township of Old
 Bridge pursuant to the Act aforesaid and online publications will also be found on the State sponsored
@@ -1190,6 +1204,7 @@ days from the date of purchase and has a fixed rate of interest not dependent on
 external factors.
 • Bonds or other obligations of the local unit or school district of which the local unit is a part.
 Any other obligations with maturities not exceeding 397 days, as permitted by the Division of
+Investments.
 • Local government investment pools which comply with N.J.S.A. 40A:5-15.1 (e) and conditions set
 by the Division of Local Government Services.
 • New Jersey State Cash Management Fund
@@ -1217,6 +1232,8 @@ Market value of investments and disclosure and how the value was determined
 • A listing of accounts or deposits that do not earn interest.
 The approved cash management policy is an integral part of this document. A copy of the Plan is
 attached.
+Any official involved with the selection of depositories, investments, broker/dealers shall disclose any
+material business or personal relationship to the governing body and to the Local Finance Board. (or
 local ethics board if applicable).
 Any official who in the course of his or her duties deposits or invests in accordance with the plan shall be
 relieved of any liability for loss of investment.
@@ -1285,6 +1302,7 @@ All suitable investments and approved banks must be authorized by the Township C
 annually. A copy of the resolution is attached. All banks must receive a Certification of
 Governmental Unit Deposit Protection Act (GUDPA). The Chief Financial Officer must receive bi-
 annual certification from the banks. The various vehicles of investment include the following
+vehicles:
 Bonds or other obligations of the United States of America or obligations guaranteed by
 the United States of America... This includes instruments such as Treasury bills, notes,
 Government money market mutual funds.
@@ -1292,6 +1310,7 @@ Any federal agency or instrumentality obligation authorized by Congress that mat
 within 397 days from the date of purchase and has a fixed rate of interest not dependent
 on any index or external factors. This eliminates derivatives, indexed rate, or rate reset
 Bonds or other obligations of the local unit or school districts of which the local unit is a
+part.
 Any other obligations with maturities not exceeding 397 days, as permitted by the
 Division of Investments.
 Local government investment pools, such as New Jersey CLASS, and the New Jersey
@@ -1346,7 +1365,9 @@ Local Contracts Law. However, hiring of investment advisors is still subject to 
 hiring professionals
 The Cash Management Plan of the Township of Old Bridge shall be subject to the Annual Audit conducted
 pursuant to N.J.S. 40A:5-4.
+The official charged with the custody of the monies of the Township shall deposit them as designated by
 the Cash Management Plan and shall thereafter be relieved of any liability or loss of such monies due to
+the insolvency or closing of any depository designated in the Cash Management Plan pursuant to N.J.S
 The CFO shall give the governing body a monthly report that summarizes:
 • All investments made or redeemed over the past month.
 • Each organization holding unit funds.
@@ -1453,6 +1474,7 @@ Cooperative, and pursuant to the provision of N.J.S.A. 40A: 11-11 and N.J.S.A. 4
 WHEREAS, the Township Council of the Township of Old Bridge wishes to evidence an
 agreement with the attached County and Co-Op Contract Vendors through this Resolution and a properly
 executed purchase order, which Agreement shall be subject to all the conditions applicable to the County
+and Co-Op Contracts; and
 WHEREAS, the Township Council of the Township of Old Bridge wishes to authorize the
 Purchasing Department to purchase those certain items and services from an approved Middlesex
 County Cooperative Purchasing Program, Somerset County Cooperative Purchasing Program,
@@ -1562,6 +1584,7 @@ RESOLUTION NO. 26-32
 RESOLUTION APPROVING CONTRACT #2026-03PS WITH GIBBONS, PC AS BOND COUNSEL
 FOR THE TOWNSHIP OF OLD BRIDGE
 WHEREAS, the Township of Old Bridge requires the services of Bond Counsel for calendar year
+2026; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Request for Proposals for
 purposes of selecting a Bond Counsel and they were received and opened on December 3, 2025; and
 WHEREAS, proposals were received by the Township: and
@@ -1569,6 +1592,7 @@ WHEREAS, Gibbons, PC has submitted its qualifications and proposal to the Townsh
 Bridge, a copy of which is on file in the Office of the Municipal Clerk, and meets all the requirements for the
 position of Bond Counsel; and
 WHEREAS, Gibbons, PC received the recommendation of the Fair and Open Process Review
+Committee; and
 Reorganization Meeting January 1, 2026  Page 23 of 38
 
 ## [Page 24](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/591a444c-510f-46f3-afc7-6c3b6a844be5/January-1-2026-Signed-Regular-Meeting-Minutes.pdf#page=24) (text recognition)
@@ -1603,6 +1627,7 @@ A.  Formal execution of a contract approved by the Director of Law which is sign
 Township Clerk.
 B. Issuance of a Certificate of Availability of Funds as aforesaid.
 C. Compliance by the Vendor with signing the mandatory affirmative action language required by
+law.
 D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201 or otherwise
 complying with Affirmative Action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -1614,6 +1639,8 @@ WHEREAS, the Township of Old Bridge requires the services of a professional cons
 Township's Community Development Block Grant Program (CBDG) for 2026; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Request for Proposals for
 purposes of selecting such a consultant; and
+WHEREAS, the Township received and opened proposals on December 3, 2025; and
+WHEREAS, Triad Associates submitted its proposal, a copy of which is on file in the office of the
 Township Clerk; and
 WHEREAS, Triad Associates received the recommendation of the Fair and Open Process
 Review Committee; and
@@ -1636,6 +1663,7 @@ Township Clerk shall publish a statement of reasons for awarding of the contract
 Consultant for the Township of Old Bridge.
 This Resolution is conditioned upon the following:
 A. Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
+Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid.
 C. Compliance by the vendor with signing the mandatory affirmative action language required by
 law.
@@ -1857,8 +1885,10 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey as follows:
 1. The Township Council of Old Bridge Township hereby consents to appointment of Timothy J.
 McNichols, Esq. as Municipal Prosecutor for Old Bridge Township for the year ending December
+31, 2026
 2. A contract for professional services is hereby approved and the Mayor and Township Clerk are
 hereby authorized to execute said contract with Timothy J. McNichols, Esq. and the firm Dasti
+McGuckin, McNichols, Connors, Anthony & Buckley with offices located at 506 Hooper Avenue,
 Toms River, New Jersey 08731 in an amount not to exceed $42,000.00 in accordance with the
 proposal on file with the Office of the Township Clerk.
 3_  The scope of work to be performed by Timothy J. McNichols, Esq. shall be: Municipal Prosecutor
@@ -1874,7 +1904,9 @@ A. Formal execution of a contract approved by the Director of Law which is signe
 Township Clerk.
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the Vendor with signing the mandatory affirmative action language required by
+law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
+complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-39
@@ -1886,6 +1918,8 @@ WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Prop
 purposes of selecting a firm to provide psychological services and awarding a contract for the 2026
 calendar year for said services; and
 WHEREAS, proposals were received and opened on December 3, 2025; and
+WHEREAS, The Institute for Forensic Psychology, having an address at 5 Fir Court, Suite 2,
+Oakland, New Jersey 07436 submitted a proposal, a copy of which is on file in the office of the Municipal
 WHEREAS, The Institute for Forensic Psychology (IFP) has provided high quality psychological
 services to public safety and criminal justice agencies since 1972 and psychological examinations of
 public safety recruits, promotional candidates, special teams candidates and problem personnel comprise
@@ -1915,12 +1949,14 @@ Reorganization Meeting January 1, 2026  Page 28 of 38
 
 2.  The award of contract is contingent upon the issuance of a Certificate of Availability of
 Funds #3225 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of the award.
 4.  This is a contract for professional services and in accordance with New Jersey Public
 Contracts Law, the Township Clerk shall publish a statement of the reasons for
 awarding the contract, to wit: Psychological services for the Township of Old Bridge for
+2026.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is signed by the
 Mayor and Township Clerk.
@@ -2072,6 +2108,7 @@ Township Clerk shall publish a statement of reasons for awarding of the contract
 for the Old Bridge Township Rent Stabilization Board.
 This Resolution is conditioned upon the following:
 Formal execution of a contract prepared by the Director of Law which is signed by the Mayor and
+Township Clerk.
 B. Issuance of a Certificate of Availability of Funds as aforesaid.
 C. Compliance by the Vendor with signing the mandatory affirmative action language required by
 D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
@@ -2128,6 +2165,7 @@ B.  Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
 C.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or
 AA201 or otherwise complying with Affirmative Action employee
+information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-44
@@ -2178,6 +2216,7 @@ RESOLUTION APPROVING CONTRACT #2026-25PS WITH MICHAEL J. ASH ESQ
 OF CARLIN, WARD, ASH & HEART LLC FOR SPECIAL TAX COUNSEL
 WHEREAS, the Township of Old Bridge requires the services of Special Counsel for the purpose
 of representation of the Township in connection with certain tax appeal matters for calendar year 2026;
+and
 WHEREAS, the Township of Old Bridge issued a publicly advertised Request for Proposals for
 said purposes; and
 Reorganization Meeting January 1, 2026  Page 32 of 38
@@ -2249,6 +2288,7 @@ Funds #3229 certifying the existence of sufficient appropriation to fund the sai
 to effectuate the award of this contract. The Township Attorney shall review any and all
 contractual documents prepared in furtherance of this award.
 4. This is a contract for professional services and according to New Jersey Public Contracts Law;
+the Township Clerk shall publish a statement of reasons for awarding the contract, to wit: Real
 Estate appraisal services for Township tax appeals.
 This Resolution is conditioned upon the following:
 Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
@@ -2307,6 +2347,7 @@ Township Clerk shall publish a statement of reasons for awarding of the contract
 legal services to the Township of Old Bridge.
 This Resolution is conditioned upon the following:
 A. Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
+Township Clerk.
 B. Issuance of a Certificate of Availability of Funds as aforesaid
 C. Compliance by the Vendor with signing the mandatory affirmative action language required by
 D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
@@ -2463,6 +2504,7 @@ personal property by making that personal property available to municipal, count
 enforcement agencies (LEAs); and
 WHEREAS, DLA rules mandate that all equipment acquired through the 1033 Program remain
 under the control of the requesting LEA; and
+WHEREAS, participation in the 1033 Program allows municipal and county LEAs to obtain
 property they might not otherwise be able to afford in order to enhance community preparedness,
 WHEREAS, although property is provided through the 1033 Program at no cost to municipal and
 county LEAs, these entities are responsible for the costs associated with delivery, maintenance, fueling,
@@ -2540,6 +2582,7 @@ believes the coming year should be a year of unity.
 ADJOURNMENT
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by President Sohor, with
 everyone present in favor, the meeting was adjourned at 1:39 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None

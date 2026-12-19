@@ -7,13 +7,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2908ea05-9594-4dfe-a5ee-7f4ca156af61/2024-04-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OLD
+Planning Department  TOWNSHIP  Veena Sawant, AICP, PP
+Department of Community  BRIDGE  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  HIST FREY COURT  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for April 18, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-I.  SALUTE TO FLAG
-n.  ROLL CALL
+SALUTE TO FLAG
+ROLL CALL
 Board Members Present:
 Rosanne Andrews  Doreen Chevalier  Louis Izzo
 Leon Scogno  Benjamin Stoner  Patricia Testaverde
@@ -24,8 +31,8 @@ Professionals Present:
 Brian Clancey, Esquire
 Danial Holihan, Township Zoning Officer
 Maureen Porcelli, Board Vice Secretary
-IL.  RESOLUTIONS
-#73-2023Z Sean Del Duca ("D" Variances)....  ...MEMORIALIZED
+III.  RESOLUTIONS
+#73-2023Z Sean Del Duca ("D" Variances) ..  ...MEMORIALIZED
 Motion to Memorialize:  Ms. Chevalier
 Second:  Ms. Testaverde
 Ayes:  Ms. Andrews, Ms. Chevalier, Mr. Izzo, Mr. Scogno, Mr. Stoner,
@@ -38,6 +45,12 @@ April 18, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2908ea05-9594-4dfe-a5ee-7f4ca156af61/2024-04-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+IV.  APPLICATIONS
+#79-2023Z  Barbara A. Robinson-Ramirez  "C" Variance
+Zone: Low/Medium Density Residential  Certified Complete: 12/19/2023
+(R-20)  Expiration Date: 07/31/2024
+Block: 12283 Lot: 85  *ADJOURNED
+85 Bennett Road, Old Bridge
 Deck
 (Jared Pape, Esquire)
 The Applicant seeks to legitimize a 15'x 45' (approximately) deck. The deck is .25' outside of the side yard
@@ -77,6 +90,14 @@ April 18, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2908ea05-9594-4dfe-a5ee-7f4ca156af61/2024-04-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+C Variance
+Motion to Approve  Mr. Scogno
+Second:  Ms. Andrews
+Ayes:  Ms. Andrews, Ms. Chevalier, Mr. Izzo, Mr. Scogno, Mr. Stoner,
+Ms. Testaverde, Mr. Sullivan
+Nays:  None
+Abstained:  None
+Absent:  Michael Victoria, Alternate #1, Devinder Singh, Alternate #2
 Amended Preliminary
 Motion to Approve  Ms. Chevalier
 Second:  Mr. Stoner
@@ -106,6 +127,8 @@ April 18, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2908ea05-9594-4dfe-a5ee-7f4ca156af61/2024-04-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+VI.  ADJOURNMENT
+Meeting adjourned with an all-in favor vote.
 Leon G. Scogno
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 4 of 4

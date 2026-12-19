@@ -84,8 +84,10 @@ APPROVAL OF MINUTES
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 with everyone present in favor, Resolution entitled "Resolution Approving Regular Combined
 Council Meeting Minutes of October 22, 2024", was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Garcia, Council Vice President Dr. Greenberg-Belli,
 and Council President Sohor
+Nays: None
 Abstentions: Councilman Murphy
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -94,6 +96,7 @@ RESOLUTION OF THE TOWNSHIP OF OLD BRIDGE, COUNTY OF MIDDLESEX, STATE OF NEW
 JERSEY APPROVING THE REGULAR COMBINED COUNCIL MEETING MINUTES OF OCTOBER 22,
 BE IT RESOLVED that the following minutes be hereby accepted approved and filed:
 BOROUGH COUNCIL Regular Combined Council Meeting Minutes of October 22, 2024.
+BILL LIST
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 with everyone present in favor, the bill list in the amount of $2,886,073.95 was approved.
 Roll Call:
@@ -200,13 +203,13 @@ previously approved parking scheme required by either the Township Planning
 Board or Zoning Board of Adiustment:
 Signage in accordance with §273-4 N herein; and.
 Any other information relevant to the application.
-The mobile lunch wagon food truck owner or operator shall have written permission from the
+B.C.  The mobile lunch wagon food truck owner or operator shall have written permission from the
 property owner on which the food truck is located, evidenced by a duly notarized
 certification or affidavit from the property owner. at the time of application. The Applicant
 shall also notify by certified mail all retail food establishments located on the subiect
 property and all other properties within 200 feet of the subiect property of the application.
 Property owner's certification and proof of mailing must be submitted with the application.
-No temporary structure shall be permitted in conjunction with the operation of the mobile lunch
+G.D.  No temporary structure shall be permitted in conjunction with the operation of the mobile lunch
 wagon food truck, including, but not limited to temporary or permanent electrical service.
 outside cooking equipment, wood storage, propane storage, shed, portable bathroom
 Combined Council Meeting December 3, 2024  Page 3 of 12
@@ -236,7 +239,8 @@ er food service establishment, unless consent is given by the owner or owners an
 the event there is one, of such residential structure or food establishment.
 G.H.  Mebile lunch wagons Food trucks shall be permitted to operate only during daylight hours from
 sunrise to sunset 9:00pm
-H.L.
+H.L.  Mobile lunch wagons Food trucks shall provide adequate off-street parking for its customers,
+and no license shall be issued for any location which, in the opinion of the Police Department,
 roadways.
 All applicants for a license shall provide the Township Clerk with an insurance certificate
 evidencing at least $100,000 liability and $100.000 automobile insurance coverage
@@ -316,6 +320,7 @@ Chapter 347 Of The Code Of The Township Of Old Bridge Entitled #Solicitors, Pedd
 Auctioneers, Junk Dealers And Used Car Lotsi was approved and moved to First Reading.
 The Public Hearing will be held on December 17, 2024.
 Ayes: Council Persons Accettulli, DePalma, Dr. Greenberg-Belli, Paskitti, Council President Sohor
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE 24-19
@@ -342,7 +347,7 @@ A peddler traveling by a vehicle that is registered in the State of New Jersey a
 products such as, ice cream, non-alcoholic beverages, water ices or frozen confectionary for the
 purpose of selling or offering to sell them to customers from such vehicle.
 JUNK DEALER
-MOTOR VEHICLE SALES LOT
+MOTOR VEHICLE SALES LOT  No change
 §347-2 License required; ringing bells restricted; hours restricted
 No person shall engage in the usual activities of solicitor, peddler, auctioneer, junk dealer or used car
 dealer without first having obtained a license to engage in such activity from the Township Clerk, and no
@@ -365,7 +370,7 @@ Motor vehicle sales lots:
 (a) Smaller than 5,000 square feet: $500.
 (b) Larger than 5,000 square feet: $750.
 (6) Ice cream Frozen dessert trucks: $100.
-§347-5 Fixed location prohibited.
+§347-5 Fixed location prohibited.  No change
 SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby
 repealed to the extent of such inconsistency.
@@ -400,6 +405,7 @@ requested C-9 be separated.
 Roll Call on remainder of Consent Agenda with the removal of Item C-6 and C-9:
 Ayes: Council Persons Accettulli, DePalma, Garcia, Murphy, Council Vice President Dr.
 Greenberg-Belli, Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDG
@@ -432,6 +438,7 @@ Combined Council Meeting December 3, 2024  Page 6 of 12
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c0b096ed-57e2-47a1-981a-33622b4833e5/December_3_2024_Minutes.pdf?disposition=inline#page=7) (text recognition)
 
+TOWNSHIP OF OLD BRIDGE
 RESOLUTION REVIEWING AND APPROVING THE ANNUAL COMPENSATION FOR THE
 BOARD OF FIRE COMMISSIONERS OF FIRE DISTRICT NO. 3
 WHEREAS, The Old Bridge Fire District No. 3 authorized and approved annual compensation for
@@ -562,6 +569,7 @@ WHEREAS, the Township of Old Bridge wishes to purchase said equipment in accorda
 quote no.: 472525 dated November 19, 2024, quote no.: 472526 dated November 19, 2024, and quote
 no.: 472209 dated October 24, 2024, from PMC Associates under State of New Jersey Contract
 #A83900, for the total amount not to exceed $77,667.45, copies of which are on filed with the Finance
+Department; and
 WHEREAS, N.J.S.A.40A: 11-12 permits the purchase of goods and services without advertising
 for bids when purchased under contract for goods or services entered on behalf of the State by the
 Division of Purchase and Property in the Department of the Treasury.
@@ -571,7 +579,7 @@ It does hereby approve the purchase of the Portable VHF/UHF Radios, Complete
 Mobile Radio Units and Structural Analysis for Tower at GSP 120 Site for the Old
 Bridge Police Department in accordance with the proposal quotations received from
 PMC Associates having an address at of 8 Crown Plaza, Unit 106, Hazlet, New
-Combined Council Meeting December 3, 2024
+Combined Council Meeting December 3, 2024  Page 8 of 12
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c0b096ed-57e2-47a1-981a-33622b4833e5/December_3_2024_Minutes.pdf?disposition=inline#page=9) (text recognition)
 

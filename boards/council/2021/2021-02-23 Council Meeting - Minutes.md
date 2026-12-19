@@ -90,7 +90,7 @@ Motion  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Second  Mr. Paskitti
-Mr. Razzoli
+Mr. Razzoli  XXXXX
 Ms. Walker
 President Sohor
 BILL LISTING
@@ -238,6 +238,9 @@ CAFRA CENTERS, CORES OR NODES
 Those areas within boundaries accepted incorporated by reference of revised by the
 Department pursuant to-in accordance with N.J.A.C. 7:8E-5B-7:7-13.16.
 CAFRA PLANNING MAP
+The geographic depiction map used by the Department to identify the location of the
+boundaries for Coastal Planning Areas, CAFRA Centers, CAFRA Cores and CAFRA Nodes.
+pursuant to N..A.C. 7:7E 5B.3.-The CAFRA Planning Map is available on the
 Department's Geographic Information System (GIS).
 COMMUNITY BASIN
 An infiltration system, sand filter designed to infiltrate, standard constructed wetland, or
@@ -522,6 +525,7 @@ grates on storm sewer manholes, ditch grates, trench grates, and grates of
 spacer bars in slotted drains. Examples of ground surfaces include
 surfaces of roads (including bridges), driveways, parking areas, bikeways,
 plazas, sidewalks, lawns, fields, open channels, and stormwater basin
+floors.
 f2] Whenever design engineers use a curb-opening inlet, the clear space in that
 eurb opening (or each individual clear space, if the curb opening has two or
 
@@ -555,6 +559,9 @@ subjected to a conservation restriction filed with the appropriate County Clerk'
 subject to an approved equivalent restriction that ensures that measure or an equivalent
 stormwater management measure approved by the reviewing agency is maintained in
 perpetuity:
+(e) Guidance for nonstructural stormwater management strategies is available in the New
+Jersey Stormwater Best Management Practices (BMP) Manual. The BMP Manual may be
+obtained from the address identified in Subsection I or found on the website at
 www.njstormwater.org.
 (5) $250-78D Tables 1 through 3 below summarize the ability of stormwater best
 management practices identified and described in the New Jersey Stormwater Best
@@ -893,6 +900,7 @@ timing of stormwater runoff will not increase flood damage at of
 downstream of the site. This analysis shall include the analysis of
 impacts of existing land uses and projected land uses assuming full
 development under existing zoning and land use ordinances in the
+drainage area;
 [c] Design stormwater management measures so that the postconstruction
 peak runoff rates for the two, ten -and one hundred year storm events
 are 50%, 75% and 80%, respectively, of the preconstruction peak
@@ -949,25 +957,27 @@ the major development is itself subject to a NJPDES permit with a numeric
 
 effluent limitation for TSS or the NJPDES permit to which the major
 development is subject exempts the development from a numeric effluent
+limitation for TSS.
 (d) The water quality design storm is 1.25 inches of rainfall in two hours. Water quality
 calculations shall take into account the distribution of rain from the water quality
 design storm, as reflected in Table 1 $250-78D Table 4, below. The calculation of
 the volume of runoff may take into account the implementation of nonstructural
 and structural stormwater management measures.
 Table 1: Water Quality Design Storm Distribution
-(minutes)  finches
-0.0000
-5  0.0083
-10  0.010€  75
-15  0.0250
-0.0500
-0.0750
-30  0.1000  95
-35  0.1330
-40  0.1660
-45  0.2000
-50  0.2583
-55  0.3583
+Time  Cumulative Rainfall  Time  Cumulative Rainfall
+(minutes)  finches  (minutes)  (inches)
+0.0000  0.8917
+5  0.0083  0.9917
+10  0.010€  75  7.0500
+15  0.0250  1.0840
+0.0500  1.1170
+0.0750  1.1500
+30  0.1000  95  1.175€
+35  0.1330  1.2000
+40  0.1660  105  1.2250
+45  0.2000  110  1.2334
+50  0.2583  115  1.2417
+55  0.3583  120  1.2500
 60  0.6250
 Table 4- Water Quality Design Storm Distribution
 Corneil Meeting February 23, 2021  - Page 16 of 56
@@ -1290,6 +1300,7 @@ employed.
 the flood hazard design flood elevation as defined at N.J.A.C. 7:13, the design
 engineer shall take into account the effects of tailwater in the design of structural
 stormwater management measures.
+(2) Groundwater recharge may be calculated in accordance with the following: The New Jersey
 Geological Survey Report GSR-32, A Method for Evaluating Ground-Water Recharge
 Areas in New Jersey, incorporated herein by reference as amended and supplemented
 Information regarding the methodology is available from the New Jersey Stormwater Best
@@ -1465,6 +1476,7 @@ Soil Conservation Committee, P.O. Box 330, Trenton, New Jersey 08625; (609) 292-
 (e) The Soil Conservation Districts listed in N.J.A.C. 2:90 1.3(a)4. The location, address, and
 telephone number of each Soil Conservation District may be obtained from the State Soil
 Conservation Committee, P.O. Box 330, Trenton, New Jersey 08625; (609) 292-5540.
+G. Solids and Floatable Materials Control Standards
 (1) Site design features identified under $250-78D(6) above, or alternative designs in
 accordance with $250-78D(7) above, to prevent discharge of trash and debris from
 drainage systems shall comply with the following standard to control passage of
@@ -1597,6 +1609,8 @@ reviewing agency (municipality, county or Department) that the variance or
 exemption will not constitute a threat to public safety
 (b) Illustration of safety ledges in a new stormwater management basin.
 Depicted is an elevational view.
+ENTLY TOMARO TH
+SATER LEVEL
 PSIN-AF
 GLOPE TO BE  70 501
 ENTLY FOR CRAINA
@@ -1740,7 +1754,7 @@ be legally responsible for all of the maintenance required.
 78](2) (g) below shall be recorded upon the deed of record for each property on
 which the maintenance described in the maintenance plan must be undertaken.
 (1) (d) Preventative and corrective maintenance shall be performed to maintain the
-functional parameters  (storage volume, infiltration rates,
+function  functional parameters  (storage volume, infiltration rates,
 inflow/outflow capacity, etc.) of the stormwater management measure,
 including, but not limited to, repairs or replacement to the structure; removal of
 sediment, debris, or trash; restoration of eroded areas; snow and ice removal; fence
@@ -1953,6 +1967,7 @@ SECTION 5: COPIES OF ORDINANCE
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday working
 hours and arrangements have been made for the publication of said proposed Ordinance in pamphlet or other
+similar form which will be available for purchase from the Township Clerk.
 SECTION 6: NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption of
 this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions of
@@ -2337,6 +2352,7 @@ Mr. Paskitti
 Motion  Mr. Razzoli
 Ms. Walker
 President Sohor
+RESOLUTION 21-087
 RESOLUTION AUTHORIZING APPROVAL FOR SMALL BUSINESS GRANT IN THE
 AMOUNT OF $5,000.00 AWARDED TO GARDEN FRIENDS INC. AND PERFECT
 APPEARANCE SALON (CDBG GRANT)
@@ -2647,7 +2663,7 @@ Street Name  Project Limits
 Plymouth Court  Whole Street
 WARD 3
 Street Name  Project Limits
-Page 43 of 56
+/ 23, 2021  Page 43 of 56
 
 ## [Page 44](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f64f64ce-9478-4edd-a1da-07fc93c13277/Minutes_February_23__20221.pdf?disposition=inline#page=44) (text recognition)
 
@@ -2663,6 +2679,7 @@ WARD 6
 Street Name  Project Limits
 Erica Court  Whole Street
 2021 ANNUAL DRAINAGE IMPROVEMENT PROGRAM
+THE SEX COUSTI
 WARD 1
 Street Name  Project Limits
 WARD 2
@@ -2894,9 +2911,10 @@ The following additional matters are hereby determined, declared, recited and st
 (a)  The Improvement described in Section 3 of this Bond Ordinance is not a current expense, and is a
 capital improvement or property that the Township may lawfully make or acquire as general improvements,
 and no part of the cost thereof has been or shall be specially assessed on property specially benefited thereby.
-The period of usefulness of the Improvement, within the limitations of the Local Bond Law, taking
+(b)  The period of usefulness of the Improvement, within the limitations of the Local Bond Law, taking
 into consideration the respective amounts of all obligations authorized for such purpose, according to the
 reasonable life thereof computed from the date of the Bonds authorized by this Bond Ordinance, is 13.73
+years.
 The Supplemental Debt Statement required by the Local Bond Law has been duly prepared and filed
 in the office of the Deputy Township Clerk and a complete executed duplicate thereof has been filed in the
 office of the Director, Division of Local Government Services, Department of Community Affairs, State of
@@ -2982,9 +3000,10 @@ Bonds and to temporarily finance said Improvement or purposes, negotiable bond a
 Township are hereby authorized to be issued in the principal amount not exceeding $123,500 pursuant to the
 provisions of the Local Bond Law (the "Bond Anticipation Notes" or "Notes').
 SECTION 3:
-The Improvements hereby authorized and the purposes for which obligations are to be issued, the
+(a)  The Improvements hereby authorized and the purposes for which obligations are to be issued, the
 estimated cost of each Improvement and the appropriation therefor, the estimated maximum amount of
 bonds or notes to be issued for each Improvement and the period of usefulness of each improvement are as
+follows:
 Council Meeting February 23, 2021  Page 49 of 56
 
 ## [Page 50](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f64f64ce-9478-4edd-a1da-07fc93c13277/Minutes_February_23__20221.pdf?disposition=inline#page=50) (text recognition)
@@ -3244,6 +3263,7 @@ up in mid-March. For information and to view the class offering please visit old
 Township of Old Bridge has appropriated $1000,000 of its Federal Community Development Block Grand
 CARES Funds for the Short-Term Rental & Mortgage Assistance Program; approximately up to 15 eligible
 applicants will secure assistance. Currently, six grants have been allocated. For more information and to apply
+for assistance, please visit oldridge.com/ rentalassistance.
 5. 2021 MUNICIPAL BUDGET: The 2021 Municipal Budget was introduced this evening. The total general
 appropriation for 2021, excluding Municipal Library Purposes, is $58,055,994 compared to $57,046,313 in the
 2020 budget as modified. The proposed tax rate for Municipal Purposes for 2021 is estimated to be $0.994
@@ -3268,6 +3288,7 @@ budget appropriations subject to CAP and the cost of living adjustment when the 
 as part of the final budget. It is important to note that the proposed budget scheduled for introduction is
 $341,458.02 below the state mandated cap base of ($47,119,203.02). The purpose of this ordinance is to allow
 the Township to carry the CAP balance for up to two (2) years, in accordance with state statute, providing some
+level of flexibility for the Township should local or state economic conditions change.
 8. CDBG SMALL BUSINESS GRANT -ROUND 2: the second round of CDBG Small Business Grant
 Program has been extended through Friday March 5, 2021. We are urging all small businesses within Old
 Bridge Township that have been severely impacted by the COVICD-19 pandemic to apply for assistance. For

@@ -83,14 +83,15 @@ Council Combined Meeting Minutes 3/28/2023
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/75af4c46-eed1-4721-8332-7ba05ff74b9b/Minutes_March__28__2023.pdf?disposition=inline#page=2) (text recognition)
 
 WHEREAS, the Township Council therefore desires to approve payment of the bills, claims and
+statements of the Township of Old Bridge as stated herein
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County
 of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and against the
 Township evidenced by the bill listing as approved by the Business Administrator after preaudit and control by the
 Director of Finance and after review by the finance committee, be and are hereby approved and filed as necessary.
-Amount
-$12,902,635.83
-$1,191,684.21
-$  30,151.54
+Date  Amount
+03/28/2023  $12,902,635.83
+03/17/2023  $1,191,684.21
+03/03/2023  $  30,151.54
 $ 14,124,471.58
 BUDGET PRESENTATION
 CY 2023 Budget
@@ -109,6 +110,8 @@ Council Person Greenberg-Belli asked about the energy tax receipts. Mr. Shah exp
 On a motion by Council Person Greenberg-Belli, seconded by Council Person Walker, with everyone
 present in favor, Council voted to amend the CY 2023 Budget as prescribed in the below resolution
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
+Abstentions: None
+Absent: DeCaro
 RESOLUTION NO. 23-98
 RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE
 AMENDING THE BUDGET OF CALENDAR YEAR 2023
@@ -139,13 +142,13 @@ CALENDAR YEAR 2023 BUDGET
 BE IT RESOLVED by the Council Members of the Township of Old Bridge, County of
 Middlesex that the budget hereinbefore set forth is hereby adopted and shall constitute an appropriation for the
 purposes stated of the sums therein set forth as appropriations, and authorizations of the amount of:
-(Item 2 below) for municipal purposes
-(Item 3 below) for school purposes in Type I School Districts Only (N.J.S.A. 184:9-2 to
-(Item 4 below) to be added to the certificate of teh amount to be raised by taxation for
+(a)  $36,199,065.00  (Item 2 below) for municipal purposes
+(b)  (Item 3 below) for school purposes in Type I School Districts Only (N.J.S.A. 184:9-2 to
+(c)  (Item 4 below) to be added to the certificate of teh amount to be raised by taxation for
 local purposes in Type II School Districts only (N.J.S.A. 18A:9-3) and certification to the
 County Board of Taxation of the following summary of general revenues and
-$3,364,282.00  (Item 5) Minimum Library Tax Levy (R.S. 40:54-8 et seq)
-(Sheet 43) Open Space, Recreation, Farmland, and Historic Preservation Trust Fund
+(a)  $3,364,282.00  (Item 5) Minimum Library Tax Levy (R.S. 40:54-8 et seq)
+(e)  (Sheet 43) Open Space, Recreation, Farmland, and Historic Preservation Trust Fund
 SUMMARY OF REVENUES
 1. General Revenues  Surplus Anticipated  08-100  $ 9,500,000.00
 Miscellaneous Revenues  13-099  $16,921,661.00
@@ -203,6 +206,9 @@ On a motion by Council Person Paskitti, seconded by Council Person Dr. Greenberg
 Council President Sohor opened the meeting to public discussion on Ordinance 2023-03.
 Seeing no one wishing to be heard, the Council President closed the meeting to public comment.
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
+Nays: None
+Abstentions: None
+Absent:
 ORDINANCE NO 2023-03
 BOND ORDINANCE PROVIDING AN APPROPRIATION OF 6,145,000 FOR
 VARIOUS IMPROVEMENTS IN AND BY THE TOWNSHIP OF OLD BRIDGE,
@@ -256,11 +262,11 @@ limited to  Stevens Avenue Pipe  $25,400
 Replacement Phase IV, Washington  section 20
 Avenue Outfall Pipe Replacement,
 Emma Court, Lea Avenue, Norwood
-Avenue,
+Avenue,  Raritan  Boulevard,
 Woodbine Way, Woodshore East,
 Heathrow  Nathan
 Pemberton Drive, Grace Drive, Jewel
-Place,  Stevens
+Place,  Stevens  Avenue,  Cindy
 Street, Creighton Circle, East Alton
 Place,  Valencia,  Stoneybook
 Drive, Barkley Road and Birch Street,
@@ -278,9 +284,9 @@ Throckmorton Lane Phases I and II,
 Beachwood Avenue, Britton Avenue,
 Miller Avenue,  Shoreland Circle,
 Ocean Avenue,  Crabtree Road,
-Katelyn
+Katelyn  Court,  Stratton  Road,
 Samantha Circle, Shelley Road,
-Princeton
+Princeton  Road,  Carol  Place,
 Jennifer Lane, Teton Place, Judy
 Court, Michael Court, Terrill Road,
 Pension Road, Eleanor Street, Gate
@@ -362,7 +368,10 @@ bully vice and tannes s  utility vehicle and tandem
 truck.
 TOTAL  $6,145,000  $5,091,200
 (b) The estimated maximum amount of Bonds or Notes to be issued for the purpose of financing
+a portion of the cost of the Improvement is $5,091,200
 (c) The estimated cost of the Improvement is $6,145,000 which amount represents the initial
+appropriation made by the Township.
+SECTION 4:
 All Bond Anticipation Notes issued hereunder shall mature at such times as may be determined by the
 municipal finance officer of the Township (the "Chief Financial Officer"); provided that no Note shall mature later
 than one year from its date. The Notes shall bear interest at such rate or rates and be in such form as may be
@@ -451,7 +460,7 @@ UTILITY FOR THE TOWNSHIP OF OLD BRIDGE AND APPROPRIATING $50,000 FOR
 SUCH PURPOSE.
 BE IT ORDAINED BY THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE, IN THE
 COUNTY OF MIDDLESEX AND STATE OF NEW JERSEY, AS FOLLOWS:
-The Township of Old Bridge, in the County of Middlesex, New Jersey, authorizes
+Section 1.  The Township of Old Bridge, in the County of Middlesex, New Jersey, authorizes
 improvements for the parking utility, including but not limited to upgrades to lighting at the Westminster Commuter
 Lot and upgrades to the license plate reader, for the Township of Old Bridge to be funded from the sources
 specified in Section 2 of the Ordinance.
@@ -504,8 +513,8 @@ The Improvements hereby authorized and the purposes for which obligations are to
 the estimated cost of each Improvement and the appropriation therefor, the estimated maximum amount of bonds
 or notes to be issued for each Improvement and the period of usefulness of each improvement are as follows:
 Appropriation
-and Estimated  Maximum Amount
-of Bonds or Notes
+and Estimated  Maximum Amount  Period of
+Purpose  Cost  of Bonds or Notes  Usefulness
 Construction  of  the  Laurence  Harbor  $6,000,000  $2,250,000  30 years
 Community Building, including all work and materials
 necessary therefor and incidental thereto, all as shown
@@ -529,6 +538,7 @@ date of delivery thereof. The Chief Financial Officer is directed to report in w
 Township at the meeting next succeeding the date when any sale or delivery of the Notes pursuant to this
 ordinance is made. Such report must include the amount, the description, the interest rate and the maturity
 schedule of the Notes sold, the price obtained and the name of the purchaser.
+SECTION 5:
 The capital budget of the Township is hereby amended to conform with the provisions of this Ordinance
 to the extent of any inconsistency herewith.  The resolution in the form promulgated by the Local Finance Board
 showing full detail of the amended capital budget and capital program as approved by the Director, Division of
@@ -595,6 +605,7 @@ Council President Sohor asked for a roll call for separation of items from the C
 There were no resolutions for separate consideration.
 Roll Call Vote on entire consent agenda, C-1 to C-5
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
+Nays: None
 RESOLUTION NO. 23-100
 RESOLUTION AUTHORIZING THE TOWNSHIP OF OLD BRIDGE TO SELL SURPLUS TOWNSHIP
 EQUIPMENT AND VEHICLES THROUGH THE MUNICIBID WEBSITE FOR
@@ -623,6 +634,7 @@ NOW, THEREFORE, BE IT RESOLVED, by the Township Council of the Township of Old B
 of Middlesex, and State of New Jersey that the Township of Old Bridge is hereby authorized to utilize the online
 Municibid Website for sale of surplus equipment and vehicles of the Township of
 Old Bridge as set forth herein.
+Starting
 Year  Make/Model  Vin #  bid
 1  2005  Ford F-250  1FTWF31535EC06959  $400
 2  2015  Toro Mower Z Master 7000 Mower  1388021  $400
@@ -681,6 +693,7 @@ effectuate the award of the contract.  The Township Attorney shall review any an
 documents prepared to furtherance of the award
 This Resolution is conditioned upon the following:
 Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
+Township Clerk.
 B. No work shall be performed by any vendor without a signed P.O. for the project on hand indicating
 approval and certification of funds by the Chief Financial Officer.
 C. Compliance by the vendor with signing the mandatory affirmative action language required by law.
@@ -705,7 +718,7 @@ George Dapper Inc.
 and;
 WHEREAS, the complete breakdown of cost for the services to be provided by Emmanuel Trans LLC is
 as follows;
-Camp Robin Fall/ Winter Program
+Camp Robin Fall/ Winter Program  $4,200.00
 WHEREAS, the Township Council wishes to award the contract for the Old Bridge Parks and Recreation
 Camp Robin Fall / Winter Program trips bus service in accordance with the terms and conditions of the bid
 specifications on file at the Office of the Township Clerk; and
@@ -766,7 +779,7 @@ EQUIPMENT FOR OLD BRIDGE TOWNSHIP POLICE DEPARTMENT FROM MAJOR POLICE SUPPLY
 UNDER STATE CONTRACT #17-FLEET-00760 (TRUST)
 WHEREAS, the Township of Old Bridge wishes to upfit a 2023 Chevrolet Tahoe with Emergency
 Equipment for The Police Department under State Contract #17-Fleet-00760 for the Township of Old Bridge; and
-Council Combined Meeting Minutes 3/28/2023
+Council Combined Meeting Minutes 3/28/2023  Page 10 of 14
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/75af4c46-eed1-4721-8332-7ba05ff74b9b/Minutes_March__28__2023.pdf?disposition=inline#page=11) (text recognition)
 
@@ -858,6 +871,7 @@ Second Reading/Public Hearing for 5/9/2023.
 ORDINANCE NO. 2023-10
 ORDINANCE OF THE TOWNSHIP OF OLD BRIDGE TO REZONE CERTAIN PROPERTY TO BE
 INCLUDED IN THE R120 ZONING DISTRICT AND TO AMEND THE TOWNSHIP ZONING MAP
+ACCORDINGLY
 WHEREAS, it is the intent and purpose of the Municipal Land Use Law (the "MLUL") to encourage
 municipal action to guide the appropriate use or development of all lands in the State, in a manner which will
 promote the public health, safety, morals, and general welfare; and
@@ -887,8 +901,8 @@ the County of Middlesex, State of New Jersey, that it does hereby change the zon
 Lot 9.11 and amend Chapter 250 of the Township Code, more specifically §250-35, entitled "Zoning Map" as
 SECTION 1. Rezoning
 The following property shall be rezoned as follows:
-Current Zone  New Zone
-348 Pension Rd  SD5  R120
+Block Lot  Address  Current Zone  New Zone
+23001  348 Pension Rd  SD5  R120
 SECTION 2.  § 250-35 Zoning Map
 The Township Zoning Map shall be amended to reflect and include that Block 23001, Lot 9.11 shall be re-zoned
 from its current SD5 zoning district to the R-120 zoning district and the "Zoning Map of the Township of Old Bridge"
@@ -900,15 +914,18 @@ SECTION 4:  PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such adjudication shall
 apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid
 and effective.
-COPIES OF ORDINANCE
+SECTION 5.  COPIES OF ORDINANCE
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public examination
 and acquisition. Copies are available for inspection or acquisition during regular weekday working hours and
 arrangements have been made for the publication of said proposed Ordinance in pamphlet or other similar form
 which will be available for purchase from the Township Clerk.
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption of this
 Ordinance to all entitled thereto pursuant to the provisions of N.J.S.A. 4-:55D-15 and N.J.S.A 40:55D-62.1. Upon
 adoption of this Ordinance, after public hearing thereon, the Township Clerk is further directed to publish notice
 of passage thereof and file a copy of this Ordinance as finally adopted with the County Planning Board as required
+by N.J.S.40:55D-16 and with the Township Tax Assessor.
+SECTION 7:  EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of the
 following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal
 Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or (2) on the tenth day
@@ -936,6 +953,7 @@ No report from the Township Attorney
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Desai, seconded by Council Person Paskitti, with everyone present in
 favor the report of the Administrator was accepted.
+Roll Call:
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
 President Sohor
 Nays: None
@@ -967,6 +985,7 @@ OldBridge.com/Recycling.
 PUBLIC COMMENT
 Council President Sohor opened the meeting to public comment on any subject.
 A resident thanked the Mayor, Mr. Shah, and the finance team for the budget presentation.
+Seeing no one else wishing to speak, Council President Sohor closed the meeting to public comment.
 COUNCILMEMBER COMMENTS
 Ms. DeCaro  (absent)
 Mr. DePalma  Thanked the financial team for their hard work on the budget.
@@ -981,7 +1000,7 @@ from Laurence Harbor who are eagerly anticipating the Rec Center project.
 Happy Easter and Happy Passover.
 Dr. Greenberg-Belli  Was glad to see all the efforts to put back into the town with these projects.
 Was disappointed/disturbed with the State taking aid away.
-Council Combined Meeting Minutes 3/28/2023
+Council Combined Meeting Minutes 3/28/2023  Page 13 of 14
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/75af4c46-eed1-4721-8332-7ba05ff74b9b/Minutes_March__28__2023.pdf?disposition=inline#page=14) (text recognition)
 
@@ -1003,6 +1022,7 @@ Happy Easter and Happy Passover.
 On a motion by Council Person Walker, seconded by Council Person DePalma, with everyone present in
 favor the meeting was adjourned at 10:03pm.
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
+Nays: None
 Absent:
 Why K. She
 aR Sohor/Preside
