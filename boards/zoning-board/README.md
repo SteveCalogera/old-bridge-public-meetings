@@ -1,6 +1,6 @@
 # Zoning Board of Adjustment
 
-230 meetings, 2016-01-07 to 2026-12-17: 130 with a video transcript, 99 with official minutes.
+230 meetings, 2016-01-07 to 2026-12-17: 131 with a video transcript, 99 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -10,7 +10,7 @@ See also: [application index](applications.md), every application number mention
 
 | Date | Meeting | Transcript | Official records | Length | Public speakers | Video |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | Zoning Board Meeting |  | [Agenda](2026/2026-12-17%20Zoning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026/2026-12-17%20Zoning%20Board%20Meeting%20-%20Summary%20of%20Action.md) |  |  |  |
+| 2026-12-17 | Zoning Board Meeting | [Transcript](2026/2026-12-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) | [Agenda](2026/2026-12-17%20Zoning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026/2026-12-17%20Zoning%20Board%20Meeting%20-%20Summary%20of%20Action.md) | 0 h 44 min | 2 | [YouTube](https://www.youtube.com/watch?v=xABX7N0ADIw) |
 | 2026-12-03 | Zoning Board Meeting | [Transcript](2026/2026-12-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) | [Minutes](2026/2026-12-03%20Zoning%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-12-03%20Zoning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026/2026-12-03%20Zoning%20Board%20Meeting%20-%20Summary%20of%20Action.md) | 0 h 58 min | 3 | [YouTube](https://www.youtube.com/watch?v=li4ZdShmke8) |
 | 2026-11-05 | Zoning Board Meeting | [Transcript](2026/2026-11-05%20Zoning%20Board%20Meeting%20-%20Transcript.md) | [Minutes](2026/2026-11-05%20Zoning%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-11-05%20Zoning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026/2026-11-05%20Zoning%20Board%20Meeting%20-%20Summary%20of%20Action.md) | 1 h 30 min | 0 | [YouTube](https://www.youtube.com/watch?v=_s3nNBx-rpo) |
 | 2026-10-15 | Zoning Board Meeting | [Transcript](2026/2026-10-15%20Zoning%20Board%20Meeting%20-%20Transcript.md) | [Minutes](2026/2026-10-15%20Zoning%20Board%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-10-15%20Zoning%20Board%20Meeting%20-%20Agenda.md) · [Summary of Action](2026/2026-10-15%20Zoning%20Board%20Meeting%20-%20Summary%20of%20Action.md) | 1 h 45 min | 3 | [YouTube](https://www.youtube.com/watch?v=i6TPf9jHcI0) |

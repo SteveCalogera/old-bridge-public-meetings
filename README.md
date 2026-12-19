@@ -44,7 +44,7 @@ Official outcomes are in the township's minutes, resolutions and Summaries of Ac
 |---|---|---|---|---|---|---|---|
 | **Township Council** | 145 | 2020-01-01 | 2026-12-15 | 134 | 134 | 145 | [Open](boards/council/README.md) · [Votes](boards/council/votes.md) |
 | **Planning Board** | 154 | 2016-01-05 | 2026-12-10 | 85 | 73 | 281 | [Open](boards/planning-board/README.md) · [Applications](boards/planning-board/applications.md) |
-| **Zoning Board of Adjustment** | 230 | 2016-01-07 | 2026-12-17 | 130 | 99 | 398 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
+| **Zoning Board of Adjustment** | 230 | 2016-01-07 | 2026-12-17 | 131 | 99 | 398 | [Open](boards/zoning-board/README.md) · [Applications](boards/zoning-board/applications.md) |
 | **Library Board** | 137 | 2015-02-10 | 2026-12-09 | 0 | 130 | 126 | [Open](boards/library-board/README.md) |
 | **Board of Education** | 159 | 2020-01-07 | 2026-11-17 | 0 | 159 | 0 | [Open](boards/board-of-education/README.md) |
 | **Environmental Commission** | 73 | 2016-01-06 | 2026-12-02 | 0 | 51 | 70 | [Open](boards/environmental-commission/README.md) |
