@@ -1,5 +1,5 @@
 {
- "_about": "One entry per board. To add a board: find its YouTube playlist on the township channel (https://www.youtube.com/channel/UCW9229bJpOSZ6Fl6yWZSQbA/playlists), its members on oldbridge.com, and write a prompt file in config/prompts/. 'title_match' is a regex the YouTube title must match (keeps other uploads out). Rosters are as published on oldbridge.com on 2026-12-03; earlier years may differ.",
+ "_about": "One entry per board. To add a board: find its YouTube playlist on the township channel (https://www.youtube.com/channel/UCW9229bJpOSZ6Fl6yWZSQbA/playlists), its members on oldbridge.com, and write a prompt file in config/prompts/. Boards not on the township channel (Board of Education) give their own 'channel'; see scripts/select_meetings.py for 'channel', 'flexible_dates' and boards with no 'playlist'. 'title_match' is a regex the YouTube title must match (keeps other uploads out). Rosters are as published on oldbridge.com on 2026-12-03; earlier years may differ.",
  "council": {
   "name": "Township Council",
   "folder": "council",
@@ -50,6 +50,21 @@
   "title_match": "Library",
   "prompt": "config/prompts/library-board.txt",
   "roster_url": "",
+  "extras": []
+ },
+ "board-of-education": {
+  "name": "Board of Education",
+  "folder": "board-of-education",
+  "channel": "https://www.youtube.com/@oldbridgepublicschools16",
+  "title_match": "Board of Education",
+  "flexible_dates": true,
+  "prompt": "config/prompts/board-of-education.txt",
+  "roster_url": "https://www.oldbridgeadmin.org/page/boe-members-committees/",
+  "roster": {
+   "members": ["President Elena Francisco", "Vice President Kristina Mazzone", "Jennifer D'Antuono", "Richard Dunn",
+               "Marjorie Jodrey", "Brooke Richards-Patterson", "Jay D. Slade", "Matt Sulikowski", "Kiran Venkatesan"],
+   "staff": ["School Business Administrator/Board Secretary David Weidele"]
+  },
   "extras": []
  }
 }

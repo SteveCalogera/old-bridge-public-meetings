@@ -7,7 +7,16 @@
   --plan    print a plain-language summary instead of the id|title list
 
 Prints "id|title" lines (newest first) for batch.sh. The meeting's date is the date in its
-YouTube title. Also records every video of the playlist in config/youtube-playlist.tsv, which
+YouTube title.
+
+Optional fields in a board's config/boards.json entry:
+  "channel"         YouTube channel URL, for a body that isn't on the township channel (e.g. the
+                    Board of Education). Default: the township channel.
+  "playlist"        may be left out when the board has no playlist: every upload and live stream
+                    on the channel whose title matches "title_match" is used instead.
+  "flexible_dates"  true to also read dates like "Jan 7, 2020" or "10/28/2025" in titles. The
+                    library title then gets the date written out ("October 28, 2025"), the form
+                    publish.py reads. Also records every video of the playlist in config/youtube-playlist.tsv, which
 publish.py uses to link timestamps to the video.
 """
 import calendar
@@ -26,6 +35,9 @@ CHANNEL = "https://www.youtube.com/channel/UCW9229bJpOSZ6Fl6yWZSQbA"
 MONTHS = {m: i for i, m in enumerate(
     "January February March April May June July August September October November December".split(), 1)}
 DATE_RE = re.compile(r"(" + "|".join(MONTHS) + r") (\d{1,2})(?:st|nd|rd|th)?,? (\d{4})")
+# Other ways a title can carry its date (only for boards with "flexible_dates")
+SHORT_RE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.? (\d{1,2})(?:st|nd|rd|th)?,? (\d{4})\b")
+NUMERIC_RE = re.compile(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](\d{4}|\d{2})\b")
 
 
 def title_date(title):
@@ -36,6 +48,30 @@ def title_date(title):
         return dt.date(int(m.group(3)), MONTHS[m.group(1)], int(m.group(2)))
     except ValueError:
         return None
+
+
+def written_out(title):
+    """Title with a short or numeric date ("Jan 7, 2020", "10/28/2025") written out in full
+    ("January 7, 2020"), so publish.py and title_date() can read it. None if it has no such date."""
+    if DATE_RE.search(title):
+        return title
+    m = SHORT_RE.search(title)
+    if m:
+        mo = next(i for name, i in MONTHS.items() if name.startswith(m.group(1)[:3]))
+        y, d = int(m.group(3)), int(m.group(2))
+    else:
+        m = NUMERIC_RE.search(title)
+        if not m:
+            return None
+        mo, d, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        y += 2000 if y < 100 else 0
+    try:
+        day = dt.date(y, mo, d)
+    except ValueError:
+        return None
+    full = f"{calendar.month_name[day.month]} {day.day}, {day.year}"
+    before, after = title[:m.start()].rstrip(" -–,"), title[m.end():]
+    return re.sub(r"\s+", " ", f"{before} {full}{after}").strip()
 
 
 def parse_bound(s, end):
@@ -63,14 +99,17 @@ def main():
     if key not in boards or key.startswith("_"):
         sys.exit(f"unknown board '{key}'. Known: {', '.join(k for k in boards if not k.startswith('_'))}")
     board = boards[key]
+    channel = board.get("channel") or CHANNEL
 
-    out = subprocess.run(
-        ["yt-dlp", "--flat-playlist", "--print", "%(id)s\t%(title)s\t%(duration)s",
-         f"https://www.youtube.com/playlist?list={board['playlist']}"],
-        capture_output=True, text=True)
-    rows = [l.split("\t") for l in out.stdout.splitlines() if l.count("\t") == 2]
-    if not rows:
-        sys.exit(f"could not list the playlist (no internet?): {out.stderr.strip()[-300:]}")
+    rows = []
+    if board.get("playlist"):
+        out = subprocess.run(
+            ["yt-dlp", "--flat-playlist", "--print", "%(id)s\t%(title)s\t%(duration)s",
+             f"https://www.youtube.com/playlist?list={board['playlist']}"],
+            capture_output=True, text=True)
+        rows = [l.split("\t") for l in out.stdout.splitlines() if l.count("\t") == 2]
+        if not rows:
+            sys.exit(f"could not list the playlist (no internet?): {out.stderr.strip()[-300:]}")
 
     # Videos whose title has no date (mostly 2020-2022 Zoom meetings) get their meeting date and a
     # library title from config/video-dates.tsv; "skip" there drops a second upload of one meeting.
@@ -88,7 +127,7 @@ def main():
     extra = {}
     for tab in ("videos", "streams"):
         ch = subprocess.run(
-            ["yt-dlp", "--flat-playlist", "--print", "%(id)s\t%(title)s\t%(duration)s", f"{CHANNEL}/{tab}"],
+            ["yt-dlp", "--flat-playlist", "--print", "%(id)s\t%(title)s\t%(duration)s", f"{channel}/{tab}"],
             capture_output=True, text=True)
         for l in ch.stdout.splitlines():
             if l.count("\t") != 2:
@@ -101,9 +140,13 @@ def main():
             extra[vid] = [vid, title, dur]
     not_in_playlist = [t for _, t, _ in extra.values()]
     rows += list(extra.values())
+    if not rows:
+        sys.exit(f"could not list any {board['name']} videos on {channel} (no internet?)")
 
     rows = [[vid, dated[vid][1] if vid in dated else title, dur]
             for vid, title, dur in rows if dated.get(vid, ("", ""))[0] != "skip"]
+    if board.get("flexible_dates"):
+        rows = [[vid, written_out(title) or title, dur] for vid, title, dur in rows]
 
     # remember every video's id so publish.py can link to it
     known = {}
