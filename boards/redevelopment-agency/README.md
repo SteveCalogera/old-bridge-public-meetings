@@ -1,6 +1,6 @@
 # Redevelopment Agency
 
-112 meetings, 2016-02-03 to 2026-10-22: 0 with a video transcript, 110 with official minutes.
+113 meetings, 2016-02-03 to 2026-12-17: 0 with a video transcript, 110 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -8,6 +8,7 @@
 
 | Date | Meeting | Transcript | Official records | Length | Public speakers | Video |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Redevelopment Agency Meeting |  | [Agenda](2026/2026-12-17%20Redevelopment%20Agency%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2026-10-22 | Redevelopment Agency Meeting |  | [Agenda](2026/2026-10-22%20Redevelopment%20Agency%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2026-09-24 | Redevelopment Agency Meeting |  | [Minutes](2026/2026-09-24%20Redevelopment%20Agency%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-09-24%20Redevelopment%20Agency%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2026-08-27 | Redevelopment Agency Meeting |  | [Minutes](2026/2026-08-27%20Redevelopment%20Agency%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-08-27%20Redevelopment%20Agency%20Meeting%20-%20Agenda.md) |  |  |  |

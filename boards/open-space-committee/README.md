@@ -1,6 +1,6 @@
 # Open Space Committee
 
-18 meetings, 2023-04-05 to 2026-12-02: 0 with a video transcript, 7 with official minutes.
+18 meetings, 2023-04-05 to 2026-12-02: 0 with a video transcript, 10 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -10,9 +10,9 @@
 |---|---|---|---|---|---|---|
 | 2026-12-02 | Open Space Committee Meeting |  | [Agenda](2026/2026-12-02%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2026-10-07 | Open Space Committee Meeting |  | [Agenda](2026/2026-10-07%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2026-08-05 | Open Space Committee Meeting |  | [Agenda](2026/2026-08-05%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2026-05-06 | Open Space Committee Meeting |  | [Agenda](2026/2026-05-06%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2026-02-04 | Open Space Committee Meeting |  | [Agenda](2026/2026-02-04%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2026-08-05 | Open Space Committee Meeting |  | [Minutes](2026/2026-08-05%20Open%20Space%20Committee%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-08-05%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2026-05-06 | Open Space Committee Meeting |  | [Minutes](2026/2026-05-06%20Open%20Space%20Committee%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-05-06%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2026-02-04 | Open Space Committee Meeting |  | [Minutes](2026/2026-02-04%20Open%20Space%20Committee%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-02-04%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2025-08-06 | Open Space Committee Meeting |  | [Minutes](2025/2025-08-06%20Open%20Space%20Committee%20Meeting%20-%20Minutes.md) · [Agenda](2025/2025-08-06%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2025-03-12 | Open Space Committee Meeting |  | [Minutes](2025/2025-03-12%20Open%20Space%20Committee%20Meeting%20-%20Minutes.md) · [Agenda](2025/2025-03-12%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2025-01-08 | Open Space Committee Meeting |  | [Minutes](2025/2025-01-08%20Open%20Space%20Committee%20Meeting%20-%20Minutes.md) · [Agenda](2025/2025-01-08%20Open%20Space%20Committee%20Meeting%20-%20Agenda.md) |  |  |  |

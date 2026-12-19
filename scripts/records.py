@@ -32,6 +32,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -74,13 +75,14 @@ def download(url, dest):
     if dest.exists() and dest.stat().st_size > 0:
         return
     dest.parent.mkdir(parents=True, exist_ok=True)
+    url = urllib.parse.quote(url, safe=":/?=&%#+,")   # some sites post file names with spaces
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Old Bridge public records library)"})
     for wait in (0, 30, 120):
         time.sleep(wait)
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 data = r.read()
-            if not data.startswith(b"PK" if dest.suffix == ".docx" else b"%PDF"):
+            if not data.startswith({".docx": b"PK", ".doc": b"\xd0\xcf\x11\xe0"}.get(dest.suffix, b"%PDF")):
                 raise ValueError("not a Word file" if dest.suffix == ".docx" else "not a PDF")
             tmp = dest.with_suffix(".part")
             tmp.write_bytes(data)
@@ -128,34 +130,43 @@ def clean(t):
 
 
 def is_word(url):
-    return url.split("?")[0].lower().endswith(".docx")
+    return url.split("?")[0].lower().endswith((".docx", ".doc"))
+
+
+def file_ext(url):
+    return url.split("?")[0].rsplit(".", 1)[-1].lower() if is_word(url) else "pdf"
 
 
 def write_md(row, texts, ocr):
     board, date, title, url = row["board"], row["date"], row["title"], row["url"]
     out = LIB / folder(board) / date[:4] / f"{date} {title}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
-    bname = BOARDS.get(board, {}).get("name", board.replace("-", " ").title())
+    bname = BOARDS.get(board, {}).get("name") or OTHER_NAMES.get(board, board.replace("-", " ").title())
     kind, doc = title.rsplit(" - ", 1)
     lines = [f"# {bname}: {doc}, {kind} of {date}", ""]
+    site, whose = SITES.get(board, ("oldbridge.com", "the township's"))
     if is_word(url):
-        lines += [f"- **Official document:** [Word file on oldbridge.com]({url})",
+        lines += [f"- **Official document:** [Word file on {site}]({url})",
                   "- **Text:** copied from the Word file.",
-                  "- This is the township's record, converted to text unchanged.", "", clean(texts[0]), ""]
+                  f"- This is {whose} record, converted to text unchanged.", "", clean(texts[0]), ""]
         out.write_text("\n".join(lines), encoding="utf-8")
         return out
-    lines.append(f"- **Official document:** [PDF on oldbridge.com]({url}) ({len(texts)} pages)")
+    paged = "Documents.aspx" not in url      # a few sites hand out files only from a list page
+    lines.append(f"- **Official document:** [PDF on {site}]({url}) ({len(texts)} pages)"
+                 + ("" if paged else ": open the list page and pick this meeting's file"))
     if ocr:
         n = "all" if len(ocr) == len(texts) else f"{len(ocr)} of {len(texts)}"
         lines.append(f"- **Text:** {n} pages are scans, read by the Mac's text recognition. "
                      "Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.")
     else:
         lines.append("- **Text:** copied from the PDF's own text layer.")
-    lines.append("- This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.")
+    lines.append(f"- This is {whose} record, converted to text unchanged."
+                 + (" Each page heading links to that page of the PDF." if paged else ""))
     lines.append("")
     for i, t in enumerate(texts, 1):
         tag = " (text recognition)" if i in ocr else ""
-        lines += [f"## [Page {i}]({url}#page={i}){tag}", "", clean(t) or "*(blank page)*", ""]
+        head = f"[Page {i}]({url}#page={i})" if paged else f"Page {i}"
+        lines += [f"## {head}{tag}", "", clean(t) or "*(blank page)*", ""]
     out.write_text("\n".join(lines), encoding="utf-8")
     return out
 
@@ -168,7 +179,7 @@ def cmd_add(manifest):
         if " - " not in title:
             print(f"[{n}/{len(rows)}] SKIPPED {date} {title}: title must be '<Meeting type> - <Document>'", flush=True)
             continue
-        pdf = PDF / folder(board) / date[:4] / f"{date} {title}.{'docx' if is_word(url) else 'pdf'}"
+        pdf = PDF / folder(board) / date[:4] / f"{date} {title}.{file_ext(url)}"
         try:
             download(url, pdf)
             texts, ocr = ([read_docx(pdf)], []) if is_word(url) else read_pdf(pdf)
@@ -216,13 +227,26 @@ def cmd_index():
 
 
 INVENTORY = ROOT / "config" / "records-inventory.csv"
+# Where boards outside the township government post their records: (site, whose record)
+SITES = {"board-of-education": ("the school district's website", "the Board of Education's"),
+         "municipal-utilities-authority": ("obmua.com", "the MUA's"),
+         "fire-district-2": ("Fire District 2's website", "Fire District 2's"),
+         "fire-district-3": ("obfd3.com", "Fire District 3's")}
+OTHER_NAMES = {"fire-district-2": "Old Bridge Fire District 2",
+               "board-of-education": "Old Bridge Board of Education",
+               "municipal-utilities-authority": "Old Bridge Municipal Utilities Authority",
+               "fire-district-3": "Old Bridge Fire District 3"}
 # Documents the township named with the wrong date: the right date (read from the document), or "skip"
 # for a second copy of a document already in the library.
 RECORD_DATES = ROOT / "config" / "records-dates.tsv"
 BOARD_KEYS = {"Council": "council", "Planning Board": "planning-board", "Zoning Board of Adjustment": "zoning-board",
-              "Library Board": "library-board"}
+              "Library Board": "library-board", "Board of Education": "board-of-education",
+              "Municipal Utilities Authority": "municipal-utilities-authority", "Fire District 3": "fire-district-3",
+              "Fire District 2": "fire-district-2"}
 MEETING = {"council": "Council Meeting", "planning-board": "Planning Board Meeting",
-           "zoning-board": "Zoning Board Meeting"}
+           "zoning-board": "Zoning Board Meeting", "board-of-education": "Board of Education Meeting",
+           "municipal-utilities-authority": "MUA Meeting", "fire-district-3": "Fire District 3 Meeting",
+           "fire-district-2": "Fire District 2 Meeting"}
 MONTH = {m[:3].lower(): i for i, m in enumerate(
     "January February March April May June July August September October November December".split(), 1)}
 # document type from the township's folder name (or the file name); order = priority
@@ -255,7 +279,7 @@ def doc_date(name, year):
 def meeting_kind(board, name):
     base = MEETING.get(board, board.replace("-", " ").title() + " Meeting")
     low = name.lower()
-    if "reorg" in low:
+    if "reorg" in low or re.search(r"\borg(aniz\w*)?\b", low):
         return "Reorganization Meeting" if board == "council" else base.replace(" Meeting", " Reorganization Meeting")
     if "budget" in low and board == "council":
         return "Budget Subcommittee"
@@ -263,6 +287,8 @@ def meeting_kind(board, name):
         return base.replace(" Meeting", " Workshop")
     if "special" in low:
         return "Special " + base
+    if board == "board-of-education" and re.search(r"agenda session|action agenda|action items", low):
+        return base.replace(" Meeting", " Agenda Session")
     return base
 
 
@@ -284,7 +310,7 @@ def cmd_plan(from_year, out):
         year = int(m.group(1)) if m else 0
         if year < from_year or norm(r["url"]) in cat:
             continue
-        if r["type"].lower() not in ("pdf", "docx"):
+        if r["type"].lower() not in ("pdf", "docx", "doc"):
             unread.append((r, "not a PDF or Word file"))
             continue
         where = r["folder_path"].split(" / ")[-1] + " " + r["name"]

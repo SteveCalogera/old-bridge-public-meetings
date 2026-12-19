@@ -1,6 +1,6 @@
 # Township Council
 
-145 meetings, 2020-01-01 to 2026-12-15: 134 with a video transcript, 133 with official minutes.
+145 meetings, 2020-01-01 to 2026-12-15: 134 with a video transcript, 134 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -10,10 +10,10 @@ See also: [every recorded vote](votes.md).
 
 | Date | Meeting | Transcript | Official records | Length | Public speakers | Video |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | Council Meeting | [Transcript](2026/2026-12-15%20Council%20Meeting%20-%20Transcript.md) |  | 1 h 34 min | 8 | [YouTube](https://www.youtube.com/watch?v=1gzOpfB0ibE) |
+| 2026-12-15 | Council Meeting | [Transcript](2026/2026-12-15%20Council%20Meeting%20-%20Transcript.md) | [Agenda](2026/2026-12-15%20Council%20Meeting%20-%20Agenda.md) | 1 h 34 min | 8 | [YouTube](https://www.youtube.com/watch?v=1gzOpfB0ibE) |
 | 2026-12-01 | Council Meeting | [Transcript](2026/2026-12-01%20Council%20Meeting%20-%20Transcript.md) |  | 2 h 50 min | 18 | [YouTube](https://www.youtube.com/watch?v=TKSYmgzY7I4) |
 | 2026-11-10 | Council Meeting | [Transcript](2026/2026-11-10%20Council%20Meeting%20-%20Transcript.md) | [Agenda](2026/2026-11-10%20Council%20Meeting%20-%20Agenda.md) | 1 h 12 min | 12 | [YouTube](https://www.youtube.com/watch?v=zYWA-EnPLYc) |
-| 2026-10-20 | Council Meeting | [Transcript](2026/2026-10-20%20Council%20Meeting%20-%20Transcript.md) | [Agenda](2026/2026-10-20%20Council%20Meeting%20-%20Agenda.md) | 1 h 24 min | 8 | [YouTube](https://www.youtube.com/watch?v=kikmgNeq8tw) |
+| 2026-10-20 | Council Meeting | [Transcript](2026/2026-10-20%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2026/2026-10-20%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-10-20%20Council%20Meeting%20-%20Agenda.md) | 1 h 24 min | 8 | [YouTube](https://www.youtube.com/watch?v=kikmgNeq8tw) |
 | 2026-10-06 | Council Meeting | [Transcript](2026/2026-10-06%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2026/2026-10-06%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-10-06%20Council%20Meeting%20-%20Agenda.md) | 3 h 19 min | 14 | [YouTube](https://www.youtube.com/watch?v=pS1jJjgtMfQ) |
 | 2026-09-15 | Council Meeting | [Transcript](2026/2026-09-15%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2026/2026-09-15%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-09-15%20Council%20Meeting%20-%20Agenda.md) | 2 h 14 min | 5 | [YouTube](https://www.youtube.com/watch?v=lhDp41pL1jQ) |
 | 2026-08-18 | Council Meeting | [Transcript](2026/2026-08-18%20Council%20Meeting%20-%20Transcript.md) | [Minutes](2026/2026-08-18%20Council%20Meeting%20-%20Minutes.md) · [Agenda](2026/2026-08-18%20Council%20Meeting%20-%20Agenda.md) | 3 h 26 min | 14 | [YouTube](https://www.youtube.com/watch?v=WLcqxpw7RME) |

@@ -151,11 +151,17 @@ def doc_order(name):
     return (DOC_ORDER.index(name) if name in DOC_ORDER else len(DOC_ORDER), name)
 
 
+# Public bodies outside the township government (their own boards, budgets and websites)
+OTHER_NAMES = {"board-of-education": "Board of Education", "municipal-utilities-authority": "Municipal Utilities Authority",
+               "fire-district-2": "Fire District 2", "fire-district-3": "Fire District 3"}
+
+
 def board_list():
     boards = {k: v for k, v in json.loads(BOARDS.read_text(encoding="utf-8")).items() if not k.startswith("_")}
     for d in sorted(LIB.iterdir()) if LIB.exists() else []:   # boards with records but no videos yet
         if d.is_dir() and d.name not in {b["folder"] for b in boards.values()}:
-            boards[d.name] = {"folder": d.name, "name": d.name.replace("-", " ").title(), "extras": []}
+            boards[d.name] = {"folder": d.name, "name": OTHER_NAMES.get(d.name, d.name.replace("-", " ").title()),
+                              "extras": []}
     return boards
 
 
@@ -271,11 +277,14 @@ def main():
                  f"{n_tr} with a video transcript, {n_min} with official minutes.", "",
                  "- **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. "
                  "A research draft: check quotes against the video.",
-                 "- **Minutes, agendas and other records:** the township's own documents, converted to text. "
+                 ("- **Minutes, agendas and other records:** this body's own documents, copied from its website and "
+                  "converted to text. It is a separate public body, not part of the township government. "
+                  if board["folder"] in OTHER_NAMES else
+                  "- **Minutes, agendas and other records:** the township's own documents, converted to text. ") +
                  "They are the official record. Scanned pages were read by text recognition, so check names and numbers "
                  "against the linked PDF page.",
-                 "- A blank cell means that record isn't in the library: no video was posted, or the township hasn't "
-                 "published the document (yet).", ""]
+                 "- A blank cell means that record isn't in the library: no video was posted, or the "
+                 + ("body" if board["folder"] in OTHER_NAMES else "township") + " hasn't published the document (yet).", ""]
         see = []
         if (bdir / "votes.md").exists():
             see.append("[every recorded vote](votes.md)")
