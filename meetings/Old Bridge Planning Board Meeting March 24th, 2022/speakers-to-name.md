@@ -15,7 +15,7 @@ Then run `./transcribe.sh --rename "meetings/Old Bridge Planning Board Meeting M
 - just before, Speaker 2: "…Thank you, Hamacho. Thank you, Meg."
   - **[00:33:39]** "So, board members, you may recall, I was in front of you in November last year when this was at an infancy stage, a preliminary concept, and we came and presented. And I explained to you the project, and then I had promised that once we work closely on the plans And once it's in the final stage, the"
 
-## Speaker 14: Mr. Kirshner (developer representative)
+## Speaker 14: Efrem Gerszberg (applicant)
 7.2 min of speech, 12 paragraphs, first at 00:40:39. Name source: names.json.
 
 - just before, Speaker 2: "… course, but maybe the mini golf and the driving range, may bring in some cars, but I don't know the statistics of that."

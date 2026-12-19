@@ -44,6 +44,8 @@ Council President Sohor asked if anyone from the public or council wished to be 
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 Performance Guarantee Release CS Energy - 1 Global Access Road - Block 4185 Lots 25.11 CLK
 And 26 Application #40-2022P
@@ -281,6 +283,7 @@ $98,980.50 (Capital) pursuant to the April 3, 2024, written estimate #10464 subm
 Hoffman Services Inc.
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #3068 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3.  The Mayor and Township Clerk or other appropriate Township official are hereby
 authorized to sign the contract documents necessary to effectuate the award of this
 contract. The Township Attorney shall review any and all contractual documents
@@ -288,6 +291,7 @@ prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
 A.  To the extent required, execution of a contract approved by the Director of Law
 which is signed by the Mayor and Township Clerk or other appropriate Township
+official.
 B.  Issuance of a certificate of Availability of Funds as aforesaid.
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
@@ -402,6 +406,7 @@ WHEREAS, on April 10, 2024, during the upgrade of handicap ramps at Crabtree Roa
 Brentwood Road it was discovered that the storm drain had failed and needed replacement; and
 WHEREAS, Engineering requested quotes from the two contractors of which Crossroads paving
 came in with a lower unit cost; and
+WHEREAS, Township Engineer, Nicole S. Shapiro, P.E., P.P., C.M.E., by way of memo dated
 thereby increasing the amount of the original contract by approximately 6.31% for a total contract amount
 of $334,304.50; and
 WHEREAS, Change Order #1 reflects adjustments to actual contract items based on
@@ -501,8 +506,12 @@ WHEREAS, the Tax Collector wishes to amend numbers on Resolution#24-122 to refle
 corrected amounts; and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
+Corrected
+Billing to be
+Previous Amount  Cancelled
 16003
 $ 6,905.59
+Robert Diaz
 $ 2,148.69
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-149
@@ -514,6 +523,7 @@ as of the date of same, and
 WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge that the
 Tax Collector is hereby authorized to cancel taxes as detailed below:
+Billing to be  Refund
 Combined Council Meeting May 14, 2024  Page 8 of 14
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f749127b-2cb9-4454-bd28-f8e4ff72bb85/May_14_2024_Minutes.pdf?disposition=inline#page=9) (text recognition)

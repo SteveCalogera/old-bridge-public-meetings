@@ -84,6 +84,7 @@ against the Township evidenced by the bill listing as approved by the Business A
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
 Accounts Payable  $ 23,473,652.31
+BUDGET ITEMS
 Budget Introduction
 Business Administrator, Anahita Feltz presented this year's Township budget, highlighting challenges like
 rising health benefits, pension costs, and a new recycling contract. She emphasized efforts to control
@@ -100,8 +101,10 @@ and other state mandates, and thanked all department heads for their diligent wo
 On a motion by Councilman DePalma, seconded by Councilman Accettulli, with everyone present
 in favor, Resolution No. 25-81, entitled "Introduction Of Budget Municipal Budget Notice - Calendar
 Year 2025", was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Absent from Dias: None
 Hearing to be held on April 8, 2025
 TOWNSHIP OF OLD BRIDGE
@@ -178,6 +181,7 @@ was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Public Hearing Set For March 11, 2025
 TOWNSHIP OF OLD BRIDGE
@@ -223,6 +227,7 @@ with everyone present in favor, Ordinance No. 25-08, entitled 'Bond Ordinance Pr
 Appropriation Of $75,000.00 For Various Area Improvements By The Township of Old Bridge,
 County of Middlesex and Authorizing The Issuance of $71,200.00 Bonds Or Notes Of The Township
 For Financing Part Of The Appropriationi was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -302,7 +307,7 @@ The Improvement described in Section 3 of this Bond Ordinance is not a current
 expense and is a capital improvement or property that the Township may lawfully
 make or acquire as general improvements, and no part of the cost thereof has been
 or shall be specially assessed on property specially benefited thereby.
-The period of usefulness of the Improvement, within the limitations of the Local Bond
+(b)  The period of usefulness of the Improvement, within the limitations of the Local Bond
 Law, taking into consideration the respective amounts of all obligations authorized for
 such purpose, according to the reasonable life thereof computed from the date of the
 Bonds authorized by this Bond Ordinance, is 15 years.
@@ -346,7 +351,7 @@ SECTION 10:
 This Bond Ordinance constitutes a declaration of official intent under Treasury Regulation Section
 1.150-2. The Township reasonably expects to pay expenditures with respect to the Improvement prior to
 the date that Township incurs debt obligations under this Bond Ordinance. The Township reasonably
-Combined Council Meeting February 25, 2025
+Combined Council Meeting February 25, 2025  Page 5 of 17
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5759683a-d575-4254-a047-d8be69881702/Council_Meeting_Minutes_February_25_2025.pdf?disposition=inline#page=6) (text recognition)
 
@@ -402,8 +407,8 @@ the period of usefulness of each improvement are as follows:
 Appropriation and  Estimated
 Estimated Cost and  Maximum
 including Section 20  Amount of  Average Period
-Purpose  Bonds or Notes  of Usefulness
-Installation  of  curb  10 years
+Purpose  Cost  Bonds or Notes  of Usefulness
+Installation  of  curb  $365,000/  $346,700  10 years
 improvements along the following  Including
 roads, including but not limited to  $15,000
 Sioux Street, Twain Avenue and  section 20
@@ -525,6 +530,7 @@ TOTAL  $6,105,000  $5,086,600
 The estimated maximum amount of Bonds or Notes to be issued for the purpose of
 financing a portion of the cost of the Improvement is $5,086,600.
 The estimated cost of the Improvement is $6,105,000 which amount represents the
+initial appropriation made by the Township.
 All Bond Anticipation Notes issued hereunder shall mature at such times as may be determined by
 the municipal finance officer of the Township (the "Director of Finance"); provided that no Note shall mature
 later than one year from its date. The Notes shall bear interest at such rate or rates and be in such form
@@ -562,9 +568,11 @@ Department of Community Affairs, State of New Jersey. Such statement shows that 
 gross debt of the Township, as defined in the Local Bond Law, is increased by the
 authorization of the Bonds and Notes provided in this Bond Ordinance by $5,086,600 and
 the obligations authorized herein will be within all debt limitations prescribed by the Local
-An aggregate amount not exceeding $70,000 for items of expense listed in and permitted
+Bond Law.
+(d)  An aggregate amount not exceeding $70,000 for items of expense listed in and permitted
 under Section 20 of the Local Bond Law is included in the estimated cost of the
 Improvements, as indicated herein.
+SECTION 7:
 Any funds or grant monies received for the purpose described in Section 3 of this Ordinance shall
 be used for financing said Improvement by application thereof either to direct payment of the cost of said
 Combined Council Meeting February 25, 2025  Page 8 of 17
@@ -611,6 +619,7 @@ Bridge, County Of Middlesex, State Of New Jersey Amending Chapter 5, Article XIl
 Extra-Duty Assignmentsi, was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Public Hearing Set For March 11, 2025.
@@ -763,7 +772,7 @@ The award of the contract is contingent upon the issuance of Certification
 of Availability of Funds #3155 certifying the existence of sufficient
 appropriation to fund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract
-documents necessary to effectuate the award of this contract
+documents necessary to effectuate the award of this contract  The
 Township Attorney shall prepare and review any and all contractual
 documents prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
@@ -873,6 +882,7 @@ RESOLUTION APPROVING CY2024 RESERVE BUDGET TRANSFER IN THE AMOUNT OF
 $40,000.00 IN THE CURRENT FUND PERMITTED DURING THE FIRST THREE MONTHS
 OF THE YEAR
 Be it Resolved, by the Township Council of the Township of Old Bridge, County of Middlesex,
+New Jersey, that:
 WHEREAS, it has become necessary to expend for various purposes which are specified in the
 budget, an amount in excess of the respective sums appropriated therefore, and
 WHEREAS, there is an excess in certain other appropriations which are specified in the budget which
@@ -1105,12 +1115,15 @@ BE IT FURTHER RESOLVED that the Mayor and Municipal Clerk are hereby authorized 
 the Memorandum of Agreement on behalf of the Township of Old Bridge, and they shall be further
 authorized to execute the finally drafted successor collectively negotiated agreement encompassing the
 terms of the MOA, subject to final review and approval by Special Labor Counsel and the Township
+Attorney.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
 with everyone present in favor, Resolution No. 25-92 entitled, "Resolution Approving And Ratifying
 Memorandum Of Agreement By And Between The Township Of Old Bridge And Old Bridge Superior
 Officers Association PBA Local No. 127A Sergeants/Lieutenants", was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-92

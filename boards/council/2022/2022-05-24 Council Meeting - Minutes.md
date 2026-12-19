@@ -24,6 +24,7 @@ APPOINTMENTS
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Walker, with everyone
 present in favor, the appointing of Marian Sweet to the Ethics Board was approved.
 Ayes: Council Persons DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council President
+Sohor
 Nays: Council Persons Desai and Murphy
 Abstentions: Council Person DeCaro
 Absent from Dias:
@@ -32,10 +33,10 @@ RESOLUTION NO 22-131
 RESOLUTION APPOINTING MEMBERS TO THE ETHICAL STANDARDS BOARD
 WHEREAS, the following members are being appointed to the Ethical Standards Board
 Unexpire  Appointed
-Board  Term  Appt  Expiration  Position
+Board  Term  Appt  Expiration  Position  Name
 Term
 Ethical  Township  MaryAnne
-Standards  5 Year  5/24/2022 12/31/2026
+Standards  5 Year  5/24/2022 12/31/2026  Board
 Board  Member  Council  Sweet
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be and are
 hereby made and the composition of the board is as follows:
@@ -67,6 +68,7 @@ Standards  5 Year  Board  Township  Mary Ann
 5/24/2022 12/31/2026
 Member  Council  Sweet
 Board
+Bill List
 On a motion by Council Person Paskitti seconded by Council Person DePalma, with everyone present in
 favor in the amount of $20,875,573.98 was approved
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
@@ -172,6 +174,7 @@ include one new residential handicapped parking space set forth herein below.
 SECTION 2: 10-19.7b HANDICAPPED PARKING DESIGNATIONS
 Section 10-19.7b entitled " Handicapped parking on street for private residences is
 hereby amended by the addition of one new residential parking space as follows
+Name of Street  Location
 229 Hillcrest Avenue  Lawrence Harbor, NJ
 SECTION 3: INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this
@@ -198,8 +201,10 @@ DISCUSSION ORDINANCE(S)
 On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-Belli on the number
 of Police Sergeants from 16 Sergeants to 17 Sergeants.
 Acting Chief, Scott Gumprecht, Mayor Owen Henry and Business Administrator Himanshu Shah approached the
+dais.
 A discussion ensued regarding the revision of the table of organization in the police department.
 Mayor Owen Henry stated that the police department and administration would like Council to consider
+changing the number of sergeants from 16 to 17
 Acting Chief Gumprecht stated that they are looking to assign the 17th Sergeant to assist in the patrol bureau
 and in the Internal Affairs Unit. This position will help to identify, address investigations, dispatching and assist
 the Captain with OPRA Request.
@@ -209,6 +214,7 @@ multiple job functions
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/e49e558c-8c92-43d2-a0c3-d55483c9dd62/Minutes_May_24__2022.pdf?disposition=inline#page=4) (text recognition)
 
 May 24, 2022, Council Combined Meeting  Page 4 of 15
+DISCUSSION
 On a motion by Council Person Walker seconded by Council Person Paskitti, on Open Space Tax vs
 Smart Growth-Council Person Dr. Anita Greenberg-Belli.
 Council Person Dr. Anita Greenberg-Belli talked about the commitment that she and Council Person Walker
@@ -229,19 +235,23 @@ contributions and the importance of smart growth in the Township.
 Council Person DeCaro agreed with trying to maintain open space and likes the idea of smart growth. Counci
 Person DeCaro continued to state that this was a concept that needs to go forward especially if it remains in Olo
 Council Person Murphy thinks that all open space should be paid for by the developer and wanted to know if it
+was legal.
 Township Attorney Mark Roselli stated to Council Person Murphy that you cannot but demands on developers
 to pay into open space.
 Council Person Murphy stated that he is a big advocate of open space and that the concept of open space
 needs to be expressed to the taxpayers of Old Bridge.
 Council Person DePalma is in favor of having this item as a ballot question in the general election in November
+of this year.
 Council Person Paskitti stated that he supports the open space tax idea and to allow the residents to decide IF
 THE Open Space tax is something the want to support. Mr. Paskitti also had a question for Himanshu,
 Township Administrator regarding the County coming in and taken the Open Space Fund.
 Himanshu Shah, Township Administrator stated to Council Person Paskitti no, the open space tax could not be
 reallocated by anybody if it was passed through referendum. Council Person Paskitti asked the Township
 Attorney, Mark Roselli, how lands for purchase would be selected if the referendum passed at the next General
+Election.
 Mark Roselli, Township Attorney stated the Open Space Advisory Committee acts as the identifier of properties
 that you may be acquired. Their recommendation is provided to the Township Council, who makes the ultimate
+decision.
 Council President Sohor closed by saying she is very excited about this initiative and thinks that the entire town
 can get behind this initiative. She further stated that this will give the Township council and the residents of Old
 Bridge focus on what the future of the town should be which is the preservation of open space.
@@ -357,6 +367,7 @@ CME Associates  $78,828.00
 Alaimo Group  DECLINED
 WHEREAS, French & Parrello Associates located at 1800 NJ-34, Suite 101, Wall Township, New Jersey
 07719 is a licensed New Jersey engineering firm which is recognized as capable and available to undertake such
+work; and
 WHEREAS, Nicole S. Shapiro, P.E., P.P., C.M.E., Township Engineer by Memorandum dated May 16,
 2022, has recommended that the Township Council award a contract to French & Parrello Associates for
 inspection services for the 2022 Annual Road Resurfacing Project; and
@@ -406,6 +417,7 @@ WHEREAS, said Director may also approve the insertion of an item of appropriatio
 amount; and
 WHEREAS, the Township of Old Bridge received $8,750.00 for the Click It or Ticket 2022 Seat Belt
 Mobilization Grant and wishes to amend its CY 2022 Budget to include this additional amount as a revenue.
+NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the following insertion of an item
 of revenue in the budget of the year CY 2022:
 Click It or Ticket 2022 Seat Belt Mobilization
@@ -604,8 +616,8 @@ Formal execution of a contract prepared by the Director of Law that is signed by
 the Contractor and the Mayor and Township Clerk.
 Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
-Compliance by the Vendor with filing of Affirmative Action
-or AA201, or otherwise complying with Affirmative
+Compliance by the Vendor with filing of Affirmative Action  Form AA302
+or AA201, or otherwise complying with Affirmative  Action  employee
 information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Walker with everyone
@@ -654,7 +666,11 @@ No Report
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Desai, seconded by Council Person Murphy, with everyone present in
 favor, the report of the administrator was accepted
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Walker and Council
+President Sohor
+Nays:
+Abstentions:
 Absent from Dias: Paskitti
 Himanshu Shah, Township Administrator stated that he wanted to update Council on the share service agreement
 with the Board of Education and the use of the garage facility. Once everything is finalized with the agreement it
@@ -706,9 +722,11 @@ you have any questions please contact the Parks and Recreation office at 732-721
 9. POLICE
 The Mayor would like to announce the swearing in of three new Police Officers: Louis Spina, Douglas Rhoades
 and Michael Bucci. The officers were sworn in on May 11"h, 2022.
+PUBLIC COMMENT
 Phillip McGovern, 201 Yorkshire Court, recently started going back to the Old Bridge Senior Center where there
 is much to do there. What really impressed Mr. Fischer was how the staff cared about the seniors. The staff went
 out of their way to assist the seniors. They were competent, caring and compassionate and he just wanted to
+publicly thank them.
 Nina Jochnowitz, 203 West Greystone Road, spoke about the Power Plant that will be going up in Keasby, New
 Jersey which is in Woodbridge, New Jersey. Ms. Jochnowitz stated it is very close to Old Bridge and would like
 for the Council Member to consider opposing the power plant.
@@ -820,6 +838,7 @@ Middlesex, State of New Jersey that it does hereby ratify and approve of the Mem
 attached hereto.
 On a motion by Council Person Desai, seconded by Council Person Paskitti, with everyone present in
 favor, the following ordinance was introduced on first reading and approved
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Walker and Council
 President Sohor
 Nays:
@@ -946,6 +965,7 @@ Right, and the Board entered into an Agreement of Sale wherein the Board agreed 
 and convey all of its rights, title, and interest in and to Lot 4.11 in Block 7000 and (2) release all of its rights, title,
 and interest in and to the Jake Brown Road Reversionary Parcel, including the Board's right to develop the Jake
 Brown Road Reversionary Parcel as a school site, to the Redeveloper, or its affiliate, for the price of
+$10,000,000.00; and
 WHEREAS, section 2.9 of the Redevelopment Agreement includes a provision whereby the Old Bridge
 Redevelopment Agency agreed to work with the Township, such that the Township would take such appropriate
 municipal action necessary to convey the Jake Brown Road Reversionary Parcel to the Entity for the price of

@@ -95,6 +95,9 @@ Abstentions: Council Person Garcia for June 14, 2022, meeting
 Absent from Dias: Council Person Paskitti
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-178
+RESOLUTION OF THE TOWNSHIP OF OLD BRIDGE, COUNTY OF MIDDLESEX, STATE OF NEW JERSEY,
+APPROVING THE COUNCIL COMBINED MEETING MINUTES OF APRIL 26, 2022, MAY 10, 2022 MAY 24,
+2022 JUNE 14, 2022 AND EXECUTIVE MEETING MINUTES OF MAY 24, 2022 AND JUNE 14, 2022
 BE IT RESOLVED that the following minutes be hereby accepted approved and filed:
 Council Combined Meeting Minutes of April 26, 2022, May 10, 2022, May 24, 2022, June 14, 2022
 and Executive Meeting Minutes of May 24, 2022, June 14, 2022
@@ -129,6 +132,7 @@ additional Sergeant increased supervision due to increased obligations with the 
 regarding body cameras and the ability to review those tapes and to have a sergeant be able to move
 around the Police Department. Lastly, there is a need for additional supervision.
 Public Comment: seeing no hands the public portion was closed.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays:
@@ -183,10 +187,12 @@ the Council shall have also adopted a resolution declaring an emergency and at l
 members of the council vote in favor of such resolution.
 On a motion by Council Person Walker seconded by Council Person Piskatti, with everyone present in
 favor, the Ordinance adopting the redevelopment plan for Global Landfill and adjacent properties was
+approved.
 Veena Sawant, Township Planner stated that two weeks back she made a presentation for the Global
 landfill site, and it went back to the planning board for consistency review to see if the plan is consistent
 with the Master Plan. There was a passed resolution deeming it to be consistent with the Master Plan
 Public Comment: seeing no hands the public portion was closed.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays:
@@ -236,6 +242,7 @@ WHEREAS, the Planning Board reviewed the Study and heard testimony and considere
 and determined that the Global Landfill Study Area consists of six (6) parcels, Block 4185, Lots 12.11, 12.12
 25.11, 26, 28.11 and 28.12 on the tax map of the Township of Old Bridge; is approximately 129.6+/- acres; is
 located in the ER, Environmental Recreational Zone; and meets the statutory criteria to be in need of
+redevelopment; and
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c486d1b0-6e3f-4509-918d-4a38171b82c5/Minutes__July_12__2022.pdf?disposition=inline#page=5) (text recognition)
 
@@ -253,6 +260,7 @@ WHEREAS, the Township Council accepted the Planning Board's findings and recomme
 Resolution adopted May 10, 2022, designated the Global Landfill Study Area, inclusive of all streets and "paper"
 streets, private drives and rights-of-way constitute as a non-condemnation area in need of redevelopment based
 on the criteria of the Local Redevelopment and Housing Law, pursuant to N.J.S.A.40A:12A-5 (hereinafter the
+Redevelopment Area"); and
 WHEREAS, in accordance with the Redevelopment Law and pursuant to the Council's request, the Township
 Planner Veena M. Sawant, PP, AICP, prepared a redevelopment plan for the Redevelopment Area entitled
 "Redevelopment Plan - Global Landfill and Adjacent Properties" dated June 14, 2022, which provides for the
@@ -289,6 +297,7 @@ A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall tak
 following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal
 Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or (2) on the tenth day following
 presentment to the Mayor of the Ordinance pursuant to N.J.S.A. 40:69A-41 applicable when the Mayor has failed
+to return the Ordinance; whichever occurs first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at N.J.S.A. 40:69A-41), this Ordinance shall become
 effective upon the Township Council's vote to override the Mayor's veto.
 C. Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty (20) days
@@ -333,6 +342,7 @@ Kathryn Hutchinson, Township Clerk stated that the Public Hearing is set for Aug
 COUNCIL COMMENT
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
+Nays:
 Abstentions:
 Absent from Dias:
 TOWNSHIP OF OLD BRIDGE
@@ -471,6 +481,7 @@ Elevation of flooding having a 1% annual chance of being equaled or exceeded in 
 referred to as the Base Flood Elevation.
 500 YEAR FLOOD ELEVATION
 Elevation of flooding having a 0.2% annual chance of being equaled or exceeded in a given year.
+A ZONES
 Areas of 'Special Flood Hazard in which the elevation of the surface water resulting from a flood that has a 1%
 annual chance of equaling or exceeding the Base Flood Elevation (BFE) in any given year shown on the Flood
 Insurance Rate Map (FIRM) zones A, AE, AH, A1-A30, AR, AR/A, AR/AE, AR/A1- А30, AR/AH, and AR/AO
@@ -570,12 +581,14 @@ COASTAL HIGH HAZARD AREA
 An area of special flood hazard inclusive of the V Zone extending from offshore to the inland limit of a primary
 frontal dune along an open coast and any other area subject to high velocity wave action from storms or seismic
 sources.
+CONDITIONAL LETTER OF MAP REVISION
 A Conditional Letter of Map Revision (CLOMR) is FEMA's comment on a proposed project that would, upon
 construction, affect the hydrologic or hydraulic characteristics of a flooding source and thus result in the
 modification of the existing regulatory floodway, the effective Base Flood Elevations (BFEs), or the Special Flood
 Hazard Area (SFHA). The letter does not revise an effective NFIP map, it indicates whether the project, if built as
 proposed, would be recognized by FEMA. FEMA charges a fee for processing a CLOMR to recover the costs
 associated with the review that is described in the Letter of Map Change (LOMC) process. Building permits cannot
+be issued based on a CLOMR, because a CLOMR does not change the NFIP map.
 A Conditional Letter of Map Revision - Fill (CLOMR-F) is FEMA's comment on a proposed project involving the
 placement of fill outside of the regulatory floodway that would, upon construction, affect the hydrologic or hydraulic
 characteristics of a flooding source and thus result in the modification of the existing regulatory floodway, the
@@ -592,6 +605,7 @@ police station, fire station, emergency response center, or public shelter; or
 B. It serves large numbers of people who may be unable to leave the facility through their own efforts, thereby
 hindering or preventing safe evacuation of the building during a flood event, such as a school, college,
 dormitory, jail or detention facility, day care center, assisted living facility, or nursing home.
+DEEP FOUNDATIONS
 Per ASCE 24, deep foundations refer to those foundations constructed on erodible soils in Coastal High Hazard
 and Coastal A Zones which are founded on piles, drilled shafts, caissons, or other types of deep foundations and
 are designed to resist erosion and scour and support lateral and vertical loads as described in ASCE 7.
@@ -659,8 +673,10 @@ Zoning ordinances, subdivision regulations, building codes, health regulations, 
 as a floodplain ordinance, grading ordinance and erosion control ordinance) and other applications of police
 power. The term describes such state or local regulations, in any combination thereof, which provide standards
 for the purpose of flood damage prevention and reduction.
+FLOODPROOFING
 Any combination of structural and nonstructural additions, changes, or adjustments to structures which reduce or
 eliminate flood damage to real estate or improved real property, water and sanitary facilities, structures, and their
+contents.
 FLOODPROOFING CERTIFICATE
 Certification by a licensed design professional that the design and methods of construction for floodproofing a
 non-residential structure are in accordance with accepted standards of practice to a proposed height above the
@@ -707,6 +723,7 @@ HISTORIC STRUCTURE
 Any structure that is:
 A. Listed individually in the National Register of Historic Places (a listing maintained by the Department of Interior)
 or preliminarily determined by the Secretary of the Interior as meeting the requirements for individual listing on the
+National Register;
 B. Certified or preliminarily determined by the Secretary of the Interior as contributing to the historical significance
 of a registered historic district or a district preliminarily determined by the Secretary to qualify as a registered
 historic district;
@@ -725,12 +742,15 @@ fill, structure and/or use was established
 Note: Substantially damaged properties and substantially improved properties that have not been elevated are
 not considered "lawfully existing" for the purposes of the NFIP.  This definition is included in this ordinance to
 clarify the applicability of any more stringent statewide floodplain management standards required under the
+FHACA.
+LETTER OF MAP AMENDMENT
 A Letter of Map Amendment (LOMA) is an official amendment, by letter, to an effective National Flood Insurance
 Program (NFIP) map that is requested through the Letter of Map Change (LOMC) process. A LOMA establishes
 a property's location in relation to the Special Flood Hazard Area (SFHA). LOMAs are usually issued because a
 property has been inadvertently mapped as being in the floodplain but is actually on natural high ground above
 the base flood elevation. Because a LOMA officially amends the effective NFIP map, it is a public record that the
 community must maintain. Any LOMA should be noted on the community's master flood map and filed by panel
+number in an accessible location.
 LETTER OF MAP CHANGE
 The Letter of Map Change (LOMC) process is a service provided by FEMA for a fee that allows the public to
 request a change in flood zone designation in an Area of Special Flood Hazard on a Flood Insurance Rate Map
@@ -856,6 +876,8 @@ chance of flooding in any given year, shown on the FIRM as Zone V, VE, V1-3-, A,
 area design flood for a particular water, as determined using the methods set forth in the New Jersey Flood Hazard
 Area Control Act in N.J.A.C. 7:13; (3) Riparian Buffers as determined in the New Jersey Flood Hazard Area Control
 Act in N.J.A.C. 7:13. Also referred to as the AREA OF SPECIAL FLOOD HAZARD
+START OF CONSTRUCTION
+The start of construction is as follows:
 A. For other than new construction or substantial improvements under the Coastal Barrier Resources Act
 (CBRA), this is the date the building permit was issued, provided the actual start of construction, repair,
 rehabilitation, addition, placement, or other improvement was within 180 days of the permit date. The actual
@@ -1059,6 +1081,7 @@ additional freeboard as required by ASCE 24; or
 2. A determination of the Flood Hazard Area Design Flood Elevation using Method 5 or Method 6 (as
 described in N.J.A.C. 7:13) plus one foot; of freeboard and any additional freeboard as required by ASCE
 24. Any determination using these methods must be sealed and submitted according to §198-6.2
+and§198-6.3.
 C. AO Zones - For Zone AO areas on the municipality's FIRM (or on preliminary flood elevation guidance from
 FEMA), the Local Design Flood Elevation is determined from the FIRM panel as the highest adjacent grade
 plus the depth number specified plus one foot of freeboard. If no depth number is specified, the Local Design
@@ -1085,6 +1108,7 @@ Floodplain Administrator shall have the authority to render interpretations of t
 intent and purpose of these regulations and to establish policies and procedures in order to clarify the application
 of its provisions. Such interpretations, policies and procedures shall be consistent with the intent and purpose of
 these regulations and the flood provisions of the building code and shall not have the effect of waiving specific
+requirements without the granting of a variance pursuant to Article VIll of these regulations.
 § 198-4.3. Coordination.
 The Floodplain Administrator shall coordinate with the Construction Official to administer and enforce the flood
 provisions of the Uniform Construction Code.
@@ -1147,6 +1171,7 @@ B. Determine the design flood elevation in accordance with accepted hydrologic a
 techniques. Such analyses shall be performed and sealed by a licensed professional engineer. Studies,
 analyses, and computations shall be submitted in sufficient detail to allow review and approval by the
 Floodplain Administrator. The accuracy of data submitted for such determination shall be the responsibility of
+the applicant.
 C. It shall be the responsibility of the Floodplain Administrator to verify that the applicant's proposed Best Available
 Flood Hazard Data Area and the Local Design Flood Elevation in any development permit accurately applies
 the best available flood hazard data and methodologies for determining flood hazard areas and design
@@ -1217,6 +1242,7 @@ Floodplain Administrator, in coordination with the Construction Official, shall:
 A. Estimate the market value or require the applicant to obtain a professional appraisal prepared by a qualified
 independent appraiser, of the market value of the building or structure before the start of construction of
 the proposed work; in the case of repair, the market value of the building or structure shall be the market
+value before the damage occurred and before any repairs are made.
 B. Determine and include the costs of all ordinary maintenance and minor work, as discussed in § 198-3.2,
 performed in the floodplain regulated by this ordinance in addition to the costs of those improvements
 regulated by the Construction Official in substantial damage and substantial improvement calculations
@@ -1231,6 +1257,7 @@ building code is required and notify the applicant when it is determined that wo
 substantial improvement or repair of substantial damage. The Floodplain Administrator shall also provide
 all letters documenting substantial damage and compliance with flood resistant construction requirements
 of the building code to the NJDEP Bureau of Flood Engineering.
+§ 198-4.15. Department Records.
 In addition to the requirements of the building code and these regulations, and regardless of any limitation on the
 period required for retention of public records, the Floodplain Administrator shall maintain and permanently keep
 and make available for public inspection all records that are necessary for the administration of these regulations
@@ -1392,6 +1419,7 @@ areas authorized by permit in accordance with the Uniform Construction Code, N.J
 A. Lowest floor elevation. Upon placement of the lowest floor, including the basement, and prior to further
 vertical construction, certification of the elevation required in § 198-15.2. shall be submitted to the Construction
 Official on an Elevation Certificate.
+B. Lowest horizontal structural member. In V zones and Coastal A zones, upon placement of the lowest floor
 198-15.2. shall be submitted to the Construction Official on an Elevation Certificate.
 C. Installation of attendant utilities (electrical, heating, ventilating, air-conditioning, and other service
 equipment) and sanitary facilities elevated as discussed in § 198-15.2
@@ -1506,11 +1534,14 @@ A. The flood hazard area, including floodways, coastal high hazard areas, and Co
 elevations, as appropriate, shall be delineated on tentative subdivision plats.
 B. Residential building lots shall be provided with adequate buildable area outside the floodway.
 C. The design criteria for utilities and facilities set forth in these regulations and appropriate codes shall be met.
+Article XI. Site Improvement
+§ 198-11.1. Encroachment in Floodways.
 Development, land disturbing activity, and encroachments in floodways shall not be authorized unless it has been
 demonstrated through hydrologic and hydraulic analyses required in accordance with § 198-6.3.A of these
 regulations, that the proposed encroachment will not result in any increase in the base flood level during
 occurrence of the base flood discharge. If § 198-6.3.A is satisfied, proposed elevation, addition, or reconstruction
 of a lawfully existing structure within a floodway shall also be in accordance with § 198-15.2. of this ordinance and
+the floodway requirements of N.J.A.C. 7:13.
 § 198-11.1.1. Prohibited in Floodways.
 The following are prohibited activities:
 A. The storage of unsecured materials is prohibited within a floodway pursuant to N.J.A.C. 7:13.
@@ -1624,7 +1655,7 @@ floodways.
 § 198-15.2. Requirements for Habitable Buildings and Structures
 A. Construction and Elevation in A Zones not including Coastal A Zones.
 (1) No portion of a building is located within a V Zone.
-No portion of a building is located within a Coastal A Zone, unless a licensed design professional
+(2)  No portion of a building is located within a Coastal A Zone, unless a licensed design professional
 certifies that the building's foundation is designed in accordance with ASCE 24, Chapter 4.
 (3)  All new construction and substantial improvement of any habitable building (as defined in Article
 II) located in flood hazard areas shall have the lowest floor, including basement, together with the
@@ -1647,7 +1678,7 @@ July 12, 2022, Council Combined Meeting  Page 27 of 41
 [2] Is constructed according to the design plans and specifications provided at permit
 application and signed by a licensed design professional, is certified by that individual in a
 Floodproofing Certificate, and is confirmed by an Elevation Certificate.
-All new construction and substantial improvements with fully enclosed areas below the lowest floor
+(5)  All new construction and substantial improvements with fully enclosed areas below the lowest floor
 shall be used solely for parking of vehicles, building access, or storage in an area other than a
 basement and which are subject to flooding. Enclosures shall:
 (a) For habitable structures, be situated at or above the adjoining exterior grade along at least
@@ -1682,7 +1713,7 @@ the attendant utilities (including all electrical, heating, ventilating, air-con
 equipment) and sanitary facilities, elevated to the Local Design Flood Elevation as determined in §
 198-3.3., be in conformance with ASCE 24 Chapter 7, and be confirmed by an Elevation Certificate.
 (3) All new construction and substantial improvements of non-residential structures shall:
-Have the lowest horizontal structural member, including basement, together with the attendant
+(a)  Have the lowest horizontal structural member, including basement, together with the attendant
 utilities (including all electrical, heating, ventilating, air-conditioning and other service equipment)
 and sanitary tacilities, elevated to or above the Local Design Flood Elevation as determined in §
 198-3.3., be in conformance with ASCE 24 Chapter 7, and be confirmed by an Elevation
@@ -1702,7 +1733,7 @@ and certified by that individual in a Breakaway Wall Certificate.
 (5) All new construction and substantial improvements with fully enclosed areas below the lowest floor
 shall be used solely for parking of vehicles, building access, or storage in an area other than a
 basement and which are subject to flooding. Enclosures shall:
-Be situated at or above the adjoining exterior grade along at least one entire exterior wall, in order
+(a)  Be situated at or above the adjoining exterior grade along at least one entire exterior wall, in order
 to provide positive drainage of the enclosed area in accordance with N.J.A.C. 7:13; enclosures
 
 ## [Page 28](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c486d1b0-6e3f-4509-918d-4a38171b82c5/Minutes__July_12__2022.pdf?disposition=inline#page=28) (text recognition)
@@ -1732,6 +1763,7 @@ enclosure into a habitable area may subject the property owner to enforcement.
 § 198-15.3. Garages and accessory storage structures.
 Garages and accessory storage structures shall be designed and constructed in accordance with the Uniform
 Construction Code.
+§ 198-15.4. Fences.
 Fences in floodways that have the potential to block the passage of floodwater, such as stockade fences and wire
 mesh fences, shall meet the requirements of § 198-6.3.A of these regulations. Pursuant to N.J.A.C. 7:13, any
 fence located in a floodway shall have sufficiently large openings so as not to catch debris during a flood and
@@ -1739,6 +1771,8 @@ thereby obstruct floodwaters, such as barbed-wire, split-rail, or strand fence. 
 such as a chain link, lattice, or picket fence, does not meet this requirement. Foundations for fences greater than
 6 feet in height must conform with the Uniform Construction Code. Fences for pool enclosures having openings
 not in conformance with this section but in conformance with the Uniform Construction Code to limit climbing
+require a variance as described in Article VIII of this ordinance.
+§ 198-15.5. Retaining Walls, Sidewalks, and Driveways.
 Retaining walls, sidewalks and driveways that involve placement of fill in floodways shall meet the requirements
 of Section § 198-6.3.A of these regulations and N.J.A.C. 7:13.
 § 198-15.6. Swimming Pools.
@@ -1781,6 +1815,7 @@ Sand dune construction and restoration of sand dunes under or around elevated bu
 without additional engineering analysis or certification of the diversion of floodwater or wave runup and wave
 reflection where the scale and location of the dune work is consistent with local beach-dune morphology and
 the vertical clearance is maintained between the top of the sand dune and the lowest horizontal structural
+member of the building.
 Article XVI. Temporary Structures and Temporary Storage
 § 198-16.1. Temporary Structures.
 Temporary structures shall be erected for a period of less than 180 days. Temporary structures shall be anchored
@@ -1805,6 +1840,7 @@ occupancy), livestock shelters, private garages, retaining walls, sheds, stables
 Utility and miscellaneous Group U buildings and structures, including substantial improvement of such buildings
 and structures, shall be anchored to prevent flotation, collapse or lateral movement resulting from flood loads,
 including the effects of buoyancy, during conditions up to the Local Design Flood Elevation as determined in §
+§ 198-17.3. Elevation.
 Utility and miscellaneous Group U buildings and structures, including substantial improvement of such buildings
 and structures, shall be elevated such that the lowest floor, including basement, is elevated to or above the Local
 Design Flood Elevation as determined in § 198-3.3. and in accordance with ASCE 24. Utility lines shall be
@@ -1959,6 +1995,7 @@ July 12, 2022, Council Combined Meeting  Page 32 of 41
 C. Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty
 (20) days after its final passage by the Council and approval by the Mayor, where such approval is required,
 unless the Council shall have also adopted a resolution declaring an emergency and at least two thirds (2/3) of
+all the members of the council vote in favor of such resolution.
 ORDINACE(S) FOR FIRST READING
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Walker, with everyone
 present in favor, Ordinance 2022-21 was introduced & passed on first reading
@@ -2048,7 +2085,7 @@ AN ORDINANCE PROVIDING FUNDING FOR MUNICIPAL COMPLEX COURTYARD IMPROVEMENTS FOR
 THE TOWNSHIP OF OLD BRIDGE AND APPROPRIATING $160,000 FOR SUCH PURPOSE
 BE IT ORDAINED BY THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE, IN THE
 COUNTY OF MIDDLESEX AND STATE OF NEW JERSEY, AS FOLLOWS:
-The Township of Old Bridge, in the County of Middlesex, New Jersey, authorizes for
+Section 1  The Township of Old Bridge, in the County of Middlesex, New Jersey, authorizes for
 Municipal Complex Courtyard Improvements, including all work and materials necessary therefor and incidental
 thereto, all as shown on and in accordance with the plans and specifications therefor on file in the Office of the
 Clerk., for the Township of Old Bridge to be funded from the sources specified in Section 2 of the Ordinance.
@@ -2140,7 +2177,7 @@ current electricity. "EVSE" is synonymous with "electric vehicle charging statio
 325-8 Limitations and restrictions on use of EVSE parking spaces.
 The Township may designate parking spaces for use as electric vehicle charging stations. Use of said charging
 station spaces shall be limited and restricted in accordance with the following:
-It shall be unlawful for any person to park or leave standing a vehicle, including an electric vehicle
+(1)  It shall be unlawful for any person to park or leave standing a vehicle, including an electric vehicle
 subject to the requirements of the article, in a designated EVSE parking space unless the vehicle is an
 electric vehicle and is connected for electric charging purposes. Only one electric vehicle shall occupy
 any space designated as an electric vehicle charging space or EVSE, and no person shall park except
@@ -2150,7 +2187,7 @@ within the boundaries of the defined space.
 
 July 12, 2022, Council Combined Meeting  Page 35 of 41
 (2)  Non-electric vehicles are prohibited from parking in any designated EVSE parking spaces
-Electric vehicles are only authorized to park in designated EVSE parking spaces during the time
+(3)  Electric vehicles are only authorized to park in designated EVSE parking spaces during the time
 that a vehicle is connected for electric charging purposes, up to a maximum of four hours. When
 a vehicle is no longer charging, the owner or operator of said vehicle shall be required to remove
 the vehicle from the designated EVSE parking space.
@@ -2175,7 +2212,8 @@ the extent of such inconsistency.
 SECTION 4: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this Ordinance shall be adjudged invalid, such adjudication shall
 apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid
-EFFECTIVE DATE
+and effective.
+SECTION 5:  EFFECTIVE DATE
 A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of the
 following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal
 Council by delivering it to the Municipal Clerk pursuant to NJSA 40A:69A-41 or (2) on the tenth day following
@@ -2187,15 +2225,18 @@ C. Notwithstanding any other provision hereof, this Ordinance shall not take eff
 after its final passage by the Council and approval by the Mayor, where such approval is required, unless the
 Council shall have also adopted a resolution declaring an emergency and at least two-thirds (2/3) of all the
 members of the Council vote in favor of such resolution.
+DISCUSSION ORDINANCE(S)
 A presentation was given by Nicole Shapiro, Township Engineer, Mayor Owen Henry and Acting Police Chief
 Gumprecht regarding prohibited parking and residential permit parking around Duhernal Lake.
 Nicole Shapiro, Township Engineer stated that the Police Department noticed vehicles that are coming and
 parking on the surrounding streets and unload their all-terrain vehicles and just spend the day in the woods
 This is a dangerous situation. Ms. Shapiro stated Engineering Department conducted a parking study around
+Duhernal Lake.
 Nicole Shapiro, Township Engineer stated that they started looking at the area around Duhernal area
 because the Police Department brought it to the Engineering Department. The study also included Joy Lane
 Soden Lane, Van Tines Lane, Sunset Avenue, Riverdale Avenue, West Greystone Road and Emily Drive. Ms.
 Shapiro goes on to discuss further the various streets and what should be prohibited parking in the Township
+Acting Chief of Police Gumprecht stated that has been an ongoing issue.
 Mayor Henry stated that this has been an ongoing problem for decades, but it seems to be getting out of hand
 over the last couple of years with people coming from out of state. It is just too many bad incidents occurring in
 that area. The Mayor wants to make sure that any notifications sent out must include all residents in the area.
@@ -2305,6 +2346,7 @@ copy of this resolution to the bidder and return the bidders' bid guarantee.
 ITEMS SEPERATED FROM THE CONSENT AGENDA
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Paskitti, with everyone
 present in favor, Item #C-2, was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
 Nays: None
@@ -2363,7 +2405,7 @@ contractual documents prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract prepared by the Director of Law which is signed by the Mayor
 and Township Clerk.
-B.
+B.  Issuance of a Certificate of Availability of Funds as aforesaid.
 Compliance by the vendor with signing the mandatory affirmative action language required by
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting.
@@ -2392,9 +2434,9 @@ to afford the owner full exemption for 2022 and 2023, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge that the
 Tax Collector is hereby authorized to cancel taxes as detailed below:
 Billing to be
-Block  Lot  Cancelled
+Block  Lot  Qual  Cancelled
 2150  C0219  $ 7,539.13
-Robert Dries  $ 3,769.57
+Robert Dries  2023  $ 3,769.57
 2 Bridgepointe Dr
 4000.17  25  2022  $ 6,352.98
 Alexander Valdes  2023  $ 4,403.88
@@ -2417,7 +2459,10 @@ Benjamin Franklin Zimmerman  2023  $ 3,083.18
 300 Herbert Ave
 On a motion by Council Person Walker, seconded by President Sohor, with everyone present in favor,
 Item #C-4, was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
+Nays: None
+Abstentions:
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-183
 AUTHORIZING WAIVER OF PERMIT FEES
@@ -2445,6 +2490,7 @@ Municipal Clerk's Office and we will be able to provide you with all of the requ
 needed for any type of event. We will also be preparing something for the Mayor's PSA that he does weekly or
 bi-weekly so that we can put out all of our block party applications, special events permits and just the availability
 of the ordinances out on our township website. There are no fees for block parties and special event permits.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
 President Sohor
 Nays:

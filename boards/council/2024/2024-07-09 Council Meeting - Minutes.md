@@ -19,6 +19,7 @@ all over the world. Council President Sohor asked Council Person Paskitti for ou
 Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance with the
 Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been
 posted in public places. Next open public meeting of the Council will be held on Tuesday, August 13,
+2024, at 7:30 p.m.
 Roll call by Clerk Hutchinson showed the following answering present: Council Persons
 Accettulli, DeCaro, Garcia, Paskitti, Council Vice President Dr. Greenberg-Belli, Council President
 Sohor
@@ -58,10 +59,13 @@ change. It is not working, and it is not sustainable.
 Council President Sohor thanked Ms. Swoboda for all the work she's done. She thinks the State is in
 crisis, and the priorities are not where they should be. Priorities should be taking care of people, making
 sure children are educated, and making New Jersey affordable for all of us.
+BILL LIST
 On a motion by Councilman Accettulli, seconded by Council Vice President Dr. Greenberg-Belli,
 with everyone present in favor, the bill list in the amount of $2,245,651.97 was approved.
 Ayes: Council Persons Accettulli, DeCaro, Garcia, Paskitti, Council Vice President Dr. Greenberg-
 Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 Combined Council Meeting July 9, 2024  Page 1 of 12
 
@@ -79,13 +83,15 @@ WHEREAS, the finance committee of the Township Council are satisfied that with r
 bill listing detailed below, there is a corresponding detailed bill or voucher supporting each payment and
 confirmation that goods or services have been received or rendered; and
 WHEREAS, the Township Council therefore desires to approve payment of the bills, claims and
+statements of the Township of Old Bridge as stated herein.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
+hereby approved and filed as necessary.
 Amount
 07/09/2024  Accounts Payable  990,770.43
-$ 1,221,556.79
+Payroll  $ 1,221,556.79
 Payroll Overtime  33,324.75
 $ 2,245,651.97
 PUBLIC HEARING AD/OR ADOPT/AMENDMENT OF THOSE ORDINANCES FOR SECOND READING
@@ -165,6 +171,7 @@ hereof[1]; provided that where the proposed development meets the following qual
 The minimum tract size shall be five acres.
 Allowable dwelling units may not be transferred between differing zones.
 c  The total number of lots created shall not exceed the allowable density multiplied by the tract
+area.
 D.  Building lots shall conform to the conventional requirements for the alternative-standard as if
 developed in that zone and shall maintain continuing compliance with said zone requirements.
 E.  All lands remaining outside of public streets, building lots and any other parcels approved for
@@ -208,7 +215,7 @@ of the following dates: (1) on the date the Mayor affixes his/her signature ther
 to the Municipal Council by delivering it to the Municipal Clerk pursuant to
 N.J.S.A. 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the Ordinance
 pursuant to N.J.S.A. 40:69A-41 applicable when the Mayor has failed to return the Ordinance;
-Combined Council Meeting July 9, 2024
+Combined Council Meeting July 9, 2024  Page 3 of 12
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/490738c5-5d1f-4b16-b6f4-4542a8bfb1d5/July_9_2024_Minues.pdf?disposition=inline#page=4) (text recognition)
 
@@ -245,6 +252,7 @@ equipment for two (2) Ford Taurus vehicles at a cost of $10,327.12 estimate #N09
 two (2) Tahoe K9 units at a cost of $2,500.00 estimate #N10635; five (5) vehicle light systems and
 equipment for five (5) Ford Explorers at a cost of $135,850.80 estimate #C10637 from Elite Vehicle
 Solutions under State Contract #17-Fleet-00749; and
+WHEREAS, the aforesaid seven (7) vehicle light systems and equipment and the two (2) graphic
 packages total $148,677.92 (Trust), in accordance with the written quotations #N09975 dated June 20
 2024; #N10635 dated June 20, 2024 and #C10637 dated June 21, 2024 from Elite Vehicle Solutions, a
 copy of which is on file with the Finance Department; and
@@ -280,6 +288,7 @@ Combined Council Meeting July 9, 2024  Page 4 of 12
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/490738c5-5d1f-4b16-b6f4-4542a8bfb1d5/July_9_2024_Minues.pdf?disposition=inline#page=5) (text recognition)
 
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $367.75 for the Municipal Court Alcohol
 Education, Rehabilitation and Enforcement Fund and wishes to amend its CY 2024 Budget to include this
 additional amount as a revenue
@@ -289,7 +298,7 @@ an item of revenue in the budget of the year CY 2024:
 Municipal Court Alcohol Education, Rehabilitation and Enforcement Fund
 BE IT FURTHER RESOLVED that a like sum of $367.75 be and the same is hereby appropriated
 and is now available as revenue under the caption of:
-Municipal Court Alcohol Education, Rehabilitation and Enforcement Fund
+Municipal Court Alcohol Education, Rehabilitation and Enforcement Fund  $367.75
 BE IT FURTHER RESOLVED, that the Director of Finance forward a certified copy of this
 resolution electronically to the Director of Local Government Services.
 TOWNSHIP OF OLD BRIDGE
@@ -299,6 +308,7 @@ AMOUNT OF $90,580.07
 WHEREAS, N.J.S.A. 40A:4-87 provides that the Director of the Division of Local Government
 Services may approve the insertion of any special item of revenue in the budget of any county or
 municipality when such item shall have been made available by law and the amount thereof was not
+determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
 amount; and
 WHEREAS, the Township of Old Bridge received $90,580.07 for the National Opioid Settlement
@@ -318,6 +328,7 @@ RESOLUTION MEMORIALIZING REDUCTION OF PERFORMANCE GUARANTEE FOR THE OAKS AT
 GLENWOOD- KHOVNANIAN, PHASE 1C FOR APPLICATION #54-17P
 WHEREAS, K. Hovnanian at Old Bridge II, LLC completed a portion of bonded site improvements
 for the Oaks at Glenwood, Phase 1C, as required by the preliminary and final major subdivision and site
+plan approval for the development; and
 WHEREAS, K. Hovanian at Old Bridge II, LLC submitted its written request for a reduction of the
 Performance Guarantee posted for the bonded improvements; and
 WHEREAS, a public hearing was conducted at the June 25, 2024 Council meeting regarding the
@@ -534,6 +545,7 @@ August 6 from 6pm to 9pm in the Municipal Complex parking lot. Come meet and int
 officers of the police department, learn about the many vehicles they will have on display, and
 participate in various activities such as face painting, bounce houses, music, and demonstrations.
 3. PAINT AND BULB DAY
+at the Recycling drop-off center. Residents can bring fluorescent bulbs, paint cans, oils, stains,
 latex and more. For more information visit OldBridge.com/Recycling.
 4. PARKS AND RECREATION
 Vendor applications for Saltwater Day and Old Bridge Day are now on our website. Saltwater Day
@@ -563,7 +575,7 @@ There being no one else who wished to be heard the Public Portion was closed by 
 Sohor.
 It was noted, for the record, that Council Person Desai arrived at 8:21 PM.
 COUNCIL COMMENTS
-Councilman Accettulli stated that this is an incredible town and that the Council
+Mr. Accettulli  Councilman Accettulli stated that this is an incredible town and that the Council
 collaborates with every department, keeps the economy flourishing, keeps
 people safe thanks to an incredible Police Department, and believes in open and
 transparent government. It doesn't matter about politics; everyone is in this
@@ -751,9 +763,11 @@ with all present in favor, the meeting adjourned at 10:12 PM.
 Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, Desai, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dais: None
 Mary Sohor, Council President
+KathnsoNut chinion
 Kathryn Hutchinson, Township Clerk
 Adopted August 13, 2024
 Combined Council Meeting July 9, 2024  Page 12 of 12

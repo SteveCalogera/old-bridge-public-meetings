@@ -118,6 +118,7 @@ Community going.
 • YouTube.com
 • MyFreeBingoCards.com
 • Credit is given to sites when using articles/content.
+Page 3 of 53
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6d0a253f-1d9c-4426-b9a7-0755f278aef6/Minutes___May_11__2021.pdf?disposition=inline#page=4) (text recognition)
 
@@ -125,7 +126,7 @@ Virtual Community Highlights
 Habits of Healthy Aging:  Silver Strength Mind & Body
 Managing Your Day for Success
 Monday, Ot  26th. 2020
-al Health Webinar with
+oin us for this  al Health Webinar with
 will explore 7 tips for
 Zoom Meeting I  7838-5102-6819
 Fall Prevention,
@@ -192,7 +193,8 @@ us and their friends and participate in our virtual programming
 •Our Assistive Technology grant also allowed us to purchase Amazon
 Alexas for our vulnerable members living alone.
 •Assisted seniors and the community at large with getting vaccine
-appointments close to home by partnering with Hackensack Meridian
+appointments close to home by partnering with Hackensack Meridian  A Baking Book by Members
+Silver Linings at Old Brid
 Raritan Bay Medical Center.
 Re-Accreditation by NISC
 • Major accomplishment of 2021 (so far) was obtaining re-accreditation status
@@ -358,7 +360,7 @@ Next Steps
 > Phase Building and Site Work Award December 2021
 > Phase II Construction Start Spring 2022
 Cottrell Farm Park- Project Update5/11/2021
-Page 11 of 53
+Coumet Meeting May 11,2021  Page 11 of 53
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6d0a253f-1d9c-4426-b9a7-0755f278aef6/Minutes___May_11__2021.pdf?disposition=inline#page=12) (text recognition)
 
@@ -392,7 +394,7 @@ Term
 Appointed By:
 Term of:
 Township  Enid
-Pat Kearns  5/11/2021  Tenant
+Pat Kearns  5/11/2021  12/31/2023  Tenant
 Year  Council  Crespo
 3  Township  Vincent A.
 5/11/2021  12/31/2023  Homeowner
@@ -407,6 +409,7 @@ Unexpired  Township  Matty
 Vacant  5/11/2021  12/31/2021  Homeowner
 Year  Council  Tropeano
 Term
+Page 12 of 53
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6d0a253f-1d9c-4426-b9a7-0755f278aef6/Minutes___May_11__2021.pdf?disposition=inline#page=13) (text recognition)
 
@@ -432,7 +435,7 @@ Motion/ Second  Roll Call  Nomination for Enid Crespo Tenant 5/11/2021 to 12/31/
 YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
-Motion  Dr. Greenberg- Belli
+Motion  Dr. Greenberg- Belli  XXX
 Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
@@ -446,7 +449,7 @@ Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
-Mr. Paskitti
+Mr. Paskitti  XXXXXXXX
 Mr. Razzoli
 Motion  Ms. Walker
 President Sohor
@@ -1120,7 +1123,7 @@ Ms. Brown
 Mr. DePalma
 Motion  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXXX
 Mr. Paskitti
 Second  Mr. Razzoli
 Ms. Walker
@@ -1158,7 +1161,7 @@ Ms. Brown
 Mr. DePalma
 Motion  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXXX
 Mr. Paskitti
 Second  Mr. Razzoli
 Ms. Walker
@@ -1185,7 +1188,7 @@ Click It or Ticket 2021 Seat Belt Mobilization  $7,500.00
 BE IT FURTHER RESOLVED, that the Director of Finance forward a certified copy of this
 resolution electronically to the Director of Local Government Services.
 Motion/ Second  Roll Call
-NAY  ABSTAIN  ABSENT
+YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
 Motion  Dr. Greenberg- Belli
@@ -1221,6 +1224,7 @@ design phase and is anticipated to be submitted to the NOT within two (2) weeks 
 2021.
 WHEREAS, the Township Engineer, Nicole S. Shapiro, PE, PP, CME notified the NJDOT of the request
 by way of letter on March 17, 2021 also advising that the Township anticipated awarding the project within the next
+60 days; and
 WHEREAS, the Township is in need of time to complete these documents in order to bid the Project.
 The Township wishes to request a six (6) month extension of time from March 25, 2021 to September 25, 2021 for
 the award of the Morganville Road Resurfacing Project; and
@@ -1305,6 +1309,7 @@ November 16, 2020 for an additional 12 months; and
 WHEREAS, the Township of Old Bridge wishes to have the required upgrades performed by
 McCloskey Mechanical Contractors under Contract #2019-52 pursuant to its proposal dated April 20, 2021,
 service quote#E42021R1 in the amount not to exceed $35,645.40 being funded by CDBG $5,645 and Capital.
+Page 28 of 53
 
 ## [Page 29](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6d0a253f-1d9c-4426-b9a7-0755f278aef6/Minutes___May_11__2021.pdf?disposition=inline#page=29) (text recognition)
 
@@ -1319,6 +1324,7 @@ of Availability of Funds #2826 certifying the existence of a sufficient
 appropriation to fund the repair of the HVAC system for the Code
 Enforcement and Food Bank Buildings in the Municipal Complex in the
 amount not to exceed $35,645.40 time and material only pursuant to the
+proposal attached hereto.
 3.  The Mayor and Township Clerk and/or appropriate Township officials are
 hereby authorized to sign the documents necessary to effectuate the award
 of this project. The Township Attorney shall review any and all contractual
@@ -1416,6 +1422,7 @@ Mr. Paskitti
 Second  Mr. Razzoli
 Ms. Walker
 President Sohor
+Page 30 of 53
 
 ## [Page 31](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6d0a253f-1d9c-4426-b9a7-0755f278aef6/Minutes___May_11__2021.pdf?disposition=inline#page=31) (text recognition)
 
@@ -1450,6 +1457,7 @@ appropriation to fund the said contract.
 3  The Mayor and Township Clerk are hereby authorized to sign contract
 documents necessary to effectuate the award of this contract. The Township
 Attorney shall prepare any and all contractual documents prepared in
+furtherance of this award.
 4.  Notice of a contract for Professional Services shall be published in the official
 newspaper of the Township.
 5.  The contract shall be kept on record and on file in the office of the Township
@@ -1474,6 +1482,7 @@ Ms. Brown
 Mr. DePalma
 Motion  Dr. Greenberg- Belli
 Mr. Merwin
+XXXXXX XX
 Mr. Murphy
 Second  Mr. Paskitti
 Mr. Razzoli
@@ -1585,7 +1594,7 @@ Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXXX
 Mr. Paskitti
 Mr. Razzoli
 Motion  Ms. Walker
@@ -1688,7 +1697,7 @@ Mr. Paskitti
 Second  Mr. Kazzoli
 Ms. Walker
 President Sohor
-Couneil Meeting May 11,3021
+Couneil Meeting May 11,3021  Page 35 of 53
 
 ## [Page 36](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6d0a253f-1d9c-4426-b9a7-0755f278aef6/Minutes___May_11__2021.pdf?disposition=inline#page=36) (text recognition)
 
@@ -1826,6 +1835,7 @@ Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
 Second  Mr. Razzoli
+XXXX
 Ms. Walker
 President Sohor
 Pare 38 of 53
@@ -2323,12 +2333,12 @@ by the Commissioners and is not able to be discussed at this time.
 Motion to accept  Roll Call
 the Report of the
 Clerk
-NAY  ABSTAIN  ABSENT
+YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXXX
 Motion  Mr. Paskitti
 Second  Mr. Razzoli
 Ms. Walker
@@ -2423,6 +2433,7 @@ Razzoli and Dr. Greenberg Belli based on the environment at Council meetings. Mr
 environment described existed long before the e-mail that was sent to Councilwoman Brown. Mr. Goldberg
 quoted Dr. Greenberg-Belli from the February 2021 meeting. He condemned comments made by Mr.
 Paskitti, Dr. Greenberg-Belli and Mr. Razzoli for statements made against the black community, LGBTQIA
+and other minority groups.
 Hugh Giordano, from Blackwood New Jersey opposed the ordinance prohibiting marijuana. He
 suggested that Old Bridge refer to Bayonne's ordinance which is a good model. He feels that this is restricting
 jobs and hurting the economy.

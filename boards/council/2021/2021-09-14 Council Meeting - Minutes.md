@@ -75,7 +75,7 @@ Dr. Greenberg- Belli  X
 Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
-Motion  Mr. Razzoli
+Motion  Mr. Razzoli  XXXX
 Ms. Walker
 President Sohor
 PRESENTATION
@@ -189,6 +189,7 @@ number of $600,000, can you elaborate on that. Mr. Herbert stated that similar t
 there is a formula used to calculate the fee for disturbance. This is a onetime payment, but there is a quarterly tax
 payment that would be made to the Township. Mr. Shah stated that the figures are negotiable. This is the initial
 estimate. The negotiation is between the company and township and the fees would be directly paid to the
+Township.
 Mr. Paskitti asked in regard to the windmills in the water. The windmill farms, many are stopped and not
 maintained. Mr. Paskitti asked what is the scenario in 10 years if the windmills are to stop and they are not operating.
 Mr. Stephens stated his company will not be owned or operated by Atlantic Transmission. The company will be
@@ -306,6 +307,7 @@ greatest extent possible; and
 WHEREAS, the design firm selected by the NJBPU will be required to work cooperatively with the Township of
 Old Bridge in finalizing the design and construction plans of the Project and be a responsible corporate resident of
 the Township through the duration of the Project as evidenced by, among other reasons, its early and continued
+outreach to the Township during the design and construction process.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge that the
 Council is supportive of the Project and desires that the Offshore Wind Transmission Project be advanced by the
 BPU's solicitation from prospective design firms that include utilization of the existing rail line rights-of-way in Old
@@ -329,7 +331,7 @@ Ms. Brown
 Motion  Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  xXXXXXXx
 Mr. Paskitti
 Mr. Razzoli
 Second  Ms. Walker
@@ -588,6 +590,7 @@ Dr. Greenberg- Belli  X
 Motion  Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
+X XX XX X
 Second  Mr. Razzoli
 Ms. Walker
 President Sohor
@@ -630,6 +633,7 @@ Second  Ms. Walker
 President Sohor
 There was no Council or public comment made on this Ordinance
 Motion/  Roll Call To Adopt On Second Reading on September 14, 2021
+Second
 YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
@@ -653,6 +657,7 @@ OF WHITE OAK LANE AND JAKE BROWN ROAD, TOWNSHIP OF OLD BRIDGE, NEW JERSEY
 WHEREAS, on August 10, 2021, the Township Council introduced Ordinance 2021-18 entitled "An
 Ordinance of the Township of Old Bridge Adopting Redevelopment Plan for the Intersection of Jake Brown Road
 and State Highway 9 and the Intersection of White Oak Lane and Jake Brown Road, Township of Old Bridge, New
+Jersey" (hereinafter the "Ordinance"); and
 WHEREAS, subsequent to its introduction, the Ordinance and accompanying Redevelopment Plan for the
 Intersection of Jake Brown Road and State Highway 9 and the Intersection of White Oak Lane and Jake Brown Road,
 Township of Old Bridge, New Jersey (hereinafter the "Plan") were reviewed by Township Planner Veena Sawant,
@@ -785,7 +790,8 @@ its final passage by the Council and approval by the Mayor, where such approval 
 have also adopted a resolution declaring an emergency and at least two thirds (2/3) of all the members of the council
 vote in favor of such resolution.
 Motion/  Roll Call To Adopt On First Reading on August 10, 2021
-ABSTAIN  ABSENT  ABSENT
+YAY  NAY  ABSTAIN  ABSENT  ABSENT
+DAIS
 Ms. Brown
 Mr. DePalma
 Motion  Dr. Greenberg- Belli
@@ -798,7 +804,7 @@ President Sohor
 Councilmember Merwin wanted to emphasize his concern over truck traffic with this plan. There were no
 other Council comments or comments from the public.
 Motion  Roll Call To Adopt On Second Reading on September 14, 2021
-Second  NAY  ABSTAIN  ABSENT  ABSENT
+Second  YAY  NAY  ABSTAIN  ABSENT  ABSENT
 DAIS
 Ms. Brown
 Mr. DePalma
@@ -880,6 +886,7 @@ WHEREAS, the Agency determined that to coordinate the redevelopment of the Area 
 in the most timely and efficient manner, designated Habitat as the conditional redeveloper (the ¿Conditional
 Redeveloper") of the 200 Laurence Parkway, Block 39, Lots 128 and 140 Redevelopment Area, subject to the
 negotiation and execution of, among other things, of a redevelopment agreement (the "Redevelopment Agreement");
+and
 WHEREAS, based upon Habitat's proposal to development the Project, it was necessary to make significant
 modifications to the 200 Laurence Parkway, Block 39, Lots 128 and 130 Redevelopment Plan adopted by Ordinance
 2016-01; and
@@ -928,6 +935,9 @@ delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or (2) on t
 to the Mayor of the Ordinance pursuant to N.J.S.A. 40:69A-41 applicable when the Mayor has failed to return the
 B. If the Mayor vetoes the Ordinance (in the manner set forth at N.J.S.A. 40:69A-41), this Ordinance shall become
 effective upon the Township Council's vote to override the Mayor's veto.
+C. Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty (20) days after
+its final passage by the Council and approval by the Mayor, where such approval is required, unless the Council shall
+have also adopted a resolution declaring an emergency and at least two thirds (2/3) of all the members of the council
 vote in favor of such resolution.
 Motion/  Roll Call To Adopt On First Reading On August 10, 2021
 Second  YAY  NAY  ABSTAIN  ABSENT  ABSENT
@@ -947,7 +957,7 @@ President Sohor
 September 14, 2021 Council Combined Meeting  Page 18 of 31
 There was no Council or public comment made on this Ordinance
 Motion/  Roll Call To Adopt On Second Reading on September 14, 2021
-YAY  NAY  ABSTAIN  ABSENT  ABSENT
+Second  YAY  NAY  ABSTAIN  ABSENT  ABSENT
 DAIS
 Ms. Brown
 Mr. DePalma
@@ -1026,7 +1036,9 @@ August 20, 2021, a copy of which is on file with the Township Engineer.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents necessary to
 effectuate the award of this contract. The Township Attorney shall review any and all contractual
 documents prepared in furtherance of this award.
-4.
+4.  This contract is awarded without competitive bidding as a Professional Service under the provisions
+of the Local Public Contract Law N.J.S.A.40a:11-5(1)(A)(1) since the contract is for services
+performed by a person authorized by law to practice a recognized profession.
 5.  Notice of a contract for Professional Services shall be published in the official newspaper of the
 Township.
 6.  The contract shall be kept on record and on file in the office of the Township Clerk for public
@@ -1059,6 +1071,7 @@ Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
 Motion  Mr. Murphy
+XXX XX X XX
 Mr. Paskitti
 Mr. Razzoli
 Ms. Walker
@@ -1100,7 +1113,7 @@ A. Formal execution of an amendment to contract approved by the Director of Law 
 Mayor and Township Clerk.
 B. Issuance of a Certificate of Availability of Funds as aforesaid. No amendment to contract shall be considered
 awarded unless, and until, the above requirements are executed
-Motion/ Second
+Motion/ Second  Roll Call
 YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
@@ -1276,7 +1289,7 @@ Ms. Brown
 Mr. DePalma
 Dr. Greenberg- Belli
 Motion  Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXX
 Second  Mr. Paskitti
 Mr. Razzoli
 Ms. Walker
@@ -1330,7 +1343,7 @@ Ms. Brown
 Mr. DePalma
 Motion  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXX
 Mr. Paskitti
 Second  Mr. Razzoli
 Ms. Walker
@@ -1356,9 +1369,13 @@ WHEREAS, the fees for said examination shall not exceed $8,700.00 based upon 200
 $5,500.00 for testing and $3,200.00 for test materials for the examination for 200 applicants at $16.00 per person,
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
+1. A contract for administration of the Police Officers' Exam is authorized to be entered into with the New
+Jersey State Association of Chiefs of Police, Inc., 751 Route 73 North, Suite 12, Marlton, New Jersey 08053
 pursuant to the agreement on file at the office of the Township Clerk.
 2. The award of the contract is contingent upon the availability of funds and a Certification of Availability of
 Funds# certifying the existence of a sufficient appropriation to fund the said contract.
+3. The Mayor and Township Clerk are hereby authorized to sign the contract documents necessary to
+effectuate the award of this contract. The Township Attorney shall review any and all contractual
 documents prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
 A. Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
@@ -1451,6 +1468,7 @@ Mr. DePalma
 Motion  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
+XXXXXXXX
 Mr. Paskitti
 Second  Mr. Razzoli
 Ms. Walker
@@ -1522,6 +1540,7 @@ Belli
 Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
+XXXXXX
 Second  Mr. Razzoli
 Ms. Walker
 President Sohor
@@ -1581,10 +1600,12 @@ children's rides and activities, along with crafts, face painting and so much mo
 We would like to acknowledge thirteen-year-old resident Meghan Valanzola who is looking to strengthen and unite
 our community by bringing back her Old Bridge Kindness Challenge. To participate, follow the challenge on Twitter
 @OBKindness and post your acts of kindness now through September 18th.
+6. BEACH CLEANUPS
 On Saturday, September 18th, volunteer groups from Carl Sandburg Middle School, the Knights of Columbus, Old
 Bridge High School basketball team, and the Madison Township Historical Society will be cleaning up beaches in both
 Laurence Harbor and Cliffwood Beach as part of International Coastal Cleanup Day. If anyone would like to
-Clean Communities Coordinator at x6107 or by emailing
+volunteer,  please  reach  out to the  Clean Communities Coordinator at x6107 or by emailing
+Recycling@OldBridge.com.
 7. NEW POLICE OFFICER
 On behalf of the Mayor, myself, and Acting Chief Joe Mandola, the Police Department would like to announce the
 hiring of our new Police Officer Robert Gavares, Jr. He was sworn in on September 10h, 2021.
@@ -1650,6 +1671,7 @@ F. All housing inspectors must take the township approved 60 Hour Rutgers Center
 I am also a New Jersey license electrician and contractor for 26 years and in the electrical field for 32 years. In addition,
 I have held the New Jersey home improvement contractors license as well as a New Jersey Public Works contractor
 certificate in the past. I also must take 34 hours of continuing education courses every three years to renew my electrical
+license.
 G. Housing inspections were instituted by the building department and approved by the council for the safety of new
 residents moving into the township.
 H. Many towns do have a resale inspection requirements such as Piscataway, Edison, South River, Sayreville, South

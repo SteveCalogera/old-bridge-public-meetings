@@ -16,6 +16,7 @@ favor, the resolution to adjourn and enter Executive Session at 8:45pm was appro
 Ayes: Council Persons Accettulli, DeCaro, Desai, DePalma, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-155

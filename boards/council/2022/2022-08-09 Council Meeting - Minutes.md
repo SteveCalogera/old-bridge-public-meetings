@@ -203,6 +203,8 @@ OPEN TO THE PUBLIC
 Hearing no one from the public wishing to speak the Council President asked for comments from Council
 COUNCIL COMMENT
 Hearing no one from the Council wishing to speak Council President Sohor asked for motion to adoption
+2022-18.
+Roll Call
 On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Walker, with everyone
 present in favor, the adoption of said ordinance was approved.
 
@@ -304,6 +306,7 @@ by failure to comply with any of its requirements (including violations of condi
 connection with conditions) shall constitute a violation under N.J.S.A. 40:49-5. Any person who violates this
 ordinance or fails to comply with any of its requirements shall be subject to one or more of the following: a fine not
 more than $1250, imprisonment for a term not exceeding 90 days, or a period of community service not exceeding
+90 days.
 Each day in which a violation of an ordinance exists shall be considered to be a separate and distinct violation
 subject to the imposition of a separate penalty for each day of the violation as the Court may determine except that
 the owner will be afforded the opportunity to cure or abate the condition during a 30-day period and shall be afforded
@@ -331,6 +334,8 @@ The following words and terms shall, for the purposes of these regulations, have
 terms are defined in the Uniform Construction Code N.J.A.C. 5:23 and terms are defined where used in the
 International Residential Code and International Building Code (rather than in the definitions section). Where terms
 are not defined, such terms shall have ordinarily accepted meanings such as the context implies
+§ 198-2.2. Definitions.
+30 DAY PERIOD
 The period of time prescribed by N.J.S.A. 40:49-5 in which a property owner is afforded the opportunity to correct
 zoning and solid waste disposal after a notice of violation pertaining to this ordinance has been issued.
 100 YEAR FLOOD ELEVATION
@@ -338,10 +343,12 @@ Elevation of flooding having a 1% annual chance of being equaled or exceeded in 
 to as the Base Flood Elevation.
 500 YEAR FLOOD ELEVATION
 Elevation of flooding having a 0.2% annual chance of being equaled or exceeded in a given year.
+A ZONES
 Areas of 'Special Flood Hazard in which the elevation of the surface water resulting from a flood that has a 1%
 annual chance of equaling or exceeding the Base Flood Elevation (BFE) in any given year shown on the Flood
 Insurance Rate Map (FIRM) zones A, AE, АН, A1-А30, AR, AR/A, AR/AE, AR/A1- А30, AR/AH, and AR/AO. When
 used in reference to the development of a structure in this ordinance, A Zones are not inclusive of Coastal A Zones
+because of the higher building code requirements for Coastal A Zones.
 AH ZONES
 Areas subject to inundation by 1-percent-annual-chance shallow flooding (usually areas of ponding) where average
 depths are between one and three feet. Base Flood Elevations (BFES) derived from detailed hydraulic analyses are
@@ -358,6 +365,8 @@ Accessory structures are also referred to as appurtenant structures. An accessor
 on the same parcel of property as a principal structure and the use of which is incidental to the use of the principal
 structure. For example, a residential structure may have a detached garage or storage shed for garden tools as
 accessory structures. Other examples of accessory structures include gazebos, picnic pavilions, boathouses, small
+pole barns, storage sheds, and similar buildings.
+AGRICULTURAL STRUCTURE
 A structure used solely for agricultural purposes in which the use is exclusively in connection with the production,
 harvesting, storage, drying, or raising of agricultural commodities, including the raising of livestock. Communities
 must require that new construction or substantial improvements of agricultural structures be elevated or
@@ -396,10 +405,12 @@ BASE FLOOD ELEVATION (BFE)
 The water surface elevation resulting from a flood that has a one percent or greater chance of being equaled or
 exceeded in any given year, as shown on a published Flood Insurance Study (FIS), or preliminary flood evaluation
 guidance from FEMA. May also be referred to as the "100-year flood elevation".
+BASEMENT
 Any area of the building having its floor subgrade (below ground level) on all sides
 BEST AVAILABLE FLOOD HAZARD DATA
 The most recent available preliminary flood risk guidance FEMA has provided. The Best Available Flood Hazard
 Data may be depicted on but not limited to Advisory Flood Hazard Area Maps, Work Maps or Preliminary FIS and
+FIRM.
 BEST AVAILABLE FLOOD HAZARD DATA AREA
 The aerial mapped extent associated with the most recent available preliminary flood risk guidance FEMA has
 provided. The Best Available Flood Hazard Data may be depicted on but not limited to Advisory Flood Hazard Area
@@ -463,6 +474,7 @@ are designed to resist erosion and scour and support lateral and vertical loads 
 shall extend to 10 feet below Mean Water Level (MWL) unless the design demonstrates that pile penetration will
 provide sufficient depth and stability as determined by ASCE 24, ASCE 7, and additional geotechnical investigations
 if any unexpected conditions are encountered during construction.
+DEVELOPMENT
 Any man-made change to improved or unimproved real estate, including but not limited to buildings or other
 structures, tanks, temporary structures, temporary or permanent storage materials, mining, dredging, filling,
 grading, paving, excavations, drilling operations, and other land-disturbing activities.
@@ -470,6 +482,7 @@ DRY FLOODPROOFING
 A combination of measures that results in a non-residential structure, including the attendant utilities and equipment
 as described in the latest version of ASCE 24, being watertight with all elements substantially impermeable and
 with structural components having the capacity to resist flood loads.
+ELEVATED BUILDING
 A building that has no basement that has its lowest elevated floor, raised above ground level by foundation walls,
 shear walls, posts, piers, or columns. Solid perimeter foundation walls are not an acceptable means of elevating
 buildings in V and VE zones
@@ -525,6 +538,7 @@ purpose of flood damage prevention and reduction.
 FLOODPROOFING
 Any combination of structural and nonstructural additions, changes, or adjustments to structures which reduce or
 eliminate flood damage to real estate or improved real property, water and sanitary facilities, structures, and their
+contents.
 FLOODPROOFING CERTIFICATE
 Certification by a licensed design professional that the design and methods of construction for floodproofing a non-
 residential structure are in accordance with accepted standards of practice to a proposed height above the
@@ -601,6 +615,8 @@ The Letter of Map Change (LOMC) process is a service provided by FEMA for a fee 
 a change in flood zone designation in an Area of Special Flood Hazard on a Flood Insurance Rate Map (FIRM).
 Conditional Letters of Map Revision, Conditional Letters of Map Revision - Fill, Letters of Map Revision, Letters of
 Map Revision-Fill, and Letters of Map Amendment are requested through the Letter of Map Change (LOMC)
+process.
+LETTER OF MAP REVISION
 A Letter of Map Revision (LOMR) is FEMA's modification to an effective Flood Insurance Rate Map (FIRM). Letter
 of Map Revisions are generally based on the implementation of physical measures that affect the hydrologic or
 hydraulic characteristics of a flooding source and thus result in the modification of the existing regulatory floodway,
@@ -609,6 +625,8 @@ the Flood Insurance Rate Map (FIRM) and sometimes the Flood Insurance Study (FIS
 appropriate, includes a description of the modifications. The LOMR is generally accompanied by an annotated copy
 of the affected portions of the FIRM or FIS report. Because a LOMR officially revises the effective NFIP map, it is
 a public record that the community must maintain. Any LOMR should be noted on the community's master flood
+map and filed by panel number in an accessible location.
+LETTER OF MAP REVISION - FILL
 A Letter of Map Revision Based on Fill (LOMR-F) is FEMA's modification of the Special Flood Hazard Area (SFHA)
 shown on the Flood Insurance Rate Map (FIRM) based on the placement of fill outside the existing regulatory
 floodway may be initiated through the Letter of Map Change (LOMC) Process. Because a LOMR-F officially revises
@@ -725,7 +743,7 @@ placement of a manufactured (mobile) home on a foundation. For a substantial imp
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8592a0a-9044-4a35-afa2-b555c0aa29eb/Minutes_August_9__2022.pdf?disposition=inline#page=11) (text recognition)
 
-Lage 11 of 48
+Fungus VY, LULL, Comen Comomed LIterng  Lage 11 of 48
 of construction means the first alteration of any wall, ceiling, floor, or other structural part of a building, whether
 or not that alteration affects the external dimensions of the building.
 B.  For the purposes of determining whether proposed construction must meet new requirements when National
@@ -746,6 +764,7 @@ For a substantial improvement, the actual start of construction means the first 
 or other structural part of a building, whether or not that alteration affects the external dimensions of the building.
 For determining if new construction and substantial improvements within the Coastal Barrier Resources System
 (CBRS) can obtain flood insurance, a different definition applies.
+STRUCTURE
 A walled and roofed building, a manufactured home, or a gas or liquid storage tank that is principally above ground
 SUBSTANTIAL DAMAGE
 Damage of any origin sustained by a structure whereby the cost of restoring the structure to its before damaged
@@ -756,6 +775,7 @@ equals or exceeds 50 percent of the market value of the structure before the "st
 improvement. This term includes structures which have incurred "substantial damage", regardless of the actual
 repair work performed. The term does not, however, include either:
 Any project for improvement of a structure to correct existing violations of state or local health, sanitary or
+safety code specifications which have been identified by the local code enforcement officer and which are the
 minimum necessary to assure safe living conditions; or
 B. Any alteration of a historic structure provided that the alteration will not preclude the structure's continued
 designation as a historic structure
@@ -784,6 +804,7 @@ The height, in relation to the North American Vertical Datum (NAVD) of 1988, (or
 floods of various magnitudes and frequencies in the flood plains of coastal or riverine areas.
 WATERCOURSE
 A river, creek, stream, channel, or other topographic feature in, on, through, or over which water flows at least
+periodically.
 WET FLOODPROOFING
 Floodproofing method that relies on the use of flood damage resistant materials and construction techniques in
 areas of a structure that are below the Local Design Flood Elevation by intentionally allowing them to flood. The
@@ -1074,12 +1095,16 @@ performed in the floodplain regulated by this ordinance in addition to the costs
 regulated by the Construction Official in substantial damage and substantial improvement calculations.
 C. Compare the cost to perform the improvement, the cost to repair the damaged building to its pre-damaged
 condition, or the combined costs of improvements and repairs, where applicable, to the market value of the
+building or structure.
 D. Determine and document whether the proposed work constitutes substantial improvement or
+repair of substantial damage.
 E. Notify the applicant in writing when it is determined that the work constitutes substantial improvement or repair
 of substantial damage and that compliance with the flood resistant construction requirements of the building
 code is required and notify the applicant when it is determined that work does not constitute substantial
 improvement or repair of substantial damage. The Floodplain Administrator shall also provide all letters
 documenting substantial damage and compliance with flood resistant construction requirements of the
+building code to the NJDEP Bureau of Flood Engineering.
+§ 198-4.15. Department Records.
 In addition to the requirements of the building code and these regulations, and regardless of any limitation on the
 period required for retention of public records, the Floodplain Administrator shall maintain and permanently keep
 and make available for public inspection all records that are necessary for the administration of these regulations
@@ -1093,6 +1118,8 @@ the flood carrying capacity of altered waterways will be maintained; documentati
 justification for issuance or denial; and records of enforcement actions taken pursuant to these regulations and the
 flood resistant provisions of the Uniform Construction Code. The Floodplain Administrator shall also record the
 required elevation, determination method, and base flood elevation source used to determine the Local Design
+Flood Elevation in the floodplain development permit.
+§ 198-4.16. Liability.
 The Floodplain Administrator and any employee charged with the enforcement of these regulations, while acting
 for the jurisdiction in good faith and without malice in the discharge of the duties required by these regulations or
 other pertinent law or ordinance, shall not thereby be rendered liable personally and is hereby relieved from
@@ -1134,6 +1161,7 @@ A permit shall become invalid when the proposed development is not commenced wit
 issuance, or when the work authorized is suspended or abandoned for a period of 180 days after the work
 commences. Extensions shall be requested in writing and justifiable cause demonstrated. The Floodplain
 Administrator is authorized to grant, in writing, one or more extensions of time, for periods not more than 180
+days each.
 § 198-5.5. Suspension or Revocation.
 The Floodplain Administrator is authorized to suspend or revoke a permit issued under these regulations
 wherever the permit is issued in error or on the basis of incorrect, inaccurate or incomplete information, or in
@@ -1208,6 +1236,7 @@ Protection; and shall provide documentation of such notifications.
 D. For activities that propose to alter sand dunes in coastal high hazard areas (Zone V) and Coastal A Zones, an
 engineering analysis that demonstrates that the proposed alteration will not increase the potential for flood
 damage and documentation of the issuance of a New Jersey Coastal Zone Management permit under N.J.A.C.
+7:7.
 E. For analyses performed using Methods 5 and 6 (as described in N.J.A.C. 7:13) in flood hazard zones without
 base flood elevations (approximate A zones).
 § 198-6.4. Submission of Additional Data.
@@ -1218,6 +1247,9 @@ FIRMS, and to submit such data to FEMA for such purposes.  The analyses shall be
 professional engineer in a format required by FEMA. Submittal requirements and processing fees shall be the
 responsibility of the applicant.
 Article VII. Inspections
+& 198-7.1. General.
+Development for which a permit is required shall be subject to inspection. Approval as a result of an inspection shall
+not be construed to be an approval of a violation of the provisions of these regulations or the building code.
 Inspections presuming to give authority to violate or cancel the provisions of these regulations or the building code
 or other ordinances shall not be valid.
 § 198-7.2. Inspections of Development.
@@ -1362,6 +1394,7 @@ B. Fill and new structures are prohibited in floodways per N.J.A.C. 7:13
 In coastal high hazard areas and Coastal A Zones:
 A. New buildings shall only be authorized landward of the reach of mean high tide.
 B. The placement of manufactured homes shall be prohibited, except in an existing manufactured home park or
+subdivision.
 C. Basements or enclosures that are below grade on all sides are prohibited.
 D. The use of fill for structural support of buildings is prohibited.
 § 198-11.3. Sewer Facilities.
@@ -1373,8 +1406,13 @@ from the facilities into flood waters, or impairment of the facilities and syste
 § 198-11.4. Water Facilities.
 All new and replacement water facilities shall be designed in accordance with the New Jersey Safe Drinking Water
 Act (N.J.A.C. 7:10) and the provisions of Chapter 7 ASCE 24, to minimize or eliminate infiltration of floodwater into
+the systems.
+§ 198-11.5. Storm Drainage.
 Storm drainage shall be designed to convey the flow of surface waters to minimize or eliminate damage to persons
+or property
+§ 198-11.6. Streets and Sidewalks
 Streets and sidewalks shall be designed to minimize potential for increasing or aggravating flood levels.
+§ 198-11.7. Limits on Placement of Fill.
 Subject to the limitations of these regulations, fill shall be designed to be stable under conditions of flooding including
 rapid rise and rapid drawdown of floodwater, prolonged inundation, and protection against flood-related erosion and
 scour. In addition to these requirements, when intended to support buildings and structures (Zone A only), fill shall
@@ -1385,8 +1423,11 @@ In coastal high hazard areas and Coastal A Zones, alteration of sand dunes shall
 engineering analysis required by § 198-6.3. D of these regulations demonstrates that the proposed alteration will
 not increase the potential for flood damage. Construction or restoration of dunes under or around elevated buildings
 and structures shall comply with Section § 198-15.9.C of these regulations and as permitted under the NJ Coastal
+Zone Management Rules (N.J.A.C. 7:7).
+§ 198-11.9. Hazardous Materiais.
 The placement or storage of any containers holding hazardous substances in a flood hazard area is prohibited
 unless the provisions of N.J.A.C. 7:13 which cover the placement of hazardous substances and solid waste is met.
+Article XII. Manufactured Homes
 
 ## [Page 20](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8592a0a-9044-4a35-afa2-b555c0aa29eb/Minutes_August_9__2022.pdf?disposition=inline#page=20) (text recognition)
 
@@ -1423,6 +1464,7 @@ The placement of recreational vehicles shall not be authorized in coastal high h
 Recreational vehicles in flood hazard areas shall be fully licensed and ready for highway use and shall be placed
 on a site for less than 180 consecutive days.
 § 198-13.3. Permanent Placement.
+Recreational vehicles that are not fully licensed and ready for highway use, or that are to be placed on a site for
 more than 180 consecutive days, shall meet the requirements of § 198-15.2. for habitable buildings.
 Article XIV. Tanks
 § 198-14.1. Tanks.
@@ -1448,6 +1490,7 @@ system from entering or accumulating within the components.
 Not exceed the flood storage displacement limitations in fluvial flood hazard areas in  accordance
 with N.J.A.C. 7:13; and
 Not exceed the impacts to frequency or depth of offsite flooding as required by N.J.A.C. 7:13
+floodways.
 § 198-15.2. Requirements for Habitable Buildings and Structures.
 Construction and Elevation in A Zones not including Coastal A Zones
 No portion of a building is located within a V Zone
@@ -1486,7 +1529,7 @@ the entry and exit of floodwaters unless the structure is non-residential and th
 § 198-15.2A(4)(b) are met.
 Be constructed to meet the requirements of ASCE 24 Chapter 2;
 Have openings documented on an Elevation Certificate; and
-Have documentation that a deed restriction has been obtained for the lot if the enclosure is
+(e)  Have documentation that a deed restriction has been obtained for the lot if the enclosure is
 greater than six feet in height. This deed restriction shall be recorded in the Office of the County
 Clerk or the Registrar of Deeds and Mortgages in which the building is located, shall conform to
 the requirements in N.J.A.C. 7:13, and shall be recorded within 90 days of receiving a Flood
@@ -1557,6 +1600,7 @@ Flood Elevation.
 enclosure into a habitable area may subject the property owner to enforcement.
 § 198-15.3. Garages and accessory storage structures.
 Garages and accessory storage structures shall be designed and constructed in accordance with the Uniform
+Construction Code.
 § 198-15.4. Fences.
 Fences in floodways that have the potential to block the passage of floodwater, such as stockade fences and wire
 mesh fences, shall meet the requirements of § 198-6.3. A of these regulations.  Pursuant to N.J.A.C. 7:13, any
@@ -1597,6 +1641,7 @@ C.  On-site filled or mound sewage systems.
 In coastal high hazard areas and Coastal A Zones:
 A. Minor grading and the placement of minor quantities of nonstructural fill shall be permitted for landscaping and
 for drainage purposes under and around buildings.
+B. Nonstructural fill with finished slopes that are steeper than one unit vertical to five units horizontal shall be
 and structures
 C. Sand dune construction and restoration of sand dunes under or around elevated buildings are permitted
 without additional engineering analysis or certification of the diversion of floodwater or wave runup and wave
@@ -1618,14 +1663,20 @@ shall not include hazardous materials.
 August 09, 2022, Council Combined Meeting  L'age 42 of 40
 § 198-16.3. Floodway Encroachment.
 Temporary structures and temporary storage in floodways shall meet the requirements of § 198-6.3.A of these
+regulations.
+Article XVII. Utility and Miscellaneous Group U
+§ 198-17.1. Utility and Miscellaneous Group U.
 In accordance with Section 312 of the International Building Code, Utility and Miscellaneous Group U includes
 buildings and structures that are accessory in character and miscellaneous structures not classified in any specific
 occupancy in the Building Code, including, but not limited to, agricultural buildings, aircraft hangars (accessory to
 a one- or two-family residence), barns, carports, communication equipment structures (gross floor area less than
 1,500 sq. ft.), fences more than 6 feet (1829 mm) high, grain silos (accessory to a residential occupancy), livestock
+shelters, private garages, retaining walls, sheds, stables, tanks and towers.
+§ 198-17.2. Flood Loads.
 Utility and miscellaneous Group U buildings and structures, including substantial improvement of such buildings
 and structures, shall be anchored to prevent flotation, collapse or lateral movement resulting from flood loads
 including the effects of buoyancy, during conditions up to the Local Design Flood Elevation as determined in § 198-
+3.3.
 § 198-17.3. Elevation.
 Utility and miscellaneous Group U buildings and structures, including substantial improvement of such buildings
 and structures, shall be elevated such that the lowest floor, including basement, is elevated to or above the Local
@@ -1636,9 +1687,13 @@ Fully enclosed areas below the design flood elevation shall be constructed in ac
 ASCE 24 for new construction and substantial improvements. Existing enclosures such as a basement or
 crawlspace having a floor that is below grade along all adjoining exterior walls shall be abandoned, filled-in, and/o
 otherwise modified to conform with the requirements of N.J.A.C. 7:13 when the project has been determined to be
+a substantial improvement by the Floodplain Administrator.
+§ 198-17.5. Flood-Damage Resistant Materials.
 Flood-damage-resistant materials shall be used below the Local Design Flood Elevation determined in § 198-3.3
+§ 198-17.6. Protection of Mechanical, Plumbing, and Electrical Systems.
 Mechanical, plumbing, and electrical systems, equipment and components, heating, ventilation, air conditioning,
 plumbing fixtures, duct systems, and other service equipment, shall be elevated to or above the Local Design Flood
+Elevation determined in § 198-3.3.
 Exception: Electrical systems, equipment and components, and heating, ventilating, air conditioning, and plumbing
 appliances, plumbing fixtures, duct systems, and other service equipment shall be permitted to be located below
 the Local Design Flood Elevation provided that they are designed and installed to prevent water from entering or
@@ -1646,6 +1701,7 @@ accumulating within the components and to resist hydrostatic and hydrodynamic lo
 effects of buoyancy, during the occurrence of flooding to the Local Design Flood Elevation in compliance with the
 flood-resistant construction requirements of ASCE 24. Electrical wiring systems shall be permitted to be located
 below the Local Design Flood Elevation provided they conform to the provisions of NFPA 70 (National Electric
+Code).
 SECTION 3: INCONSISTENT ORDINANCES
 Any ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed to the
 extent of such inconsistency.
@@ -1676,6 +1732,7 @@ COUNCIL COMMENT
 Council Person DeCaro  Council Person DeCaro stated that our local standing business need to be supported
 Council Person DePalma Council Person DePalma clarified the increased certificate of insurance amounts
 Council Person Dr. Greenberg-Belli Council Person Dr. Greenberg-Belli stated that small businesses need to
+be protected and that this ordinance needs to be discussed further.
 
 ## [Page 24](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8592a0a-9044-4a35-afa2-b555c0aa29eb/Minutes_August_9__2022.pdf?disposition=inline#page=24) (text recognition)
 
@@ -1731,11 +1788,12 @@ private property
 Approval of the location is required by the Zoning Officer and Department of Police. The Zoning
 or Department of Police may deny a permit to any person or entity upon making a  determination  that the
 proposed location presents a danger to health, safety or
-A hearing of any denial of a permit shall be allowed upon request of an unsuccessful  applicant if such
+welfare.
+J.!  A hearing of any denial of a permit shall be allowed upon request of an unsuccessful  applicant if such
 request for hearing is made within five days of the denial of any permit.  The Township Administrator or his or
 her designee shall conduct the said hearing
-No signs or banners are permitted attracting business to the licensed location.
-No other merchandise shall be offered for sale, such as but not limited to dolls, stuffed
+K.J.  No signs or banners are permitted attracting business to the licensed location.
+L.K.  No other merchandise shall be offered for sale, such as but not limited to dolls, stuffed
 paintings, furniture.
 M.L  No such sales are permitted upon municipal lands.
 N.M.  Nothing in this chapter shall prohibit any florist shop, supermarket or other business  normally selling
@@ -1818,6 +1876,8 @@ COURT REGULATING THE USE OF SAID ROADWAYS
 BE IT ORDAINED By the Township Council of the Township of Old Bridge, County of Middlesex, State of New
 Jersey as follows:
 SECTION 1:  PURPOSE
+The purpose of this Ordinance is to grant permission to the Old Bridge Township Police Department to
+effectively make the provisions of Subtitle One Chapter 5A of Title 39 (the "Act) with various traffic regulations
 applicable to the property commonly known as Woodhaven Village section 2 which allows the regulation of said
 roadways by motor vehicles
 The representative of the Woodhaven Village Inc. has filed a written request with the Township of Old
@@ -1853,6 +1913,7 @@ Council shall have also adopted a resolution declaring an emergency and at least
 of the council vote in favor of such resolution.
 On a motion by Council Person Walker seconded by Council Person Dr. Greenberg -Belli, with everyone
 present in favor, Ordinance 2022-24 was introduced and passed on first reading.
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
 Absent from Dais: None
@@ -2034,20 +2095,21 @@ maximum of 2.5 spaces per 1,000 square feet.
 twenty-five (25) feet to any rear and side lot line.
 [4]  Parking areas and commercial buildings shall be separated by a
 minimum distance of ten (10) feet.
-Loading spaces shall be provided for each tenant space in accordance
+[5]  Loading spaces shall be provided for each tenant space in accordance
 with the provisions of Schedule G and Section 250-55 of the Land
 Development Ordinance.
-Overhead garage doors. Overhead garage doors for an individual flex space shall not
+(g)  Overhead garage doors. Overhead garage doors for an individual flex space shall not
 exceed ten (10) feet in height.
 Outdoor storage. Storage of equipment, goods, and materials shall be limited to the
 confines of the building. Any outdoor storage is prohibited.
-Design standards. In addition to the design standards otherwise set forth in Article X of the
+(7)  Design standards. In addition to the design standards otherwise set forth in Article X of the
 Land Development Ordinance, the following design standards shall apply to all developments
 in the EDO-4 Zoning District. Where standards contained herein conflict with the standards
 otherwise set forth in Article X, the standards herein shall govern.
 Orientation and spacing of buildings:
 [1]  The longer of the front facades of commercial buildings shall be oriented
 as reasonably as possible, to be parallel to adjoining highways, and
+roads.
 12]  The front facades of commercial buildings shall be aligned, as
 reasonably as possible, to one another.
 Buildings shall be designed with architectural treatments (fenestration,
@@ -2055,6 +2117,7 @@ porticos, recesses, porches, colonnades, brick/stone/masonry accents,
 etc.) so that every facade that can be easily seen from any street, public
 parking lot or public area will not contain a blank wall space greater than
 40 feet in length.
+(b)
 Benches, trash receptacles and planters shall be provided in  common sitting
 areas and, when provided, at bus stops.
 Bicycle parking spaces for bicycle racks shall be provided at the following
@@ -2087,6 +2150,7 @@ shall be ten (10) feet.
 *The requirements contained herein enumerate general sidewalk
 requirements. Sidewalks and bikeways along county roads or state
 highways shall be held to Middlesex County and NJDOT requirements,
+respectively.
 SECTION 5:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed to the
 extent of such inconsistency.
@@ -2094,9 +2158,11 @@ SECTION 6: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such adjudication shall
 apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid
 and effective.
+SECTION 7:  COPIES OF ORDINANCE
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public examination
 and acquisition. Copies are available for inspection or acquisition during regular weekday working hours and
 arrangements have been made for the publication of said proposed Ordinance in pamphlet or other similar form
+SECTION 8:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption of this
 Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions of N.J.S
 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further directed
@@ -2156,13 +2222,13 @@ may deliver either alternating current or, consistent with fast charging equipme
 325-8 Limitations and restrictions on use of EVSE parking spaces.
 The Township may designate parking spaces for use as electric vehicle charging stations. Use of said charging
 station spaces shall be limited and restricted in accordance with the following
-It shall be unlawful for any person to park or leave standing a vehicle, including an electric vehicle
+(1)  It shall be unlawful for any person to park or leave standing a vehicle, including an electric vehicle
 subject to the requirements of the article, in a designated EVSE parking space unless the vehicle
 is an electric vehicle and is connected for electric charging purposes. Only one electric vehicle shall
 occupy any space designated as an electric vehicle charging space or EVSE, and no person shall
 park except within the boundaries of the defined space.
-Non-electric vehicles are prohibited from parking in any designated EVSE parking spaces.
-Electric vehicles are only authorized to park in designated EVSE parking spaces during the time
+(2)  Non-electric vehicles are prohibited from parking in any designated EVSE parking spaces.
+(3)  Electric vehicles are only authorized to park in designated EVSE parking spaces during the time
 that a vehicle is connected for electric charging purposes, up to a maximum of four hours. When a
 vehicle is no longer charging, the owner or operator of said vehicle shall be required to remove the
 vehicle from the designated EVSE parking space.
@@ -2273,7 +2339,7 @@ NOW THEREFORE, BE IT ORDAINED by the Township Council of the Township of Old Bri
 Middlesex and State of New Jersey as follows:
 The recitals set forth above are incorporated by reference and made a part hereof as though more
 fully set forth at length.
-Pursuant to N.J.S.A. 40A: 12-13 (c), it is hereby determined that the real property more commonly
+Section 2.  Pursuant to N.J.S.A. 40A: 12-13 (c), it is hereby determined that the real property more commonly
 referred to as Block 21001, Lot 4.11 on the Tax Map of the Township of Old Bridge and comprised of approximately
 39.86 acres and no associated improvements thereon, is not needed for any municipal purpose and pursuant to
 N.J.S.A. 40A:12-13(c) and N.J.S.A. 40A:12A-8 (g), the Township of Old Bridge is hereby authorized to sell Block
@@ -2281,9 +2347,9 @@ N.J.S.A. 40A:12-13(c) and N.J.S.A. 40A:12A-8 (g), the Township of Old Bridge is 
 Vision Old Bridge IV Urban Renewal Entity, LLC is a duly incorporated urban renewal corporation, a redeveloper
 pursuant to the Local Redevelopment and Housing Law and that this sale in being made in conjunction with the Old
 Bridge Crossroads Redevelopment Plan.
-The sale is contingent upon and subject to the execution of a Redeveloper Agreement by and
+Section 3.  The sale is contingent upon and subject to the execution of a Redeveloper Agreement by and
 between Vision Old Bridge IV Urban Renewal Entity, LLC and the Old Bridge Redevelopment Agency.
-To the extent required, the Mayor and Municipal Clerk are hereby authorized to execute such
+Section 4.  To the extent required, the Mayor and Municipal Clerk are hereby authorized to execute such
 documents that may be required, including a contract of sale, to memorialize the sale and transfer of the Block
 21001, Lot 4.11 on behalf of the Township of Old Bridge, subject to final review and approval of the terms and
 conditions of such documents by the Township Administrator and Township Attorney.
@@ -2312,16 +2378,17 @@ WHEREAS, the Township of Old Bridge advertised and received bids for Contract #2
 Annual Curb Replacement Program (Capital) contract for the Township of Old Bridge; and
 WHEREAS, bids were received and opened on July 14, 2022; and
 WHEREAS, six (6) bids were received from the following vendors:
-1. Lancha Construction Corp
-2.  Z Brothers Concrete Contractor
-3.  Nava Construction, LLC
-4. Black Rock Enterprises LLC
-5. S. Batata Construction
-6.  Capital Paving & Contracting
+1. Lancha Construction Corp  $305,852.20
+2.  Z Brothers Concrete Contractor  $314,484.06
+3.  Nava Construction, LLC  $337,796.00
+4. Black Rock Enterprises LLC  $410,000.00
+5. S. Batata Construction  $483,150.00
+6.  Capital Paving & Contracting  $497,475.00
 WHEREAS, Township Engineer, Nicole Shapiro, PE, PP, CME, has reviewed past experience of the apparent
 low bidder, Lancha Construction Corp., and has determined that their performance in the past for the Township of
 Old Bridge has been completely satistactory; and
 the Engineers estimate was $377,900.00 and based on lowest bid and previous work performed for Old Bridge
+Township she recommends that a contract be awarded to Lancha Construction Corp. as they are the lowest
 responsible bidder; and
 WHEREAS, Township Business Administrator and Township Attorney have reviewed the bids and recommend
 that a contract be awarded to the lowest responsible bidder; and
@@ -2360,7 +2427,7 @@ WHEREAS, the Township of Old Bridge intends to upgrade the 3,000 sq. ft. floorin
 Civic Center. A stormwater pump station was designed and constructed within the Civic Center Amphitheater project
 to eliminate future flooding; and
 WHEREAS, two (2) bids were received from the following bidders:
-1. NELA Carpentry & Masonry
+1. NELA Carpentry & Masonry  $73,000.00
 George Koustas Painting
 WHEREAS, Township Engineer, Nicole S. Shapiro, PE, PP, CME has reviewed the
 bids and has issued a memorandum dated July 22, 2022, recommending the Contract #2022-44 be awarded to
@@ -2378,7 +2445,10 @@ said project and bid proposal submitted by said bidder.
 2.  The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds # TRUST certifying the existence of a sufficient appropriation
 to fund the said contract.
-3.
+3.  The Mayor and Township Clerk are hereby authorized to sign the contract
+documents necessary to effectuate the award of this contract. The Township
+Attorney shall review any and all contractual documents prepared in furtherance
+of this award
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract prepared by the Director of Law that is signed by
 the Contractor and the Mayor and Township Clerk.
@@ -2422,7 +2492,8 @@ WHEREAS, the bids were received and opened on July 21, 2022; and
 WHEREAS, one (1) bid was received:
 Complete Security Systems, Inc. Monitoring  $ 5,400.00  Compete
 Security Systems, Inc. Inspections  $16,220.30
-Compete Security Systems, Inc. Hourly fee
+Compete Security Systems, Inc. Hourly fee  125.00
+and
 WHEREAS, the Township Council wishes to award the project for fire/burglar alarm monitoring and
 inspections which include fire/burglar alarm two (2) times per year and sprinkler one (1) time per year under Contract
 #2022-55 for the Township of Old Bridge Municipal Complex; and
@@ -2462,7 +2533,7 @@ requirements the Local Public Contracts Law, N.J.S.A. 40A:11-1 et seq. for Contr
 services annually and time and material basis for new projects; and
 WHEREAS, two (2) bids were received and opened on July 21, 2022.
 WHEREAS, bids were received from the following vendors:
-Ignatiuz Software Pvt. Ltd. Annual
+Ignatiuz Software Pvt. Ltd. Annual  $18,480.00
 $75.00 per hour
 Mazzanti Technologies Annual  $19,900.00
 $VARIOUS per hour
@@ -2646,6 +2717,7 @@ bid and is recommending the Contract #2022-63 be awarded to Precise Construction
 exceed $621,290.00 (CDBG & Capital) subject to availability of funds; and
 WHEREAS, the Township Council wishes to award the contract #2022-63 for the
 Municipal Courtyard Improvement project within the Township of Old Bridge to Precise Construction Inc. as lowest
+responsible bidder.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County
 of Middlesex, State of New Jersey, as follows:
 1.  Precise Construction Inc., having address at 1016 Highway 33, Freehold, New Jersey 07728, is
@@ -2731,6 +2803,7 @@ RESOLUTION NO. 22-198
 RESOLUTION AUTHORIZING PLANNING BOARD TO UNDERTAKE A PRELIMINARY INVESTIGATION TO
 DETERMINE WHETHER CERTAIN PROPERTIES QUALIFY FOR DESIGNATION AS A NON-
 CONDEMANTION AREA IN NEED OF REDEVELOPMENT PURSUANT TO N.J.S.A. 40A:12A-1 ET SEQ. (OLD
+BRIDGE LANDFILL/SOMMER PROPERTY STUDY AREA
 WHEREAS, the Local Redevelopment and Housing Law, N.J.S.A. 40A: 12A-1 et seq., as amended and
 
 ## [Page 40](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a8592a0a-9044-4a35-afa2-b555c0aa29eb/Minutes_August_9__2022.pdf?disposition=inline#page=40) (text recognition)
@@ -2956,8 +3029,11 @@ NOW, THEREFORE, BE IT RESOLVED, by the Township Council of the Township of Old
 Bridge, County of Middlesex, State of New Jersey that the Performance Guarantee with respect to
 WAWA Store #989, Block 22000, Lot 1, Application #35-15P is hereby released subject to the above listed
 conditions
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 22-208
 RESOLUTION APPROVING AN AMENDMENT TO THE SECOND EXTENSION OF SHARED SERVICES
 AGREEMENT BETWEEN THE TOWNSHIP OF OLD BRIDGE AND OLD BRIDGE BOARD OF EDUCATION
+FOR SCHOOL SECURITY
 WHEREAS, the Old Bridge Board of Education (BOE) previously contracted with the Township of Old
 Bridge for purposes of providing the Board of Education with Old Bridge Township Police Officers designated to be
 assigned to selected Old Bridge Township Public Schools as School Resource Officers (SRO) on a daily basis to
@@ -3214,7 +3290,10 @@ WAIVING PLANNING BOARD CAPITAL REVIEW FEES OF THE PROPOSED DISBROW ROAD ONE-
 MILLION GALLON ELEVATED WATER STORAGE TANK
 On a motion by Council Person Paskitti seconded by Council Person DePalma, with everyone present in
 tavor, waiving planning board application fee for elevated water storage tank for the OBMUA was
+approved
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, and Council President
+Sohor
 Nays: Desai
 Abstentions: Murphy and Walker
 Absent from Dais: None
@@ -3246,7 +3325,7 @@ Saturday August 13th from 2:00pm to 10:00pm event will have Arts, Crafts, Live M
 with Fireworks. For 21 and older guests the Lawrence Harbor Fire department will be hosting Beer Garden proof
 of age is required this event will take rain or shine.
 6. PARKS AND RECREATION
-for Old  Bridge Day September 25th are posted on the Township Website,
+Vendor  application  for Old  Bridge Day September 25th are posted on the Township Website,
 please Visit OldBridge.com/recreation
 7. SHARE SERVICE AGREEMENT WITH THE OBMUA
 I meet to discuss potential sharing of information and various Services the Township agreed to waive all

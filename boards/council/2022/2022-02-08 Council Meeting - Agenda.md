@@ -58,14 +58,24 @@ New Jersey, Amending Chapter 10 Entitle "Traffic" Specifically Section 10-
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/36213911-c992-42e0-aecc-0dc208c7049d/Final_Numbered_Agenda_2-8-22.pdf?disposition=inline#page=2) (text recognition)
 
-Department's Men's Shower & Locker Room Kenovations with a Decrease in
+6. CONSENT AGENDA
+22-54  C-1  Emergency Temporary Budget Appropriations for CY2022 Budget in the  FIN
+Amount of $384,757.00.
+22-55  C- 2  Resolution Approving the CY 2021 Reserve Budget Transfers in the Amount FIN
+of $100,000.00 in the Current Fund Permitted During the First Three Months
+of CY 2022
+22-56  C- 3  Awarding Contract #2022-09PS to Brown & Brown Insurance as the Health  FIN
+Insurance Consultant, Not to Exceed $35,000.00 (Paid thru Health Insurance
+& Qualified under Fair & Open Process)
+22-57  C- 4  Approving Change Order #1 to Contract #2020-69 (Final) for the Police  ENG
+Department's Men's Shower & Locker Room Renovations with a Decrease in
 the Contract Amount by $1,637.10 from $136,200.00 to $134,562.90 (1.20%
 decrease)
-7. DISCUSSION ORDINANCE(S)
+DISCUSSION ORDINANCE(S)
 Discussion on Increase Of Recreation Fees Ordinance
 CLK
 8. ORDINANCE(S) FOR FIRST READING
-2022-04  FR-1  Amending Old Bridge Township Code Chapter 250-105 Entitled  PZB
+2022-04  FR- 1  Amending Old Bridge Township Code Chapter 250-105 Entitled  PZB
 "Professional Review Fees and Escrow" Ordinance
 9. REPORT OF THE TOWNSHIP CLERK, TOWNSHIP ATTORNEY AND
 ADMINISTRATIVE REPORT

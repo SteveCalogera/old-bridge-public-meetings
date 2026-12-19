@@ -7,6 +7,12 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5e0e4c63-f262-43ad-bb88-a59960f6fa40/2021-07-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF  OLD
+BRIDGE  Township of Old Bridge
+Department of Community Development
+Planning Department
+Old Bridge Planning Board Minutes of July 06, 2021
+MINUTES OF THE MEETING
 FLAG SALUTE:
 STATEMENT - OPEN PUBLIC MEETINGS ACT:
 Adequate notice of this meeting of the Old Bridge Township Planning Board has been provided in
@@ -36,11 +42,17 @@ Martin Pinck, Joseph Pedi, Chairwoman Barbara Cannon
 Nays:  none
 Abstain:  none
 Absent:  Dean Marucci, Kevin Garcia
-One Old Bridge Plaza • Old Bridge, New Jersey 08857 * (732) 721-5600 Ext. 2365 • Fax (732) 607-7941
+One Old Bridge Plaza * Old Bridge, New Jersey 08857 * (732) 721-5600 Ext. 2365 * Fax (732) 607-7941
 Website: www.oldbridge.com
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5e0e4c63-f262-43ad-bb88-a59960f6fa40/2021-07-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+COUNCIL REFERRAL:
+• Council Referral Authorizing the Planning Board to undertake a preliminary investigation to
+determine whether certain properties qualify for designation as an area in need of redevelopment
+(Global Landfill Study)
+Veena Sawant, Township Planner made a brief presentation to the Old Bridge Planning Board to authorize the
+Planner to undertake a preliminary investigation to determine whether Block 4185 Lots 12.11, 12.12, 25.11, 26,
 28.11 and 28.12 (Global Landfill Property) to determine whether certain properties qualify for designation as an
 area in need of redevelopment. (See map attached with was presented to the Board).
 The Planning Board is n support of the study and recommended the Planner undertake a preliminary investigation
@@ -52,7 +64,7 @@ Martin Pinck, Joseph Pedi, Chairwoman Barbara Cannon
 Nays:  none
 Abstain:  none
 Absent:  Dean Marucci, Kevin Garcia
-RESOLUTION:  AI RESOLUTIONS MEMORIALIZED
+RESOLUTION:  AII RESOLUTIONS MEMORIALIZED
 • Resolution Authorizing the Planning Board to undertake a preliminary investigation to determine
 whether certain properties qualify for designation as an area in need of redevelopment (Global
 Landfill Study)
@@ -60,8 +72,8 @@ Motion to Approve:  Steve Mamakas
 Second:  Erik DePalma
 Ayes:  Erik DePalma, Edward Lauer, Steve Mamakas, Ernest Schmitz, Kasey Lenning,
 Martin Pinck, Joseph Pedi, Chairwoman Barbara Cannon
-Nays:
-Abstain:
+Nays:  none
+Abstain:  none
 Absent:  Dean Marucci, Kevin Garcia
 • Extension of Representation for Litigation RD Management vs Old Bridge Planning Board in the
 amount of $5,000.00
@@ -77,6 +89,12 @@ July 6, 2021
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5e0e4c63-f262-43ad-bb88-a59960f6fa40/2021-07-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+RESOLUTION:  AIL RESOLUTIONS MEMORIALIZED
+• APPL# 05-2021P  Woodhaven Village Phase 6  Resolution of Approval
+Motion to Approve:  Steve Mamakas
+Second:  Edward Lauer
+Ayes:  Erik DePalma, Edward Lauer, Steve Mamakas, Ernest Schmitz, Kasey Lenning,
+Martin Pinck, Joseph Pedi, Chairwoman Barbara Cannon
 Nays:  none
 Abstain:  none
 Absent:  Dean Marucci, Kevin Garcia
@@ -93,10 +111,10 @@ COMPLETENESS WAIVERS:
 Block 14263  Lot: 10  item# 52- tree permit plan and application
 Ticetown Road
 Proposing two lot subdivision
-Zone: R40
+Lone: R40
 Brian Whiteman, Esquire
 Denied - Applicant must submit a tree plan or add details to the landscaping plan
-Motion to Deny Waiver:  Edward Lauer
+Motion to Deny Waiver: Edward Lauer
 Second:  Martin Pinck
 Ayes:  Erik DePalma, Edward Lauer, Steve Mamakas, Ernest Schmitz, Kasey Lenning,
 Martin Pinck, Joseph Pedi, Chairwoman Barbara Cannon
@@ -117,7 +135,13 @@ July 6, 2021
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5e0e4c63-f262-43ad-bb88-a59960f6fa40/2021-07-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
-Abstain:  none
+Application continued to September 7, 2021 with Further Notice
+Motion to Approve:  Edward Lauer
+Second:  Erik DePalma
+Ayes:  Erik DePalma, Edward Lauer, Steve Mamakas, Ernest Schmitz, Kasey Lenning,
+Martin Pinck, Joseph Pedi, Chairwoman Barbara Cannon
+Nays:
+Abstain:
 Absent:  Dean Marucci, Kevin Garcia
 GENERAL PUBLIC COMMENTS
 No public present at the meeting for comment.
@@ -135,9 +159,12 @@ July 6, 2021
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5e0e4c63-f262-43ad-bb88-a59960f6fa40/2021-07-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
-B4185, L12.11  IS HIGHWAY 9
+GLOBAL LAND FILL
+AREA IN NEED OF INVESTIGATION STUDY
+128-
+B4185, L28.11
+B4185, L12.11
 B4185, L12.12
-B4185, L
-B4185, L25.11  84185, L28.11
-AREA IN NEED OF INVESTIGATION STUDY  GLOBAL LAND FILL
+84185, L26
+84185, L25.11
 Date: July 06, 2021

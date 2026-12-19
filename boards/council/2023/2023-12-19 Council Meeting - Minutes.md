@@ -19,6 +19,7 @@ for peace all over the world. Council President Sohor asked Council Person Paski
 Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance
 with the Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting
 has been posted in public places. Next open public meeting of the Council will be held on Monday,
+January 1, 2024, at 12:00 Noon and January 16, 2024 at 7:30 pm.
 Roll call by Clerk Hutchinson showed the following answering present:
 Council Persons DeCaro, Desai, (7:33) DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker,
 and Council President Sohor
@@ -40,8 +41,11 @@ members.
 BILL LIST
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli with
 everyone present in favor, the bill list in the amount of $12,611,114.95 was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker,
 and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 23-269
@@ -81,6 +85,8 @@ everyone present in favor, the amendment adding "and in accordance with §250-88
 (4) (8)(f) was approved.
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker, and
 Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 On a motion by Council Person Greenburg-Belli seconded by Council Person DePalma, with
 everyone present in favor, Ordinance 23-23 was approved as amended.
@@ -232,6 +238,7 @@ SECTION 2: §250-104 "Fees" of the Code of the Township of Old Bridge be and is 
 follows (additions are bolded and underlined; deletions have strikethrough.):
 §250-104 Fees
 (a) Minor subdivision: $850
+(b) Major subdivision.
 111 Preliminary approval: $850 plus $75 per lot.
 [21 Final approval: $850 plus $40 per lot.
 [31 Amended Preliminary and Final approval: The Administrative Officer may
@@ -352,6 +359,7 @@ plan entitled "Roadway Vacation Sketch of a Portion of Martin Street for Townshi
 26001, Lots 11.11 & 21.15" and prepared by Wm. DiMarzo & Son, Assoc., Inc., consisting of one sheet anc
 dated November 29, 2023, a copy of which is attached hereto as Exhibit  "A" and is more particularly
 described in metes and bounds descriptions attached hereto as Exhibit "B" and Exhibit "C," respectively;
+and
 WHEREAS, upon vacation of the Property, the Township further desires, pursuant to N.J.S.A
 40:60-28, to authorize the sale of those portions of the Property more particularly described in Exhibit B
 and Exhibit C to the adjoining property owners at such price as the Township deems fair and just, which is
@@ -418,7 +426,7 @@ Limitsi is hereby amended by adding the following streets [additions are bolded 
 have strikethrough]:
 Regulatory and warning signs shall be erected and maintained to affect the above below designated
 speed limits.
-Name of Street
+Name of Street  Speed Limit
 Aster Circle  35  Both directions,
 entire length except
 between Geranium
@@ -476,6 +484,7 @@ On a motion by Council Person Dr. Greenberg-Belli seconded by Council Person Pas
 everyone present in favor, Ordinance 23-28 was approved.
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker, and
 Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -497,6 +506,7 @@ herein below.
 SECTION 2: 10-19.7b HANDICAPPED PARKING DESIGNATIONS
 Section 10-19.7b entitled " Handicapped parking on street for private residences" is hereby
 amended by the addition of one new residential parking space as follows:
+Name of Street
 110 Pacific Blvd
 SECTION 3: INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are
@@ -564,7 +574,7 @@ WHEREAS, it is necessary to formally cancel said balances so that the balance, i
 debt may be cancelled and that any funded balance may be dedicated to the payment of debt services;
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the following unexpended and dedicated balances of General Capital appropriations be cancelled:
-Combined Council Meeting December 19, 2023
+Combined Council Meeting December 19, 2023  Page 1 of 17
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/75e54797-42cd-47bc-b587-2fb1c665be20/Minutes_December_19__2023.pdf?disposition=inline#page=10) (text recognition)
 
@@ -637,19 +647,23 @@ WHEREAS, thirteen (13) bids were received from the following vendors:
 9.  AJM Contractors, Inc.  $ 933,611.80
 10. Z Brothers Concrete Contractor  $ 954,563.50
 11. Crossroads Paving  $1,018.374.50
-$1,094,290.00
-$1,153.532.00
+12. L&L Paving Company Inc.  $1,094,290.00
+13. S. Brothers, Inc.  $1,153.532.00
 WHEREAS, Township Engineer, Nicole Shapiro, PE, PP, CME issued a memo on December 14,
+2023 with the Engineers estimate of $817,519.00; and
 WHEREAS, Phase I includes the resurfacing of Throckmorton Lane from NJSH Route 9 to Hastings
 Road. Phase II will include the resurfacing of Throckmorton Lane from Hastings Road to Cindy Street. The
 work includes milling, resurfacing, drainage improvements, pavement striping & markings and replacement
+of inlet grates, head pieces and ADA compliant curb ramps; and
 WHEREAS, the Township Engineer by memorandum dated December 14, 2023 has recommended
 that the contract be awarded to Fischer Contracting Inc as lowest responsible bidder after completing
 WHEREAS, the Finance Department and Legal Department have reviewed said bids and the
 Township Engineers recommendation memorandum and Fischer Contracting Inc. is the lowest responsible
+bidder; and
 WHEREAS, Township Council wishes to award the contract for Throckmorton Lane Phase I and II
 Resurfacing within the Township of Old Bridge to Fischer Contracting, Inc.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge.
+County of Middlesex, State of New Jersey, as follows:
 Fischer Contracting, Inc. with principal offices located at 10 Short Hills Lane, Scotch Plains, New
 Jersey, 07076, is hereby awarded a Contract #2023-40 in the amount not to exceed $816,975.94
 for the Throckmorton Lane Phase I and II Resurfacing project within the Township of Old Bridge in
@@ -678,6 +692,7 @@ WHEREAS, the Township of Old Bridge has agreed to provide the Township of Monroe
 service at the rate of $15,600.00 per year ($1,300.00 per month) as an administrative fee and $30.00 per
 day Daily Boarding Fee, $32.00 Daily Boarding Fee (Quarantine), $45.00 per day Daily Boarding Fee
 (vicious/potentially dangerous dog) and transportation to Monroe's veterinarian at $25.00 per occurrence;
+and
 WHEREAS, the Township of Monroe is authorized to enter into this Shared Services Agreement
 with the Township of Old Bridge pursuant to the provisions of Uniform Shared Services and Consolidation
 Act, N.J.S.A. 40A:65-1 et seq; and
@@ -710,7 +725,11 @@ disabled as of the date of same, and
 WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
-$ 5,243.25
+Billing to be  Refund
+Cancelled  Amount
+2022  $ 3,981.60  $ 3,981.60
+2023  $10,486.49  $10,486.49
+2024  $ 5,243.25
 On a motion by Council Person Greenberg-Belli, seconded by Council Person Paskitti Resolution
 23-273 was approved.
 Roll Call Vote
@@ -744,7 +763,7 @@ Department District #2 which will permit Old Bridge Fire District #2 to use and 
 Township of Old Bridge at whatever rate the Township purchases fuel at plus .05 cent per gallon; and
 WHEREAS, in the spirit of inter-municipal cooperation and in furtherance of the principles
 underlying the act, the Township of Old Bridge and the Old Bridge Fire District #2 (collectively, the "parties")
-Page 1 of 17
+Combined Council Meeting December 19, 2023  Page 1 of 17
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/75e54797-42cd-47bc-b587-2fb1c665be20/Minutes_December_19__2023.pdf?disposition=inline#page=13) (text recognition)
 
@@ -839,6 +858,8 @@ On a motion by Council Person Murphy, seconded by Council Person DePalma Resolut
 was approved.
 Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Murphy, Paskitti, and Council
+President Sohor
+Nays: None
 Abstentions: Council Person Walker
 Absent from Dias: None
 Council Person DePalma asked what the reason is for the increase. Township Engineer Shapiro
@@ -905,6 +926,7 @@ principal residence and meet certain income limits. The current filing season fo
 based on 2020 residency, income, and age. The filing deadline is Friday, December 29th, 2023. Most
 homeowners can file online, or by phone with an identification number and PIN. Renters may file online
 and do not need an ID and PIN. For more information, please visit nj.gov/treasury/taxation/anchor.
+3. FALL LEAF COLLECTION
 Our fall leaf collection program ended on Friday. If you still have leaf bags at the curb, contact the
 Department of Public Works at x6140 or email PublicWorks@OldBridge.com to make an
 appointment.
@@ -1034,6 +1056,7 @@ ADJOURNMENT
 On a motion by the Council Person Greenberg-Belli, seconded by Council Person Walker, with
 everyone present in favor, adjournment at 10:29pm was approved.
 Ayes: Councilmembers DeCaro, Desai, DePalma, Greenberg-Belli, Murphy, Walker, and Council
+Nays: None
 Abstentions: None
 Absent from Dais: None
 Hang & lets

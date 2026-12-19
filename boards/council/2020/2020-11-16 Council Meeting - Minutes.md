@@ -131,7 +131,7 @@ Motion/ Second  Roll Call
 YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
-Second  Dr. Greenberg- Belli
+Second  Dr. Greenberg- Belli  _ X
 Mr. Merwin
 Motion  Mr. Murphy  X
 Mr. Paskitti
@@ -208,7 +208,7 @@ Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Motion  Mr. Paskitti
-Second  Mr. Razzoli
+Second  Mr. Razzoli  XXXXX
 Ms. Walker
 President Sohor
 Council Vice President Walker noted the bills list for November 16, 2020 (November 6,
@@ -253,6 +253,7 @@ in other department except for the pandemic related overtime continuing in the p
 For the police department, the total overtime was $34,348.39. Deducting grants for $2,803.41, and
 ETO $13,028.95 for a net overtime of $18,516.03, representing 560.50 man/woman hours. There
 were no special events, and officer remains out after an on-duty injury. Two officers are
+quarantined.
 PRELIMINARY PUBLIC COMMENTS
 Council President Sohor opened to public comment.
 Matt Morgan, 84 Greenwood, spoke regarding the recent election and thanked poll workers
@@ -584,7 +585,7 @@ Second  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
-Motion  Mr. Razzoli
+Motion  Mr. Razzoli  XXXXX
 Ms. Walker
 President Sohor
 RESOLUTION 373-2020
@@ -722,6 +723,7 @@ Motion/ Second  Roll Call
 YAY NAY ABSTAIN ABSENT
 Ms. Brown
 Mr. DePalma
+× ×
 Second  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
@@ -831,6 +833,9 @@ Old Bridge, County of Middlesex, State of New Jersey as follows:
 1.  A contract for professional services is authorized to be entered into with French and
 Parrello Associates, PA located at 1800 Route 34, Suite 101, Wall, New Jersey 07719
 in the amount not to exceed $152,300.00 for professional engineering services
+pertaining to the design of Old Bridge-Matawan Road (CR516) pedestrian safety
+sidewalk improvement project in accordance with their proposal dated October 30,
+2020, a copy of which is on file with the Township Engineer and Municipal Clerk.
 2.  The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #377-2020 certifying the existence of a sufficient appropriation
 to fund the said contract.
@@ -1095,7 +1100,7 @@ Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXX XXXXX
 Mr. Paskitti
 Motion  Mr. Razzoli
 Ms. Walker
@@ -1246,7 +1251,7 @@ Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
-Mr. Paskitti
+Mr. Paskitti  XXX
 Motion  Mr. Razzol
 Ms. Walker
 President Sohor
@@ -1650,7 +1655,7 @@ Motion  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
-Second  Mr. Razzoli
+Second  Mr. Razzoli  XXXXX
 Ms. Walker
 President Sohor
 Prior to roll call Councilmember Brown requested clarification on this resolution. Recreation
@@ -1749,7 +1754,7 @@ applicable WQM plan(s).
 Motion/ Second  Roll Call
 YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
-Mr. DePalma
+Mr. DePalma  X X
 Second  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
@@ -2022,7 +2027,8 @@ and three tractor-trailer vehicles shall be provided. Any means of ingress and
 egress and parking areas must be on a dust free surface. This requirement shall be
 subject to the review and approval by the Zoning Officer and Police Department.
 A food truck shall not occupy an area that is equivalent to the area of two parking
-The food truck location must not affect any existing approved site plan, if any,
+spaces or 400 square feet, whichever is less.
+(c)  The food truck location must not affect any existing approved site plan, if any,
 regarding pedestrian and vehicular circulation. See paragraph E in this Chapter
 regarding limits on the number of parking spaces. The application shall not reduce
 or alter any approved parking scheme.
@@ -2263,7 +2269,9 @@ or intrudes onto any local roadway, the Township's Business Administrator, Engin
 Police Scheduling Officer shall meet to determine which Township roads will require
 police presence for public safety. Police officers shall be hired and scheduled in the manner
 prescribed by this section.
-D.
+D.  Citizens, organizations, companies, or third-party contractors may request the utlization
+of officers for extra-duty employment for security purposes. Requests for such services
+will be reviewed by the Chief of Police or his/her designee and shall be approved at the
 Citizens, organizations, or companies requesting officers to work off-duty traffic
 and security jobs will pay the following rates:
 (a)  Officer: Officer's overtime rate of pay per hour for all extra duty
@@ -2297,6 +2305,7 @@ the earlier of the following dates: (1) on the date the Mayor affixes his/her si
 returns same to the Municipal Council by delivering it to the Municipal Clerk pursuant to NJSA
 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the Ordinance pursuant
 to NJSA 40:69A-41 applicable when the Mayor has failed to return the Ordinance; whichever occurs
+first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this
 Ordinance shall become effective upon the Township Council's vote to override the Mayor's veto.
 C. Notwithstanding any other provision hereof, this Ordinance shall not take effect less than
@@ -2403,6 +2412,7 @@ partisan politics. The organization will be delivering Thanksgiving dinners and 
 need to contact her if they would be interested in receiving a dinner.
 Councilman DePalma highlighted that Old Bridge Township was named the 4"h safest large city in
 NJ by AdvisorSmith, exampling the hard work by the Old Bridge Police Department. Mr. DePalma
+wished everyone a Happy Thanksgiving.
 Councilwoman Greenberg-Belli reminded all of the Shop & Dine Old Bridge event on November
 28th as local businesses are struggling and in need of our support.
 Councilmembers Murphy, Paskitti and Walker wished everyone a Happy Thanksgiving.

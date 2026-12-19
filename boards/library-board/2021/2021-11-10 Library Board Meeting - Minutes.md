@@ -6,12 +6,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d36bdbd5-0703-4aac-98a5-570575c5ea25/11_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-Frank weDer  Trustee
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+NOVEMBER 10, 2021
+Present:  Barbara Cannon  President
+Joan George  Vice President
+Maria Nowak  Treasurer
+Zainab Syed  Secretary
+Frank Weber  Trustee
 Annette Kwiecinski  Trustee
 Kevin Borsilli  Trustee
 Sam Rizzo  Mayor's Alternate
 Rocco Celentano  Supt. of Schools' Alternate
-Alan Kornblau  Library Director
+Alan Korblau  Library Director
 Linda Reynolds  Executive Assistant for Personnel
 Guests:  Library Attorney Christopher Parton
 Auditor Robert Butvilla
@@ -24,21 +32,27 @@ Finance Notice 2020-21.
 2020 Library Audit
 Auditor Robert Butvilla gave a summary of the Library's 2020 Audit Report.
 Motion: made by Rocco Celentano, seconded by Joan George to accept the 2020 Library Audit
-Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Maria
+Report.  Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Maria
 Nowak, Sam Rizzo, Zainab Syed and Frank Weber
 Minutes
 There was a discussion regarding the procedures and format of the minutes.
 Motion: made by Joan George, seconded by Rocco Celentano, to approve the amended October
 13, 2021 Regular Board Meeting Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco
 Celentano, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed and Frank
-Weber.
 Motion: made by Kevin Borsilli seconded by Zainab Syed that the Library Board Minutes only
 include comments that take place during discussion of action items as well as action items
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d36bdbd5-0703-4aac-98a5-570575c5ea25/11_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+themselves. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Annette Kwiecinski,
+Maria Nowak, Sam Rizzo and Zainab Syed. Vote No: Joan George and Frank Weber
+Personnel
+Motion: made by Kevin Borsilli, seconded Annette Maxwell to approve the Job Description for
+Supervisor of Information Technology Services. Vote Yes: Kevin Borsilli, Barbara Cannon,
+Rocco Celentano, Joan George, Annette Kwiecinski, Maria Nowak, Zainab Syed and Frank
+Weber. Sam Rizzo abstained.
 Motion: made by Barbara Cannon, seconded by Zainab Syed to authorize the Library Director to
-advertise the position of Supervisor of Information Technology Services.  Vote Yes: Kevin
+advertise the position of Supervisor of Information Technology Services. Vote Yes: Kevin
 Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Annette Kwiecinski, Maria Nowak,
 Zainab Syed and Frank Weber. Sam Rizzo abstained.
 Motion: made by Joan George, seconded by Annette Maxwell to rescind the job offer of Library
@@ -56,15 +70,19 @@ Celentano, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed 
 Weber
 Old Business
 Library Programming Update - Children's and Adult
-Mr. Komblau gave an update on Library Programming for both the Adult and Youth Services
+Mr. Korblau gave an update on Library Programming for both the Adult and Youth Services
 departments.
 Update on Company to Conduct Survey
 Mr. Kornblau updated the Board that he is waiting to hear back from two survey companies.
-2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d36bdbd5-0703-4aac-98a5-570575c5ea25/11_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-motion. made pyJoan deorge, seconded by Lamao dyed to approve me revised notary rupnc
+Update on Old Bridge Notable Students File
+Mr. Korblau stated a request went out to the public via social media for recommendations on
+notable students.
+New Business
+Notary Public Changes
+Motion: made by Joan George, seconded by Zainab Syed to approve the revised Notary Public
 Policy. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Maria Nowak,
 Sam Rizzo, Zainab Syed and Frank Weber
 Social Media Policy
@@ -88,12 +106,17 @@ Dr. George requested the Director send out the Operational Audit to all Board Me
 The item will be added to the December 8, 2021 Agenda.
 Directors Report
 The Library Director gave a brief summary of his report.
-3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d36bdbd5-0703-4aac-98a5-570575c5ea25/11_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Energy Audit
+Mr. Kornblau updated the Board that an Energy Audit is scheduled for December 8, 2021 at 11
+a.m.
+Power Washing
+Mr. Korblau announced quotes are being received to have the exterior of the Library power
+washed.
 Chamber of Commerce
-Mr. Kornblau announced the Library is participating in the Toys for Tots program through the
+Mr. Korblau announced the Library is participating in the Toys for Tots program through the
 Chamber of Commerce.
 Committee Reports
 Buildings & Grounds
@@ -106,7 +129,7 @@ Personnel/Negotiations
 Library Attorney Christopher Parton stated the Committee is in receipt of the Non-Supervisory
 Union's proposal. The Committee will be submitting their response. Negotiation meetings will
 be set up soon after.
-Mr. Korblau gave an update on the current vacant positons and candidate interviews.
+Mr. Kornblau gave an update on the current vacant positons and candidate interviews.
 Policy
 No report.
 Technology
@@ -114,6 +137,12 @@ No report.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d36bdbd5-0703-4aac-98a5-570575c5ea25/11_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Executive Session
+Motion: made by Joan George, seconded by Frank Weber to go into executive session to at 8:29
+p.m. to discuss matters of personnel and negotiations. Vote Yes: Kevin Borsilli, Barbara Cannon,
+Rocco Celentano, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed and
+Frank Weber
+The Board came out of executive session 8:46 pm. The following action was taken:
 Motion: made by Joan George, seconded by Frank Weber to terminate Employee #1442 effective
 November 11, 2021. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan George,
 Maria Nowak, Sam Rizzo, Zainab Syed and Frank Weber
@@ -122,7 +151,7 @@ Library Employee Christopher Fales made comments regarding Hot Spots and the Soc
 Policy. Mr. Fales also made comments regarding a Trustee's behavior. The Board President
 thanked him for his comments.
 Adjournment
-Motion: made by Frank Weber, seconded by Zainab Syed to adjourn the meeting at 8:51 p.m.
+Motion: made by Frank Weber, seconded by Zainab Syed to adjour the meeting at 8:51 p.m.
 Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Maria Nowak, Sam
 Rizzo, Zainab Syed and Frank Weber
 Respectfully submitted,

@@ -280,6 +280,7 @@ Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzoli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Nary d..
 Mary Sohor, Presídent
 Adopted: April 7, 2026
 Kaths notist berser

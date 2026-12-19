@@ -58,6 +58,6 @@ remain until the reason for confidentiality ceases to exist, or upon formal acti
 Council at an official meeting within six months or less.
 No action was taken to close meeting after Executive Session.
 Mary R. Sohor, President
-itchinson
+athun  itchinson
 Kathryn Hutchinson, Township Clerk
 Approved July 12, 2022

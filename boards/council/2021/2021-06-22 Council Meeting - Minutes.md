@@ -25,6 +25,7 @@ President Sohor.
 Mayor Henry asked for a Moment of Silence for Robert Ritz, Sr. who passed away on May 18,
 2021. Mr. Ritz was the President and Fire Chief of the South Old Bridge Volunteer Fire Company District
 3. He was a lifetime member with service of 60 years. Mr. Ritz was a proud veteran of the US Navy during
+the Korean War
 PROCLAMTIONS/CERTIFICATES
 Recognizing Meghan Valanzola for OB Kindness Challenge
 Mayor Henry recognized Meghan Valanzola an gih grade Old Bridge Middle School graduate (2013) for
@@ -61,6 +62,8 @@ On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-B
 everyone present in favor, Cathy Furnbach was appointed as a Housing Authority Member
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Walker
 and Council President Sohor
+Nays: None
+Abstain: None
 Absent from the Dias: None
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8317f81-52fe-4394-92ce-1ffb8dee5b08/Minutes_June_22__2021.pdf?disposition=inline#page=2) (text recognition)
@@ -73,7 +76,7 @@ OLD BRIDGE APPOINTING MEMBERS TO THE HOUSING AUTHORITY
 WHEREAS, the following members are being appointed to the Housing Authority for a term less
 than 5 years to correct the term staggering required by ordinance:
 Board
-Township Council  Cathy Furnbach
+6/22/2021 5/31/2023  Township Council  Cathy Furnbach
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be
 and are hereby made and the composition of the board is as follows:
 Housing  5
@@ -90,6 +93,7 @@ On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person De
 everyone present in favor the bill list in the amount of $30,478,159.03 was approved.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Walker and Council
 President Sohor
+Nays: None
 Abstain: None
 Absent from the Dias: Council Person Murphy
 TOWNSHIP OF OLD BRIDGE
@@ -122,6 +126,7 @@ Absent from the Dias: None
 
 June 22, 2021, Council Combined Meeting  Page 3 Of 41
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 21-171
 AUTHORIZING THE PAYMENT OF BILLS, CLAIMS AND STATEMENTS AGAINST THE TOWNSHIP
 OF OLD BRIDGE IN THE TOTAL AMOUNT OF $884,364.93
 (EIGHT HUNDRED EIGHTY-FOUR THOUSAND THREE HUNDRED SIXTY-FOUR DOLLARS AND
@@ -138,7 +143,8 @@ BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of 
 State of New Jersey, that all bills, claims and statements against the Township, that the bill listing as
 approved by the Business Administrator after preaudit and control by the Director of Finance and after
 review by the finance committee be hereby approved and filed as necessary.
-May 14, 2021  $884,364.93
+Date  Type  Amount
+May 14, 2021  Payroll  $884,364.93
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person DePalma, with
 everyone present in favor the bill list in the amount of $30, 514.04 was approved.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Walker
@@ -357,7 +363,7 @@ pursuant to the recommendations of the Township Planner and Township Engineer.
 SECTION 2: §250-38.1 "Economic Development Opportunity District Zoning and Design Standards"
 of the Code of the Township of Old Bridge be and is hereby amended as follows (additions are bolded and
 underlined; deletions have strikethroughs.):
-Economic Development Opportunity District Zoning and Design Standards.
+§250-38.1.  Economic Development Opportunity District Zoning and Design Standards.
 No change
 Required conditions
 Yard area and bulk requirements: With regard to bulk and yard requirements for
@@ -365,6 +371,7 @@ principal and accessory buildings associated with principal permitted and
 conditional uses in the EDO-1 District, the following requirements shall apply
 Anything not covered under this section shall be governed by applicable
 regulations elsewhere in the Land Development Ordinance
+Table 1
 Yard and Bulk Requirements for Principal Buildings
 Requirement  Size
 Minimum lot area  1 acre
@@ -394,6 +401,7 @@ No change
 (6) (b)-(f)  No change
 No change
 ***
+No change
 (6) Required conditions.
 Yard area and bulk requirements: With regard to bulk and yard requirements for
 principal and accessory buildings associated with principal permitted and
@@ -438,7 +446,7 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
-SECTION 6:
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions
 of N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is
@@ -595,6 +603,7 @@ purchases that are fulfilled by a licensed cannabis retailer in order to make de
 the purchaser's items to a consumer, and which service would include the ability of a
 consumer to make a purchase directly through the cannabis delivery service which would
 be presented by the delivery service for fulfillment by a retailer and then delivered to a
+consumer.
 WHEREAS, section 31a of the Act authorizes municipalities by ordinance to adopt regulations
 governing the number of cannabis establishments (defined in section 3 of the Act asia cannabis cultivator,
 a cannabis manutacturer, a cannabis wholesaler, or a cannabis retailer"), cannabis distributors or cannabis
@@ -639,12 +648,14 @@ SECTION 1.  Section 250-42 Prohibited uses.
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8317f81-52fe-4394-92ce-1ffb8dee5b08/Minutes_June_22__2021.pdf?disposition=inline#page=11) (text recognition)
 
 June 22, 2021, Council Combined Meeting  Page 11 Of 41
+No change.
 The following uses are prohibited in all zones:
 (1) - (6) No changes.
-Businesses selling, distributing, cultivating, growing and/or facilitating the sale
+(7)  Businesses selling, distributing, cultivating, growing and/or facilitating the sale
 and/or use of either recreational and/or medicinal marijuana, including any
 ancillary or related paraphernalia.
-Group quarters; room board houses.
+(87)  Adult entertainment:.
+(98)  Group quarters; room board houses.
 (109) Mobile home parks or other trailer courts.
 (1110)_Transportation services and arrangements, limousine depots, taxi services and
 similar uses.
@@ -655,7 +666,7 @@ similar uses.
 (1615) Tattooing and body piercing.
 (1716) Massage parlors.
 (1817) Auction services
-All classes of cannabis establishments or cannabis distributors or cannabis
+(18)  All classes of cannabis establishments or cannabis distributors or cannabis
 delivery services as said terms are defined in section 3 of P.L. 2021, c.16,
 whether for medicinal or recreational purposes, and including those
 establishments that manufacture, sell or dispense cannabis related
@@ -683,6 +694,7 @@ on the adoption of this Ordinance to the County Planning Board, and to all other
 to the provisions of N.J.S. 40:44D-15. Upon adoption of this Ordinance, after public hearing thereon, the
 Township Clerk is further directed to publish notice of passage thereof and file a copy of this Ordinance as
 finally adopted with the County Planning Board as required by N.J.S. 40:55D-16 and with the Township Tax
+Assessor.
 SECTION 4. INCONSISTENT ORDINANCES All ordinances or parts of ordinances inconsistent with or in
 conflict with this ordinance are hereby repealed to the extent of such inconsistency.
 SECTION 5. PARTIAL INVALIDITY If any section, paragraph, clause or provision of this ordinance shall
@@ -786,6 +798,7 @@ any and all contractual documents prepared in furtherance of this award
 provisions of the Local Public Contract Law N.J.S.A.40a: 11-5(1)(A)(I) since the contract is
 for services performed by a person authorized by law to practice a recognized profession
 5.  Notice of a contract for Professional Services shall be published in the official newspaper
+of the Township.
 6.  The contract shall be kept on record and on file in the office of the Township Clerk for public
 inspection.
 This Resolution is conditioned upon the following:
@@ -793,6 +806,7 @@ A.  Formal execution of a contract approved by the Director of Law which is sign
 Mayor and Township Clerk
 B.  Issuance of a Certificate of Availability of Funds as aforesaid
 C.  Compliance by the vendor with signing the mandatory affirmative action language required
+by law.
 D  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with affirmative action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -825,6 +839,7 @@ Resurfacing project in accordance with their proposal dated June 11, 2021, execu
 16, 2021, a copy of which is on file with the Township Engineer and Municipal Clerk.
 The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds #2842 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of this award.
@@ -834,6 +849,7 @@ for services performed by a person authorized by law to practice a recognized pr
 5.  Notice of a contract for Professional Services shall be published in the official newspaper
 of the Township
 6.  The contract shall be kept on record and on file in the office of the Township Clerk for public
+inspection.
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b8317f81-52fe-4394-92ce-1ffb8dee5b08/Minutes_June_22__2021.pdf?disposition=inline#page=14) (text recognition)
 
@@ -864,7 +880,7 @@ OMJ Consultants  $376,025.00
 Samson Concrete & Masonry  $452,046.50
 C.M.G. Group Inc.  $478,325.00
 A-Tech Concrete  $523,891.00
-$652,475.00
+ZN Construction  $652,475.00
 WHEREAS, French & Parrello Associates have been retained to oversee the project
 as project engineers and they have issued a memorandum dated May 10, 2021 (attached) and incorporated
 herein. The engineer's estimate is $189,075.00. Project engineers after reviewing the bids have
@@ -947,10 +963,10 @@ MUNICIPAL COMPLEX AND LIBRARY BUILDINGS
 WHEREAS, the Township of Old Bridge solicited bids in connection with a Contract #2021-41 for
 janitorial services to be provided at the Municipal Complex and the Library buildings; and
 WHEREAS, four (4) bids were received and opened on June 3, 2021 from the following vendors:
-PJ Building Cleaning LLC
-$138,564.00
-Quality Facility Solutions
-$294,000.00
+PJ Building Cleaning LLC  $ 92,964.00
+Maintenance Mark  $138,564.00
+Quality Facility Solutions  $145,311.00
+Golden Inc.  $294,000.00
 WHEREAS, the Township Business Administrator has recommended that a contract be awarded
 to PJ Building Cleaning LLC, 36 Pitcairn Avenue, Ho Ho Kus, New Jersey 07423, as they submitted the
 lowest responsible bid; and
@@ -986,6 +1002,7 @@ AA201, or otherwise complying with Affirmative Action employee
 information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 21 - 187
 RESOLUTION AUTHORIZING CONTRACT #2021-44 TO MAGIC TOUCH CONSTRUCTION CO.
 (PRIMARY), AERO PLUMBING & HEATING, INC. (SECONDARY) MCCLOSKEY MECHANICAL
 CONTRACTOR (THIRD) FOR THE SERVICE OF PLUMBING CONTRACTOR TIME AND MATERIAL
@@ -994,7 +1011,7 @@ the service of plumbing contractor time and material; and
 WHEREAS, three (3) bids were received and opened on June 3, 2021 from the following vendors:
 Magic Touch Construction, Co.  $94.50 per hour
 Aero Plumbing & Heating, Inc.  $130.00 per hour
-McCloskey Mechanical Contractor
+McCloskey Mechanical Contractor  $138.00 per hour
 WHEREAS, the Township Council wishes to award the contract for the service of plumbing
 contractor time and material; and
 WHEREAS, the Township Director of Finance and Business Administrator have recommended that
@@ -1094,6 +1111,7 @@ in the Township of Old Bridge pursuant to the quote #458847 and on file in the o
 Department of Finance.
 2  The award of the Contract is contingent upon the issuance of a Certification of Availability
 of Funds #2838 certifying the existence of a sufficient appropriation of funds to fund the
+said contract.
 The Mayor and Township Clerk or other appropriate Township officials are hereby
 authorized to sign the contract documents necessary to effectuate the award of this
 contract. The Township Attorney shall review any and all contractual documents prepared
@@ -1158,6 +1176,7 @@ Grant Program and wishes to amend its CY 2021 Budget to include this additional 
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2021 in the sum of $305,700.00 which is now available as a revenue
+from:
 SFY21 Body Worn Camera Grant Program
 BE IT FURTHER RESOLVED that a like sum of $305,700.00 be and the same is hereby
 appropriated under the caption of:
@@ -1246,9 +1265,9 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey that Change Order #1 for Contract #2021-45 is hereby authorized
 as set forth in the attached Change Order.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order#1 is as
-ORIGINAL CONTRACT
-CHANGE ORDER #1 DECREASE
-TOTAL AMOUNT
+ORIGINAL CONTRACT  $175,000.00
+CHANGE ORDER #1 DECREASE  $ 6,244.65
+TOTAL AMOUNT  $168,755.35
 CHANGE ORDER NO. ONE (1) FINAL  DATE: June 15, 2021
 CONTRACT: #2020-45
 CONTRACTOR: MECO, Inc.
@@ -1260,6 +1279,7 @@ Nature and Reason of Change: decrease in quantities and time
 CHANGES: DECREASE $6,244.65
 COST: TOTAL ADJUSTED COST: $168,755.35
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 21 - 201
 RESOLUTION AUTHORIZING THE PLANNING BOARD TO UNDERTAKE A PRELIMINARY
 INVESTIGATION TO DETERMINE WHETHER CERTAIN PROPERTIES QUALIFY FOR DESIGNATION
 AS AN AREA IN NEED OF REDEVELOPMENT PURSUANT TO N.J.S.A. 40A:12A-1 ET SEQ.
@@ -1446,7 +1466,8 @@ Consumption Licenses, paid the fee and no objections have been received to the r
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
 July 1, 2021 - June 30, 2022
-JABS Spirits, Inc. Buy Rite Liquors of Matawan
+Effective date:  July 1, 2022
+Licensee:  JABS Spirits, Inc. Buy Rite Liquors of Matawan
 443A Highway 34
 Matawan, NJ 07747
 License No.:  1209-44-051-003
@@ -1508,9 +1529,9 @@ WHEREAS, they have complied with the rules governing the renewal of Alcoholic Be
 Consumption Licenses, paid the fee and no objections have been received to the renewal of the license.
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
-July 1, 2021 - June 30, 2022
+Period:  July 1, 2021 - June 30, 2022
 Effective date:  July 1, 2022
-Daydream Drinks, LLC Daydream Drinks
+Licensee:  Daydream Drinks, LLC Daydream Drinks
 230 Pension Road
 Englishtown, NJ 07726
 License No.:  1209-33-027-005
@@ -1526,8 +1547,9 @@ WHEREAS, they have complied with the rules governing the renewal of Alcoholic Be
 Consumption Licenses, paid the fee and no objections have been received to the renewal of the license.
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
-July 1, 2021 - June 30, 2022
-Old Bridge Liquors, Inc. Fine Wine & Liquor Depot
+Period:  July 1, 2021 - June 30, 2022
+Effective date:  July 1, 2022
+Licensee:  Old Bridge Liquors, Inc. Fine Wine & Liquor Depot
 1058 Route 9 South
 Parlin, NJ 08859
 License No.:  1209-44-049-004
@@ -1627,7 +1649,7 @@ Consumption Licenses, paid the fee and no objections have been received to the r
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License
 July 1, 2021 - June 30, 2022
-Effective date:
+Effective date:  July 1, 2022
 Marquis Catering Company Grand Marquis
 1550 Route 9 South
 Old Bridge, NJ 08857
@@ -1818,9 +1840,9 @@ WHEREAS, they have complied with the rules governing the renewal of Alcoholic Be
 Consumption Licenses, paid the fee and no objections have been received to the renewal of the license.
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
-July 1, 2021 - June 30, 2022
+Period:  July 1, 2021 - June 30, 2022
 Effective date:  July 1, 2022
-Old Bridge Lodge 485 Loyal Order of Moose Old Bridge Moose Lodge
+Licensee:  Old Bridge Lodge 485 Loyal Order of Moose Old Bridge Moose Lodge
 1221 Englishtown Road
 Old Bridge, NJ 08857
 License No.:  1209-31-042-001
@@ -1859,9 +1881,9 @@ WHEREAS, they have complied with the rules governing the renewal of Alcoholic Be
 Consumption Licenses, paid the fee and no objections have been received to the renewal of the license.
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
-July 1, 2021 - June 30, 2022
-Effective date:
-ALM Caterers LLC Palms Plaza Caterers
+Period:  July 1, 2021 - June 30, 2022
+Effective date:  July 1, 2022
+Licensee:  ALM Caterers LLC Palms Plaza Caterers
 343 Route 34
 Matawan, NJ 07747
 License No.:  1209-33-002-003
@@ -1878,7 +1900,7 @@ Consumption Licenses, paid the fee and no objections have been received to the r
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
 July 1, 2021 - June 30, 2022
-Effective date:
+Effective date:  July 1, 2022
 CLASG, Inc. Pine Tavern
 151 Route 34 and Dock Road
 Matawan, NJ 07747
@@ -1940,7 +1962,7 @@ Effective date:  July 1, 2022
 Licensee:  Red Zebra LLC A Gentlemans Club
 238 Highway 34
 Matawan, NJ 07747
-License No.:
+License No.:  1209-33-009-003
 Conditions  1. Continued active use of the digital surveillance system from inside the bar and
 the exterior parking lots.
 2. Deferred maintenance as outlined by the Health Department and must be
@@ -2062,9 +2084,9 @@ WHEREAS, they have complied with the rules governing the renewal of Alcoholic Be
 Consumption Licenses, paid the fee and no objections have been received to the renewal of the license.
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
-July 1, 2021 - June 30, 2022
-July 1, 2022
-Roadhouse Creek of NJ, LLC Texas Road House and Bubba's 33
+Period:  July 1, 2021 - June 30, 2022
+Effective date:  July 1, 2022
+Licensee:  Roadhouse Creek of NJ, LLC Texas Road House and Bubba's 33
 1000 U.S. Route 9
 Parlin, NJ 08859
 License No.:  1209-33-016-013
@@ -2103,7 +2125,7 @@ Consumption Licenses, paid the fee and no objections have been received to the r
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
 July 1, 2021 - June 30, 2022
-Effective date:
+Effective date:  July 1, 2022
 Upbeat Spirits, LLC Old Bridge Liquor and Bar
 24B Route 34
 South Amboy, NJ 08879
@@ -2162,7 +2184,7 @@ Riverview Paving, Inc.  $1,449,100.27
 11. S&G Paving Inc.  $1,516,441.62
 12. Capital Paving & Contracting  $1,547,065.30
 13. Schifano Construction Corp  $1,592,249.92
-14. Lima Charlie Construction
+14. Lima Charlie Construction  $1,749,500.00
 WHEREAS, the Township Engineer and Finance Department have reviewed said bids and have
 recommended that a contract be awarded to Meco, Inc. as the lowest responsible bidder.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
@@ -2215,6 +2237,7 @@ WHEREAS, "It Pays to Plug In" NJ's Electric Vehicle Charging Grant will be used 
 installation and maintenance of 4 level 2 Charge Point dual-port charging stations to be installed at One
 Old Bridge Plaza, Westminster Blvd and Inverness Drive, Old Bridge NJ 08857; and
 WHEREAS, the Township of Old Bridge has been assigned the following Grant Identifier AQ21-
+073; and
 WHEREAS, The Business Administrator Himanshu Shah needs the authority to make the
 application, execute the agreement with the State and execute any amendments thereto; and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
@@ -2277,6 +2300,7 @@ evaluate the intersection of Route 34 and Amboy Road for approval of a new signa
 Bureau of Traffic Engineering has completed an evaluation and approved the installation of a new traffic
 signal; and
 WHEREAS, it is necessary to expedite the safe movement and conduct of pedestrian and vehicular
+traffic; and
 WHEREAS, an Agreement pertaining to the installation and for the continual maintenance of the
 new traffic signal is necessary to move forward; and
 WHEREAS, the Agreement provides that the State will install and operate the new signal and the
@@ -2337,6 +2361,7 @@ the Aldrich Park & Ride in Howell, NJ with approximately 14 BRT stops planned; a
 June 22, 2021, Council Combined Meeting  Page 38 Of 41
 WHEREAS, Old Bridge Township, one of the several governmental entities in the proposed project
 corridor with land use planning authority, has agreed to partner with the relevant transit project sponsor NJ
+TRANSIT; and
 WHEREAS, the comprehensive planning efforts funded under the TOD Pilot Program will address
 all six factors set forth in Section 20005(b)(2) of the Moving Ahead for Progress in the 21st Century Act
 (MAP-21): i. enhances economic development, ridership, and other goals established during the project
@@ -2366,6 +2391,7 @@ On a motion by Council Person Merwin, seconded by Council Person Dr. DePalma, to
 Resolution 2021-197.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Walker,
 and Council President Sohor
+Nays: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-197
@@ -2417,9 +2443,10 @@ WHEREAS, the Township of Old Bridge requires the services of a professional engi
 for inspection services for the Morganville Road Resurfacing contract #2021-34 project; and
 WHEREAS, proposals were solicited and received from four (4) engineering firms previously
 approved under the "Fair and Open" process, as follows:
-Remington & Vernick Engineers
-$19,069.05
+Remington & Vernick Engineers  $14,300.00
+CME Associates  $19,069.05
 French & Parrello Associates  $24,200.00
+Alaimo Group  $24,896.00
 WHEREAS, Remington & Vernick Engineers located at 3 Jocama Boulevard, Suite #2, Old Bridge,
 New Jersey 08857 is a licensed New Jersey engineering firm which is recognized as capable and available
 to undertake such work; and
@@ -2428,6 +2455,7 @@ the Township Council award a contract to Remington & Vernick Engineers for inspe
 Morganville Road Resurfacing project; and
 WHEREAS, the Township Council wishes to authorize a contract with Remington & Vernick
 Engineers for purposes of providing the aforesaid professional inspection services to the Township of Old
+Bridge.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey as follows:
 1.  A contract for professional services is authorized to be entered into with Remington &
@@ -2519,6 +2547,8 @@ The Old Bridge Summer Paper Shred Event will be Friday, June 25th from 9:00 AM t
 municipal complex. The event is rain or shine. This event is for Old Bridge residents only-no businesses.
 There will be a maximum limit of two file boxes per car.
 5. Household Hazardous Waste Day
+The Household Hazardous Waste Day is scheduled for Sunday, June 27th from 8:00 AM to 2:00 PM at
+the Township Municipal Complex rain or shine. Visit oldbridge.com/recycling for the full list of items that
 can be brought.
 8. Construction Code Office
 The Construction Office will be operating from the Silver Linings building temporarily as construction
@@ -2569,9 +2599,11 @@ Council President Sohor-Thanked DPW Director Harris. He did an excellent job for
 challenges. He will be missed.
 On a motion by Council Person Murphy, seconded by Council Person Dr. Greenberg-Belli the
 report of the Administrator was accepted
+Roll Call:
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Walker and
 Council President Sohor
 Nays: None
+Abstentions: None
 Absent from the Dias: None
 Council President Sohor opened public comment.
 Julian Torres- Spoke on behalf of Smoke and BBQ as the owner. Mr. Torres has been going through an
@@ -2634,7 +2666,7 @@ publicly for his comments as she didn't deserve them.
 Ms. Walker
 Wished everyone a happy and healthy 4th of July.
 Council President  Wanted to comment about the new signage at the municipal complex. It's very
-positive and helps to identify offices. The Public Works employees did a great
+Sohor  positive and helps to identify offices. The Public Works employees did a great
 job, and the signs give the complex a finished look. Wished DPW Director Harris
 the best and wished everyone a happy, healthy, and safe 4th of July.
 Council President Sohor closed Council Comments.
@@ -2715,6 +2747,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, and State of New Jersey that Addendum #9 with ERM attached hereto is approved
 and the Mayor is authorized to execute said addendum to allow ERM to perform this additional work for the
 Estimated Probable Cost (EPC) of $961,300.00 before contingency and $1,057.450.00 with contingency
+(10%).
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Walker,
 adjournment at 10:48 pm was carried.
 Roll Call:

@@ -51,12 +51,13 @@ Old Bridge 9-1-1- Dispatchers are top notch, they all know that they are here be
 helping others, and they make a difference each and every day having a meaningful impact in peoples'
 lives here in Old Bridge. Thank you for honoring our Old Bridge Township 9-1-1 Dispatchers for all the right
 calls they make. To Old Bridge 9-1-1 Dispatchers: If at the end of a hectic day, you wonder if what you do
-Just remember that your professionalism, skills, and teamwork may very well have given
+matters?  Just remember that your professionalism, skills, and teamwork may very well have given
 someone the rest of their life to live.
 These are the people you never see:
 Richard Williams..  32 yrs. with Old Bridge
 Margaret Atlak.  23 yrs. with Old Bridge
 Maryanne Petersen  21 yrs. Old Bridge, 25 yrs. total experience
+Frank Stefanelli.  21 yrs. with Old Bridge
 Michael Matlosz.  19 yrs. with Old Bridge
 Nicholas Moscariello  6 yrs. with Old Bridge
 Michael Rzigalinski  6 yrs. with Old Bridge
@@ -98,6 +99,7 @@ free access
 Administration building
 • New courtroom supplements above ceiling evaporation units
 Provide free-standing, removable, plexi glass barriers between all proposed seats at the new dais
+(13 total)
 The audio visual will stay and be updated with a separate contract. Visuals were provided showing LED
 lighting which will be placed in the drop ceilings. The flooring will be replaced, and chairs will be updated
 with removable chairs. The dais will be updated to see one another in a semi-circle pattern. There will be
@@ -139,6 +141,7 @@ BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of 
 State of New Jersey, that all bills, claims and statements against the Township, that the bill listing as
 approved by the Business Administrator after preaudit and control by the Director of Finance and after
 review by the finance committee be hereby approved and filed as necessary.
+Type  Amount
 April 13, 2021  Accounts Payable  $5,523,873.21
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/86493e0d-294a-4108-abd5-4d1815879f4d/Minutes__April_13__2021.pdf?disposition=inline#page=3) (text recognition)
@@ -149,6 +152,7 @@ everyone present in favor the bill list in the amount of $986,413.70 was approve
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker and
 Council President Sohor
 Nays: None
+Abstain: None
 Absent from the Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-119
@@ -165,11 +169,14 @@ BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of 
 State of New Jersey, that all bills, claims and statements against the Township, that the bill listing as
 approved by the Business Administrator after preaudit and control by the Director of Finance and after
 review by the finance committee be hereby approved and filed as necessary.
-April 1, 2021
+Amount
+April 1, 2021  $986,413.70
 On a motion by Council Person Razzoli, seconded by Council Person Paskitti, with everyone
 present in favor the bill list in the amount of $ 27,182.58 was approved.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker and
 Council President Sohor
+Nays: None
+Abstain: None
 Absent from the Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-120
@@ -229,6 +236,7 @@ Absent from the dais: None
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
 An Ordinance To Amend Chapter 351, Personnel Policies Of Revised General Ordinances Of The
 Township Of Old Bridge, County Of Middlesex, State Of New Jersey To Add New § 13 Entitled Self-
+Insurance Fund"
 Council President Sohor opened to the Public for comment.
 Hearing no one wishing to speak, Council President Sohor closed the meeting to public comment.
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Razzoli, with
@@ -307,18 +315,19 @@ The Fund shall continue from year to year without lapse until the self-fund insu
 plan is terminated by action of the governing body. In the event of such termination,
 after payment of all claims and expenses of the Plan, any fund balance remaining
 shall revert to the Township's general fund.
-Inconsistent Ordinances
+Section 3.  Inconsistent Ordinances
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby
 repealed to the extent of such inconsistency.
-Partial Invalidity
+Section 4.  Partial Invalidity
 If any section, paragraph, clause, or provision of this ordinance shall be adjudged invalid, such
 adjudication shall apply only to the section, paragraph, clause, or provision so adjudged and the
 remainder shall be deemed valid and effective.
+Section 5.  Copies of Ordinance
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
-Effective Date
+Section 6.  Effective Date
 A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of
 the following dates:
 (1) On the date the Mayor affixes his/her signature thereto and returns same to the Municipal Council
@@ -338,8 +347,10 @@ Council President Sohor opened to the Public for comment.
 Hearing no one wishing to speak, Council President Sohor closed the meeting to public comment.
 On a motion by Council Person Razzoli, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, Ordinance 2021-12 was adopted and approved on second reading.
+Roll Call
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker and
 Council President Sohor.
+Nays: None
 Abstentions: None
 Absent from the dais: None
 
@@ -443,6 +454,7 @@ to amend its CY 2021 Budget to include this additional amount as a revenue.
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2021 in the sum of $55,000.00 which is now available as a revenue
+from:
 2021 STEP Grant
 BE IT FURTHER RESOLVED that a like sum of $55,000.00 be and the same is hereby
 appropriated under the caption of:
@@ -493,15 +505,16 @@ WHEREAS, Director of Community Development & Township Engineer,
 Nicole S. Shapiro, PE, PP, CME, has reviewed the applications and based on the information submitted
 has approved the following applicants and amounts awarded:
 Seema Kanwal
-Anthony Filippelli  Stanley Jarka
-April Sanzone  Stephanie Graybush
-Cynthia Colasanto  Thomas Iwanicki
-Donna Defazio
-Vandankumar Patel
-Jason DeLisa  Vincent Scialabba
-Karen Cofresi  Waleed Elkadi
-Karen Coviello  Walid Y Khan
-Krysten Lomex/ Teddy Panourigias
+Anthony Filippelli  Stanley Jarka  $6,500.00
+April Sanzone  Stephanie Graybush  $1,279.69
+Cynthia Colasanto  Thomas Iwanicki  $1,282.60
+Donna Defazio  $3,196.00
+Vandankumar Patel  $1,279.69
+Jason DeLisa  Vincent Scialabba  $1,400.25
+Karen Cofresi  Waleed Elkadi  $6,500.00
+Karen Coviello  Walid Y Khan  $1,205.00
+$1,260.00  Krysten Lomex/ Teddy Panourigias  $2,620.00
+Maria L. Jacinto
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey as follows:
 The Coronavirus Aid, and Economic Security Act ("CARES Act") Rental and Mortgage
@@ -660,6 +673,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $9,880.39 for the 2021 Drunk Driving Enforcement Grant
 and wishes to amend its CY 2021 Budget to include this additional amount as a revenue
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
@@ -668,6 +682,7 @@ revenue in the budget of the year CY 2021 in the sum of $9,880.39 which is now a
 2021 Drunk Driving Enforcement Grant
 BE IT FURTHER RESOLVED that a like sum of $9,880.39 be and the same is hereby appropriated
 under the caption of:
+2021 Drunk Driving Enforcement Grant
 BE IT FURTHER RESOLVED that the Director of Finance forward a certified copy of this
 resolution electronically to the Director of Local Government Services.
 TOWNSHIP OF OLD BRIDGE
@@ -712,6 +727,7 @@ On a motion by Council Person DePalma, seconded by Council Person Merwin, to app
 Resolution 2021-134.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker,
 and Council President Sohor
+Nays: Paskitti
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION OF THE COUNCIL OF THE TOWNSHIP OF OLD BRIDGE ACCEPTING THE
@@ -803,6 +819,7 @@ costs are above what was projected. The Township needs to take official action o
 Person Merwin asked for a copy of DPW Director Harris's report. Business Administrator Shah
 advised that copies of the bid packet were provided to Council.
 On a motion by Council Person Merwin, seconded by Council Person Razzoli, to approve Resolution
+Roll Call
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker,
 and Council President Sohor
 Nays: Paskitti
@@ -823,6 +840,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, and State of New Jersey, that the bid received from Central Jersey Waste & Recycling
 for Contract #2020-70 for Bulk Waste Collection be and is hereby rejected pursuant to N.J.S.A. 40A: 11-
 13.2 (c) as the governing body has decided to abandon the project for provision or performance of the
+goods or services.
 BE IT FURTHER RESOLVED, the Purchasing Department of the Township of Old Bridge shall
 provide a copy of this resolution to the bidder and the bidders' bid guarantee shall immediately be returned
 to Central Jersey Waste & Recycling.
@@ -872,10 +890,13 @@ Old Bridge Township Zoning Board of Adjustment in the litigation matters referen
 This contract is awarded for a term not exceeding the current budget year a Certification of
 Availability of Funds #2821 has been received for this contract assuring that there are sufficient
 funds in the appropriation(s) to fund the matter anticipated in the current budget year.
-Budget Year
+Budget Year  2021
+Cert Number
 $5,000.00
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
+express and mandatory condition of the award of this contract. To the extent this contract contemplates
 expenditures in future budget year, such amounts are not certified and any expenditure pursuant to this
+contract is wholly contingent upon the municipal governing body establishing an appropriation from which
 such future purchases will be paid.
 Council President Sohor noted that Item No. C-4 was separated to let the public know the Township
 received a grant in the amount of $900,000.00. Business Administrator Shah deferred to Township
@@ -930,6 +951,7 @@ Council Person Merwin asked for a copy of the police report of the incident.
 Council Person Paskitti asked if someone wanted to attend a meeting would they still be allowed to
 video tape a meeting. It was discussed that it would be allowed because it's a public meeting. Council
 Person Paskitti confirmed that the Ordinance was for restricted areas. The Mayor will have authority to
+restrict the areas.
 Business Administrator Shah noted that this Ordinance protects the employees
 Council Person DePalma confirmed restrictive areas such as someone recording the Tax Assessor's
 office where information can be zoomed in on along with personnel information being compromised.
@@ -942,6 +964,7 @@ Ordinance is a wise move.
 Council President Sohor thanked everyone involved and agreed the Ordinance is needed
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Razzoli
 Instruction to Draft Ordinance for Consideration.
+Roll Call:
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Razzoli, Walker and
 Council President Sohor
 Nays: None
@@ -1025,6 +1048,7 @@ her experience on Council has been unpleasant, and the language used is demeanin
 Township Attorney Roselli stated that the State of New Jersey outlines requirements for training for
 elected or appointed Officials. The Human Relations Council cannot mandate training for elected or
 appointed Officials. When the Township mandates training that is not included in the State requirements,
+what is the enforcement if a member chooses not to participate.
 Council Person Brown understands that training cannot be mandated but believes how Council behaves
 trickles down to the community. It looks bad if Council doesn't put forth an effort.
 Township Attorney Roselli stated that adding a mandate could possibly disenfranchise someone who is
@@ -1032,6 +1056,7 @@ otherwise eligible to run for office. The Township employees have training annua
 Council Person Merwin asked if it is possible for the Administration to set up Cultural Competency
 Training that Officials, employees, etc. can attend. Whoever comes, comes and whoever doesn't, doesn't.
 Business Administrator Shah noted that he can look through the trainings to see what can be offered to
+Council.
 Township Attorney Roselli noted that Advisory Boards who take action that are not part of their authority
 can be held liable.
 Council Person Brown is concerned to hear that some on Council do not think the email she received was
@@ -1139,6 +1164,7 @@ Covid-19. For more information or to complete an application, please visit
 oldbridge.com/NJDCArentalassitance.
 4. Spring Leaf Collection-Round One
 Round one started in all wards the week of March 29th. For the full schedule visit oldbridge.com/recycling
+5. Brush Collection
 Bi-weekly brush collection started Monday, May 29th. Residents should contact the recycling department
 to be placed on the pickup list. Please visit oldbridge.com/recycling for brush guidelines and to schedule a
 pickup.
@@ -1174,6 +1200,7 @@ Questions from Council on Professional Reports
 Council Person DePalma-Thanked the Mayor and Administration for the vaccination program. The
 residents were having problems getting appointments but got them quickly. Thanked the hospital and
 everyone keeping residents safe. If a resident is having a problem, contact a Council Member to assist
+you.
 On a motion by Council Person Walker, seconded by Council Person Paskitti the report of the
 Administrator was accepted
 Roll Call:
@@ -1225,15 +1252,15 @@ Tuesday  2nd  May 11, 2021  7:30PM Regular Council Meeting
 Tuesday  4#h  May 25, 2021  7:30PM Regular Council Meeting
 Tuesday 4th  June 22, 2021  7:30PM  Regular Council Meeting
 Tuesday  2na  July 13, 2021  7:30PM  Regular Council Meeting
-August 10, 2021  7:30PM  Regular Council Meeting
-September 14, 2021 7:30PM  Regular Council Meeting
-September 28, 2021  7:30PM  Regular Council Meeting
-October 12, 2021  7:30PM  Regular Council Meeting
-October 26, 2021  7:30PM  Regular Council Meeting
-November 9, 2021  7:30PM  Regular Council Meeting
-November 23, 2021  7:30PM  Regular Council Meeting
-December 14, 2021  7:30PM  Regular Council Meeting
-December 28, 2021  7:30PM  Regular Council Meeting
+Tuesday  2nd  August 10, 2021  7:30PM  Regular Council Meeting
+Tuesday  2nd  September 14, 2021 7:30PM  Regular Council Meeting
+Tuesday  4th  September 28, 2021  7:30PM  Regular Council Meeting
+Tuesday  2nd  October 12, 2021  7:30PM  Regular Council Meeting
+Tuesday 4th  October 26, 2021  7:30PM  Regular Council Meeting
+Tuesday  2nd  November 9, 2021  7:30PM  Regular Council Meeting
+Tuesday  4th  November 23, 2021  7:30PM  Regular Council Meeting
+Tuesday  2nd  December 14, 2021  7:30PM  Regular Council Meeting
+Tuesday  4th  December 28, 2021  7:30PM  Regular Council Meeting
 
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/86493e0d-294a-4108-abd5-4d1815879f4d/Minutes__April_13__2021.pdf?disposition=inline#page=19) (text recognition)
 
@@ -1251,6 +1278,7 @@ Lawrenceville  cannabis. Mr. Au advocates for education, responsible adult consu
 Mr. Au addressed the revenue that can be made with the sales of cannabis.
 Mr. Au can also provide statistics on teen use of marijuana before and after
 legalization. Mr. Au stated the pre-emptively prohibited the sale limited the
+potential of sales
 Rebecca Mazur  Ms. Mazur stated that the responses to Council Person Brown's requests are
 Old Bridge Twp,  inappropriate. The requests being made are not for selfish reasons, but for the
 good of the community. Ms. Mazur asked Council to consider a number of
@@ -1312,7 +1340,7 @@ leaders to do the work and go above and beyond to represent the Old Bridge
 Roxana Acosta  Ms. Acosta stated she has listened to past meetings. Ms. Acosta is
 Old Bridge Twp.  disappointed with the lack of support and silence of the Council when Council
 Person Brown expresses her views, experiences, or concerns
-Ms. Bonomi stated that she is watching Mr. Razzoli laugh. Council is having
+Terri Bonomi  Ms. Bonomi stated that she is watching Mr. Razzoli laugh. Council is having
 sign language as the public speaks. The only person who responded to the e-
 mail sent was Council Person Merwin. Ms. Bonomi asked when will Council
 listen. Ms. Bonomi is stating her issues are with the treatment of a student with
@@ -1339,7 +1367,12 @@ Susan Bluming  Ms. Bluming stated that she spoke to a woman who was tending to f
 Council Persons Walker and Dr. Greenberg-Belli were instrumental in this
 On a motion by Council Person Brown, seconded by Council Person Merwin, to extend the Council
 meeting after 11:00 PM.
+Roll Call:
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Razzoli, Paskitti, Walker and
+Council President Sohor
+Nays: None
+Abstentions: None
+Absent from Dias: None
 Township Clerk Siboni read the following public comments that were emailed to her office prior to tonight's
 meeting:
 Caitlin Nascher  My name is Caitlin Nascher and I am writing to condemn the racist
@@ -1504,6 +1537,7 @@ Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
+Musk
 Mary R. Sohor, President
 ShahaHilatinson
 Kathryn Hutchinson, Township Clerk

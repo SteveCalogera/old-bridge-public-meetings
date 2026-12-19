@@ -63,8 +63,19 @@ Reconstruction to Crossroads Paving in the bid amount of $229,322.00 (CDBG
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3a33ea20-3796-4798-bb5f-9a70974af6ff/Final_Numbered_Agenda_1-25-22.pdf?disposition=inline#page=2) (text recognition)
 
+22-047  L- 4  Authorizing the P'urchase of Iwo (4) LUZ2 Ford Utility Interceptors for the  FIN
+Police Department from Winner Ford under State Contract #20-FLEET-01189
+22-048  C- 5  Review of Fur District commission  CLK
+re District Commissioner Compensatio
+22-049  C- 6  Authorization for Mayor to Sign National Opioids Settlement  CLK
+22-050  C-7  Contract 2022-22PS - Risk Management Consultant - Awarding Fairview  FIN
+Insurance Agency Associates (Qualified under Fair & Open) Not to Exceed
+$39,000.00 (Paid through JIF Insurance)
+7. ORDINANCE(S) FOR FIRST READING
+2022-03  FR- 1  Ordinance Designating Handicapped Parking on Street  CLK
+8. REPORT OF THE TOWNSHIP CLERK, TOWNSHIP ATTORNEY AND
 ADMINISTRATIVE REPORT
-9. PUBLIC COMMENT ON ANY SUBJECT MATTER FOR A MAXIMUM
+9.  PUBLIC COMMENT ON ANY SUBJECT MATTER FOR A MAXIMUM
 PERIOD OF THREE (3) MINUTES
 10. COUNCIL MEMBER COMMENTS
 11. ADJOURNMENT

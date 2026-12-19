@@ -179,11 +179,13 @@ all members of the Council vote in favor of such resolution
 CONSENT AGENDA
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Walker
 The consent agenda was brought forward for consideration and for items for
+separation.
 Council Person DePalma requested item #C-7 be separated.
 A separate vote will be taken to adopt this resolution individually.
 Roll Call Vote on the balance on the consent agenda.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti,
 Walker, and Council President Sohor
+Nays: None
 Absent from Dias: None
 Combined Council Meeting April 25, 2023,  Page 3 of 15
 
@@ -220,6 +222,7 @@ representation for the Township in labor related matters.
 3.  This contract is awarded for a term exceeding the current budget year. A Certification of
 Availability of Funds 2985 has been received for this contract assuring that there are
 sufficient funds in the appropriation(s) to fund the purchases anticipated in the current
+budget year.
 BUDGET YEAR  2023
 CERT. NO.  2985
 AMOUNT  $40,000.00
@@ -273,6 +276,7 @@ Place, Ellenville, New York 12428, pursuant to State Co-Op #65MCESCCPS, Contract
 ESCNJ 20/21-55 in the amount not to exceed $126,223.81 (Capital).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds # 2986 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -345,6 +349,7 @@ County of Middlesex and State of New Jersey as follows:
 Works, Township of Old Bridge in accordance with the bid quotation received from Reed
 System LTD, located at 17 Edwards Place, Ellenville, New York 12428, pursuant to State Co-
 Op #65MCESCCPS, Contract Bid # ESCNJ 20/21-55 in the amount not to exceed $15,619.50
+2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds # 2988 certifying the existence of a sufficient appropriation to fund the said
 contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are hereby
@@ -376,6 +381,7 @@ Accu Scan, with principal offices at 299 Farnum Street, Edgewater Park, New Jers
 imaging for the Township of Old Bridge under ESCNJ #65MCESCCPS.
 The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds # 2989 certifying the existence of a sufficient appropriation to fund the said
+contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall prepare
 any and all contractual documents prepared in furtherance of this award
@@ -387,6 +393,7 @@ Combined Council Meeting April 25, 2023,  Page 6 of 15
 A.  Formal execution of a contract approved by the Director of Law which is signed by the
 Mayor and Township Clerk.
 B.  Compliance by the Vendor with signing the mandatory affirmative action language required
+by law.
 C.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -419,6 +426,7 @@ quotation received from PMC Associates, located at 8 Crown Plaza, Unit 106, Hazl
 Cooperative #HCESC-CAT-22-09 in the amount not to exceed $73, 188.66.
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds # 2990 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -442,6 +450,7 @@ Activity Grant and wishes to amend its CY 2023 Budget to include this additional
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2023 in the sum of $10,000.00 which is now available as a revenue
+from:
 2023 ARP Title IIIB Physical Activity
 BE IT FURTHER RESOLVED that a like sum of $10,000.00 be and the same is hereby
 appropriated under the caption of:
@@ -525,6 +534,8 @@ COUNCIL CO-OP "HGAC" UNDER CONTRACT #HT06-20
 WHEREAS, the Township of Old Bridge wishes to purchase One (1) 2024 Freightliner 114 SD
 Chassis for the Department of Public Works, Township of Old Bridge from Campbell Freightliner LLC under
 Houston Galveston Area Council "HGAC" Co-Op, Contract Bid #HT06-20; and
+WHEREAS, Campbell Freightliner LLC, having an address at 1015 Cranbury South River Road
+South Brunswick, New Jersey 08831, has been awarded under HGAC Co-Op, Contract Bid # HT06-20 for
 purposes of selling of said equipment; and
 WHEREAS, the Township of Old Bridge wishes to purchase One (1) 2024 Freightliner 114 SD
 Chassis in the amount not to exceed $138,924.00(Capital), in accordance with the written quotation
@@ -630,13 +641,18 @@ WHEREAS, Claremont Property Acquisitions Inc. proposes to develop the subject pr
 is a part of a designated redevelopment area, with warehouses that require connection to public sewer; and
 WHEREAS, Claremont Property Acquisitions Inc. was appointed the conditional redeveloper for
 the subject property by the Old Bridge Redevelopment Agency (Agency) by Resolution No. 2022-21 on
+July 28, 2022: and
 WHEREAS, the Subject Property is shown on a map entitled "Map 3 Middlesex County Future
 Wastewater Service Area Mapi adopted by the New Jersey Department of Environmental Protection on
 March 11, 2015, last amended June 3, 2016, and is identified as "Future Area to be Served by Individual
+Septic System (<2,000 gpd)"; and
 WHEREAS, Claremont Property Acquisitions Inc. desires to have the Subject Property included in
+the sewer service area; and
 WHEREAS, Middlesex County requires written consent from Old Bridge Township for the proposed
 site-specific amendment to the Water Quality Management Plan (WQMP) to expand sewer service area of
+the Middlesex County Utilities Authority (MCUA) to include Block 4185 Lot 13.11.
 NOW, THEREFORE, BE IT RESOLVED on this 25th day of April 2023, by the Township Council of
+the Township of Old Bridge that:
 Combined Council Meeting April 25, 2023,  Page 10 of 15
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c59e4ebe-50a2-45a3-902c-40e14eaf9146/Minutes_April_25_2023.pdf?disposition=inline#page=11) (text recognition)
@@ -743,7 +759,9 @@ contractual documents prepared in furtherance of this award
 provisions of the Local Public Contract Law N.J.S.A.40a: 11-5(1)(A)(I) since the contract is for
 services performed by a person authorized by law to practice a recognized profession.
 5.  Notice of a contract for Professional Services shall be published in the official newspaper of the
+Township.
 6.  The contract shall be kept on record and on file in the office of the Township Clerk for public
+inspection.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
 Township Clerk.
@@ -856,7 +874,7 @@ AGREEMENT
 Middlesex County is seeking a multi-party agreement for the traffic signal replacement and related
 roadway improvements at the intersection of Bordentown Avenue and Cheesequake Road. According to
 Middlesex County, the improvements are necessary due to the construction of a 1.1 million square foot
-Combined Council Meeting April 25, 2023,
+Combined Council Meeting April 25, 2023,  Page 13 of 15
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c59e4ebe-50a2-45a3-902c-40e14eaf9146/Minutes_April_25_2023.pdf?disposition=inline#page=14) (text recognition)
 

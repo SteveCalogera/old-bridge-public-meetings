@@ -250,7 +250,7 @@ Ms. Brown
 Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
-Second  Mr. Murphy
+Second  Mr. Murphy  XXXXXXXXX
 Motion  Mr. Paskitti
 Mr. Razzoli
 Ms. Walker
@@ -370,8 +370,8 @@ the Township-issued mobile food vendor license.
 B. Food Trucks
 In addition to the regulations set forth in $273-4 A above, a food truck operator shall comply with the
 following:
-Location
-A food truck shall be permitted only in the commercial zones of the Township and along US
+(1)  Location
+(a)  A food truck shall be permitted only in the commercial zones of the Township and along US
 Hwy 9, US Hwy 18 and US Hwy 35.
 (%)  A food truck shall not be permitted to operate within 1000 feet of a residential property or
 restaurant as defined in $250-6 of the Township Code, unless written consent is obtained trom
@@ -409,9 +409,10 @@ Combined Meeting of Township Council  12-14-2020  Page 9 of 35
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/3b245bde-d80e-4f98-9419-9d1f24eecd5e/Minutes_December_14__2020.pdf?disposition=inline#page=10) (text recognition)
 
-A food truck vendor, owner or operator shall not park any additional vehicles at the approved
+(b)  A food truck vendor, owner or operator shall not park any additional vehicles at the approved
 location and shall remove the food truck from the site at the end of each day.
-A food truck shall be permitted two temporary signs including sandwich-board/A-frame sign
+(4)
+(a)  A food truck shall be permitted two temporary signs including sandwich-board/A-frame sign
 and/ or lawn sign not to exceed twelve square feet in the aggregate and located on or immediately
 adjacent to the food truck. No permanent signage of any kind shall be permitted. Signs are to be
 removed from the location at the end of each day. Display of items or food shall be limited to
@@ -421,7 +422,7 @@ as determined by the Construction Official, Zoning Officer or Police Department.
 C. Ice cream truck
 In addition to the regulations listed in Section 273-4 A, an ice cream truck operator shall comply with the
 following:
-General rules
+(1)  General rules
 An ice cream truck shall be permitted to make sounds or announcements to call attention to the ice
 cream truck while traveling on public rights-of-way or when stationary. At all times, the ice cream truck
 shall comply with Chapter 300 of the Code pertaining to Noise.
@@ -442,15 +443,18 @@ extent of such inconsistency.
 SECTION 4: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this Ordinance shall be adjudged invalid, such adjudication shall apply
 only to the section, paragraph, clause or provision so adjudged and the remainder shall be deemed valid and effective
+SECTION 5: EFFECTIVE DATE
 A. Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier of the following
 dates: (1) on the date the Mayor affixes his/her signature thereto and returns same to the Municipal Council by
 delivering it to the Municipal Clerk pursuant to NJSA 40A:69A-41 or (2) on the tenth day following presentment to
 the Mayor of the Ordinance pursuant to NJSA 40:69A-41 applicable when the Mayor has failed to return the
+Ordinance; whichever occurs first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this Ordinance shall become
 effective upon the Township Council's vote to override the Mayor's veto.
 C. Notwithstanding any other provision hereof, this Ordinance shall not take effect less than twenty (20) days after
 its final passage by the Council and approval by the Mayor, where such approval is required, unless the Council shall
 have also adopted a resolution declaring an emergency and at least two-thirds (2/3) of all the members of the Council
+vote in favor of such resolution.
 Motion/  Roll Call To Reconsider the Ordinance in the New Year
 Second
 YAY  NAY  ABSTAIN  ABSENT
@@ -587,6 +591,7 @@ particular request, which shall include the Township determining the appropriate
 Township as Certificate Hold and Additional Insured.
 Any and all work being performed by a contractor or citizen that interferes or intrudes onto any state, county or
 local roadway within the boundaries of Old Bridge Township will require an officer to be present to ensure the safety of
+citizens traveling within the work area.
 C.  When capital improvement projects are contracted by Old Bridge Township that involves or intrudes onto any
 local roadway, the Township's Business Administrator, Engineer and Police Scheduling Officer shall meet to determine
 which Township roads will require police presence for public safety. Police officers shall be hired and scheduled in the
@@ -644,7 +649,7 @@ Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXX
 Mr. Paskitti
 Mr. Razzoli
 Motion  Ms. Walker
@@ -742,7 +747,7 @@ Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXXX
 Mr. Paskitti
 Motion  Mr. Razzoli
 Ms. Walker
@@ -931,6 +936,7 @@ Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
 Motion  Mr. Razzoli
+XXXX
 Ms. Walker
 President Sohor
 RESOLUTION 409-2020
@@ -991,7 +997,7 @@ Ms. Brown
 Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
-Second  Mr. Murphy
+Second  Mr. Murphy  X X
 Motion  Mr. Paskitti
 Mr. Razzoli
 Ms. Walker
@@ -1433,7 +1439,7 @@ Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXXXXXX
 Mr. Paskitti
 Motion  Mr. Razzoli
 Ms. Walker
@@ -1694,7 +1700,7 @@ YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
 Second  Dr. Greenberg- Belli
-Mr. Merwin
+Mr. Merwin  XXXXX
 Mr. Murphy
 Mr. Paskitti
 Motion  Mr. Razzoli
@@ -1745,6 +1751,7 @@ Motion/ Second  Roll Call
 YAY  NAY  ABSTAIN  ABSENT
 Ms. Brown
 Mr. DePalma
+XXXX
 Moved  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
@@ -1770,7 +1777,7 @@ that it does hereby make the following appointments:
 Name  Department  Position  Compensation  Effective Date
 Gabriella Siboni  Registrar  N/A  10/1/2020
 Susan Nelson  Deputy Registrar  $5,000  10/1/2020
-Sub Registrar  N/A  10/1/2020
+Gretchen McCarthy  Sub Registrar  N/A  10/1/2020
 Registrar  Sub Registrar  N/A  10/1/2020
 Motion/ Second  Roll Call
 YAY  NAY  ABSTAIN  ABSENT
@@ -1873,7 +1880,9 @@ that the holidays are different this year. He wished all a Merry Christmas, Happ
 Hannukah, Happy Kwanzaa, Happy Holidays, and a Happy New Year.
 Mr. Paskitti  Wished all a Happy Holiday and Christmas. Advised all to please be aware of
 pedestrians when driving around.
-Mr. Razzoli
+Mr. Razzoli  Urged all parents contact Senator Vitale (732-855-7441) to let him know who they feel
+about the possible mandate to have all school-age children vaccinated against COVID.
+He wished all a Merry Christmas, Happy Hannukah, and a Happy and Safe New Year.
 Ms. Walker  Advised about Santa event by the Cheesequake Fire Department on Saturday, 12/19.
 Santa will be riding around on the firetruck. She wished everyone a Happy and Healthy
 Holiday.

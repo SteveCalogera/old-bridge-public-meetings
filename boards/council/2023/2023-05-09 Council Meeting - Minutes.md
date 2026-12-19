@@ -58,7 +58,7 @@ and control by the Director of Finance and after review by the finance committee
 approved and filed as necessary.
 Accounts Payable  $ 16,068,994.03
 $ 1,224,204.15
-Payroll Overtime
+Payroll Overtime  $ 21,537.77
 $ 17,314,735.95
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
 Ordinance To Rezone Certain Property To Be Included In The R120 Zoning District And To Amend the
@@ -66,6 +66,7 @@ Township Zoning Map Ordinance.
 On a motion by Council Person Walker, seconded by Council Person DePalma, with everyone
 present in favor, 2023-10 was approved.
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and Council
+Nays:
 Abstentions: None
 Mayor Henry stated that the Council was there tonight to talk about rezoning certain properties to be
 included in the R120 zoning district and to amend the Township zoning map accordingly
@@ -224,9 +225,11 @@ Ms. Sawant, Township Planner stated that she doesn't go by definitions because o
 100 acres is occupied by IAAI so its roughly 25 to 30 percent is used. The drag racing and summer
 national events and many activities have been terminated and there is clear underutilization and
 especially because even the ones that are operated are seasonal. You have roughly 200 acres that is
+not utilized as much.
 Frank Wisniewski, Client's Attorney asked what the definition is of underutilized, which is a statement
 in Ms. Sawant's report, and it is part of the municipal land use law, as well as part of the redevelopment
 law. How do you define underutilized and how did you use that definition in saying Lot 9.11 is
+underutilized?
 Combined Council Meeting May 9, 2023,  Page 3 of 15
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ea30247f-1c84-4a54-a9c7-12efd2c5188a/Minutes_May_09__2023.pdf?disposition=inline#page=4) (text recognition)
@@ -240,6 +243,7 @@ site has changed but the basis of rezoning was that this area does not have the 
 industrial type of uses
 Frank Wisniewski, Client's Attorney asked when that information was given to the planning board so
 that they could evaluate the re-examination. Did they have all those facts in front of the planning board
+then?
 Ms. Sawant, Township Planner stated that she made a presentation in front of the planning board
 regarding the re-examination.
 Frank Wisniewski, Client's Attorney stated all those facts that Ms. Sawant has in her written report
@@ -284,6 +288,7 @@ Frank Wisniewski, Client's Attorney asked were any studies done on why most of t
 this whole area are not utilized?
 Ms. Sawant, Township Planner stated no.
 Frank Wisniewski, Client's Attorney asked how many houses would be built right next to the SD5
+Land?
 Ms. Sawant, Township Planner stated she has not calculated that.
 Frank Wisniewski, Client's Attorney stated none of these houses you're talking about are abutting the
 SD5 land?
@@ -294,6 +299,7 @@ Ms. Sawant, Township Planner stated that there is language in the re-examination
 September 22, 2017, and last revised April 28, 2022, which includes recommendation that states that
 large, underutilized properties within in the township such as Raceway Park, the former Lowe's property
 and the area along Laurence Harbor Waterfront should be re-examined for future redevelopment potential
+or rezoning
 Frank Wisniewski, Client's Attorney, stated in addition to what Mr. Wisniewski pointed out that this
 ordinance cannot be adopted it would be an illegal ordinance in addition the ordinance is illegal on its
 face. Because the Municipal Land Use law and the Department of Transportation Regulations prohibit a
@@ -304,7 +310,7 @@ Mark Roselli, Township Attorney pointed out that Ms. Sawant had indicated relati
 it acts as an overlay in the municipal ordinance?
 Ms. Sawant, Township Planner stated that is correct.
 Mark Roselli, Township Attorney stated relative to that airport zone that overlay continues
-Combined Council Meeting May 9, 2023,
+Combined Council Meeting May 9, 2023,  Page 4 of 15
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ea30247f-1c84-4a54-a9c7-12efd2c5188a/Minutes_May_09__2023.pdf?disposition=inline#page=5) (text recognition)
 
@@ -370,6 +376,7 @@ of this Ordinance to all entitled thereto pursuant to the provisions of N.J.S.A.
 62.1. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further directed
 to publish notice of passage thereof and file a copy of this Ordinance as finally adopted with the County
 Planning Board as required by N.J.S.40:55D-16 and with the Township Tax Assessor.
+SECTION 7: EFFECTIVE DATE
 A.  Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier
 of the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same
 to the Municipal Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or
@@ -634,10 +641,14 @@ Officer Township Clerk if the following requirements are met:
 A.  An application in the form prescribed by the Zoning Officer Township Clerk shall be
 submitted.
 No change.
+No other merchandise shall be offered for sale, such as but not limited to dolls, stuffed animals,
+paintings, furniture, except that other decorative holiday ornaments for holiday trees and
+plants including, but not limited to, Poinsettias, tree stands, and tree blankets shall be
 permitted to be offered for sale.
 H-O.  No change.
 P.  The sale of Christmas trees and plants shall not begin more than 30 days prior to
 December 25th of each year.
+***
 SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such adjudication
@@ -745,6 +756,7 @@ as a whole would benefit from non-condemnation redevelopment and therefore, reco
 Governing Body; and
 WHEREAS, by Planning Board Resolution adopted on April 27, 2023, a copy of which is attached
 as Exhibit A and incorporated herein, the Planning Board formalized its recommendation to the Township
+Council; and
 WHEREAS, the Township Council wishes to accept the Planning Board's findings and
 recommendations and designate the Study Area as an area in need of non-condemnation redevelopment
 and establish a Non-Condemnation Redevelopment Area.
@@ -769,6 +781,8 @@ Haul storage facility in 1995; and
 WHEREAS, Old Bridge Township council authorized the release the Performance guarantee
 associated with the project on November 19, 1995 subject to the posting of a 15% maintenance
 guarantee in the amount of $36,996.63; and
+WHEREAS, the Performance Guarantee was released in the amount of $221,997.78 however
+the maintenance bond was never received from U-Haul and the Township of Old Bridge is still holding the
 cash portion of the performance guarantee; and
 WHEREAS, the 10% portion of the performance guarantee is $24,666.42 plus interest in the
 amount of $8,373.13 a total of $33,039.55 is still in the possession of the Township of Old Bridge; and
@@ -872,7 +886,7 @@ the proposal on file with the Township Business Administrator.
 of Availability of Funds # 2996 certifying the existence of sufficient
 appropriation to tund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract
-documents necessary to effectuate the award of this contract.
+documents necessary to effectuate the award of this contract.  The
 Township Attorney shall prepare and review any and all contractual
 documents prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
@@ -907,11 +921,17 @@ Action Plan which include the availability of the plan and locations where copie
 Summarization of the Draft 2023 Annual Action Plan and allowing for citizens to comment on the plan;
 and
 Non-housing needs, objectives, proposed projects, and other requirements: and
+WHEREAS, the Township expects to receive and allocate $338,573.00 in 2023 funds, plus an additional
+$7,400.00 from unallocated funds from previous years, and $25,000 in Recaptured/reallocated funds, for
+a total of $370,973.00; and
 WHEREAS, a public hearing was held on April 20, 2023, allowing all interested parties to attend
+and present their comments on the Draft Plan; and
 WHEREAS, the Draft 2023 Annual Action Plan was made available from April 1, 2023, to April
 30, 2023, for review and comments were accepted through April 30, 2023, and no comments have been
+WHEREAS, said public meetings and hearings were for the purpose of considering and obtaining
 the views of the citizens of Old Bridge Township and the Middlesex County Consortium on community
 development and housing needs, and for the purpose of providing the citizens with an opportunity to
+participate in the development of the Annual Action Plan element of the Consortium's Consolidated Plan;
 WHEREAS, said Annual Action Plan element for Federal Assistance requires certain
 certifications to be submitted along with and as part of said plan; and
 WHEREAS, Federal regulations require that the Township participate in the Consortium's
@@ -923,6 +943,7 @@ Township of Old Bridge's 2023 Annual Action Plan to the US Department of Housing
 Development as required by federal regulations 24 CFR Part 91, including all understandings and
 certifications contained therein, to act as the authorized representative of the Township of Old Bridge, and
 to provide such additional information as may be required.
+BE IT FURTHER RESOLVED that the Township of Old Bridge's Annual Action Plan for 2023
 shall request funding to the fullest extent of funding allowed and determined by the United States
 Department of Housing and Urban Development, under Title 1 of the Housing and Community
 Development Act of 1974, as amended.
@@ -937,6 +958,7 @@ and Urban Development.
 BE IT FURTHER RESOLVED that the Township Clerk shall send a certified copy of this
 Resolution to each of the following:
 US Department of Housing and Urban Development
+Township Attorney
 3.  Township Administrator
 4.  Chief Financial Officer
 5.  Office of Community Development
@@ -965,6 +987,7 @@ The Township Council does hereby request permission of the Director of the Divis
 Local Government Services to pay expenditures for the Police K-9 Unit required by
 2. The Township Clerk of the Township of Old Bridge, County of Middlesex is hereby directed
 to forward two (2) certified copies of this Resolution to the Director of the Division of Local
+Government Services.
 DISCUSSION ITEM
 Transportation Pro Rata Share
 Ms. Shapiro, Township Engineer discussed the new Transportation Pro Rata Ordinance which stipulates
@@ -980,8 +1003,10 @@ Roll Call:
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Paskitti, Walker, and Council
 President Sohor.
 Nays: None
+Absent from Dais: None
 Ms. Hutchinson, Township Clerk stated they are still looking for poll clerks for the upcoming Primary
 Election. Anybody who is interested can reach out to the Township Clerk's office and you will be directed
+to the appropriate party.
 REPORT OF THE ATTORNEY
 No report from the Township Attorney.
 REPORT OF THE ADMINISTRATOR
@@ -1005,12 +1030,14 @@ Tomorrow, Wednesday May 10, 2023, the Tax Office will be open from 8:00 AM to 7:
 the last day to pay taxes without interest or penalties. Payments received after May 10 will accrue
 interest back to the statutory due date of May 1st
 3. AUTOMOTIVE CAREER DAY
+The Public Works Department attended Automotive Career Day at Old Bridge High School on April 26,
 2023. Public Works employees met with nearly 200 students interested in pursuing a career in the
 automotive industry. It was a highly successful event, and we look forward to attending future endeavors
 4. SPRING LEAF COLLECTION
 Spring leaf collection concluded in all Wards on May 5, 2023. If your leaves were not picked up, please
 contact the recycling department by emailing Recycling@OldBridge.com or calling (732) 721-5600 Ext.
 6107.
+5. EARTH DAY CLEANUPS
 Mayor Henry's Clean Team would like to thank our volunteers from the Earth Day Cleanups on Saturday,
 April 22, 2023. Together they cleaned up over 175 bags of garbage & bulk items from our roadways &
 parks. Thank you to the following groups for making it a great Earth Day:
@@ -1079,13 +1106,15 @@ discussion of the following matter or matters:
 PERSONNEL MATTERS
 Personnel Matters - Police Department
 BE IT FURTHER RESOLVED that this meeting:
-Shall not reconvene this evening; or
+(X)  Shall not reconvene this evening; or
 Shall reconvene in public session upon conclusions of the discussions
 and that the minutes or other record of this discussion shall be available to be disclosed to the public
 when the need for its exclusion from the public no longer exists as determined by vote of the governing
 body at a public session.
+ADJOURNMENT
 On a motion by the Council Person Paskitti, seconded by Council Person Walker, with everyone
 present in favor, adjournment at 9:58pm was approved.
+Roll Call:
 Ayes: Councilmembers DePalma, Desai, Garcia, Greenberg-Belli, Paskitti, Walker, and Council
 President Sohor
 Nays: None

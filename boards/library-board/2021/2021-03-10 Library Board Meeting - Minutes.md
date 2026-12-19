@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a43a1e49-79c8-4cf0-9f63-7abdeac69dd8/03_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+MARCH 10, 2021
+Present:  Barbara Cannon  President
+Maria Nowak  Treasurer
+Zainab Syed  Secretary
+Rocco Celentano  Supt. of Schools' Alternate
+Sam Rizzo  Mayor's Alternate
 Frank Weber  Trustee
 Kevin Borsilli  Trustee
 Nancy Cohen  Interim Library Director
@@ -33,7 +42,15 @@ Celentano, Maria Nowak, Sam Rizzo, Zainab Syed and Frank Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a43a1e49-79c8-4cf0-9f63-7abdeac69dd8/03_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-announced Librarian Jackie Kulesa's Take Home Activity Kits for kids program has proven to
+Old Business
+Virtual Programming Update
+Mrs. Cohen updated the Board on the virtual programs hosted by the Library. Librarian Dena
+Price held a virtual Antiques Roadshow today with 10 attendees. Mrs. Price will be holding
+another virtual event called Choosing to Become an Organ Donor on March 23, 2021. Mrs.
+Cohen stated on April 28, 2021 there will be a program on Victory Gardens. Mrs. Price is in
+talks with up-and-coming science fiction writer Neil Sharpson. Mr. Sharpson will be hosting a
+virtual program free of charge speaking about his book and writing career. Mrs. Cohen
+announced Librarian Jackie Kulesa's Take Home Activity Kits for Kids program has proven to
 be successful.
 Removing Furniture and Fixtures from Laurence Harbor
 Mrs. Cohen informed the Board that she had met with three companies for estimates on cleaning
@@ -61,10 +78,15 @@ take place in Executive Session. Mr. Weber asked for clarification on the Total 
 Pick-ups versus the Total Items Borrowed. Mrs. Cohen advised that the curbside statistics are
 solely based on the number of patrons who utilized curbside pick-up and that the total items
 borrowed does not show a distinction as to whether these items came from Central or through the
-library consortium. Mrs. Cohen will follow up with LMxAC.
+library consortium. Mrs. Cohen will follow up with LMXAC.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a43a1e49-79c8-4cf0-9f63-7abdeac69dd8/03_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Committee Reports
+Buildings & Grounds
+No report.
+Finance
+No report.
 Outreach/Marketing
 No report.
 Policy
@@ -79,7 +101,7 @@ Motion: made by Rocco Celentano, seconded by Zainab Syed, to go into Executive S
 The Board came out of executive session at 8:07 p.m. The following action was taken:
 Motion: made by Frank Weber, seconded by Maria Nowak to approve the appointment of
 Manager Felisha McEachern, as Acting Director for the period of March 29, 2021 through May
-15,2021 at the supplemental rate of $250.00 per day. Vote Yes: Kevin Borsilli, Barbara
+15, 2021 at the supplemental rate of $250.00 per day. Vote Yes: Kevin Borsilli, Barbara
 Cannon, Rocco Celentano, Maria Nowak, Sam Rizzo, Zainab Syed and Frank Weber
 Motion: made by Frank Weber, seconded by Kevin Borsilli to approve the start date of March
 17, 2021 for the newly appointed Custodian Robert Urbanski, subject to a successful background
@@ -88,6 +110,13 @@ Celentano, Maria Nowak, Sam Rizzo, Zainab Syed and Frank Weber
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/a43a1e49-79c8-4cf0-9f63-7abdeac69dd8/03_10_2021_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Board Comments
+Mrs. Cannon announced that the Library will be open on Tuesday, March 16, 2021 for browsing
+and computer appointments. Advertisements will be going out to let the public know. She stated
+that there are also plans to utilize the outdoors once the weather improves.
+Public Comments
+Librarian Jackie Kulesa stated that it was great news that the Library will be reopening. Mrs.
+Kulesa asked that the Board consider bringing more staff back.
 Library Patron Mr. Patel thanked the Board for the opportunity to speak and was happy to hear
 that the Library will be reopening for browsing.
 Adjournment
@@ -100,4 +129,3 @@ Library Board of Trustees
 Date Approved: April 14, 2021
 Transcribed from tape by Irene Maag and Linda Reynolds
 Reviewed by: Nancy Cohen and Zainab Syed
-4

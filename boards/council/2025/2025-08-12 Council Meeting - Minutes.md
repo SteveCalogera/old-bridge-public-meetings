@@ -16,6 +16,7 @@ participate in the salute to the flag.
 Council President Sohor asked all to remain standing to honor those protecting our freedoms both here
 and abroad, our first responders, those who have made the ultimate sacrifice, and for people suffering all
 Council President Sohor asked Councilman Paskitti for our prayer. Councilman Paskitti administered the
+prayer.
 Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance with the
 Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been
 posted in public places. Next open public meeting of the Council will be held on Tuesday, September 16,
@@ -95,9 +96,11 @@ BOROUGH COUNCIL Regular Combined Council Meeting Minutes of February 25, 2025, a
 Regular and Executive Session Meeting Minutes of July 15, 2025
 BILL LIST
 On a motion by Councilman DePalma, seconded by Councilman Accettulli, with everyone present
+in favor, the bill list in the amount of $22,379,196.88 was approved.
 Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -112,14 +115,18 @@ WHEREAS, the finance committee of the Township Council are satisfied that with r
 bill listing detailed below, there is a corresponding detailed bill or voucher supporting each payment and
 confirmation that goods or services have been received or rendered; and
 WHEREAS, the Township Council therefore desires to approve payment of the bills, claims and
+statements of the Township of Old Bridge as stated herein.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Amount
-59,597.04
+Type  Amount
+08/12/2025  Accounts Payable  $ 19,463,299.44
+07/18/2025  Payroll Overtime  59,597.04
+08/01/2025
 60,311.36
+$ 22,379,196.88
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
 READING
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
@@ -197,11 +204,13 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
+SECTION 6: NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the
 provisions of N.J.S.A 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the
 Township Clerk is further directed to publish notice of passage thereof and file a copy of this Ordinance
 as finally adopted with the County Planning Board as required by N.J.S.A 40:55D-16.
+SECTION 7: EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier
 of the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same
 to the Municipal Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or
@@ -322,8 +331,10 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, an ordinance entitled, "Ordinance Authorizing Acceptance Of Deed
 From K. Hovnanian At Old Bridge, LLC For Recreation Use At Block 13326, Lot 1.11 Township Of
 Old Bridge, County Of Middlesex, State Of New Jerseyi was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Public Hearing will be held on September 16, 2025.
@@ -376,6 +387,7 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, an ordinance entitled, "Ordinance Of The Township Of Old Bridge,
 County Of Middlesex, State Of New Jersey Amending Chapter 351 Of The Code Of The Township
 Of Old Bridge Entitled "Personnel Policies" By Amending § 351-5 "Vacations" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -461,7 +473,12 @@ parking, site improvements and related on-site and off-site improvements (the "P
 WHEREAS, pursuant to and in accordance with the provisions of the Act and the Long-Term Tax
 Exemption Law, N.J.S.A. 40A:20-1 et seq. (the "Long Term Tax Exemption Law"), the Township is
 authorized to provide for a tax exemption within a redevelopment area and for payments in lieu of taxes;
+WHEREAS, in accordance with the Long-Term Tax Exemption Law, on or about June 10, 2022
+and August 6, 2025, the Entity filed an application (the "Application") with the Township, which is on file
+with the Township Clerk, and which is incorporated herein by reference, for approval of a long-term tax
 exemption for the Project; and
+WHEREAS, the Entity also submitted to the Mayor a form of financial agreement (the "Financial
+Agreement"), with the Application, establishing the rights, responsibilities and obligations of the Entity with
 respect to the proposed tax exemption; and
 WHEREAS, the Mayor submitted the Application and Financial Agreement to the Township
 Council with her recommendation for approval, subject to certain changes reflected in the form of the
@@ -510,6 +527,7 @@ fees for other purposesi
 SECTION 2. ORDINANCE
 BE IT ORDAINED that Chapter 108 of the Code of the Township of Old Bridge, be and is hereby
 amended as follows (additions are bolded and underlined; deletions have a strikethrough):
+§ 108-1 to § 108-9  No changes.
 § 108-10 Waiver of enforcing agency fees for other purposes.
 Pursuant to the State of New Jersey Uniform Construction Code, N.J.S.A. 52:27D-126b,
 notwithstanding the provisions section 3 of P.L. 1979, c. 121 (N.J.S.A. 53:27D-126a), or any
@@ -574,7 +592,7 @@ item of revenue in the budget of the year CY 2025:
 Amount Received for
 Rec. Opp. for Individuals with Disabilities 2025 Grant  $ 20,000.00
 Matching Funds for
-Rec. Opp. for Individuals with Disabilities 2025 Grant
+Rec. Opp. for Individuals with Disabilities 2025 Grant  $ 4,000.00
 BE IT FURTHER RESOLVED that a like sum of $24,000.00 be and the same is hereby
 appropriated and is now available as revenue under the caption of:
 Recreational Opportunities for Individuals with Disabilities 2025 Grant
@@ -676,6 +694,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 A contract for professional services is authorized to be entered into with
 El Associates located at 8 Ridgedale Avenue, Cedar Knolls, New Jersey,
 07927, in the amount not to exceed $27,000.00 (CDBG) to provide On-
+Call Professional Architectural Services.
 The award of the contract is contingent upon the issuance of a
 Certification of Availability of Funds # 3185 certifying the existence of
 sufficient appropriations to fund the said contract.
@@ -840,6 +859,7 @@ specified in Messercola Excavating's proposal; and
 WHEREAS, Township Engineer, Nicole S. Shapiro, P.E., P.P., C.M.E., by way of memo dated July
 30, 2025, has requested Change Order #1 to increase the amount of the Contract by $37,975.70 thereby
 increasing the amount of the original contract by approximately 8.47% for a total contract amount of
+$486,369.70; and
 WHEREAS, Change Order #1 reflects adjustments to actual as built measurements and drainage
 improvements required on Old Mill Road. Engineering prepared a construction plan and submitted same
 to two contractors for pricing. Messercola was the lowest bidder at $74, 150.00. However, because of
@@ -933,7 +953,9 @@ necessary to effectuate the award of this contract. The Township Attorney shall 
 contractual documents prepared in furtherance of this award
 This Resolution is conditioned upon the following:
 Formal execution of a contract approved by the Director of Law which is signed by the
+Mayor and Township Clerk.
 Compliance by the Vendor with signing the mandatory affirmative action language
+required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201 or
 otherwise complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
@@ -952,7 +974,7 @@ WHEREAS, five (5) bids were received from the following bidders:
 SEEC, LLC d/b/a Superior Central Boiler  $ 79,250.00
 2. William J. Guarini, Inc.  $103,900.00
 3. Kaser Mechanical, LLC  $171,100.00
-4. K&D Contractors, LLC
+4. K&D Contractors, LLC  $217,218.00
 Chappelle Mechanical, Inc  $217,695.00
 WHEREAS, Township's Engineering Department, Finance Department and Legal
 Combined Council Meeting August 12, 2025  Page 14 of 22
@@ -973,6 +995,7 @@ alternative boiler replacement equipment would be acceptable. The Township poste
 response to the inquiry "the township would like to stay with the equipment specified in the bid." There
 were other questions unrelated to the issue of the type of boiler which were posted in clarification #1,
 confirmation that Superior Central Boiler received the posting on July 29, 2025, at 9:57:33am was
+documented; and
 WHEREAS, the initial email from Superior Central Boiler on July 22, 2025, Clarification #1 and
 confirmation page are incorporated herein; and
 WHEREAS, the lowest bidder SEEC, LLC d/b/a Superior Central Boiler cannot be considered as
@@ -1064,6 +1087,7 @@ WHEREAS, the Old Bridge Board of Education (BOE) previously contracted with the 
 Old Bridge for purposes of providing the Board of Education with Old Bridge Township Police Officers
 designated to be assigned to selected Old Bridge Township Public Schools as School Resource Officers
 (SRO) on a daily basis to provide security, Law Enforcement resources and liaison to the schools and the
+community; and
 WHEREAS, the Township of Old Bridge is authorized to enter into this Shared Agreement with
 the Old Bridge Board of Education pursuant to the provisions of Uniform Shared Services and
 Consolidation Act, N.J.S.A. 40A:65-1 et seq; and
@@ -1099,6 +1123,7 @@ WHEREAS, since then, the program has expanded nationally and as a direct result 
 50,000 animals were adopted in a single day, and this collaborative and highly effective effort resulted in
 dozens of animal shelters across the country being completely emptied in a single day; and
 WHEREAS, Old Bridge Animal Shelter has participated in past years with NBC 4 NEW YORK and
+other affiliates are again looking for new communities to participate in Clear the Shelter Days, which would
 require very little from the community in order to participate; and
 WHEREAS, Old Bridge Animal Shelter wants to sponsor a "HAVE A HEART" program from August
 1, 2025, through August 31, 2025, for the first time in the Township of Old Bridge, the fee for adopting a cat
@@ -1310,9 +1335,11 @@ eliminate any further consideration for a pipeline.
 BE IT FURTHER RESOLVED, that the Old Bridge Township Council urges the New Jersey
 Department of Environmental Protection to deny any permit application for the project and any other
 pipeline, and urges its representatives of the New Jersey Legislature, United States Congress and United
+States Senate, as well as the Governor of New Jersey to oppose this pipeline application.
 BE IT FURTHER RESOLVED, that this resolution be certified and forwarded to New Jersey
 Governor Philip D. Murphy, Matthew Resnick of the New Jersey Department of Environmental Protection
 Division of Land Use Regulation, State Senator Owen Henry, and State Assemblyman Alex Sauickie and
+Robert D. Clifton.
 REPORT OF THE TOWNSHIP CLERK
 No report.
 REPORT OF THE TOWNSHIP ATTORNEY

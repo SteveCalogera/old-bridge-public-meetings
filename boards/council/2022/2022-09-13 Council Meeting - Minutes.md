@@ -128,6 +128,7 @@ hereby approve the person-to-person transfer of the aforesaid plenary retail con
 location of 1103 Route 35, Laurence Harbor, NJ 08879, effective September 13, 2022 does hereby direct the
 Township Clerk to endorse the license certificate to the new ownership as follows: This license, subject to all of
 its terms and conditions, is hereby transferred to Route 35 Associates, LLC. effective September 13, 2022.
+BILL LIST
 On a motion by Council Person Paskitti, seconded by Council Person Murphy, with everyone present in
 favor, the bill list in the amount of $23,929,779.86 was approved.
 Roll Call:
@@ -149,8 +150,10 @@ BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of 
 of New Jersey, that all bills, claims and statements against the Township, that the bill listing as approved by the
 Business Administrator after preaudit and control by the Director of Finance and after review by the finance
 committee be hereby approved and filed as necessary.
-August 19, 2022  $ 1,064,706.93
-August 19, 2022  $  36,697.80
+Date  Type  Amount
+September 13, 2022  Accounts Payable  $21,780,896.97
+August 19, 2022  Payroll  $ 1,064,706.93
+August 19, 2022  Payroll OT  $  36,697.80
 Council Meeting Minutes  9-13-2022  Page 2 of 22
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/50815344-51d9-45a2-90dc-eb84a2254b4a/Minutes_September_13_2022.pdf?disposition=inline#page=3) (text recognition)
@@ -172,11 +175,11 @@ WHEREAS, there is an unexpired vacant seat on the Old Bridge Housing Authority B
 the resignation of a member that needs to be filled; and
 WHEREAS, the Township Council wishes to nominate and appoint Denise Rovitti as a member to the
 Old Bridge Housing Authority with the following term dates:
-Appointed By
+Expiration  Appointed By
 9/13/2022 5/31/2024  Township Council  Denise Rovitti
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be and are
 hereby made and the composition of the board is as follows:
-Expiration  Position Appointed  Name
+Unexpired  Expiration  Position Appointed  Name
 By
 Township  Susan McCann
 Housing  5 Year  1/1/2021  5/31/2025  Council
@@ -236,7 +239,7 @@ AN ORDINANCE ESTABLISHING A NEW ARTICLE III IN CHAPTER 325 OF THE CODE OF THE
 TOWNSHIP OF OLD BRIDGE ENTITLED "ELECTRIC VEHICLE CHARGING STATIONS"
 BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of Middlesex, State of New
 Jersey as follows:
-SECTION 1.
+SECTION 1.  PURPOSE
 This Ordinance is for the primary purpose of amending Chapter 325 of the Code of the Township, entitled "Parking
 Facilities" by adding a new Article III entitled "Electric Vehicle Charging Stations" and establishing certain
 limitations and restrictions regarding parking spaces located within the Township of Old Bridge that are designated
@@ -245,6 +248,7 @@ charging fee for those opting to utilize these parking spaces.
 SECTION 2.  ORDINANCE Chapter 325, "Parking Facilities" of the Code of the Township of Old Bridge is
 hereby amended by including a new Article III entitled "Electric Vehicle Charging Stations," as follows:
 Article III Electric Vehicle Charging Stations
+Definitions.
 For purposes of this article, the following phrases and words shall have the meanings indicated:ELECTRIC
 VEHICLE - A vehicle that is licensed and registered for operation on public and private highways, roads, and
 streets; and operates, either partially or exclusively, on electrical energy from a charging station or other electric
@@ -269,7 +273,7 @@ shall park except within the boundaries of the defined space.
 that a vehicle is connected for electric charging purposes, up to a maximum of four hours. When
 a vehicle is no longer charging, the owner or operator of said vehicle shall be required to remove
 the vehicle from the designated EVSE parking space.
-Designation of spaces
+§325-9  Designation of spaces
 No more than 10% of the total parking spaces available at a parking facility, lot or area owned and operated by
 the Township shall be designated for electric vehicle charging
 Electric vehicle charging station fees.
@@ -278,7 +282,7 @@ of $1.50 per hour to $50.00 an hour. Upon the adoption of this ordinance, the in
 $2.00 per hour for first two hours of charging, and $5.00 an hour thereafter, up to the maximum of four hours
 refenced in §325-8 (3) above. The fees set forth herein may be changed or increased by Council by way of
 adoption of a resolution.
-Enforcement.
+§325-11  Enforcement.
 This article shall be enforced by the Zoning Officer and/or Police Department.
 Violations and penalties.
 Unless otherwise provided by law, statute or ordinance, any person(s), entity or organization charged with violating
@@ -370,7 +374,7 @@ Property is not needed for a municipal purpose, and thereby desires to convey th
 IV in accordance with N.J.S.A. 40A: 12-13 (c) and N.J.S.A. 40A: 12A-8 (g).
 NOW THEREFORE, BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of
 Middlesex and State of New Jersey as follows:
-The recitals set forth above are incorporated by reference and made a part hereof as though more
+Section 1.  The recitals set forth above are incorporated by reference and made a part hereof as though more
 fully set forth at length.  Pursuant to N.J.S.A. 40A: 12-13 (c), it is hereby determined that the real property more commonly
 Section 2.
 referred to as Block 21001, Lot 4.11 on the Tax Map of the Township of Old Bridge and comprised of approximately
@@ -400,6 +404,7 @@ second reading.
 Public Comment: seeing no hands the public portion was closed.
 the Council Person how Title 39 works.  Council Person DeCaro asked for an explanation of the ordinance. Township Engineer Shapiro advised
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker  and Council President Sohor
+Abstentions:
 ORDINANCE 2022-25
 AN ORDINANCE IMPLEMENTING THE PROVISIONS OF
 TITLE 39 NEW JERSEY MOTOR VEHICLE STATUTES SUBTITLE ONE
@@ -477,6 +482,7 @@ at least 30 90 days in advance of the assembly. A license to hold an assembly is
 any person to engage in any lawful activity in connection with the holding of the licensed assembly.***  A separate license shall be required for each day and each location in which 500 1000 or more people
 assemble or can reasonably be anticipated to assemble. The fee for each license shall be $250.00 and paid to
 the Township of Old Bridge. The Township has the authority to waive any fees that may be required under Chapter
+169.***
 §169-2 Conditions for issuance of license.
 Before the issuance of a license, the applicant shall first:***
 No changes
@@ -556,6 +562,7 @@ Roll Call Vote on the balance of the consent agenda with removal of item #C-15, 
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy,
 Paskitti, Walker and Council President Sohor
 Abstentions:
+RESOLUTION NO. 22-219
 ADOPTING A PROTOTYPICAL SERVICE AGREEMENT
 WHEREAS The Township of Old Bridge previously adopted a Deferred Compensation Planand Service
 Agreement provided by Great-West Life & Annuity Insurance Company Plan Id#: 74-PD-GWL-120208 and
@@ -612,7 +619,7 @@ for the illegal dumping discovered at landward extent of the beachfront located
 at portions of Block 1060, Lots 225 and Block 1, Lots 60, 61, 62 and 64, Old
 Bridge Township, is hereby approved for French & Parrello Associates, PA in the
 amount not to exceed $3,000.00 and in accordance with the proposal dated
-Council Meeting Minutes  Page 8 of 22
+Council Meeting Minutes  9-13-2022  Page 8 of 22
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/50815344-51d9-45a2-90dc-eb84a2254b4a/Minutes_September_13_2022.pdf?disposition=inline#page=9) (text recognition)
 
@@ -663,7 +670,8 @@ Sr. v. Township of Old Bridge et al, Docket No. MID-L-2944-21, and
 of Funds # 2933 has been received for this contract assuring that there are sufficient funds in the appropriation(s)
 to fund the purchases anticipated in the current budget year. The hourly rate shall be $135.00 in an amount not
 to exceed $1,000.00
-BUDGET YEAR
+BUDGET YEAR  2022
+CERT. NO.  #2933
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an express and
 mandatory condition of the award of this contract. To the extent this contract contemplates expenditures in future
 budget year, such amounts are not certified and any expenditure pursuant to this contract is wholly contingent
@@ -709,6 +717,9 @@ This contract is awarded for a term not exceeding the current budget year. A Cer
 of Funds # 2934 has been received for this contract assuring that there are sufficient funds in the appropriation(s)
 to fund the purchases anticipated in the current budget year. The hourly rate shall be $135.00 in an amount not
 to exceed $1,000.00.
+BUDGET YEAR  2022
+CERT. NO.  #2934
+AMOUNT  $1,000.00
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an express and
 mandatory condition of the award of this contract. To the extent this contract contemplates expenditures in future
 budget year, such amounts are not certified and any expenditure pursuant to this contract is wholly contingent
@@ -823,6 +834,7 @@ WHEREAS, the Township of Old Bridge desires to purchase 35 gallon black steel tr
 inch blue recycling containers for the municipal complex and Cottrell Farm Park; and
 WHEREAS, W.W. Grainger, having a place of business at 827 Fisher Drive, Waterloo, IA, 50701, is an
 approved NJ State Contract #19-FLEET-00566; and
+containers for the Municipal Complex and Cottrell Farm Park in an amount not to exceed $45,231.96 (Clean
 Grainger and on file with the Department of Finance; and
 WHEREAS, N.J.S.A. 40A:11-11 and N.J.S.A. 40A:11-12 permit the purchase of goods and services
 without advertising for bids when purchased under contract for goods or services entered on behalf of the State
@@ -896,7 +908,7 @@ WHEREAS, two (2) bids were received and opened on July 19, 2022; and
 WHEREAS, attached as exhibit "A" is the schedule of all bids including the hourly rates and truck classes
 and is incorporated as if set forth herein; and
 WHEREAS, only one (1) bid was received for Zone 3B;
-Champion Contracting Corp.  class 2 trucks
+Champion Contracting Corp.  $165.00/hr  class 2 trucks
 $165.00/hr  class 3 trucks
 WHEREAS, only one (1) bid was received for Lone 3C;
 Champion Contracting Corp.  $165.00/hr  class 2 trucks
@@ -1013,8 +1025,9 @@ WHEREAS, one (1) bid was received for Zone 8A:
 DRW Motorsports, LLC  $155/hr  Class 2 trucks
 WHEREAS, one (1) bid was received for Zone 8B:
 DRW Motorsports, LLC  $155/hr
+Class 2 trucks
 WHEREAS, one (1) bid was received for Zone 8C:
-DRW Motorsports, LLC
+DRW Motorsports, LLC  Class 2 trucks
 WHEREAS, one (1) bid was received for Zone 8D:
 DRW Motorsports, LLC
 WHEREAS, the bid proposal was reviewed by the Director of Public Works and Township Business
@@ -1038,15 +1051,16 @@ ZONE 4A, ZONE 4B, ZONE 4C, AND ZONE 5A
 roadways and certain zones within the Township of Old Bridge; and  WHEREAS, the Township of Old Bridge publicly advertised for bids for snow removal services for certain
 WHEREAS, three (3) bids were received and opened on September 1, 2022; and
 WHEREAS, only one (1) bid was received for Zone 4A:
-JT Sprinklers  Class 1 trucks
-Class 2 trucks
+JT Sprinklers  $175/hr  Class 1 trucks
+$175/hr  Class 2 trucks
 WHEREAS, only one (1) bid was received for Zone 4B
 JT Sprinklers  Class 2 trucks
 WHEREAS, one (1) bid was received for Zone 4C:
-JT Sprinklers
+JT Sprinklers  $175/hr
 Class 2 trucks
+Class 3 trucks
 WHEREAS, one (1) bid was received for Zone 5A:
-JT Sprinklers
+JT Sprinklers  $175/hr  Class 1 trucks
 $175/hr  Class 2 trucks
 $175/hr  Class 3 trucks
 WHEREAS, the bid proposal was reviewed by the Director of Public Works and Township Business
@@ -1234,6 +1248,7 @@ Council Meeting Minutes  9-13-2022  Page 16 of 22
 Jersey 08034, pursuant to State Contract #20-FLEET-01189, in the amount of $356,310.00 (Trust/
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #2928 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -1251,6 +1266,7 @@ due to the property receiving a qualified exempt Veteran tax exemption mid-year 
 creating the added assessment. As the property began the year as taxable the Tax Collector billed and received
 the correct total of property taxes due for 2021. The cancellation of the 2021 added assessment taxes is as follows:
 Amount to be cancelled
+20 Pinetree Rd
 The excess taxes were applied under the Local Property Tax; and
 WHEREAS, the New Jersey Legislature, by statute (N.J.S.A. 54:4-54), has provided a remedy to correct
 such a municipal assessment by permitting the municipal Governing Body, by resolution, to vacate such
@@ -1369,6 +1385,7 @@ CHANGE ORDER #1 INCREASE
 TOTAL COMBINED CONTRACT AMOUNT  $304,473.80
 CHANGE ORDER NO. ONE (1)  DATE: September 13, 2022
 CONTRACT: #2021-48B
+Separated Items
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, Resolution 22-233 was approved.
 Roll Call:
@@ -1569,6 +1586,7 @@ on Tuesday, September 27, 2002.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker
 and Council President Sohor
 Nays: None
+Abstentions:
 ORDINANCE NO.2022-28
 ORDINANCE AMENDING THE CODE OF THE TOWNSHIP OF OLD BRIDGE, SPECIFICALLY ARTICLE I
 "RECREATION FEES"

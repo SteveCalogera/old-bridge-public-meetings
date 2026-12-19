@@ -16,6 +16,10 @@ participate in the salute to the flag.
 Council President Sohor asked all to remain standing to honor those protecting our freedoms both here
 and abroad, our first responders, and those who have made the ultimate sacrifice.
 Council President Sohor asked Councilman Paskitti for our prayer. Councilman Paskitti administered the
+prayer.
+Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance with the
+Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been
+posted in public places. Next open public meeting of the Council will be held on Tuesday, March 25,
 2025, at 7:30 p.m.
 Roll call showed the following answering present: Council Persons Accettulli, DeCaro, DePalma,
 Desai (arrived 7:38 pm) Garcia, Murphy, Paskitti, Council Vice President Dr. Greenberg-Belli,
@@ -53,7 +57,10 @@ BOROUGH COUNCIL Executive Session Meeting Minutes of September 10, 2024, January
 PUBLIC HEARING
 Performance Bond Release-Wawa Trash Enclosure-177 Route 34 Matawan, Store #934- Block
 4230 Lot 3-Application #32-15Z
+Township Engineer, Nicole Shapiro appeared with the applicant's attorney, Steven Slaven. Ms. Shapiro
+stated Wawa received approval in 1999 to construct the building, and years later enclosed the trash area.
 The trash enclosure was inspected in 2015, and everything was acceptable back then, and still is
+acceptable today. Ms. Shapiro recommended the release of the performance guarantee subject to the
 applicant paying any outstanding escrow fees.
 Council President Sohor asked if anyone from the public or Council wished to heard on the
 matter.
@@ -62,6 +69,7 @@ Combined Council Meeting March 11, 2025  Page 1 of 15
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/65287ca4-752c-4bbd-aa5f-ff89fa58bdde/March_11_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -72,6 +80,7 @@ Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 RESOLUTION NO. 25-94
 RESOLUTION AUTHORIZING THE PAYMENT OF BILLS, CLAIMS AND STATEMENTS AGAINST THE
@@ -221,6 +230,7 @@ include the Crossroads Redevelopment Plan Amendment dated February 10, 2025 and 
 subdistrict created therein, and that the Crossroads Redevelopment Plan Amendment dated February 10,
 2025 shall supersede any applicable provisions of the Crossroads Redevelopment Plan or other
 development regulations that apply to Block 21000, Lots 6.11, 6.12 and 13.12 on the tax map of the
+Township of Old Bridge
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby
 repealed to the extent of such inconsistency.
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such
@@ -250,6 +260,7 @@ in favor, Ordinance No. 25-07 entitled, iOrdinance Establishing The Municipal Bu
 Appropriation Limits And CAP Bank (N.J.S.A. 40A:4-45.14) For CY 2025" was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 The Ordinance was not open to the public for comment. It was reopened for public comment.
@@ -267,6 +278,7 @@ Combined Council Meeting March 11, 2025  Page 4 of 15
 On a motion by Councilman Paskitti, seconded by Councilman Paskitti, with everyone present in
 favor, Ordinance No. 25-07 entitled, "Ordinance Establishing The Municipal Budget Appropriation
 Limits And CAP Bank (N.J.S.A. 40A:4-45.14) For CY 2025" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -428,7 +440,7 @@ WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #
 the Old Bridge Parks and Recreation, Half Day (1/2) Summer Camp bus service; and
 WHEREAS, four (4) bids were received and opened on February 27, 2025, from:
 Irvin Raphael Inc  $13,860.00
-George Dapper Inc.
+George Dapper Inc.  NO BID
 First student  $16,200.00
 Panorama Tours, Inc.  $43,295.00; and
 WHEREAS, the Township Business Administrator has recommended that the
@@ -502,7 +514,7 @@ PARKS AND RECREATION CAMP ROBIN SUMMER CAMP BUS SERVICE
 WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #2025-44 as
 the Old Bridge Parks and Recreation, Camp Robin Summer Camp bus service; and
 WHEREAS, four (4) bids were received and opened on February 27, 2025, from:
-$10,640.00
+Irvin Raphael Inc.  $10,640.00
 George Dapper Inc.  $13,998.00
 First student  $14,192.50
 Panorama Tours, Inc.  $38,390.00; and
@@ -540,10 +552,10 @@ Combined Council Meeting March 11, 2025  Page 8 of 15
 WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #2025-44 as
 the Old Bridge Parks and Recreation Camp Robin fall/winter program bus service; and
 WHEREAS, four (4) bids were received and opened on February 27, 2025, from;
-First Student, Inc.
-Panorama Tours
-Irvin Raphael, Inc.
-George Dapper, Inc.
+First Student, Inc.  $ 6,500.00
+Panorama Tours  $14,850.00
+Irvin Raphael, Inc.  No Bid
+George Dapper, Inc.  No Bid; and
 WHEREAS, the Township Business Administrator has recommended that the contract be
 awarded to First Student, Inc. Bus Service as they submitted the lowest responsible bid for the Old Bridge
 Parks and Recreation Camp Robin Fall/Winter bus service; and
@@ -561,9 +573,9 @@ all contractual documents prepared to furtherance of the award.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is signed by the
 Mayor and Township Clerk.
-B.
+B.  No work shall be performed by any vendor without a signed P.O. for the project on hand
 indicating approval and certification of funds by the Chief Financial Officer.
-C.
+C.  Compliance by the vendor with signing the mandatory affirmative action language
 required by law.
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with Affirmative Action employee information reporting
@@ -636,11 +648,12 @@ WHEREAS, the Township of Old Bridge advertised and received bids for Contract #2
 the 2025 Roadway Striping and Pavement Marking Program in the Township of Old Bridge; and
 WHEREAS, bids were received and opened on February 27, 2025; and
 WHEREAS, six (6) bids were received from the following vendors:
-Zone Striping Inc
+Straight Edge Striping  $172,575.67
+Zone Striping Inc  $175,700.75
 Metro Express Services Inc.  $199,741.39
 Dan Swayze & Son, Inc.  $204,376.48
 5.  Traffic Lines, Inc  $207,027.14
-6.  PMY Construction Corp
+6.  PMY Construction Corp  $281,605.94; and
 WHEREAS, the Township Engineer, Nicole Shapiro, PE, PP, CME, has reviewed past experience
 of the low bidder, Straight Edge Striping, and has determined that Old Bridge Township has not
 contracted with this contractor before but the references provided favorable reviews for similar projects.
@@ -798,6 +811,7 @@ children entering 1st-2nd grade next school year. Great White Sharks registratio
 children entering 3rd-5th grade next school year. Middle School registration will be on March 13, for
 children entering 6th-8th grade next school year. Registration starts at 6:00pm on each of these dates.
 For more information, please visit www.oldbridge.com/daycare and click on the link for Full-Day Summer
+2. MIDDLESEX COUNTY PAPER SHREDDING EVENT
 Middlesex County will host a paper shredding event at the Old Bridge Municipal Complex on Sunday,
 March 23, 2025, from 9am -12pm. This event is open to all Middlesex County residents and will be held
 rain or shine. A maximum of five file boxes of paper will be accepted per car. Paper from businesses will
@@ -855,6 +869,7 @@ positive comments about our Recreation Department. He congratulated
 SEPTA for their award and appreciates all their work. Councilman Paskitti
 spoke about the noise ordinance stating he will forward some comments he
 received from residents to the Mayor about loud car exhausts and loud
+music.
 Council Vice President  Council Vice President Dr. Greenberg-Belli stated we are so happy to
 Dr. Greenberg-Belli  add new officers and congratulations to those promoted. She spoke about
 Governor Murphy taking away money from the Old Bridge Board of
@@ -947,6 +962,7 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 DePalma, with everyone present in favor, Resolution No. 25-107 entitled, "Resolution
 Ratifying And Approving Memorandum Of Agreement Between The Township Of Old Bridge
 And The Old Bridge Crossing Guard Association was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -986,6 +1002,6 @@ President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
 Absent from Dias: None
 Adopted May 13, 2025  Mary Sohor, President
-Natale
+athnn  Natale
 Kathryn Hutchinson, Township Clerk
 Combined Council Meeting March 11, 2025  Page 15 of 15

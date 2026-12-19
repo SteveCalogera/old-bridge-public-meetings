@@ -1680,9 +1680,10 @@ Mentioned at 1 meeting.
 - **2020-05-21** [Zoning Meeting](2020/2020-05-21%20Zoning%20Meeting%20-%20Transcript.md) at [00:09:18](https://youtu.be/SvFYNVZ9kL8?t=558) (+1 more mention), Zoning Board Chairman James Sullivan: "…gonna move forward with completeness waivers. And the first one that I have is 13-2020Z. That's VNS Power, LLC. I have, I'm holding a memo and board members, I know you've all received the same memo from Ms.…"
 
 ## #11-2020Z
-Mentioned at 4 meetings.
+Mentioned at 5 meetings.
 
 - **2022-07-21** [Zoning Board Meeting](2022/2022-07-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:16:15](https://youtu.be/qTi5SGs3CI8?t=975), Zoning Board Attorney Christopher Dasti: "…ternoon. It is an amended resolution for the Charles Goodwin application. It is application number 11-2020Z. The slight amendment to the resolution, speaking with Ms. Sawant yesterday, is that the memorializing resolution had t…"
+- **2020-10-01** [Zoning Board Meeting](2020/2020-10-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:00:35](https://youtu.be/y0xKx1NM_fw?t=35) (+3 more mentions), Zoning Board Chairman James Sullivan: "…genda its resolutions uh we have two uh we're going to start with the first one 11-2020 z saint mary archangel…"
 - **2020-07-16** [Zoning Board Meeting on](2020/2020-07-16%20Zoning%20Board%20Meeting%20on%20-%20Transcript.md) at [00:14:45](https://youtu.be/ESdY3yHMQjY?t=885), Zoning Board Chairman James Sullivan: "…e further notice. And finally, the agenda just popped up the screen, excuse me. 11-2020Z. It's waste management in New Jersey. It's in the ED01 zone. That's located at 283 State Highway 34. A major site plan…"
 - **2020-06-18** [Zoning Board Meeting](2020/2020-06-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:34:26](https://youtu.be/2H397S6KwIA?t=2066) (+2 more mentions), Zoning Board Chairman James Sullivan: "…I hope Mr. Sardo doesn't have to walk far to the desk. probably ready. This is 11-2020Z, Waste Management of New Jersey. This is block 4230, lot 14.11, 16.11, and 23, located 283 Highway 34. This is to const…"
 - **2020-05-21** [Zoning Meeting](2020/2020-05-21%20Zoning%20Meeting%20-%20Transcript.md) at [00:16:58](https://youtu.be/SvFYNVZ9kL8?t=1018), Zoning Board Chairman James Sullivan: "…all matters. Thank you. Okay. I have a second waiver. complete this waiver it's 11-2020z uh waste management um mr want has authored a memo and i'm sure everyone has it this is the subject of waste management…"
@@ -1694,10 +1695,11 @@ Mentioned at 2 meetings.
 - **2020-06-18** [Zoning Board Meeting](2020/2020-06-18%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:18:10](https://youtu.be/2H397S6KwIA?t=1090), Zoning Board Chairman James Sullivan: "…d night okay we have the next item on the agenda is a completeness waiver. It's 9-2020Z. It's St. Mary and Archangel Rayfield Coptic Orthodox Church. It's block 418611, lot 2.11. George Presler is representi…"
 
 ## #7-2020Z
-Mentioned at 3 meetings.
+Mentioned at 4 meetings.
 
 - **2021-06-17** [Zoning Board Meeting](2021/2021-06-17%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:28:57](https://youtu.be/f8zeY6-5x7Q?t=1737), Zoning Board Chairman James Sullivan: "…7-2020Z, the LCP group LLC, further amended. Mr. Savage.…"
 - **2021-01-21** [Zoning Board Meeting](2021/2021-01-21%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:06:56](https://youtu.be/x8OZ27EyVfo?t=416) (+1 more mention), Zoning Board Chairman James Sullivan: "…genda plenty. There's four of them, and I'm going to read them into the record. 07-2020Z LCP group in the amount of 500. 17-2019 z that's 220 gordon llc move down to 2000. 39-2018 z oak tree plaza at ob llc t…"
+- **2020-10-01** [Zoning Board Meeting](2020/2020-10-01%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:08:37](https://youtu.be/y0xKx1NM_fw?t=517), Zoning Board Chairman James Sullivan: "…'s two six-ish 2020 Z fountains at Old Bridge, LLC in the amount of $5,000. and 7-2020 Z, LCP group in the amount of $1,250. Someone want to move them?…"
 - **2020-09-03** [Zoning Board Meeting](2020/2020-09-03%20Zoning%20Board%20Meeting%20-%20Transcript.md) at [00:23:52](https://youtu.be/mfsFjrH1iR0?t=1432), Zoning Board Chairman James Sullivan: "…evening. We'll proceed in order. And I'll call the first one in. The number is 7-2020. It's L. Pacheco, the LCP group, block 21,000, lot 20.14. The location is 1184 Marlboro Road for new single family home…"
 
 ## #6-2020Z

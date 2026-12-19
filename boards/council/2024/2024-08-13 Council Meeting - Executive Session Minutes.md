@@ -14,6 +14,7 @@ EXECUTIVE SESSION
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti, with
 everyone present in favor, the meeting adjourned into executive session for matters of Potential Purchase
 of Property, Contract Negotiations-Crossroads and Litigation at 9:07 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Abstentions: None
@@ -33,8 +34,10 @@ BE IT FURTHER RESOLVED that this meeting:
 Shall reconvene in public session upon conclusions of the discussions.
 and that the minutes or other record of this discussion shall be available to be disclosed to the public when the
 need for its exclusion from the public no longer exists as determined by vote of the governing body at a public
+session
 A discussion ensued regarding the purchase of 403 Ticetown Road.  The discussion included the fact that an
 appraisal will be done to determine the value of the property which will be shared with the Council once its is
+available.
 A discussion was had regarding the Crossroads property contract for sale. Further discussion will be needed in
 the upcoming months to help promote the sale of the property.
 A history regarding the Lopresti litigation was provided by the Township Attorney and Business Administrator.

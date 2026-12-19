@@ -6,15 +6,22 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d5887c8d-a049-4083-83f7-00925e2a546a/2021-11-23_Shade_Tree_Commission_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+TOWNSHIP OF OLD BRIDGE
+ПОВЕНІХ ОБ ОбО  BR  SHADE TREE COMMISSION
+OFFICE OF THE CONSERVATION OFFICER
+GARY LOVALLO CTE, CF, CA, AF
+ONE OLD BRIDGE PLAZA
+OLD BRIDGE, NJ 08857
+732-525-5656 OFFICE 732-525-3202 FAX
 OBForester@gmail.com
-SEESEX COURTE
+ESSEY COUNTE
 Chairperson - Gina Talamo  QUOROM - 4
 Vice Chair - Joseph Adelfio
 Commission Members- David Carbone, Bill Hoban, Lori Stapleton, Ellen Connor
 Other Attendees -Anita Greenberg-Belli, CO G. Lovallo, Daniel Holihan
 Date: November 23, 2021
 CALL TO ORDER
-Shade Tree Commission was called to order by Daniel Holihan on Tuesday, November 23, 2021
+•  Shade Tree Commission was called to order by Daniel Holihan on Tuesday, November 23, 2021
 at 7:08PM
 ROLL CALL
 Present: G. Talamo, J. Adelfio, E. Connor, B. Hoban, G. Lovallo, D. Holihan
@@ -24,16 +31,16 @@ NOMINATIONS & ELECTION OF NEW CHAIR
 • G. Talamo was elected as new chairperson
 • J. Adelfio was elected as vice-chair
 MINUTES FROM PREVIOUS MEETING REVIEWED
-• No previous minutes were reviewed
+No previous minutes were reviewed
 BUDGET
-• As of November 10, 2021 - $596,885.04
+As of November 10, 2021 - $596,885.04
 • $50,000.00 appropriated for 2020 Tree Planting Contract - no response from contractor
 TREE SPECIALIST GARY LOVALLO/FORESTERS REPORT
 Presentation and Discussions:
 9 Edgewood road
 • $2,100.00 + 5 trees was reduced to $1,680.00, by Conservation Officer
-• New reduction will be $1,440.00 or 5 trees
-Site Plans
+o New reduction will be $1,440.00 or 5 trees
+• Site Plans
 • Reformed Church Home
 • Parking lot expansion
 • Allersap Warehouse
@@ -41,8 +48,16 @@ Site Plans
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d5887c8d-a049-4083-83f7-00925e2a546a/2021-11-23_Shade_Tree_Commission_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-Commercial section of Brunetti Property
-Going to clear 7acres of trees
+• 220 Gordon Road
+• 12 new homes, tree replacement fee paid 11/23/2021
+• Steve Martin
+• Former limousine company turning into auto repair
+• Not clearing any trees
+• 2G Manzo
+• New warehouse
+• Regency Center Acquisitions
+• Commercial section of Brunetti Property
+• Going to clear 7acres of trees
 • Owe $126,000 in tree replacement fees to be paid
 SEGME Warehousing
 • 4 proposed warehouses
@@ -52,3 +67,4 @@ PERMITS & VIOLATIONS
 ADJOURNMENT
 Meeting was adjourned at 8:25 pm
 Next meeting: TBD
+2

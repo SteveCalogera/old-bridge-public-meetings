@@ -60,6 +60,7 @@ the Ordinance was in compliance with the Master Plan.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Council Vice-President
 Walker and President Sohor
 Nays: None
+Abstentions: None
 Absent from Dais: None
 On a motion by Council Person Paskitti seconded by Council Person DePalma, with everyone present in
 favor, ordinance 2022-31 was adopted.
@@ -124,6 +125,7 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday working
 hours and arrangements have been made for the publication of said proposed Ordinance in pamphlet or other
 similar form which will be available for purchase from the Township Clerk.
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions of
 N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further
@@ -154,8 +156,11 @@ November 14, 2022, Council Combined Meeting  Page 3 of 17
 OPEN TO THE PUBLIC
 Hearing no one from the public wishing to be heard Council President Sohor asked for Council
 COUNCIL COMMENT
+Roll Call
+Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Council Vice-President
 Walker and President Sohor
+Nays: None
 Abstentions: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
@@ -230,6 +235,7 @@ favor, the adoption of said amendments was approved and public hearing on the or
 adopted amendments will be set for December 13, 2022
 OPEN TO THE PUBLIC
 Hearing no one from the public wishing to be heard Council President Sohor asked for Council
+comment.
 COUNCIL COMMENT
 Hearing no one from Council wishing to comment, Council President Sohor asked for a roll call vote.
 Roll Call
@@ -289,12 +295,13 @@ ways, is hereby amended to incorporate the provisions of the Manzo Boulevard 1
 Redevelopment Plani
 At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk for public
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday working
+hours and arrangements have been made for the publication of said proposed Ordinance in pamphlet or other
 similar form which will be available for purchase from the Township Clerk.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f29b2c62-7407-44f8-8876-2618093c17fd/Minutes_November_14_2022.pdf?disposition=inline#page=5) (text recognition)
 
 November 14, 2022, Council Combined Meeting  Page 5 of 17
-Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further
+SECTION 3.  Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further
 directed to publish notice of passage thereof and file a copy of this Ordinance as finally adopted with the County
 Planning Board as required by N.J.S. 40:55D-16 and with the Township Tax Assessor.
 SECTION 4. INCONSISTENT ORDINANCES All ordinances or parts of ordinances inconsistent with or in conflict
@@ -356,6 +363,13 @@ of the vehicle at owner or operator expense. A permit shall be issued by the Tow
 Works Clerk upon application only to the owner or operator of a motor vehicle. who may resides within the
 Township of Old Bridge, which shall include the operator of a motor vehicle whereby the operator resides within
 the Township of Old Bridge but the motor vehicle is registered to any owner who resides outside the Township of
+Old Bridge and who is the full-time employer of the operator, in which case the operator shall supply an appropriate
+affidavit, to the satisfaction of the Township Clerk, that the motor vehicle is utilized exclusively by the operator,
+and that the motor vehicle is principally garaged by the owner within the Township of Old Bridge. The Township
+Department of Public Works will determine if a resident permit or non-resident permit shall be issued
+based on the credentials provided at the time of the application.
+§ 331-7. Parking permit classification stickers; yearly changes.
+Permits will be classified as Resident and Non-Resident permits based on the documentation provided to
 the Township Department of Public Works at the time of the application. If the status of the permit carrier
 changes during the course of the permitted year the fee previously paid will not be prorated and or
 Parking permit stickers for commuter parking permits shall be changed to a different color each year and shall be
@@ -397,6 +411,12 @@ Anyone permit holder (resident or non-resident) purchasing a new vehicle is requ
 information electronically for free or if in person a fee pursuant to section 331-20, at the Public Works
 Department during normal business hours, prior to utilizing any commuter lot or free parking facility. All
 fees under this must provide the Township Clerk's office with a copy of the purchase order showing the pertinent
+information relative to the make of the vehicle, etc., as well as the numbers off the card attached to the back
+window issued by the car dealership showing the temporary plate number and a valid New Jersey driver's license
+§ 331-13. Proof of Insurance No changes
+§ 331-14. Leased cars.
+All lease cars must have proper registration. In addition to submission of the documents outlined in § 331-8, the
+of this article. The parking permit shall be permanently affixed and facing out (backing peeled off permit) on the
 lower left-hand corner (from inside of car) on the last window on the driver's side-so as to be visible. The permit
 shall display the motor vehicle's license plate number and the expiration date. Permits are nontransferable from
 one vehicle to another. The license plate number on the sticker permit must match the license plate number on
@@ -450,6 +470,7 @@ D.C. One-day parking sticker permit (temporary permit): $5. fee resident; $10. f
 processing fee
 E.D. Car lease expires (same or new vehicle; requires return of former issued permit; copy of lease to be provided):
 No charge if completed on-line, otherwise a $5. fee resident; $10. fee non-resident plus a $2.50 processing
+fee.
 F.E. Car stolen (copy of police report to be submitted): $5. No fee
 G.F. Rental car (temporary permit: 30 days; rental documents are to be provided): $5. fee resident; $10. fee non-
 His engists on 250 presin Old Bridge address; driver's license not changed yet (temporary permit: 30
@@ -628,6 +649,7 @@ Global Landfill site. This ordinance is being tabled until the next Council meet
 new name of the Redeveloper.
 OPEN TO THE PUBLIC
 Hearing no one from the public wishing to be heard Council President Sohor asked for Council
+comment.
 COUNCIL COMMENT
 Roll Call
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Council Vice-President
@@ -741,7 +763,8 @@ for Contract #2022-38 awarded CMS Construction, Inc., be and is hereby approved 
 Change Order.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order Number 1 (Final)
 ORIGINAL CONTRACT
-Supplemental Reduction
+...$ 25,422.00
+Supplemental Reduction  ... $ (43,949.88)
 ADJUSTED CONTRACT TOTAL  $165,107.12
 BE IT FURTHER RESOLVED that the Mayor and Clerk of the Township of Old Bridge are hereby
 authorized to execute such written contract documents as may be approved or necessary, as may be determined
@@ -790,6 +813,7 @@ an amount in excess of the respective sums appropriated therefore, and
 WHEREAS, there is an excess in certain other appropriations which are specified in the budget which are
 legally available for transfer; and
 WHEREAS, under the provisions of R.S. 40A:4-58, during the last two months of the fiscal year, the
+Governing Body has the authority to transfer the amount of such appropriations as may be deemed to be in
 excess to such appropriations as may require it.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of Old Bridge Township that following
 transfer be made between the CY 2022 Budget
@@ -903,6 +927,7 @@ Contract as necessary to effectuate the extension of this contract. The Township
 shall prepare any contractual documents prepared in furtherance of this award
 This Resolution is conditioned upon the following:
 A.  Formal execution of contract documents prepared by the Director of Law which is signed by the Mayor
+and Township Clerk.
 Compliance by the Vendor with signing the mandatory affirmative action language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with Affirmative Action employee information reporting
@@ -928,6 +953,7 @@ of Middlesex and State of New Jersey as follows:
 $196,965.00 (Capital).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds # 2943 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are hereby authorized to sign
 the contract documents necessary to effectuate the purchase of the aforesaid vehicles.
 This Resolution is conditioned upon the following:
@@ -965,6 +991,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Old Bride Township of Middlesex County, St
 Jersey hereby recognizes the following:
 The Old Bridge Township_Council does hereby authorize submission of a strategic plan for the Old Bridge
 Municipal Alliance grant for fiscal year 2024 in the amount of:
+Cash Match
 The Old Bridge Township_Council acknowledges the terms and conditions for administering the Municipal
 Alliance grant, including the administrative compliance and audit requirements.
 TOWNSHIP OF OLD BRIDGE
@@ -1024,6 +1051,7 @@ Resolutions, Inc., 815 East Gate Drive, Suite 103, Mt. Laurel, New Jersey, for p
 providing the additional engineering services for final Transportation Off Site Pro-Rata Analysis
 Report in an amount not to exceed $20,000.00, and in accordance with the Proposal for Extra
 Services dated November 6, 2022, submitted by Environmental Resolutions, Inc., be and is
+hereby approved.
 2.  The award of the contract is contingent upon the issuance of a Certification of Availability of Funds
 #2946 certifying the existence of a sufficient appropriation to fund the said contract.
 The Mayor and Township Clerk are hereby authorized to sign contract documents necessary to
@@ -1055,6 +1083,9 @@ when purchased under contract for goods or services entered on behalf of the Sta
 and Property in the Department of the Treasury
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County
 of Middlesex and State of New Jersey as follows
+1. It does hereby approve the purchase of two (2) dump truck bodies and two (2) tail gate sale spreaders
+in accordance with the bid quotation received from Reed System, Ltd., located at 17 Edwards Place,
+Ellenville, NJ 12428, New Jersey State Approved Co-op # 65MCESCCPS, Bid #ESCNJ 20/21-55, in
 the amount of $66.608.08.
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #2945 certifying the existence of a sufficient appropriation to fund the said
@@ -1134,6 +1165,7 @@ rides
 The Holiday Ice Skating Show will be on Friday December 16t at 5pm. As a reminder, the Old Bridge Ice Arena
 is open to the public for the season. Please go to oldbridge.com/recreation for a full schedule of public sessions.
 Registration for Winter Ice Skating Lessons is on December 16th at 6pm.
+PUBLIC COMMENT
 Joe Karmazin, 322 Ernston Road, voiced his concerns about the mosque that is being built directly across from
 There has been a lot of ongoing issues at that location, and it is very difficult for Mr.
 Karmazin to get in and out of his driveway because of the traffic from the mosque and it is getting worse. Mr.
@@ -1141,6 +1173,7 @@ Karmazin is asking for Old Bridge Township's help in getting this situation reso
 Mayor Henry stated that the Township is aware of what's going on and stated to Mr. Karmazin if he experiencing
 anything such as the blocking of his driveway he should call the Old Bridge Police and Sayreville Police
 immediately. The Mayor continued by stated that patrols in that area have been increased and parking enforcing
+will remain a priority in that area.
 Council Person Dr. Greenberg-Belli stated that Mayor Henry pointed out very pertinent points that really should
 be addressed and that he Fire and Health Departments and all your neighbors should monitor the situation.
 

@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1f18f9f1-1946-491d-a9c7-7a697d9cc6c9/01-14-2026---Library-Board-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JANUARY 14, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Rosemarie Rivoli  Secretary
+Thomas Daily  Trustee
+Teresa Rafferty  Trustee
 Lynn Brennan  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
 Christopher Parton  Attorney
@@ -34,6 +43,11 @@ nomination.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1f18f9f1-1946-491d-a9c7-7a697d9cc6c9/01-14-2026---Library-Board-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+There were no other nominations.
+Vote for Frank Weber - Vote Yes: Lynn Brennan, Rocco Celentano, Thomas Daily, Teresa
+Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
+The Office of Vice President goes to Frank Weber
+Nominations for Office of Treasurer
 Rocco Celentano nominated Maria Nowak for Treasurer, Rosemarie Rivoli seconded the
 nomination.
 There were no other nominations.
@@ -55,12 +69,18 @@ session at 7:26 p.m. All in favor. No action was taken.
 Regular Minutes
 Motion: made by Rosemarie Rivoli, seconded by Frank Weber, to approve the December 10,
 2025 Regular Board Meeting Minutes. Vote Yes: Lynn Brennan, Rocco Celentano, Thomas
-Daily, Rosemarie Rivoli, Gina Talamo and Frank Weber Abstained: Teresa Rafferty
+Dally, Rosemarie Rivoli, Gina Talamo and Frank Weber Abstained: Teresa Rafferty
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1f18f9f1-1946-491d-a9c7-7a697d9cc6c9/01-14-2026---Library-Board-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-Rocco Celentano, Thomas Daily, Teresa Kafferty, Rosemarie Rivoli, Gina lalamo and Frank
-Weber
+Executive Minutes
+Motion: made by Rosemarie Rivoli, seconded by Frank Weber, to approve the December 10,
+2025 Executive Session Minutes. Vote Yes: Lynn Brennan, Rocco Celentano, Thomas Daily,
+Rosemarie Rivoli, Gina Talamo and Frank Weber Abstained: Teresa Rafferty
+Personnel
+Motion: made by Thomas Daily, seconded by Rocco Celentano to accept the resignation Library
+Assistant Trudell Doehler (Circulation/IT) effective January 8, 2026. Vote Yes: Lynn Brennan,
+Rocco Celentano, Thomas Daily, Teresa Rafferty, Rosemarie Rivoli, Gina Talamo and Frank
 Motion: made by Thomas Daily, seconded by Rocco Celentano to approve the appointment of Per
 Diem Library Assistant Trudell Doehler at an hour rate of $19.52 effective January 9, 2026.
 Vote Yes: Lynn Brennan, Rocco Celentano, Thomas Daily, Teresa Rafferty, Rosemarie Rivoli,
@@ -76,7 +96,7 @@ Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
 Motion: made by Rocco Celentano, seconded by Teresa Rafferty to approve the 2026 Individual
 Employment Agreement between Linda Reynolds, Executive Assistant for Personnel and the Old
 Bridge Library Board of Trustees. Vote Yes: Lynn Brennan, Rocco Celentano, Thomas Daily,
-Teresa Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
+Teresa Rafterty, Rosemarie Rivoli, Gina Talamo and Frank Weber
 Finance
 Bill Listing
 Motion: made by Rosemarie Rivoli, seconded by Thomas Daily to approve the January 14, 2026
@@ -90,6 +110,12 @@ Rosemarie Rivoli, Gina Talamo and Frank Weber
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1f18f9f1-1946-491d-a9c7-7a697d9cc6c9/01-14-2026---Library-Board-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Old Business
+Mr. Weber asked for clarification from the Auditor if the Board is required to sign off on the bill
+listing. Ms. Jenkin will reach out to the Auditor.
+New Business
+EMEX Reverse Auction
+There was a discussion on the process of a reverse auction. Ms. Jenkin will report back on the rate
 that is secured.
 Motion: made by Lynn Brennan, seconded by Rocco Celentano to approve the Resolution for
 EMEX Reverse Auction. Vote Yes: Lynn Brennan, Rocco Celentano, Thomas Daily, Teresa
@@ -115,6 +141,12 @@ Ms. Jenkin asked Trustees to let her know if anyone needs a Library Card.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1f18f9f1-1946-491d-a9c7-7a697d9cc6c9/01-14-2026---Library-Board-Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Welcome Packets
+Ms. Jenkin reported the Circulation Department is in the process of designing a new Welcome
+Packet. Ms. Jenkin said she would like to get back to creating a Welcome Packet for new residents.
+Zoom - Meeting Attendance
+There was a discussion regarding Trustee attendance via Zoom Meetings. Ms. Jenkin would like
+to stream meetings on Niche Academy.
 Trustee Training
 Ms. Jenkin announced there is a minimum number of hours that the Board as a whole is required
 to complete for training yearly.
@@ -140,6 +172,11 @@ No report.
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1f18f9f1-1946-491d-a9c7-7a697d9cc6c9/01-14-2026---Library-Board-Minutes.pdf?disposition=inline#page=6) (text recognition)
 
+Outreach/Marketing
+No report.
+Personnel and Negotiations
+No report.
+Policy
 No report.
 Technology
 No report.
@@ -154,7 +191,7 @@ Adjournment
 Motion: made by Gina Talamo, seconded by Frank Weber to adjourn the meeting at 8:20 p.m.
 All in favor.
 Respectfully submitted,
-osemane Kind
+rosemare find
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: February 11, 2026

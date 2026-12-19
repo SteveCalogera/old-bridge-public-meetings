@@ -51,6 +51,7 @@ RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE APPOINTING A
 COUNCIL PRESIDENT FOR THE TERM OF 1/1/2022 TO 12/31/2023
 WHEREAS, that the following nominations occurred:
 Mary Sohor was nominated by Councilmember Dr. Greenberg-Belli and seconded by
+Councilmember Murphy
 NOW, THEREFORE, BE IT RESOLVED, that Mary Sohor shall be appointed Council President of the
 Township Council for the Township of Old Bridge for a term beginning January 1, 2022 to December 31,
 2023.
@@ -60,6 +61,7 @@ COUNCIL VICE-PRESIDENT APPOINTMENT
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, Council Person Debbie Walker was appointed to the position of Council
 Vice-President
+Roll Call:
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti and Council
 President Sohor
 Nays:
@@ -84,8 +86,11 @@ PLANNING BOARD MEMBERS BY MAYOR
 On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, Council Person Erik DePalma was appointed to the Class III
 appointment to the Planning Board
+Roll Call:
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti and Council
 President Sohor
+Nays:
+Abstain:
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 22-003
 A RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE APPOINTING
@@ -284,14 +289,18 @@ Walker with everyone present in favor, Council President Sohor was appointed as 
 Representative to the Recreation Advisory Committee
 Ayes: Council Persons DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti and Council
 President Sohor
+Nays:
+Abstain:
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 22-005
 A RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE APPOINTING
 MEMBERS TO THE RECREATION ADVISORY COMMITTEE
 WHEREAS, the following members are being appointed to the Recreation Advisory Committee:
-Appointed
-Board  Name
-Recreation  Brian
+Filling  Type/
+Unexpired  Appointed
+Board  Term  Term of:  Appt.  Expiration  Name
+Recreation  Township  Brian
+2 Yrs  1/1/2022  12/31/2023
 Committee  Council  Burns
 Recreation  Township  Craig
 2 Yrs  1/1/2022  12/31/2023
@@ -363,13 +372,14 @@ Committee
 Recreation
 2 Yrs  1/1/2021
 Committee
-2 Yrs
-2 Yrs
-2 Yrs
+2 Yrs  1/1/2021 12/31/2022
+2 Yrs  1/1/2021 12/31/2022
+2 Yrs  1/1/2021  12/31/2022
 2 Yrs  ez
-2 Yrs
-2 Yrs
-1 Yr
+1/1/2021  12/31/2022
+2 Yrs  1/1/2021
+2 Yrs  1/1/2021
+1 Yr  1/1/2022
 1 Yr  1/1/2022
 1 Yr  1/1/2021  12/31/2022  Mary Sohor
 APPOINTMENT OF MEMBERS TO THE ZONING BOARD OF ADJUSTMENT
@@ -392,16 +402,16 @@ RESOLUTION 22 - 006
 A RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE APPOINTING
 MEMBERS TO THE ZONING BOARD OF ADJUSTMENT
 WHEREAS, the following members are being appointed to the Zoning Board of Adjustment:
-Term Appt. Expiration
-Zoning Board of  Roseann
+Board  Term Appt. Expiration  Position  Appointed
+Zoning Board of  Township  Roseann
 4 Yrs 1/1/2022 12/31/2025
-Andrews
-Zoning Board of  Patricia
+Adjustment  Member  Andrews
+Zoning Board of  Township  Patricia
 4 Yrs 1/1/2022 12/31/2025
 Adjustment  Testaverde
-Zoning Board of  Joseph
+Zoning Board of  Alternate  Township  Joseph
 2 Yrs 1/1/2022 12/31/2023
-Kuncewitch
+Adjustment  Council  Kuncewitch
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following
 appointments be and are hereby made and the composition of the board is as follows:
 Expiration  Position  Type/  Name
@@ -566,7 +576,7 @@ Old Bridge hereby designate the following as the newspapers to receive notices o
 Bridge pursuant to the Act aforesaid:
 Newspaper  Area of Publication  Circulation
 Home News Tribune  Neptune, NJ  Circulated in Old Bridge, NJ
-Circulated in Old Bridge, NJ
+Star Ledger  Newark, NJ  Circulated in Old Bridge, NJ
 Manalapan, NJ  Circulated in Old Bridge, NJ
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 22-012
@@ -597,10 +607,10 @@ The following government Unit Depository Protection Act approved banks are autho
 for the deposit of funds
 Amboy National Bank  Bank of America, NA  TD Bank, NA
 Columbia Savings Bank  Investor Savings Bank  Peapack-Gladstone Bank
-Kearny Federal Savings  Provident Bank
+Kearny Federal Savings  Provident Bank  PNC Bank
 1st Constitution Bank  Capital One Bank
 Sun National Bank  JP Morgan Bank  Wells Fargo Bank, NA
-NY Community Bank  BCB Community Bank
+NY Community Bank  Santander Bank  BCB Community Bank
 Two River Community Bank  Affinity Federal Credit Union  Manasquan Bank
 Also, the following brokerage firms and dealers with whom the designated officials may deal, should be
 Included:
@@ -708,6 +718,7 @@ New Jersey State Cash Management Fund.
 Repurchase agreements (repos) of fully collateralized securities, subject to conditions
 discussed in detail below.
 shall be covered by a third party custodial agreement, which shall provided for the
+designation of such investments in the name of the local unit and prevent unauthorized
 use of such investments.
 Purchase of investment securities shall be executed by the "delivery versus payment"
 method to ensure that securities are either received by the local unit or a third-party
@@ -753,6 +764,7 @@ conducted pursuant to N.J.S. 40A:5-4.
 The official charged with the custody of the monies of the Township shall deposit them as designated by
 the Cash Management Plan and shall thereafter be relieved of any liability or loss of such monies due to
 the insolvency or closing of any depository designated in the Cash Management Plan pursuant to N.J.S
+40A:5-14.
 January 04, 2022, Council Combined Re-org Meeting  Page 11 of 30
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/448f0c79-d7cd-44a2-a659-13b1861fe5c3/Minutes_January_04_2022.pdf?disposition=inline#page=12) (text recognition)
@@ -852,6 +864,7 @@ WHEREAS, the Township of Old Bridge requires various Professional Services of Pr
 Consulting Firms for the Calendar year 2022; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Proposals which
 were due during November and December 2021 for the purpose of selecting Professional Consultants:
+and
 WHEREAS, the Fair and Open Process Review Committee received qualifying proposals from
 various Professionals: and
 WHEREAS, the Fair and Open Process Review Committee met to discuss Professional
@@ -902,8 +915,10 @@ to effectuate the award of this contract.  The Township Attorney shall prepare a
 contractual documents prepared in furtherance of this award.
 I his resolution is conditioned upon the tollowing
 Formal execution of a contract prepared by the Director of Law which is signed by the Mayor anc
+Township Clerk.
 Issuance of a Certificate of Availability of Funds as aforesaid
 C. Compliance by the vendor with signing the mandatory affirmative action language required by
+law.
 D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
@@ -919,6 +934,7 @@ Bridge in accordance with the Township Code, a copy of which is on file in the O
 Clerk, and meets all the requirements for the position of Bond Counsel; and
 WHEREAS, Gibbons, PC has received the recommendation of the Fair and Open Process
 Review Committee pursuant to the Fair and Open Process in accordance with Municipal Regulation 004-
+2006; and
 WHEREAS, the Township Council wishes to approve Contract #2022-03PS with Gibbons, PC as
 Bond Counsel for the Township of Old Bridge for 2022 and in accordance with its proposal, a copy of
 which is on file in the office of the Municipal Clerk.
@@ -987,6 +1003,7 @@ Formal execution of a contract approved by the Director of Law which is signed b
 Township Clerk.
 B. Issuance of a Certificate of Availability of Funds as aforesaid.
 C. Compliance by the vendor with signing the mandatory affirmative action language required by
+law.
 D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -1000,6 +1017,7 @@ WHEREAS, the Township of Old Bridge requires the services of a certified foreste
 Township Conservation Agent and to provide forestry services for the Township of Old Bridge for 2022;
 WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Proposals for
 purposes of selecting a forester and conservation agent and awarding a contract for 2022 for said
+services; and
 WHEREAS, one (1) proposal was received and opened on November 30, 2021; and
 WHEREAS, Chestnut Arboricultural and Forestry Services (hereinafter CAFS) submitted its
 proposal, a copy of which is on file in the office of Municipal Clerk, and is a firm that is recognized as
@@ -1068,7 +1086,7 @@ for the Township of Old Bridge.
 Availability of Funds #2879 has been received for this contract assuring that there are sufficient
 funds in the appropriation(s) to fund the contract anticipated in the current budget year.
 BUDGET YEAR
-AMOUNT (NOT TO EXCEED)
+AMOUNT (NOT TO EXCEED)  $40,075.00
 The availability of a sufficient appropriation to fund the contract authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
@@ -1121,6 +1139,7 @@ Township of Old Bridge for 2022, in accordance with its proposal, a copy of whic
 Municipal Clerk and not to exceed $15,000.00 and on an as needed basis, based on the schedule of
 charges as set forth below:
 Sworn police candidates:
+Fixed Rate $525.00
 SLEO II candidates:
 Fitness for duty evaluations (sworn personnel):
 Critical incident debriefing:
@@ -1159,6 +1178,7 @@ WHEREAS, the Township of Old Bridge requires the services of a Public Defender f
 municipal court; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Proposal for
 purposes of selecting a Municipal Public Defender and awarding a professional service contract for 2022;
+and
 WHEREAS, the Township received and opened proposals on November 30, 2021;
 WHEREAS, the law firm of Pavliv & Rihacek, LLC, is a licensed New Jersey law firm and is
 recognized as capable and available to undertake such work; and
@@ -1182,6 +1202,8 @@ Township of Old Bridge.
 4. This contract is awarded for a term not to exceed the current budget year. A Certification of
 Availability of Funds #2880 has been received for this contract assuring that there are sufficient
 funds in the appropriation(s) to fund the contract anticipated in the current budget year.
+BUDGET YEAR  2022
+CERT NO  2880
 AMOUNT(NOT TO EXCEED)
 The availability of a sufficient appropriation to fund the contract authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract
@@ -1215,8 +1237,10 @@ WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Prop
 purposes of selecting legal counsel for the Township's Rent Stabilization Board and awarding a
 professional service contract for 2022; and
 WHEREAS, the Township received one (1) proposal and opened same on November 30, 2021;
+and
 WHEREAS, Christopher J. Dasti, Esq. of the Firm Dasti & Associates, submitted a proposal and
 is a licensed New Jersey law attorney and is recognized as capable and available to undertake such
+work; and
 WHEREAS, Christopher J. Dasti, Esq. has received the recommendation of the Fair and Open
 Process Review Committee pursuant to the Fair and Open Process.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
@@ -1232,8 +1256,9 @@ Legal Counsel for the Rent Stabilization Board.
 3. This contract is awarded for a term not exceeding the current budget year. A Certification of
 Availability of Funds has been received for this contract assuring that there are sufficient
 funds in the appropriation(s) to fund the purchases anticipated in the current budget year.
-4. BUDGET YEAR
-AMOUNT (NOT TO EXCEED)
+4. BUDGET YEAR  2022
+CERT NO  2875
+AMOUNT (NOT TO EXCEED)  $3,000.00
 5. The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
@@ -1247,6 +1272,7 @@ A. Formal execution of a contract prepared by the Director of Law which is signe
 Township Clerk.
 B. Issuance of a Certificate of Availability of Funds as aforesaid
 C. Compliance by the Vendor with signing the mandatory affirmative action language required by
+law.
 D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -1320,13 +1346,15 @@ legal services related to tax appeals in an amount not to exceed $15,000.00 for 
 2022 to March 31, 2022.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey as follows:
+1. A contract for professional services is approved for Harry Haushalter, Esq. to provide legal services
 at a rate of $135.00 per hour, plus costs and expenses, not to exceed the sum of $15,000.00 for a
+three (3) month period pursuant to the proposal on file at the Office of the Township Clerk
 2. The scope of the work to be performed by attorney Harry Haushalter, Esq.: Representation of
 Township in special tax appeal matters.
 3. A Certification of Availability of Funds #2883 has been received for this contract assuring that there
 are sufficient funds in the appropriation(s) to fund the purchases anticipated in the current budget
 BUDGET YEAR
-AMOUNT (NOT TO EXCEED)
+AMOUNT (NOT TO EXCEED)  $15,000.00
 4. The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
 express and mandatory condition of the award of this contract.  To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
@@ -1354,6 +1382,7 @@ TAX APPEAL APPRAISALS
 CONTRACT #2022-26PS
 WHEREAS, the Township of Old Bridge requires the services of a professional consultant for
 appraisal services for the valuation and consulting services for ad valorem purposes of properties located
+in the Township of Old Bridge; and
 WHEREAS, the Township issued its Request for Proposals and proposals were received and
 opened on November 30, 2021 for said services; and
 WHEREAS, BRB Valuations & Consulting Services, a licensed New Jersey appraisal consulting
@@ -1437,6 +1466,7 @@ WHEREAS, the Township of Old Bridge requires the services of a veterinarian to p
 veterinarian services for the Township of Old Bridge for 2022; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Proposals for
 purposes of selecting a veterinarian and awarding a contract for the 2022 calendar year for said services;
+and
 WHEREAS, on November 30, 2021, one proposal was received and opened; and
 WHEREAS, Sayrebrook Veterinary Hospital submitted a proposal, a copy of which is on file in the
 office of the Municipal Clerk; and
@@ -1450,6 +1480,8 @@ Township of Old Bridge for 2022 in an amount not to exceed $27,500.00.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
 1.  A contract for professional services is hereby approved for Sayrebrook Veterinary Hospital
+located at 1400 Main Street, Sayreville, New Jersey 08872 in an amount not to exceed
+$27,500.00 for Township veterinary services, in accordance with its proposal, a copy of which is
 on file in the office of the Township Clerk.
 2. The award of contract is contingent upon the issuance of a Certificate of Availability of Funds
 #2878 certifying the existence of a sufficient appropriation to fund the said contract.
@@ -1534,6 +1566,7 @@ Towing Services
 Collision Repairs
 logy Support & Service
 afety Equipment
+munition & Police Supplies
 MRESC  Custodial Supplies
 ESCNJ
 Sourcewe
@@ -1543,30 +1576,36 @@ Park Maintenance Materials
 Facility Maintenance
 venic
 ESCNJ  Fire Extinguisher Inspections  & Security Technolog
-MRESC  Grounds Equipment
+MRESC  Grounds Equipment  oley
 ESCNJ  Document Management
-Vehicle Parts  Ford
-Sourcewell Construction Equipment
-Lumber
+mer  Vehicle Parts  Ford
+Road & Sign
+Garden Sue as Comput
+Smun-amer
+Recycling Parts & Equipment  I.A. DeHart & Son
+quipme  Jet Vac Equipment
+Sourcewell Construction Equipment  John Deere
+_umber & S  Lumber
 ESCNJ  Playground Equipment
 Somerset ire eplaceme
 ESCNJ  Grounds
 dedical Supplies
-Truck Repairs
-ourcewell Lighting Systems
+Truck Repairs  Mid-Atlantic Truck
+somerset  Morton Sal
+ourcewell Lighting Systems  Musco Sports Lighting
 January 04, 2022, Council Combined Re-org Meeting  Page 24 of 30
 
 ## [Page 25](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/448f0c79-d7cd-44a2-a659-13b1861fe5c3/Minutes_January_04_2022.pdf?disposition=inline#page=25) (text recognition)
 
 Auto & Light Duty  Truck Parts
-Somerset  Diesel Fuel
+Somerset  Diesel Fuel  Petroleum
 Sourcewell  Mail Equipment
-Somerset  Auto & Light Duty Truck Parts
-Tree Removal & Trimming
+Somerset  Auto & Light Duty Truck Parts  tea
+Somerset  Tree Removal & Trimming  lich T
 Jnleaded Fuel
 Diesel Fuel
-Rock Salt
-Guide Rail Parts
+Somerse  Rock Salt
+omerset  Guide Rail Parts
 Tire Replacement  ervice Tire
 Technology Solutions
 urniture
@@ -1576,8 +1615,10 @@ Road Materials
 Vehicle Lifts
 Grounds Equipment
 Containers
-e & Recycling
-Ralph & Sons
+e & Recycling  I Dominion Brush)
+Plow  Parts
+Equipmer
+MRESC  Ralph & Sons
 Somerset  Water Cooler Rental
 Office Supplies
 Copy Paper
@@ -1687,7 +1728,7 @@ Director - Public Works  $123,116.00  $125,578.00  $129,345.00
 Chief of Police  $167,774.00  $171,129.00  $176,263.00
 Municipal Clerk  $112,198.00  $114,442.00  $117,875.00
 Municipal Court Administrator  $88,167.00 $89,930.00 $92,628.00
-$68,823.00  $70,199.00  $72,305.00
+Municipal Judge  $68,823.00  $70,199.00  $72,305.00
 $133,738.00 $136,413.00 $140,505.00
 Effective January 1 of Respective Year
 *Retroactive to January 1, 2022

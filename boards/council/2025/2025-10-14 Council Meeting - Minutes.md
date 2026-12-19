@@ -247,16 +247,18 @@ whose duty it shall be to take into custody at any time all dogs found by them a
 the Township limits in violation of any of the provisions of this article. They shall receive
 such compensation as the Council shall fix by resolution.
 §39-21.  Operational control of animal shelter.
-Fees for animal shelter.
+Operation and control of the animal shelter shall be vested in the Department of Health and
+Welfare of the Township of Old Bridge Old Bridge Township Police Department.
+§39-23.  Fees for animal shelter.
 Upon receiving any animal in custody brought to the shelter by an owner or person (except
 an Animal Control Officer, police officer or other employee or enforcing agent of the
 Township of Old Bridge), the following schedule of fees shall apply to the use of the shelter:
 Redemption of unsupervised animals
 For the first redemption of any animal housed in the shelter: $25 plus $10
 $20 per day boarding fee.
-For the second redemption of any animal housed in the shelter: $50 plus
+(2)  For the second redemption of any animal housed in the shelter: $50 plus
 $10 $20 per day boarding fee.
-For the third redemption of any animal housed in the shelter: $100 plus $10
+(3)  For the third redemption of any animal housed in the shelter: $100 plus $10
 $20 per day boarding fee.
 For redemption of any animal picked up pursuant to an emergency call: $50
 plus administration fee, $10 $20 per day boarding fee, and applicable
@@ -265,27 +267,27 @@ Daily boarding charge, per animal per day: $10 $20
 For the picking up of any animal at a private place for either the owner or custodian
 of an animal: $25, plus all surrender fees, during normal working hours; $50, plus
 surrender fees, during nonworking hours.
-For receiving unwanted animals brought to the shelter:
+Đ C  For receiving unwanted animals brought to the shelter:
 (1) - (9) No change
-Special services.
+ED.  Special services.
 (1)  Holding quarantined animals to be returned to owner:
 Kitten less than nine weeks old: $20 plus $10 $20 per day boarding fee.
 Combined Council Meeting October 14, 2025  Page 4 of 22
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/248de4c0-800c-4cab-9b5b-7edcb967b89b/October_14_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
-Cats 10 weeks to six months: $50 plus $10 $20 per day boarding fee.
-Cats more than six months: $60 plus $10 $20 per day boarding fee.
-Small and medium dogs: $75 plus $10 $20 per day boarding fee.
-Large dogs: $80 plus $10 $20 per day boarding fee.
+(b)  Cats 10 weeks to six months: $50 plus $10 $20 per day boarding fee.
+(C)  Cats more than six months: $60 plus $10 $20 per day boarding fee.
+(d)  Small and medium dogs: $75 plus $10 $20 per day boarding fee.
+(e)  Large dogs: $80 plus $10 $20 per day boarding fee.
 Extra large dogs: $90 plus $10 $20 per day boarding fee.
-Huge dogs (100 or more pounds): $95 plus $10 $20 per day boarding fee.
-(2) - (4)
+(g)  Huge dogs (100 or more pounds): $95 plus $10 $20 per day boarding fee.
+(2) - (4)  No change
 FE  Adoption of animals.
 (1)  Mixed breed Dogs.
-Six weeks Ten weeks to four eleven months old: $50 plus medical expenses
+(a)  Six weeks Ten weeks to four eleven months old: $50 plus medical expenses
 $225 including all medical expenses
-Five menths to one year old: $40 plus medical expenses.
+(b)  Five menths to one year old: $40 plus medical expenses.
 (є b)  Over one year old: $30 plus medical expenses $175 including all medical
 expenses
 (2)  Purebred dogs.
@@ -303,8 +305,8 @@ including all medical expenses.
 (0)  Five menths to one year old: $50 plus medical expenses paid for animal.
 (G)  Over one year old: $25 plus medical expenses paid for animal.
 Medical fees:
-К-9: $25.
-Ferc: $20.
+(1)  К-9: $25.
+(2)  Ferc: $20.
 (3)  Blood test: $30.
 (4)  Wormed: $20.
 (5)  Frontline: $20.
@@ -349,6 +351,7 @@ Combined Council Meeting October 14, 2025  Page 5 of 22
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/248de4c0-800c-4cab-9b5b-7edcb967b89b/October_14_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
 or if the school nearby has any valid complaints as to why a cat colony should
+not be permitted.
 Nuisance complaints. The requirements of this subsection notwithstanding, Code Officials and the
 Township Police Department or other appropriate Township official may investigate any nuisance
 complaint. If a Code official, Police Department or Township official determines that an ear-tipped
@@ -369,8 +372,8 @@ to retrieve the cat for treatment, return, or relocation.
 Non-Cat Colony Strays.
 (1)  Cats that are reported by residents as strays that do not belong to a cat colony
 as per the quidance of this chapter shall be reported to Animal Control.
-Animal Control shall work with the resident to trap the stray cat and work
-TNR charities to arrange for TNR if the resident is unable or unwilling
+Animal Control shall work with the resident to trap the stray cat and work  with
+TNR charities to arrange for TNR if the resident is unable or unwilling  to pay
 The stray will be captured and set up for TNR procedure in a timely fashion.
 Once stray is spaved or neutered and has recovered it will be returned to its
 original location by Animal Control unless other factors need to be considered
@@ -484,6 +487,7 @@ F.  Notwithstanding any other provision hereof, this Ordinance shall not take ef
 days after its final passage by the Council and approval by the Mayor, where such approval is
 required, unless the Council shall have also adopted a resolution declaring an emergency and at
 least two thirds (2/3) of all the members of the council vote in favor of such resolution.
+DISCUSSION
 Chapter 30-8 Distances Between Liquor Establishments
 Concerns were raised by council members regarding the ordinance, enacted in the 1970s, prohibiting
 licenses within 2,000 feet of each other without public hearing. The ordinance lacks clarity on its original
@@ -804,6 +808,7 @@ WHEREAS, the Township of Old Bridge wishes to purchase the services from W.B. Ma
 New Jersey State approved Contract #25-COMG-94171 for purchase and installation of office furniture
 services in an amount not to exceed $175,744.60 in accordance with the written quotation received from
 W.B. Mason, on October 8, 2025 and valid for 30 days, a copy of which is on file with the Finance
+Department; and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey as follows:
 Approve a contract for the purchase and installation of office furniture services at the Old Bridge
@@ -918,6 +923,7 @@ Alternat bid amount  $ 2,925.00
 Alternate bid amount  $ 3,900.00
 WHEREAS, the installation of an irrigation system at the Higgins Road Soccer Complex located at
 240 Higgins Road. Construction is scheduled to begin in Fall of 2025 for the duration of approximately 30
+calendar days; and
 WHEREAS, the installation of the irrigation system includes but is not limited to; piping, sleeving
 for piping, manual valves, automatic control valves, sprinklers, controllers-decoder system, automatic
 control valves, wiring, 100% coverage irrigation system, certified Irrigation Contractor, extra materials as
@@ -953,7 +959,7 @@ specifications for said project and bid proposal submitted by said bidder.
 of Availability of Funds, CERT #3202 certifying the existence of a sufficient
 appropriation to fund the said contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract
-documents necessary to effectuate the award of this contract.
+documents necessary to effectuate the award of this contract.  The
 Township Attorney shall review any and all contractual documents
 prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
@@ -1011,11 +1017,14 @@ Combined Council Meeting October 14, 2025  Page 14 of 22
 C.  Compliance by the Vendor with signing the mandatory affirmative action language required
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201or
 otherwise complying with Affirmative Action employee information reporting
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 25-260
 RESOLUTION AUTHORIZING CHANGE ORDER #1 (FINAL) FOR DISCOVER CONSTRUCTION LLC
 UNDER THE 2024 ANNUAL ROAD RESURFACING PROGRAM DECREASE OF $68.06 AN OVERALL
 WHEREAS, by Resolution #24-228 on September 10, 2024, the Township Council awarded
 Contract #2024-39 to Discover Construction LLC, for the 2024 Annual Road Resurfacing Program within
 the Township of Old Bridge; and
+WHEREAS, pursuant to the terms of the Contract executed by Discover Construction LLC, the fee
 to be paid for services rendered by the Contractor not to exceed $1,297,441.01 based on the services
 specified in Discover Construction LLC proposal; and
 WHEREAS, Township Engineer, Nicole S. Shapiro, P.E., P.P., C.M.E., by way of request dated
@@ -1032,9 +1041,9 @@ County of Middlesex, State of New Jersey that Final Change Order #1 for Contract
 Construction LLC, is hereby authorized as set forth in the attached Final Change Order #1.
 BE IT FURTHER RESOLVED that the modified cost of services after Change Order #1 Final is as
 follows:
-$1,297,441.01
-CHANGE ORDER #1 DECREASE
-$1,297,372.95
+ORIGINAL CONTRACT  $1,297,441.01
+CHANGE ORDER #1 DECREASE  68.06>
+TOTAL AMOUNT  $1,297,372.95
 BE IT FURTHER RESOLVED that the Mayor and Clerk of the Township of Old Bridge are hereby
 authorized to execute such written contract documents as may be approved or necessary in form by the
 Township Attorney.
@@ -1114,6 +1123,7 @@ and
 WHEREAS, the Township is required under their settlement agreement with the Sommer Family
 Trust and a Memorandum of Agreement (MOA) with the New Jersey Department of Environmental
 Protection (NJDEP) to proceed with an environmental investigation and remediation of the subject property;
+and
 WHEREAS, the Township and ERM initially signed an Agreement dated April 14, 2004 with ERM
 that outlined the services to be provided by ERM at the time; and
 WHEREAS, the initial Agreement required further amendment over time to include additional
@@ -1170,6 +1180,7 @@ Guarantee for the project for certain on-site improvements; and
 WHEREAS, the applicant completed construction of the bonded improvements and requested that
 the Performance Guarantee be released; and
 WHEREAS, the applicant had not previously received any reduction of the Performance
+Guarantees; and
 WHEREAS, a public hearing was held at the September 16, 2025 Township Council meeting
 regarding the release of the Performance Guarantee; and
 WHEREAS, Township Engineer Nicole Shapiro submitted a memorandum dated September 11,
@@ -1280,7 +1291,7 @@ In person early voting takes place at the Old Bridge Civic Center from Saturday,
 through Sunday, November 2nd. Hours: Monday to Saturday, from 10:00am to 8:00pm & Sunday,
 from 10:00am to 6:00pm. Vote by mail ballots can be placed in the drop box, located at the municipal
 complex. We encourage all our residents to vote.
-Combined Council Meeting October 14, 2025
+Combined Council Meeting October 14, 2025  Page 18 of 22
 
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/248de4c0-800c-4cab-9b5b-7edcb967b89b/October_14_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=19) (text recognition)
 
@@ -1349,7 +1360,7 @@ participated in the Young Artists Monster Madness drawing contest. All drawings 
 included in books available for order, and those featured on the cover received art supplies. Two
 children from each program won this honor. The current theme is "Perfect Pets," and more
 programs in the district will participate, showcasing the creativity of students beyond just homework
-Combined Council Meeting October 14, 2025
+Combined Council Meeting October 14, 2025  Page 19 of 22
 
 ## [Page 20](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/248de4c0-800c-4cab-9b5b-7edcb967b89b/October_14_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=20) (text recognition)
 
@@ -1491,6 +1502,7 @@ President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
+lonn
 Mary Sohor, President
 Adopted: December 2, 2025
 Kathryn Hutchinson, Township Clerk

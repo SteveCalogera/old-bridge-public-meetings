@@ -6,12 +6,17 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2eb88e70-1f6a-450b-ae8b-5cb6d3adbeeb/03_10_2021_Library_Board_Agenda.pdf?disposition=inline#page=1) (text recognition)
 
-Act, N.J.S.A. 10:4-8 et seq. as revised: This meeting has been advertised in
+Old Bridge Public Library
+Board of Trustees Meeting
+March 10, 2021
+7:00 P.M.
+1. Call to Order and Statement of Compliance with Open Public Meetings
+Act, N.J.S.A. 10:4-8 et seq. as revised:This meeting has been advertised in
 accordance with the Open Public Meetings Act, and is publicly accessible in
 accordance with the Open Public Meetings Act and the Department of
 http://oldbridgelibrary.org/services112820/Community Affairs Local Finance
 Notice 2020-21."
-II. Roll Call
+11. Roll Call
 III. Salute to Flag
 IV. Minutes
 a. Approval of Regular Board Minutes of February 10, 2021
@@ -27,11 +32,17 @@ a. Virtual programming update
 b. Removing furniture and fixtures from Laurence Harbor
 c. Technology consultant for library needs
 VIII. New Business
-IX. Director's Report
+IX.  Director's Report
 X. Committee Reports
 a. Building & Grounds
 b. Finance
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2eb88e70-1f6a-450b-ae8b-5cb6d3adbeeb/03_10_2021_Library_Board_Agenda.pdf?disposition=inline#page=2) (text recognition)
 
+c. Outreach/Marketing
+d. Personnel/Negotiations
+e. Policy
+f. Technology
+XI. Executive Session
+AII. Public Comments
 XIII. Adjournment - Next Meeting: April 14, 2021

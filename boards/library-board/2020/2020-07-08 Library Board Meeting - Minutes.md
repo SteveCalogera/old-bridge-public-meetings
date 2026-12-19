@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/85d44ad8-9519-40ba-a411-2522b2ad0663/07_08_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JULY 8, 2020
+Present:  Frank Weber  President
+Joan George  Vice President
+Maria Nowak  Treasurer
 Barbara Cannon  Secretary
 Sam Rizzo  Mayor's Alternate
 Zainab Syed  Trustee
@@ -31,11 +38,19 @@ Mr. Weber questioned the legality of limiting access to patrons and residents on
 explained the Library can limit access currently based on limited capacity if applied equally and if the
 only distinguishing factor is location of residence.
 Mr. Borsilli asked if restrooms could be barred from public use. Mr. Parton advised this was not a
-legal option. Mr. Parton explained the Library is a place of public accommodation and is required b
+legal option. Mr. Parton explained the Library is a place of public accommodation and is required by
 State law to have publicly accessible restrooms.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/85d44ad8-9519-40ba-a411-2522b2ad0663/07_08_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=2) (text recognition)
 
+Mr. Borsilli brought up the Wi-Fi capabilities outside of the building. Mr. Bobish stated he will look
+into extending the Library's Wi-Fi further out into the parking lots.
+Mr. Borsilli stated he had questions regarding the security officers. Mr. Borsilli stated in original
+discussion it was suggested having the security guards stationed at the front door counting patrons and
+ensuring they are wearing face masks. Mr. Borislli stated the current plan states the Officer would
+patrol the building and Library Assistants would be stationed at the front door. Mr. Bobish stated the
+change was made due to the advice given by Chief Mandola that their primary responsibility is
+security. Mr. Bobish explained he asked the Supervisor of Circulation Felisha McEachern to schedule
 enough staff to assist with the people count.
 Dr. George raised concerns about the Security Officer's duties and the safety of staff members at the
 main entrance. Dr. George stated she feels there needs to be more clarification by the Library Board,
@@ -44,7 +59,7 @@ concerns raised by Dr. George.
 Mrs. Cannon brought up the possibility of adding Sunday hours and offering senior hours. Mrs.
 Cannon pointed out Sundays have been heavily used. Mr. Bobish stated he put together a seven-day
 schedule template and noted more staff would need to be recalled.
-Mr. Weber spoke of other LMXAC branches that have opened or are planning to open to the public.
+Mr. Weber spoke of other LMxAC branches that have opened or are planning to open to the public.
 Mr. Weber brought his concerns to the Board about re-opening to the public and noted there is not a
 contract for day porter service. Mr. Weber explained besides the few libraries in Middlesex County
 that are opening, no others are setting opening dates, and in some counties, none are. Mr. Weber stated
@@ -53,7 +68,7 @@ Mrs. Cannon asked Mr. Bobish if other libraries in the consortium have been talk
 opening plans and what services they are offering. Mr. Bobish stated that those he has spoken to are
 uncertain about what re-opening should look like.
 Mrs. Cannon asked if there were any curbside pick-up numbers available yet. Mr. Weber responded
-that it's been five days since June 26'h and the daily transactions are about 10% of the library's normal
+that it's been five days since June 26h and the daily transactions are about 10% of the library's normal
 volume. Mr. Bobish state he will provide the book return numbers when they become available.
 Mr. Weber questioned if the low numbers are a reflection of patrons being fearful of the virus. Mr.
 Weber pointed out the virus spikes happening across the nation and noted there may still be a lot of
@@ -66,10 +81,14 @@ with instructions. Mr. Weber suggested finding out what services are most needed
 and how we can offer those services. Suggestions consisted of appointments and putting time limits on
 computer usage. Mr. Borsilli said they are planning a Technology Committee meeting for next week
 and this will be discussed.
-~
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/85d44ad8-9519-40ba-a411-2522b2ad0663/07_08_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=3) (text recognition)
 
+The Board President entertained a motion to approve the Phased Reopening Plan.
+Motion: Failed due to lack of movement.
+New Business
+Day Porter Hiring through Maintenance Mart
+Mr. Bobish went over the quote from Maintenance Mart providing porter services which would be for
 a 6-hour or an 8-hour day. Mr. Weber stated the quotes were a monthly cost of $4,485.00 with a 60-
 day notice for cancellation and that no per diem rate was included. Mr. Weber requested the Director
 obtain two more quotes. Mr. Weber reiterated that a porter service is an essential component of the
@@ -78,7 +97,7 @@ Motion: made by Frank Weber, seconded by Maria Nowak to table the hiring of a Da
 Yes: Kevin Borsilli, Barbara Cannon, Joan George, Annette Maxwell, Maria Nowak, Sam Rizzo,
 Zainab Syed, and Frank Weber.
 Security Officer (Special Officer Class I) Hiring through Old Bridge Township
-Mr. Bobish announced the hourly rate is $20.00/hour for a Special Officer Class I and went over the
+Mr. Bobish announced the hourly rate is $20.00/hour for a Special Officer Class 1 and went over the
 specific duties. It was discussed and determined that the Officer should be posted primarily at the
 main entrance for security purposes, and that they will patrol the interior and exterior of building as
 necessary. It was recommended the Officer not to be utilized as a people counter. The Township
@@ -96,10 +115,17 @@ and noted face shields, PPE and disinfecting cleaners are in good supply.
 FEMA Grant
 Mr. Bobish announced he is working on compiling information for the FEMA Grant application for
 COVID-19 related expenses.
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/85d44ad8-9519-40ba-a411-2522b2ad0663/07_08_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=4) (text recognition)
 
-staff." It was also discussed the unattended child age should increase to 10 and caretakers should be at
+Statistics
+Mr. Bobish stated statistics show that eMedia downloads have increased since this time last year (June
+2019).
+Policy
+Mr. Weber commented about the proposed rule adjustments recommended by Mr. Bobish. There was
+a conversation about adding the language "patrons must follow the reasonable direction of library
+staff It was also discussed the unattended child age should increase to 10 and caretakers should be at
 least 14 years old.
 Dr. George suggested the Policy Committee take a look at the Patron Conduct Rules. Mr. Weber
 asked Mr. Bobish to contact other libraries before meeting with the Policy Committee.
@@ -128,6 +154,12 @@ No report.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/85d44ad8-9519-40ba-a411-2522b2ad0663/07_08_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=5) (text recognition)
 
+Personnel/Negotiations
+Dr. George commented that the Personnel Committee is working on finalizing paperwork for Mr.
+Bobish.
+Policy
+The Attorney proposed an adjustment to Rule #22 discussed by the Board and referred it back to the
+Policy Committee.
 Technology
 Mr. Borsilli previously stated they are planning a Technology Committee meeting for next week and
 will discuss expanding Wi-Fi service.
@@ -154,9 +186,18 @@ Library Staff Member Marilyn Lubin thanked the Board for the opportunity to spea
 spoke of the concerns friends have to take books out and if they are clean. Mrs. Lubin suggested
 looking in to filters for the HVAC system. Mrs. Lubin stated she has concerns about patrons removing
 their masks once inside.
+5
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/85d44ad8-9519-40ba-a411-2522b2ad0663/07_08_2020_Library_Board_Minutes.pdf.pdf?disposition=inline#page=6) (text recognition)
 
+Library Assistant Pru D'Ambrosio thanked everyone for the opportunity to speak. Ms. D'Ambrosio
+said she receives many questions regarding the opening of the library as there is a demand. Ms.
+D'Ambrosio stated that curbside needs more advertisement. Mrs. D'Ambrosio said she has no issue
+manning the front door, especially if a safety code is in use.
+Library Assistant Christopher Fales thanked everyone for the opportunity to speak. Mr. Fales would
+like more of the re-opening plans to be shared with staff. Mr. Fales suggested a meeting be held to
+move forward with reopening before the next scheduled board meeting. Mr. Fales asked the Board to
+consider bringing more staff in for curbside.
 Managing Librarian Cynthia Robbins thanked everyone for the opportunity to speak. Ms. Robbins
 stated she would like to return to work as she feels digital materials and books need to be purchased.
 The Board President thanked everyone.
@@ -173,9 +214,10 @@ Motion: made by Kevin Borsilli, seconded by Maria Nowak to adjourn the meeting a
 Vote Yes: Frank Weber, Joan George, Maria Nowak, Barbara Cannon, Sam Rizzo, Zainab Syed,
 Kevin Borsilli and Annette Maxwell.
 Respectfully submitted,
-Barne I. Cannon
+Barna I. Cannon
 Barbara Cannon, Secretary
 Library Board of Trustees
 Date Approved:
 Transcribed from tape by Irene Maag and Linda Reynolds
 Reviewed by: Michael Bobish and Barbara Cannon
+6

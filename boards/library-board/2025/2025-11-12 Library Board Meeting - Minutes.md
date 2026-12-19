@@ -6,6 +6,14 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/83fca001-7edc-4533-9f38-4fcc4e6cd242/11_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+NOVEMBER 12, 2025
+Present:  Rosemarie Rivoli  Secretary
+Joan George  Trustee
+Gina Talamo  Trustee
+Frank Weber  Trustee
 Debbie Walker  Mayor
 Martha Tropeano  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
@@ -23,7 +31,7 @@ Executive Session
 Motion: made by Frank Weber, seconded by Gina Talamo to go into executive session at 7:02
 p.m. All in favor.
 Motion: made by Rosemarie Rivoli, seconded by Frank Weber to come out of executive
-session at 7:07 p.m. All in favor.
+session at 7:07 p.m. All in tavor.
 Action taken has been added as Item D under Personnel.
 Regular Minutes
 Motion: made by Rosemarie Rivoli, seconded by Gina Talamo, to approve the October 8, 2025
@@ -38,6 +46,13 @@ Talamo, Martha Tropeano and Mayor Walker
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/83fca001-7edc-4533-9f38-4fcc4e6cd242/11_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Vote No: Joan George
+Abstained: Frank Weber
+Personnel
+Facilities Manager Job Description
+Frank Weber stated he felt job description was not a managerial level. Mrs. Talamo clarified the
+facilities manager would back up and oversee all custodial tasks get done. Dr. George asked if
+there will still be a part-time custodial position. Ms. Jenkin stated that they are keeping the part-
 time custodian for flexibility of evenings and weekend hours. Dr. George stated the part-time
 Facilities Manager job description was never rescinded. The attorney clarified the new Facilities
 Manager job description would supersede any existing job description.
@@ -68,6 +83,12 @@ reimbursement.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/83fca001-7edc-4533-9f38-4fcc4e6cd242/11_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Motion: made by Rosemarie Rivoli, seconded by Gina Talamo to approve the November 12, 2025
+bill listing in the amount of $337,073.42. Vote Yes: Rocco Celentano, Joan George, Rosemarie
+Rivoli, Gina Talamo, Martha Tropeano, Mayor Walker and Frank Weber
+Old Business
+Boilers
+Ms. Jenkin gave an update on the boilers. The vendor does not recommend on replacing the boilers
 at this time. Mayor Walker suggested looking into grants for replacing the boilers when they need
 to be replaced.
 New Business
@@ -92,9 +113,16 @@ Brand Guidelines
 Ms. Jenkin announced she sent out a packet containing the new Brand Guidelines. Ms. Jenkin said
 they took into consideration the ADA Compliance Standards that are being elevated effective the
 Spring of 2026. Ms. Jenkin reported on upcoming events.
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/83fca001-7edc-4533-9f38-4fcc4e6cd242/11_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Renovations
+Ms. Jenkin reported the bathroom renovations and furniture are delayed until January.
+Artificial Intelligence
+MS. Jenkin reported the Library is prioritizing Al Instruction for the community. Ms. Jenkin stated
+a Staff Al Task Force has been formed that will meet monthly. Ms. Jenkin stated a guest speaker
+will being doing a 2-hour presentation on Al during Staff Training Day on December 19mh. Ms.
 Jenkin stated she will be sending out invitations to all Board Member and partners in the
 Municipality.
 Information Literacy
@@ -124,6 +152,10 @@ for under $3,000.00 for new strobes which she recommends replacing.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/83fca001-7edc-4533-9f38-4fcc4e6cd242/11_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Public Announcement System
+Ms. Jenkin announced the PA System has been repaired. Ms. Jenkin reported they are waiting for
+the microphone to be delivered. The recorded announcements are back in service.
+Social Media Post
 Ms. Jenkin stated a social media post highlighting left behind water bottles at the Library went
 viral.
 Local Author Book Fair
@@ -145,9 +177,15 @@ Buildings & Grounds
 No report.
 Finance
 No report.
+5
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/83fca001-7edc-4533-9f38-4fcc4e6cd242/11_12_2025_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
+Outreach/Marketing
+Ms. Rivoli would like board members to visit the building on Marlboro Road to see if it is
+appropriate for a possible branch. The Mayor suggested involving the Director of Public Works.
+Mr. Weber gave a brief review of the last visit.
+Personnel and Negotiations
 No report.
 Policy
 No report.
@@ -157,7 +195,7 @@ Adjournment
 Motion: made by Rosemarie Rivoli, seconded by Gina Talamo to adjourn the meeting at 8:22
 p.m. All in favor.
 Respectfully submitted,
-stepane Kind.
+asempare
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: December 10, 2025

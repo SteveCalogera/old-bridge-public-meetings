@@ -6,20 +6,28 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8e343585-50a4-4d73-b056-26d38327939b/2022-02-05_STC_Agenda.pdf?disposition=inline#page=1) (text recognition)
 
+TOWNSHIP OF OLD BRIDGE
+SHADE TREE COMMISSION AGENDA
+MEETING Saturday February 5, 2022 @ 9:30am
+1. Call to Order
+2. Flag Salute
+3. Roll Call
+4. Minutes from the previous meeting
+5. Budget
 6. Conservation Officer's Report presentation and discussion
 a. Review and Discussion
 i. AAR
-il. Tree city
-ili. Cottrell Farms
+iİ.  Tree city
+iii. Cottrel Farms
 b. Arbor Day
 c. Scholarship
 d. Permits and Violations
 i. 17 Redshaw
-25 Kenwood
-e.
-f. Site Plan Review
+ii. 25 Kenwood
+e
+f.  Site Plan Review
 i. Segme Warehouses
-il. Manzo warehouse
+ii. Manzo warehouse
 iii. Oaks 18
 g. Municipal Tree Planting Plan
 i. Rocky Creek

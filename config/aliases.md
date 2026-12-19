@@ -223,3 +223,4 @@ Speech recognition mishears names and places. When researching, search for every
 | Ahearn, more variants | Rayard |
 | Gerszberg, more variants | Kurzberg |
 | Kuncewitch, more variants | Cunswitch, Kuntzwich |
+| Iafe (William, and Billy; Woodhaven Village) | Eiff, Eif, Ife, Reif, Ives |

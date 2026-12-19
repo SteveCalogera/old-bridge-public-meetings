@@ -7,13 +7,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ec51f726-c4ce-4f99-8e97-a79f44935a87/2024-06-20_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-LONING BOARD OF ADJOSAMLNL
+OF  OLD
+Planning Department  TOWNSHIP  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
+ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for June 20, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
 SALUTE TO FLAG
-ROLL CALL
+II.  ROLL CALL
 Board Members Present:
 Rosanne Andrews  Doreen Chevalier  Louis Izzo  Leon Scogno
 Benjamin Stoner  Patricia Testaverde  James Sullivan
@@ -25,7 +32,7 @@ Veena Sawant, AICP, PP, Township Planner
 Daniel Holihan, Township Zoning Officer
 Maureen Porcelli, Board Vice Secretary
 III.  MINUTES
-Minutes of June 06, 2024, Meeting............  .. MEMORIALIZED
+Minutes of June 06, 2024, Meeting...  .. MEMORIALIZED
 Motion to Memorialize:  Leon Scogno
 Second:  Patricia Testaverde
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno, Benjamin
@@ -38,13 +45,18 @@ June 20, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ec51f726-c4ce-4f99-8e97-a79f44935a87/2024-06-20_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+IV.  RESOLUTIONS
+#39-2023Z JCP&L (Major Preliminary and Final Site Plan with "C" and "D" Variances
+and a Design Waiver) ....  ....MEMORIALIZED
+Motion to Memorialize:  Rosanne Andrews
+Second:  Patricia Testaverde
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno, Benjamin
 Stoner, Patrica Testaverde, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Michael Victoria, Devinder Singh
 V.  APPLICATIONS
-#50-2023Z  All American Ford  Major Preliminary and Final Site Plan with a
+#50-20232  All American Ford  Major Preliminary and Final Site Plan with a
 Zone: Economic Development Opportunity  "D" Variance
 (EDO-3)  Certified Complete: 11/17/2023
 Block: 16000 Lots: 4, 6.11 & 15.11  Expiration Date: 08/31/2024
@@ -64,7 +76,7 @@ The Applicant proposes to construct a 40' x 30' pole barn to store cars and moto
 #75-2023Z  Louis Bertuccio  Design Waiver
 Zone: Medium/ High Density Residential  Certified Complete: 03/21/2024
 (R-6)  Expiration Date: 07/19/2024
-Block: 15586 Lot: 706  * ADJOURNED
+Block: 15586 Lot: 706  *ADJOURNED
 243 Throckmorton Lane, Old Bridge
 Driveway Expansion
 The Applicant proposes to legitimize an 11'x 53' (approx.) driveway expansion that was previously done
@@ -76,9 +88,17 @@ June 20, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ec51f726-c4ce-4f99-8e97-a79f44935a87/2024-06-20_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+#11-20242  Carol Baker  "C" and "D" Variances
+Zone: Low Density Residential Zone  Certified Complete: 03/28/2024
+(R-30)  Expiration Date: 07/26/2024
+Block: 11238.13 Lot: 1.13  *CARRIED
+180 Amboy Road, Matawan
+Addition to a Single-family Home
+(Anthony R. Cambria, Esq.)
+The Applicant proposes the partial reconstruction of an existing single-family residence on the site to create
+a "habitable second floor" and create both front and rear covered porches. The rear porch proposed would
 be created by covering the existing deck at the rear of the home.
 *This application has been carried to the public hearing on September 19, 2024, without further
-notice.
 The Board Members and Board Professionals agreed that more detailed information would be
 needed regarding the partial reconstruction of this existing single-family home. Township Planner,
 Ms. Veena Sawant stated there were a lot of inconsistencies with the setbacks between the table and
@@ -118,7 +138,15 @@ June 20, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ec51f726-c4ce-4f99-8e97-a79f44935a87/2024-06-20_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
-#13-20242  Karandeep Singh  " Variance
+#18-2024Z  Taryn Popleik  "C" Variance
+Zone: Medium/ High Density Residential  Certified Complete: 04/18/2024
+(R-6)  Expiration Date: 08/16/2024
+Block: 15509 Lot: 716  APPROVED
+3 Piedmont Drive, Old Bridge
+Fence
+The Applicant proposes a 6' tall vinyl fence in the front yard where a maximum 4' tall open fence is
+permitted.
+#13-2024Z  Karandeep Singh  "C" Variance
 Zone: Medium/ High Density Residential  Certified Complete: 04/18/2024
 (R-9)  Expiration Date: 08/16/2024
 Block: 26001 Lot: 21.12  APPROVED

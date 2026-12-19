@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+SEPTEMBER 12, 2019
+Present:  Frank Weber  President
+Annette Maxwell  Vice President
+Joan George  Treasurer
 Barbara Cannon  Secretary
 Steven Goldman  Trustee
 Kevin Borsilli  Trustee
@@ -37,6 +44,12 @@ abstained.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Steven Goldman, seconded by Annette Maxwell to approve the July 20, 2019
+executive special meeting board minutes. Vote yes: Frank Weber, Annette Maxwell, Joan
+George, Barbara Cannon, Steven Goldman and Zainab Syed. Kevin Borsilli and Rocco
+Celentano abstained.
+Old Business
+Quickbooks
 Dr. George asked if a discussion had been held regarding Quickbooks. Mr. Borsilli announced a
 Technology Committee meeting was held. Mr. Borsilli explained Mr. Lawrence reached out to
 Mrs. Nowak and received more details on the issue. Mr. Borsilli indicated it sounds like a
@@ -66,6 +79,14 @@ discussion about Supervisor lateness.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=3) (text recognition)
 
+Dr. George indicated the lateness issue has raised the question if 30 minutes is really necessary
+to get the Library open. Dr. George explained staff comes in at 9:30 a.m. to get the Library
+ready for the 10:00 a.m. opening, but noted the Library closes at 9:00 p.m. and the staff leaves
+right away at 9:00 p.m. Dr. George suggested adjusting staff hours by 15 minutes to their arrival
+and departure times. Dr. George gave the example that a 9:30 a.m. to 5:30 a.m. schedule would
+change to 9:45 a.m. to 5:45 p.m. Dr. George stated if staff starts 15 minutes later there possibly
+wouldn't be as many people late. Mr. Borsilli asked what needs to be done in the morning to
+prepare the Library for opening. Mrs. DeMatteo gave a brief description of the opening
 procedures. Dr. George stated it sounds like the Library is really closed before 9:00 p.m. Mr.
 Weber stated two of the patron incidents were precipitated by issues relating to the computers
 shutting down before the Library closes at 9:00 p.m. Mr. Weber requested Mrs. DeMatteo write
@@ -95,10 +116,16 @@ forwarding through e-mail.
 Mrs. DeMatteo reported she investigated and discovered there is not a law in place stating how
 much time you need to keep camera footage. Mrs. DeMatteo indicated most libraries she spoke
 with keep about two weeks of footage. Mr. Borsilli recommended consulting the library
-Attorney.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=4) (text recognition)
 
+Staff/Trustee Training
+Mrs. DeMatteo announced she is in the process of scheduling sexual harassment training. Mrs.
+DeMatteo indicated the New Jersey Department of Civil Rights offers free training. Mr. Weber
+recommended the training also be open to Trustees interested in attending. Mrs. DeMatteo stated
+she will get back to the Board as soon as the dates are confirmed.
+Mr. Weber indicated the State offers training sessions that count towards the suggested amount
+of Trustee training. Mrs. Cannon indicated there should be at least one training that all members
 attend and are able to interact. Mrs. Cannon asked Mrs. DeMatteo to contact the Attorney to see
 his availability.
 Procedures for Handling Difficult Situations
@@ -125,12 +152,19 @@ Board's role is to bring the item to the Director to solve the problem.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=5) (text recognition)
 
+Proposed 2019 Changes of The Libraries of Middlesex, Inc. 2001 Bylaws
+Mrs. DeMatteo announced the Attorney reviewed the changes and noted they are legal changes
+but he does not see them as valuable. The Attorney stated four other libraries have approved the
+revised Bylaws so they will be adopted.
+Motion: made by Kevin Borsilli, seconded by Steven Goldman to accept the Proposed 2019
+Changes of the The Libraries of Middlesex, Inc. 2001 Bylaws. All in favor
 Libraries of Middlesex Conflict of Interest Policy
 Mrs. DeMatteo announced the Attorney reviewed the policy and noted they are legal and noted it
 is up to the Board to accept them.
 Motion: made by Kevin Borsilli, seconded by Steven Goldman to accept the Library of
 Middlesex Conflict of Interest Policy. Vote Yes: Annette Maxwell, Joan George, Barbara
 Cannon, Steven Goldman, Kevin Borsilli, Zainab Syed and Rocco Celentano. Vote No: Frank
+Weber
 New Business
 Water Heater
 Mr. Goldman announced there isn't hot water in some of the bathrooms. Mr. Weber indicated he
@@ -155,6 +189,11 @@ recommended involving the Facilities Manager.
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=6) (text recognition)
 
+Motion: made by Steven Goldman, seconded by Joan George to table the emergency lighting
+quotes until the next meeting. All in favor
+Director's Report
+Energy Auction
+Mrs. DeMatteo announced she received an e-mail from John Smith from EMEX. Mrs.
 DeMatteo explained in 2017 they ran an energy auction for the Library which resulted with a
 contract from Aggressive Energy. Mrs. DeMatteo explained the contract term expires with
 Aggressive Energy on December 1, 2019. Mr. Smith wants to know if the Library would like to
@@ -180,9 +219,15 @@ Buildings & Grounds
 No report.
 Finance
 No report
+6
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=7) (text recognition)
 
+Outreach/Marketing
+Mrs. Cannon announced the Laundromat program is receiving very good feedback.
+Personnel/Negotiations
+Dr. George announced they need to start preparing to negotiate the contracts for Maria Nowak
+and Linda Reynolds. Dr. George stated the Union's Supervisory Unit salary needs to be
 negotiated for 2020. Dr. George said she will send a letter to the Union.
 Policy
 No report.
@@ -195,8 +240,7 @@ Services Librarian Virginia Keating effective September 15, 2019. All in favor
 Motion: made by Steven Goldman, seconded by Frank Weber to approve the appointment of
 Substitute Librarian Virginia Keating effective September 16, 2019 at an hourly rate of $31.18.
 All in favor
-Motion: made by Steven Goldman, seconded by Annette Maxwell to approve the appointment
-of Part-time Passport Clerk Virginia LoMonaco at an hourly rate of $17.00 pending background
+Molar i made by Steven Colitia Donna bat an hour Mate 1 51 7.0 pen the backaround
 check. All in favor
 Motion: made by Steven Goldman, seconded by Annette Maxwell to approve the appointment
 of Part-time Passport Clerk Izbell Defede at an hourly rate of $17.00 pending background check.
@@ -209,6 +253,12 @@ Motion: made by Joan George, seconded by Steven Goldman to approve the September
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1fc5eaed-bdf0-4393-818c-a60465301513/09_12_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=8) (text recognition)
 
+Public Comments
+Mr. Goldman thanked Barbara Cannon for encouraging him to become an involved resident of
+Old Bridge. Mr. Goldman stated during his 23 years on the Library Board he has worked with
+very good Board Members and Directors. Mr. Goldman stated the one consistent person for him
+has been Maria Nowak and thanked her for all of the help she has given him over the years. Mr.
+Goldman stated Maria has always been that steady force. Mr. Goldman stated Maria has always
 gotten an answer whenever he's had a question he couldn't get an answer to.
 Mr. Goldman stated he has fond memories of Mary Chamberlain and noted she cared about the
 Library as well as other Board Members that have passed on. Mr. Goldman also thanked Mrs.
@@ -227,7 +277,7 @@ Adjournment
 Motion: made by Steven Goldman, seconded by Annette Maxwell to adjourn the meeting at
 8:34 p.m. All in favor
 Respectfully submitted,
-Scorna J. Camon
+Scorna I. Camer
 Barbara Cannon, Secretary
 Library Board of Trustees
 Date Approved: October 10, 2019

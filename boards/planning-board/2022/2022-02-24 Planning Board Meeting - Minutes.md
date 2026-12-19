@@ -1,6 +1,7 @@
 # Planning Board: Minutes, Planning Board Meeting of 2022-02-24
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ec026207-8633-4e39-baa8-fde54b4d5ffa/2022-02-24_Planning_Board_Meeting_Minutes.pdf?disposition=inline) (106 pages)
+- **Video transcript of this meeting:** [2022-02-24 Planning Board Meeting - Transcript](2022-02-24%20Planning%20Board%20Meeting%20-%20Transcript.md)
 - **Text:** copied from the PDF's own text layer.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 

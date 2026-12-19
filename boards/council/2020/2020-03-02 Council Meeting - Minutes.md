@@ -706,6 +706,7 @@ Township of Old Bridge for the storage of motor vehicles shall not exceed the fo
 (c) A limit of $400 per vehicle stored regardless of the duration of the storage,
 except that a waiver may be granted for good cause upon the request of a
 municipality by the Division of Local Government Services in the Department of
+Community Affairs.
 (5) Vehicles stored on the property of the Township of Old Bridge shall be subject to a
 storage fee of $40 per day, payable to the Township.
 (6) Service calls.
@@ -987,6 +988,7 @@ C. Notwithstanding any other provision hereof, this Ordinance shall not take eff
 twenty (20) days after its final passage by the Council and approval by the Mayor, where
 such approval is required, unless the Council shall have also adopted a resolution declaring
 an emergency and at least two-thirds (2/3) of all the members of the Council vote in favor of
+such resolution.
 Ordinance 2020-08 was moved for adoption by Councilman Paskitti, seconded by
 Councilman Razzoli and so ordered on the following roll call vote:
 AYES:  Councilmembers Brown, DePalma, Greenberg-Belli, Merwin, Murphy,
@@ -1096,6 +1098,8 @@ noon on April 5, 2020. Half of all the proceeds will go to Camp Robin and the ot
 will go to the family in need. Mayor Henry asked all to come out and support this very
 worthy cause.
 REPORT OF THE TOWNSHIP CLERK
+Township Clerk Ward reported on Opt-Out forms being available in her office for voters
+wishing to opt-out of voting by Mail-In-Ballot. The deadlines to submit these forms are
 March 23, 2020 for the June Primary and August 24, 2020 for the November General
 Election.
 Motion to accept the Report of the Township Clerk moved by Councilwoman
@@ -1256,6 +1260,7 @@ decrease the original contract amount by more than 20%.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township
 of Old Bridge, County of Middlesex, State of New Jersey that Final Change Order #1 for
 Contract #2018-33 to MECO, Inc. is hereby authorized as set forth in the attached Change
+Order.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change
 Order is as follows:
 
@@ -1292,6 +1297,7 @@ decrease the original contract amount by more than 20%.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township
 of Old Bridge, County of Middlesex, State of New Jersey that Final Change Order #1 for
 Contract #2018-34 to MECO, Inc. is hereby authorized as set forth in the attached Change
+Order.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change
 Order is as follows:
 ORIGINAL CONTRACT  $1,424,806.69
@@ -1921,7 +1927,7 @@ utilization of forest land resources.
 C. No Change
 TOPPING - the practice of removing whole tops of trees or large branches and/or trunks
 from the tops of trees, leaving stubs or lateral branches that are too small to assume the role
-for the  practice include hat-
+of a  for the  practice include hat-
 racking, heading, rounding over, and tipping. Some species of trees are more likely to
 recover from topping than others.
 ***
@@ -2288,11 +2294,11 @@ BB. Automotive gasoline stations and Retail gasoline stations with mini mart or
 convenience store are permitted in the EDO-1 and EDO-3 Zones, provided that the
 following conditions are met:
 (1)-(5) No change.
-Automotive gasoline stations and Retail gasoline stations with mini mart or
+(6)  Automotive gasoline stations and Retail gasoline stations with mini mart or
 convenience store open 24 hours a day.
-(a)
+(a)  Any such structure shall not be located within 250 ft of any residential
 property line or residential zone.
-(b)
+(b)  Any such use shall not be located within 1,000 feet of another similar or
 same use.
 CC. Retail convenience with fueling services is permitted in the EDO-1 and EDO-3 Zone,
 provided that the following conditions are met:
@@ -2309,7 +2315,7 @@ JJ.  Any use permitted within any non-residential zoning district, except for me
 uses, health and fitness centers, including gyms, funeral homes, proposing to
 operate 24 hours a day are permitted, provided that the following conditions are
 met:
-Any such structure shall not be located within 250 ft of any residential property
+(1)  Any such structure shall not be located within 250 ft of any residential property
 line or residential zone.
 (2)  Any such use shall not be located within 1,000 feet of another similar use.
 ***
@@ -2347,6 +2353,7 @@ Notwithstanding any other provision hereof, this Ordinance shall not take effect
 twenty (20) days after its final passage by the Council and approval by the Mayor, where
 such approval is required, unless the Council shall have also adopted a resolution declaring
 an emergency and at least two thirds (2/3) of all the members of the council vote in favor of
+such resolution.
 
 ## [Page 48](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/acfc22a6-7b5c-48fd-be22-23f94ad88f67/Minutes_March_2__2020.pdf?disposition=inline#page=48) (text recognition)
 
@@ -2429,17 +2436,19 @@ the pet shop offered the animal for sale.
 (b)  If a breeder whose identity the pet shop is required to report pursuant to §39-44
 (E)(1)(a)[1] or [2] is required to be licensed in the state in which the breeder is located, the
 breeder's state license number;
-If a broker whose identity the pet shop is required to report pursuant to §39-44
+(c)  If a broker whose identity the pet shop is required to report pursuant to §39-44
+(E)(1)(a)[3] is different from any breeder whose identity the pet shop is required to
 report pursuant to §39-44 (E) (1)(a)[1] or [2], and the broker is required to be licensed in
 the state in which the broker is located, the broker's state license number; and
 The total number of dogs and cats for each breeder and broker for which the pet
 shop has reporting requirements in §39-44(E)(1).
-The total number of dogs and cats sold by the pet shop during the prior year, which
+(e)  The total number of dogs and cats sold by the pet shop during the prior year, which
 information shall be provided to the local health department in accordance with N.J.S.A.
 4:19-15.8 e.
 Approval of Health Officer. No license shall be issued until the proposed licensee receives
 an inspection and a satisfactory posting from the Health Officer or its designee that the
 establishment or proposed establishment complies with local and state rules governing the location
+of and sanitation at the establishment.
 License term. All licenses issued for a pet shop shall state the purpose for which the
 establishment is maintained, and all licenses shall expire on the 30th day of June of each year.
 H.  License fees. The annual fees for a pet shop license shall be $10 annually.

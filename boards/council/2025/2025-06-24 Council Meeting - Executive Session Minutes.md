@@ -40,6 +40,7 @@ The Affordable Housing fourth round numbers and appeal was discussed.-No Formal 
 taken
 te k
 Máry Solor, Council President
+uchensa
 Kathryn Hutchinson, Township Clerk
 Adopted: July 15, 2025
 Exertiva Soccion Moatina Minutec hune 24 2025

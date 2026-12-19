@@ -6,8 +6,16 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/64a7e20b-7a9a-47f2-a020-fe115f895911/06-10-2026-Library-Board-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-Thomas Dany
-Debbie Walker  Mayor
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JUNE 10, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Rosemarie Rivoli  Secretary
+Teresa Rafferty  Trustee
+Thomas Daily  Trustee
+Dębbie Walker  Mayor
 Rocco Celentano  Supt. of Schools' Alternate
 Christopher Parton  Attorney
 Pham Condello  Acting Library Director
@@ -38,6 +46,12 @@ Celentano and Debbie Walker. Frank Weber abstained.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/64a7e20b-7a9a-47f2-a020-fe115f895911/06-10-2026-Library-Board-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Executive Minutes
+Motion: made by Rocco Celentano, seconded by Tom Daily, to approve the May 13, 2026
+Executive Session Minutes. Vote Yes: Gina Talamo, Rosemarie Rivoli, Teresa Rafferty, Tom
+Daily, Rocco Celentano and Debbie Walker. Frank Weber abstained.
+Personnel
+The Board President requested an update regarding recently vacated and filled positions.
 It was noted that a Library Page vacancy remains vacant and has not yet been posted.
 Finance
 Ms. Rafferty asked who reviews the bill list and puts it forward to the Board. It was confirmed
@@ -57,7 +71,7 @@ Following discussion, the Board agreed to close the Laurence Harbor Branch in ob
 Salt Water Day event.
 250th Anniversary of the American Revolution
 Mr. Celentano reported that he had spoken with Superintendent of Schools, Dr. Sasso, regarding
-potential ways for the school district to commemorate the 250th Anniversary of the American
+potential ways for the school district to commemorate the 250" Anniversary of the American
 Revolution. Dr. Sasso asked if the Library wanted to be involved. There was a discussion of
 upcoming events and ideas.
 Parking
@@ -66,9 +80,13 @@ There was a discussion regarding parking and signage in the Library's parking lo
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/64a7e20b-7a9a-47f2-a020-fe115f895911/06-10-2026-Library-Board-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-ane chorary is due for a nre ann, when win de conducted later unis monu.
+Director's Report
+Laurence Harbor
+An all-day drop-in event will be held at the Laurence Harbor Branch on July 2nd.
+Fire Drill
+The Library is due for a fire drill, which will be conducted later this month.
 Cleaning Contract
-The cleaning contract ends on June 30". The Township needs confirmation by tomorrow morning
+The cleaning contract ends on June 30h. The Township needs confirmation by tomorrow morning
 if the Library would like to be included in the upcoming cleaning contract. Discussions were held
 regarding cleaning services and contracts.
 Motion: made by Tom Daily, seconded by Rocco Celentano, to join in the Township Cleaning
@@ -90,9 +108,16 @@ Board Member Comments
 Department Narratives
 Mrs. Rafferty stated the outgoing director had sent out Supervisor Department Narratives which
 were excellent and suggested trustees review them.
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/64a7e20b-7a9a-47f2-a020-fe115f895911/06-10-2026-Library-Board-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Monthly Statistics
+Mr. Weber stated prior to the previous director the monthly reports included door count statistics
+and circulation data by month, which provided useful insight into library activity and trends. Mrs.
+Condello said she will include the statistics next month.
+Executive Session
+Motion: made by Frank Weber, seconded by Mayor Walker, to go into executive session at 8:27
 p.m. to discuss matters of personnel. Vote: All in favor
 Executive Session Return
 The Board came out of executive session at 9:09 p.m. The following actions were taken:
@@ -110,8 +135,8 @@ Adjournment
 Motion: made by Gina Talamo, seconded by Frank Weber, to adjourn the meeting at 9:11 p.m.
 Vote: All in favor
 Respectfully submitted,
-=
-Kind
+Kirch:
+secretar
 Library Board of Trustees
 Date Approved: July 8, 2026
 Transcribed from tape by: Linda Reynolds

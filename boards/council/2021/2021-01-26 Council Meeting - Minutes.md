@@ -443,6 +443,7 @@ everyone present in favor, to approve the Combined Council Meeting Minutes of Au
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Murphy, Paskitti, Razzoli, Walker
 and Council President Sohor.
 Nays: None
+Abstentions: None
 Absent from the Dais: Council Person Merwin
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-040
@@ -478,9 +479,11 @@ January 26, 2021, Council Combined Meeting  Page 8 Of 53
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person DePalma with
 everyone present in favor, to approve Resolution 2021-044 Consenting to the Mayor's
 Appointments to the Redevelopment Agency.
+Roll Call
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Murphy, Paskitti, Razzoli, Walker
 and Council President Sohor.
 Nays: None
+Abstentions: None
 Absent from the Dais: Council Person Merwin
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-044
@@ -530,7 +533,9 @@ RESOLUTION 21-044
 A RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE APPOINTING
 MEMBERS TO THE REDEVELOPMENT AGENCY
 WHEREAS, the following members are being appointed to the Redevelopment Agency
-Term  Appt  Expiration
+Unexpired
+Board  Term  Appt  Expiration
+Term
 Class A
 Redevelopment 1 Year  1/1/2021 12/31/2021 Commissioner-  Township
 Mark Razzoli
@@ -539,12 +544,21 @@ Council
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be
 and are hereby made and the composition of the board is as follows:
 Board
-Redevelopment 5 Year
+Redevelopment 5 Year  Kenneth J. Farina, Esq
 Agency
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=9) (text recognition)
 
 January 26, 2021, Council Combined Meeting  Page 9 Of 53
+Redevelopment  5 Year
+Agency
+levelopm
+5 Year
+ency
+Redevelopment  5 Year
+Agency
+Redevelopment  1 Year
+Agency
 Council
 Redevelopment  5 Year  Commisoner  Mayor with
 Agency  2/10/2020  12/31/2024  Anthony Cosentino
@@ -564,10 +578,12 @@ Council President Sohor.
 Nays: None
 Abstentions: None
 Absent from the Dais: Council Person Murphy
+On a motion by Council Person Walker, seconded by Council Person Paskitti with everyone
 present in favor, to approve the Appointment of Patrick Garvey Mitchell to a Five-Year Term on the
 Ethical Standards Board.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker and
 Council President Sohor.
+Nays: None
 Abstentions: None
 Absent from the Dais: Council Person Murphy
 On a motion by Council Person DePalma, seconded by Council Person Walker with everyone
@@ -575,6 +591,7 @@ present in favor, to approve the Appointment of Guniz Deniz to a Five-Year Appoi
 Ethical Standards Board.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker and
 Council President Sohor.
+Nays: None
 Abstentions: None
 Absent from the Dais: Council Person Murphy
 TOWNSHIP OF OLD BRIDGE
@@ -582,27 +599,34 @@ RESOLUTION 21-045
 A RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE APPOINTING
 MEMBERS TO THE ETHICAL STANDARDS BOARD
 WHEREAS, the following members are being appointed to the Ethical Standards Board
-Unexpir
-Board  Term
+Unexpir  Appointed
+Board  Term  Expiration  Position  Name
 ed Term
 Ethical
-Standards
-Board
+1/1/202  Township
+Standards  12/31/2025  Martin Pinck
+Board  Member  Council
 Ethical  Patrick
 1/1/201  Board  Township
 Standards  12/31/2021  Garvey-
 Member  Council
 Board  Mitchell
 Ethical
-1/1/202  Township
+1/1/202  Board  Township
 Standards  12/31/2024  Guniz Deniz
-Member  Council
+Year  Member  Council
+Board
 Ethical  1/1/202  Board  Township
 Standards  12/31/2024  Council
 Year  Member
 Board
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be
 and are hereby made and the composition of the board is as follows:
+Board  Term  Unexpir  Appt  Expiration  Position  Appointed
+ed Term
+Ethical  Township
+Standards  1/1/2021 12/31/2025 Board Member  Martin Pinck
+Year  Council
 Board
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=10) (text recognition)
@@ -638,16 +662,20 @@ Open Space Committee
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Razzoli with
 everyone present in favor, to Nominate Council Person Walker to a One-Year Term on the Open
 Space Committee.
+Roll Call
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Paskitti, Razzoli, Walker and Council
 President Sohor.
 Nays: Council Person Brown, Merwin
+Abstentions: None
 Absent from the Dais: Council Person Murphy
 On a motion by Council Person Walker seconded by Council Person Paskitti with everyone
 present in favor, to Nominate Council Person Dr. Greenberg-Belli to a One-Year Term on the Open
 Space Committee.
+Roll Call
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Merwin, Paskitti, Razzoli, Walker and
 Council President Sohor.
 Nays: Council Person Brown
+Abstentions: None
 Absent from the Dais: Council Person Murphy
 On a motion by Council President Sohor, seconded by Council Person Walker with everyone
 present in favor, to Nominate Teal Vaughn to a Three-Year Term on the Open Space Committee.
@@ -675,6 +703,10 @@ Committee 3 Year  1/1/2021 12/31/2023 Committee Member Township  Teal Vaughan
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be and are hereby made
 and the composition of the board is as follows:
 Unexpired
+Term of:  By:
+Appt. Expiration  Position
+1/1/2021 12/31/2021  Township Planner  Employee  Veena Sawant
+Committee
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=11) (text recognition)
 
@@ -819,26 +851,54 @@ Committee  Year  1/1/2021  12/31/2021  Murphy, III
 January 26, 2021, Council Combined Meeting  Page 13 Of 53
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be
 and are hereby made and the composition of the board is as follows:
-Term of:  Expiration
+Unexpired
+Board  Term  Appt.  Expiration  Position  Name
+Term of:
+Associate
 Recreation
 1/1/2021 12/31/2021
-Committee  Year
+Committee  Year  School
+Student)
+Associate
 1
 1/1/2021  12/31/2021
-Year
-12/31/2022
+Year  School
+Student)
+12/31/2022  Laura Baex
+Member  Aliberti
+Laura
+Member  Lovallo
+Vincent
+Member  Forrester
+Member
+Member
+Member  Santora
 N
-1
+Member
+Member
+Member
+Member  Raymond
+Sam
+Member  Ferraro
+Craig
+Member  Brown
+Member  Brian Burns
+Thomas
+Member  Galante
+Nanette
+Member  Gallagher
+1  Council
 Year  Mary Sohor
-1  Debbie
+1  Council  Debbie
 Year  Walker
-Recreation  1  John E
+Recreation  1  Council  John E
 1/1/2021
 Committee  Year  Murphy, III
 BILL LIST
 On a motion by Council Person Razzoli, seconded by Council Person Paskitti, with everyone
 present in favor the bill list in the amount of $12,113,188.47 was approved.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Razzoli,
+Walker and  Council  President  Sohor
 Nays: None
 Abstain: None
 Absent from the Dias: None
@@ -854,6 +914,7 @@ THIRTEEN THOUSAND ONE HUNDRED EIGHTY-EIGHT DOLLARS AND ZERO CENTS) FOR
 ACCOUNTS PAYABLE
 WHEREAS, the Business Administrator has the responsibility of approving all vouchers subject to
 preaudit and control, and;
+WHEREAS, the Director of Finance is responsible for the preaudit, the disbursement of all
 and;
 WHEREAS, the finance committee of the Township Council has satisfied themselves in respect
 to the bill listing detailed below that there exists a detailed bill or voucher supporting each payment and
@@ -876,8 +937,12 @@ RESOLUTION 21-049
 AUTHORIZING THE PAYMENT OF BILLS, CLAIMS AND STATEMENTS AGAINST THE TOWNSHIP
 OF OLD BRIDGE IN THE TOTAL AMOUNT OF $835,588.75 (EIGHT HUNDRED THIRTY-FIVE
 THOUSAND FIVE HUNDRED EIGHTY-EIGHT DOLLARS AND SEVENTY-FIVE CENTS) FOR
+PAYROLL
 WHEREAS, the Business Administrator has the responsibility of approving all vouchers subject to
 preaudit and control, and;
+WHEREAS, the Director of Finance is responsible for the preaudit, the disbursement of all
+monies and the control over all expenditures to ensure that the budget appropriations are not exceeded,
+and;
 WHEREAS, the finance committee of the Township Council has satisfied themselves in respect
 to the bill listing detailed below that there exists a detailed bill or voucher supporting each payment and
 there is indication that goods or services have been received or rendered, and
@@ -885,12 +950,14 @@ BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of 
 State of New Jersey, that all bills, claims and statements against the Township, that the bill listing as
 approved by the Business Administrator after preaudit and control by the Director of Finance and after
 review by the finance committee be hereby approved and filed as necessary.
-Amount
-January 4, 2021  $835,588.75
+Type  Amount
+January 4, 2021  Payroll  $835,588.75
 On a motion by Council Person Murphy, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor the bill list in the amount of $60, 898.47 was approved.
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Razzoli,
 Walker and Council President Sohor
+Nays: None
+Abstain: None
 Absent from the Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-050
@@ -1084,7 +1151,7 @@ and received bids for Contract #2020-66 for the Cottrell Farm Park - Phase 1 sit
 Township of Old Bridge; and
 WHEREAS, bids were received and opened on January 14, 2021; and
 WHEREAS, seventeen (17) bids were received from the following bidders:
-Precise Construction Inc.
+Precise Construction Inc.  $1,344,420.00
 AB Contracting LLC  $1,527,575.50
 S&G Paving, Inc.  $1,564,029.00
 Grade Construction  $1,622,610.99
@@ -1128,7 +1195,7 @@ Improvements within the Township of Old Bridge, in accordance with the
 bid specifications for said project and bid proposal submitted by said
 2.  The award of the contract is contingent upon the issuance of a Certification
 appropriation to fund the said contract.
-3.
+3.  The Mayor and Township Clerk are hereby authorized to sign the contract
 documents necessary to effectuate the award of this contract.  The
 Township Attorney shall review any and all contractual documents
 prepared in furtherance of this award
@@ -1145,6 +1212,7 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-055
 APPROVING PROFESSIONAL SERVICES WITH CME ASSOCIATES FOR ENGINEERING INSPECTION
 SERVICES FOR MADISON AVENUE AND DARWIN ROAD DRAINAGE IMPROVEMENTS
+UNDER CONTRACT #2021-13PS
 WHEREAS, the Department of Engineering of the Township of Old Bridge solicited proposals for
 professional services for engineering inspection services for the Madison Avenue and Darwin Road Drainage
 Improvements under Contract #2021-13PS; and
@@ -1188,7 +1256,7 @@ This Resolution is conditioned upon the following:
 A.  Formal execution of a contract prepared by the Director of Law which is
 signed by the Mayor and Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid
-C.
+C.  Compliance by the vendor with signing the mandatory affirmative action
 language required by law.
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or
 AA201, or otherwise complying with affirmative action employee
@@ -1211,6 +1279,7 @@ within the Municipal Complex for the benefit of Township employees and the publi
 WHEREAS, the Township Business Administrator and Finance Director have recommended that
 the contract be awarded to Allegro Enterprises of Old Bridge, Inc. for vending machine services as they
 submitted the highest base bid with revenue payable to the Township (42.5% soda machine, 42.5%
+candy/snack machine).
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey as follows:
 1. Allegro Enterprises of Old Bridge, Inc. having principal offices located at 600B Hartle Drive,
@@ -1355,6 +1424,7 @@ NOW, THEREFORE, BE IT RESOLVED, by the Township Council of the Township of Old B
 1. The following individuals be and are hereby appointed to the positions listed on the effective date
 included herein.
 Position  Effective Date
+Name
 Himanshu Shah  Insurance Commissioner  1/1/2021
 Alternate Insurance Commissioner  1/1/2021
 Avril Limage
@@ -1555,6 +1625,7 @@ CAFRA CENTERS, CORES OR NODES
 Those areas within boundaries accepted incorporated by reference of revised by the
 Department pursuant to-in accordance with N.J.A.C. 7:8E-5B-7:7-13.16.
 CAFRA PLANNING MAP
+The geographic depiction map used by the Department to identify the location of the
 boundaries for Coastal Planning Areas, CAFRA Centers, CAFRA Cores and CAFRA Nodes
 pursuant to N.J.A.C. 7:7E-5B.3.-The CAFRA Planning Map is available on the
 Department's Geographic Information System (GIS).
@@ -1653,6 +1724,7 @@ design engineer demonstrates to the municipality, in accordance with §250-78D(6
 this ordinance and N.J.A.C. 7:8-5.2(g), that the proposed measure and its design will
 contribute to achievement of the design and performance standards established by
 this chapter.
+PERSON
 Any individual, corporation, company, partnership, firm, association, Old Bridge Township, or
 political subdivision of this state subject to municipal jurisdiction pursuant to the Municipal
 Land Use Law, N.J.S.A. 40:55D-1 et seq and any state, interstate or federal agency.
@@ -1753,10 +1825,16 @@ measures incorporated into the design of a major development in accordance with 
 2) No change.
 3) The following linear development projects are exempt from the groundwater recharge,
 stormwater runoff quantity, and stormwater runoff quality requirements of § 250-78D (6) and
+7(16), (17), and (18):
+(a) No change.
+(b) No change.
+(c) No change.
 (4) A waiver from strict compliance from the green infrastructure, groundwater recharge,
 stormwater runoff quantity, and stormwater runoff quality requirements of §250-78D (6) and (7)
 (15), (16), (17), and (18) may be obtained for the enlargement of an existing public roadway or
 railroad, or the construction or enlargement of a public pedestrian access, provided that the
+following conditions are met:
+(a) No change.
 (b) The applicant demonstrates, through an alternatives analysis, that through the use of
 nonstructural and structural stormwater management strategies and measures, the
 option selected complies with the requirements of §250-78D(6) and (7)(15), (16), (17)
@@ -2183,6 +2261,8 @@ at Subsection E, complete one of the following:
 ## [Page 34](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=34) (text recognition)
 
 January 26, 2021, Council Combined Meeting  Page 34 Of 53
+[a] Demonstrate through hydrologic and hydraulic analysis that for
+stormwater leaving the site, postconstruction runoff hydrographs for
 the two-, ten, and one-hundred year storm events do not exceed, at
 any point in time, the preconstruction runoff hydrographs for the
 same storm events;
@@ -2202,6 +2282,7 @@ the preconstruction peak runoff rates. The percentages apply only
 to the postconstruction stormwater runoff that is-attributable to the
 portion of the site on which the proposed development or project is
 to be constructed. The percentages shall not be applied to
+postconstruction stormwater runoff into tidal flood hazard areas if
 the increased volume of stormwater runoff will not increase flood
 damages below the point of discharge; or
 [d] In tidal flood hazard areas, stormwater runoff quantity analysis in
@@ -2259,6 +2340,7 @@ calculation of the volume of runoff may take into account the implementation of
 nonstructural and structural stormwater management measures
 Table 1: Water Quality Design Storm Distribution
 Cumulative Rainfall  Cumulative Rainfall
+(minutes)  finches  (minutes)  (inches)
 0.0000  65  0.8917
 5  0.0083  70  0.9917
 10  0.0166  75  1.0500
@@ -2352,6 +2434,8 @@ Bioretention systems
 Extended detention basin
 Infiltration structure
 Manufactured  -treatment See Subsection G(3)
+device
+Sand filter
 Vegetative filter strip
 50 to 90
 (e) (c) If more than one BMP in series is necessary to achieve the required 80 percent
@@ -2389,8 +2473,26 @@ allowed where previous-development or disturbance has occurred
 ## [Page 37](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=37) (text recognition)
 
 January 26, 2021, Council Combined Meeting  Page 37 Of 53
+demonstrates that the functional value and overall condition of the
+special water resource protection area will be maintained to the
+maximum extent practicable. In no case shall the remaining special
+water resource protection area be reduced to less than 150 feet as
+measured perpendicular to the top-of-bank of the waterway or center
 line of the waterway where the bank is undefined. All encroachments
+proposed under this subsection shall be subject to review and
 approval by the Department.
+121 All stormwater shall be discharged outside of and flow through the special
+water resource protection area and shall comply with the standard for off-
+site stability in the 'Standards For Soil Erosion and Sediment Control in
+New Jerseyi established under the Soil Erosion and Sediment Control Act,
+131 If stormwater discharged outside of and flowing through the special water
+resource protection area cannot comply with the standard for off site
+stability in the "Standards for Soil Erosion and Sediment Control in New
+Jerseyi established under the Soil Erosion and Sediment Control Act,
+N.J.S.A. 4:24-39 et seq., then the stabilization measures in accordance with
+the requirements of the above standards may be placed within the special
+water resource protection area, provided that:
+[a] Stabilization measures shall not be placed within 150 feet of the
 subject to this subsection.
 [5] Subsection D(7)(h) does not apply to the construction of one individual
 single-family dwelling that is not part of a larger development on a lot
@@ -2407,6 +2509,7 @@ Pursuant to the Flood Hazard Area Control Act Rules at N.J.A.C. 7:13.
 within a 300-foot riparian zone shall be treated in accordance with this
 subsection to reduce the post-construction load of total suspended solids
 by 95 percent of the anticipated load from the developed site, expressed
+as an annual average.
 (i) This stormwater runoff quality standards do not apply to the construction
 of one individual single-family dwelling, provided that it is not part of a
 larger development or subdivision that has received preliminary or final
@@ -2476,6 +2579,7 @@ runoff-control/recharge devices should be considered in all known areas of aquif
 groundwater recharge as determined by United States Geological Survey studies and USDA
 HYDRO Soil Groups A and B as shown on Middlesex County soil survey mapping. The use of
 such measures will not eliminate or reduce, even partially, the need for other requirements of
+this-section.
 (4) To the maximum extent practical, all projects shall be designed to incorporate nonstructural
 stormwater management strategies as identified in Subsection D(5).
 F.E. Calculation of Stormwater Runoff and Groundwater Recharge:
@@ -2566,6 +2670,28 @@ wetlands; flood-prone areas; slopes; depth to seasonal high water table; soil ty
 ## [Page 40](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=40) (text recognition)
 
 January 26, 2021, Council Combined Meeting
+Page 40 Of 53
+permeability and texture; drainage area and drainage patterns; and the presence of
+solution-prone carbonate rocks (limestone).
+(b) Structural stormwater management measures shall be designed to minimize
+maintenance, facilitate maintenance and repairs, and ensure proper functioning. Trash
+racks shall be installed at the intake to the outlet structure as appropriate, and shall
+have parallel bars with one-inch spacing between the bars to the elevation of the water
+quality design storm. For elevations higher than the water quality design storm, the
+parallel bars at the outlet structure shall be spaced no greater than 1/3 the width of the
+diameter of the orifice or 1/3 the width of the weir, with a minimum spacing between
+bars of one inch and a maximum spacing between bars of six inches. In addition, the
+design of trash racks must comply with the requirements of Subsection J(2).
+(e) Structural stormwater management measures shall be designed, constructed, and
+installed to be strong, durable, and corrosion resistant. Measures that are consistent
+with the relevant portions of the Residential Site Improvement Standards at N.J.A.C.
+5:21-7.3, 5:21-7.4, and 5:21-7.5 shall be deemed to meet this requirement.
+(d) At the intake to the outlet from the stormwater management basin, the orifice-size-shall
+be a minimum of 2 1/2 inches in diameter.
+(e) Stormwater management basins shall be designed to meet the minimum safety
+standards for stormwater management basins at Subsection g.
+(2) Stormwater management measure guidelines are available in the New Jersey Stormwater Best
+Management Practices Manual. Other stormwater management measures may be utilized,
 Allowable Velocity
 (feet per second)
 2.5
@@ -2746,6 +2872,7 @@ requirements:
 [1] The overflow grate shall be secured to the outlet structure but removable
 for emergencies and maintenance.
 2] The overflow grate spacing shall be no less than two inches across the
+smallest dimension.
 13] The overflow grate shall be constructed and installed to be rigid, durable,
 and corrosion-resistant, and shall be designed to withstand a perpendicular
 live loading of 300 pounds per square foot.
@@ -2755,7 +2882,7 @@ easily accessible means of egress from stormwater management basins.
 Stormwater management BMPs shall include escape provisions as follows:
 [1] If a stormwater management basin-BMP has an outlet structure,
 escape provisions shall be incorporated in or on the structure
-provisions include the installation of permanent
+Escape  provisions include the installation of permanent
 ladders, steps, rungs, or other features that provide easily
 accessible means of egress from stormwater management
 BMPs. With the prior approval of the reviewing agency identified in
@@ -2788,6 +2915,7 @@ Depicted is an elevational view.
 ВІТУ ТО ТІ
 POOL POR DRAINAG
 TOWDE MOP
+SEN LY FOR AURO
 NOIL NOT BRANK TO SCALL
 NOTE FOR BASINS WITH FERMANENT
 COOL OF WATER ONLY
@@ -2805,7 +2933,7 @@ Water  4 to 6 feet in Width,
 Surface  Gently Sloped for Drainage
 Stable Slope
 NOTE:
-Only For Basins with Permanent Pool of Water
+Only For Basins with Permanent Pool of Water  Not to Scale
 K. L. Requirements for a site development stormwater plan
 (1) Submission of site development stormwater plan.
 (a) Whenever an applicant seeks municipal approval of a development subject to this
@@ -2813,14 +2941,17 @@ section, the applicant shall submit all of the required components of the checkl
 the site development stormwater plan at Subsection K(3) §250-781(3) below as part of
 the submission of the applicant's application for subdivision or site plan approval.
 b) The applicant shall demonstrate that the project meets the standards set forth in this
+section.
 (c) The applicant shall submit five copies of the materials listed in the checklist for site
 development stormwater plans in accordance with Subsection K(3) §250-781(3) of this
+section.
 (2) Site development stormwater plan approval. The applicant's site development project
 shall be reviewed as a part of the subdivision or site plan review process by the municipal
 board or official from whom which municipal approval is sought. That municipal board
 or official shall consult the municipality's review engineer retained by the Planning
 and/or Zoning Board (as appropriate) to determine if all of the checklist requirements
 have been satisfied and to determine if the project meets the standards set forth in this
+section.
 
 ## [Page 45](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=45) (text recognition)
 
@@ -2997,7 +3128,10 @@ certificate of occupancy unless the Township of Old Bridge permits such modifica
 or elimination, which shall be approved by the Township Engineer and the Planning or
 Zoning Board.
 11] Maintenance of small stormwater management facilities to remain lot
+ewner's responsibility:
 lal A "small stormwater management facility" is hereby defined as water
+quality basins, improved channels and swales which are entirely
+situated and contained on a single building lot. Stormwater
 management facilities which are primarily intended to manage
 stormwater generated by a single residential dwelling shall be situated
 and contained on such lot. Such facilities-shall be designed in
@@ -3019,6 +3153,7 @@ modification or elimination by adoption of an ordinance.
 [2] Medium-size stormwater management facilities.
 fa] "Medium-size stormwater management facilities" are defined as those
 facilities situated and contained on a separate lot and that meet the
+following additional criteria:
 [bl The lot is five acres or less in area;
 [e] The lot is not a residential building lot; and
 [a] The lot is not also utilized for open space or recreation.
@@ -3030,6 +3165,7 @@ access from or an access easement to a public road. Such facilities
 shall have a durable load-bearing access driveway which shall be
 sufficient in design, in the sole judgment of the Township Engineer, to
 accommodate maintenance vehicles commonly utilized for
+maintenance of swales, channels, drainage pipes and drainage
 facilities:
 
 ## [Page 48](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=48) (text recognition)
@@ -3056,8 +3192,23 @@ shall be set back on the lot a minimum of 25 feet as measured from
 the lot line to the right-of way line to the one hundred year flood line
 elevation. All stormwater management facilities shall have either direct
 access from or an access easement to a public road. Such facilities
+periodic maintenance requirements. The Township Engineer shall consider
+the recommendations of the maintenance plan as required by Subsection
+the-signing of the approved subdivision plats or site plan by the Township
+Engineer
+(e) The aforesaid maintenance fee shall be set aside and reserved in an escrow fund
+dedicated solely to the maintenance of stormwater management facilities. Such funds
 shall not be used for maintenance of any lands or improvements other than stormwater
 management facilities.
+(d) Nothing herein shall reduce or eliminate the developer's obligation to adequately
+construct all stormwater management facilities. Adequate performance guarantees
+shall be posted to assure the good and workmanlike installation of such stormwater
+maintenance facilities pursuant to N.J.S.A. 40:55D 53. The Township Engineer shall
+not accept any stormwater management facilities unless and until the developer's
+engineers shall have submitted to the Township Engineer as-built drawings certifying
+(e) During a period of maintenance immediately following the release of performance
+guarantees, it shall continue to be the developer's obligation, together with the surety,
+to adequately maintain the stormwater management facilities. Only after the expiration
 
 ## [Page 49](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34ea3c8c-b1a1-4023-88c8-f22acfac9f87/Minutes_January__26__2021.pdf?disposition=inline#page=49) (text recognition)
 
@@ -3177,8 +3328,9 @@ and incidental thereto, all as shown
 on and in accordance with the
 plans and specifications therefor
 on file in the Office of the Clerk.
-$855,000
+$900,000  $855,000
 The estimated maximum amount of Bonds or Notes to be issued for the purpose of financing a
+portion of the cost of the Improvement is $855,000.
 The estimated cost of the Improvement is $900,000 which amount represents the initial
 All Bond Anticipation Notes issued hereunder shall mature at such times as may be determined by
 the municipal finance officer of the Township (the "Chief Financial Officer"); provided that no Note shall
@@ -3332,6 +3484,8 @@ On a motion by Council Person Paskitti, seconded by Council Person Dr. Greenberg
 approve the Township Administrator's report.
 Roll Call
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Razzoli,
+Walker, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dais: None
 

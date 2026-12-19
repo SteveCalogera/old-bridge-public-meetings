@@ -78,6 +78,7 @@ BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of
 Middlesex, State of New Jersey, that all bills, claims and statements against the Township, that
 the bill listing as approved by the Business Administrator after preaudit and control by the
 Director of Finance and after review by the finance committee be hereby approved and filed as
+necessary.
 Date  Type  Amount
 October 9, 2020  Payroll  $875,548.37
 Moved by Councilwoman Greenberg-Belli, seconded by Councilman Paskitti and so ordered
@@ -122,6 +123,7 @@ period in the Departments of Public Works and Parks and Recreation due to a wate
 in Movie, Ice Skating and Hockey events as well as the Special Olympics. The total police
 overtime was $44,004.72 minus $17,982.85 in grants, $9,245.33 in ETO credits and $1,349.44 in
 Pandemic relief funds. This comes to a total of $16,776.54 representing 609.25 man/woman hours.
+There was one officer injured on duty and no one was quarantined.
 PUBLIC HEARINGS AND ORDINANCES FOR SECOND READING
 H-1 Ordinance of the Township of Old Bridge Amending the Code of the Township
 of Old Bridge, specifically Chapter 169 Festivals; Mass Gatherings
@@ -416,7 +418,7 @@ conditions and restrictions:
 (a)  During the preliminary public portion of the meeting, any person
 may address the Township Council any subject matters) for a
 maximum period of five minutes;
-Any such person desiring to speak during the preliminary publie
+(0)  Any such person desiring to speak during the preliminary publie
 portion shall first sign a list maintained by the Township Clerk for
 such purpose; and
 Comments during the preliminary public comment portion of the
@@ -703,6 +705,7 @@ remote public session; and
 WHEREAS, adequate notice of the remote public meeting shall also include, in addition
 to the OPMA requirements of N.J.S.A. 10: 4-8, clear and concise instructions for accessing the
 remote public meeting, the means for making public comment and how to access any public
+documents on their internet website; and
 WHEREAS, at the commencement of a remote public meeting the Council President, or
 the Council President's designee, shall announce publicly and shall cause to be entered into the
 minutes an accurate statement regarding adequate and electronic notice or an explanation of the

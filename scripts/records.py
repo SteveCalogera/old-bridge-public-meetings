@@ -2,6 +2,8 @@
 
   python scripts/records.py add MANIFEST.tsv     download + convert the documents listed, then rebuild the indexes
   python scripts/records.py index                rebuild the vote table and every board's index
+  python scripts/records.py reread               read every scanned document again from its PDF on this Mac
+                                                 (after improving bin/ocr_pdf), then rebuild the indexes
   python scripts/records.py plan FROM_YEAR OUT.tsv [--all]
                                                  write a manifest of every meeting document in
                                                  config/records-inventory.csv from FROM_YEAR on that
@@ -31,6 +33,7 @@ import subprocess
 import sys
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pymupdf
@@ -77,8 +80,8 @@ def download(url, dest):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 data = r.read()
-            if not data.startswith(b"%PDF"):
-                raise ValueError("not a PDF")
+            if not data.startswith(b"PK" if dest.suffix == ".docx" else b"%PDF"):
+                raise ValueError("not a Word file" if dest.suffix == ".docx" else "not a PDF")
             tmp = dest.with_suffix(".part")
             tmp.write_bytes(data)
             tmp.replace(dest)
@@ -109,10 +112,23 @@ def read_pdf(pdf):
     return texts, [i + 1 for i in scanned]
 
 
+def read_docx(path):
+    """Text of a Word file (a few agendas were posted that way); it has no fixed pages."""
+    out = subprocess.run(["/usr/bin/textutil", "-convert", "txt", "-stdout", str(path)],
+                         capture_output=True, text=True, check=True).stdout.strip()
+    if len(out) < MIN_TEXT:
+        raise ValueError("no text in the Word file")
+    return out
+
+
 def clean(t):
     t = re.sub(r"[ \t]+\n", "\n", t)
     t = re.sub(r"\n{3,}", "\n\n", t)
     return t.strip()
+
+
+def is_word(url):
+    return url.split("?")[0].lower().endswith(".docx")
 
 
 def write_md(row, texts, ocr):
@@ -122,6 +138,12 @@ def write_md(row, texts, ocr):
     bname = BOARDS.get(board, {}).get("name", board.replace("-", " ").title())
     kind, doc = title.rsplit(" - ", 1)
     lines = [f"# {bname}: {doc}, {kind} of {date}", ""]
+    if is_word(url):
+        lines += [f"- **Official document:** [Word file on oldbridge.com]({url})",
+                  "- **Text:** copied from the Word file.",
+                  "- This is the township's record, converted to text unchanged.", "", clean(texts[0]), ""]
+        out.write_text("\n".join(lines), encoding="utf-8")
+        return out
     lines.append(f"- **Official document:** [PDF on oldbridge.com]({url}) ({len(texts)} pages)")
     if ocr:
         n = "all" if len(ocr) == len(texts) else f"{len(ocr)} of {len(texts)}"
@@ -146,10 +168,10 @@ def cmd_add(manifest):
         if " - " not in title:
             print(f"[{n}/{len(rows)}] SKIPPED {date} {title}: title must be '<Meeting type> - <Document>'", flush=True)
             continue
-        pdf = PDF / folder(board) / date[:4] / f"{date} {title}.pdf"
+        pdf = PDF / folder(board) / date[:4] / f"{date} {title}.{'docx' if is_word(url) else 'pdf'}"
         try:
             download(url, pdf)
-            texts, ocr = read_pdf(pdf)
+            texts, ocr = ([read_docx(pdf)], []) if is_word(url) else read_pdf(pdf)
         except Exception as e:
             print(f"[{n}/{len(rows)}] FAILED {date} {title}: {e}", flush=True)
             continue
@@ -163,6 +185,27 @@ def cmd_add(manifest):
     cmd_index()
 
 
+def cmd_reread():
+    """Read every scanned document again from its PDF, three at a time."""
+    rows = [r for r in load_catalog().values() if int(r["ocr_pages"] or 0)]
+
+    def one(row):
+        md = ROOT / row["file"]
+        pdf = PDF / Path(row["file"]).relative_to("boards").with_suffix(".pdf")
+        try:
+            before = len(re.findall(r"\w+", md.read_text(encoding="utf-8")))
+            write_md(row, *read_pdf(pdf))
+            return row, before, len(re.findall(r"\w+", md.read_text(encoding="utf-8")))
+        except Exception as e:
+            return row, None, e
+
+    with ThreadPoolExecutor(3) as pool:
+        for n, (row, before, after) in enumerate(pool.map(one, rows), 1):
+            what = f"FAILED: {after}" if before is None else f"{before} -> {after} words"
+            print(f"[{n}/{len(rows)}] {row['board']} {row['date']} {row['title']}: {what}", flush=True)
+    cmd_index()
+
+
 def cmd_index():
     """Rebuild the Council vote table, then every board's index (scripts/publish.py)."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -173,6 +216,9 @@ def cmd_index():
 
 
 INVENTORY = ROOT / "config" / "records-inventory.csv"
+# Documents the township named with the wrong date: the right date (read from the document), or "skip"
+# for a second copy of a document already in the library.
+RECORD_DATES = ROOT / "config" / "records-dates.tsv"
 BOARD_KEYS = {"Council": "council", "Planning Board": "planning-board", "Zoning Board of Adjustment": "zoning-board",
               "Library Board": "library-board"}
 MEETING = {"council": "Council Meeting", "planning-board": "Planning Board Meeting",
@@ -223,6 +269,12 @@ def meeting_kind(board, name):
 def cmd_plan(from_year, out):
     norm = lambda u: u.split("?")[0]
     cat = {norm(u) for u in load_catalog()}
+    fixed = {}
+    if RECORD_DATES.exists():
+        for line in RECORD_DATES.read_text(encoding="utf-8").splitlines():
+            p = line.split("\t")
+            if len(p) >= 2 and not line.startswith("#"):
+                fixed[p[0]] = p[1]
     today = datetime.date.today().isoformat()
     with INVENTORY.open(encoding="utf-8", newline="") as f:
         inv = list(csv.DictReader(f))
@@ -232,8 +284,8 @@ def cmd_plan(from_year, out):
         year = int(m.group(1)) if m else 0
         if year < from_year or norm(r["url"]) in cat:
             continue
-        if r["type"].lower() != "pdf":
-            unread.append((r, "not a PDF"))
+        if r["type"].lower() not in ("pdf", "docx"):
+            unread.append((r, "not a PDF or Word file"))
             continue
         where = r["folder_path"].split(" / ")[-1] + " " + r["name"]
         if re.search(SKIP_NAME, where, re.I):
@@ -242,7 +294,9 @@ def cmd_plan(from_year, out):
         if not doc:
             continue          # ordinances, resolutions, bill lists, budgets: later, with their own layout
         board = board_key(r["board"])
-        date = doc_date(r["name"], year)
+        date = next((d for part, d in fixed.items() if part in r["url"]), None) or doc_date(r["name"], year)
+        if date == "skip":
+            continue
         if not date:
             unread.append((r, "no date in the name"))
             continue
@@ -251,6 +305,9 @@ def cmd_plan(from_year, out):
             continue
         title = f"{meeting_kind(board, r['name'])} - {doc}"
         k = (board, date, title)
+        if (LIB / folder(board) / date[:4] / f"{date} {title}.md").exists():
+            unread.append((r, "another copy of it is already in the library"))
+            continue
         if k in seen and not re.search(r"revis|amend|updat", r["name"], re.I):
             continue          # same document twice: keep the revised one
         seen[k] = len(plan)
@@ -268,6 +325,8 @@ def cmd_plan(from_year, out):
 if __name__ == "__main__":
     if len(sys.argv) >= 2 and sys.argv[1] == "add" and len(sys.argv) == 3:
         cmd_add(sys.argv[2])
+    elif len(sys.argv) == 2 and sys.argv[1] == "reread":
+        cmd_reread()
     elif len(sys.argv) == 2 and sys.argv[1] == "index":
         cmd_index()
     elif len(sys.argv) >= 4 and sys.argv[1] == "plan":

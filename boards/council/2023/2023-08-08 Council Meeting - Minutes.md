@@ -97,6 +97,7 @@ intersection of Orchard and Stoneybrook instead of out to Southwood Drive. The a
 agrees with the change.
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
+Nays:
 Abstentions:
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person DePalma, with
 everyone present in favor, the Block Party Request, Carole Place Between Cindy Street And Albert
@@ -160,8 +161,8 @@ against the Township evidenced by the bill listing as approved by the Business A
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
 Accounts Payable  $27,841,294.49
-$ 1,155,169.99
-39,470.46
+07/07/2023  Payroll  $ 1,155,169.99
+07/07/2023  Payroll Overtime  39,470.46
 07/21/2023  Payroll  $ 1,234,404.02
 07/21/2023  Payrol Overtime  $  36,282.11
 08/04/2023  Payroll  $ 1,266,221.72
@@ -178,6 +179,8 @@ On a motion by Council Person Greenburg-Belli seconded by Council Person Paskitt
 everyone present in favor, Ordinance was approved.
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Paskitti, Walker, and Council
 President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 Public Comment: Hearing no one from the public wishing to speak Council President Sohor asked
 for Council Comment
@@ -190,6 +193,7 @@ Hearing no other comments from Council wishing to be hearing Council President S
 for a roll call vote.
 BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of Middlesex
 and State of New Jersey as follows (additions are bold and underlined; deletions have strikethrough):
+SECTION 1.
 PURPOSE The purpose of this Ordinance is to amend regulations included in §250-53 A of the Township
 Land Development Code entitled "Fences" pursuant to the recommendations of the Township Planner.
 SECTION 2. §250-53 Fences
@@ -297,12 +301,14 @@ Law, the Township Clerk shall publish a statement of reasons for awarding of the
 Representation of the Old Bridge Township Planning Board in the matter known as Alfieri-Old Bridge
 Associates, LLC, v. Township of Old Bridge Planning Board, Docket No. MID-L-001577-23 by Joseph D
 Sordillo, Esq. of DiFrancesco Bateman Kunzman Davis Lehrer & Flaum, PC, for the Township of Old
+Bridge.
 This Resolution is conditioned upon the following:
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or
 AA201, or otherwise complying with Affirmative Action employee information
+reporting.
 No contract shall be considered awarded unless, and until, the above requirements
 are executed.
 TOWNSHIP OF OLD BRIDGE
@@ -318,6 +324,7 @@ WHEREAS, Township  Engineer is requesting the approval of Change Order #1 (FINAL
 decrease the contract amount by $35,162.58, for Meco, Inc., thereby decreasing the amount of the
 original contract by 22.97% from $153,093.50 to $117,930.92; and
 WHEREAS, Change Order #1 (FINAL) has been requested due to a final adjustment of
+quantities; and
 WHEREAS, the regulations governing local public contracts, specifically N.J.A.C. 5:30-11.3(a)(1)
 allows a governing body to authorize change orders that do not increase the original contract amount by
 more than 20%; and
@@ -342,6 +349,7 @@ RESOLUTION NO. 23-188
 RESOLUTION AUTHORIZING EXTENSION TO CONTRACT #2022-58 AWARDED TO IGNATIUZ
 SOFTWARE PVT., LTD, (PRIMARY) AND EMAZZANTI TECHNOLOGIES (SECONDARY) FOR
 ANNUAL AND PER HOUR IT SUPPORT SERVICES FOR NEW PROJECTS ON TIME AND
+MATERIAL BASIS
 WHEREAS, the Township of Old Bridge previously awarded Contract #2022-58 for IT support
 services annually and per hour on time and material basis for new projects to Ignatiuz Software Pvt., Ltd
 (Primary) and eMazzanti Technology (Secondary); and
@@ -381,6 +389,7 @@ Street, Hoboken, New Jersey, 07030 is hereby awarded a twelve (12) month
 extension of Contract #2022-58, from September 1, 2023, and expiring on
 August 31, 2024, under the same price, terms,  and conditions,
 accordance with the terms of an Amendment to Contract to be executed by the
+parties.
 The extension of contract is awarded for a term not exceeding the current budget year. A
 Certification of Availability of Funds #3008 has been received for this contract extension
 assuring that there are sufficient funds in the appropriation(s) to fund said contract.
@@ -426,7 +435,7 @@ further authorize the expenditure of funds pursuant to the terms of the agreemen
 Township of Old Bridge and the New Jersey Department of Community Affairs; and
 • The Township Council approves the allocation of matching funds equivalent to 20% of the
 requested grant funds, or $4,000.00.
-Combined Council Meeting August 8, 2023,
+Combined Council Meeting August 8, 2023,  Page 6 of 16
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/80dba8fa-4db3-4ca0-95cf-a44bb0504861/Minutes_August_8__2024.pdf?disposition=inline#page=7) (text recognition)
 
@@ -450,6 +459,7 @@ permanent housing and stabilization, home purchasing and foreclosure actions; an
 WHEREAS, the PRAB will provide outreach services to educate the community on housing
 rights and access, and
 WHEREAS, the PRAB will provide referrals and information including but not limited to,
+homeownership and the needs of the homeless in Old Bridge Township.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey that it does hereby approve the Memorandum of
 Agreement with the Puerto Rican Action Board, Inc. and the Mayor is hereby authorized to execute the
@@ -515,7 +525,7 @@ amount as a revenue.
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the following insertion of
 an item of revenue in the budget of the year CY 2023:
-Covid-19 and Influenza Vaccine Uptake Initiative Grant
+Covid-19 and Influenza Vaccine Uptake Initiative Grant  $10,000.00
 BE IT FURTHER RESOLVED that a like sum of $10,000.00 be and the same is hereby
 appropriated and is now available as revenue under the caption of:
 Covid-19 and Influenza Vaccine Uptake Initiative Grant  $10,000.00
@@ -550,6 +560,7 @@ Sal Electric Co., Inc. with principal offices located at 83 Fleet Street, Jersey
 Jersey 07306, is hereby awarded a twelve (12) month extension of Contract #2022-56,
 from September 1, 2023, and expiring on August 31, 2024, under the same price, terms,
 and conditions, and in accordance with the terms of an Amendment to Contract to be
+executed by the parties.
 No Certification of Funds is required since this is an extension of the original contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review
@@ -629,13 +640,15 @@ Landing Road Blackwood, New Jersey 08012 is hereby awarded a twelve (12) month
 extension of Contract #2022-57, from September 1, 2023, and expiring on August 31
 2024, under the same price, terms, and conditions, and in accordance with the terms of
 an Amendment to Contract to be executed by the parties
-6.
+6.  Aero Plumbing & Heating, Inc. (Secondary), with principal offices located at P.O. Box 51,
+Vienna, New Jersey 07880 is hereby awarded a twelve (12) month extension of Contract
 #2022-57, from September 1, 2023, and expiring on August 31, 2024, under the same
 price, terms, and conditions, and in accordance with the terms of an Amendment to
 Contract to be executed by the parties.
 7.  No Certification of Availability of funds is necessary since this extension of contract is on
 a Time and Material basis only
-8.
+8.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
+necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of the award.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is
@@ -694,6 +707,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township of Old Bridge of New Jersey, Coun
 Middlesex, State of New Jersey hereby recognizes the following:
 The Township Old Bridge Council does hereby authorize acceptance of a strategic plan for
 the Old Bridge Municipal Alliance grant for fiscal year 2024 in the amount of:
+$19,146.00
 $22,689.00 Total Award
 Cash Match
 4. The Township of Old Bridge Council acknowledges the terms and conditions for
@@ -759,6 +773,8 @@ WHEREAS, the Township of Old Bridge (Recipient) desires to contract with the Old
 of Education hereinafter "BOE" (Provider) for purposes of providing the Township of Old Bridge
 Recreation Department with Transportation services for the 2023 Summer Full day camp program and
 the Camp Robin Summer camp program; and
+WHEREAS, the BOE has agreed to provide the Township of Old Bridge with this service for the
+summer 2023 programs at the rate of $40,000.00 per summer with two equal payments of $20,000.00 on
 July 1 and August 17 of the year the services are provided; and
 WHEREAS, the Township of Old Bridge is authorized to enter into this Shared Services
 Agreement with the Old Bridge Board of Education pursuant to the provisions of Uniform Shared Services
@@ -783,6 +799,7 @@ RESOLUTION AUTHORIZING FIREWORKS AT THE LAURENCE HARBOR BEACH FRONT ON SALT
 WATER DAY, SATURDAY, AUGUST 12, 2023
 WHEREAS, the Township will be hosting its annual Salt Water Day at the Laurence Harbor
 Beachfront on Saturday, August 12, 2023 beginning at approximately 2:00PM and ending at 10:00PM;
+and
 WHEREAS, Laurence Harbor First Aid & Safety Squad, Inc. has requested approval from the
 Township of Old Bridge to hold a fireworks display on Salt Water Day at the Laurence Harbor Beach
 Front on Saturday, August 12, 2023 beginning at approximately 9:00PM; and
@@ -898,8 +915,10 @@ No report from the Township Attorney
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Paskitti, with
 everyone present in favor, the report of the administrator was accepted.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Paskitti, Walker, and Council
 President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 In the absence of the Business Administrator, Mayor Henry updated the Council on the following:
@@ -967,6 +986,8 @@ waterfronts as part of International Coastal Cleanup Day. If any non-profit orga
 volunteering, please visit OldBridge.com/cleanteam.
 9. FIRST OLD BRIDGE NATIONAL NIGHT OUT
 The police department would like to thank everyone who joined them in celebrating their first annual
+National Night Out on August 1, 2023. They would also like to thank the EMS squads, OEM and DPW for
+partaking in this special event. The Police Department appreciates your support in making the event a
 huge success. We look forward to next year's National Night Out!
 PUBLIC COMMENT
 Council President Sohor opened the meeting to public comment on any subject matter.
@@ -994,6 +1015,7 @@ Bridge, New Jerseyi He thinks does a disservice to the residents of Old Bridge b
 longer waiting for a truck to arrive. He spoke to the Traffic Department, and they were unaware of the
 amendment. Township Attorney Kenneith Lozier stated that this does not extend for Township residents
 It's 15 miles from the center of Town not the borders. That was decided in conference
+with the Chief of Police.
 A resident wanted to respond to a comment made previously during the meeting,  She feels that
 everyone is an individual and if someone goes to a meeting and makes a comment from the heart it does
 not matter if that person is on a Board or not.
@@ -1087,6 +1109,7 @@ working on their badges
 ADJOURNMENT
 On a motion by the Council Person Greenberg-Belli, seconded by Council Person Paskitti, with
 everyone present in favor, adjournment at 9:35 pm was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Paskitti, Walker, and Council
 President Sohor
 Nays: None

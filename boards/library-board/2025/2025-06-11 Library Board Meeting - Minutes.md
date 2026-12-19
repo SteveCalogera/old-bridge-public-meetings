@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5924169c-c9ad-45b2-bb01-a5c36487db19/06_11_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JUNE 11, 2025
+Present:  Maria Nowak  Treasurer
+Rosemarie Rivoli  Secretary
+Joan George  Trustee
 Gina Talamo  Trustee
 Frank Weber  Trustee
 Debbie Walker  Mayor
@@ -35,6 +42,11 @@ Rivoli and Frank Weber Vote No: Joan George, Gina Talamo and Mayor Walker
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5924169c-c9ad-45b2-bb01-a5c36487db19/06_11_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+2024 Audit Proposal
+Motion: made by Gina Talamo, seconded by Frank Weber to accept the 2024 Audit Proposal with
+Suplee, Clooney & Company, LLC in the amount of $9,000. Vote Yes: Rocco Celentano, Joan
+George, Maria Nowak, Rosemarie Rivoli, Gina Talamo, Mayor Walker and Frank Weber
+Old Business
 Phase I Furniture Renovation - Creative Library Concepts
 Motion to Table
 Motion: made by Frank Weber, seconded by Joan George to Table the proposal for the Phase I
@@ -47,7 +59,7 @@ to discuss the project. Dr. George asked for a list of committees.
 Motion: made by Rosemarie Rivoli, seconded by Gina Talamo to approve the proposal from
 Creative Library Concepts for the Phase I Furniture Renovation in the amount of $213,332.11.
 Motion: made by Rocco Celentano, seconded by Gina Talamo to revise the previous motion to
-adopt Agenda section VIlI item A for proposal A from Creative Library Concepts for the Phase I
+adopt Agenda section VIII item A for proposal A from Creative Library Concepts for the Phase I
 Furniture Renovation in the amount of $213,332.11. Vote Yes: Rocco Celentano, Maria Nowak,
 Rosemarie Rivoli, Gina Talamo and Mayor Walker Vote No: Joan George and Frank Weber
 New Business
@@ -65,6 +77,11 @@ Director's Report
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5924169c-c9ad-45b2-bb01-a5c36487db19/06_11_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Bookmobile Proposals
+Ms. Jenkin announced the Branch Services Manager, Lauren Parnagian will be researching
+Bookmobiles and proposals.
+Statistics
+Ms. Jenkin reported they are working on getting accurate statistics to present to the Board.
 HVAC Contractor
 Ms. Jenkin will include proposals from three vendors in next month's packet for action at the July
 meeting.
@@ -90,16 +107,19 @@ No report.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/5924169c-c9ad-45b2-bb01-a5c36487db19/06_11_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Policy
+No report.
+Technology
+No report.
 Board Comments
 Mayor Walker thanked the Trustees for the time they commit to serve on the Library Board.
 Adjournment
 Motion: made by Rosemarie Rivoli, seconded by Gina Talamo to adjourn the meeting at 8:31
 p.m. All in favor.
-Respecthilly submitted,
-Koteeri Kindl
+Respectilly suomitted
+Kosenpare Kind:
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: July 17, 2025
 Transcribed from tape by Linda Reynolds
 Reviewed by: Rosemarie Rivoli
-4

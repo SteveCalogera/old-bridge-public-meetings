@@ -107,6 +107,7 @@ management mitigation on the property to comply with NJDEP rules. Council Person
 stated that. Based on the Police Reports, she's glad the situation is improving. Township Attorney Roselli
 stated that the big issue had to do with noise. There are now four noise complaints which are easily
 rectifiable. Employees need to be trained to ensure noise is reduced if people go outside.
+BILL LIST
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Paskitti, with
 everyone present in favor, the bill list in the amount of $17,546,274.58 was approved.
 Roll Call:
@@ -206,6 +207,7 @@ A separate vote will be taken to adopt this resolution individually.
 Roll Call Vote on the balance on the consent agenda.
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Murphy, Paskitti, Walker, and
 Council President Sohor
+Abstentions: None
 Absent from Dias: None
 Combined Council Meeting October 10, 2023
 
@@ -230,10 +232,10 @@ WHEREAS, twelve (12) bids were received from the following bidders:
 Lucas Brothers Inc.  $1,784,000.00
 7.  Schifano Construction Corp.  $1,798,991.11
 8.  Stavola Contracting Co. Inc.  $1,805,538.28
-9. S&G Paving, Inc.
-10. Z Brothers Concrete Contractors
-11. JA Alexander, Inc.
-12. S Brothers Inc.
+9. S&G Paving, Inc.  $1,825,175.96
+10. Z Brothers Concrete Contractors  $1,837,031.65
+11. JA Alexander, Inc.  $1,847,618.31
+12. S Brothers Inc.  $1,905,610.27
 WHEREAS, the Township Engineer's estimate was $1,568,090.60 for resurfacing 26 Township
 roads with a duration of approximately 90 calendar days beginning in the Spring of 2024 and will be funded
 by capital bonds for funding; and
@@ -241,6 +243,7 @@ WHEREAS, the Township Engineer and Finance Department have reviewed said bids an
 recommended that a contract be awarded to P&A Construction, Inc. as the lowest responsible bidder.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
+P&A Construction, Inc., having an address of P.O. Box 28, Colonia, New
 Jersey 07067, is hereby awarded Contract #2023-41 for the bid amount of
 $1,569,730.62 for the 2023 Annual Road Resurfacing program within the
 Township of Old Bridge, in accordance with the bid specifications for said
@@ -248,8 +251,9 @@ project and bid proposal submitted by said bidder.
 2.  The award of the contract is contingent upon the issuance of a Certification
 of Availability of Funds #3016 certifying the existence of a sufficient
 appropriation to fund the said contract.
-3.
-documents necessary to effectuate the award of this contract.
+3.  The Mayor and Township Clerk are hereby authorized to sign the contract
+documents necessary to effectuate the award of this contract.  The
+Township Attorney shall review any and all contractual documents
 prepared in furtherance of this award.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract prepared by the Director of Law that is
@@ -332,6 +336,7 @@ additional twelve (12) month period beginning October 1, 2023, and expiring on S
 the same terms, conditions, and price of the original contract; and
 WHEREAS, J.T. Sprinklers acknowledged its desire to accept the extension of the contract under
 the same price, terms, and conditions, by countersigning the August 25, 2023, letter on September 15,
+2023; and
 WHEREAS, the Township's Director of Finance and QPA recommended that a twelve (12) month
 extension of the contract be approved for J.T. Sprinklers for snow removal services time and material; and
 WHEREAS, the Township Council has determined that the services of the contractor are being
@@ -417,6 +422,7 @@ WHEREAS, proposals were solicited from three (3) engineering firms previously ap
 the "Fair and Open" process and only one (1) firm responded:
 French & Parrello Associates
 Remington & Vernick Engineers
+CME Associates
 WHEREAS, French & Parrello Associates located at 1800 NJ-34, Suite 101, Wall Township, New
 Jersey 07719 is a licensed New Jersey engineering firm which is recognized as capable and available to
 undertake such work; and
@@ -531,6 +537,7 @@ Moosewood Tree Service with principal offices located at 669 Lexington Road, Uni
 October 1, 2023, and expiring on September 30, 2024, under the same price, terms, and
 conditions, and in accordance with the terms of an Amendment to Contract to be
 executed by the parties for snow removal in ZONE 2A & 2B for the Township of Old
+Bridge.
 No Certification of Funds is required since this is an extension of the original contract.
 The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review any
@@ -557,7 +564,8 @@ WHEREAS, only one (1) bid was received for Zone 3B;
 Champion Contracting Corp.  class 2 trucks
 class 3 trucks
 WHEREAS, only one (1) bid was received for Zone 3C;
-Champion Contracting Corp.
+Champion Contracting Corp.  $185.00/hr  class 2 trucks
+$185.00/hr  class 3 trucks
 WHEREAS, no bids were received for zones 6A, 7A, 7B, & 9; and
 WHEREAS, the bid proposal was reviewed by the Director of Public Works and Township Director
 of Finance, and they have recommended that a contract be awarded to Champion Construction Corp., for
@@ -675,6 +683,7 @@ WHEREAS, the State and the Township of Old Bridge intend to increase Green Acres
 $1,200,000; and
 WHEREAS, the applicant is willing to use the State's funds in accordance with its rules, regulations
 and applicable statutes, and is willing to enter into an Amendment of the Agreement with the State for the
+above-named project;
 NOW, THEREFORE, BE IT RESOLVED BY THE COUNCIL OF THE TOWNSHIP OF OLD
 BRIDGE IN THE COUNTY OF MIDDLESEX AND STATE OF NEW JERSEY THAT:
 Mayor Owen Henry of the above-named body is hereby authorized to execute an agreement and any
@@ -694,9 +703,11 @@ No report from the Township Attorney.
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person DePalma, with
 everyone present in favor, the report of the Administrator was accepted.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 1. 2022 ANNUAL ROAD RESURFACING PROGRAM
 On September 26, 2023, bids were received, opened, and read in public for the 2023 Annual Road
@@ -727,6 +738,7 @@ times will begin April 1, 2024.
 The deadline to file the 2022 PTR form with the State of New Jersey is October 31, 2023. Applications
 must be postmarked by October 31, 2023. For additional information, residents should contact the State of
 NJ Division of Taxation at 1-800-882-6597 or the Division of Tax Collection at Ext. 2999.
+5. 2022 TAX SALE
 The municipal tax sale was held on September 27, 2023 with the following results: 24 third-party liens
 were sold, 22 liens were sold with a Premium and 2 liens were sold at an interest percent. A total of
 $648,400.00 was collected for Premium and $192,346.38 was collected for Taxes, Interest & Penalty.
@@ -773,6 +785,7 @@ An Old Bridge resident thanked the two Council Persons who spoke about September
 last meeting.
 An Old Bridge resident asked why certain residents are receiving lifetime health benefits from MUA
 without working for the MUA. The residents in question worked for the County and should receive benefits
+from them.
 An Old Bridge resident thanked the Mayor and Council for keeping Old Bridge affordable for the
 elderly and allowing them to stay in their homes. She stated that clear and concise decisions must be
 made. Old Bridge residents have received any pers from the Warehouse Developer.
@@ -808,7 +821,7 @@ Mr. Garcia  Council Person Garcia offered his condolences to Offer Benedict's fa
 and Old Bridge Police Department. His prayers are with Israel. He also
 was at the golf opening and was happy to hit the ball. He has never played
 golf except miniature golf. He stated that he does not usually go on
-If anyone needs to contact him, please contact him at
+Facebook.  If anyone needs to contact him, please contact him at
 kgarccia@oldbridge.com
 Dr. Greenberg-Belli  Council Person Dr. Greenberg-Belli stated that she has known Vincent
 Lovallo since he was a young boy, and she knows the impact of saving

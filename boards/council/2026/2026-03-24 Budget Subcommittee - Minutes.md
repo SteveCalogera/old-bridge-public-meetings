@@ -204,6 +204,7 @@ closed.
 ADJOURNMENT
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Von Stetten,
 with everyone present in favor, the meeting was adjourned at 7:16 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, Merwin, Von Stetten, Council Vice President Dr. Greenberg-Belli,
 and Council President Sohor
 Nays: None

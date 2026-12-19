@@ -116,6 +116,7 @@ Municipal Clerk
 BILL LIST
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
 with everyone present in favor, the bill list in the amount of $1,582,073.92, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -151,6 +152,7 @@ On a motion by Councilman Accettulli, with everyone present in favor, Dan DiMino
 to the position of Recreation Committee Member.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli and Council President Sohor
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-82
@@ -179,9 +181,11 @@ Associate
 Recreation  Member
 Committee  1 Year  1/1/2026  12/31/2026
 (High School
+2 Year-
 Recreation
-1/1/2025  12/31/2026  Dan DiMino
-1/1/2026  12/31/2026  ve  Carl Von Stetten
+Unexpired  1/1/2025  12/31/2026  Dan DiMino
+Term
+1 Year  1/1/2026  12/31/2026  ve  Carl Von Stetten
 1/1/2026  12/31/2026  ve  Erik DePalma
 1/1/2026  12/31/2026  ve  Darin Accettulli
 1/1/2026  12/31/2027  Rachel Renna
@@ -282,7 +286,7 @@ WHEREAS, during the public hearing on December 11, 2025, the Board heard comment
 the public regarding whether the Raceway Park and Adjacent Parcels Study Area should be
 recommended as an area in need of non-condemnation redevelopment; and
 WHEREAS, the Planning Board, based upon its knowledge of the Township, the Area Study
-Combined Council Meeting February 3, 2026
+Combined Council Meeting February 3, 2026  Page 4 of 17
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2c3b35da-69e9-4d7e-ad5d-b116da0fe246/February-3%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=5) (text recognition)
 
@@ -465,7 +469,7 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
-SECTION 6:
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions
 of N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is
@@ -508,6 +512,7 @@ of New Jersey as follows:
 SECTION 1.  PURPOSE
 This ordinance amends Chapter 160, Article | "Recreation Fees," §160-2 "Hockey league; instruction
 hockey" of the Code of the Township of Old Bridge, pursuant to the recommendation of the Director of
+Parks and Recreation.
 SECTION 2. ORDINANCE
 §160-2 B of Chapter 160, Article I of the Code of the Township of Old Bridge be and is hereby amended to
 read as follows [added portions are underlined and bolded; deleted portions have strikethrough]:
@@ -680,6 +685,7 @@ WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #
 General Contractor services on a time and material basis; and
 WHEREAS, six (6) bids were received and opened on January 15, 2026 as follows:
 Global Construction Contractors Inc.  $70.00/ Hour
+HiPoint Restoration, Inc
 Ochoa Enterprises, LLC
 Maruti Construction, LLC  $139.00/ Hour
 Master Build & Design
@@ -726,8 +732,9 @@ ENVIROCON, LLC (SECONDARY) FOR HVAC & BOILER CONTRACTOR TIME AND MATERIAL
 WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #2025-60 for
 IVAC & Boiler Contractor services on a time and material basis; and
 WHEREAS, three (3) bids were received and opened on January 15, 2026 as follows:
-Mack Mechanical, LLC
-Pennetta Industrial Automation
+Mack Mechanical, LLC  $110.00/ Hour
+Envirocon, LLC  $124.00/ Hour
+Pennetta Industrial Automation  $145.00/ Hour
 WHEREAS, the Township Council desires to award said contract for an HVAC & Boiler contractor
 on a time and material basis to the lowest responsible bidders for HVAC & Boiler Contractor; and
 WHEREAS, the Township Director of Finance has recommended that a contract be awarded to
@@ -760,6 +767,7 @@ TOWNSHIP OF OLD BRIDGE
 WHEREAS, by Resolution 25-138 adopted June 24, 2025, the Township Council awarded Contract
 #2025-39 to Nela Carpentry & Masonry address at 374 President Street, Saddle Brook, New Jersey 07663
 (hereinafter the "Contractor") for ADA and security upgrades at the Department of Public Works building;
+and
 WHEREAS, subsequent to the award and execution of said contract, the Township Engineer and
 Consulting Architect, Settembrino Architects, encountered various issues with the Contractor regarding the
 execution and completion of the contract, which included advising the Contractor that it was not
@@ -952,6 +960,7 @@ She said that residents look to council members' closing statements for clarity 
 emphasized the importance of distinguishing between local police authority and federal administrative
 agencies. Smith referenced past examples of community compassion and urged the council to provide
 respectful, truthful leadership and to uphold the standards she believes the township has demonstrated
+in the past.
 Gary, a resident of Old Bridge, expressed that he felt embarrassed and concerned after comments made
 at a previous meeting regarding federal immigration enforcement. He described why some residents draw
 historical comparisons when discussing federal enforcement practices and cited statistics and examples
@@ -974,9 +983,11 @@ what he viewed as a zoning inconsistency, explaining that nearby homeowners are 
 conservation easements while Lot 9 remains zoned for heavy industrial use. Bhatt requested that his ward
 representative, Councilman Mark Razzoli, place on the next meeting agenda a discussion to consider
 revising the zoning of Lot 9, Block 6303, to an open space, conservation, or environmental buffer
+designation, or at minimum to begin a formal zoning review.
 Greg, a resident of Howell, stated concerns about national political leadership and federal immigration
 enforcement policies. He expressed distrust of federal authorities and concern about the impact of
 Immigration enforcement actions in New Jersey. He encouraged the township to oppose federal
+involvement at the local level.
 Amar, a longtime resident of Old Bridge, expressed strong concern about federal enforcement actions
 and described them as harmful to families and communities. Amar described his view of how enforcement
 operations are conducted and referenced several incidents that he said illustrate his concerns. He
@@ -1024,6 +1035,7 @@ Dan Finney, a resident of Old Bridge, expressed concerns about the behavior of c
 the impact he felt it had on the community. Finney referenced his military background and spoke about
 his views on respect for law enforcement, public safety, and community values. He concluded by
 expressing concern about how recent events were affecting families and the overall fabric of the
+community.
 Resident of Old Bridge stated that the road conditions on Aster Circle, off Schulmeister Road, remain
 unpaved and difficult to drive on, especially during snowy weather. He explained that residents were
 previously informed the roads would be paved once construction in the area was completed, but no clear

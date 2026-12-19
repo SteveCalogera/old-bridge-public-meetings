@@ -52,10 +52,11 @@ Township Council desires to appoint Leon Scogno to fill the vacancy for the unex
 11, 2023 and terminating May 31, 2025.
 NOW THEREFORE BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that it does hereby accept the resignation of Susan McCann from the Housing Authority of the Township of
+Old Bridge; and
 BE IT FURTHER RESOLVED by the Township Council of the Township of Old Bridge that it does
 hereby appoint Leon Scogno to the Housing Authority of the Township of Old Bridge to fill the unexpired
 term commencing July 11, 2023, and terminating May 31, 2025.
-Motion  Motion  Lance  Leon
+Motion  Motion  Lance  Leon  Absent
 Nomination  Nomination  Hilfman  Scogno
 of Leon  of Lance
 Scogno  Hilfman
@@ -196,6 +197,7 @@ WHEREAS, the Township Council of the Township of Old Bridge desires to adopt the
 Road 1 Redevelopment Plan and to amend the Township's Zoning Map by adoption of this ordinance
 NOW THEREFORE BE IT ORDAINED by the Township Council of the Township of Old Bridge,
 County of Middlesex and State of New Jersey as follows:
+SECTION 1.
 The recitals set forth above are incorporated herein by reference and made a part hereof
 as though more fully set forth herein at length.
 The "Old Matawan Road 1 Redevelopment Plan" dated June 13, 2023, and prepared by
@@ -205,15 +207,16 @@ The Zoning Map of the Township of Old Bridge relating to Block 8002, Lot 13 on t
 Township Tax Map, inclusive of any and all streets, "paper" streets, private drives and right of ways,
 is hereby amended to incorporate the provisions of the "Old Matawan Road 1 Redevelopment Plan"
 and the redevelopment plan shall supersede applicable provisions of the Township's development
-At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk
+regulations.
+SECTION 2.  At least three copies of said full Ordinance are on file in the Office of the Municipal Clerk
 for public examination and acquisition. Copies are available for inspection or acquisition during regular
 weekday working hours and arrangements have been made for the publication of said proposed Ordinance
 in pamphlet or other similar form which will be available for purchase from the Township Clerk.
-Combined Council Meeting July 11, 2023,
+Combined Council Meeting July 11, 2023,  Page 3 of 19
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b66ed2d-2c2d-4768-a0f6-c9ae32e8fe15/Minutes_July_11__2023.pdf?disposition=inline#page=4) (text recognition)
 
-Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further
+SECTION 3.  Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is further
 directed to publish notice of passage thereof and file a copy of this Ordinance as finally adopted with the
 County Planning Board as required by N.J.S. 40:55D-16 and with the Township Tax Assessor.
 SECTION 4. INCONSISTENT ORDINANCES All ordinances or parts of ordinances inconsistent with or in
@@ -252,6 +255,7 @@ called for a roll call vote.
 On a motion by Council Person DePalma seconded by Council Person Walker, with everyone
 present in favor, Ordinance 23-16 as amended was adopted.
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Paskitti, Walker, and Council
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -325,6 +329,7 @@ Public Comment: Hearing no one from the public wishing to speak Council Presiden
 for Council Comment
 Council Comment: Hearing no one from Council wishing to be hearing, Council President Sohor
 called for a roll call vote.
+Roll Call:
 On a motion by Council Person DePalma seconded by Council Person Walker, with everyone
 present in favor, ordinance 23-17 was approved.
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Walker, and Council President
@@ -434,10 +439,10 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
-SECTION 6:
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions
-Combined Council Meeting July 11, 2023,
+Combined Council Meeting July 11, 2023,  Page 6 of 19
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b66ed2d-2c2d-4768-a0f6-c9ae32e8fe15/Minutes_July_11__2023.pdf?disposition=inline#page=7) (text recognition)
 
@@ -477,6 +482,7 @@ The purpose of this Ordinance is to amend certain provisions within Chapter 39 o
 Township of Old Bridge, entitled "Animals," specifically §§39-3 and 39-4, Article I entitled "Keeping of
 Animals," and by establishing a new section, §39-6, entitled "Chickens."
 SECTION 2: § 39-3  Health requirements; condition of premises; inspections.
+A. No change.
 The Health Officer and/or Zoning Officer are authorized to inspect any premises where
 animals under this section are kept for the purpose of enforcing the provisions herein.
 SECTION 3:  § 39-4 Limitations on number of animals.
@@ -490,7 +496,7 @@ A.  Chickens may be kept and maintained on single-family residential lots as a p
 accessory use on lots less than 5 acres, provided a Zoning Permit is first obtained from
 the Zoning Office, and subject to the following requirements:
 B.  Restrictions
-The number of chickens permitted shall be five (5) female chickens, per 5,000
+(1)  The number of chickens permitted shall be five (5) female chickens, per 5,000
 square feet of lot size, with the minimum lot size being 10,000 square feet, but in
 no case shall there be more than 15 chickens.
 12)  No person shall keep a rooster or a male chicken on any residential lot of less than
@@ -520,13 +526,13 @@ property.
 (8)  a roofed shelter or coop, which shall provide a minimum
 r adult bird and shall also include a fully enclosed fenced
 a minimum of five (5) square feet per adult bird. The run
-oop such that chickens are at no time outside of both the
+shall be atta  oop such that chickens are at no time outside of both the
 coop and run.  /coop and run shall be treated as an accessory structure
 oses of this section shall not exceed 2% of the subject property or 600
-ever is smaller.
+square teet,  ever is smaller.
 (9)  elter shall be bird, rat, and predator proof, and designed to be
-the residential area.
-(10)  poultry, or mesh fence shall fully enclose the chicken run
+visually compa  the residential area.
+(10)  Chain link, meta  poultry, or mesh fence shall fully enclose the chicken run
 and be securely const  ucted with fence or netting overhead to keep the chickens
 separated from other animals and from roaming freely. Chicken run fencing height
 and coop height shall not exceed six (6) feet (Concertina wire and razor wire of any
@@ -534,7 +540,7 @@ type is prohibited).
 (11)  chicken shelter/coop and chicken run are only permitted in the rear yard and
 herein, shall comply in all other respects with the accessory
 zone in which it is located, as set forth in 250 Attachment
-of Area, Height and Yard Requirements, of the Old Bridge
+, App  of Area, Height and Yard Requirements, of the Old Bridge
 nent Ordinance, as amended from time to time. In no
 hicken shelter/coop and chicken run be located less than
 ining property line. In the case of a corner property, the
@@ -555,9 +561,9 @@ ust be installed pursuant to a permit and be permanent in
 ections are prohibited).
 116  applicant no longer wishes to keep and/or raise chickens,
 they shall be remo  om the property in a humane manner.
-The Zoning Office  I/or Code Enforcement Officer shall have the right to
+(17)  The Zoning Office  I/or Code Enforcement Officer shall have the right to
 emises to ascertain compliance with these regulations.
-(18)  and maintained at all times in a humane manner and in
+(18)  Chickens shall be  and maintained at all times in a humane manner and in
 ce with a  ricultural practices. The Animal Control Officer/Cruelty
 powers under NJSA 4:19-15.16c to ensure the chickens
 are maintained in a humane way and under humane conditions. Any failure to
@@ -875,10 +881,11 @@ INC. (PRIMARY) AND AMI PROPERTY SERVICES GROUP (SECONDARY) FOR VACANT
 PROPERTY MAINTENANCE
 WHEREAS, the Township of Old Bridge previously awarded Contract #2022-42 for vacant property
 maintenance services to United Field Services, Inc. (Primary) and Ami Property Services Group
+(Secondary); and
 WHEREAS, the bid specifications for Contract #2022-42 authorized the Township to extend the
 term of the contract for up to an additional one (1) year period, under the same terms, conditions and price
 of the original contract, in accordance with N.J.S.A.40A:11-15; and
-Combined Council Meeting July 11, 2023,
+Combined Council Meeting July 11, 2023,  Page 12 of 19
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b66ed2d-2c2d-4768-a0f6-c9ae32e8fe15/Minutes_July_11__2023.pdf?disposition=inline#page=13) (text recognition)
 
@@ -937,7 +944,7 @@ interest and refund taxes that may be due from said properties.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector be and is hereby authorized to cancel all tax billings, any related interest and refund
 taxes from the following properties listed herein below:
-Property Location  2023 Taxes
+Block  Lot  Qualifier  Property Location  2023 Taxes
 19000  16.14  Pleasant Valley Rd  $  1,093.00
 22001  2.15  QFARM  Texas Rd  2,090.74
 24000  34.11  QFARM  Englishtown Rd  108.51
@@ -1094,6 +1101,7 @@ WHEREAS, this veteran was previously granted an exemption and the new billing ne
 cancelled to afford the owner full exemption for 2023 and 2024, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
+Billing to be
 12000.22  2023  $9,512.90
 Marco Sanchez  2024  $4,756.45
 18067  9  2023  $8,152.59
@@ -1105,6 +1113,7 @@ No report from the Township Attorney.
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person DePalma, with
 everyone present in favor, the report of the Administrator was accepted.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays: None
@@ -1117,6 +1126,7 @@ The Township prepared a second application to the New Jersey Department of Trans
 approximately 0.51 miles located west of New Jersey State Highway Route 18 and east of Old Bridge-
 Englishtown Road (CR527). Old Bridge Township has requested a grant in the amount of $610,235.00. A
 Resolution authorizing submission of the application is on tonight's consent agenda for approval by the
+Township Council.
 2. MUNICIPAL COMPLEX COURTYARD RECONSTRUCTION
 On Wednesday July 5th, Township contractors, Precise Construction Inc. began demolition activities within
 the central area of the municipal courtyard. A portion of the main parking lot, 'visitor parking area', is being
@@ -1143,11 +1153,12 @@ additional information, residents should contact the Division of Tax Collection 
 Vendor Applications for Saltwater Day and Old Bridge Day are now on our website. Saltwater Day is
 scheduled for Saturday, August 12th and Old Bridge Day is scheduled for Saturday, September 23r, For
 more information and to download an application please go to oldbridge.com/recreation or call 732-721-
+5600 x4999
 6. PAINT & BULB DAY
 The next paint and bulb day will be on Saturday, August 12th from 8AM to 12PM. Residents can drop off
 paint cans, stains, varnishes, spray paint, florescent light bulbs and more. Visit OldBridge.com/Recycling
 for the full list of accepted items.
-Combined Council Meeting July 11, 2023.
+Combined Council Meeting July 11, 2023.  Page 16 of 19
 
 ## [Page 17](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b66ed2d-2c2d-4768-a0f6-c9ae32e8fe15/Minutes_July_11__2023.pdf?disposition=inline#page=17) (text recognition)
 
@@ -1223,7 +1234,8 @@ of respect for the individual and dedication to the taxpayer.
 Ms. Sawant, Township Planner had no comment.
 Mark Roselli, Township Attorney stated that the individual made his comments, and that the Township
 will continue to do what they need to do to ensure compliance with the approval by the Zoning Board and
-Combined Council Meeting July 11, 2023,
+the Court.
+Combined Council Meeting July 11, 2023,  Page 17 of 19
 
 ## [Page 18](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/8b66ed2d-2c2d-4768-a0f6-c9ae32e8fe15/Minutes_July_11__2023.pdf?disposition=inline#page=18) (text recognition)
 
@@ -1261,6 +1273,7 @@ place. Finally, Mr. Shah thank you again even though your professional life is
 ending. I'm sure a full-time Papa Himanshu is going to be a full-time job for you
 and probably the most fruitful job that you're going to have for the rest of your life.
 Enjoy and thank you very much for all your guidance over the last three plus
+years. Everyone please enjoy the rest of the summer.
 Dr. Greenberg-  Council Person Dr. Greenberg-Belli thanked Matt Mercurio, Director of
 Belli  Recreation for getting the port-a-toilet in Mannino Park. To our brave volunteer
 firemen and to Vinnie Lovallo who saved a child's life is so remarkable the skill
@@ -1300,6 +1313,7 @@ everyone present in favor, adjournment at 8:40pm was approved.
 Roll Call:
 Ayes: Councilmembers DeCaro, DePalma, Greenberg-Belli, Walker, and Council President Sohor
 Nays: None
+Abstentions: Council Person Desai, Council Person Garcia and Council Person Murphy
 Absent from Dais: None
 Naus R.
 Mary R. Sohor, President

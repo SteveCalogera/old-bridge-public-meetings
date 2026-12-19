@@ -1119,6 +1119,7 @@ WHEREAS, the Township of Old Bridge requires the services of Bond Counsel for 20
 and
 WHEREAS, the Township of Old Bridge issued publicly advertised Request for Proposals
 for purposes of selecting a Bond Counsel and awarding a contract with the consultant for 2020;
+and
 WHEREAS, proposals were received by the Township: and
 WHEREAS, Gibbons, PC has submitted its qualifications and proposal to the Township of
 Old Bridge in accordance with Municipal Regulation 004-2006 and meets all the requirements for
@@ -1641,6 +1642,7 @@ WHEREAS, the Mayor has negotiated a contract with Director of Law/Township Attor
 and Assistant Township Attorney for the purposes set forth herein and has recommended that the
 Township Council approve a contract for compensation of Mark Roselli, Esq. as Director of
 Law/Township Attorney and Kenneth W. Lozier, Esq. as Assistant Director of Law/Assistant
+Township Attorney for the year ending December 31, 2020.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of
 Old Bridge as follows:
 1.  The Township Council of Old Bridge Township hereby approves a contract for

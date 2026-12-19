@@ -37,6 +37,7 @@ A discussion was held regarding the cleanup efforts and Sommers property litigat
 No Formal Action will be taken.
 leh
 Mary Sphor, Council President
+VIC
 Kathryn Hutchinson, Township Clerk
 Adopted: April 22, 2025
 Executive Session Meetina Minutes Februarv 11. 2025

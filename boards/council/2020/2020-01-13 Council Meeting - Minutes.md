@@ -522,9 +522,10 @@ is required, unless the Council shall have also adopted a resolution declaring a
 two thirds (2/3) of all the members of the council vote in favor of such resolution.
 SCHEDULE "A"
 TITLE  2020  2021
-$ 15,000.00  $ 1,00.00
-COUNCIL PRESIDENT  $  7,000.00  7,000.00
-$ 6,000.00  $ 6,000.00
+MAYOR  $ 15,000.00
+$  7,000.00  $ 1,00.00
+COUNCIL PRESIDENT  7,000.00
+COUNCIL MEMBER  $ 6,000.00  $ 6,000.00
 DIRECTOR-DEPARTMENT OF ADMINISTRATION  $172,304.00  $175,750.00
 DIRECTOR-DEPT. OF COMMUNITY. DEVELOPMENT/TWP.ENGINEER  $152,086.00  $155,128.00
 DIRECTOR-DEPARTMENT OF FINANCE  $139,088.00  $141,870.00
@@ -560,6 +561,7 @@ see if the contractors are registered within New Jersey and have liability insur
 currently requires this. There have been arguments that by the Township keeping a list, tree removal
 and permits have been delayed because a contractor is not on the list. However, it is very simple for a
 contractor to be on the list by showing their insurance and registration documentation to the
+conservation officer. This is an added protection for Township homeowners.
 Ms. Shapiro went through the revisions to the ordinance. In section 457-1, Intent and Purposes,
 Section D, a list is included to determine a heritage tree as suggested by the conservation officer and
 

@@ -59,6 +59,7 @@ On a motion by Council Person Greenberg-Belli, seconded by Council Person DeCaro
 everyone present in favor, Resolution No. 22-171, Renewing Plenary Retail Consumption
 License, With Restrictions, For Seven Star Holdings, License Number 1209-33-005-017 In The
 Township Of Old Bridge was approved.
+Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays: None
@@ -95,6 +96,7 @@ Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays: None
+Abstentions:
 Absent from Dias:
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-172
@@ -112,13 +114,14 @@ SIDELINE LOUNGE, INC.
 60 HIGHWAY 516
 OLD BRIDGE, NJ 08857
 1209-33-004-002
-1. On Fridays and Saturdays from 6:00pm to Closing, the licensee will
+Conditions:  1. On Fridays and Saturdays from 6:00pm to Closing, the licensee will
 have someone on duty at the door to check I.D.
 2. That the Parking Lot be patrolled to make sure that people are not
 On a motion by Council Person Greenberg-Belli, seconded by Council Person DePalma with
 everyone present in favor, Resolution No. 22-173, Renewing Plenary Retail Consumption
 License, With Restrictions, For Sarthi Corporation, License Number 1209-33-019-007 In The
 Township Of Old Bridge was approved.
+Roll Call Vote
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker and
 Council President Sohor
 Nays: None
@@ -240,6 +243,7 @@ apply for a 12:39 ruling for licensing year 2022-2023
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old
 Bridge be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption
 License, for the 2020-21 license period (July 1, 2020-June 30, 2021) as listed below.
+FORNO
 Licensee:  OLD BRIDGE ENTERTAINMENT, LLC
 292 ROUTE 516
 OLD BRIDGE, NJ 08857

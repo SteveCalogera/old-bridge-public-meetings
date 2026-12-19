@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+DECEMBER 11, 2019
+Present:  Frank Weber  President
+Annette Maxwell  Vice President
+Joan George  Treasurer
 Barbara Cannon  Secretary
 Zainab Syed  Mayor's Alternate
 Rocco Celentano  Supt. of Schools' Alternate
@@ -40,6 +47,13 @@ amnesty day should be considered. Mrs. Cannon agreed and noted a good idea would
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=2) (text recognition)
 
+coupling it with the food bank. Mr. Bobish suggested having an amnesty week after the new
+year. Mr. Weber suggested holding another amnesty week toward the end of the summer.
+Dr. George stated she suggested last month a brochure be created for Qello and Kanopy. Dr.
+George stated if we are going to keep paying for these programs, they need to be advertised. Dr.
+George asked if the marketing person has worked on the brochure. Mr. Bobish stated she is
+aware of it but noted he hasn't asked her to start working on it. Mr. Weber suggested on the
+evenings the meeting rooms are vacant to play random concerts for patrons to stop in to see. Mr.
 Bobish stated people may use the services at home. Dr. George stated it would be interesting to
 hold a survey on Qello usage.
 Mr. Weber stated last month the Board had authorized $2,000.00 for expenses. Mr. Bobish
@@ -53,7 +67,8 @@ he was not present so they need to be voted on again. Mr. Weber indicated he tho
 were not present at a meeting but read the minutes you could vote on them. Mrs. Reynolds
 indicated she contacted the Township Clerk for clarification and was told if a Board Member is
 not present at a meeting they cannot not vote on those minutes.
-Mecutive sessio bad Genes, ecote res Frank Weber, Jo approrge, Barbara lonon, and
+Motion: made by Joan George, seconded by Frank Weber to approve the October 10, 2019
+executive session board minutes. Vote yes: Frank Weber, Joan George, Barbara Cannon, and
 Zainab Syed. Rocco Celentano abstained.
 Old Business
 QuickBooks
@@ -63,9 +78,17 @@ having a copy made for the Historical Society.
 Reorganization
 Dr. George stated they need to sit down and look at what is going to happen with Digital Support
 Services. Dr. George recommended setting up a meeting after the new year.
+2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=3) (text recognition)
 
+Zenith
+Mr. Bobish stated he contacted Zenith to stop their weekly visits. Mr. Bobish stated a report was
+included in the Board Packet showing the type of work done. Mr. Bobish stated he went through
+the 2019 invoices and work orders. Mr. Bobish stated the reports were not chronological. Mr.
+Bobish stated he converted everything into a document that reads chronologically and shared it
+with the technology committee. Mr. Bobish stated he has a friend that works in the field to show
+the report to, to see how much of this looks like it was critical work versus not. Mr. Weber
 stated Mr. Lawrence explained to him that he did not think there was any need to be brining
 Zenith in for three hours a week and questioned some of their work.
 Mr. Bobish explained they still have Zenith on call for an emergency until a replacement for Mr.
@@ -95,6 +118,13 @@ meeting. All in favor
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=4) (text recognition)
 
+2020 Holiday/Closure Schedule
+Dr. George announced she would like to see the Library open on President's Day and give part-
+time staff double-time and a floating holiday to the full-timers. Dr. George stated she feels it's
+important for the Library to be open when residents have time to visit. Mr. Weber stated it is a
+good day for families to have access to the Library. Mr. Celentano state he agrees the Library
+should be open especially with schools closed and students are working on things. Mr. Weber
+suggested putting together a theater program for kids in the large room.
 Dr. George suggested making the Day After Thanksgiving a floating Holiday for the Supervisory
 Unit. Dr. George explained it is currently a Holiday for the Non-Supervisory Unit.
 Motion: made by Rocco Celentano, seconded by Joan George to approve the 2020
@@ -127,9 +157,18 @@ quite a few. Dr. George indicated she thought the Library missed an opportunity 
 read about this program in any newspaper. When the Library holds an event that is out of the
 ordinary there ought to be an attempt to get a write up in the newspaper. Mr. Bobish indicated a
 press release was sent out. Dr. George stated press releases are just announcements. Dr. George
+4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=5) (text recognition)
 
+stated it would have been nice if someone was there with a camera, take a picture of the person
+and have a talk about his book. Dr. George stated the Library needs to make publicity and feels
+this program was an exemplary program that didn't receive any publicity. Mrs. Cannon stated
+she would have never known about the program if she wasn't at the Library. Dr. George stated
+they need to look at the role of what is expected from public relations and have a discussion.
+Mrs. Cannon asked if Library events are on the Township marquis. Mr. Weber stated he
+wouldn't be against putting a marquis on Cottrell Road specifically for the Library. Dr. George
+stated we keep missing opportunities. Mr. Bobish stated the Public Relations aspects of this
 program were also shared by Township. Dr. George requested Mr. Bobish look at public
 relations and Mr. Bobish confirmed he would. Mr. Weber suggested a $200 donation be made to
 the ROTC. Mr. Weber asked Mr. Celentano if the Library wants to make a donation if that is
@@ -165,6 +204,12 @@ as a guide.
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=6) (text recognition)
 
+Central Branch Leaks
+Mr. Bobish announced work crews were caulking on the roof yesterday. Mr. Bobish indicated
+they are down to an occasional leak or two. Mr. Bobish stated the Department of Public Works
+has been nothing but good natured and helpful and wanted to thank their staff for being there for
+the Library.
+Laurence Harbor Leaks
 Mr. Bobish announced the leaks are contained as spare shingles and a tarp were used on the roof.
 Mr. Bobish indicated the solution will not last forever but long enough to make the next
 decisions. Mr. Weber stated he met with the Mayor yesterday and noted in the worst case
@@ -199,6 +244,13 @@ Dr. George stated it is important to have someone who knows the history. Dr. Geo
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=7) (text recognition)
 
+putting a person who knows technology or finance on this committee as well as someone who
+knows what is required in a finance position. Mr. Weber stated he doesn't disagree, and noted
+QuickBooks doesn't necessarily have to be required if there is a strong background in finance.
+Mr. Bobish indicated he would recommend the candidate have a strong background in
+QuickBooks. Mr. Bobish announced there were 44 applications on the first day the position was
+posted on indeed. Mr. Bobish said they would need some way to weed out and he noted he
+would use the experience with QuickBooks. Ms. Maxwell stated you could lose some
 opportunities and qualified people. Dr. George stated she would personally like to see the
 resumes of those applying. Mr. Bobish stated there is an open invitation to any board member
 who would like to look at the applications. Mr. Weber, Dr. George and Ms. Syed stated they
@@ -215,7 +267,6 @@ stated the parking lot will be closed off that day as there will be a fair. Mr. 
 would like the Library to be involved in the fair. Mrs. Cannon stated it needs to be ensured the
 Library be given some recognition for participating. Mr. Bobish stated one obstacle is getting
 staff members to the Library as the parking lot will be closed off. Dr. George suggested a shuttle
-bus.
 Director Training and Conference
 Mr. Bobish announced he would like to attend a Director's Training being held by the State
 Library on March 18 and March 25, 2020. Mr. Bobish stated he was involved with PLA before
@@ -234,6 +285,14 @@ verbiage in the contract as well as the personnel manual. Mr. Bobish explained t
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=8) (text recognition)
 
+that if those activities were approved by previous directors they can use work time. Mr. Bobish
+stated these are things that were approved prior to his arrival. Dr. George asked if the Supervisor
+requested an entire year of NJLA meetings. Mr. Bobish stated that was the case. Dr. George
+stated she would like to see the paperwork. Mr. Bobish stated he's not sure if it was written or
+verbal and would follow up. Dr. George indicated she feels work time shouldn't be used for
+anything but the Library and not a national group. Dr. George asked it be found out what
+happened and if a list was submitted of what and when these meetings were approved. Mr.
+Bobish stated he will get clarification and noted he thinks what happened is that the Supervisor
 asked for permission to attend to this office and the items that went with it. Mr. Weber stated he
 doesn't recall any verbal approvals that were shared with the Board. Mr. Weber stated they
 would like more information.
@@ -262,6 +321,10 @@ No report.
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0f877c6f-1d74-4dbc-b243-8f7fde3ea842/12_11_2019_Library_Board_Minutes.pdf.pdf?disposition=inline#page=9) (text recognition)
 
+Technology
+No report.
+Personnel
+Dr. George announced the Supervisor asked for 2.5 percent and Personnel Committee agreed.
 Motion: made by Joan George, seconded by Frank Weber to approve the third-year salary
 agreement of 2.5 percent increase for the Supervisory Unit effective January 1, 2020 predicated
 of the fact that its anticipated the approval of the Union, when we receive written approval it will
@@ -275,9 +338,10 @@ Adjournment
 Motion: made by Annette Maxwell, seconded by Rocco Celentano to adjourn the meeting at
 8:26 p.m. All in favor
 Respectfully submitted,
-Barna I. Camon
+Barna I. Cann
 Barbara Cannon, Secretary
 Library Board of Trustees
 Date Approved:
 Transcribed from tape by Linda Reynolds
 Reviewed by: Michael Bobish and Barbara Cannon
+9

@@ -361,6 +361,7 @@ C. Notwithstanding any other provision hereof, this Ordinance should not take ef
 less than twenty (20) days after its final passage by the Council and approval by the Mayor,
 where such approval is required, unless the Council should have also adopted a resolution
 declaring an emergency and at least two thirds (2/3) of the members of the council vote in favor
+of such resolution.
 Business Administrator Shah explained that this matter has been discussed at length to help the
 residents to alleviate parking issues caused by an increase in visitors to the great facilities in the
 Laurence Harbor area.
@@ -561,7 +562,7 @@ If there is a conflict between on-street parking signage and associated electric
 vehicle parking spaces and charging stations with respect to days, hours of
 enforcement, and/or maximum parking times, the information contained in the
 parking signage shall apply.
-Painting an EVCS symbol on the parking surface can help to clearly identify EVCS
+(c)  Painting an EVCS symbol on the parking surface can help to clearly identify EVCS
 spots. Such signs are encouraged.
 (d)  Regulatory signs shall be no smaller than 12"X18" and shall be placed adjacent to
 the EV Charging spot at a height of no more than 7 feet.
@@ -874,6 +875,7 @@ Thomas Moore DBA TM Foods with principal offices at 12 Harold Johnson Place,
 Cranford, New Jersey, 07016 is hereby awarded a contract for the food concession
 stand at the Ice Arena for the 2020-2021 season (October - April) in accordance
 with the bid proposal on file with the Finance Department and Township Clerk of
+the Township of Old Bridge.
 The Mayor and Township Clerk are hereby authorized to sign the contract
 documents necessary to effectuate the award of this contract. The Township
 Attorney shall review and approve any and all contractual documents prepared in

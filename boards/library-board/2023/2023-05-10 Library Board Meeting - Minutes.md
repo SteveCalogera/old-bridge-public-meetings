@@ -6,6 +6,14 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6e87b4fd-c0d6-4c86-94b9-bc0a1dad8efc/05_10_2023_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+MAY 10, 2023
+Present:  Kevin Borsilli  President
+Joan George  Vice President
+Sara Marino  Trustee
+Rosemarie Rivoli  Trustee
 Estee Spiegel  Mayor's Alternate
 Christopher Parton  Attorney
 Phil Israel  Interim Library Director
@@ -23,7 +31,8 @@ Motion: made by Rosemarie Rivoli, seconded by Estee Spiegel to go into executive
 matters of personnel at 7:06 pm. All in favor.
 The Board came out of executive session at 7:17 p.m. Action was taken on item B under Personnel.
 Regular Minutes
-Meting: Made by Estee yes: l, san nded by Sara Mario, to semare Re oli, 2, 2023 Regular Bowin
+Motion: made by Estee Spiegel, seconded by Sara Marino, to approve the April 12, 2023 Regular Board
+Meeting Minutes. Vote Yes: Joan George, Sara Marino, Rosemarie Rivoli, Estee Spiegel and Kevin
 Borsilli.
 Executive Minutes
 Motion: made by Estee Spiegel, seconded by Sara Marino, to approve the April 12, 2023 Executive
@@ -32,6 +41,13 @@ Borsilli.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6e87b4fd-c0d6-4c86-94b9-bc0a1dad8efc/05_10_2023_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Personnel
+Motion: made by Joan George, seconded by Estee Spiegel to accept the resignation of Library Assistant -
+Coordinator of Programming Alastar Dimitrie, effective May 26, 2023. Vote Yes: Joan George, Sara
+Marino, Rosemarie Rivoli, Estee Spiegel and Kevin Borsilli.
+Motion: made by Joan George, seconded by Estee Spiegel to approve the revised 2023 employment
+contract for the Executive Assistant for Finance, Irene Maag. Vote Yes: Joan George, Sara Marino,
+Rosemarie Rivoli, Estee Spiegel and Kevin Borsilli.
 Finance
 Bill Listing
 Mr. Borsilli announced he spoke with the Treasurer, Maria Nowak, who reported all of the bills were in
@@ -55,9 +71,17 @@ stated its anticipated the Library will start moving in by the beginning of June
 Motion: made by Rosemarie Rivoli, seconded by Estee Spiegel to approve the Occupancy Agreement
 between Amboy Bank and Old Bridge Public Library. Vote Yes: Sara Marino, Rosemarie Rivoli, Estee
 Spiegel and Kevin Borsilli. Joan George abstained.
+2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6e87b4fd-c0d6-4c86-94b9-bc0a1dad8efc/05_10_2023_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Laurence Harbor - Moving Expenses
+There was a discussion on the expenses for cleaning and moving into Amboy Bank. Mr. Borsilli
+recommended to increase funds available so the transition of the Laurence Harbor Branch moving into
+Amboy Bank has no delays.
+Motion: made by Kevin Borsilli, seconded by Rosemarie Rivoli to increase the perimeter on the
+Administrations authority from $8,000 to $10,000. Vote Yes: Joan George, Sara Marino, Rosemarie
+Rivoli, Estee Spiegel and Kevin Borsilli.
 There was a discussion on staffing Laurence Harbor and the collection. Dr. George asked to have a meeting
 of the entire Library Board to discuss Laurence Harbor and other priorities. Ms. Rivoli suggested the Board
 tour the main branch to observe library services.
@@ -81,9 +105,15 @@ and invited members to join them.
 Committee Reports
 Buildings & Grounds
 No report.
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6e87b4fd-c0d6-4c86-94b9-bc0a1dad8efc/05_10_2023_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Finance
+No report.
+Outreach/Marketing
+No report.
+Personnel
 Dr. George reported negotiations for the Supervisory Unit will start in September.
 Policy
 Mr. Israel stated Mr. Celentano agreed to amend the meeting room policy which would add language that
@@ -99,6 +129,7 @@ Adjournment
 Motion: made by Rosemarie Rivoli, seconded by Sara Marino to adjourn the meeting at 8:25 p.m. All in
 favor.
 Respectfully submitted,
+sas
 Zainab Syed, Secretary
 Library Board of Trustees
 Date Approved: June 14, 2023

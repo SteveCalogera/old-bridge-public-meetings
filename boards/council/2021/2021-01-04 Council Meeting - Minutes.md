@@ -17,6 +17,7 @@ A Combined Meeting of the Township Council of the Township of Old Bridge was hel
 January 4, 2021 at 7:30 pm in the Court Room in the Municipal Complex. The meeting was called to order by
 President Sohor who asked all present to participate in a salute to the flag. President Sohor asked for a moment
 of silence for all those who are in harm's way and those who have given the ultimate sacrifice. The Council
+prayer followed by Councilman Paskitti.
 Township Clerk, Gabriella Siboni announced that this meeting was being held in conformance with the
 Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been posted
 in public places. Next open public meeting of the Council will be held on: Tuesday, January 26, 2021, at 7:30
@@ -132,7 +133,7 @@ Governing Body
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following
 appointments be and are hereby made and the composition of the board is as follows:
 Type/
-Board Term Appt. Expiration
+Board Term Appt. Expiration  Position
 1/1/2020 12/31/2021  Alternate #1  Joseph Pedi
 1/1/2021 12/31/2022  Alternate #2  Kevin Garcia
 
@@ -173,7 +174,7 @@ Motion  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Second  Mr. Paskitti
-Mr. Razzoli
+Mr. Razzoli  xxxxx
 Ms. Walker
 President Sohor
 RESOLUTION 21-004
@@ -281,7 +282,7 @@ BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the f
 appointments be and are hereby made and the composition of the board is as follows:
 Expirat  Type/
 Board  Term Appt.  Position
-Appointed By:
+ion  Appointed By:
 Zoning Board of  4 Year 1/1/2021 12/31/2
 Adjustment  024
 Zoning Board of  12/31/2
@@ -373,7 +374,7 @@ Second  Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Mr. Paskitti
-Mr. Razzoli
+Mr. Razzoli  XXX
 Motion  Ms. Walker
 President Sohor
 RESOLUTION 21-008
@@ -787,6 +788,7 @@ flow analysis determines when disbursements will be made for all large items (ie
 payroll, bill lists, county taxes, etc....), certificates of depoșit can be set up to mature on exactly the day
 when payment must be made. This also avoids any chance of not having funds available to meet a
 payment, which could occur with a more rigid duration of investment. Investments shall be limited to
+a maturity date not to exceed one year.
 If an emergency situation arises, Old Bridge has an option to immediately access invested cash. The
 New Jersey Cash Management Fund allows for day to day deposits and withdrawals, so money can be
 removed from this source at any time.
@@ -796,6 +798,7 @@ thereby insuring the greatest return possible as quickly as possible. This is pa
 high periods of tax collection. Approximately one week before and one week after August 1,
 November 1, February 1, and May 1, the tax office does the bulk of its collections for the year. By
 keeping a log of this money as it is deposited each day, the money can be immediately utilized for
+investment purposes.
 The banking services and investment purchases are exempted from the bidding provisions of the Local
 Contracts Law. However, hiring of investment advisors is still subject to requirements of hiring
 professionals.
@@ -979,15 +982,15 @@ CATEGORY  VENDOR NAME
 SNOW PLOW PARTS  A & K EQUIPMENT
 HEAVY DUTY VEHICLE REPAIRS  AIR BRAKE & EQUIPMENT
 VIRELESS DEVICES AND SERVICES  AT&T MOBILITY LIC
-ROCK SALT
+ROCK SALT  ATLANTIC SALT
 POLICE SECURITY EQUIPMENT  ATLANTIC TACTICAL
 APPRAISAL SERVICES  BRB VALUATION
 PARKS & PLAYGROUND EQUIPMENT  DON SPOKIS
 TRUCK PARTS  BUCKS COUNTY INTERNATIONAL
-SOFTWARE LICENSES, SUPPORT & MAINT.
+SOFTWARE LICENSES, SUPPORT & MAINT.  CDW-GOVERNMENT
 LAWN & GROUNDS EOUIPMENT  CENTRAL JERSEY EQUIPMENT
 POLICE VEHICLES & SEDANS  CHAS S WINNER
-CHAS S WINNER
+VEHICLES & IRUCKS  CHAS S WINNER
 LAWN & GROUNDS EQUIPMENT  CHERRY VALLEY TRACTOR SALES
 HVAC, REFRIGERATOR & BOILER SERVICES  CORE MECHANICAL
 AUTO & ENGINE OILS & GREASES  CRAFT OIL
@@ -1024,7 +1027,7 @@ VEHICLE MAINTENANCE & REPAIRS  MALOUF FORD LINCOLN
 PARKS & PLAYGROUND EQUIPMENT  MARTURANO RECREATION
 MICROSOFT CORP.
 HEAVY DUTY VEHICLE PARTS  MID-ATLANTIC TRUCK CENTRE
-ROCK SALT
+ROCK SALT  MORTON SALT
 RADIO COMMUNICATION EQUIPMENT
 MUNICIPAL EQUIPMENT ENTERPRISES
 ARTS & REPAIRS FOR ROAD MAINT. EQUIPMENT  NORCIA CORP.
@@ -1764,6 +1767,7 @@ pursuant to this contract is wholly contingent upon the municipal governing body
 appropriation from which such future purchases will be paid.
 5.  This is a contract for professional services and according to New Jersey Public Contract Law;
 the Township Clerk shall publish a statement of reasons for awarding of the contract, to wit:
+Public Defender for the Township of Old Bridge.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is signed by the Mayor
 and Township Clerk.
@@ -1921,7 +1925,7 @@ Ms. Brown
 Mr. DePalma
 Dr. Greenberg- Belli
 Mr. Merwin
-Mr. Murphy
+Mr. Murphy  XXXXX XX
 Second  Mr. Paskitti
 Mr. Razzoli
 Motion  Ms. Walker
@@ -2002,7 +2006,7 @@ Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Second  Mr. Paskitti
-Mr. Razzoli
+Mr. Razzoli  X XX XX
 Motion  Ms. Walker
 President Sohor
 I certify the following to be a true and correct abstract of a
@@ -2049,8 +2053,10 @@ The availability of a sufficient appropriation to fund the purchases authorized 
 express and mandatory condition of the award of this contract. To the extent this contract contemplates
 expenditures in future budget year, such amounts are not certified and any expenditure pursuant to this contract
 is wholly contingent upon the municipal governing body establishing an appropriation from which such future
+purchases will be paid.
 4. This is a contract for professional services and according to New Jersey Public Contract Law the
 Township Clerk shall publish a statement of reasons for awarding of the contract, to wit: Special
+Counsel for Township of Old Bridge for tax appeals.
 This Resolution is conditioned upon the following:
 A.  Formal execution of a contract approved by the Director of Law which is signed by the Mayor
 and Township Clerk.
@@ -2442,7 +2448,7 @@ Dr. Greenberg- Belli
 Mr. Merwin
 Mr. Murphy
 Second  Mr. Paskitti
-Mr. Razzoli
+Mr. Razzoli  XXXXX
 Ms. Walker
 President Sohor
 I certify the following to be a true and correct abstract of
@@ -2503,6 +2509,7 @@ today. He said 1A is being done now serving those in Nursing Homes, including th
 residents. 1B is for EMTs, then will be First Responders, Fire and Police along with people over 75 years old.
 1C is for those age 16 or older who are at risk. Phase One, A,B and C should be done by the end of February
 and the town is looking to get a vaccination site here in town. He added that more information will follow. He
+urged everyone to stay vigilant and safe.
 ADJOURNMENT: 8:20pm
 Motion/ Second  Roll Call
 YAY  NAY  ABSTAIN  ABSENT

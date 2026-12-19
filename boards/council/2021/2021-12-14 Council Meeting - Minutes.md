@@ -124,6 +124,7 @@ Remove sporting equipment from the roadway
 Limit street parking when possible
 Remove garbage and recycling cans from the curb
 Recommend that residents clear the area to the left of the driveway, so the driveway is not
+plowed in
 • Wait until the road is cleared before cleaning the end of your driveway
 Do not blow more snow into the roadway
 Clear snow off sidewalks and fire hydrants within twelve hours of snowfall
@@ -185,6 +186,7 @@ present in favor the bill list in the amount of $25, 518, 942.02 was approved.
 Ayes: Council Persons Brown, Murphy, Dr. Greenberg-Belli, Paskitti, Razzoli, Walker and Council
 President Sohor
 Nays: None
+Abstentions: None
 Absent from Dais: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 21-336
@@ -301,6 +303,7 @@ renovation work that included additional security upgrades associated with the r
 WHEREAS, Tri Form Construction, Inc. provided a quote for the requested services totaling
 $16,088.60, thereby increasing the net amount of the original contract, when considering all previous
 change order by approximately 3.1%; and
+WHEREAS, the Township Engineer has reviewed the quote from Tri-Form Construction, Inc. and
 has recommend that Council approve Change Order #3 for the additional work to be completed for the
 total sum of $16,088.20; and
 WHEREAS, the regulations governing local public contracts, specifically N.J.A.C. 5:30-11.3(a)(1),
@@ -378,6 +381,8 @@ FOR THE TOWNSHIP OF OLD BRIDGE
 WHEREAS, the Engineering Department of the Township of Old Bridge solicited proposals for
 professional land surveying services for the Perrine Road & Old Waterworks Road intersection improvements
 in the Township of Old Bridge; and
+WHEREAS, three (3) proposals were received; Environmental Resolutions Inc. dated November 8,
+2021, French & Parrello Associates and CME Associates both dated November 5, 2021 all of which were
 previously approved under the "fair and open" process; and
 WHEREAS, Township Engineer, Nicole S. Shapiro, P.E., P.P., C.M.E. has reviewed the proposals
 and by way of memo dated November 10, 2021, recommends the Township Council approve the contract tor
@@ -566,6 +571,8 @@ pursuant to the provisions of Uniform Shared Services and Consolidation Act, N.J
 WHEREAS, Old Bridge has the capabilities to efficiently and economically provide the ACO
 services required by Monroe and Monroe has the capabilities to efficiently and economically provide the
 ACO services required by Old Bridge; and
+WHEREAS, the cost of the ACO services shall be borne by Old Bridge when Monroe requires the
+services and the cost of the ACO services shall be borne by Monroe when Old Bridge requires the services
 of ACO; and
 WHEREAS, the agreement is in the best interest of the parties hereto because it will alleviate the
 costs necessary to hire additional employees for coverage when the respective employees are on vacation,
@@ -634,6 +641,7 @@ WHEREAS, certain General Capital Improvement Authorization balances remain dedic
 projects now completed; and
 WHEREAS, it is necessary to formally cancel said balances so that the balance, if any of
 unissued debt may be cancelled and that any funded balance may be dedicated to the payment of debt
+services;
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the following unexpended and dedicated balances of General Capital appropriations be cancelled:
 Receivables  Appropriations
@@ -778,6 +786,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township of Old Bridge, County of Middlese
 State of New Jersey hereby recognizes the following:
 1. The Township Council does hereby authorize submission of a strategic plan for the Old
 Bridge Municipal Alliance grant for fiscal year 2023 in the amount of:
+Cash Match
 In-Kind $17,016.75
 2. The Township Council acknowledges the terms and conditions for administering the
 Municipal Alliance grant, including the administrative compliance and audit requirements
@@ -929,7 +938,7 @@ species and wildlife will be impacted. A lot of traffic reports were not done, a
 in which trucks will be using
 Hearing no one else wishing to speak, Council President Sohor closed the meeting to public comment.
 COUNCILMEMBER COMMENTS
-Wished the owners of Cheesequake Farms a great retirement in Florida. They
+Dr. Greenberg-Belli  Wished the owners of Cheesequake Farms a great retirement in Florida. They
 will be missed. Provided a great atmosphere for residents for 49 years. They will
 never be forgotten. Fields will continue to be maintained. Have a safe holiday
 and keep the tornado victims in your prayers. Consider donating to help.
@@ -939,7 +948,8 @@ and keep the tornado victims in your prayers. Consider donating to help.
 December 14, 2021, Council Combined Meeting  Page 15 Of 15
 Mr. Murphy  Wished everyone a Merry Christmas and Happy Hanukah along with all
 religions. Happy New Year.
-Mr. Paskitti
+Mr. Paskitti  On a sad note, his neighbor has passed away from Stage 4 cancer. She was a
+mom to everyone and was a rock to the neighborhood. Wished everyone a
 Merry Christmas and Happy Hanukah.
 Mr. Razzoli  Have a safe holiday.
 Ms. Walker  Will miss Cheesequake Farms. Has bought her Christmas tree there for the last

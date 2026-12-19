@@ -30,6 +30,8 @@ PROCLAMATIONS/PRESENTATIONS
 Hometown Heroes Banner Program
 Mayor Walker announced the launch of the Hometown Heroes Military Banner program and asked the
 Director of Public Works, Kasey Lenning, to present the details.
+Mr. Lenning began by explaining that the program, which salutes the brave men and woman currently
+serving or who have previously served our country in the Armed Forces, is a tribute for the community
 and family to honor both past and present members of the Armed Forces and their families.
 Mr. Lenning also presented the requirements, locations and design of the banners.
 Eligibility Requirements
@@ -212,6 +214,7 @@ Combined Council Meeting December 17, 2024  Page 3 of 25
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2c519c63-3de5-4b7b-9a1a-00f4de6a76ec/December_17_2024_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -358,13 +361,13 @@ Combined Council Meeting December 17, 2024  Page 5 of 25
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2c519c63-3de5-4b7b-9a1a-00f4de6a76ec/December_17_2024_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
-The mebile lunch wagon food truck owner or operator shall have written permission from the
+B.C.  The mebile lunch wagon food truck owner or operator shall have written permission from the
 property owner on which the food truck is located, evidenced by a duly notarized
 certification or affidavit from the property owner, at the time of application. The Applicant
 shall also notify by certified mail all retail food establishments located on the subiect
 property and all other properties within 200 feet of the subiect property of the application.
 Property owner's certification and proof of mailing must be submitted with the application.
-No temporary structure shall be permitted in conjunction with the operation of the mobile lunch
+C.D.  No temporary structure shall be permitted in conjunction with the operation of the mobile lunch
 wagon food truck, including, but not limited to temporary or permanent electrical service.
 outside cooking equipment, wood storage, propane storage, shed, portable bathroom.
 Food truck operators shall not provide or allow any dining area, including but not limited
@@ -468,10 +471,13 @@ in favor, Ordinance No. 24-19 entitled, Ordinance Of The Township Of Old Bridge,
 Chapter 347 Of The Township Code, Entitled Article I Solicitors, Peddlers, Auctioneers, Junk
 Dealers and Used Car Lots" was approved.
 Council President Sohor asked if anyone from the public or council wished to be heard on this
+matter.
 Seeing no one from the public or council wishing to be heard, the public hearing was closed.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE 24-19
@@ -521,7 +527,7 @@ A.  The following annual fees are hereby established for licenses issued pursuan
 (a) Smaller than 5,000 square feet: $500.
 (b) Larger than 5,000 square feet: $750.
 (6) Ice cream Frozen dessert trucks: $100.
-No change.
+B-C.  No change.
 §347-5 Fixed location prohibited.  No change
 SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby
@@ -619,6 +625,8 @@ the agreement, and any other documents necessary in connection therewith.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-313
 COUNTY OF MIDDLESEX
+Urban Parks Application
+Enabling Resolution
 WHEREAS, the New Jersey Department of Environmental Protection, Green Acres Program
 ("State"), is providing grants through the Urban Parks initiative; and
 WHEREAS, the Township of Old Bridge desires to further the public interest by obtaining Urban
@@ -746,6 +754,7 @@ National Opioid Settlement  $11,816.80
 BE IT FURTHER RESOLVED, that the Director of Finance forward a certified copy of this resolution
 electronically to the Director of Local Government Services.
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 24-318
 RESOLUTION AUTHORIZING A CHAPTER 159 FOR AN AMENDMENT TO THE INTERLOCAL
 AGREEMENT WITH OLD BRIDGE BOARD OF EDUCATION FOR SCHOOL SECURITY
 WHEREAS, N.J.S.A. 40A:4-87 provides that the Director of the Division of Local Government
@@ -861,6 +870,7 @@ terms and conditions, specifications, legal requirements and other provisions of
 WHEREAS, the Township Council wishes to award Contract 2024-64 for the purchase of three (3)
 2024 or newer Ford Escape Plug in hybrid vehicles to Winner Ford in the amount not to exceed $110,940.00
 (Trust) ($36,980.00 per vehicle), based upon the above recommendations and in accordance with the bid
+specifications.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey as follows
 Winner Ford with its principal place of business at 250 Berlin Road, Cherry Hill, New Jersey
@@ -927,7 +937,7 @@ WHEREAS, one (1) bid was received:
 Complete Security Systems, Inc. Monitoring  $12,474.00
 Compete Security Systems, Inc. Inspections  $17,747.00
 Compete Security Systems, Inc. Hourly fee
-(camera & non-camera)
+(camera & non-camera)  $137.50 (hr.); and
 WHEREAS, the Township Council wishes to award the project for fire/burglar alarm monitoring and
 inspections which includes Fire alarm inspection two (2) times per year and sprinkler inspection one (1)
 time per year and monitoring of all twenty one locations per month under Contract #2024-66 for the
@@ -983,6 +993,7 @@ contractor time and material; and
 WHEREAS, the Township Director of Finance and Business Administrator have recommended that
 a contract be awarded to Aero Plumbing and Heating, Inc. (Primary) as they submitted the lowest
 responsible bid and Magic Touch Construction Co., Inc. (Secondary) as they submitted the second lowest
+responsible bid; and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
 Aero Plumbing & Heating, Inc. (Primary) PO Box 51, Vienna, NJ 07880 for
@@ -990,6 +1001,7 @@ time and material only in the amount not to exceed $130.00 per hour and
 Magic Touch Construction Co., Inc. (Secondary), with principal offices
 located at 59 West Front Street, Keyport, NJ 07735 is hereby awarded a
 contract for time and material only in the amount not to exceed $137.11
+per nour.
 2.  Since the award of the contract is for time and material only no Certification
 of Availability of Funds is required.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract
@@ -1144,6 +1156,7 @@ Program Recreation And Open Space Inventory (ROSI)" was approved.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Paskitti, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-327
@@ -1190,6 +1203,7 @@ ZONING BOARD OF ADJUSTMENT GRANT OF USE VARIANCE PURSUANT TO N.J.S.A. 40:55(D)-
 70(D)(1) TO EDWARD TESTINO, LLC FOR 121 ROUTE 34, OLD BRIDGE, NEW JERSEY, BLOCK
 4187, LOT 3.11, ZONING BOARD APPLICATION NO. 12-21Z, PURSUANT TO N.J.S.A. 40:55D-17
 AND TOWNSHIP CODE § 225-18
+BACKGROUND
 WHEREAS, Edward Testino, LLC (hereinafter plaintiff") applied to the Old Bridge Township Zoning
 Board of Adjustment (hereinafter "Zoning Board") for a use variance, pursuant to N.J.S.A. 40:55D-70 (d)(1)
 and density variance pursuant to N.J.S.A. 40:55D-70 (d)(5), in connection with the property located at 121
@@ -1207,6 +1221,7 @@ WHEREAS, the Zoning Board conducted a public hearing July 15, 2021, and as part 
 the Zoning Board was provided the following reports for its consideration:
 Township of Old Bridge Land Development Application received May 21, 2021;
 Community Impact Statement prepared by McDonough and Rea Associates, Inc.
+dated March 2021;
 Traffic Impact Analysis prepared by Bright Engineering, LLC dated November 4,
 One-page site plan entitled "Use Variance Sketch" prepared by Center State
 Engineering dated January 28, 2021;
@@ -1377,7 +1392,7 @@ second prong of the negative criteria, the Medici Court held that the applicant 
 must find by an "enhanced quality or proof' that the "d(1)" variance can be granted without substantial
 impairment of the intent and purpose of the master plan and zoning ordinance. Id. As part of meeting this
 enhanced burden, the applicant must "reconcile" the proposal to place mixed use with residential/multi-
-Combined Council Meeting December 17, 2024
+Combined Council Meeting December 17, 2024  Page 19 of 25
 
 ## [Page 20](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2c519c63-3de5-4b7b-9a1a-00f4de6a76ec/December_17_2024_Minutes.pdf?disposition=inline#page=20) (text recognition)
 
@@ -1456,7 +1471,7 @@ promoted by granting the "d (1)" use variance: (a) N.J.S.A. 40:55D-2g by providi
 appropriate locations" by providing sufficient space for the proposed mixed use development, given that
 there was previously sufficient space for the existing office use, coupled with there being less of a traffic
 impact as it relates to trips to and from the site and less parking on site because the demands are less.
-Combined Council Meeting December 17, 2024
+Combined Council Meeting December 17, 2024  Page 20 of 25
 
 ## [Page 21](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/2c519c63-3de5-4b7b-9a1a-00f4de6a76ec/December_17_2024_Minutes.pdf?disposition=inline#page=21) (text recognition)
 
@@ -1636,6 +1651,7 @@ Absent from Dias: None
 CHRISTMAS TREE COLLECTION
 Christmas trees will be picked up in all wards beginning the week of January 6, 2025. For the
 full schedule please visitswww.oldbridge.com/recycling.
+2. ICE ARENA
 Our ice arena is in full swing for the season and will be open until March 2025. The holidays are
 a perfect time to enjoy skating. Extra public skating sessions are available during the holidays
 Please come out to any of our public skating sessions. The full public session list which includes

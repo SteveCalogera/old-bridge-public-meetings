@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d22cb05b-44c2-4fcb-af97-6e65d98470d0/04_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+APRIL 14, 2021
+Present:  Barbara Cannon  President
+Joan George  Vice President
+Maria Nowak  Treasurer
+Sam Rizzo  Mayor's Alternate
+Frank Weber  Trustee
 Kevin Borsilli  Trustee
 Annette Kwiecinski  Trustee
 Felisha McEachern  Interim Library Director
@@ -22,12 +31,12 @@ Finance Notice 2020-21.
 Minutes
 Motion: made by Kevin Borsilli, seconded by Joan George to approve the March 10, 2021
 Board Meeting Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Annette
-Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber
+Kwiccinski, Maria Nowak, Sam Rizzo and Frank Weber
 Motion: made by Joan George, seconded by Kevin Borsilli, to approve the March 10, 2021
 Executive Session Board Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George,
 Annette Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber
 Motion: made by Joan George, seconded by Kevin Borsilli, to approve the February 25, 2021
-Special Board Minutes. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George, Sam Rizzo
+Special Board Minutes. Vote Yes: Kevin Borsili, Barbara Cannon, Joan George, Sam Rizzo
 and Frank Weber. Abstain: Annette Kwiecinski and Maria Nowak
 Personnel
 Motion: made by Frank Weber, seconded by Kevin Borsilli, to approve the resignation of
@@ -37,6 +46,14 @@ Frank Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d22cb05b-44c2-4fcb-af97-6e65d98470d0/04_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Frank Weber, seconded by Kevin Borsilli, to approve the resignation of
+Library Assistant (Circulation) Robin Hurst effective March 22, 2021. Vote Yes: Kevin Borsilli,
+Barbara Cannon, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber
+Motion: made by Joan George, seconded by Frank Weber, to approve the retirement of Library
+Assistant (Adult/Youth Services) Marilyn Lubin effective May 1, 2021. Vote Yes: Kevin
+Borsilli, Barbara Cannon, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and
+Frank Weber. The Board thanked Mrs. Lubin for her years of service.
+Finance
 Motion: made by Frank Weber, seconded by Joan George, to approve the April 14, 2021 bill
 listing in the amount of $184,937.85. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George,
 Annette Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber
@@ -63,7 +80,13 @@ Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d22cb05b-44c2-4fcb-af97-6e65d98470d0/04_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-called sermore. Ms. McLacher stated this would help simplity the passport appointment
+Director Search
+Mrs. Cannon reported Mrs. Nowak and Mr. Borsilli volunteered to be on the Director's Search
+committee.
+Directors Report
+Calendaring Products
+Ms. McEachern informed the Board she is looking into a calendaring product for Passports
+called Setmore. Ms. McEachern stated this would help simplify the passport appointment
 process.
 HVAC Training
 Ms. McEachern stated she is making arrangements for a training session with Automatic
@@ -93,6 +116,12 @@ accommodated the times and days they request for appointments. She said patrons 
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d22cb05b-44c2-4fcb-af97-6e65d98470d0/04_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+their desire to be able to browse without appointment times and are asking if the Library has any
+scheduled in-house programs for children. Mrs. Cannon mentioned that some libraries have
+opened up to browsing without appointments and there are no issues with overcrowding.
+Committee Reports
+Buildings & Grounds
+No report.
 Finance
 Mr. Weber mentioned that the previous Director submitted a draft of the 2021 Budget on
 December 22, 2020 and that it had not been reviewed item by item. Mr. Weber recommended
@@ -121,6 +150,13 @@ held outside.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d22cb05b-44c2-4fcb-af97-6e65d98470d0/04_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Executive Session
+Motion: made by Joan George, seconded by Frank Weber, to go into Executive Session at 7:35
+p.m. to discuss matters of personnel. Vote Yes: Kevin Borsilli, Barbara Cannon, Joan George,
+Annette Kwiecinski, Maria Nowak, Sam Rizzo and Frank Weber
+The Board came out of executive session at 8:21 p.m. The following action was taken:
+Motion: made by Kevin Borsilli, seconded by Joan George to approve the recall of Library
+Assistants Diane Gunia and Christopher Fales effective April 20, 2021. Vote Yes: Kevin
 Borsilli, Barbara Cannon, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo and
 Frank Weber
 Board Comments
@@ -152,4 +188,9 @@ All in favor
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d22cb05b-44c2-4fcb-af97-6e65d98470d0/04_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
-*(blank page)*
+Respectfully sybmitted,
+Annette Kwiecinski, Trustee
+Library Board of Trustees
+Date Approved: May 12, 2021
+Transcribed from tape by Irene Maag and Linda Reynolds
+Reviewed by: Felisha McEachern and Annette Kwiecinski

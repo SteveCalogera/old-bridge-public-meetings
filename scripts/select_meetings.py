@@ -72,6 +72,15 @@ def main():
     if not rows:
         sys.exit(f"could not list the playlist (no internet?): {out.stderr.strip()[-300:]}")
 
+    # Videos whose title has no date (mostly 2020-2022 Zoom meetings) get their meeting date and a
+    # library title from config/video-dates.tsv; "skip" there drops a second upload of one meeting.
+    dated = {}
+    if VIDEO_DATES.exists():
+        for line in VIDEO_DATES.read_text(encoding="utf-8").splitlines():
+            p = line.split("\t")
+            if len(p) >= 4 and not line.startswith("#"):
+                dated[p[0]] = (p[1], p[3])
+
     # The township sometimes forgets to add a meeting to the board's playlist, so also look at
     # every upload and live stream on the channel. A title already in the playlist is skipped:
     # the channel can hold extra pieces of a stream that the playlist has as one video.
@@ -85,20 +94,14 @@ def main():
             if l.count("\t") != 2:
                 continue
             vid, title, dur = l.split("\t")
-            if base_title(title) in in_playlist or not re.search(board["title_match"], title, re.I):
+            # a video dated by hand for this board always counts, whatever its title says
+            if dated.get(vid, ("", ""))[0] != key and (
+                    base_title(title) in in_playlist or not re.search(board["title_match"], title, re.I)):
                 continue
             extra[vid] = [vid, title, dur]
     not_in_playlist = [t for _, t, _ in extra.values()]
     rows += list(extra.values())
 
-    # Videos whose title has no date (mostly 2020-2022 Zoom meetings) get their meeting date and a
-    # library title from config/video-dates.tsv; "skip" there drops a second upload of one meeting.
-    dated = {}
-    if VIDEO_DATES.exists():
-        for line in VIDEO_DATES.read_text(encoding="utf-8").splitlines():
-            p = line.split("\t")
-            if len(p) >= 4 and not line.startswith("#"):
-                dated[p[0]] = (p[1], p[3])
     rows = [[vid, dated[vid][1] if vid in dated else title, dur]
             for vid, title, dur in rows if dated.get(vid, ("", ""))[0] != "skip"]
 

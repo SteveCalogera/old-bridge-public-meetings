@@ -23,6 +23,7 @@ has been posted in public places. Next open public meeting of the Council will b
 Roll call by Clerk Hutchinson showed the following answering present:
 Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Dr. Greenberg-Belli, and
 Council President Sohor
+Absent: None
 Mayor Walker stated that Thomas Montagna began his law enforcement career in 1993 in
 Spotswood where he received the Meritorious Service Medal, Life Saving Award, and Gallantry Star. He
 took his Oath of Office with Old Bridge Police Department on July 1, 1999. He moved to the Detective
@@ -146,10 +147,10 @@ PARKS AND RECREATION CAMP ROBIN SUMMER CAMP TRIPS BUS SERVICE
 WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #2024-41 as the
 Old Bridge Parks and Recreation, Full Day Camp Robin Summer Camp trips bus service; and
 WHEREAS, four (4) bids were received and opened on February 29, 2024, from:
-Irving Raphael Inc.
-George Dapper Inc.
-Coach USA Suburban Trails
-$38,390.00; and
+Irving Raphael Inc.  $11,505.00
+George Dapper Inc.  $13,494.00
+Coach USA Suburban Trails  $23,952.00
+Panorama Tours, Inc.  $38,390.00; and
 WHEREAS, the complete breakdown of cost for the services to be provided by Irving Raphael Inc.
 Camp Robin Summer Camp  $11,505.00; and
 WHEREAS, the Township Council wishes to award the contract for the Old Bridge Parks and
@@ -181,8 +182,8 @@ WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #
 Old Bridge Parks and Recreation, Full Day Summer Recess trips bus service; and
 WHEREAS, four (4) bids were received and opened on February 29, 2024, from:
 Irving Raphael Inc.
-George Dapper Inc.
-Coach USA Suburban Trails
+George Dapper Inc.  No Bid
+Coach USA Suburban Trails  $68,322.00
 Panorama Tours, Inc  $110,565.00; and
 WHEREAS, the complete breakdown of cost for the services to be provided by Irving Raphael Inc.
 is as follows:
@@ -398,6 +399,7 @@ Enterprise Licensing for Spatial Data Logic; part #NPN-SPATI-ENTER-A, under quot
 3/1/24 valid until 3/29/2024, for the Township of Old Bridge IT department; and
 WHEREAS, the Township of Old Bridge wishes to purchase Enterprise Licensing for Spatial Data
 Logic (SDL) Under #CK04-Bergen New Jersey Cooperative Purchasing Alliance Subcontract #22-24 in the
+amount of $46,920.00; and
 WHEREAS, the Township of Old Bridge wishes to purchase from Software House International
 with principal place of business located at 300 Davidson Avenue, Somerset, New Jersey 08873, under
 State Contract #CK04-Bergen New Jersey Cooperative Purchasing Alliance Subcontract #22-24 for
@@ -462,7 +464,9 @@ awarded to Fischer Contracting, Inc.; and
 WHEREAS, the Township Engineering Office solicited proposals for inspection services for the
 2023 Throckmorton Lane Phase | & II Resurfacing project and three (3) engineering firms submitted
 proposals on or before March 8, 2024:
-CME Associates
+CME Associates  $32,384.00
+$36,760.00
+$72,400.00
 WHEREAS, CME Associates located at 1460 Route 9 South, Howell, New Jersey 07731, is a
 licensed New Jersey engineering firm which is recognized as capable and available to undertake such
 WHEREAS, the Township Council wishes to authorize a contract with CME Associates for purposes
@@ -569,8 +573,9 @@ CURRENT BUDGET
 Salary & Wages  $1,834,500.00
 Other Expenses  7,067,442.00
 ARENA UTILITY BUDGET
-Salary & Wages
-Other Expenses
+Salary & Wages  25,000.00
+Other Expenses  10,000.00
+Social Security  1,000.00
 $8,937,942,00
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 24-106
@@ -584,6 +589,7 @@ WHEREAS, the following Performance Guarantee was posted for certain site improve
 projects:
 Performance Bond  $150,498.00 (Bond No. HICNE-10-181-0730)
 CASH SURETY  $ 16,722.00
+Total  $167,220.00
 WHEREAS, Nicole Shapiro, PC, Township Engineer issued a Memorandum dated January 3,
 2024, confirming that all off-site bonded improvements have been completed and recommended that
 release of the performance guarantee subject to payment of all outstanding escrow fees and posting of the
@@ -774,6 +780,7 @@ On motion by Council Person seconded by Council Person Greenberg-Belli to approv
 resolution to enter into Executive Session at 8:40 pm.
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy,
 Paskitti, and Council President Sohor
+Abstentions: None
 Absent from Dias: None
 OPEN PUBLIC MEETING LAW
 RESOLUTION NO. 24-91

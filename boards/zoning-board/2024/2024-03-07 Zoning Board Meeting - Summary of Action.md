@@ -7,15 +7,22 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/08836983-2187-47a3-bb6b-6258899beaff/2024-03-07_Zoning_Board_Summary_of_Action.pdf?disposition=inline#page=1) (text recognition)
 
+OF  OLD
+Planning Department  TOWNSHIP  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  REST SPY COURTE  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Summary of Action for March 07, 2024, 7:30PM
 SALUTE TO FLAG
-II.  ROLL CALL
-I.  MINUTES
-Minutes of February 01, 2024, Meeting.  MEMORIALIZED
+IL.  ROLL CALL
+MINUTES
+Minutes of February 01, 2024, Meeting..  MEMORIALIZED
 IV.  RESOLUTIONS
-#60-2022Z Abilio and Elizabeth Teixeira ("D" Variance) AMENDED.  . MEMORIALIZED
-V.  APPLICATIONS
+#60-2022Z Abilio and Elizabeth Teixeira ("D" Variance) AMENDED..  .. MEMORIALIZED
+V. APPLICATIONS
 #50-2021Z  OBNJ LLC  Major Preliminary and Final Site Plan with "C"
 Zone: Economic Development Opportunity  and "D" Variances
 (EDO-1)  Certified Complete: 06/13/2022
@@ -39,7 +46,15 @@ March 07, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/08836983-2187-47a3-bb6b-6258899beaff/2024-03-07_Zoning_Board_Summary_of_Action.pdf?disposition=inline#page=2) (text recognition)
 
-#50-2023Z  All American Ford  Major Preliminary and Final Site Plan with a
+#69-20232  Candido Carrasco  Design Waiver
+Zone: Zone (R-6)  Certified Complete: 11/13/2023
+Block: 15584 Lot: 600  Expiration Date: 03/12/2024
+214 Cindy Street  APPROVED
+Extended Driveway
+The Applicant seeks to legitimize a 12.5'x 24' driveway expansion that was previously done without
+Zoning approval. The driveway was installed O' from the side yard property line where 5' minimum is
+required.
+#50-20232  All American Ford  Major Preliminary and Final Site Plan with a
 Zone: Economic Development Opportunity  "D" Variance
 (EDO-3)  Certified Complete: 11/17/2023
 Block: 16000 Lots: 4, 6.11 & 15.11  Expiration Date: 03/16/2024

@@ -7,13 +7,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/defa9d52-b130-478c-a288-b6f2201d80fd/2024-08-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+DE OLD
+Planning Department  TOWNSHIP  Veena Sawant, AICP, PP
+Department of Community  BRIDGE  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning Dept@oldbridge.com
+Old Bridge, NJ 08857  HES LEY COURTE  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for August 01, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
 SALUTE TO FLAG
-II.  ROLL CALL
+HI.  ROLL CALL
 Board Members Present:
 Doreen Chevalier  Louis Izzo  Leon Scogno Benjamin Stoner
 Michael Victoria, Alt. 1 James Sullivan
@@ -24,8 +31,8 @@ Jeff Cheney, Esquire
 Veena Sawant, Township Planner
 Bernard Tetreault, Traffic Consultant
 Maureen Porcelli, Board Vice Secretary
-II.  RESOLUTIONS
-#14-2024Z Lisa Lynch ("C" Variances) Revised ..  .. MEMORIALIZED
+III.  RESOLUTIONS
+#14-2024Z Lisa Lynch ("C" Variances) Revised .  .. MEMORIALIZED
 Motion to Memorialize:  Patricia Testaverde
 Second:  Rosanne Andrews
 Ayes:  James Sullivan, James Connor, Benjamin Stoner, Rosanne Andrews,
@@ -33,7 +40,7 @@ Patricia Testaverde
 Nays:  None
 Abstain:  None
 Absent:  Doreen Chevalier, Leon Scogno
-#15-2024Z Salvatore Trinceri ("C" Variance) ..  ..MEMORIALIZED
+#15-2024Z Salvatore Trinceri ("C" Variance) .  ..MEMORIALIZED
 Motion to Memorialize:  Patricia Testaverde
 Second:  Rosanne Andrews
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 1 of 4
@@ -41,13 +48,21 @@ August 01, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/defa9d52-b130-478c-a288-b6f2201d80fd/2024-08-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Ayes:  James Sullivan, James Connor, Benjamin Stoner, Rosanne Andrews,
 Patricia Testaverde
 Nays:  None
 Abstain:  None
 Absent:  Doreen Chevalier, Leon Scogno
-IV.  SWEARING IN OF PROFESSIONALS
+#16-2024Z Clyde Siriram ("C" Variances and Design Waiver) ...  ..MEMORIALIZED
+Motion to Memorialize:  Patricia Testaverde
+Rosanne Andrews
+James Sullivan, James Connor, Benjamin Stoner, Rosanne Andrews,
+Patricia Testaverde
+Abstain:  None
+Absent:  Doreen Chevalier, Leon Scogno
+IV. SWEARING IN OF PROFESSIONALS
 V.  APPLICATIONS
-#44-20232  MCB Landscaping  Bifurcated "D" Variances
+#44-2023Z  MCB Landscaping  Bifurcated "D" Variances
 Zone: Low/Medium Density Residential  Certified Complete: 11/29/2023
 (R-20)  Expiration Date: 08/01/2024
 Block: 11257 Lot: 4  DENIED*
@@ -66,7 +81,7 @@ County Road, should the applicant be successful in obtaining the use variance th
 plan and have to go to the County to get approval because the current driveway is a residential driveway and they will
 require a more substantial driveway connect to County Road 516 to accommodate the landscaping vehicles that will be
 coming on and off the property. Bernard Tetreault, Traffic Consultant for the Zoning Board stated that issues from his
-review memo from March 6" regarding site distances, truck circulation and concerns with right turns have not been
+review memo from March 6™ regarding site distances, truck circulation and concerns with right turns have not been
 addressed and need to be resolved. Mr. Rea stated that he would attempt to address some of Mr. Tetreault's concerns. Mr.
 Rah stated that 516 is a major county arterial and that there are other commercial uses along 516 that generate truck traffic
 from different land uses including school buses. Mr. Rea stated that the other concerns would be addressed with a site plan
@@ -83,6 +98,17 @@ August 01, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/defa9d52-b130-478c-a288-b6f2201d80fd/2024-08-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Route 516, Old Bridge, New Jersey, testified that that Applicant's proposed use involves several commercial vehicles which
+is too intense of a use for the residential area and questioned how the driveway could be widened without impeding on
+adjoining properties. Mr. Vernachio stated there has been a lack of communication between Applicant and neighbors. Upon
+cross-examination by Mr. Collins, Mr. Vernachio testified that Applicant has not stored equipment on the property since
+March consistent with the Township's Zoning Officer's order. Jonathan Kozlik was sworn in. Mr. Kozlik, residing at 4258
+Route 516, Old Bridge, New Jersey, asked about the number of employees on the site. Mr. Boyco confirmed a maximum
+of six employees would be reporting to the site. Mr. Kozlik stated that the proposed conditions are not viable as the
+Applicant's proposed use would create a constant flow of commercial vehicles operating on the property in addition those
+driveway movements noted by Mr. Rea. Mr. Kozlik stated that nearby residential properties are also long and narrow, thus,
+the property is not unique, meaning rezoning, not variance relief, would be appropriate. Upon cross-examination by Mr.
+Collins, Mr. Kozlik testified that he has complained to the Township several times concerning the conditions of the
 Applicant's property, but never spoke with Applicant directly. Mr. Kozlik further testified on cross-examination as to the
 existence of certain conditions in the rear of his own property. After no further comments or testimony, Applicant asked for
 a vote. The Board stated that the Applicant had failed to rectify the substantial concerns raised in the Planning and Traffic
@@ -121,10 +147,20 @@ August 01, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/defa9d52-b130-478c-a288-b6f2201d80fd/2024-08-01_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+VI.  GENERAL PUBLIC COMMENTS
+Mr. Robert Vernachio residing at 4252 Route 516, Old Bridge, NJ, directly next door to the property in question
+commented that this application is stated as a small business however there are four trucks, five plows, a bobcat,
+a chipper, a salt spreader as well as other equipment and garbage on the property. Mr., Vernachio stated
+concerns about the traffic being that 516 in only a 2-lane road. Mr. Vernachio also expressed concerns about
+widening or relocating the driveway of the property and its effects on his property. Mr. Jonathan Kozlik,
+residing at 4258 Route 516, Old Bridge, New Jersey, stated his concern about the traffic on 516 regarding this
+application. Mr. Kozlik stated that living next door he can say that it is not just 10 times per day, it is a constant
+flow of traffic with different commercial trucks coming in and out at different times of the day. Mr. Kozlik
 stated that he feels that granting this use variance will cause a domino effect and have other commercial
 businesses come in.
-VIL.  ADJOURNMENT
+VII. ADJOURNMENT
 Meeting adjourned with All-In-Favor vote
+ge
 Leon G. Scogno
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 4 of 4

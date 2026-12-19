@@ -57,6 +57,7 @@ d Term
 Ethical
 Term start  Board  Township
 Standards  5 Year  5/10/2022  12/31/2026  Teal Vaughn
+1/1/2022  Member  Council
 Board
 BE IT RESOLVED, by the Township Council of the Township of Old Bridge that the following be and are
 hereby made and the composition of the board is as follows:
@@ -92,9 +93,15 @@ Board  (U)
 
 May 10, 2022, Council Combined Meeting  Page 2 of 13
 Ethical
-Township
-Robert Novo
-Township  Teal Vaughn
+Term start  Board  Township
+Standards  5 Year  8/13/2021  12/31/2024  Robert Novo
+1/1/2021  Member  Council
+Board
+Ethical
+Term start  Board  Township
+Standards  5 Year  5/10/2022  12/31/2026  Teal Vaughn
+1/1/2022  Member  Council
+Board
 APPROVAL OF MINUTES
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Walker, with everyone
 present in favor and two abstentions on the January 20, 2022 minutes, the meeting minutes of January
@@ -147,6 +154,7 @@ and italicized in the Ordinance
 Roll Call Vote
 Ayes: Council Persons DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and Council
 President Sohor
+Nays:
 Abstentions: DeCaro, Desai
 Absent from Dias:
 OPEN TO THE PUBLIC
@@ -228,6 +236,7 @@ with everyone present in favor, the first reading/introduction of the below list
 was approved.
 Roll Call Vote
 Ayes: Council Person DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Walker and Council
+Nays:
 Abstentions:
 Public Hearing is scheduled for May 24, 2022
 
@@ -257,6 +266,7 @@ mprovement which the Township of Old Bridge may lawfully make as a general impro
 All ordinances or parts of ordinances which are inconsistent with the terms of this
 Ordinance be and the same are hereby repealed to the extent of their inconsistency.
 This Ordinance shall take effect immediately upon due passage and publication
+according to law.
 FIRST READING ORDINANCE
 On a motion by Council Person Walker, seconded by Council Person Murphy, with everyone
 present in favor, the first reading/introduction of the below listed Ordinance was approved.
@@ -332,6 +342,7 @@ Council President Sohor, Council President Sohor stated that it is important for
 for everyone must is allowed to be done on public property.
 Council Person DePalma, Council Person DePalma stated that he thinks it would favorable to set the
 parameters for hunting on public property.
+CONSENT AGENDA
 On a motion by Council Person Walker, seconded by Council Person Dr. Greenberg-Belli, the
 consent agenda was brought forward for consideration.
 Council President Sohor asked for a roll call for separation items from the Consent Agenda
@@ -341,6 +352,7 @@ be taken to adopt those resolution.
 Roll Call Vote on the balanced of the consent agenda with removal of item #C-10 and #C-3
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Walker and
 Council President Sohor
+Nays: Desai
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-121
 RESOLUTION APPROVING CHANGE ORDER #2 (FINAL) AND AMENDMENT CIVIC CENTER
@@ -449,6 +461,7 @@ construction staging will maintain two-way vehicular and pedestrian access on th
 Lake Lefferts during the construction phase with minimal temporary detours as possible for safety and operation;
 WHEREAS, the County of Middlesex and the County of Monmouth is desirous of completing the LCD
 Bridge Study Phase and proceeding to the Local Preliminary Engineering Phase (LPE) and then Final Design
+(FD) Phase; and
 WHEREAS, to qualify to receive federal funding for the LPE Phase and the FD Phase, a resolution of
 support of the project is necessary from Old Bridge Township, Matawan Borough and Aberdeen Township and
 be included in the LCD Bridge Study project documentation.
@@ -598,7 +611,8 @@ Department in an amount not to exceed $79,946.98 (Capital) pursuant to the March
 by Software House International through the New Jersey, State approved Contract #19-TELE-00656
 The award of the contract is contingent upon the issuance of a Certification of Availability of Funds #2908
 certifying the existence of a sufficient appropriation to fund the said contract.
-3.
+3.  The Mayor and Township Clerk or other appropriate Township official are hereby authorized to sign the
+contract documents necessary to effectuate the award of this contract. The Township Attorney shall review any
 and all contractual documents prepared in furtherance of this award
 This Resolution is conditioned upon the following:
 To the extent required, execution of a contract approved by the Director of Law which is signed by the
@@ -610,6 +624,7 @@ No contract shall be considered awarded unless, and until, the above requirement
 
 May 10, 2022, Council Combined Meeting  Page 9 of 13
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 22-128
 RESOLUTION AUTHORIZING THE TAX COLLECTOR TO LIEN CERTAIN PROPERTIES FOR PROPERTY
 MAINTENANCE ABATEMENT CHARGES PURSUANT TO CHAPTER 366, PROPERTY MAINTENANCE
 OF THE CODE OF THE TOWNSHIP OF OLD BRIDGE
@@ -658,8 +673,11 @@ officials but upon the entire community to take action to prevent such abuses in
 WHEREAS, the Old Bride Township Council has applied for DMHAS Youth Leadership funding
 through the Governor's Council on Alcoholism and Drug Abuse through the County of Middlesex.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of Old Bridge, County of
+Middlesex, State of New Jersey hereby recognizes the following:
 1. The Old Bridge Township Council does hereby authorize submission of an application for
 DMHAS Grant funding for the Old Bridge Municipal Alliance for Year One Grant Term 7/1/22
+- 3/14/23 in the amount of:
+DMHAS Grant Funding
 The Old Bridge Township Council acknowledges the terms and conditionsfor administering
 the Municipal Alliance grant, including the administrative compliance and audit
 ITEMS SEPERATED FROM THE CONSENT AGENDA
@@ -834,8 +852,10 @@ Township Administrator.
 REPORT OF THE ADMINISTRATOR
 On a motion by Council Person Murphy, seconded by Council Person Dr. Greenberg-Belli, with
 everyone present in favor, the report of the administrator was accepted
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker and
 Council President Sohor
+Nays:
 Abstentions:
 Absent from Dias:
 1. NJDOT FY2022 LOCAL FREIGHT IMPACT FUND

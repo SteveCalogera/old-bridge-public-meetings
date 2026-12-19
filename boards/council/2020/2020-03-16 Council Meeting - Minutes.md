@@ -534,6 +534,7 @@ Councilman Murphy thanked the Business Administrator and Mayor for doing such a
 good job. He restated the budget is roughly seventy four percent school and county tax and that
 without the new cost of recycling, there would have been no increase at all. He asked for a
 breakdown for next year to know where the Board of Education's money is going. He would like
+to see it in black and white.
 Business Administrator, Himanshu Shah explained that including the Fire Districts it
 comes to eighty one percent, leaving the township's portion nineteen percent. He further said that
 had we not had an increase in recycling matters, we would not have had any increase at all on
@@ -670,6 +671,7 @@ Mower; Automated External Defibrillators; Trailer Attentuator; Diesel Engine Sca
 Fluid Distribution System; Skid Steer Attachments;
 • Facilities Improvements
 Arena Cooling Tower Replacement (Arena Utility); Arena Roof Improvements (Arena
+Utility)
 • Master Pian
 Jake Brown Road Extension
 • Parks Improvements
@@ -1056,6 +1058,7 @@ this Ordinance to the extent of any inconsistency herewith. The resolution in th
 by the Local Finance Board showing full detail of the amended capital budget and capital program
 as approved by the Director, Division of Local Government Services, Department of Community
 Affairs, State of New Jersey is on file with the Deputy Township Clerk and is available for public
+inspection.
 The following additional matters are hereby determined, declared, recited and stated:
 The Improvement described in Section 3 of this Bond Ordinance is not a current expense,
 and is a capital improvement or property that the Township may lawfully make or acquire as
@@ -1086,6 +1089,7 @@ payment of the cost of said Improvement or to the payment or reduction of the au
 obligations of the Township authorized therefor by this Bond Ordinance. Any such funds received
 may, and all such funds so received which are not required for direct payment of the cost of said
 Improvement shall, be held and applied by the Township as funds applicable only to the payment
+of obligations of the Township authorized by this Bond Ordinance.
 The full faith and credit of the Township are hereby pledged to the punctual payment of
 the principal of and interest on the obligations authorized by this Bond Ordinance. The obligations
 shall be direct, unlimited obligations of the Township, and the Township shall be obligated to levy
@@ -1202,6 +1206,7 @@ The following additional matters are hereby determined, declared, recited and st
 The Improvement described in Section 3 of this Bond Ordinance is not a current expense,
 and is a capital improvement or property that the Township may lawfully make or acquire as
 general improvements, and no part of the cost thereof has been or shall be specially assessed on
+property specially benefited thereby.
 The period of usefulness of the Improvement, within the limitations of the Local Bond
 Law, taking into consideration the respective amounts of all obligations authorized for such
 purpose, according to the reasonable life thereof computed from the date of the Bonds authorized
@@ -1367,7 +1372,7 @@ homeowners' association) as having the responsibility for maintenance, the plan 
 include documentation of such person's a Homeowner Association s agreement to
 assume this responsibility, or of the developer's obligation to dedicate a stormwater
 management facility to such association under an applicable ordinance or regulation.
-If the person responsible for maintenance identified under Subsection L(2)(b) above
+(c)  If the person responsible for maintenance identified under Subsection L(2)(b) above
 is not a public agency, the The maintenance plan and any future revisions based on
 Subsection L(2)(f) below shall be recorded upon the deed of record for each property
 on which the maintenance described in the maintenance plan must be undertaken.
@@ -1491,7 +1496,14 @@ measured from the lot line to the right of way line to the one-
 hundred year flood line elevation. All stormwater management
 facilities shall have either direct access from or an access
 easement to a public road. Such facilities shall have a durable
+load bearing access driveway which shall be sufficient in
+design, in the sole judgement of the Township Engineer, to
+accommodate maintenance vehicles commonly utilized for
 basins.
+[e] The Township of Old Bridge shall, upon  request by the
+developer during the approval process of the residential
+developmental application, accept the responsibility of
+maintenance of any large project stormwater management
 facilities so long as the approving board accepts such
 maintenance responsibility on behalf of the Township of Old
 Bridge and the funding (by escrow) of initial maintenance
@@ -1530,6 +1542,7 @@ amount before the signing of the approved subdivision plats or
 site plan by the Township Engineer.
 (c) The aforesaid maintenance fee shall be set aside and reserved in
 an escrow fund dedicated solely to the maintenance of
+stormwater management facilities. Such funds shall not be used
 for maintenance of any lands or improvements other than
 stormwater management facilities.
 (d) Nothing herein shall reduce or eliminate the developer's
@@ -2092,11 +2105,11 @@ BB. Automotive gasoline stations and Retail gasoline stations with mini mart or
 convenience store are permitted in the EDO-1 and EDO-3 Zones, provided that the
 following conditions are met:
 (1)-(5) No change.
-Automotive gasoline stations and Retail gasoline stations with mini mart or
+(G)  Automotive gasoline stations and Retail gasoline stations with mini mart or
 convenience store open 24 hours a day.
 (a)  Any such structure shall not be located within 250ft of any residential
 property line or residential zone.
-Any such use shall not be located within 1,000 feet of another similar or
+(b)  Any such use shall not be located within 1,000 feet of another similar or
 same use.
 CC. Retail convenience with fueling services is permitted in the EDO-1 and EDO-3 Zone,
 provided that the following conditions are met:
@@ -2717,6 +2730,7 @@ $23 billion in federal funds each year based on the counts, so every count is vi
 state funding. Historically, some areas of the Township had low response rates. In order to
 boost the response rates within such areas, the Township will be taking additional measures
 for public outreach. All Census related information is posted on the Township's website and
+is located at www.oldbridge.com/Cenus.
 SECTION 20:
 3. OLD BRIDGE'S BIG SPRING FLING WEEK. The Township and Mayor's Office of
 Economic Development will launch the town-wide "BIG SPRING FLING WEEK" campaign
@@ -2734,6 +2748,7 @@ The keynote speaker will also go over vape prevention. The goal is to inform and
 community of the dangers and abuse of prescription drugs and any harmful substance. This
 is a very serious epidemic that we need to understand and feel comfortable talking about for
 the well-being of our loved ones. For information, please contact Karen Tortorici at ext.
+4022 or at kstortor@oldbridge.com.
 5. RECYCLING RIGHT - As a reminder to Township residents, State of New Jersey
 is strictly enforcing recycling  regulations. Recyclables in plastic bags
 are NOT acceptable. No plastic bags of any kind or any color can be used at the curb or they
@@ -3012,6 +3027,7 @@ AYES:  Councilmembers Cahill, Greenberg-Belli, Merwin, Murphy, Paskitti
 Razzoli, Walker, President Sohor
 NAYS:  None
 ABSENT:  Councilwoman Brown
+May K. John
 President Mary R, Sohor
 Some hund
 Stella Ward, Township Clerk

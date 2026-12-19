@@ -94,6 +94,7 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, the bill list in the amount of $15,407,677.11, was approved.
 Ayes: Council Persons Accettulli, DeCaro, Garcia, Paskitti, Council Vice President Dr. Greenberg-
 Belli, and Council President Sohor
+Nays: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-268
@@ -145,6 +146,8 @@ On a motion by Councilman Paskitti, seconded by Council Vice President Dr. Green
 with everyone present in favor, Ordinance No. 25-27 entitled Ordinance Amending Chapter 510 Of
 The Code Of The Township Of Old Bridge Entitled "Volunteer Incentives" By Amending Article I,
 "Volunteer Fire Companies, First Aid Squads And Auxiliary Police, §510-3 And §510-4", was
+approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, Garcia, Paskitti, Council Vice President Dr. Greenberg-
 Belli, and Council President Sohor
 Nays: None
@@ -224,8 +227,11 @@ least two thirds (2/3) of all the members of the council vote in favor of such r
 CONSENT AGENDA
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 the full consent agenda with no items for separation, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, Garcia, Paskitti, Council Vice President Dr. Greenberg-
 Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-269
@@ -238,10 +244,11 @@ WHEREAS, bids were received and opened on October 16, 2025; and
 WHEREAS, the Township Council wishes to award the contract for the Princeton Road
 Resurfacing project within the Township of Old Bridge; and
 WHEREAS, ten (10) bids were received from the following bidders:
-$559,811.10
-$596,156.12
-Discover Construction LLC
-Fischer Contracting
+Meco Inc  $559,811.10
+Top Line Construction  $568,340.25
+P&A Construction Inc.  $596,156.12
+Discover Construction LLC  $599,876.40
+Fischer Contracting  $655,501.82
 6.  Kyle Conti Construction  $663,366.00
 7.  Blackrock Enterprises, LLC  $688,866.05
 8.  S Brothers, Inc.  $699,040.02
@@ -284,6 +291,7 @@ Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302
 or AA201 or otherwise complying with Affirmative Action employee
+information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-270
@@ -320,6 +328,7 @@ under the same price, terms and conditions of the original contract; and
 WHEREAS, the Township Council has further determined that the services of the contractor are
 being performed in an effective and efficient manner and therefore Council desires to grant a twelve (12)
 month extension of the contract to the Champion Contracting, under the same price, terms, and
+conditions.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, and State of New Jersey, as follows:
 1.  Champion Contracting having an address of 61 Old Amboy Road, Old Bridge, NJ 08857,
@@ -356,6 +365,7 @@ WHEREAS, the Township of Old Bridge has agreed to provide the Township of Monroe
 service at the rate of $18,000.00 per year ($1,500.00 per month) as an administrative fee and $20.00 per
 day Daily Boarding Fee, $20.00 Daily Boarding Fee (Quarantine), $50.00 per day Daily Boarding Fee
 (vicious/potentially dangerous dog) and transportation to Monroe's veterinarian at $35.00 per occurrence;
+and
 WHEREAS, the Township of Monroe is authorized to enter into this Shared Services Agreement
 with the Township of Old Bridge pursuant to the provisions of Uniform Shared Services and Consolidation
 Act, N.J.S.A. 40A:65-1 et seq; and

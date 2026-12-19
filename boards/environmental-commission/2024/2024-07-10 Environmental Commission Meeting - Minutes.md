@@ -29,8 +29,10 @@ Camela Spinelli was sworn in as a new member to the Environmental Commission.
 ADJOURNMENT
 On a motion by Commissioner Greenspan, seconded by Vice Chairperson Renna, with everyone
 present in favor, adjournment at 6:25 pm was approved.
+Roll Call:
 Ayes: Commissioners Azzarello, Chevalier, Simone, Spinelli, Greenspan, Vice Chairperson Renna
 and Chairperson D'Antuono
+Nays:
 Abstentions
 Mr. Glen D'Antuono, Chairperson
 Kathryn Hutchinson, Board Secretary

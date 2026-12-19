@@ -81,8 +81,7 @@ Ayes: Chevalier, Greenberg-Belli, Monchik, Mulvey, Pucciarelli, Simone, Sohor, V
 Weber and Chairperson Born
 Nays:
 Abstentions
-Caday Bon)
+Caday Bon
 Cathy Born, Chairperson
-mehrhollet hinsa
-Kathryn Hutchinson, Board Secrétary
+Kathryn Hutchinson, Board Secretary
 Open Space Committee Re-Organization Meeting Minutes, May 1, 2024  Page 2 of 2

@@ -154,12 +154,12 @@ Aliberti
 12/31/2022  Vincent Forrester
 12/31/2022  Nick Botte
 12/31/2022  Tony Tannucilli
-Frank Santora
-Denis Kildruff
-Thomas
+12/31/2022  Frank Santora
+12/31/2022  Denis Kildruff
+12/31/2021  Thomas
 Colaiacovo, Jr.
-John Metzger
-Louane Raymond
+12/31/2021  John Metzger
+12/31/2021  Louane Raymond
 H  nte
 Nanette Gallagher
 1/1/2021  12/31/2021  Mary Sohor
@@ -469,6 +469,7 @@ A stormwater management measure that manages stormwater close to its source by:
 1. Treating stormwater runoff through infiltration into subsoil;
 2.  Treating stormwater runoff through filtration by vegetation or soil; or
 3.  Storing stormwater runoff for reuse.
+"HUC 14" or "HYDROLOGIC UNIT CODE 14"
 An area within which water drains to a particular receiving surface water body, also known as
 a subwatershed, which is identified by a 14-digit hydrologic unit boundary designation,
 delineated within New Jersey by the United States Geological Survey.
@@ -746,7 +747,7 @@ Stormwater BMP Manual, the Department shall publish in the New Jersey Registers 
 of administrative change revising the applicable table. The most current version of the BMP
 Manual can be found on the Department's website at:
 https://njstormwater.org/bmp manual2.htm.
-Where the BMP tables in the NJ Stormwater Management Rule are different due to updates
+(G)  Where the BMP tables in the NJ Stormwater Management Rule are different due to updates
 or amendments with the tables in this ordinance the BMP Tables in the Stormwater
 management rule at N.J.A.C. 7:8-5.2(f) shall take precedence.
 Table 1
@@ -875,6 +876,7 @@ measure itself.
 site conditions, including, but not limited to, environmentally critical areas; wetlands;
 flood-prone areas; slopes; depth to seasonal high water table; soil type, permeability, and
 texture; drainage area and drainage patterns; and the presence of solution-prone
+carbonate rocks (limestone);
 (b) Stormwater management measures shall be designed to minimize maintenance,
 facilitate maintenance and repairs, and ensure proper functioning. Trash racks
 shall be installed at the intake to the outlet structure, as appropriate, and shall have
@@ -1030,6 +1032,7 @@ discharge to groundwater. Source materials include, but are not limited to, raw
 materials; intermediate products; final products; waste materials; by-products;
 industrial machinery and fuels, and lubricants, solvents, and detergents that are
 related to process, manufacturing, or other industrial activities that are exposed
+to stormwater.
 [d] The design engineer shall assess the hydraulie impact on the groundwater table and design
 the site so as to avoid adverse hydraulic impacts. Potential adverse hydraulic impacts
 include, but are not limited to, exacerbating a naturally or seasonally high water table so as
@@ -1404,7 +1407,7 @@ potential shall be used for the computations. In addition, there is the presumpt
 site is in good hydrologic condition (if the land use type is pasture, lawn, or park), with
 good cover (if the land use type is woods), or with good hydrologic condition and
 conservation treatment (if the land use type is cultivation).
-Council Combined Meeting  February 9, 2021
+Council Combined Meeting  February 9, 2021  Page 21 of 45
 
 ## [Page 22](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/444c6def-4dd5-4653-93bb-99eaf819e305/Minutes_February_9__2021.pdf?disposition=inline#page=22) (text recognition)
 
@@ -1475,6 +1478,7 @@ R = Hydraulie radius in feet (R = A/P, where P is equal to the Wetted Perimeter)
 (4) Velocities in open channels at design flow shall not be less than 0.5 foot per second and not greater than
 that velocity which will begin to cause erosion or scouring of the channel. In no case shall the longitudinal
 slope of an open channel be less than 1%. The following are the maximum allowable velocities for various
+soils:
 February 9, 2021  Page 22 of 45
 Council Combined Meeting
 
@@ -1529,6 +1533,8 @@ Township Engineer:
 Pipe Size Manhole Spacing
 finches) (feet)
 15 or less 500
+18 to 36 600
+42 to 60 700
 60+  700+
 (13) All manholes or inlets shall be precast concrete or concrete block coated with two coats of portland
 cement mortar.
@@ -1563,6 +1569,9 @@ http://www.nj.gov/dep/stormwater/bmp manual2.htm.
 (a) Guidelines for stormwater management measures are contained in the New Jersey
 Stormwater Best Management Practices Manual, as amended and supplemented.
 Information is provided on stormwater management measures such as, bioretention
+systems, constructed stormwater wetlands, dry wells, extended detention basins,
+infiltration structures, manufactured treatment devices, pervious paving, sand filters,
+vegetative filter strips, and wet ponds but not limited to, those listed in $250-78D
 Tables 1, 2, and 3.
 (b) The New Jersey Department of Environmental Protection Stormwater Management
 Facilities Maintenance Manual, as amended. Additional maintenance guidance is
@@ -1675,6 +1684,7 @@ emergencies and maintenance.
 [2] The overflow grate spacing shall be no less than two inches across the smallest
 [3] The overflow grate shall be constructed and installed to be rigid, durable, and
 corrosion-resistant, and shall be designed to withstand a perpendicular live loading
+of 300 pounds per square foot.
 (c) For purposes the purposes of this subsection, "escape provisions" means the permanent
 installation of ladders, steps, rungs, or other features that provide easily accessible means
 of egress from stormwater management basins. Stormwater management BMPs shall
@@ -1878,8 +1888,10 @@ may extend the time allowed for effecting maintenance and repair for good cause.
 responsible person fails or refuses to perform such maintenance and repair, the
 municipality or County may immediately proceed to do so and shall bill the cost thereof
 to the responsible person. Nonpayment of such bill may result in a lien on the
+property.
 (3) Nothing in this section shall preclude the municipality in which the major development is located
 from requiring the posting of a performance or maintenance guarantee in accordance with N.J.S.A
+40:55D-53.
 (4) Stormwater management facility maintenance (SWMI) BMPs responsibilities. The following shall apply
 to allocate responsibility for stormwater management facilities BMPs:
 (a) A stormwater management facility required for a commercial or industrial development.
@@ -2020,6 +2032,7 @@ No change.
 O.M. Water facilities-
 No change.
 P.N. Sewerage facilities.
+No change.
 Q. O. Utilities location:
 No change.
 R.P. Easements:
@@ -2100,11 +2113,12 @@ Estimated Cost and  Maximum
 including Section 20  Amount of Bonds Average Period
 Purpose  Cost  or Notes  of Usefulness
 (1)  Various  Courtroom  $500,000  $475,000  15 years
-the
+improvements  the
+Administration  Building,
 including but not limited to
 upgrades to the HVAC Systems,
 courtroom seating and
-installation of
+installation of  clear  plastic
 partitions, including all work and
 materials necessary therefor and
 incidental thereto, all as shown on
@@ -2174,7 +2188,7 @@ Council Combined Meeting  February 9, 2021  Page 32 of 45
 
 ## [Page 33](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/444c6def-4dd5-4653-93bb-99eaf819e305/Minutes_February_9__2021.pdf?disposition=inline#page=33) (text recognition)
 
-An aggregate amount not exceeding $50,000 for items of expense listed in and permitted under Section
+(d)  An aggregate amount not exceeding $50,000 for items of expense listed in and permitted under Section
 20 of the Local Bond Law is included in the estimated cost of the Improvements, as indicated herein.
 SECTION 7:
 Any funds or grant monies received for the purpose described in Section 3 of this Ordinance shall be used
@@ -2297,6 +2311,7 @@ taxpayers. The Board of Ed is not a bank that should be holding unappropriated t
 certainly go unused this school year. Give it back to the people, most of who desperately need it to survive right
 nOW.
 Thank you very much.
+Izabela Porowski -
 To whom this may concern,
 Of the council meeting held on February 9th 2021 I would like to address a Covid-19 reopening opinion. I'm a
 teenager who loves reading and owns a public library card to access books for free rather then purchasing. I find it
@@ -2511,6 +2526,7 @@ WHEREAS, the Township Council wishes to award the contract for trash hauling for
 Republic Services of New Jersey, LLC as it submitted the lowest responsible bid for a three-year term for a not to exceed
 amount of $48,000.00, subject to annual budget appropriation.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County of
+Middlesex, State of New Jersey, as follows:
 1. Republic Services of New Jersey, LLC having principal offices located at 5 Industrial Drive, New Brunswick,
 New Jersey 08901 is hereby awarded a three year contract in the amount not to exceed $20,160.00 per year for
 trash hauling for Township facilities and for dumpsters and roll off at the rate of 10 cubic yard/$525.00 per pick
@@ -2567,6 +2583,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey, as follows:
 1. The Township Council of Old Bridge Township hereby approves of a contract with Brown & Brown
 Metro, LLC as health insurance consultant for Old Bridge Township for the year ending December 31,
+2021.
 2. The Mayor and Township Clerk are authorized to execute a contract with Brown & Brown Metro, LLC
 having an address at 56 Livingston Avenue, Roseland, New Jersey in an amount not to exceed $34,000.00
 (Fixed Rate) and in accordance with its proposal, as amended, a copy of which is on file with the office of
@@ -2877,7 +2894,7 @@ Council Combined Meeting  February 9, 2021  Page 44 of 45
 ## [Page 45](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/444c6def-4dd5-4653-93bb-99eaf819e305/Minutes_February_9__2021.pdf?disposition=inline#page=45) (text recognition)
 
 COUNCILMEMBER COMMENTS
-Spoke about the Mayor's proclamation. She felt that words do not do enough, and that
+Ms. Brown  Spoke about the Mayor's proclamation. She felt that words do not do enough, and that
 actions need to reflect better treatment of equality.
 Mr. DePalma  Thanked Superintendent Kyle Harris and his Roads crew for their efforts with snow
 removal.

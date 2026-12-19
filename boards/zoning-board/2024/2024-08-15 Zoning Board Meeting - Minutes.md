@@ -7,15 +7,22 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/272b38bb-bd25-4377-a851-6a45a6615ef4/2024-08-15_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OLS
+Planning Department  TOWESHIP OF  Veena Sawant, AICP, PP
+Department of Community  BRIDGE  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for August 15, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
 SALUTE TO FLAG
-II.  ROLL CALL
+HI.  ROLL CALL
 Board Members Present:
-Rosanne Andrews  Doreen Chevalier  Louis Izzo  Benjamin Stoner  James Sullivan
+Rosanne Andrews  Doreen Chevalier  Louis Izzo Benjamin Stoner James Sullivan
 Board Members Absent:
 Leon Scogno  Patricia Testaverde Michael Victoria (Alt.#1) Devinder Singh (Alt.#2)
 Professionals Present:
@@ -23,7 +30,7 @@ Jeff Cheney, Esquire
 Daniel Holihan, Township Zoning Officer
 Maureen Porcelli, Board Vice Secretary
 II.  MINUTES
-Minutes of July 18, 2024, Meeting..  . MEMORIALIZED
+Minutes of July 18, 2024, Meeting..........  ............... MEMORIALIZED
 Motion to Memorialize:  Doreen Chevalier
 Second:  Benjamin Stoner
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Benjamin Stoner,
@@ -32,7 +39,7 @@ Nays:  None
 Abstain:  None
 Absent:  Leon Scogno, Patricia Testaverde, Michael Victoria, Devinder Singh
 IV.  RESOLUTIONS
-#44-2023Z MCB Landscaping (Bifurcated "D" Variance) Resolution of Denial.....MEMORIALIZED
+#44-2023Z MCB Landscaping (Bifurcated "D" Variance) Resolution of Denial......MEMORIALIZED
 Motion to Memorialize:  Doreen Chevalier
 Second:  Rosanne Andrews
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 1 of 3
@@ -40,7 +47,14 @@ August 15, 2024, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/272b38bb-bd25-4377-a851-6a45a6615ef4/2024-08-15_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-11740404  Dal bara a moonson-amer  variance
+Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Benjamin Stoner,
+James Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Leon Scogno, Patricia Testaverde, Michael Victoria, Devinder Singh
+IV.  SWEARING IN OF PROFESSIONALS
+APPLICATIONS
+#79-2023Z  Barbara A. Robinson-Ramirez  "C" Variance
 Zone: Low/Medium Density Residential  Certified Complete: 12/19/2023
 (R-20)  Expiration Date: 07/31/2024
 Block: 12283 Lot: 85  ADJOURNED*
@@ -72,7 +86,7 @@ Zone: Medium/ High Density Residential  Certified Complete: 05/13/2024
 Block: 18009 Lot: 39  APPROVED*
 63 Piersoll Road, Old Bridge
 2nd Driveway
-The Applicant proposes to legitimize a 16'x38'-7" 2nd driveway.
+The Applicant proposes to legitimize a 16'×38'-7" 2nd driveway.
 The application was heard and approved.
 Motion to Approve:  Louis Izzo
 Second:  Rosanne Andrews
@@ -82,6 +96,16 @@ August 15, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/272b38bb-bd25-4377-a851-6a45a6615ef4/2024-08-15_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+James Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Leon Scogno, Patricia Testaverde, Michael Victoria, Devinder Singh
+#25-20242  Santino Barone  Design Waiver
+Zone: Medium/High Density Residential  Certified Complete: 06/03/2024
+(R-6)  Expiration Date: 10/01/2024
+Block: 216 Lot: 8  APPROVED*
+19 Boulevard East, Keyport
+Driveway/Walkway
 The Applicant proposes an 8.5'x25' driveway expansion to an existing 11'x25' driveway.
 The Applicant proposes to build a 5' x 26' enlarged front yard covered porch. The covered porch is
 proposed 20' from the front yard property line where 25' is required.
@@ -93,7 +117,7 @@ James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Leon Scogno, Patricia Testaverde, Michael Victoria, Devinder Singh
-VII.  GENERAL PUBLIC COMMENTS
+VIL.  GENERAL PUBLIC COMMENTS
 There were no public comments
 VIII. ADJOURNMENT
 Meeting adjourned with All-In-Favor vote

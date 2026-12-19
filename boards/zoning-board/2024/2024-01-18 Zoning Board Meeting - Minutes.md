@@ -7,13 +7,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/30c84b1d-8cca-4adf-a58d-a68d08c8917f/2024-01-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF  OLD
+Planning Department  WNSHIP  BRID  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for January 18, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
 SALUTE TO FLAG
-HI.  ROLL CALL
+II.  ROLL CALL
 Board Members Present:
 Rosanne Andrews  Doreen Chevalier  Louis Izzo, Alternate #1  Leon Scogno
 Benjamin Stoner  Patricia Testaverde  James Sullivan
@@ -25,10 +32,10 @@ Daniel Holihan, Zoning Officer III & Planning Board Vice-Secretary
 Maureen Porcelli, Zoning Board Vice-Secretary
 II.  SWEARING IN:
 Mr. Cheney swore in the following members that were appointed by the Old Bridge Township Council.
-Board Member  Louis Izzo ..  SWORN
-Alternate #2  Devinder Singh ......  .. SWORN
+Board Member  Louis Izzo ...  ....... SWORN
+Alternate #2  Devinder Singh.  SWORN
 IV.  RESOLUTIONS
-#60-2022Z Abilio & Elizabeth Teixeira ("D" Variance) ..  ..MEMORIALIZED
+#60-2022Z Abilio & Elizabeth Teixeira ("D" Variance) .  MEMORIALIZED
 Motion to Memorialize:  Patricia Testaverde
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno
@@ -41,17 +48,26 @@ January 18, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/30c84b1d-8cca-4adf-a58d-a68d08c8917f/2024-01-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-Minutes of January 4, 2024 Meeting .  .. ADOPTED
+V.  MINUTES
+Minutes of December 7, 2023 Meeting ....  ...ADOPTED
+Motion to Adopt:  Rosanne Andrews
+Second:  Leon Scogno
+Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno
+Benjamin Stoner, Patricia Testaverde, James Sullivan
+Nays:
+Abstain:  None
+Absent:  Michael Victoria
+Minutes of January 4, 2024 Meeting  ................................ ADOPTED
 Motion to Adopt:  Doreen Chevalier
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno
 Benjamin Stoner, Patricia Testaverde, James Sullivan
-Nays:
-Abstain:
+Nays:  None
+Abstain:  None
 Absent:  Michael Victoria
 VI.  APPLICATIONS
 #58-2023Z  Ralph Edwards  "C" Variances
-Zone: (R-6)  Certified Complete: 09/20/2023
+Lone: (R-6)  Certified Complete: 09/20/2023
 Block: 4000.16 Lot: 40  Expiration Date: 01/18/2024
 15 Jupiter Court  APPORVED*
 Patio and Firepit
@@ -64,11 +80,11 @@ stated the permits for the pavers and the pool were obtained. Mr. Holihan stated
 and the variance is for the minimum landscape ratio is at 33 percent where 55 percent is required and for
 the setback of .7 ft and 3 ft is required. Mr. Holihan asked about the garage. There was a garage that was
 installed sometime in 2015 and the garage did not have a permit and requires a variance relief because it is
-1 ft from property line where 10 ft is required. Mrs. Edwards stated the existing garage was extended. Mr.
+1 It from property line where 10 ft is required. Mrs. Edwards stated the existing garage was extended. Mr.
 Edwards stated the foundation was extended as well. Chairman Sullivan asked Mr. Cheney if this is the
 time for the applicant to seek that relief. Mr. Cheney stated that the applicant can make the garage a
 condition of approval or withdraw. The applicant needs to talk to the Zoning Officer. The garage was 10'
-× 12' and became 15' x 10'. There will be building permits necessary, and an inspection expected, and none
+× 12' and became 15' × 10'. There will be building permits necessary, and an inspection expected, and none
 have been filed for the garage. Mr. Cheney stated that the application can be conditionally approved. Mr.
 Holihan stated the applicant can request an additional variance for the garage setback. Ms. Testaverde
 asked about the water run-off. Mr. Edwards stated no water is going on neighbor's property. A question
@@ -81,7 +97,14 @@ January 18, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/30c84b1d-8cca-4adf-a58d-a68d08c8917f/2024-01-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-#65-2023Z  Marjorie Jodrey  *C" Variance
+Motion to approve:  James Connor
+Second:  Louis Izzo
+Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno
+Benjamin Stoner, Patricia Testaverde, James Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Michael Victoria
+#65-2023Z  Marjorie Jodrey  "C" Variance
 Zone: (R-6)  Certified Complete: 11/09/2023
 Block: 15548 Lot: 138  Expiration Date: 03/08/2024
 34 Exeter Street  APPROVED*
@@ -101,7 +124,7 @@ Benjamin Stoner, Patricia Testaverde, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Michael Victoria
-#69-2023Z  Candido Carrasco  "C" Variance
+#69-2023Z  Candido Carrasco  «C" Variance
 Zone: Zone (R-6)  Certified Complete: 11/13/2023
 Block: 15584 Lot: 600  Expiration Date: 03/12/2024
 214 Cindy Street  CARRIED*
@@ -122,6 +145,15 @@ January 18, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/30c84b1d-8cca-4adf-a58d-a68d08c8917f/2024-01-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+property line. Mr. Stoner asked the board members if they want exactly what the neighbors have, are the
+neighbors in compliance also? Mr. Holihan stated that one application along the stretch of Cindy there may
+be a third application applying for a variance as well. A question and comment period were open to the
+public. Luigi Quaglia the applicants neighbor is here from 216 Cindy Street and was sworn in. Mr. Quaglia
+stated that many neighbors have the same exact driveway. It keeps the vehicles off the street and does not
+impact his property. Discussion was made between the board members.
+The application was carried to February 15, 2024 without further notice.
+#74-2023Z  Mikhail Libin  "C" Variance
+Zone: Zone (R-20)  Certified Complete: 11/20/2023
 Block: 12360 Lot: 26  Expiration Date: 03/19/2024
 11 Winchester Court  APPROVED*
 Deck
@@ -145,10 +177,10 @@ Motion to approve:  Patricia Testaverde
 Second:  Doreen Chevalier
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Leon Scogno
 Benjamin Stoner, Patricia Testaverde, James Sullivan
-Nays:
+Nays:  None
 Abstain:  None
 Absent:  Michael Victoria
-#76-2023Z  Serah Douglas  «C" Variance
+#76-2023Z  Serah Douglas  "C" Variance
 Zone: Zone (R-6)  Certified Complete: 11/27/2023
 Block: 15517 Lot: 509  Expiration Date: 03/26/2024
 59 Alpha Avenue  ADJOURNED*
@@ -161,6 +193,10 @@ January 18, 2024
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/30c84b1d-8cca-4adf-a58d-a68d08c8917f/2024-01-18_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+VIL.  GENERAL PUBLIC COMMENTS
+No comments received.
+vI.  ADJOURNMENT
+Meeting adjourned with All-In-Favor vote.
 Leon Scogno
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 5 of 5

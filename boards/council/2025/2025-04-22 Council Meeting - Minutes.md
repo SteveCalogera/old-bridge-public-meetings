@@ -81,6 +81,7 @@ against the Township evidenced by the bill listing as approved by the Business A
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
 Accounts Payable  12,985,045.98
+Payroll Overtime
 Total  14,300,203.12
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
@@ -246,6 +247,7 @@ Informal technical review - preapplication Preapplication conference:
 Unless waived by administrative officer, escrow fees will be posted as follows:
 Proposed small scale development (less than 10 acres)  $1,500
 Proposed large scale development (more than 10 acres)  $3,000
+***
 (2)  No Changes
 (3)  A developer requesting either a preapplication meeting er concept plan review-prior to submitting
 an application for development shall-submit with such request a fee, in addition to that required
@@ -256,6 +258,7 @@ fee shall be held in escrew for the uses and purpose described in this § 250-10
 shall receive a credit in the amount paid under this § 250-105. The developer shall receive a credit
 in the amount paid under this subsection for the preapplication conference against the fee
 charged for application review escrows at the time of filing its application for development.
+No Changes
 No Changes
 SECTION 4:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
@@ -302,6 +305,7 @@ going to go with the four-way stop for now. We do agree with reducing the speed,
 Anahita Feltz, Township Administrator stated she herself and the Engineering Team met with the
 county several times regarding Old Mill Road and Spring Hill Road as well as Marlboro Road and
 Southward Drive. The Engineering Department will go back to the county to state that the four-way stop
+signs are up and ask if anything can be done to reduce speed.
 Councilman Desai stated that there is no lighting on Spring Hill Road and Old Mill Road, and he has a
 request for JCPL Electric Services to put up lights in that area.
 Councilman DePalma thanked Anahita Feltz, Township Administrator and the Engineering Department
@@ -350,7 +354,7 @@ ORDINANCE AMENDING CHAPTER 10 VEHICLES AND TRAFFIC, SECTION 10-15 OF THE
 TOWNSHIP CODE REGARDING MULTI-WAY STOP INTERSECTIONS
 BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of Middlesex,
 State of New Jersey as follows:
-SECTION 1:
+SECTION 1:  PURPOSE
 The purpose of this Ordinance is to amend Chapter 10, Vehicles and Traffic Subsection 15, Multi-
 way stop intersections by adding a new location of a four way stop intersection, pursuant to N.J.S.A
 39:4-140 which states; The Commissioner of Transportation, with reference to State highways, may by
@@ -503,7 +507,8 @@ Township Land Development Code entitled "Accessory buildings and structures" pur
 recommendations of the Township Planner.
 SECTION 2: §250-50 "Accessory buildings and structures" of the Code of the Township of Old Bridge be
 and is hereby amended as follows (additions are bolded and underlined; deletions have strikethrough.):
-Accessory buildings and structures.
+§250-50.  Accessory buildings and structures.
+A-B.  No change.
 For all accessory buildings and structures 150 square feet, or less, in gross floor area
 and on lots greater than 5.000 square feet, except those buildings intended to house
 animals, the side yard and rear yard requirements may be reduced to three feet. For all
@@ -511,6 +516,7 @@ accessory buildings and structures 100 square feet, or less, in gross floor area
 on lots less than 5,000 square feet, the side vard and rear vard requirement may be
 further reduced to one foot provided there are no utilities within the shed.
 D-F.  No change.
+***
 SECTION 3:  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
 to the extent of such inconsistency.
@@ -523,6 +529,7 @@ At least three copies of said full Ordinance are on file in the Office of the Mu
 examination and acquisition. Copies are available for inspection or acquisition during regular weekday
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
+SECTION 6:  NOTICE
 The Township Clerk is hereby directed to give notice at least ten days prior to the hearing on the adoption
 of this Ordinance to the County Planning Board, and to all others entitled thereto pursuant to the provisions
 of N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is
@@ -568,6 +575,7 @@ WHEREAS, the Township of Old Bridge wishes to purchase the 2025 Freightliner 114
 conventional cab SFFA, TRA (PRL-20D) from Houston Freightliner Inc., authorized vendor for Campbell
 Freightliner under HGAC-BUY CO-OP Contract #HT 06-20, in an amount not to exceed $244,646.00
 (Trust/Grant), in accordance with the written quotation received from Houston Freightliner on April 1, 2025,
+a copy of which is on file with the Finance Department; and
 WHEREAS, N.J.S.A.40A:11-12 permits the purchase of goods and services without advertising for
 bids when purchased under contract for goods or services entered on behalf of the State by the Division of
 Purchase and Property in the Department of the Treasury.
@@ -581,6 +589,7 @@ Jersey 08831, pursuant to HGAC-BUY CO-OP Contract #HT 06-20 in an amount not to 
 $244,646.00 (Trust/Grant).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds # 3160 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -598,6 +607,7 @@ Services may approve the insertion of any special item of revenue in the budget 
 municipality when such item shall have been made available by law and the amount thereof was not
 determined at the time of the adoption of the budget;
 WHEREAS, said Director may also approve the insertion of an item of appropriation for an equal
+amount; and
 WHEREAS, the Township of Old Bridge received $287,769.66 for the 2025 Recycling Tonnage Grant and
 wishes to amend its CY 2025 Budget to include this additional amount as a revenue.
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
@@ -626,6 +636,7 @@ WHEREAS, said Director may also approve the insertion of an item of appropriatio
 amount; and
 WHEREAS, the Township of Old Bridge received $10,000.00 for the 2025 Recycling
 Enhancement Grant and wishes to amend its CY 2025 Budget to include this additional amount as a
+revenue.
 NOW, THEREFORE, BE IT RESOLVED that the Council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the following insertion of
 an item of revenue in the budget of the year CY 2025:
@@ -675,6 +686,7 @@ revenue in the budget of the year CY 2025 in the sum of $12,250.00 which is now 
 2025 Distracted Driving Crackdown Grant
 BE IT FURTHER RESOLVED that a like sum of $12,250.00 be and the same is hereby
 appropriated under the caption of:
+2025 Distracted Driving Crackdown Grant
 Combined Council Meeting April 22, 2025,  Page 10 of 18
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d0197874-920c-4466-9249-79b3b8fb37ee/April_22_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=11) (text recognition)
@@ -810,12 +822,12 @@ WHEREAS, the Engineer's estimate is $422,817.00 and a project duration is estima
 ninety (90) calendar days; and
 WHEREAS, fourteen (14) bids were received and opened on February 27, 2025, and included the
 1.  Fernandes Construction, Inc.  $376,170.80
-2.  $384,758.00
+2.  Crossroads Paving  $384,758.00
 3.  Messercola Excavating Co. Inc.  $392,729.00
 4.  Frank Galbraith & Son Excavation  $401,685.00
 & Demolition, LLC
 Black Rock Enterprises, LLC  $435,575.00
-$460,460.00
+Lucas Bros. Inc  $460,460.00
 KM Construction Corp  $468,658.00
 Lancha Construction Corp.  $484,795.00
 9.  Salmon Bros, Inc.  $549,835.00
@@ -824,9 +836,9 @@ Combined Council Meeting April 22, 2025,  Page 12 of 18
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d0197874-920c-4466-9249-79b3b8fb37ee/April_22_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=13) (text recognition)
 
-Shauger Property Services, Inc.
-D'Avellino Construction Inc.
-MSP Construction Corp.  $765,365.00
+11.  Shauger Property Services, Inc.  $677,825.00
+12.  D'Avellino Construction Inc.  $721,028.00
+13.  MSP Construction Corp.  $765,365.00
 Roman E&G Corp.  $920,409.00; and
 WHEREAS, the Township Engineer has reviewed said bids and issued a memorandum on March
 3, 2025 indicating this will be a Capital Project and has recommended that a contract be awarded to
@@ -1170,6 +1182,7 @@ came to agreement upon said terms to be included in a successor collective negot
 key terms of which have been reduced to written form and forth in a Memorandum of Agreement, a copy
 of which is attached hereto as Exhibit A (the "MOA"); and
 WHEREAS, the MOA has been ratified by the Old Bridge Captains Association PBA Local 127A;
+and
 WHEREAS, the Township Council of the Township of Old Bridge desires to approve and ratify
 the terms of the MOA and authorize the Mayor and Clerk to execute same upon receipt of a duly
 executed MOA from Old Bridge Captains Association PBA Local 127A

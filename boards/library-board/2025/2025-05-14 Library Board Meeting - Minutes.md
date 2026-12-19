@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ef28b8b4-410d-40c9-be23-8c8d34570fb7/05_14_2025_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+MAY 14, 2025
+Present:  Rosemarie Rivoli  Secretary
+Joan George  Trustee
+Gina Talamo  Trustee
 Martha Tropeano  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
 Dawn Jenkin  Library Director
@@ -34,10 +41,15 @@ Managing Librarian Adult Services Shane Gellerman at an annual salary of $74,312
 background check. Vote Yes: Rocco Celentano, Joan George, Rosemarie Rivoli, Gina Talamo and
 Martha Tropeano
 Motion: made by Martha Tropeano, seconded by Gina Talamo to approve the appointment of
-Full-time Staff Librarian (Adult Services) Julie Ucelli at an annual salary of $64,694.27, pending
+Full-time Staff Librarian (Adult Services) Julie celli at an annual salary of $64,694.27, pending
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ef28b8b4-410d-40c9-be23-8c8d34570fb7/05_14_2025_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+background check. Vote Yes: Rocco Celentano, Joan George, Rosemarie Rivoli, Gina Talamo and
+Martha Tropeano
+Finance
+Bill Listing
+It was announced the Treasurer reviewed the bills and didn't raise any questions.
 Motion: made by Gina Talamo, seconded by Martha Tropeano to approve the May 14, 2025 bill
 listing in the amount of $363,462.05. Vote Yes: Rocco Celentano, Rosemarie Rivoli, Gina Talamo
 and Martha Tropeano Abstained: Joan George
@@ -63,13 +75,18 @@ discussion on databases being considered.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ef28b8b4-410d-40c9-be23-8c8d34570fb7/05_14_2025_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Library of Things
+Ms. Jenkin announced Library of Things is now active. Ms. Jenkin stated the program will be
+promoted.
+REID
+Ms. Jenkin announced the RFID tagging and wiring has been completed. Ms. Jenkin stated the
 self-check machine has arrived and the security gates are in the process of being installed.
 Bathroom Renovation
 Ms. Jenkin reported the Board had agreed on the architect and approved the expenditure. Ms.
 Jenkin reported she received the preliminary drawings which will be presented at next months
 meeting.
 Library Van
-Ms. Jenkin gave a report regarding the maintenance of the Library's van.
+MS. Jenkin gave a report regarding the maintenance of the Library's van.
 Library Garden
 Ms. Jenkin updated the Board regarding the Library's garden.
 HVAC
@@ -89,15 +106,21 @@ No report.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/ef28b8b4-410d-40c9-be23-8c8d34570fb7/05_14_2025_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Personnel and Negotiations
+No report.
+Policy
+Mr. Celentano reported he is looking into an AI Policy and hopes to have a meeting within the
+next month.
 Technology
 No report.
 Adjournment
-Motion: made by Rosemarie Rivoli, seconded by Gina Talamo to adjour the meeting at 8:14
+Motion: made by Rosemarie Rivoli, seconded by Gina Talamo to adjourn the meeting at 8:14
 p.m. All in favor.
 Respectfully submitted,
-oremane  Kind
+osemane find
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: June 11, 2025
 Transcribed from tape by Linda Reynolds
 Reviewed by: Rosemarie Rivoli
+4

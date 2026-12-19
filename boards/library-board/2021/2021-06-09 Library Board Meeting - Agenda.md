@@ -6,6 +6,12 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/222be852-51d6-467c-8795-05a6d77e0e4d/06_09_2021_Library_Board_Agenda.pdf?disposition=inline#page=1) (text recognition)
 
+Old Bridge Public Library
+Board of Trustees Meeting
+June 9, 2021
+7:00 P.M.
+Call to Order and Statement of Compliance with Open Public Meetings
+Act, N.J.S.A. 10:4-8 et seq. as revised: "This meeting has been advertised in
 accordance with the Open Public Meetings Act, and is publicly accessible in
 accordance with the Open Public Meetings Act and the Department of Affairs
 Local Finance Notice 2020-21."
@@ -26,7 +32,7 @@ a. Action on June 9, 2021 bill listing in the amount of $127,384.74.
 Motion Required
 VII.  Old Business
 a. Virtual programming update
-VIII.  New Business
+VIII. New Business
 IX. Director's Report
 X. Committee Reports
 a. Building & Grounds
@@ -34,4 +40,10 @@ b. Finance
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/222be852-51d6-467c-8795-05a6d77e0e4d/06_09_2021_Library_Board_Agenda.pdf?disposition=inline#page=2) (text recognition)
 
+c. Outreach/Marketing
+d. Personnel/Negotiations
+e. Policy
+f. Technology
+XI. Executive Session
+XII. Public Comments
 XIII. Adjournment - Next Meeting: July 14, 2021

@@ -6,7 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d201f0f9-e6fa-4dc3-855f-9d105572cf8d/10-14-2026-Library-Board-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-nocco a cientano  Dupt. or ochoois nnerate
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+OCTOBER 14, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Teresa Rafferty  Trustee
+Lynn Brennan  Mayor's Alternate
+Rocco Celentano  Supt. of Schools Alternate
 Christopher Parton  Attorney
 Pham Condello  Acting Library Director
 Linda Reynolds  Executive Assistant for Personnel
@@ -38,6 +46,12 @@ Board Members thanked Mrs. Rabuffo for her years of service.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d201f0f9-e6fa-4dc3-855f-9d105572cf8d/10-14-2026-Library-Board-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Finance
+Bill Listing
+Motion: made by Frank Weber, seconded by Teresa Rafferty to approve the October 14, 2026 bill
+listing in the amount of $287.165.32. Vote Yes: Lynn Brennan, Rocco Celentano, Teresa Rafferty,
+Gina Talamo and Frank Weber.
+Audit
 Mrs. Rafferty pointed out the wide variances on the year end statement of expenditures. It was
 discussed budgeting needs improvement. There was discussion on budget line items. Mrs.
 Rafferty asked the Acting Director to look into T-bills. The attorney confirmed you can invest
@@ -67,7 +81,13 @@ Staff Training Day
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d201f0f9-e6fa-4dc3-855f-9d105572cf8d/10-14-2026-Library-Board-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
-moton made dy frank weber, secondca py Lynn Drennan o approve me eplacene o saach
+Motion: made by Teresa Rafferty, seconded by Frank Weber to approve the closure of the Library
+on Friday, December 11, 2026 for the annual Staff Training Day. Vote Yes: Lynn Brennan, Rocco
+Celentano, Teresa Rafferty, Gina Talamo and Frank Weber.
+Garden Doors
+Mrs. Condello stated the original amount for the doors needs to be increased by $500 to include
+door closers, which are required to pass fire inspection.
+Motion: made by Frank Weber, seconded by Lynn Brennan to approve the replacement of garden
 doors with E&G Construction in the amount of $12,000. Vote Yes: Lynn Brennan, Rocco
 Celentano, Teresa Rafferty, Gina Talamo and Frank Weber
 Lighting Renovations
@@ -95,6 +115,13 @@ purchasing threshold.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/d201f0f9-e6fa-4dc3-855f-9d105572cf8d/10-14-2026-Library-Board-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+STELLA - There was a discussion regarding the Stella quarterly bills. Mrs. Condello stated she
+can provide a breakdown.
+Mrs. Condello announced she will be attending the StellaCon event. Several libraries from the
+consortium gather at this event.
+Mr. Weber asked Mrs. Condello to find out how many Old Bridge residents are using neighboring
+libraries East Brunswick and Monroe. The information would be helpful since library services are
+being considered for wards 5 and 6.
 Committee Reports
 Buildings & Grounds - No report.
 Finance - No report.
@@ -111,10 +138,11 @@ The Board came out of executive session at 8:03 p.m.
 Adjournment
 Motion: made by Rocco Celentano, seconded by Gina Talamo, to adjourn the meeting at 8:05
 p.m. Vote: All in favor
-Respectfilly submited.
-Kosengari Kind
+Respectfully submitted.
+Kosepare Kind
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: November 11, 2026
 Transcribed from tape by: Linda Reynolds
 Reviewed by: Gina Talamo
+4

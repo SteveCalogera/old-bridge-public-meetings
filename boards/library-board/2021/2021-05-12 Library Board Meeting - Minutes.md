@@ -6,8 +6,17 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/53e875a4-b9cf-484c-a1b1-2c481df351a4/05_12_2021_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+MAY 12, 2021
+Present:  Barbara Cannon  President
+Joan George  Vice President
+Frank Weber  Trustee
+Kevin Borsilli  Trustee
+Sam Rizzo  Mayor's Alternate
 Rocco Celentano  Supt. of Schools' Alternate
-Felisha McEacher  Interim Library Director
+Felisha McEachern  Interim Library Director
 Linda Reynolds  Executive Assistant for Personnel
 Absent:  Maria Nowak  Treasurer
 Zainab Syed  Secretary
@@ -35,6 +44,13 @@ and Frank Weber. Rocco Celentano abstained.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/53e875a4-b9cf-484c-a1b1-2c481df351a4/05_12_2021_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Personnel
+Motion: made by Joan George, seconded by Frank Weber to approve the term extension of
+Felisha McEachern as Interim Library Director through June 27, 2021. Vote Yes: Kevin
+Borsilli, Barbara Cannon, Rocco Celentano, Joan George, Sam Rizzo and Frank Weber.
+Motion: made by Joan George, seconded by Kevin Borsilli to approve the recall of Librarian
+Lauren Parnagain effective May 18, 2021. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco
+Celentano, Joan George, Sam Rizzo and Frank Weber.
 Finance
 Motion: made by Frank Weber, seconded by Kevin Borsilli, to approve the May 12, 2021 bill
 listing in the amount of $95,519.19. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco
@@ -45,7 +61,7 @@ Ms. McEachern announced Librarian Jacklyn Kulesa has been scheduling several vir
 programs via the Library's Facebook Page. On Saturday May 8,2021 a curbside program was
 held. The week of May 3, 2021 was Children's Book Week and interactive programs on
 Facebook were held by Mrs. Kulesa which included Bingo and Trivia and a prize table was set
-up in the Lobby. Ms. McEachern stated there were 42 participants. Ms. McEachern reported
+up in the Lobby. Ms. McEacher stated there were 42 participants. Ms. McEacher reported
 there was an average of 50 people watching Storytime for the month of April. Ms. McEachern
 reported Mrs. Kulesa introduced craft videos that averaged 175 views. Ms. McEachern stated
 with Librarian Lauren Parnagain returning they will be able to add to these programs as well as
@@ -66,11 +82,19 @@ Frank Weber.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/53e875a4-b9cf-484c-a1b1-2c481df351a4/05_12_2021_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Technology Services
+Mr. Borsilli announced the Technology Committee had met a number of times over the past
+month. Mr. Borsilli reported they received four estimates and narrowed it down to who appeared
+to be the two best qualified vendors. Mr. Borsilli stated they are recommending PC Visions.
+Mr. Borsilli went over all items covered in the proposal. Mrs. Cannon stated she did attend most
+of the meetings and said the Committee worked very hard and did a thorough job in evaluating
+the vendors.
+Motion: made by Kevin Borsilli, seconded by Frank Weber to accept the proposal from PC
 Visions in the amount of $8,300 for Technology Services. Vote Yes: Kevin Borsilli, Barbara
 Cannon, Rocco Celentano, Joan George, Sam Rizzo and Frank Weber.
 Directors Report
 Calendaring Products
-Ms. McEacher announced they have completed the set-up of the calendaring product Setmore.
+Ms. McEachern announced they have completed the set-up of the calendaring product Setmore.
 Ms. McEachern stated they are in the process of entering all of their upcoming appointments.
 Once this task is completed, a link will be uploaded on to the Library website for people to
 schedule their passport appointments.
@@ -92,13 +116,19 @@ No report.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/53e875a4-b9cf-484c-a1b1-2c481df351a4/05_12_2021_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Finance
+Mr. Weber reported they have made progress with the Budget. Mr. Weber went over some of
+the items they were working on and noted it should be ready for the June meeting.
+Outreach/Marketing
+No report.
+Policy
 No report.
 Technology
 No report.
 Personnel
 Dr. George stated they are waiting for a signed contract from the Supervisory Unit. Mr. Parton
 stated he delivered the clean and final copy to Debbie Parks today and the Board should take
-action to ratify at the regular June meeting
+action to ratify at the regular June meeting.
 Executive Session
 Motion: made by Frank Weber, seconded by Joan George, to go into Executive Session at 7:26
 p.m. to discuss matters of personnel. Vote Yes: Kevin Borsilli, Barbara Cannon, Rocco
@@ -118,6 +148,12 @@ appointments.
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/53e875a4-b9cf-484c-a1b1-2c481df351a4/05_12_2021_Library_Board_Minutes.pdf?disposition=inline#page=5) (text recognition)
 
+Adjournment
+Motion: made by Frank Weber, seconded by Rocco Celentano to adjour the meeting at 8:03
+p.m. All in favor
+Respectfully submitted,
+m. Yeng
+Joan George, Vice-President
 Library Board of Trustees
 Date Approved: June 9, 2021
 Transcribed from tape by Linda Reynolds

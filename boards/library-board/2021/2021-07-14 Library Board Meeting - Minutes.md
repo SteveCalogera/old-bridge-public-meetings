@@ -6,6 +6,15 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/27767112-3a0a-474c-a3d3-e5c9025075cb/07_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+JULY 14, 2021
+Present:  Barbara Cannon  President
+Joan George  Vice President
+Maria Nowak  Treasurer
+Zainab Syed  Secretary
+Owen Henry  Mayor
 Frank Weber  Trustee
 Annette Kwiecinski  Trustee
 Felisha McEachern  Interim Library Director
@@ -24,8 +33,8 @@ Minutes
 Motion: made by Joan George, seconded by Zainab Syed to approve the June 9, 2021 Regular
 Board Meeting Minutes. Vote Yes: Barbara Cannon, Joan George, Annette Kwiecinski, Maria
 Nowak, Zainab Syed and Frank Weber. Mayor Henry abstained.
-Motion: made by Joan George, seconded by Zainab Syed to approve the June 9, 2021 Executive
-Session Minutes. Vote Yes: Barbara Cannon, Joan George, Annette Kwiecinski, Maria Nowak,
+Motion: made by Joan George, seconded by Lainab Syed to approve the June y, 2021 Executive
+Session Minutes. Vote Yes: Barbara Cannon, Joan George, Annette K wiecinski, Maria Nowak,
 Zainab Syed and Frank Weber. Mayor Henry abstained.
 Motion: made by Joan George, seconded by Frank Weber to approve the June 15, 2021 Special
 Meeting Minutes. Vote Yes: Barbara Cannon, Joan George, Zainab Syed and Frank Weber.
@@ -34,9 +43,17 @@ Motion: made by Joan George, seconded by Frank Weber to approve the June 15, 202
 Executive Minutes. Vote Yes: Barbara Cannon, Joan George, Zainab Syed and Frank Weber.
 Mayor Henry, Annette Kwiecinski and Maria Nowak abstained.
 Personnel
+1
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/27767112-3a0a-474c-a3d3-e5c9025075cb/07_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Joan George, seconded by Frank Weber to table Personnel until after the
+executive session. Vote Yes: Barbara Cannon, Joan George, Annette Kwiecinski, Maria
+Nowak, Zainab Syed, Frank Weber and Mayor Henry.
+Finance
+Motion: made by Maria Nowak, seconded by Annette Kwiecinski, to approve the July 14, 2021
+bill listing in the amount of $131,154.51. Vote Yes: Barbara Cannon, Joan George, Annette
+Kwiecinski, Maria Nowak, Zainab Syed and Frank Weber. Mayor Henry abstained.
 Old Business
 Virtual Programming Update
 Ms. McEachern stated that there were no updates and will be meeting with staff to come up with
@@ -66,6 +83,14 @@ Library Assistant Katherine Dennison (Circulation), effective July 3, 2021. Vote
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/27767112-3a0a-474c-a3d3-e5c9025075cb/07_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Cannon, Joan George, Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed, Frank
+Weber.
+Motion: made by Barbara Cannon, seconded by Frank Weber, to approve the new appointment
+of Substitute Library Assistant Katherine Dennison, effective July 15, 2021, at an hourly rate of
+$17.34. Vote Yes: Barbara Cannon, Annette Kwiecinski, Sam Rizzo, Zainab Syed, Frank
+Weber. Vote No: Joan George and Maria Nowak
+Motion: made by Barbara Cannon, seconded by Frank Weber, to accept the resignation of
+Library Page Erin Reilly, effective July 14, 2021. Vote Yes: Barbara Cannon, Joan George,
 Annette Kwiecinski, Maria Nowak, Sam Rizzo, Zainab Syed, Frank Weber.
 Motion: made by Barbara Cannon, seconded by Frank Weber, to approve the new appointment
 of Substitute Library Page Erin Reilly, effective July 15, 2021 at an hourly rate of $12.00. Vote
@@ -92,9 +117,15 @@ Mrs. Nowak announced she is in the process of completing Draft 2021 Budget and w
 forwarding it to Mr. Weber.
 Outreach/Marketing
 No report.
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/27767112-3a0a-474c-a3d3-e5c9025075cb/07_14_2021_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Policy
+No report.
+Technology
+No report
+Buildings & Grounds
 No report.
 Re-opening Committee
 No report.
@@ -111,8 +142,9 @@ thanked him for his letter.
 Adjournment
 Motion: made by Frank Weber, seconded Zainab Syed to adjourn the meeting at 8:05 p.m. All
 in favor
+Rebectfully submitte
 Joan George, Vice President
-a Library Board ofTrustees
+Library Board of Trustees
 Date Approved: August 18, 2021
 Transcribed from tape by Irene Maag and Linda Reynolds
 Reviewed by: Felisha McEachern and Joan George

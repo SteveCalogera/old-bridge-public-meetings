@@ -64,6 +64,7 @@ everyone present in favor, the bill list in the amount of $17,546,274.58 was app
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Paskitti, Walker,
 and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: Council Person Murphy
 Combined Council Meeting December 5, 2023  Page 1 of 21
 
@@ -85,8 +86,9 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
 approved and filed as necessary.
-Accounts Payable
-Payroll Overtime
+Accounts Payable  $212,860,740.29
+$ 1,151,467.15
+Payroll Overtime  29,524.29
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
 READING
 On a motion by Council Person Greenburg-Belli seconded by Council Person DePalma, with
@@ -94,6 +96,7 @@ everyone present in favor, Ordinance was approved.
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Paskitti, Walker, and
 Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: Council Person Murphy
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE 2023-22
@@ -269,6 +272,7 @@ Combined Council Meeting December 5, 2023  Page 4 of 21
 
 working hours and arrangements have been made for the publication of said proposed Ordinance in
 pamphlet or other similar form which will be available for purchase from the Township Clerk.
+EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier
 of the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same
 to the Municipal Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or
@@ -556,7 +560,7 @@ dismissed by the Chief of Police. Any breach in security will be grounds for
 disqualification and result in the immediate removal from the eligibility list.
 12)  The Local Interview Committee shall consider the following factors for each
 candidate:
-Appearance, manner and bearing; 1-5 pts.
+(a)  Appearance, manner and bearing; 1-5 pts.
 Self-expression; 1-5 pts.
 Juagment; 1-5 pts.
 Decisiveness; 1-5 pts.
@@ -571,6 +575,7 @@ nine the final score under this evaluation section of the
 14)  Discipline (ten (10) points maximum)
 Two (2) points for each year with no disciplinary record (written
 reprimand or above) during the five (5) years prior to the date of
+review
 **Yearly Departmental Performance evaluations; * this section does not apply to
 promotional evaluation until on or after January 1, 2025.
 Departmental Performance evaluations;
@@ -617,6 +622,7 @@ the candidates have the same score, preference shall be given to Old Bridge resi
 candidates are still the same then seniority shall be the determining factor.
 A list of candidates for promotion to the appropriate position shall be valid for a period of not more
 than three (3) years from its first posting
+No candidate shall be permanently promoted to the next higher rank until and unless he or she
 passes a medical (physical) examination and a psychiatric examination certifying his or her fitness to
 discharge the functions and responsibilities of the next higher rank and successfully completes a one
 (1) year probationary period.
@@ -628,8 +634,8 @@ may file a written letter of appeal. Said letter must contain the reason(s) or j
 and must be submitted to the Chief of Police, through the appropriate chain of command. The Chief of
 Police will assess the request and make a determination of how the request will be addressed on a case-
 by-case basis. Such requests may address the following areas of the promotion process:
-Review and tabulation of the scored elements of the selection process.
-Review any evaluation or internal document that is not otherwise privileged or subject to
+(1)  Review and tabulation of the scored elements of the selection process.
+(2)  Review any evaluation or internal document that is not otherwise privileged or subject to
 disclosure that was used in the selection process related to the appellant.
 (3)  If the appeal impacts upon the results of the promotional ranking as determined by the
 Chief of Police, the candidate may be permitted to be reevaluated.
@@ -701,7 +707,7 @@ ismissed by the Chief of Police. Any breach in security will be grounds for
 lisqualification and result in the immediate removal from the eligibility list.
 The Local Interview Committee shall consider the following factors for each
 candidate:
-Appearance, manner and bearing; 1-5 pts.
+(a)  Appearance, manner and bearing; 1-5 pts.
 Self-expression; 1-5 pts.
 ludgment; 1-5 pts.
 Decisiveness; 1-5 pts.
@@ -738,11 +744,11 @@ Combined Council Meeting December 5, 2023  Page 11 of 21
 The Chief of  Police shall calculate each candidate's composite cumulative grade
 by giving the oral examinations, the written examination and the Local Interview
 Committee scores the following relative weights:
-Written examination: 100%;
-Oral examination: 100%;
-Local committee interview: 100%.
+(a)  Written examination: 100%;
+(b)  Oral examination: 100%;
+(G)  Local committee interview: 100%.
 (d)  Discipline Record: 100%
-Performance evaluations score 100% ** see above, and
+(e)  Performance evaluations score 100% ** see above, and
 (f)  Seniority 100%, as determined under section G above.
 2)  Upon calculation of the candidate's score for the written examination, oral
 examination, and loca
@@ -750,10 +756,14 @@ number of points assigned for years of service as a Sergeant, as calculated in
 accordance with Subsection G hereinabove. No candidate shall be certified as
 eligible for promotion unless he has achieved a grade of at least 80% on the
 written examination, 80% on the oral examination and 80% on the local committee
+interview.
 The Chief of Police shall certify the cumulative score of each candidate and shall post the
 same in a conspicuous place in the squad room of the police headquarters, indicating the
 order of finish of the candidates; such list shall be posted within 30 days after the completion
 of all tests and interviews.
+J. Any candidate, upon written request to the Chief of Police within five business days of the
+posting of such results, shall be entitled to review his test score and ranking with the Chief or
+his designee. No promotion shall be made until each such candidate has had an opportunity
 to exercise his right of review.
 K. Upon completion of the above-mentioned procedure, the Chief of Police shall consider for
 promotion only those candidates who have been certified to be eligible for promotion. For
@@ -911,7 +921,7 @@ forth herein below.
 SECTION 2: 10-19.7b HANDICAPPED PARKING DESIGNATIONS
 Section 10-19.7b entitled " Handicapped parking on street for private residences is hereby
 amended by the addition of one new residential parking space as follows:
-Location
+Name of Street  Location
 110 Pacific Blvd  Cliffwood Beach, NJ
 SECTION 3: INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are
@@ -997,10 +1007,12 @@ contracts pursuant to New Jersey law; and
 WHEREAS, Sayrebrook Veterinarian Hospital is a licensed New Jersey veterinarian hospital and
 is recognized as capable and available to undertake veterinarian related matters; and
 WHEREAS, Sayrebrook Veterinarian Hospital located at 1400 Main Street, Sayreville, New Jersey
+08872; and
 WHEREAS, the Township Council wishes to approve an amendment in the amount of $5,000.00
 to the contract with Sayrebrook Veterinarian Hospital for additional veterinarian services for a total amount
 not to exceed $32,500.00 for the period from January 1, 2023 to December 31, 2023.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
+County of Middlesex, State of New Jersey as follows:
 Combined Council Meeting December 5, 2023  Page 15 of 21
 
 ## [Page 16](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/164fd68f-562c-4e11-a701-546f2c6ffcae/Minutes_December_5__2023.pdf?disposition=inline#page=16) (text recognition)
@@ -1050,6 +1062,7 @@ Partnership Grant and wishes to amend its CY 2023 Budget to include this additio
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2023 in the sum of $18,250.00 which is now available as a revenue
+from:
 FY 2023 Bulletproof Vest Partnership Grant
 BE IT FURTHER RESOLVED that a like sum of $18,250.00 be and the same is hereby
 appropriated under the caption of:
@@ -1084,7 +1097,7 @@ WHEREAS, based on the above, the Engineering Department recommends that the abov
 mentioned Performance Guarantee be released subject to the following conditions:
 Payment of any and all outstanding engineering and inspection escrow fees, if any.
 Maintenance Bonds being posted with the Township Finance Department in the following
-Perimeter Landscape Maintenance Bond
+Perimeter Landscape Maintenance Bond  $ 7,308.00 (cash)
 Off-site Maintenance Bond  $ 3,994.84
 On-site Maintenance Bond  $122,264.00 (Bond # 800038823)
 NOW, THEREFORE, BE IT RESOLVED, by the Township Council of the Township of Old Bridge,
@@ -1312,6 +1325,7 @@ body at a public session. Formal Action will be taken.
 ADJOURNMENT
 On a motion by the Council Person Greenberg-Belli, seconded by Council Person Walker, with
 everyone present in favor, adjournment at 10:230pm was approved.
+Roll Call:
 Ayes: Councilmembers DeCaro, DePalma, Greenberg-Belli, Walker, and Council President Sohor
 Nays: None
 Abstentions: None

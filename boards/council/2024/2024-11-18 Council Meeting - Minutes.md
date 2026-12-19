@@ -73,6 +73,12 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
+11/18/2024  Accounts Payable  $ 26,201,160.43
+1,210,534.44
+10252024 Payrol Overtime  41,265.93
+1,482,721.47
+11/08/2024  Payroll Overtime
+$ 28,984,724.17
 PUBLIC HEARING AND/OR ADOPTION/AMENDMENT OF THOSE ORDINANCES FOR SECOND
 READING
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accetulli,
@@ -98,6 +104,7 @@ encourage municipal action to guide the appropriate use or development of all la
 manner which will promote the public health, safety, morals, and general welfare; and
 WHEREAS, pursuant to N.J.S.A. 40:55D-62(a), reasonable consideration must be given to the
 character of each district and its suitability to particular uses, and appropriate uses must be encouraged;
+and
 WHEREAS, N.J.S.A. 40:55D-89 further provides that the governing body shall at least every ten
 years provide for a general reexamination of its master plan and development regulations by the planning
 board; and
@@ -429,11 +436,13 @@ and
 WHEREAS, the project has received $50,000.00 in Community Development Block Grant
 "CDBG" and the Township will have to cover the shortfall by using Township Capital funds; and
 WHEREAS, the Township Council wishes to award the contract for the 2024 CDBG Road
+Reconstruction Program within the Township of Old Bridge; and
 WHEREAS, the Township Engineer by memorandum dated October 14, 2024, recommends that
 the contract be awarded to Meco, Inc., as the lowest responsible bidder; and
 WHEREAS, the Finance Department has reviewed said bids and has approved the funding of a
 contract awarded to Meco, Inc. as the lowest responsible bidder.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
+County of Middlesex, State of New Jersey, as follows:
 Meco Inc., having address at PO Box 536, Clarksburg, NJ 08510, is
 hereby awarded Contract #2024-54 for the bid amount of $116,807.78 for
 the 2024 CDBG Road Reconstruction Program within the Township of
@@ -729,6 +738,8 @@ No contract shall be considered awarded unless, and until, the above requirement
 BE IT FURTHER RESOLVED that a copy of said Resolution be forwarded to the New Jersey
 Department of Transportation for approval. This contract is subject to the approval of the New Jersey
 Department of Transportation.
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION NO. 24-285
 RESOLUTION AWARDING CONTRACT #2024-49 FOR THE PERRINE ROAD AND OLD
 WATER WORKS ROAD IMPROVEMENTS PROJECT WITHIN
 THE TOWNSHIP OF OLD BRIDGE
@@ -757,6 +768,7 @@ WHEREAS, the Township Engineer's estimate was $949,181.84 for improvements
 including new pavement striping and RPM's to delineate lanes, upgrade all signage to comply with
 Uniform Traffic Control Devices for retro-reflectivity and will be fully funded by fiscal year 2021 NJDOT
 Local Freight Impact Fund Program Grant. Construction is scheduled to begin in Winter of 2024 for 210
+days; and
 WHEREAS, the Township Engineer and Finance Department have reviewed said bids and have
 recommended that a contract be awarded to Meco Inc. as the lowest responsible bidder.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
@@ -842,6 +854,7 @@ WHEREAS, the Township of Old Bridge desires to procure the services for document
 the Township of Old Bridge; and
 WHEREAS, the Township of Old Bridge wishes to utilize Accu Scan under New Jersey State
 Approved Co-Op # 65MCESCCPS RFP#ESCNJ 22/23-11 with a Bid term 7/1/2024-6/30/2025; and
+WHEREAS, the Township Council wishes to award the contract for document imaging for
 Zoning - 6 24-inch Boxes and Planning & Zoning - 30 15-inch Boxes from the Township of Old Bridge
 Zoning and Planning Departments; and
 WHEREAS, the Township Business Administrator and Director of Finance have recommended
@@ -892,6 +905,7 @@ EQUIPMENT AND VEHICLES THROUGH THE MUNICIBID WEBSITE
 WHEREAS, the Township of Old Bridge is desirous of utilizing the online Municibid Website for
 public auction to sell certain surplus equipment and vehicles that are no longer needed for public use by
 the Township of Old Bridge; and
+WHEREAS, the New Jersey State Contract for Online Auction Services has been awarded to
 system through Municibid by way of resolution; and
 *cern up one one quent her are connon
 without express or implied warranties; and
@@ -922,6 +936,8 @@ the Governing Body has the authority to transfer the amount of such appropriatio
 be in excess to such appropriations as may require it.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of Old Bridge Township that
 following transfer be made between the CY 2024 Budget.
+General Account
+Department  From
 Purchasing - Salaries & Wages  $  2,000.00
 Data Processing - Salaries & Wages  $  5,000.00
 Purchasing - Other Expenses  $ 10,000.00
@@ -1005,6 +1021,7 @@ of Funds #3113 certifying the existence of a sufficient appropriation to fund th
 authorized to sign the contract documents necessary to effectuate the award of this
 contract. The Township Attorney shall review any and all contractual documents
 prepared in furtherance of this award.
+This Resolution is conditioned upon the following:
 To the extent required, execution of a contract approved by the Director of Law which is
 signed by the Mayor and Township Clerk or other appropriate Township official.
 Issuance of a certificate of Availability of Funds as aforesaid
@@ -1168,6 +1185,7 @@ REPORT OF THE TOWNSHIP ATTORNEY
 No report.
 REPORTS
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
+with everyone present in favor, the report of the Administrator was accepted.
 Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Paskitti, Council Vice President Dr. Greenberg-Belli,
 and Council President Sohor
@@ -1269,6 +1287,7 @@ A resident of Old Bridge stated he received a letter regarding the Oaks at Glenw
 that there was going to be a discussion tonight about the bond that the town is holding for certain
 improvements, and if any homeowners had any questions, they could attend the meeting. He was
 advised that the agenda item was rescheduled for a future date, and all homeowners will be noticed once
+it is rescheduled.
 There being no one else who wished to be heard the public portion of the meeting was closed by Council
 President Sohor.
 COUNCIL COMMENTS
@@ -1286,7 +1305,7 @@ on our property and now we must pay. Councilman DePalma encouraged
 everybody that's listening to talk to your friends, talk to your neighbors, and let's
 start reaching out to our federal representatives to see what they could help Old
 Bridge. He wished everyone a Happy Thanksgiving
-Combined Council Meeting November 18, 2024
+Combined Council Meeting November 18, 2024  Page 19 of 20
 
 ## [Page 20](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b98152dd-300f-461a-b43e-b21a9fa99036/November_18_2024_Minutes.pdf?disposition=inline#page=20) (text recognition)
 
@@ -1323,9 +1342,11 @@ Thanksgiving and enjoy the season, it's a special time to be with family.
 ADJOURNMENT
 On motion by Council Vice President Dr. Greenberg-Belli seconded by Councilman Accettulli, with
 everyone in favor, the meeting was adjourned at 8:20 pm.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Paskitti, Council Vice President Dr. Greenberg-Belli,
 Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dais: None
 Mary Sohor, President
 Adopted: January 28, 2025

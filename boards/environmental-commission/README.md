@@ -1,6 +1,6 @@
 # Environmental Commission
 
-70 meetings, 2016-01-06 to 2026-12-02: 0 with a video transcript, 51 with official minutes.
+72 meetings, 2016-01-06 to 2026-12-02: 0 with a video transcript, 51 with official minutes.
 
 - **Transcript:** what was said, made from the meeting video. Every timestamp opens the video at that moment. A research draft: check quotes against the video.
 - **Minutes, agendas and other records:** the township's own documents, converted to text. They are the official record. Scanned pages were read by text recognition, so check names and numbers against the linked PDF page.
@@ -21,14 +21,16 @@
 | 2025-08-06 | Environmental Commission Meeting |  | [Minutes](2025/2025-08-06%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2025/2025-08-06%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2025-02-05 | Environmental Commission Meeting |  | [Minutes](2025/2025-02-05%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2025/2025-02-05%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2025-01-08 | Environmental Commission Meeting |  | [Minutes](2025/2025-01-08%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2025/2025-01-08%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2024-12-04 | Environmental Commission Meeting |  | [Minutes](2024/2024-12-04%20Environmental%20Commission%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2024-09-18 | Environmental Commission Meeting |  | [Minutes](2024/2024-09-18%20Environmental%20Commission%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2024-07-10 | Environmental Commission Meeting |  | [Minutes](2024/2024-07-10%20Environmental%20Commission%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2024-05-01 | Environmental Commission Meeting |  | [Minutes](2024/2024-05-01%20Environmental%20Commission%20Meeting%20-%20Minutes.md) |  |  |  |
-| 2024-01-10 | Environmental Commission Meeting |  | [Minutes](2024/2024-01-10%20Environmental%20Commission%20Meeting%20-%20Minutes.md) |  |  |  |
+| 2024-12-04 | Environmental Commission Meeting |  | [Minutes](2024/2024-12-04%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2024/2024-12-04%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2024-09-18 | Environmental Commission Meeting |  | [Minutes](2024/2024-09-18%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2024/2024-09-18%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2024-07-10 | Environmental Commission Meeting |  | [Minutes](2024/2024-07-10%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2024/2024-07-10%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2024-05-01 | Environmental Commission Meeting |  | [Minutes](2024/2024-05-01%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2024/2024-05-01%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2024-04-03 | Environmental Commission Meeting |  | [Agenda](2024/2024-04-03%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2024-01-10 | Environmental Commission Meeting |  | [Minutes](2024/2024-01-10%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2024/2024-01-10%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-12-06 | Environmental Commission Meeting |  | [Minutes](2023/2023-12-06%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-12-06%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
-| 2023-10-04 | Environmental Commission Meeting |  | [Minutes](2023/2023-10-04%20Environmental%20Commission%20Meeting%20-%20Minutes.md) |  |  |  |
+| 2023-10-04 | Environmental Commission Meeting |  | [Minutes](2023/2023-10-04%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-10-04%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-09-06 | Environmental Commission Meeting |  | [Minutes](2023/2023-09-06%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-09-06%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
+| 2023-08-02 | Environmental Commission Meeting |  | [Agenda](2023/2023-08-02%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-07-12 | Environmental Commission Meeting |  | [Minutes](2023/2023-07-12%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-07-12%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-06-14 | Environmental Commission Meeting |  | [Minutes](2023/2023-06-14%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-06-14%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |
 | 2023-05-03 | Environmental Commission Meeting |  | [Minutes](2023/2023-05-03%20Environmental%20Commission%20Meeting%20-%20Minutes.md) · [Agenda](2023/2023-05-03%20Environmental%20Commission%20Meeting%20-%20Agenda.md) |  |  |  |

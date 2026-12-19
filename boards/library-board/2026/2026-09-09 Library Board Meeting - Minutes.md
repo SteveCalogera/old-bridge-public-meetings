@@ -6,8 +6,16 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/902fa010-1720-4586-b6e5-dd6213b050b5/09-09-2026-Library-Board-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
-Teresa nancy
-Rocco Celentano  Supt. of Schools' Alternate
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+SEPTEMBER, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Rosemarie Rivoli  Secretary
+Thomas Daily  Trustee
+Teresa Rafferty  Trustee
+Rocco Celentano  Supt. of Schools® Alternate
 Christopher Parton  Attorney
 Pham Condello  Acting Library Director
 Linda Reynolds  Executive Assistant for Personnel
@@ -37,6 +45,11 @@ Talamo and Frank Weber.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/902fa010-1720-4586-b6e5-dd6213b050b5/09-09-2026-Library-Board-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Personnel
+Motion: made by Teresa Rafferty, seconded by Tom Daily to approve the appointment of
+Library Assistant (DSS) Alexandra Lopez at an hourly rate of $19.91, contingent upon a
+successful background check. Vote Yes: Rocco Celentano, Tom Daily, Teresa Rafferty,
+Rosemarie Rivoli, Gina Talamo and Frank Weber.
 Director Job Posting
 The Attorney announced that the Board agreed to post the Director's job, as revised, as
 soon as possible.
@@ -62,9 +75,15 @@ underspent line items and moving those funds into the capital plan.
 Library Van
 The age, condition, and maintenance of the Library van were discussed. It was confirmed that the
 vehicle receives regular maintenance.
+2
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/902fa010-1720-4586-b6e5-dd6213b050b5/09-09-2026-Library-Board-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+Supervisors Meeting
+Mrs. Condello will meet with the Supervisors to review budget line items.
+Capital Cost Estimates
+Mrs. Talamo raised a question regarding the estimated project figures in the Capital Plan. The
+Board agreed that these figures need to be revisited.
 Operational Budget Strategy
 Mr. Weber suggested totaling the capital list items to determine the actual remaining operational
 budget.
@@ -88,10 +107,17 @@ Director's Report
 Audit - Mrs. Condello announced that the Audit Report has been received. The report was sent
 to the Finance Committee for review.
 Personnel - An email address has been created for all future applications to be submitted to
-personnel@oldbridgelibrary.org.
+personnel @oldbridgelibrary.org.
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/902fa010-1720-4586-b6e5-dd6213b050b5/09-09-2026-Library-Board-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Car Seat Safety Program - Mrs. Condello stated that the Library is working with the Old Bridge
+Police Department and the Middlesex County Sheriff's Office. The program starts tomorrow.
+Garden Renovations - Mrs. Condello explained where the water source is for the Library's
+Garden. DPW capped off the broken line. The excess dirt is scheduled to be removed tomorrow.
+Phase 3 is scheduled to start next week, which includes laying down pavers.
+Garden Door - The garden door to the parking lot has rotted and needs to be repaired. Mrs.
+Condello emailed quotes to the Buildings and Ground Committee.
 Committee Reports
 Buildings & Grounds - Mrs. Talamo announced a lighting bid went out and all six bids were
 over threshold. The project needed to go out to bid again. DPW offered to do some of the lighting.
@@ -105,8 +131,7 @@ Adjournment
 Motion: made by Gina Talamo, seconded by Rosemarie Rivoli, to adjourn the meeting at 8:36
 p.m. Vote: All in favor
 Respectfully submitted,
-osemarre  Kind:
-Rosemarie Rivon, Secretary
+posemani secret  Find
 Library Board of Trustees
 Date Approved: October 14, 2026
 Transcribed from tape by: Linda Reynolds

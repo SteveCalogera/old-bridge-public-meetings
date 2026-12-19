@@ -283,6 +283,7 @@ Council Vice-President Walker announced that she attended poll-worker training e
 the day and corrected some information given previously in the meeting. Mrs. Walker also
 expressed her displeasure in the election changes made due to the pandemic. Mrs. Walker
 also announced that a pickle ball net has been installed at the tennis court and there will be
+another installed shortly.
 Council President Sohor reported on the success of the coastal clean-up held the previous
 weekend and encouraged residents to get outdoors. President Sohor also reported that she
 also attended the poll worker training and encouraged residents to vote.
@@ -659,6 +660,7 @@ redevelopment area other than the use of eminent domain (hereinafter referred to
 Condemnation Redevelopment Area") pursuant to N.J.S.A. 40A: 12A-5 and in accordance with
 the investigation and hearing process set forth at N.J.S.A. 40A: 12A-6.
 NOW, THEREFORE, BE IT RESOLVED that the Township Council hereby directs
+the Old Bridge Township Planning Board to conduct the necessary investigations and to hold a
 public hearing to determine whether the Study Area defined hereinabove qualifies for
 designation as a non-condemnation area in need of redevelopment and rehabilitation under the
 criteria and pursuant to the public hearing process set forth in N.J.S.A. 40A: 12A-1, et seq.; and
@@ -766,6 +768,8 @@ between the Township of Monroe (Recipient) and the Township of Old Bridge (Provi
 ## [Page 17](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/024470bb-487a-446b-889a-e29b3cc79af2/Minutes_October_5__2020.pdf?disposition=inline#page=17) (text recognition)
 
 Combined Council Meeting - October 5, 2020  Page No. 17
+Animal Sheltering Services is authorized and accepted and the Mayor and Clerk are hereby
+authorized to execute said agreement on behalf of the Township of Old Bridge with the Township
 of Monroe for shared services in regard to the Animal Sheltering Services.
 BE IT FURTHER RESOLVED that the agreement shall take effect upon execution of said
 agreement by the parties in accordance with N.J.S.A 40A:65-5(c).
@@ -844,6 +848,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of
 Old Bridge, County of Middlesex and State of New Jersey, that it hereby approves an application
 for and acceptance of grant funds in the amount of $8,400.00 to be used for overtime costs for the
 Township Police Department related to the 2020 Drive Sober or Get Pulled Over Year End Holiday
+Crackdown from December 4, 2020 through January 1, 2021.
 Moved by Councilwoman Greenberg-Belli, seconded by Councilman Razzoli, and so
 ordered on the following roll call vote:
 AYES:  Councilmembers DePalma, Greenberg-Belli, Merwin, Murphy, Paskitti,
@@ -919,6 +924,7 @@ State Contract #18-FLEET-00285.
 The award of the contract is contingent upon the issuance
 of a Certification of Availability of Funds # 2762
 certifying the existence of a sufficient appropriation to fund
+the said contract.
 This Resolution is conditioned upon the following:
 1.  Formal execution of a purchase order.
 Issuance of a Certificate of Availability of Funds as
@@ -1209,6 +1215,7 @@ Razzoli, Walker, President Sohor
 NAYS:  None
 ABSENT:  None
 ABSTAIN: None
+May later
 Mary R. Sohor, Council President
 Approved as to form only.
 Approved by Council on October 14, 2025

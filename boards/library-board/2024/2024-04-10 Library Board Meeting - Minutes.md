@@ -6,6 +6,14 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6ae2c02a-96d8-48d9-9045-0992576f28e6/04_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+APRIL 10, 2024
+Present:  Kevin Borsilli  President
+Sara Marino  Vice President
+Rosemarie Rivoli  Secretary
+Joan George  Trustee
 Frank Weber  Trustee
 Martha Tropeano  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
@@ -28,12 +36,18 @@ Motion: made by Sara Marino, seconded by Rosemarie Rivoli, to approve the March 
 Board Meeting Minutes. Vote Yes: Kevin Borsilli, Rocco Celentano, Sara Marino, Rosemarie Rivoli,
 Joan George and Martha Tropeano. Frank Weber abstained.
 Executive Minutes
-Motion: made by Sara Marino, seconded by Rosemarie Rivoli, to approve the March 13, 2024 Executive
-Session Minutes. Vote Yes: Kevin Borsilli, Rocco Celentano, Sara Marino, Rosemarie Rivoli, Joan
+Session indeby Sate Yes. Kevin Bors, Reco Rivalan o, Sara Matin, Rosemarie A Voi, Vive
 George and Martha Tropeano. Frank Weber abstained.
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6ae2c02a-96d8-48d9-9045-0992576f28e6/04_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Personnel
+Motion: made by Rocco Celentano, seconded by Sara Marino, to accept the resignation of Library
+Assistant, Passport Acceptance Agent Judith Maniaci effective March 21, 2024. Vote Yes: Kevin
+Borsilli, Rocco Celentano, Joan George, Sara Marino, Rosemarie Rivoli, Martha Tropeano and Frank
+Weber.
+Motion: made by Sara Marino, seconded by Martha Tropeano to accept the resignation of Librarian
+(Teen) Lauren Parnagian effective April 10, 2024. Vote Yes: Kevin Borsilli, Rocco Celentano, Sara
 Marino, Rosemarie Rivoli and Martha Tropeano. Joan George and Frank Weber abstained.
 Motion: made by Sara Marino, seconded by Martha Tropeano to approve the appointment of Lauren
 Parnagian, Branch Services Manager at an annual salary of $72,253.00, effective April 11, 2024.
@@ -43,7 +57,8 @@ Motion: made by Sara Marino, seconded by Rocco Celentano to approve the job desc
 Coordinator of Strategy and Communication. Vote Yes: Kevin Borsilli, Rocco Celentano, Sara Marino,
 Rosemarie Rivoli and Martha Tropeano. Vote No: Joan George Abstained: Frank Weber
 Motion: made by Sara Marino, seconded by Martha Tropeano to acknowledge and approve the
-remas: Kevi Bossil i pens Celer tano, Jan Heorge, Sara Mario, Ko semari Rivoli, Martha
+reprimand and three-day suspension of Employee #1450, March 26 through March 28, 2024.
+Vote Yes: Kevin Borsilli, Rocco Celentano, Joan George, Sara Marino, Rosemarie Rivoli, Martha
 Tropeano and Frank Weber.
 Finance
 Bill Listing
@@ -55,12 +70,18 @@ Friends of the Library Introduction
 Mr. Borsilli introduced the President of the Friends of the Library, Gary Johnson. Mr. Johnson stated he is
 looking forward to working with the Library and holding fundraisers. Board Members thanked Mr. Johnson
 for his efforts.
-PMC (Keyless Entry Contractor) Q&A
+PMC (Keyless Entry Contractor) QUA
 Brett Bertiger from PMC explained the keyless entry system. Mr. Bertiger answered Board Members
 questions. Mr. Bertiger will submit two more estimates to the Director.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6ae2c02a-96d8-48d9-9045-0992576f28e6/04_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+New Business
+Bank Accounts - Interest Rates
+Dr. George stated the current interest rates for all of the libraries bank accounts were included in the board
+packet. It was asked who was in charge of reviewing interest rates of bank accounts. The executive assistant
+reports the numbers and the Director is in charge of overseeing the accounts. Dr. George said the interest
+rates may be negotiable.
 Director's Report
 Statistics
 Mr. Weber asked if the statistics will be included in the monthly director's report. Ms. Jenkin stated it was
@@ -83,15 +104,21 @@ Finance
 No report.
 Outreach/Marketing
 No report.
+3
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/6ae2c02a-96d8-48d9-9045-0992576f28e6/04_10_2024_Library_Board_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Personnel and Negotiations
+Mrs. Marino gave an update on the approved position for Coordinator of Strategy and Communications.
+Mrs. Marino announced the Director has received her evaluation.
+Policy
+No report.
 Technology
 Ms. Jenkin announced she forwarded information to the Technology Committee and is hoping for a meeting
 in the next month as there are matters that need attention. There was a discussion regarding staff and public
-computers that need replacement. Ms. Jenkin explained LMXAC has done a group purchase, which would
+computers that need replacement. Ms. Jenkin explained LMxAC has done a group purchase, which would
 save the library $157 per computer. Ms. Jenkin stated the total needed is 39. Ms. Jenkin explained the
-order needs to be placed by April 24th. Ms. Jenkin suggested purchasing 15 computers now and purchase
+order needs to be placed by April 24". Ms. Jenkin suggested purchasing 15 computers now and purchase
 another 15 next year.
 Motion: made by Sara Marino, seconded by Rosemarie Rivoli to authorize the purchase of computers up
 to $17,500.00. Vote Yes: Kevin Borsilli, Rocco Celentano, Joan George, Sara Marino, Rosemarie Rivoli
@@ -103,8 +130,8 @@ entry. The Board thanked Mr. Johnson for his comments.
 Adjournment
 Motion: made by Rocco Celentano, seconded by Rosemarie Rivoli to adjourn the meeting at 8:53 p.m.
 All in favor.
-Respectfully submitted,
-Sosemane Kind
+Besagetuly submitted.
+Koreani Kirchi
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: May 8, 2024

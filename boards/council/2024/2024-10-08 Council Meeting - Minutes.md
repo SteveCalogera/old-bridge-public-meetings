@@ -89,18 +89,21 @@ RESOLUTION NO. 24-239
 RESOLUTION AUTHORIZING THE PAYMENT OF BILLS, CLAIMS AND STATEMENTS AGAINST THE
 TOWNSHIP OF OLD BRIDGE IN THE TOTAL AMOUNT OF $ 25,931,603.56
 WHEREAS, the Business Administrator is responsible for approving all vouchers subject to
+preaudit and control; and
 WHEREAS, the Director of Finance is responsible for the preaudit, disbursement and control over
 all expenditures to ensure that budget appropriations are not exceeded; and
 WHEREAS, the finance committee of the Township Council are satisfied that with respect to the
 bill listing detailed below, there is a corresponding detailed bill or voucher supporting each payment and
 confirmation that goods or services have been received or rendered; and
 WHEREAS, the Township Council therefore desires to approve payment of the bills, claims and
+statements of the Township of Old Bridge as stated herein.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
+hereby approved and filed as necessary.
 10/08/2024  Accounts Payable
-09/13/2024
+09/13/2024  1,096,616.92
 09/13/2024  Payroll Overtime
 09/27/2024
 09/27/2024  Payroll Overtime
@@ -112,6 +115,7 @@ Liquor License # 1209-33-035 from Rt. 35 Associates, LLC. to Redd's Tavern Corp.
 premises located at 1103 Route 35, Laurence Harbor, NJ 07735 was approved with conditions.
 Ayes: Council Persons Accettulli, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -242,6 +246,7 @@ ORDINANCE AMENDING CHAPTER 169 "FESTIVALS; MASS GATHERINGS" SPECIFICALLY §169-1
 ISSUANCE OF LICENSE"
 SECTION 1: PURPOSE
 The purpose of this Ordinance is to amend §169-1 entitled "License required; Fee; Definitions;
+Restrictions" and §169-2 entitled "Conditions for issuance of license" to add language on fees, modify
 threshold numbers and requirements.
 SECTION 2: ORDINANCE
 BE IT ORDAINED that Chapter 169 "Festivals; Mass Gatherings", §§169-1 and 169-2 of the Code of the
@@ -280,6 +285,7 @@ this chapter, provided that the Council is-satisfied that the variance would be 
 G. This chapter shall apply to government-sponsored affairs held on regularly established
 fairgrounds and to assemblies required to be licensed by other ordinances and
 requlations of the Township of Old Bridge. The Township has the authority to waive any
+fees that may be imposed under this chapter.
 H. This chapter shall not apply to the conduct of any festivals or mass assemblies which are
 conducted by any operator of a racetrack which is licensed under Chapter 373, Racetracks, of
 this Code, which has as its primary purpose the showing or selling of vehicles, components, parts
@@ -316,6 +322,7 @@ facilities, including plans that detail the construction of the facilities and l
 applicant will provide the names and contact information for the contracted event medic
 services with confirmation of contract and availability of the private medic services
 ATTENDANCE  BLS UNITS REQUIRED  ALS UNITS REQUIRED
+250-999
 1,000-4,999  2
 5,000-9,999  З  1
 (6) If the assembly is to continue during hours of darkness, illumination sufficient to light the
@@ -395,6 +402,7 @@ consideration of the nature of the assembly.
 (9) The plans of the applicant to limit the maximum number of people permitted to assemble.
 (10) The plans for fencing the location of the assembly and the gates contained in such fence.
 (11) The plans for supplying potable water, including the source, amount available and location of
+outlets.
 (12) The plans for providing toilet and lavatory facilities, including the source, number and
 location, type and means of disposing of deposits of waste
 (13) The plans for holding, collecting and disposing of solid waste material.
@@ -406,6 +414,7 @@ power and the location on the land. The plan shall include an emergency backup p
 (16) The plans for the parking of vehicles, including the size and location of lots, points of
 highway entry and interior roads, including routes between highway access and parking lots.
 Approved state permits must be furnished if required.
+(17) (Reserved)
 Combined Council Meeting October 8, 2024  Page 6 of 21
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/88522697-b641-425c-af6f-4ee130310fe3/October_8_2024_Mintues_Signed.pdf?disposition=inline#page=7) (text recognition)
@@ -443,10 +452,12 @@ conditions necessary for the issuance of or contained in the license are not com
 condition previously met ceases to be complied with.
 § 169-7. Enforcement; violations and penalties
 A. The provisions of this chapter may be enforced by injunction in any court of competent
+jurisdiction.
 B. The holding of any outdoor assembly in violation of any provision or condition contained in this
 chapter shall be viewed as a public nuisance and may be abated as such.
 C. Any person who violates any section or who violates any condition upon which he is granted a
 license may be fined or imprisoned in accordance with the general penalty provisions in Chapter 1,
+Article II, Penalty.
 § 169-8. Commercial flea markets; license fee.
 Applicants or the person or persons having control over, or ownership of any commercial flea market shall
 pay $1 per table per day license fee to the Township Clerk for a license to operate said market. Said fee
@@ -515,10 +526,13 @@ provisions of the Local Public Contract Law N.J.S.A.40a: 11-5(1)(A)(I) since the
 performed by a person authorized by law to practice a recognized profession.
 Notice of a contract for Professional Services shall be published in the official newspaper of the
 6.  The contract shall be kept on record and on file in the office of the Township Clerk for public
+inspection.
 This Resolution is conditioned upon the following:
 Formal execution of a contract approved by the Director of Law which is signed by the Mayor and
+Township Clerk.
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the vendor with signing the mandatory affirmative action language required by
+law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with affirmative action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
@@ -558,6 +572,7 @@ to exceed the sum of $10,000.00 pursuant to the proposal on file at the Office o
 Township Clerk.
 The award of the contract is contingent upon the issuance of a Certification of Availability
 of Funds, Cert #3097 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the contract documents
 necessary to effectuate the award of this contract. The Township Attorney shall review
 any and all contractual documents prepared in furtherance of this award.
@@ -573,6 +588,7 @@ A.  Formal execution of a contract approved by the Director of Law which is sign
 Mayor and Township Clerk.
 B.  Issuance of a Certificate of Availability of Funds as aforesaid.
 C.  Compliance by the vendor with signing the mandatory affirmative action language
+required by law.
 D.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or
 otherwise complying with affirmative action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
@@ -642,6 +658,7 @@ include this additional amount as a revenue.
 NOW, THEREFORE, BE IT RESOLVED that the council of the Township of Old Bridge hereby
 requests the Director of the Division of Local Government Services to approve the insertion of an item of
 revenue in the budget of the year CY 2024 in the sum of $4,000.00 which is now available as a revenue
+from:
 2024 Middlesex County Office on Aging Information & Assistance Grant
 BE IT FURTHER RESOLVED that a like sum of $4,000.00 be and the same is hereby
 appropriated under the caption of:
@@ -1070,6 +1087,7 @@ An amendment to the contract for legal services is approved for Christopher Dast
 law office Dasti & Associates, with offices at 310 Lacey Road, Forked River, New Jersey
 08731 to provide legal services as stated above, including costs and expenses, to
 increase the contract amount by $1,000.00 for a total not to exceed the sum of
+$2,500.00.
 The scope of the work to be performed by Christopher Dasti of the law office Dasti &
 Associates shall be for legal representation in the matter of Northwood Manor at Old
 Bridge, LLC V. Zoning Board of Adiustment of The Township of Old Bridge and Old
@@ -1120,12 +1138,14 @@ to CGP&H LLC for Professional Services to act as an Administrative Agent Consult
 Housing Program in the Township of Old Bridge for the months of January 1, 2024, through December 31,
 WHEREAS, pursuant to the terms of the Contract executed by CGP&H, the fee to be paid for
 services rendered by the Contractor not to exceed $50,000.00 (COAH) based on the services specified in
+CGP&H's proposal; and
 WHEREAS, CGP&H by way of letter dated August 26, 2024, has requested an increase in
 funding in the amount of $20,000.00 due to what they describe as "Robust" Home Improvement Program,
 and the case management work required for the balance of 2024; and
 WHEREAS, Business Administrator, Anahita Feltz, is authorized by ordinance to enter into
 contracts pursuant to New Jersey law; and
 WHEREAS, CGP&H LLC located at 1249 South River Road, Suite 301, Cranbury, New Jersey
+08512; and
 WHEREAS, the Township Council wishes to approve an amendment in the amount of $20,000.00
 (COAH) to the contract with CP&H LLC to act as an Administrative Agent Consultant for the Affordable
 Housing Program for a total amount not to exceed $70,000.00.
@@ -1189,11 +1209,13 @@ ORDINANCE NO. 24-16
 ORDINANCE OF THE TOWNSHIP OF OLD BRIDGE TO REZONE CERTAIN PROPERTIES FROM
 OG1 - GENERAL OFFICE ZONING DISTRICT TO THE EDO1 - ECONOMIC DEVELOPMENT
 OPPORTUNITY ZONING DISTRICT AND TO AMEND §250-35 ENTITLED "ZONING MAP"
+ACCORDINGLY
 WHEREAS, it is the intent and purpose of the Municipal Land Use Law (the "MLUL") to
 encourage municipal action to guide the appropriate use or development of all lands in the State, in a
 manner which will promote the public health, safety, morals, and general welfare; and
 WHEREAS, pursuant to N.J.S.A. 40:55D-62(a), reasonable consideration must be given to the
 character of each district and its suitability to particular uses, and appropriate uses must be encouraged;
+and
 WHEREAS, N.J.S.A. 40:55D-89 further provides that the governing body shall at least every ten
 years provide for a general reexamination of its master plan and development regulations by the planning
 WHEREAS, the Township of Old Bridge Planning Board (hereinafter the "Board") previously
@@ -1275,6 +1297,7 @@ Attorney Roselli noted that the State is scheduled to announce the new Affordabl
 the end of the month.
 On a motion by Councilman Accettulli, seconded by Councilman Paskitti, with everyone present in
 favor, the report of the Administrator was accepted.
+Roll Call:
 Ayes: Council Persons Accettulli, Desai, Garcia, Murphy, Paskitti, Council Vice President Dr.
 Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -1342,11 +1365,13 @@ LAURENCE HARBOR FIRE DEPARTMENT TURNS 100 YEARS OLD
 Congratulations to the Laurence Harbor Fire Department who will celebrate their 100th Anniversary
 this month! The Township thanks all the current and former volunteers for their devotion and
 acknowledges their 100-year dedication to the residents of Old Bridge
+PUBLIC COMMENT
 An Old Bridge Resident stated that non-profit organizations receive $500 for Participating in the Old
 Bridge Clean Communities Program. The Old Bridge Historical Society participated in the Program. A
 Group was assigned to pick up litter on Old Amboy Road on Saturday, October 5, 2024. Helping in the
 cleanup were Councilman Garcia, Council Vice President Dr. Greenberg-Belli, Council President Sohor,
 Mayor Walker, and Senator Henry. He thanked them for helping to make Old Bridge a cleaner, nicer
+looking place in which to live.
 An Old Bridge Resident stated that dishonesty is unacceptable especially in government. She objected to
 a text message that was sent out. She also objected to actions at Old Bridge Day and the placement of
 group tables. She is concerned about the cancellation of the Ethics Board Meetings.
@@ -1394,5 +1419,6 @@ Nays: None
 Abstentions: None
 Absent from Dais: None
 Mary R. Sohor, President
+ales
 Kathryn Hutchinson, Township Clerk
 Combined Council Meeting October 8, 2024  Page 21 of 21

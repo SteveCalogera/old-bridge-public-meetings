@@ -436,7 +436,13 @@ GENERAL PUBLIC COMMENTS
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
-1 & 3 ON INE AA MA TIME TOWN OF OU DAGE DE
+TOWNSHIP OF OLD BRIDGE PLANNING BOARD
+RESOLUTION
+RESOLUTION OF THE TOWNSHIP OF OLD BRIDGE PLANNING BOARD
+RECOMMENDING THE PROPERTIES IDENTIFIED AS BLOCK 7000, LOTS
+4.11 & 4.14; BLOCK 8005, LOTS 3, 5 & 5.11; BLOCK 9000, LOTS 9, 12.22, 29, 30,
+41.12, 41.13, 42.11, & 42.12; BLOCK 10254, LOTS 7 & 9; AND BLOCK 10259, LOTS
+1.11 & 3 ON THE TAX MAP OF THE TOWNSHIP OF OLD BRIDGE BE
 DESIGNATED AS AN AREA IN NEED OF NON-CONDEMNATION
 REDEVELOPMENT.
 WHEREAS, the New Jersey Local Redevelopment and Housing Law, N.J.S.A.
@@ -469,11 +475,17 @@ consecutive weeks, the last publication being not less than 10 days prior to the
 hearing, and a copy of the public notice was mailed at least 10 days prior to the date set for the
 Old Bridge Planing Board Resolution
 U.S. Hwy 9, Jake Brown Road & White Oak Lane AINS
-April 6, 2021  - 1 -
+April 6, 2021
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=7) (text recognition)
 
-Study Area should be recommended to be an area in need or non-condemnation redevelopment,
+hearing to the owner of the properties within the Study Area regarding the scheduled hearing
+before the Board to determine whether the designated Study Area should be recommended as an
+area in need of non-condemnation redevelopment and/or rehabilitation; and
+WHEREAS, public hearing was scheduled on April 6, 2021; and
+WHEREAS, on April 6, 2021, Veena Sawant, Township Planner, provided testimony to
+the Board regarding her investigation, findings and recommendations pertaining to whether the
+Study Area should be recommended to be an area in need of non-condemnation redevelopment;
 and
 WHEREAS, the Board received comments, but no objections from the property owners
 or public regarding whether the Study Area should be recommended as an area in need of non-
@@ -482,30 +494,38 @@ WHEREAS, the Board having considered the evidence and testimony presented, hereb
 finds and concludes as follows:
 1.  The Hearing before the Board was advertised and noticed in accordance with the LRHL
 and took place on April 6, 2021.
-Veena Sawant, ACE, P.P., was duly sworn and her credentials and expertise as
+Veena Sawant, AICP, P.P., was duly sworn and her credentials and expertise as a
+Licensed Professional Planner in the State of New Jersey were accepted by the
 Board.
 The following documents were presented and relied upon by the Board:
 • Map of Study Area
-• Area in Need of Investigation Study, Intersection of Jake Brown Road & U.S.
+• "Area in Need of Investigation Study, Intersection of Jake Brown Road & U.S.
 Hwy 9 & Intersection of Jake Brown Road & White Oak Lane" prepared by
 Ms. Sawant, dated April 6, 2021.
-4.  The Study Area consists of sixteen (16) parcels, which are identified as Block 7000,
+The Study Area consists of sixteen (16) parcels, which are identified as Block 7000,
 Lots 4.11 & 4.14; Block 8005, Lots 3, 5 & 5.11; Block 9000, Lots 9, 12.22, 29, 30,
 41.12, 41.13, 42.11, & 42.12; Block 10254, Lots 7 & 9; and Block 10259, Lots 1.11
 & 3 on the Tax Map of the Township of Old Bridge. The Study Area is
 approximately 823+/- acres located five zoning districts: R-40 and R-120
 Residential Zones, EDO-3, Economic Development Opportunity Zone, OG-2
 Office General Zone, and SD-1 Special Development Zone.
-On January 26, 2021, the Township Council adopted a Resolution authorizing the
+5.  On January 26, 2021, the Township Council adopted a Resolution authorizing the
 Board to undertake a preliminary investigation to determine whether the Study
 Area should be declared an area in need of non-condemnation redevelopment
 pursuant to the LRHL. On February 16, 2021, the Board authorized the Township
 Old Bridge Planing Board Resolution
 U.S. Hwy 9, Jake Brown Road & White Oak Lane AINS
-April 6, 2021  2 -
+April 6, 2021
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=8) (text recognition)
 
+Planner to prepare a Map of the Study Area and a preliminary investigation report
+to determine whether the Study Area is in need of non-condemnation
+redevelopment pursuant to the LRHL.
+The Study Area is located along the intersection of Jake Brown Road and U.S.
+Highway 9, and the intersection of White Oak Lane and Jake Brown Road. The
+Study Area generally consists of vacant land, with some recreational uses and an
+institutional use.
 The preliminary investigation report concluded that the investigated area is in need
 of redevelopment and rehabilitation for various reasons, including that several
 parcels are significantly undersized and irregularly shaped; a majority of the parcels
@@ -519,7 +539,7 @@ the Zone Plan.
 The preliminary investigation report concluded that the following properties satisfy
 the statutory criteria for being declared a non-condemnation area in need of
 redevelopment in accordance with the following criteria of the Local
-Redevelopment and Housing Laws, N.J.S.A. 40A:12A-5:
+Redevelopment and Housing Laws, N.J.S.A. 40A: 12A-5:
 • Twelve (12) parcels within study area qualifies for Criteria C (Block 7000, Lot
 4.14, Block 8005, Lots 3, 5 & 5.11, Block 9000, Lots 9, 12.22, 29, 30, 41.12, 41.13
 & 42.12, Block 10254, Lot 9, and Block 10259, Lot 3);
@@ -527,22 +547,29 @@ Redevelopment and Housing Laws, N.J.S.A. 40A:12A-5:
 Block 8005, Lots 5 & 5.11, and Block 10254, Lot 7); and
 • Five (5) parcels within study area qualify for Criteria H (Block 7000, Lot 4.11,
 Block 9000, Lots 29 & 42.11, Block 10254, Lot 7, and Block 10259, Lot 1.11).
-In addition, Section 3 of the Local Redevelopment and Housing Law provides that
+9.  In addition, Section 3 of the Local Redevelopment and Housing Law provides that
 a redevelopment areaimay include land, buildings, or improvements, which of
 themselves are not detrimental to the public health, safety or welfare, but the
 inclusion of which is found necessary, with or without change in their condition,
-for the effective redevelopment of the area in which they are a part." N.J.S.A.
-40A: 12A-3. The properties identified as Block 8005, Lots 3, 5 & 5.11, Block 9000,
+for the effective redevelopment of the area in which they are a part. N.J.S.A.
+40A:12A-3. The properties identified as Block 8005, Lots 3, 5 & 5.11, Block 9000,
 Lots 29, 30, 41.12, 41.13, 42.11 & 42.12, Block 10254, Lot 9, and Block 10259,
 Lots 1.11 & 3 are a necessary and integral part of this Redevelopment Study and
 therefore meets the criteria of Section 3 and should be included as a non-
 condemnation area in need of redevelopment.
 Old Bridge Planing Board Resolution
 U.S. Hwy 9, Jake Brown Road & White Oak Lane AINS
-April 6, 2021  • 3 -
+April 6, 2021  - 3 -
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=9) (text recognition)
 
+The Board found the preliminary investigation report with changes discussed at the
+hearing and testimony of Ms. Sawant to be credible. The Board recognized Ms.
+Sawant's extensive experience and knowledge of the Township based on her
+service as the Township Planner. The Board specifically adopted the findings and
+recommendations set forth in the preliminary investigation report and testimony of
+Ms. Sawant that the entire Study Area meets the criteria to be an area in need of
+non-condemnation redevelopment as set forth herein.
 NOW, THEREFORE, BE IT RESOLVED by the Township of Old Bridge Planning
 Board, County of Middlesex, State of New Jersey, as follows:
 1.  Investigation and planning analysis indicate the Study Area should be
@@ -554,18 +581,17 @@ are hereby accepted by the Board and incorporated herein.
 The Board recommends the Council of the Township of Old Bridge declare the
 entire of the Study Area to be an area in need of non-condemnation redevelopment
 pursuant to the provisions of the LRHL as set forth herein.
-The Board Secretary is directed to transmit a copy of the preliminary investigation
+4.  The Board Secretary is directed to transmit a copy of the preliminary investigation
 study and this Resolution to the Council of the Township of Old Bridge for
 consideration.
 This Resolution shall take effect immediately.
 BE AND THE SAME IS HEREBY APPROVED
 I hereby certify that the above is a true copy of the Resolution adopted by the Planning
-Board of the Township of Old Bridge on April 6, 2021.
-saun
-Dawn Borbely,
+Board of the Township of Old Bridge on April, 2LN
+Jawn Borbely, Board Vice Secretary
 Motion to Approve: Barbara Cannon
 Second:  Erik DePalma
-Erik DePalma, Daniel Renna, Edward Lauer, Steve Mamakas, Barbara
+Ayes:  Erik DePalma, Daniel Renna, Edward Lauer, Steve Mamakas, Barbara
 Cannon, Ernest Schmitz, Kasey Lenning, Martin Pinck, Chairman Dean
 Marucci
 Nays:  None
@@ -573,13 +599,19 @@ Abstain:  None
 Absent:  Kevin Garcia
 Old Bridge Planing Board Resolution
 U.S. Hwy 9, Jake Brown Road & White Oak Lane AINS
-April 6, 2021  -4-
+April 6, 2021  - 4 -
 
 ## [Page 10](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=10) (text recognition)
 
-Old Bridge Planing Board Resolution
-U.S. Hwy 9, Jake Brown Road & White Oak Lane AINS
-April 6, 2021  -5-
+Motion to Memorialize:  Barbara Cannon
+Martin Pinck
+Erik DePalma, Daniel Renna, Edward Lauer, Steve Mamakas, Barbara
+Cannon, Ernest Schmitz, Kasey Lenning, Martin Pinck, Chairman Dean Marucci
+Nays:  None
+Abstain:  None
+Absent:  Kevin Garcia
+OrS By 9, Pake rover pad de White Oak Lane AINS
+April 6, 2021  - 5-
 
 ## [Page 11](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=11) (text recognition)
 
@@ -589,72 +621,133 @@ January 26, 2021
 
 ## [Page 12](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=12) (text recognition)
 
-GLENDALE STUDIO
+*(blank page)*
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=13) (text recognition)
 
-DIVA
-GLENDALE STUDIO
+*(blank page)*
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=14) (text recognition)
 
+50
+о02N | T.38 | 284757 |
 50 VERONICA AVENUE
 
 ## [Page 15](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=15) (text recognition)
 
+BOHLER //
 JAKE BROWN
-- NORTH SITE
-GUN CLUB  JAKE BROWN
-SITE  SOUTH SITE
-JAKE BROWN SOUTH SIT
+MORTH SITE
+JAKE BROWN
+SEFVE OLD PRIDGE
+BOHLER //
+AERIAL
 
 ## [Page 16](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=16) (text recognition)
 
-*(blank page)*
+BOHLER//
+BROWN ROAD
+A HOW LONE CHEAT
+ROSTE 9
+BOHLER //
+LEGEND
+BLOCKING
+EXHIBIT
+-
 
 ## [Page 17](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=17) (text recognition)
 
-ısas
+BOHLER //
+ONINES
 ROUTE 9
-OAD  TRELL
+ROAD
+BOHLER //
+LEGEND
+AKE BROW
+BLOCKING
+EXHIBIT
+1
 
 ## [Page 18](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=18) (text recognition)
 
-*(blank page)*
+BOHLER//
+REVISIONS
+V ROAD EXTENSION
+BOHLER //
+JAKE BROWN ROAD
+BLOCKING
 
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=19) (text recognition)
 
-*(blank page)*
+BOHLER//
+BOHLER //
+LEGEND
+BLOCKING
+-
 
 ## [Page 20](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=20) (text recognition)
 
-*(blank page)*
+BOHLER//
+JAKE BROWN ROAD  COTTRELLROAD
+ROUTE 9  A HOW LONG THEAT
+BOHLER //
+CONCEPT
+PLAN
+- 1
 
 ## [Page 21](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=21) (text recognition)
 
+BOHLER//
 ROUTE 9
+CONCEPT PLAN
+THI CON PAD
+COTTRELL ROAD  BOHLER //
+JAKE BROWN ROAD
+CONCEPT
+PLAN
+- 1
 
 ## [Page 22](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=22) (text recognition)
 
-JAKE BROWN RO
-ENSION
+BOHLER//
+E OAK LANE  XTENSION
+BOHLER //
+- LAM
+CONCEPT
+PLAN
 
 ## [Page 23](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=23) (text recognition)
 
-*(blank page)*
+BOHLER //
+KE BROWN BOAL
+ROAD
+BOHLER //
+WHITE OAK LANE
+CONCEPT
+PLAN
+1
 
 ## [Page 24](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=24) (text recognition)
 
-ROUTE BA2
+BOHLER//
+REVISIONS
 BLOCK: 11250
 LOT: 1.12
 BLOCK: 11251
 LOT: 20
+20 20
 BLOCK: 11252
 LOT: 4
+BOHLER //
+EXHIBIT
 
 ## [Page 25](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/527c52e2-1361-4e52-85f3-03725f0015df/2021-04-06_Planning_Board_Meeting_Minutes.pdf?disposition=inline#page=25) (text recognition)
 
+Bureau of Fire Prevention
+Fire District 3
+913 Englishtown Road Old Bridge, New Jersey 08857
+Telephone: (732) 723-1124  Email: Firedistrict3@obfd3.com  Fax: (732) 723-9658
+MEMO
 TO:  Veena Sawant, Township Planner
 FROM:  Thomas Hart, Fire Marshal
 DATE:  January 22, 2021

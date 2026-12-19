@@ -6,6 +6,13 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb00b967-b4e0-403a-9e87-0cc5cbe317bb/09_10_2025_BOARD_MINUTES.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+SEPTEMBER 10, 2025
+Present:  Sara Marino  President
+Rosemarie Rivoli  Secretary
+Frank Weber  Trustee
 Martha Tropeano  Mayor's Alternate
 Rocco Celentano  Supt. Of Schools' Alternate
 Dawn Jenkin  Library Director
@@ -34,6 +41,11 @@ Rivoli, Martha Tropeano and Frank Weber
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb00b967-b4e0-403a-9e87-0cc5cbe317bb/09_10_2025_BOARD_MINUTES.pdf?disposition=inline#page=2) (text recognition)
 
+Executive Minutes
+Motion: made by Martha Tropeano, seconded by Rosemarie Rivoli, to approve the August 6,
+2025 Executive Session Minutes. Vote Yes: Rocco Celentano, Sara Marino, Rosemarie Rivoli,
+Martha Tropeano and Frank Weber
+Personnel
 Motion: made by Sara Marino, seconded by Rocco Celentano to accept the resignation of Library
 Assistant Jenna Gervase, effective September 19, 2025. Vote Yes: Rocco Celentano, Sara
 Marino, Rosemarie Rivoli, Martha Tropeano and Frank Weber
@@ -65,6 +77,12 @@ Rocco Celentano, Sara Marino, Rosemarie Rivoli, Martha Tropeano and Frank Weber
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb00b967-b4e0-403a-9e87-0cc5cbe317bb/09_10_2025_BOARD_MINUTES.pdf?disposition=inline#page=3) (text recognition)
 
+Motion: made by Rocco Celentano, seconded by Sara Marino to approve the 10 percent Out-of-
+title work stipend for Felisha Fleming for additional duties for each day worked from August 27,
+2025 through September 4, 2025 in the absence of the Library Director. Vote Yes: Rocco
+Celentano, Sara Marino, Rosemarie Rivoli, Martha Tropeano and Frank Weber
+Finance
+Bill Listing
 Motion: made by Rocco Celentano, seconded by Martha Tropeano to approve the September 10,
 2025 bill listing in the amount of $200,031.97. Vote Yes: Rocco Celentano, Sara Marino,
 Rosemarie Rivoli and Martha Tropeano. Frank Weber abstained.
@@ -92,6 +110,11 @@ Years Eve. The Laurence Harbor Branch staff will report to the Main Branch both 
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb00b967-b4e0-403a-9e87-0cc5cbe317bb/09_10_2025_BOARD_MINUTES.pdf?disposition=inline#page=4) (text recognition)
 
+Director's Report
+Wi-Fi Usage Report
+Ms. Jenkin announced the Board will receive a report on wi-fi usage next month.
+HVAC
+Ms. Jenkin gave an update regarding the new HVAC contractor. Ms. Jenkin stated the new vendor
 is able to maintain the HVAC software systems that controls all of the units as well as the actual
 physical units.
 STEM Programming
@@ -116,12 +139,20 @@ Mr. Celentano reported a meeting was held last week. Mr. Celentano explained the
 projects and the specifications from the Architect. The specifications were sent to ESCNJ and the
 company they recommended estimated a total cost of $598,500.00. The Architect advised the bid
 was too high and received a price through the MOESC in the amount of $524,036.00. Mr.
+4
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb00b967-b4e0-403a-9e87-0cc5cbe317bb/09_10_2025_BOARD_MINUTES.pdf?disposition=inline#page=5) (text recognition)
 
+Celentano said the third option would be to go out to bid. Mr. Celentano said the committee
+recommends moving forward with the MOSEC Cooperative.
+Mr. Celentano stated in August 2023 there was a Capital Draft Plan that was presented. Mr.
+Celentano stated it was then voted on at the October 11, 2023 meeting. The funds were officially
+moved into the Capital Fund with the approval of the Capital Plan. Mr. Celentano stated there is
+currently over $1 million dollars in the Capital Fund. The Building and Grounds Committee
+recommends the Board move forward with deciding on one of the bids at the next meeting. Mr.
 Celentano requested all information be sent out to the full Board so questions can be answered
 before the next meeting. It was requested questions be submitted to the committee by September
-26".
+26*h.
 Mr. Celentano stated two quotes were submitted to the committee on August 4, 2025 for the
 Lighting renovation. Both quotes were over the bid threshold. Mr. Celentano is recommending
 the Library go out to bid.
@@ -145,7 +176,11 @@ No report.
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/fb00b967-b4e0-403a-9e87-0cc5cbe317bb/09_10_2025_BOARD_MINUTES.pdf?disposition=inline#page=6) (text recognition)
 
-Kosengani Find
+Adjournment
+Motion: made by Rosemarie Rivoli, seconded by Martha Tropeano to adjourn the meeting at 8:00
+p.m. All in favor.
+Respectfully submitted,
+osemare find
 Rosemarie Rivoli, Secretary
 Library Board of Trustees
 Date Approved: October 8, 2025

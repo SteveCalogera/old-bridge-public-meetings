@@ -114,7 +114,7 @@ and except the salaries paid to the director of each department, which shall be 
 pursuant to N.J.S.A. 40:69A-180 (c).
 NOW, THEREFORE, BE IT ORDAINED, by the Township Council of the Township of Old
 County of Middlesex State of New Jersey as follows:
-The salaries of the designated Township Officers and Employees for calendar year
+SECTION I.  The salaries of the designated Township Officers and Employees for calendar year
 2026 is attached hereto as Schedule "A" and unless otherwise noted, said salaries shall be retroactive
 to January 1, 2026.
 SECTION II. All other ordinances or parts of ordinances inconsistent or in conflict with this ordinance
@@ -212,6 +212,7 @@ TOWNSHIP OF OLD BRIDGE "PROVIDER" AND OLD BRIDGE PUBLIC LIBRARY "RECIPIENT"
 FOR USE OF TOWNSHIP QUALIFIED PURCHASING AGENT "QPA" SERVICES
 WHEREAS, the Township of Old Bridge (Provider) desires to enter into a Shared Services
 Agreement with the Old Bridge Public Library (hereinafter "Library") (Recipient) for purposes of providing
+the Public Library with Qualified Purchasing Agent "QPA" services; and
 WHEREAS, the Township of Old Bridge has agreed to provide the Old Bridge Public Library with
 Qualified Purchasing Agent "QPA" and related services for no annual cost per month or annually; and
 WHEREAS, the Shared Services agreement shall set forth the insurance requirements and
@@ -445,6 +446,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey, that the bids received in regard to Contract #2025-61 for snow
 removal on Township roadways in Zone's 1A, 1B, 3A, 4A, 4B, 4C, 6A, 6B, 7A, 7B, 8A, 8B, 8C, & 8D is
 hereby rejected at this time as the bid amounts substantially exceeds the Township's cost estimates for
+these services.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-75
 RESOLUTION APPROVING CONTRACT #2026-31PS WITH ANIMAL ALLIANCE AS TOWNSHIP
@@ -507,6 +509,7 @@ Bridgewater Veterinary Hospital
 Bridgewater, NJ 08807
 WHEREAS, the Fair and Open Process Review Committee reviewed the proposals and finds that
 Bridgewater Veterinary Hospital is qualified to provide the required services to the Township of Old
+Bridge; and
 WHEREAS, the Fair and Open Process Review Committee recommends that the
 Township Council approve Contract #2026-31PS with Bridgewater Veterinary Hospital to provide
 veterinarian services for the Township of Old Bridge for calendar year 2026 in accordance with its
@@ -612,9 +615,10 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, New Jersey, that in accordance with N.J.S.A. 40A:4-20, an emergency temporary
 appropriation be and same is hereby made for in the amount of $484,447.00 and that said emergency
 temporary appropriation shall be provided in full in the CY 2026 budget.
-Salary & Wages
+CURRENT BUDGET
+Salary & Wages  $ 150,000.00
 334,447.00
-TOTAL CURRENT BUDGET
+TOTAL CURRENT BUDGET  $ 484,447.00
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-79
 RESOLUTION APPROVING CY2025 RESERVE BUDGET TRANSFER IN THE AMOUNT OF $90,000
@@ -650,6 +654,7 @@ ITEMS REMOVED FROM CONSENT AGENDA
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
 with everyone present in favor, Item #C-1, Resolution No. 26-62 entitled, "Resolution Authorizing
 The Renewal Of License For Old Bridge Raceway Park, Inc. For The Year 2026" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
@@ -672,7 +677,7 @@ gatherings, social affair permits and games of chance.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, state of New Jersey that the license for Old Bridge Raceway Park is hereby
 renewed for the 2026 calendar year subject to the following terms and conditions:
-Old Bridge Raceway shall comply with the conditions and restrictions outlined in Chapter
+(1)  Old Bridge Raceway shall comply with the conditions and restrictions outlined in Chapter
 373 of the Township Code, except as modified herein;
 Old Bridge Raceway Park, Inc. is responsible for compliance and procurement of other
 necessary permits, permissions and licenses including, but not limited to, related to events, mass
@@ -782,6 +787,7 @@ Lehrer & Flaum, P.C. shall be representation of the Township as Special Counsel 
 connection with affordable housing related matters as stated herein.
 3.  A Certification of Availability of Funds #3236 has been received for this contract assuring
 that there are sufficient funds in the appropriation(s) to fund the purchases anticipated in
+the current budget year.
 The availability of a sufficient appropriation to fund the purchases authorized in this resolution is
 an express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any expenditure
@@ -796,6 +802,7 @@ Formal execution of a contract prepared and approved by the Director of Law whic
 signed by the Mayor and Township Clerk.
 Issuance of a Certificate of Availability of Funds as aforesaid
 Compliance by the Contractor with signing the mandatory affirmative action language
+required by law.
 No contract shall be considered awarded unless, and until, the above requirements are executed
 REPORT OF THE TOWNSHIP CLERK
 No report.
@@ -837,6 +844,7 @@ piece of equipment is ready out there, we're always looking for new techniques, 
 every storm.
 DISCUSSION ITEM
 Ordinance Discussion Chapter 30 Section 8-Limitations On Transfers And Issuance Of New
+Licenses
 The Council discussed amending Chapter 30-8 which states that no two liquor licenses can be within
 2,000 feet of each other with exceptions granted to licenses located on Routes 9, 18, 34 and 35 that have
 at least 100 yards of frontage on said highways. The ordinance allows for certain relief by way of a
@@ -844,6 +852,7 @@ variance granted by Council. It was agreed by Council that Attorney Roselli draf
 ordinance with the distance being reduced from 2,000 feet.
 On a motion by Councilman Accettulli, seconded by Councilman Von Stetton, with everyone
 present in favor, an agreement to amend Ordinance Chapter 30, Section 8, was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
@@ -857,6 +866,7 @@ a brief discussion, Council agreed not to make any amendments, and to discuss an
 with Administration, Department Heads, and the Police Department.
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
 with everyone present in favor, Amendments To Chapter 42 Of The Township Code Nepotism As It
+Refers To Elected Officials And Employees, was tabled for further discussion.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Abstentions: None
@@ -919,6 +929,8 @@ everyone present in favor, the meeting was adjourned at 9:06 pm.
 Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzolli, Von Stetten, Council
 Vice President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 Mary Sohor, President
 Adopted: April 7, 2026

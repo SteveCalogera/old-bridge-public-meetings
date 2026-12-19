@@ -50,6 +50,7 @@ favor, the determination of the Township Council was to approve the release of s
 guarantee.
 Roll Call Vote
 Ayes: Council Persons DePalma, Garcia, Murphy, Paskitti, Walker and Council President Sohor
+Nays:
 Abstentions: Council Person DeCaro
 Absent from Dias: Council Persons Desai and Dr. Greenberg-Belli
 A hearing was held on the release of a performance bond for Oak White LLC, aka Calvary Christian School
@@ -98,7 +99,7 @@ one new residential handicapped parking space set forth herein below.
 SECTION 2: 10-19.7b HANDICAPPED PARKING DESIGNATIONS
 Section 10-19.7b entitled "Handicapped parking on street for private residences is hereby amended by the
 addition of one new residential parking space as follows:
-Name of Street
+Name of Street  Location
 560 Greenwood Avenue  In front of house  Laurence Harbor, NJ
 SECTION 3: INCONSISTENT ORDINANCES
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are hereby repealed to
@@ -125,6 +126,7 @@ present in favor and one abstention, the first reading/introduction of the below
 Ordinance was approved.
 Roll Call Vote
 Ayes: Council Person DePalma, Garcia, Murphy, Paskitti, Walker and Council President
+Sohor
 Nays:
 Abstentions: Council Person DeCaro
 Absent from Dias:
@@ -138,7 +140,7 @@ SECTION 1:  PURPOSE
 The purpose of this Ordinance is to amend §169-1 entitled "License required; Fee; Definitions; Restrictions" and
 §169-2 entitled "Conditions for issuance of license" to add language on fees, modify threshold numbers and
 requirements.
-ORDINANCE
+SECTION 2:  ORDINANCE
 BE IT ORDAINED that Chapter 169 "Festivals; Mass Gatherings", §§169-1 and 169-2 of the Code of the Township
 of Old Bridge be and are hereby amended to read as follows [additions are bolded and underlined; deletions have
 §169-1 License required; fee; definitions; restrictions.
@@ -158,7 +160,7 @@ A company of persons gathered together at any location at any single time for an
 PERSON
 Any individual, natural human being, partnership, corporation, firm, company, association, society or
 group.
-C.  A separate license shall be required for each day and each location in which 1,000
+C.  A separate license shall be required for each day and each location in which 1,000  more
 people assemble or can reasonably be anticipated to assemble. The fee for  each license shall be $250
 The Township has the Authority to waive any fees  that may be required under Chapter 169.
 The license shall permit the assembly of only the maximum number of people stated  in the license
@@ -312,6 +314,7 @@ FIRST READING ORDINANCE
 On a motion by Council Person Paskitti seconded by Council Person DePalma, with everyone
 present in favor and one abstention, the first reading/introduction of the below listed
 Ordinance was approved.
+Roll Call Vote
 Ayes: Council Person DePalma, Garcia, Murphy, Paskitti, Walker and Council President
 Sohor
 Nays:
@@ -387,6 +390,7 @@ On a motion by Council Person DePalma, seconded by Council Person Paskitti, with
 present in favor and one abstention, the first reading/introduction of the below listed
 Ordinance was approved.
 Ayes: Council Person DePalma, Garcia, Murphy, Paskitti, Walker and Council President
+Sohor
 Nays:
 Abstentions: Council Person DeCaro
 Absent from Dias:
@@ -415,6 +419,7 @@ the Township for services rendered at an hourly rate in accordance with state an
 guidelines unless specifically set forth in this section below.
 Bargaining Agreement will be paid a Rate of $85.00 per hour. All other Patrolmen will be
 paid at a rate of time and a half (1-1/2 hrs.) of their current hourly rate of the Collective
+Bargaining Agreement on the date of the extra-duty assignment.
 2.  Sergeants will be paid at the rate of time and a half per hour (1-1/2 hrs.) based on the
 Salary quidelines of the Collective Bargaining Agreement on the date of the assignment.
 3.  Lieutenants will be paid at the rate of time and a half per hour
@@ -433,6 +438,7 @@ SECTION 5: EFFECTIVE DATE
 affixes his/her signature thereto and returns same to the Municipal Council by delivering it to the Municipal Clerk
 pursuant to NJSA 40A:69A-41 or (2) on the tenth day following presentment to the Mayor of the Ordinance
 pursuant to NJSA 40:69A-41 applicable when the Mayor has failed to return the Ordinance; whichever occurs
+first.
 B. If the Mayor vetoes the Ordinance (in the manner set forth at NJSA 40:69A-41), this Ordinance
 should become effective upon the Township Council's vote to override the Mayor's veto
 Notwithstanding any other provision hereof, this Ordinance should not take effect less than twenty
@@ -459,12 +465,14 @@ April 5, 2022, Council Combined Meeting  Page 7 of 21
 Council Person DePalma thanked the Mayor, Himanshu, Township Administrator/CFO and Dawn,
 Tax Collector/Finance Department for their presentation. Council Person DePalma also recognized
 the great job Mr. Shah, Township Administrator/CFO and the Finance Department does with the
+Township Budget.
 Council Person Paskitti commended the Finance Department on a tremendous job in keeping the
 municipal budget flat.
 Council Person Dr. Greenberg-Belli thanked all department heads that worked on the municipal
 budget. She stated that the Township has come a long way. She also like to also commend everyone
 for stabilizing the taxes despite Covid and not getting State aid
 Council Person Walker wanted to thank everyone in the Financial Department for all the hard work
+you put into the budget.
 Council President Sohor wanted to echo the sentiments of a job well-done on the municipal budget.
 Also, that we are moving in the right direction and making a positive impact.
 Council Person Murphy stated that he was very proud of the work that was done from the Finance
@@ -538,7 +546,8 @@ raised by taxation
 purposes in Type II School Districts only (N.J.S.A. 18A:9-3) and certification to the County
 Board of Taxation of the following summary of general revenues and appropriations
 (Item 5) Minimum Library Tax Levy (R.S. 40:54-8 et seq)
-(Sheet 43) Open Space, Recreation, Farmland, and Historic Preservation Trust Fund Levy
+(€ $ 3,004,404.00  (Sheet 43) Open Space, Recreation, Farmland, and Historic Preservation Trust Fund Levy
+SUMMARY OF REVENUES
 1. General Revenues  Surplus Anticipated  08-100  $ 9,500,000.00
 Miscellaneous Revenues  13-099  $13,721,248.00
 Anticipated
@@ -601,6 +610,7 @@ Council Person DePalma said it is good to see a lot of things will be going on w
 April 5, 2022, Council Combined Meeting  Page 9 of 21
 Council Person Walker is glad to see that the money is being put back into the residents and really
 appreciates all the improvements and thanked the Finance Department for all their work on the
+buaget.
 Council Person Greenberg-Belli stated it is great to know that the town taxes are going to those
 improvements speaks volume. We are getting there, and it is looking well. A great job to everyone
 who worked on the budget.
@@ -859,6 +869,7 @@ maximum principal amount of debt expected to be issued for payment of the cost o
 SECTION 11:
 This Bond Ordinance shall take effect 20 days after the first publication thereof after final adoption, as
 provided by the Local Bond Law.
+BILL LIST
 On a motion by Council Person DePalma, seconded by Council Person Walker, with everyone
 present in favor in the amount of $20,096,922.32 was approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Dr. Greenberg-Belli, Murphy, Walker
@@ -911,6 +922,7 @@ THE OAKS AT GLENWOOD- PHASE 1E FOR APPLICATION #20-01P
 BLOCK 7000 & 6303, LOTS 3.11, 1.11 & 7, 3.11
 WHEREAS, The Oaks at Glenwood completed a portion of site improvements which includes roadway
 construction of Schulmeister Road, Portaluca Road, and Aster Circle as required by the approval plans for the
+development; and
 WHEREAS, a public hearing was conducted at the March 8, 2022, Council meeting regarding the
 reduction of the Performance Guarantee that was posted with Township for the project and no complaints were
 received from adjoining property owners in response to the legal notice by the developer; and
@@ -920,6 +932,7 @@ site improvements and indicates in their letter dated February 3, 2022, that a p
 have been completed satisfactorily in accordance with the requirements of the Old Bridge Township Land
 Development Ordinance and the GDP. The letter of Environmental Resolutions Inc., by Rakesh R. Darji, PE, PP,
 CME, CFM Board Consulting Engineer, is hereby incorporated herein. Specifically, recited thereiniThis letter in
+no way recommends or indicates acceptance of this construction, since further work on the tract my damage the
 improvements and require repairs."
 WHEREAS, the total estimate for the improvements was $18,334,439.40 and $17,606,286.60 have been
 completed leaving $728,152.80 in improvements remaining to be constructed; and
@@ -928,15 +941,17 @@ recommending the bond be reduced from $5,000,000.00 to $1,500,000.00; and
 WHEREAS, the following Performance Guarantee was posted for the project:
 Original Performance Bond  $5,000,000.00 (Bond #K157688336)
 Reduction recommended  $3,500,000.00
-$1,500,000.00
+Balance Remaining  $1,500,000.00
 WHEREAS, based on the above, the Engineering Department recommends that the above-mentioned
 Performance Guarantees be reduced subject to the following conditions:
 The reduction should be contingent of payment of all outstanding escrow fees.
 2.  Completed and remaining bonded items and recommended the maximum performance
 guarantee reduction of 70% per Municipal Land Use Law, from the posted bond of
+$5,000,000.00 to $1,500,000.00
 NOW, THEREFORE, BE IT RESOLVED, by the Township Council of the Township of Old Bridge, County
 of Middlesex, State of New Jersey that the reduction of the Performance Guarantee with respect to The Oaks at
-1.11 & 7, 3.11 are hereby reduced subject to the following conditions
+Glenwood at Blocks 7000 & 6303, Lots 3.11  1.11 & 7, 3.11 are hereby reduced subject to the following conditions
+above.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 22-87
 RESOLUTION MEMORIALIZING RELEASE OF PERFORMANCE GUARANTEE FOR GEORGE SOKOLOVSKI FOR
@@ -1090,6 +1105,7 @@ FOR SPECIAL TAX COUNSEL
 WHEREAS, the Township of Old Bridge requires the services of Special Counsel for the purpose of
 representation of the Township in connection with certain tax appeal matters for 2022; and
 WHEREAS, the Township of Old Bridge issued a publicly advertised Request for Proposals for said
+purposes; and
 WHEREAS, proposals were received and opened on March 30, 2022; and
 WHEREAS, Michael J. Ash Esq., a licensed New Jersey attorney submitted his proposal and is
 recognized as capable and available to undertake such work; and
@@ -1104,7 +1120,9 @@ December 31, 2022.
 April 5, 2022, Council Combined Meeting  Page 16 of 21
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County
 of Middlesex, State of New Jersey as follows:
+A contract for professional services is approved for Michael J. Ash Esq. of Carlin,
 Ward, Ash & Heart LLC to provide legal services, plus costs and expenses, not
+to exceed the sum of $35,000.00 for a one (1) year period pursuant to the
 proposal on file at the Office of the Township Clerk.
 2.  The scope of the work to be performed by attorney Michael J. Ash Esq. of Carlin,
 Ward, Ash & Heart LLC: Representation of Township in special tax appeal
@@ -1308,6 +1326,8 @@ LLP, 51 Gilbraltar Drive, Suite 2F, Morris Plains, New Jersey 07950 for purposes
 professional legal services in accordance with the proposal on file with the Township Clerk.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge, County
 of Middlesex, State of New Jersey, as follows:
+A contract for professional services is approved for King, Moench, Hirniak LLS Collins, LLP, 51
+Gibraltar Drive, Suite 2F, Morris Plains, New Jersey 07950 to provide legal services for a not to
 exceed the sum of $10,000.00 for the period ending December 31, 2022, pursuant to the proposal
 on file with the Office of the Township Clerk.
 The award of the contract is contingent upon the issuance of a Certification of Availability of Funds
@@ -1373,6 +1393,7 @@ Absent from Dias: Council Person Paskitti
 The 2018 Homestead Rebate will be applied to the second quarter tax payment due in May of 2022. Revised tax
 bills for qualified homeowners will be mailed out during the week of April 4th. For additional information, residents
 should contact the New Jersey Division of Taxation at (888) 238-1233 or the Office of the Tax Collector at 732-
+721-5600 x2999.
 2. OLD BRIDGE'S BOND RATING INFORMATION
 On Monday, March 21s, 2022, Moody's Investors Service affirmed the Township of Old Bridge's (the "Township")
 very strong "Aa1" bond rating. The "Aa1" rating is the second highest rating assigned by Moody's and is in the top
@@ -1417,6 +1438,7 @@ The Old Bridge Township Parks and Recreation Department is seeking camp staff fo
 programs that include Half Day, Full Day and Camp Robin. Please apply on the Township website at
 oldbridge.com/recreation. Should you have any questions please contact the Parks and Recreation office at
 x4999.
+10. AUTISM AWARENESS MONTH
 April is Autism Awareness Month. The Township will recognize this special cause with a Proclamation to bring
 attention to Autism. It will be posted on all our social media outlets and will be read at the next council meeting.
 We encourage everyone to remain cognizant and compassionate towards Autism.
@@ -1435,6 +1457,7 @@ be a wonderful event. The Healthy Kids Running Series is coming back this spring
 six weeks. Council Person DePalma reiterating his prior statement for people to slow
 down and be safe. He closed by wishing the Muslim community a Happy Ramadan,
 the Jewish Community Happy Passover, and Happy Easter to the Catholic
+community.
 Dr. Greenberg-Belli  Council Person Dr. Greenberg-Belli wanted to wish everyone a Happy Easter.
 Mr. Murphy  Council Person Murphy expressed his happiness with the new Council Person Jill
 DeCaro.
@@ -1444,8 +1467,12 @@ residents that Old Bridge is always in need of volunteers
 Ms. President Sohor  Council President Sohor wished everyone Happy Holidays.
 On a motion by Council Person, Walker, seconded by Council Person Dr. Greenberg-Belli, with everyone
 present in favor, Council Member Kevin Garcia was nominated to be appointed to the Redevelopment
+Agency
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Walker and Council
 President Sohor
+Nays:
+Abstentions:
 Absent from Dias: Council Person Paskitti
 
 ## [Page 21](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/dc4675f7-9927-46e4-8888-3e7a5c6d084c/Minutes_April_5__2022.pdf?disposition=inline#page=21) (text recognition)
@@ -1454,6 +1481,7 @@ April 5, 2022, Council Combined Meeting  Page 21 of 21
 ADJOURNMENT
 On a motion by Council Person, Walker, seconded by Council Person DePalma, with everyone present in
 favor the meeting was adjourned at 10:33pm.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Garcia, Dr. Greenberg-Belli, Murphy, Walker and Council
 President Sohor
 Nays:

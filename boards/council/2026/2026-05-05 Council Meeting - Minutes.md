@@ -26,6 +26,7 @@ Roll call showed the following answering present: Council Persons Accettulli, De
 Merwin, Paskitti, Razzoli, Von Stetten, Council Vice President Dr. Greenberg-Belli and Council
 President Sohor
 Absent: none
+BILL LISTI
 On a motion by Councilman Razzoli, seconded by Councilman Von Stetten, with everyone present
 in favor, the bill list in the amount of $1,091,776.58, was approved.
 Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von Stetten, Council
@@ -116,6 +117,7 @@ having an address at 525 West Linden Avenue, Linden, New Jersey 07036, pursuant 
 Co-Op #65MCESCCPS, Contract# ESCNJ 23/24-04 in the amount of $159,050.91 (Capital).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #3250 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -155,6 +157,7 @@ Street, Totowa, New Jersey 07512 pursuant to State Co-Op #65MCESCCPS, Contract#
 ESCNJ 23/24-04, quotation #12792-01 in the amount of $141,604.71 (Capital).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #3251 certifying the existence of a sufficient appropriation to fund the said
+contract.
 3. The Mayor and Township Clerk or other appropriate Township Officials are
 hereby authorized to sign the contract documents necessary to effectuate the
 purchase of the aforesaid vehicles.
@@ -188,6 +191,7 @@ Chassis extended Cab 4X4 and upgrades for Department of Public Work, Township of
 Bridge in accordance with the bid quotation received from Winner Ford, having an address of
 250 Haddonfield-Berlin Rd, Cherry Hill Township, NJ 08034, having been awarded State
 contract, New Jersey Contract 24-FLEET-107621, in the amount not to exceed $61,678.20
+(capital).
 2. The award of the contract is contingent upon the issuance of a Certification of
 Availability of Funds #3252 certifying the existence of a sufficient appropriation to fund the said
 3. The Mayor and Township Clerk or other appropriate Township Officials are hereby authorized
@@ -287,6 +291,7 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-157
 RESOLUTION AUTHORIZING THE PURCHASE OF A CALCIUM CHLORIDE TANK
 FOR THE DEPARTMENT OF PUBLIC WORKS UNDER BERGEN COUNTY COOP
+BC-BID-24-06/CO-OP #CK-04, FROM REED SYSTEMS
 WHEREAS, the Township of Old Bridge wishes to purchase a Calcium Chloride Tank for the
 Department of Public Works, Township of Old Bridge from Reed Systems under State approved Bergen
 County Cooperative BC-BID-24-06/ Co-Op #CK-04,
@@ -374,7 +379,7 @@ WHEREAS, Mack Mechanical, LLC was awarded the contract on February 3, 2026 as pr
 HVAC time and material contractor; and
 WHEREAS, Mack Mechanical, LLC submitted quotes for the 911 Center on April 14, 2026
 Estimate #1309 and for the Veterans Park HVAC replacement on April 22, 2026, Estimate #1315 as follows
-$30, 120.04 Dispatch 911,
+Mack Mechanical, LLC  $30, 120.04 Dispatch 911,
 $18,910.04 Veteran's Park
 $49,030.08; and
 WHEREAS, the Township Council desires to award said Contract
@@ -460,6 +465,7 @@ WHEREAS, the Township of Old Bridge as a contracting unit may, without advertisi
 purchase any materials, supplies, equipment or services under any contract or contracts for such materials,
 supplies, equipment or services from PMC Wireless under Hunterdon County Cooperative #HCESC-CAT-
 25-10 in the amount of $106,398.00 (Capital) pursuant to the provision of N.J.S.A. 40A:11-11 and N.J.S.A.
+40A: 11-12; and
 WHEREAS, the Township Council of the Township of Old Bridge has an authorized agreement
 with the New Jersey Hunterdon County Cooperative #HCESC-CAT-25-10; and
 WHEREAS, Chief Montagna has requested the authority to purchase an Annual Licensing for Body
@@ -487,7 +493,7 @@ To the extent required, execution of a contract approved by the Director of Law 
 signed by the Mayor and Township Clerk or another appropriate Township official.
 Issuance of a certificate of Availability of Funds as aforesaid
 No contract shall be considered awarded unless, and until, the above requirements are executed
-Combined Council Meeting May 5, 2026
+Combined Council Meeting May 5, 2026  Page 7 of 11
 
 ## [Page 8](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/df9b0741-35d2-4768-9288-73ac32262985/May-5-2026-Signed-Regular-Meeting-Minutes.pdf#page=8) (text recognition)
 
@@ -524,6 +530,8 @@ Council President Sohor stated that the Board of Education's letter clearly sign
 of A4750 and that the district is seeking relief from rising costs. She expressed disappointment that other
 elected officials have not addressed the issue and argued that the council should support efforts aimed at
 providing positive outcomes for the community:
+On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Von Stetten,
+Item #C-12, Resolution No. 26-162 entitled, "Resolution Endorsing New Jersey Assembly Bill A4750
 That Appropriates State Funds To Support Increases In Certain School Districts' Property Tax Levies
 Resulting From Increased Health Care Costsi was approved.
 Ayes: Council Persons Accettulli, DePalma, Paskitti, Von Stetten, Council Vice President Dr.
@@ -713,4 +721,5 @@ Abstentions: None
 Absent from Dias: None
 Mary Sphor, President
 Adopted: June 9, 2026
+Township
 Combined Council Meeting May 5, 2026  Page 11 of 11

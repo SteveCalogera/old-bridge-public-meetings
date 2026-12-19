@@ -17,6 +17,9 @@ Council President Sohor asked all to remain standing to honor those protecting o
 and abroad, our first responders, and those who have made the ultimate sacrifice.
 Council President Sohor asked Councilman Paskitti for our prayer. Councilman Paskitti administered the
 prayer.
+Township Clerk, Kathryn Hutchinson announced that this meeting was being held in conformance with the
+Open Public Meetings Act. Notice has been given to the newspaper and notice of the meeting has been
+posted in public places. Next open public meeting of the Council will be held on Tuesday, April 28, 2026,
 at 7:30 p.m.
 Roll call showed the following answering present: Council Persons Accettulli, DePalma, Paskitti,
 Razzoli, Von Stetten, Council Vice President Dr. Greenberg-Belli, and Council President Sohor
@@ -188,8 +191,8 @@ TOTAL REVENUES  13-299  $79,446,817.00
 SUMMARY OF APPROPRIATIONS
 5. General Appropriations
 Within "CAPS"
-(a&b) Operations including Contingent
-(e) Deferred charges and Statutory expenditures-
+(a&b) Operations including Contingent  $51,563,847.00
+(e) Deferred charges and Statutory expenditures-  $ 7,814,877.00
 Municpal
 (g) Cash Deficit
 Excluded from "CAPS"
@@ -462,7 +465,8 @@ Clerk.
 including but not limited to patrol
 vehicles, rear loading garbage
 truck, and mason dump truck
-$4,274,700
+$4,500,000  $4,274,700
+TOTAL
 The estimated maximum amount of Bonds or Notes to be issued for the purpose of financing a
 The estimated cost of the Improvement is $4,500,000 which amount represents the initial appropriation
 All Bond Anticipation Notes issued hereunder shall mature at such times as may be determined
@@ -620,7 +624,7 @@ those liquor license issued or transferred after the effective date of this ordi
 SECTION 2: §30-8 "Limitations on transfers and issuance of new licenses" of the Code of the Township
 of Old Bridge be and is hereby amended as follows (additions are bolded and underlined; deletions have
 strikethrough.):
-Limitations on transfers and issuance of new licenses.
+§ 30-8.  Limitations on transfers and issuance of new licenses.
 No new licenses or transfers of existing plenary retail distribution licenses, plenary retail
 consumption licenses, seasonal consumption licenses or limited distribution licenses for the sale of
 alcoholic beverages shall hereafter be issued for or transferred to premises within 2,000 1000 feet in all
@@ -642,7 +646,7 @@ sought to be licensed.
 C.  The second distance hereinabove set forth shall be measured in the normal way that a pedestrian
 would properly walk from the nearest entrance of the premises from which transfer is sought to the nearest
 entrance of the premises to which transfer is sought.
-No new licenses or transfers of existing licenses shall hereafter be issued or transferred to premises
+D C.  No new licenses or transfers of existing licenses shall hereafter be issued or transferred to premises
 within 750 feet of a private or public school, church, synagogue or place of worship.
 For special reasons shown, the Township Council may grant a variance to allow departure from
 the above regulations but only by affirmative vote of at least 2/3 of the full authorized membership of the
@@ -687,8 +691,10 @@ On a motion by Councilman Paskitti, seconded by Councilman Accettulli, Ordinance
 Ordinance Amending Chapter 5, Article V Of The Code Of The Township Of Old Bridge Entitled
 "Office Of The Tax Assessor" By Including A New 5-47 Entitled "Disabled Veteran's Exemption"
 was approved for First Reading.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Paskitti, Razzoli, Von Stetten, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Public Hearing set for April 28, 2026.
@@ -731,7 +737,8 @@ honorable circumstances from active service, in time of war and a
 certificate/letter from the United States Veterans Administration or
 its successor, certifving to a service-connected disability.
 Any other documentation as required by statute at the time the
-In order for a surviving spouse of a veteran to qualify for the municipal tax
+application is made.
+(3)  In order for a surviving spouse of a veteran to qualify for the municipal tax
 exemption, the spouse, under oath, must file a written claim with the Tax
 Assessor's office. The Tax Assessor's office will supply the surviving spouse
 with the appropriate paperwork, and the applicant will be required to
@@ -810,7 +817,7 @@ A.  Any person, whether compensated or not, whether part-time or full-time, who 
 (2)  Member of the Township Council.
 (3)  Business Administrater.
 Department head.
-Chief of Police.
+(5)  Chief of Police.
 Deputy Chief of Police.
 Tax Assessor.
 (₴)  Chief Financial Officer.
@@ -836,7 +843,7 @@ Combined Council Meeting April 7, 2026  Page 12 of 23
 (24)  Municipal Utilities Authority Executive Director.
 (25)  Library Board member.
 (20)  Director of Township Library.
-Ethical Standards Board.
+127)  Ethical Standards Board.
 (28)  Housing Authority.
 (29)  Cable TV Committee.
 (30)  Channel 29 Personnel.
@@ -850,11 +857,12 @@ er member of the school board.
 elected to any Township office:
 (2)  serving on a Township agency which has the authority to enact
 ordinances, approve development applications or grant zoning
+variances:
 who is a member of an independent Township authority; or
 who is a managerial executive employee of the Township, as defined by
 N.J.A.C. 5:35-2.1. but shall not mean anv emplovee of a school district
 or member of a school board.
-INCONSISTENT ORDINANCES
+SECTION 3  INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
 to the extent of such inconsistency
 SECTION 4: PARTIAL INVALIDITY
@@ -878,6 +886,7 @@ F.  Notwithstanding any other provision hereof, this Ordinance shall not take ef
 (20) days after its final passage by the Council and approval by the Mayor, where such approval is
 required, unless the Council shall have also adopted a resolution declaring an emergency and at
 least two thirds (2/3) of all the members of the council vote in favor of such resolution.
+CONSENT AGENDA
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti, the
 consent agenda was brought forward for consideration with no items for separation.
 Ayes: Council Persons Accettulli, DePalma, Paskitti, Razzoli, Von Stetten, Council Vice President
@@ -931,6 +940,8 @@ Engineer in connection with the Mannino Park project; and
 WHEREAS, French & Parrello will be conducting the following services but not to limited to
 Construction Observation Services, construction reports, pre-construction meetings, construction meetings,
 review quantities, review payment vouchers, site visits, and final punch list with follow up site visits; and
+Township Council award a contract to French & Parrello Associates for necessary construction
+administration and observation services for the Mannino Park Playground, Basketball Improvements and
 Bocce Ball Court construction project; and
 WHEREAS, the Township Council wishes to authorize a contract with French & Parrello Associates
 for purposes of providing the aforesaid professional engineering services to the Township of Old Bridge.
@@ -953,6 +964,7 @@ for services performed by a person authorized by law to practice a recognized pr
 5.  Notice of a contract for Professional Services shall be published in the official newspaper
 of the Township
 6.  The contract shall be kept on record and on file in the office of the Township Clerk for public
+inspection.
 This Resolution is conditioned upon the following:
 Formal execution of a contract approved by the Director of Law which is signed by the
 Mayor and Township Clerk.
@@ -993,7 +1005,7 @@ County of Middlesex, State of New Jersey that Change Order #1 (Final) for Contra
 Contracting is hereby authorized as set forth in the attached Final Change Order #1.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order#1 FINAL
 Original Contract  $442,482.96
-Change Order #1 (Final) DECREASE
+Change Order #1 (Final) DECREASE  < $ 33,041.94 >
 Total Amount  $409,441.94
 BE IT FURTHER RESOLVED that the Mayor and Clerk of the Township of Old Bridge are hereby
 authorized to execute such written contract documents as may be approved or necessary, as may be
@@ -1040,6 +1052,7 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey that Change Order #1 (Final) for Contract #2023-40 to Fischer
 Contracting is hereby authorized as set forth in the attached Final Change Order #1.
 BE IT FURTHER RESOLVED that the modified cost of services after this Change Order#1 FINAL
+is as follows:
 Combined Council Meeting April 7, 2026  Page 15 of 23
 
 ## [Page 16](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/b089bde7-f4f4-4cf9-a909-5db86578127f/April-7%2C-2026-Minutes.pdf#page=16) (text recognition)
@@ -1158,8 +1171,9 @@ FULL DAY SUMMER CAMP PROGRAM
 WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #2026-41 as the
 Old Bridge Parks and Recreation Full Day Summer Camp program bus service; and
 WHEREAS, six (6) bids were received and opened on February 25, 2026, from;
-Irvin Rapharel, Inc.
-Road to Success LLC
+First Student, Inc.  $37,940.00
+Irvin Rapharel, Inc.  $46,740.00
+Road to Success LLC  $51,045.00
 Coach USA  $60,853.00
 Panorama Tours, Inc.  $115,915.00
 George Dapper, Inc.  No Bid; and
@@ -1334,6 +1348,7 @@ WHEREAS, the Township Council of the Township of Old Bridge previously authorize
 Program on various roads within the Township of Old Bridge; and
 WHEREAS, pursuant to the terms of the Contract executed by Meco the fee to be paid for
 services rendered by the Contractor not to exceed $116,807.78 based on the services specified in Meco's
+proposal; and
 WHEREAS, Meco, Inc. was not previously granted any change orders; and
 WHEREAS, Township Engineer, Nicole S. Shapiro, P.E., P.P., C.M.E., by way of change order
 specification sheet dated March 25, 2026, has requested Change Order #1 (Final) to decrease the amount
@@ -1570,6 +1585,8 @@ President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
+They R. teher
 Adopted: April 28, 2026,  Mary Sohor, President
+utchusa
 Cathryn Hutchinson, Township Cler
 Combined Council Meeting April 7, 2026  Page 23 of 23

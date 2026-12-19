@@ -51,10 +51,11 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
 approved and filed as necessary.
+Amount
 Accounts Payable  $10,569,988.41
-$914,417.35
-Payroll Overtime
-$11,521,504.89
+9/17/2021  Payroll  $914,417.35
+9/17/2021  Payroll Overtime  $37,099.13
+TOTAL  $11,521,504.89
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Razzoli the
 consent agenda was brought forward for consideration.
 Council President Sohor asked for a roll call for separation items from the Consent Agenda
@@ -289,6 +290,8 @@ WHEREAS, proposals were received and opened on March 31, 2021; and:
 WHEREAS, Hoplite Communications LLC received the recommendation of the Fair and Open
 Process Review Committee pursuant to the Fair and Open Process in accordance with Municipal
 Regulation 004-2006 for consulting services; and
+WHEREAS, the Mayor has negotiated a contract with Hoplite Communications LLC for the
+purposes set forth herein and has recommended that the Township Council approve a contract with
 ending December 31, 2021.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
@@ -304,7 +307,7 @@ Technology consultant for the Township of Old Bridge.
 4. This contract is awarded for a term not to exceed the current budget year.
 through escrow accounts from providers applying to the Township for 5G Network Technology
 deployment throughout the Township of Old Bridge for the current budget year.
-BUDGET YEAR
+BUDGET YEAR  2021
 AMOUNT NOT TO EXCEED
 The availability of a sufficient appropriation to fund the contract authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract
@@ -329,8 +332,10 @@ TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 21-300
 RESOLUTION AUTHORIZING THE PURCHASE AND INSTALLATION OF A HOOK LIFT - DUMP
 CONVERSION COMPONENTS FOR THE PUBLIC WORKS DEPARTMENT THROUGH NJ
+APPROVED CO-OP #65MCESCCPS, BID #ESCNJ 20/21-55
 WHEREAS, the Township of Old Bridge desires to purchase Hook Lift Dump truck components to
 convert the 2007 International Vactor truck to enhance the department equipment for the Public Works
+Department; and
 WHEREAS, Reed Systems, Ltd. having an address of 17 Edwards Place, Ellenville, New York
 12428 has been awarded bid #ESCNJ 20/21-55 through the state approved CO-OP MCESCCPS #65;
 WHEREAS, Township wishes to purchase and have installed Hook Lift Dump Truck for the
@@ -363,10 +368,13 @@ To the extent required, execution of a contract approved by the Director of Law 
 by the Mayor and Township Clerk or other appropriate Township official.
 B. Issuance of a certificate of Availability of Funds as aforesaid.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
+TOWNSHIP OF OLD BRIDGE
+RESOLUTION 21-301
 RESOLUTION AUTHORIZING THE PURCHASE AND INSTALLATION OF BODY WORN CAMERA'S,
 HARDWARE FOR VEHICLES AND CAD INTEGRATION FOR OLD BRIDGE TOWNSHIP POLICE
 DEPARTMENT THROUGH THE NEW JERSEY COOPERATIVE PURCHASING ALLIANCE THROUGH
 THE LEAD AGENCY BERGEN COUNTY #CK04-BERGEN SHI, INTERNATIONAL CORPORATION,
+VENDOR CODE 23242 AND BID #19-34
 WHEREAS, the Township of Old Bridge as a contracting unit may, without advertising for bids,
 purchase any materials, supplies, equipment or services under any contract or contracts tor such materials
 supplies, equipment or services from vendors entered into on behalf of the New Jersey Cooperative
@@ -442,7 +450,9 @@ WHEREAS, they have complied with the rules governing the renewal of Alcoholic Be
 Consumption Licenses, paid the fee and no objections have been received to the renewal of the license.
 NOW, THEREFORE, BE IT RESOLVED that the Township Clerk of the Township of Old Bridge
 be and is hereby authorized to issue the applicant a renewal of their Plenary Consumption License.
-Village Super Market of NJ LP
+Period:  July 1, 2021 - June 30, 2022
+Effective date:  July 1, 2021
+Licensee:  Village Super Market of NJ LP
 3310 Rt. 9 South, Suites 14 & 15
 Old Bridge, NJ 08857
 License No.:  1209-33-006-010
@@ -497,6 +507,7 @@ Mayor and Township Clerk.
 Compliance by the Vendor with signing the mandatory affirmative action language required by law.
 Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with Affirmative Action employee information reporting.
+No contract shall be considered awarded unless, and until, the above requirements are executed.
 Council Person DePalma noted that Item No. C-11 was separated to highlight the hard work of the
 Township on this matter and noted that Superintendent Cittadino also played a role in the
 progression of this grant application
@@ -518,6 +529,7 @@ application is due soon but will work to see if they can. Township Engineer Shap
 would call to determine the 1,000 feet that Mr. Merwin was addressing.
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Merwin, to
 approve Resolution 2021-303.
+Roll Call
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Walker,
 Razzoli and Council President Sohor
 Nays: None
@@ -538,8 +550,10 @@ WHEREAS, this will facilitate the development and implementation of projects and
 will improve safety, reduce traffic, fuel consumption, and air pollution in the vicinity of Old Bridge
 Township's primary and middle schools (Grades K-8); and
 WHEREAS, the grant is for projects located within two (2) miles of schools serving students
+grades K-8; and
 WHEREAS, infrastructure projects may include the installation of sidewalks, crosswalks, bike
 lanes, multi-use paths, traffic calming measures and other means to ensure the ease and safety of
+children walking and biking to school; and
 WHEREAS, Madison Park Elementary School has several locations within two (2) miles that the
 Engineering Department has identified that would be eligible for the infrastructure improvements; and
 

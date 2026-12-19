@@ -52,8 +52,8 @@ against the Township evidenced by the bill listing as approved by the Business A
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
 06/11/2024  Accounts Payable  $ 12,992,670.20
-05/24/2024
-05/24/2024  Payroll Overtime
+05/24/2024  $ 1,313,749.56
+05/24/2024  Payroll Overtime  $ 31,221.55
 06/07/2024
 06/07/2024  Payroll Overtime
 $ 15,686,289.08
@@ -106,12 +106,14 @@ in the County of Middlesex, State of New Jersey, that zoning classification of t
 Schedule A attached hereto and made hereof and §250-35 of the Township Code, entitled "Zoning Map"
 be and are hereby amended as follows:
 SECTION 1: CHANGE IN ZONING CLASSIFICATION
+The properties located in the Township of Old Bridge and identified in Schedule A attached hereto and made
 Zoning District.
 SECTION 2 - AMENDMENT TO §250-35 "Zoning Map." §250-35, "Zoning Map," of the Code of the
 Township of Old Bridge is hereby amended to reflect the zoning classification change to the properties set
 forth in Schedule A attached hereto and made a part hereof to the R-5, Residential Zoning District.
 SECTION 3: INCONSISTENT ORDINANCES
 All ordinances or parts of ordinances inconsistent with or in conflict with this ordinance are hereby repealed
+SECTION 4: PARTIAL INVALIDITY
 If any section, paragraph, clause or provision of this ordinance shall be adjudged invalid, such adjudication
 shall apply only to the section, paragraph, clause or provision so adjudged and the remainder shall be
 deemed valid and effective.
@@ -296,6 +298,7 @@ railroad project conducted by a public transportation entity that has determined
 preferred alternative or reached an equivalent milestone before July 17, 2023, shall be
 subject to the stormwater management requirements in effect prior to July 17, 2023.
 (4) No change.
+Definitions:
 PUBLIC ROADWAY OR RAILROAD
 A pathway for use by motor vehicles or trains that is intended for public use and is
 constructed by, or on behalf of, a public transportation entity, A public roadway or railroad
@@ -311,6 +314,8 @@ A. Design and Performance Standards for Stormwater Management Measures
 Stormwater management measures for major development shall be developed designed to
 provide erosion control, groundwater recharge, stormwater runoff quantity control, and stormwater
 runoff quality treatment as follows.
+(a) No change.
+(b) No change.
 (2) No change.
 Stormwater Management Requirements for Major Development
 (1) through (4) No change.
@@ -341,7 +346,7 @@ construction groundwater recharge volume for the site; or
 stormwater runoff volume from pre-construction to post-construction for the
 projected two-year storm, as defined and determined pursuant to $250-78E(4)
 of this ordinance, is infiltrated.
-Combined Council Meeting June 11, 2024
+Combined Council Meeting June 11, 2024  Page 5 of 26
 
 ## [Page 6](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0b210376-760a-4324-8a65-bf6ac970ada3/June_11_2024_Minutes.pdf?disposition=inline#page=6) (text recognition)
 
@@ -363,6 +368,7 @@ vehicle maintenance facilities; and
 (18) Stormwater Runoff Quantity Standards
 In order to control stormwater runoff quantity impacts, the design engineer shall, using the
 assumptions and factors for stormwater runoff calculations at §250-78E, complete one of
+the following:
 [1] Demonstrate through hydrologic and hydraulic analysis that for stormwater leaving the
 site, post-construction runoff hydrographs for the current and projected two-, ten-,
 and 100-year storm events, as defined and determined in §250-78E(3) and §250-
@@ -414,7 +420,7 @@ For the purpose of calculating runoff coefficients curve numbers and groundwater
 recharge, there is a presumption that the pre-construction condition of a site or portion
 thereof is a wooded land use with good hydrologic condition. The term "runoff
 coefficient" "curve number" applies to both the NRCS methodology at §250-
-Combined Council Meeting June 11, 2024
+Combined Council Meeting June 11, 2024  Page 6 of 26
 
 ## [Page 7](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0b210376-760a-4324-8a65-bf6ac970ada3/June_11_2024_Minutes.pdf?disposition=inline#page=7) (text recognition)
 
@@ -428,7 +434,9 @@ application, the land cover with the lowest runoff potential shall be used for t
 computations. In addition, there is the presumption that the site is in good hydrologic
 condition (if the land use type is pasture, lawn, or park), with good cover (if the land use
 type is woods), or with good hydrologic condition and conservation treatment (if the land
+use type is cultivation).
 (c) No change.
+(d) No change.
 (e) No change.
 (2) No change.
 (3)  The precipitation depths of the current two-, 10-, and 100-year storm events shall be
@@ -447,6 +455,7 @@ values shall be adjusted according to the percentage of the drainage area in eac
 county. Alternately, separate rainfall totals can be developed for each county using the
 values in the table below.
 Table 5: Current Precipitation Adjustment Factors
+Current Precipitation Adjustment Factors
 County  2-year  10-year  100-year
 Design  Design  Design
 Storm  Storm  Storm
@@ -470,6 +479,7 @@ Salem  1.02  1.03  1.03
 Somerset  1.00  1.03  1.09
 Sussex  1.03  1.04  1.07
 Union  1.01  1.03  1.06
+Warren  1.02  1.07  1.15
 (4) Table 6: Future Precipitation Change Factors provided below sets forth the change factors
 to be used in determining the projected two-, ten-, and 100-year storm events for use in this
 chapter, which are organized alphabetically by county. The precipitation depth of the
@@ -510,12 +520,14 @@ Passaic  1.21  1.27  1.50
 Salem  1.20  1.23  1.32
 Somerset  1.19  1.24  1.48
 Sussex  1.24  1.29  1.50
-Union  1.20
+Union  1.20  1.23  1.35
+Warren  1.20  1.25  1.37
 F. Sources for Technical Guidance.
 (1) Technical guidance for stormwater management measures can be found in the documents
 listed below, which are available to download from the Department's website at:
 http://www.nj.gov/dep/stormwater/bmp_manual2.htm
 https://dep.nj.gov/stormwater/bmp-manual/.
+(a) No change.
 (b) Additional maintenance guidance is available on the Department's website at:
 https://www.njstormwater.org/maintenance_guidance.htm.
 https://dep.nj.gov/stormwater/maintenance-guidance/
@@ -643,6 +655,7 @@ the current year or 3%, whichever is lower. of the existing rent. Any real estat
 being passed on to a tenant shall not be included in the above increases. A landlord
 shall not request or receive the percentage increase more than once every twelve-
 month period for any dwelling unit. The within section shall be reviewed annually by
+(2) No changes
 (3) The terms and provisions of this article as pertains to rent increases only shall not be
 applicable to any new lease entered between June 1, 2006 to May 31, 2010. Rent
 control shall apply to any renewal, extension or amendment of any lease now or
@@ -650,7 +663,7 @@ thereafter in effect. The percentage increase at renewal for units covered by re
 control shall not exceed 2% per year. The Township Council may review said increase
 on an annual basis based upon the recommendation of the Fair Rent Committee.
 (43) No changes
-§ 388-3 Fees-on washing machines Certain fees prohibited.
+SECTION 5:  § 388-3 Fees-on washing machines Certain fees prohibited.
 A. No landlord shall charge a fee or security deposit to any tenant for each washing machine and
 dryer which said tenant has in his apartment any of the following items:
 (1)  Each washing machine and dryer in a tenant's dwelling unit.
@@ -816,7 +829,7 @@ transfer and cluster option by allowing appropriate nonresidential uses to be in
 large scale residential development. Planned developments shall be composed of individual
 residential clusters each of which must individually satisfy the requirements for the cluster option
 A Class I Planned Development may provide for convenience commercial facilities to be
-Combined Council Meeting June 11, 2024
+Combined Council Meeting June 11, 2024  Page 12 of 26
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/0b210376-760a-4324-8a65-bf6ac970ada3/June_11_2024_Minutes.pdf?disposition=inline#page=13) (text recognition)
 
@@ -983,6 +996,9 @@ surveillance cameras in Middlesex County will aid in the reasonable and lawful d
 arrest, indictment, and conviction of offenders against Federal and State laws; and
 WHEREAS, the Middlesex County's prosecutor's Office with the authorization of the Middlesex
 County Board of County Commissioners has entered into a contract for the purchase and installation of
+ALPRs and video surveillance equipment utilizing the American Recovery Act Grant funding to support
+these public safety initiatives; and
+County; and
 WHEREAS, Township of Old Bridge and Old Bridge Police Department are in full support of this
 regionalized approach and wishes to align their ALPR system utilized by the Prosecutor, recognizing the
 County of Middlesex will fund the initial purchase and installation of ALPR devices, through its vendor, on
@@ -1053,6 +1069,8 @@ $899,277.50 to the New Jersey Department of Transportation on behalf of Old Brid
 for the municipal aid program for resurfacing of Cindy Street Phase I from Gaub Road to Jersey
 Avenue, under the New Jersey Department of Transportation Municipal Aid Program on behalf
 of the Township of Old Bridge.
+3. The Township of Old Bridge is designating Nicole S. Shapiro, PE, PP, CME as the responsible
+charge for this program. Nicole S. Shapiro is a full-time employee of the Township of Old Bridge
 responsible charge for the proposed Federal-aid resurfacing project.
 4. The Mayor and Township Clerk are hereby authorized to sign any agreement on behalf of Old
 Bridge Township and that their signature constitutes acceptance of the terms and conditions
@@ -1128,6 +1146,8 @@ A.  Formal execution of a contract prepared by the Director of Law that is signe
 by the Contractor and the Mayor and Township Clerk.
 B. Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
+C. Compliance by the Vendor with filing of Affirmative Action Form AA302 or
+AA201, or otherwise complying with Affirmative Action employee information
 reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed
 TOWNSHIP OF OLD BRIDGE
@@ -1195,11 +1215,11 @@ JANITORIAL SERVICES AT THE MUNICIPAL COMPLEX AND LIBRARY BUILDINGS
 WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #2024-48 for
 janitorial services to be provided at the Municipal Complex and the Library buildings; and
 WHEREAS, five (5) bids were received and opened on May 30, 2024, from the following vendors:
-PJ Building Cleaning LLC
+PJ Building Cleaning LLC  $108,564.00
 Maintenance Mart  $171,300.00
 $253,000.80
 AAA Facility Solutions LLC  $264,600.00
-$1,944,343.20
+LN Pro Services LLC  $1,944,343.20
 WHEREAS, the Township Business Administrator has recommended that a contract be awarded
 to PJ Building Cleaning LLC, 389 Main Street #311, Hackensack, New Jersey 09601, as they submitted
 the lowest responsible bid; and
@@ -1547,6 +1567,7 @@ began the milling, paving, and stripping of Amboy Road on June 10, 2024, using a
 Expect delays and avoid the area if possible. The schedule of work is as follows:
 Milling: 6/10/24 - 6/13/24
 Paving: 6/18/24 - 6/24/24
+Striping: 6/25/24
 Mayor Walker noted that the Grand Opening of Cottrell Park will be on Thursday, June 20. The
 ceremony and ribbon cutting will begin at 9:30. More information will be on the Township's website.
 PUBLIC COMMENT
@@ -1656,6 +1677,7 @@ BE IT FURTHER RESOLVED that this meeting:
 and that the minutes or other records of these discussions shall be available to be disclosed to the public
 when the need for its exclusion from the public no longer exists as determined by vote of the governing
 body at a public session.
+May k Jets
 Mary Sohor/Council President
 brindlutchinon
 Kathryn Hutchinson, Township Clerk

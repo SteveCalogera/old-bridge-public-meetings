@@ -6,6 +6,14 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c0e1d4fe-c7b5-497a-9b17-0433782e1cd9/APR-8-2026-BOARD-MINUTES.pdf?disposition=inline#page=1) (text recognition)
 
+MINUTES OF THE MEETING OF
+THE BOARD OF TRUSTEES OF THE OLD BRIDGE PUBLIC LIBRARY
+OLD BRIDGE, NEW JERSEY
+APRIL 8, 2026
+Present:  Gina Talamo  President
+Frank Weber  Vice President
+Rosemarie Rivoli  Secretary
+Teresa Rafferty  Trustee
 Rocco Celentano  Supt. of Schools' Alternate
 Lynn Brennan  Mayor's Alternate
 Christopher Parton  Attorney
@@ -29,12 +37,19 @@ Regular Minutes
 Motion: made by Frank Weber, seconded by Lynn Brennan, to approve the March 11, 2026
 Regular Board Meeting Minutes. Vote Yes: Lynn Brennan, Teresa Rafferty, Rosemarie Rivoli,
 Gina Talamo and Frank Weber. Abstained: Rocco Celentano
-Motion: made by Frank Weber, seconded by Lynn Brennan, to approve the March 11, 2026  e the March 11, 2026
+Motion: made by Frank Weber, seconded by Lynn Brennan, to approve the March 11, 2026
 Executive Session Minutes. Vote Yes: Lynn Brennan, Teresa Rafferty, Rosemarie Rivoli, Gina
 Talamo and Frank Weber. Abstained: Rocco Celentano
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c0e1d4fe-c7b5-497a-9b17-0433782e1cd9/APR-8-2026-BOARD-MINUTES.pdf?disposition=inline#page=2) (text recognition)
 
+Motion: made by Frank Weber, seconded by Lynn Brennan, to approve the February 17, 2026
+Emergency Meeting Minutes. Vote Yes: Lynn Brennan, Rocco Celentano, Teresa Rafferty,
+Rosemarie Rivoli, Gina Talamo and Frank Weber
+Motion: made by Frank Weber, seconded by Lynn Brennan, to approve the February 17, 2026
+Emergency Executive Session Minutes. Vote Yes: Lynn Brennan, Rocco Celentano, Teresa
+Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
+Personnel
 Motion: made by Rocco Celentano, seconded by Frank Weber to accept the resignation of Library
 Assistant Melissa Harris (Passports), effective March 16, 2026. Vote Yes: Lynn Brennan, Rocco
 Celentano, Teresa Rafferty, Rosemarie Rivoli, Gina Talamo and Frank Weber
@@ -54,13 +69,19 @@ Rosemarie Rivoli, Gina Talamo and Frank Weber
 Ms. Jenkin stated the Treasurer reported to the Library to review the bills with the new Executive
 Assistant for Finance. Questions the Treasurer had were addressed.
 Old Business
-QPA
+OPA
 Ms. Jenkin provided an update on projects requiring a QPA. Ms. Jenkin stated she sent a request
-to use the Township's QPA on March 5th and has not heard back. Ms. Jenkin stated she sent a
+to use the Township's QPA on March 5"h and has not heard back. Ms. Jenkin stated she sent a
 reminder yesterday.
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c0e1d4fe-c7b5-497a-9b17-0433782e1cd9/APR-8-2026-BOARD-MINUTES.pdf?disposition=inline#page=3) (text recognition)
 
+Director's Report
+Ms. Jenkin stated there was a situation with a wheelchair-bound patron who was able to access the
+lobby area of the Library after hours due to an unalarmed side door. The door is now alarmed.
+Staff training was discussed.
+Furniture Renovation - Phase 2
+Ms. Jenkin stated she will be working on obtaining proposals for the renovations of the Reference,
 Computer and Children's area.
 Executive Assistant Office
 The Executive Assistant for Finance office has been completed, which includes the installation of
@@ -87,10 +108,16 @@ Copier contracts are under review. The Director will have a recommendation at th
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c0e1d4fe-c7b5-497a-9b17-0433782e1cd9/APR-8-2026-BOARD-MINUTES.pdf?disposition=inline#page=4) (text recognition)
 
+Friends of the Library Volunteers - Background Checks
+Ms. Jenkin reported Adult Volunteers are through the Friends of the Library. The Library
+administers the background checks. Some volunteers require a job coach which is handled through
+external agencies.
+250th Anniversary
+Approximately a dozen activities are planned for the 250"h Anniversary.
 Health Programming
 The Library continues participation in community health programming and outreach events.
 Arbor Day Celebration
-The Arbor Day Celebration will take place outside the Library on April 28h at 2:30 p.m.
+The Arbor Day Celebration will take place outside the Library on April 28th at 2:30 p.m.
 Seed Library
 The Seed Library has been very successful. The Library has been in collaboration with Rutgers
 Master Gardeners and the Senior Center.
@@ -111,18 +138,24 @@ Outreach/Marketing - No report
 
 ## [Page 5](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/c0e1d4fe-c7b5-497a-9b17-0433782e1cd9/APR-8-2026-BOARD-MINUTES.pdf?disposition=inline#page=5) (text recognition)
 
+Personnel and Negotiations - No report.
+Policy - No report.
+Technology - No report.
+Board Member Comments
+Ms. Rivoli announced the following upcoming programs:
 - Savvy Seniors Safety Awareness Workshop - April 29th at 2 p.m.
-- Bridge to Wellness event - April 13th at 5 p.m. at the YMCA
+- Bridge to Wellness event - April 13" at 5 p.m. at the YMCA
 - Traveling Health Fair - beginning in May
 - Earth Day event - April 25" (Library will have a table)
 Ms. Rivoli noted artwork by Township employee Michael Gabriel is currently on display at the
 library.
 Adjournment
-Motion: made by Gina Talamo, seconded by Rosemarie Rivoli to adjourn the mecting at 8:35
+Motion: made by Gina Talamo, seconded by Rosemarie Rivoli to adjourn the meeting at 8:35
 p.m. All in favor.
 Respectfully submitted,
-sean Rival, steari
+Rosemarie Rivoli,  decretary-
 Library Board of Trustees
 Date Approved: May 13, 2026
 Transcribed from tape by: Linda Reynolds
 Reviewed by: Rosemarie Rivoli
+5

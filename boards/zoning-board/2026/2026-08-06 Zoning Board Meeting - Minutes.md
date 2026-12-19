@@ -7,26 +7,34 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f99db6be-590f-4fe5-a11e-a026d4f13270/2026-08-06-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OLD
+Planning Department  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  HEY COLACED  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
+ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for August 06, 2026, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-L.  SALUTE TO FLAG
+SALUTE TO FLAG
 ROLL CALL
-Board Members: Rosanne Andrews, Dolores Gomez, Louis Izzo, Leon Seogne, Carmella Spinelli,
+Board Members: Rosanne Andrews, Dolores Gomez, Louis Izzo, Leon-Seogne, Carmella Spinelli,
 Devinder Singh, Catherine Furnbach, James Sullivan
 Professionals: Pat Varga, Esquire; Veena Sawant, AICP, PP., Township Planner; Paul Dezii, PE, PTOE, Traffic
 Consultant; Maureen Porcelli, Zoning Board Secretary
-mI.  MINUTES
-Minutes of June 29, 2026, Special Meeting ....  MEMORIALIZED
+m.  MINUTES
+Minutes of June 29, 2026, Special Meeting ..  .... MEMORIALIZED
 Motion to Memorialize:  Carmella Spinelli
 Second:  Dolores Gomez
 Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Carmella Spinelli,
 Devinder Singh, Catherine Furnbach, James Sullivan
-Nays:
+Nays:  None
 Abstain:  None
 Absent:  Leon Scogno
-Minutes of July 16, 2026, Meeting .  .MEMORIALIZED
+Minutes of July 16, 2026, Meeting ..  ...MEMORIALIZED
 Motion to Memorialize:  Louis Izzo
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Carmella Spinelli,
@@ -36,12 +44,21 @@ Abstain:  None
 Absent:  Leon Scogno
 IV.  RESOLUTIONS
 #15-2025Z GHS Properties Management LLC (Major Preliminary and Final Site Plan with
-"C" and "D" Variances) ...  MEMORIALIZED
+"C" and "D" Variances) ...  .MEMORIALIZED
 Old Bridge Township Zoning Board Meeting Minutes  Page 1 of 4
 August 06, 2026
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f99db6be-590f-4fe5-a11e-a026d4f13270/2026-08-06-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=2) (text recognition)
 
+Motion to Memorialize:  Rosanne Andrews
+Second:  Carmella Spinelli
+Ayes:  Rosanne Andrews, Louis Izzo, Carmella Spinelli, Devinder Singh,
+Catherine Furnbach, James Sullivan
+Nays:  None
+Abstain:  Dolores Gomez
+Absent:  Leon Scogno
+#11-2026Z Arthur Lessler ("C" variance) ....  .....MEMORIALIZED
+Motion to Memorialize:  Louis Izzo
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Carmella Spinelli,
 Devinder Singh, Catherine Furnbach, James Sullivan
@@ -49,7 +66,7 @@ Nays:  None
 Abstain:  None
 Absent:  Leon Scogno
 #23-2025Z BJ's Wholesale (Major Preliminary and Final Site Plan with
-"C" and "D" Variances) ...  ..MEMORIALIZED
+"C" and "D" Variances) ..  •MEMORIALIZED
 Motion to Memorialize:  Louis Izzo
 Second:  Rosanne Andrews
 Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Carmella Spinelli,
@@ -58,7 +75,7 @@ Nays:  None
 Abstain:  None
 Absent:  Leon Scogno
 #55-2025Z Chaudhari Property Group LLC (Major Preliminary and Final Site Plan with
-"C" and 'D" Variances) ..  MEMORIALIZED
+"C" and 'D" Variances) ..  ..MEMORIALIZED
 Motion to Memorialize:  Louis Izzo
 Second:  Carmella Spinelli
 Ayes:  Rosanne Andrews, Dolores Gomez, Louis Izzo, Carmella Spinelli,
@@ -66,8 +83,8 @@ Devinder Singh, Catherine Furnbach, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Leon Scogno
-REQUEST FOR EXTENSION OF TIME
-#S6-2024Z Old Bridge Chemicals - First Extension of Time for Major Preliminary and Final Site Plan with a Minor
+v.  REQUEST FOR EXTENSION OF TIME
+#56-2024Z Old Bridge Chemicals - First Extension of Time for Major Preliminary and Final Site Plan with a Minor
 Subdivision
 Motion to Approve:  Dolores Gomez
 Second:  Louis Izzo
@@ -81,6 +98,15 @@ August 06, 2026
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f99db6be-590f-4fe5-a11e-a026d4f13270/2026-08-06-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+VI.  SWEARING IN OF PROFESSIONALS
+VII.  APPLICATIONS
+#31-2025Z  Bhavesh Patel  "C" and "D" Variances
+Zone: (R-7) Medium High Density  Certified Complete: 09/23/2025
+Residential  Expiration Date: 08/31/2026
+Block: 2000.23 Lot: 4  APPROVED*
+Columbus Avenue, Cliffwood Beach
+New Single-Family Home
+(Vinay Mavinkurve, Esq.)
 The Applicant proposes to construct a new single-family home.
 Attorney Vinay Mavinkurve presented the application to build a new single-family home. The project
 requires "C" Variances for lot size and setbacks, and a "D" Variance for floor area ratio (FAR). The
@@ -121,6 +147,15 @@ August 06, 2026
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/f99db6be-590f-4fe5-a11e-a026d4f13270/2026-08-06-Zoning-Board-Meeting-Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+four EV-ready spaces. A debate occurred regarding Poor Farm Road; the township engineer requested full-
+width repaving, while the applicant argued that they only are legally required to pave half-width frontage.
+The board expressed concerns regarding internal traffic conflicts where the drive through exists near the
+building corner and requested further coordination with the DOT regarding a mountable curb for fire truck
+access. Due to a time constraint, the applicant agreed to pause testimony and carry the matter to a future
+date. A public portion was opened, there were no public comments or oppositions, and the public portion
+*This hearing was carried to the public hearing on October 15, 2026, without further notice.
+#45-2025Z  Garas Development Group  Major Preliminary and Final Site Plan with "C"
+Zone: CC (Community Commercial)  and 'D" Variances
 Block: 15531 Lot: 435  Certified Complete: 05/28/2026
 3300 Hwy. 9  Expiration Date: 09/25/2026
 Auto Repair  APPROVED*
@@ -135,7 +170,6 @@ traffic conflicts. The board stipulated that outdoor storage of tires and auto p
 storage will be limited to 10 customer cars plus 4 employee spaces. It was noted that there is ongoing
 groundwater cleanup managed by DEP with magnesium sulfate injections scheduled to continue until 2028
 to remediate petroleum hydrocarbons. A public portion was opened, there were no public comments or
-oppositions, and the public portion was closed.
 *This application was heard and approved by the following roll call vote:
 Motion to Approve:  Rosanne Andrews
 Second:  Louis Izzo
@@ -144,11 +178,11 @@ Devinder Singh, Catherine Furnbach, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Leon Scogno
-VIII.  GENERAL PUBLIC COMMENTS
+vi.  GENERAL PUBLIC COMMENTS
 There were no public comments.
 IX.  ADJOURNMENT
-Meeting adjourned with All-In Favor vote
-Mamen  . vande:
+Meeting adjourned with All-In-Favor vote
+Мами
 Maureen A. Porcelli
 Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Meeting Minutes  Page 4 of 4

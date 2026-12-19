@@ -24,8 +24,10 @@ posted in public places. Next open public meeting of the Council will be held on
 Roll call showed the following answering present: Council Persons Accettulli, DeCaro, DePalma,
 Desai, Murphy, Paskitti and Council Vice President Dr. Greenberg-Belli
 Absent: Councilman Garcia
+BILL LIST
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Murphy,
 with everyone present in favor, the bill list in the amount of $13,939,196.73 was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti and Council
 Vice President Dr. Greenberg-Belli and Council President Sohor
 Nays: None
@@ -48,6 +50,11 @@ NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Br
 County of Middlesex, State of New Jersey, that all bills, claims and statements summarized herein and
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
+Type
+03/25/2025  Accounts Payable  12,690,609.36
+03/14/2025  1,216,472.87
+03/14/2025  Payroll Overtime  32,114.50
+13,939,196.73
 ORDINANCES FOR FIRST READING
 On a motion by Councilman Paskitti, seconded by Councilman DePalma, with everyone present in
 favor, ordinance entitled, "Ordinance Establishing Hometown Heroes Program In The Township Of
@@ -85,7 +92,7 @@ WHEREAS, applications for a banner meeting the established criteria shall be gra
 receipt until the number of available locations, as established by the Township, are exhausted.
 NOW THEREFORE BE IT ORDAINED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
-Establishment of Program. The Hometown Heroes banner program (the "Program") is
+SECTION 1.  Establishment of Program. The Hometown Heroes banner program (the "Program") is
 hereby established in the Township of Old Bridge. The Township Department of Administration in
 conjunction with the Department of Public Works shall create, establish and publish the criteria to qualify
 for a banner and the application process, and shall be responsible for reviewing all banner applications and
@@ -135,6 +142,7 @@ Code Of The Township Of Old Bridge Entitled "Old Bridge Township Land Developmen
 By Amending §250-12 Entitled "Preapplication", was approved.
 Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Murphy, Paskitti, Council Vice President
+Dr. Greenberg-Belli and Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
@@ -153,7 +161,7 @@ SECTION 2: §250-12 A "Preapplication" of the Code of the Township of Old Bridge
 amended as follows (additions are bolded and underlined; deletions have strikethrough.):
 Preapplication Conference and Technical Review Meeting
 Preapplication conference.
-No change
+(1)-(3).  No change
 (4)  The applicant shall not be required to pay a fee for the preapplication conference; provided,
 however, that the applicant shall and post an escrow fee pursuant to Article XIl of this
 chapter to cover the costs of attendance at the preapplication conference of Township
@@ -176,7 +184,7 @@ meeting.
 Planner, Zoning Officer and any such other officials, employees or Township
 consultants deemed necessary by the Township Planner. A written request for the
 scheduling of such a meeting must be made to the appropriate Board Secretary.
-The applicant shall not be required to pay additional fees for a technical review
+(3)  The applicant shall not be required to pay additional fees for a technical review
 meeting. The cost of attendance at the meeting and/or review of the application
 and/or application related material by Township professionals and/or consultants
 retained by the Township shall be charged against the application escrow required
@@ -332,6 +340,7 @@ WHEREAS, the Governor's Council on Alcoholism and Drug Abuse established the Mun
 Alliances for the prevention of Alcoholism and Drug Abuse in 1989 to educate and engage residents, local
 government and law enforcement officials, schools, nonprofit organizations, the faith community, parents
 youth and other allies in efforts to prevent alcoholism and drug abuse in communities throughout New
+Jersey; and
 WHEREAS, the Township Council of the Township of Old Bridge, County of Middlesex, State of
 New Jersey recognizes that the abuse of alcohol and drugs is a serious problem in our society among
 persons of all ages and therefore has established Municipal Alliance Committee; and
@@ -385,10 +394,12 @@ CURRENT BUDGET
 Salary & Wages  $ 2,751,200.00
 Other Expenses  8,499,008.00
 ARENA UTILITY BUDGET
-Salary & Wages
+Salary & Wages  30,000.00
+Other Expenses  58,000.00
 PARKING UTILITY BUDGET
-Other Expenses
-$ 11,367,208.00
+Salary & Wages  10,000.00
+Other Expenses  19,000.00
+TOTAL  $ 11,367,208.00
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-112
 RESOLUTION BY COUNCIL AUTHORIZING THE CANCELLATION AND REFUND OF REAL ESTATE
@@ -499,6 +510,7 @@ This Resolution is conditioned upon the following:
 Formal execution of contract documents prepared by the Director of Law which is signed by
 the Mayor and Township Clerk.
 B.  Compliance by the Vendor with signing the mandatory affirmative action language required by
+law.
 C.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with Affirmative Action employee information reporting.
 No contract shall be considered awarded unless, and until, the above requirements are executed.
@@ -533,6 +545,7 @@ office paper, corrugated cardboard, leaves, and motor oil, steel cans, plastic c
 textiles and brush; and
 WHEREAS, the County Plan designates the Middlesex County Improvement Authority (hereinafter
 the "Authority") as the sole implementing agency responsible for the implementation of the County's
+recycling plan; and
 WHEREAS, in order to ensure uniform recycling collection and marketing services of recyclables
 and thereby increase the percentage of those materials recycled and marketed, the Authority sponsors a
 County-wide waste recycling collection and marketing program, which may be utilized by the municipalities
@@ -588,6 +601,7 @@ Please help our residents in need. The Old Bridge Food Bank is seeking donations
 the following items: pancake mix, cereal, pasta, mashed potatoes, mac and cheese and
 oatmeal. We also accept monetary donations. For more information and to schedule a
 donation drop off, please visit www.oldbridge.com/foodbank. or call 732-721-5600, ext.
+2022.
 2. SPRING LEAF COLLECTION
 The first round of spring leaf collection will begin on Monday, April 21st in all wards. Paper leaf bags
 should be placed at the curb the night before and kept outside all week. Please visit
@@ -599,6 +613,9 @@ municipal complex. The race registration will start at 7:00am and the race will 
 Please note that due to this event, the Old Bridge Library will have a delayed opening that day.
 For more information and to register, please visit www.oldbridge.com/5k.
 4. MEDICINE TAKE BACK EVENT
+Turn in your unused or expired medication for safe disposal at the medicine take back event on
+Saturday, April 26th at the municipal complex from 10:00am to 2:00pm. It will be a drive up and
+drop off event. Epi-pens, inhalers, injectables, syringes and intravenous solutions will not be
 accepted
 5.  YOUTH POLICE ACADEMY 2025
 The Old Bridge Police Department is now accepting applications for the 2025 Youth Police
@@ -668,6 +685,7 @@ and the reasons it did not take place. She noted that an agenda was
 requested, but the school administration did not respond. Council
 President Sohor highlighted the desire to collaborate while stressing the
 need to understand the collaboration's purpose. She congratulated the
+retiring officers and wished everyone a good evening
 EXECUTIVE SESSION/ADJOURNMENT
 On motion by Councilman Murphy, seconded by Councilman Paskitti, with everyone present in
 favor, the resolution to adjourn and enter into Executive Session for matters concerning

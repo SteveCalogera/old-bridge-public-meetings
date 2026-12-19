@@ -55,11 +55,13 @@ Recycling schedules are not changing, and residents should continue using their 
 4th. The old recycling bins can be used for yard/home use or placed in the new cart for recycling. Single
 stream recycling remains the same. All recyclable materials can be mixed such as cans, bottles, paper,
 cardboard, and certain plastics
+PUBLIC HEARING
 Resolution Granting Application for Plenary Retail Consumption License Renewal for Sarthi
 Corporation License Number 1209-33-019-007 for the 2025-2026 License Term
 Bhavna Khetia appeared. Township Clerk, Kathyrn Hutchinson stated the condition on this license is
 digital surveillance is to continue (7 Days of recordings). The location has currently been keeping up with
 that requirement year after year, so the police department has recommended that the Township renew
+this license with the conditions attached
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilwoman DeCaro,
 with everyone present in favor, the public comment portion was opened for said resolution.
 Roll Call:
@@ -185,6 +187,7 @@ Absent from Dias: None
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilwoman DeCaro,
 with everyone present in favor, Resolution No. 25-170 entitled "Resolution Granting Application
 For Plenary Retail Consumption License For Grillstone, LLC. License Number 1209-33-005-19 For
+The 2025-2026 License Termi, was approved.
 Ayes: Council Persons DeCaro, Desai, Garcia, Council Vice President Dr. Greenberg-Belli, and
 Council President Sohor
 Abstentions: None
@@ -235,8 +238,10 @@ On a motion by Councilwoman DeCaro, seconded by Councilman Garcia, with everyone
 favor, Resolution No. 25-171 entitled "Resolution Granting Application For Plenary Retail
 Consumption License For Sideline Lounge, Inc. License Number 1209-33-004-002 for the 2025-
 2026 License Term", was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, Desai, Garcia, Council Vice President Dr. Greenberg-Belli, and
 Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
@@ -349,12 +354,13 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary
+Type  Amount
 06/24/2025  Accounts Payable  13,657,254.38
 06/06/2025  Payroll  1,319,606.05
 06/06/2025  Payroll Overtime  57,164.92
 06/18/2025  Payroll  1,345,030.63
 06/18/2025  Payroll Overtime  52,773.75
-16,431,829.73
+Total  16,431,829.73
 ORDINANCE(S) FOR FIRST READING
 Ordinance Of The Township Of Old Bridge Amending Chapter 235 Of The Code Of The Township
 Of Old Bridge Entitled "Housing" By Rescinding Article Il Entitled "Affordable Housing" And
@@ -387,13 +393,14 @@ SECTION 2: Chapter 235, Article II "Affordable Housing" of the Code of the Towns
 and is hereby rescinded and is hereby replaced in its totality with a new Article Il entitled "Lead-Based
 Paint Hazards and Abatement, as follows:
 Article Il Lead-Based Paint Hazards & Abatement
-Statutory authority
-Applicability.
-Method of inspection.
-Required inspections.
-Township of Old Bridge Facilitated Inspection.
-Owner Option to Designate a Private Lead Evaluation Contractor.
-Remediation; certification.
+§ 235-17  Statutory authority
+§ 235-18
+§ 235-19  Applicability.
+§ 235-20  Method of inspection.
+§ 235-21  Required inspections.
+§ 235-22  Township of Old Bridge Facilitated Inspection.
+§ 235-23  Owner Option to Designate a Private Lead Evaluation Contractor.
+§ 235-24  Remediation; certification.
 § 235-25  Exemptions.
 § 235-26  Enforcement.
 Combined Council Meeting June 24, 2025  Page 6 of 31
@@ -417,6 +424,7 @@ The New Jersey Department of Health.
 DUST WIPE SAMPLING
 A sample collected by wiping a representative surface and tested in accordance with a method
 approved by the United States Department of Housing and Urban Development ("HUD") and as
+conducted pursuant to N.J.A.C. 5:28A-2.3.
 A building containing a room or rooms, or suite, apartment, unit, or space, that is rented and
 occupied, or intended to be rented and occupied, for sleeping and dwelling purposes by one or more
 persons.
@@ -494,6 +502,7 @@ hazards in accordance with this section except for those listed under subsection
 applicable inspections shall apply to interior spaces within dwellings. This is interpreted to include any
 common areas that tenants of a rental dwelling have access to, including hallways and basements, in
 two-family and multiple dwelling rentals. Dust wipe samplings are required for all lead-based paint
+Method of inspection.
 A. Visual assessments. Periodic lead-based paint inspections may be performed through visual
 assessment if, according to the central lead screening database maintained by DOH, or other data
 deemed appropriate by DOH, Old Bridge Township is a municipality in which less than 3% of children
@@ -534,7 +543,7 @@ Township of Old Bridge Facilitated Inspection.
 A Municipal Lead Inspector or vendor designated by the Township of Old Bridge shall be authorized and
 empowered to conduct periodic lead-based paint inspections for all applicable rental dwelling units in
 accordance with N.J.S.A. 52:27D-437.16 and N.J.A.C. 5:28A-1.1 et seq.
-Combined Council Meeting June 24, 2025
+Combined Council Meeting June 24, 2025  Page 8 of 31
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34bd8b91-6fd4-455f-8a60-a86b8dee917f/June_24_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=9) (text recognition)
 
@@ -635,6 +644,7 @@ landlord or owner who chooses to hire a lead evaluation contractor to perform th
 paint inspection.
 C. Compliance with this chapter is a precondition to obtaining a certificate of approval pursuant to §235-
 16 of the Township Code.
+§ 235-27  Fees.
 A. In cases where visual inspections are sufficient pursuant this Chapter 235, the inspection fees are as
 (1) Inspections conducted as part of the certificate of approval process pursuant to §235-16: $40,
 plus an additional $20 per unit inspected for deposit into the Lead Hazard Control Assistance
@@ -680,6 +690,7 @@ Combined Council Meeting June 24, 2025  Page 10 of 31
 
 E. For the purposes of this provision, remediation efforts are deemed to have been initiated when the
 owner has hired a lead abatement contractor or other qualified party to perform lead hazard control
+methods.
 F. Failure to conduct the required inspection, or remediate a lead-based paint hazard, shall constitute a
 violation of the International Property Maintenance Code adopted pursuant to Chapter 366 of the
 Township Code, and any unpaid penalties imposed for such violations may be assessed as liens against
@@ -769,8 +780,8 @@ B. Before School (Program "B"), per child, per month:
 C. Combination Before and After School (Program "C"), per child, per month:
 2020  2021  2022  2023  2024  25/26
 (1) Five days per week:  $370  $390  $410  $430  $450
-(2) Four days per week:
-(3) One to three days per week: $300
+(2) Four days per week:  $340 $360
+(3) One to three days per week: $300  $320 $340
 D. Middle School After School (Program "D"), per child, per month:
 Five days per week:
 Four days per week:  RESERVED
@@ -804,6 +815,7 @@ with everyone present in favor, the consent agenda was brought forward for consi
 items for separation.
 A separate vote will be taken to adopt the following resolutions individually.
 Councilwoman DeCaro requested C-8, be separated, Councilman Garcia requested C-4, be
+separated.
 Combined Council Meeting June 24, 2025  Page 12 of 31
 
 ## [Page 13](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34bd8b91-6fd4-455f-8a60-a86b8dee917f/June_24_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=13) (text recognition)
@@ -919,6 +931,7 @@ CLASG INC.
 MATAWAN, NJ 07747
 1209-33-012-006
 LICENSEE:  OUTBACK STEAKHOUSE
+OUTBACK STEAKHOUSE OF FLORIDA, LLC
 2202 NORTH WEST SHORE BLVD
 5TH FLOOR
 TAMPA, FLORIDA 33607
@@ -1064,6 +1077,7 @@ WHEREAS, Vingo Wine & Spirit ("Vingo") is an existing liquor store with a plenar
 license and is located at 3500 Route 9 and designated as Block 16002, Lot 1.11 on the Township tax map;
 and
 WHEREAS, Vingo is located less than 2000 feet from the Property (it is approximately 280 linear
+feet); and
 WHEREAS, Township Code §30-8 (A) provides an exception to this distance prohibition, as follows,
 The above issuance and transfer restriction shall not apply to premises located in nonresidential zoning
 districts with frontage of 100 feet or more along State Highways 9, 18, 34 and 35"; and
@@ -1608,7 +1622,7 @@ $679,374.22, such that the reduced Performance Guarantee shall be $291,160.39, a
 Original Suety Bond  $882,304.19 (SBP150027-032)
 Surety Bond Reduction  $617,612.93 (70%)
 Surety Bond Reduced to  $264,691.26 (30%)
-Original Cash Deposit
+Original Cash Deposit  $88,230.42
 Cash Deposit Returned  $61,761.29 (70%)
 Cash Deposit Reduced to  $26,469.13 (30%)
 WHEREAS, based on the above, the Township Engineer recommended that the above-mentioned
@@ -1716,7 +1730,7 @@ circulation within the housing region, with the advertisement subject to the rev
 the Administrative Agent and paid for by the owner/developer/landlord as per "C", above, and;
 Broadcast of one advertisement by a radio or television station broadcasting throughout
 the housing region.
-At least one additional regional marketing strategy using one of the other sources listed
+3._  At least one additional regional marketing strategy using one of the other sources listed
 The Affirmative Marketing Plan is a regional marketing strategy designed to attract buyers and/or
 renters of all majority and minority groups, regardless of race, creed, color, national origin, ancestry, marital
 or familial status, gender, affectional or sexual orientation, disability, age or number of children to housing
@@ -1726,6 +1740,7 @@ units in that region. It is a continuing program that directs all marketing acti
 in which the municipality is located and covers the entire period of the deed restriction for each restricted
 The Township of Old Bridge is located in Housing Region 3, consisting of Hunterdon
 Middlesex and Somerset Counties.
+Page 25 of 31
 Combined Council Meeting June 24, 2025
 
 ## [Page 26](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/34bd8b91-6fd4-455f-8a60-a86b8dee917f/June_24_2025_Signed_Regular_Meeting_Minutes.pdf?disposition=inline#page=26) (text recognition)
@@ -2041,6 +2056,7 @@ everyone in favor, the resolution to re-enter into Open Session was approved at 
 Ayes: Council Persons DeCaro, Desai, Garcia, Council Vice President Dr. Greenberg-Belli, and
 Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Desai, with
 everyone present in favor, Resolution No. 25-194 entitled, "Resolution Approving And Ratifying
@@ -2049,6 +2065,7 @@ Workers Union, I.U.J.A.T. Local 255" was approved.
 Ayes: Council Persons DeCaro, Desai, Garcia, Council Vice President Dr. Greenberg-Belli,
 and Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 25-194
@@ -2086,10 +2103,11 @@ terms of the MOA, subject to final review and approval by Special Labor Counsel 
 ADJOURNMENT
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Garcia, with
 everyone present in favor, the meeting was adjourned at 9:52 PM.
+Roll Call:
 Ayes: Council Persons DeCaro, Desai, Garcia, Council Vice President Dr. Greenberg-Belli,
 and Council President Sohor
 Nays: None
-Abstentions: None
+Abstentions: None  Miley back re
 Absent from Dias: None
 Mary Sohor, President
 Adopted: July 15, 2025

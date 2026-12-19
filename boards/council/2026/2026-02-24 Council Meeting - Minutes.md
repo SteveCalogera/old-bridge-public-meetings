@@ -150,9 +150,9 @@ hereby approved and filed as necessary Type
 Amount
 Accounts Payable  $28,778,451.65
 $ 1,326,173.84
-1/30/2026  Payroll Overtime
+1/30/2026  Payroll Overtime  62,883.58
 2/13/2026  $ 1,323,650.95
-2/13/2026  Payroll Overtime
+2/13/2026  Payroll Overtime  76,810.01
 $31,567,970.03
 PUBLIC HEARING
 Performance Guarantee Release - Vista At Old Bridge LP-4 Berger Drive, Old Bridge -
@@ -167,6 +167,7 @@ accordance with the Planning Board-approved plans and that Township consultants 
 The applicant was present to request the release. Ms. Shapiro stated that all bonded site improvements
 have been satisfactorily completed and recommended that Council approve the bond release contingent
 upon payment of all outstanding escrow fees and the posting of a two-year maintenance guarantee for
+off-site improvements in the amount of $127,436.25.
 Luke Pontier, attorney for the Vista at Old Bridge applicant, stated that they are seeking the release of the
 performance bond. He noted that the board engineer's memorandum indicates all off-site improvements
 have been satisfactorily completed. He confirmed the applicant's willingness to pay any outstanding
@@ -321,6 +322,7 @@ of this Ordinance to the County Planning Board, and to all others entitled there
 of N.J.S. 40:55D-15. Upon adoption of this Ordinance, after public hearing thereon, the Township Clerk is
 further directed to publish notice of passage thereof and file a copy of this Ordinance as finally adopted with
 the County Planning Board as required by N.J.S. 40:55D-16 and with the Township Tax Assessor.
+SECTION 7: EFFECTIVE DATE
 Except as set forth at subparagraphs B and C hereof, this Ordinance shall take effect on the earlier
 of the following dates: (1) on the date the Mayor affixes his/her signature thereto and returns same
 to the Municipal Council by delivering it to the Municipal Clerk pursuant to N.J.S.A. 40A:69A-41 or
@@ -436,6 +438,7 @@ On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilma
 with everyone present in favor, Ordinance No. 26-05 entitled &Ordinance Amending The Code Of
 The Township Of Old Bridge, Specifically Chapter 160, Article I "Recreation Fees" 160-2 "Hockey
 League; Instruction Hockey was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Desai, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -517,6 +520,7 @@ independently from the Board of Education.
 Councilman Merwin asked whether a special rate is offered for first responders and, if not, why.
 Matt Mercurio, Director of Parks & Recreations, responded that he was unsure whether such a rate exists
 for the full-day camp but confirmed that a discount is available for the half-day camp.
+Ana Feltz, Township Administrator stated that a discount is offered only for the half-day summer camp
 participant fees cover all program costs, and it does not receive Township funding. In contrast, the
 half-day camp does provide a discounted rate.
 Council Vice President Dr. Greenberg-Belli stated that she receives many compliments from families
@@ -657,6 +661,7 @@ BOND #GM206403 ONLY FOR OAK TREE PLAZA, BLOCK 11252.14, LOT 21.11
 APPLICATION NO. 39-18Z
 WHEREAS, EOM 538 R 34 LLC (hereinafter "Developer") initially sought release of its performance
 guarantee for Oak Tree Plaza, Application No. 39-18Z for Block 11252.14, Lot 21.11 on the Township tax
+map; and
 WHEREAS, the performance guarantee for the project is as follows:
 90% Performance Surety Bond # GM206403
 (Great Midwest Insurance Company)  $140,474.56
@@ -736,8 +741,10 @@ Developer shall maintain an inspection escrow of $2,500.00 for inspection purpos
 Developer's Remaining Maintenance Work and during the maintenance period
 Developer shall post of a 2-year maintenance guarantee in the amount of $23,412.43, which is
 15% of the aggregate bonded improvements. The maintenance bond shall be subject to the approval of the
+Township Attorney
 Developer shall be required to pay any outstanding escrow or fees due to the Township
 BE IT FURTHER RESOLVED that a copy of this resolution shall be provided to EOM 538 R 34
+LLC.
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION NO. 26-95
 RESOLUTION AUTHORIZING THE TOWNSHIP OF OLD BRIDGE TO
@@ -771,7 +778,7 @@ meeting of the Township Council of the Township of Old Bridge on February 24, 20
 resolution was duly adopted.
 AFFIX GOV'T,
 CORPORATE OR
-(Signature of Government Clerk)
+NOTARY SEAL  (Signature of Government Clerk)
 TOWNSHIP OF OLD BRIDGE
 COUNTY OF MIDDLESEX
 RESOLUTION 26-96
@@ -817,6 +824,7 @@ WHEREAS, the Township of Old Bridge solicited bids in connection with Contract #
 the Old Bridge Township snow removal services on all roadways; and
 WHEREAS, one bid (1) was received and opened on February 11, 2026
 Encalada Trucking LLC ZONE 1A
+Front end loader only
 WHEREAS, the bidder Encalada Trucking LLC only bid for Zone 1A with front end loaders at a rate
 of $500.00 per hour. The bid specifically set forth on page 49 that front end loaders were to be listed as
 additional equipment on the bid sheets. Bidder did not list any plow trucks in response to the bid
@@ -833,6 +841,7 @@ WHEREAS, in accordance with N.J.S.A. 40A: 11-13.2 the Township is authorized to 
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, and State of New Jersey, that the bid received with respect to Contract #2026-39 for
 Old Bridge Township Roadway Snow removal services is hereby rejected in accordance with N.J.S.A
+40A:11.13.2
 BE IT FURTHER RESOLVED, the Purchasing Department of the Township of Old Bridge shall
 provide a copy of this resolution to the bidders and return the bidders' bid guarantee
 TOWNSHIP OF OLD BRIDGE
@@ -954,6 +963,7 @@ Councilman Merwin questioned whether modifying or transferring an Old Bridge lic
 approximately $500,000, could potentially diminish the value of that license.
 Mark Roselli, Township Attorney, stated to Councilman Merwin that the effect would be the opposite, as
 reducing the separation requirement would increase the ability to transfer licenses rather than diminish their
+value.
 Combined Council Meeting February 24, 2026  Page 14 of 19
 
 ## [Page 15](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/51f75e89-2e91-4494-b66b-ca0322025ea8/February-24%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=15) (text recognition)
@@ -973,6 +983,7 @@ resolution. According to the letter, the decision was based on discussions held 
 in October 2024. Councilman Desai noted that he was being removed from the benefits program while
 others remained enrolled and stated that if one individual is entitled to the benefit, then all should be. He
 added that if the program is to be discontinued, it should be done uniformly across the board, which is his
+request.
 Ana Feltz, Township Business Administrator stated that based on her recollection of the meetings held in
 early and late 2024, the council's discussion on health insurance and OCA benefits took place during
 executive session. She noted that she was not employed with the Township when council members were
@@ -1100,6 +1111,7 @@ vision of quick economic development but a longer vision for residents' good hea
 Jain pleads with the council to think about what is lacking in this situation. Mr. Jain said secondly the
 building of that development where he presently lives has done a very bad job of maintaining the roads.
 Mr. Jain stated that he has been at that community development for three plus years and the main
+roads are still not paved.
 Nina Jochnowitz, an Old Bridge resident, thanked the Old Bridge Department of Public Works they did a
 great job. On a personal note, also the Old Bridge Police Department helped Ms. Jochnowitz with the
 down wires on her property. Ms. Jochnowitz stated that on February 13, 2026, News 12 reported that a
@@ -1168,6 +1180,7 @@ Councilman Merwin  Councilman Merwin stated that the Public Works department did
 tremendous job of cleaning up that snowstorm. Everybody worked
 together, both careers and volunteers were all out there taking care of that
 snowstorm. The township cleared 174 miles of roadway of snow in 24
+hours.
 Councilman Paskitti  Councilman Paskitti had no comment.
 Councilman Razzoli  Councilman Razzoli had no comment.
 Councilman Von Stetten  Councilman Von Stetten thanked Public Works and Parks & Recreation for

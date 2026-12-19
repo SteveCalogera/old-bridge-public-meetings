@@ -1,6 +1,7 @@
 # Township Council: Minutes, Council Meeting of 2026-03-03
 
 - **Official document:** [PDF on oldbridge.com](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/bf2306c9-96ad-43c1-a681-133176d55ad0/March-3%2C-2026-Signed-Regular-Meeting-Minutes.pdf) (14 pages)
+- **Video transcript of this meeting:** [2026-03-03 Council Meeting - Transcript](2026-03-03%20Council%20Meeting%20-%20Transcript.md)
 - **Text:** 13 of 14 pages are scans, read by the Mac's text recognition. Names, numbers and votes read this way can be wrong: check the page in the PDF before relying on them.
 - This is the township's record, converted to text unchanged. Each page heading links to that page of the PDF.
 
@@ -74,6 +75,7 @@ Page 1 of 14
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Accettulli,
 with everyone present in favor, Resolution No. 26-102, entitled "Resolution Authorizing CY 2026
 Budget To Be Read By Title Only At Public Hearing", was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzolli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
@@ -179,6 +181,7 @@ President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
 Abstentions: None
 Absent from Dias: None
+Public Hearing Set For April 7, 2026
 TOWNSHIP OF OLD BRIDGE
 ORDINANCE NO. 26-08
 BOND ORDINANCE PROVIDING AN APPROPRIATION OF
@@ -220,7 +223,7 @@ including Section 20  Amount of  Average Period
 Purpose  Cost  Bonds or Notes  of Usefulness
 Installation of curb  1000'92Z$  00Z192$
 improvements along the following
-roads, including but not limited to
+roads, including but not limited to  00'91
 Heathrow Lane, Indian Creek
 Road and Adams Street, including
 all work and materials necessary
@@ -429,6 +432,7 @@ RESOLUTION APPROVING THE REGULAR COMBINED COUNCIL MEETING MINUTES OF
 DECEMBER 16, 2025
 BE IT RESOLVED that the following minutes be hereby accepted approved and filed:
 BOROUGH COUNCIL Regular Combined Council Meeting Minutes of December 16, 2025.
+BILL LIST
 On a motion by Councilman Paskitti, seconded by Councilman Von Stetton, with everyone present
 in favor, the bill list in the amount of $2,223,692.33, was approved.
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzolli, Von Stetten, Council Vice
@@ -454,8 +458,10 @@ County of Middlesex, State of New Jersey, that all bills, claims and statements 
 against the Township evidenced by the bill listing as approved by the Business Administrator after
 preaudit and control by the Director of Finance and after review by the finance committee, be and are
 hereby approved and filed as necessary.
-Accounts Payable
-$ 39,347.77
+Amount
+3/03/2026  Accounts Payable  $ 900,026.46
+2/27/2026  $1,284,318.10
+2/27/2026  Payroll Overtime  $ 39,347.77
 $2,223,692.33
 CONSENT AGENDA
 On a motion by Councilman DePalma, seconded by Councilman Von Stetton, the consent agenda
@@ -467,6 +473,7 @@ Roll Call on remainder of Consent Agenda with the removal of Items C-1, C-2, and
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzolli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
 Nays: None
+Abstentions: None
 Absent from Dias: None
 Combined Council Meeting March 3, 2026  Page 7 of 14
 
@@ -487,8 +494,11 @@ On a motion by Councilman Merwin, seconded by Councilman Razzoli, with everyone 
 favor, Item #C-1, Resolution No. 26-106 entitled, "Resolution Approving Partial Assignments And
 Assumptions Of The Financial Agreement By And Between Segme Old Bridge GC Urban Renewal,
 LLC And The Township Of Old Bridgei was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DePalma, Merwin, Paskitti, Razzolli, Von Stetten, Council Vice
 President Dr. Greenberg-Belli, Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
 RESOLUTION 26-106
@@ -541,7 +551,7 @@ Combined Council Meeting March 3, 2026  Page 8 of 14
 
 ## [Page 9](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/bf2306c9-96ad-43c1-a681-133176d55ad0/March-3%2C-2026-Signed-Regular-Meeting-Minutes.pdf#page=9) (text recognition)
 
-As to the Board of Education Site, to BOE RT 9 Land Urban Renewal, LLC; and
+(a)  As to the Board of Education Site, to BOE RT 9 Land Urban Renewal, LLC; and
 As to the Glenwood Golf Course Site, to Segme Fairway Lane Property Urban
 Renewal, LLC; and
 As to the Jake Brown South Site, to Segme JBS Property Urban Renewal, LLC; and
@@ -590,14 +600,14 @@ As to the Glenwood Golf Course Site, from Redeveloper to Segme Fairway
 Lane Property Urban Renewal, LLC; and
 As to the Jake Brown South Site, from Redeveloper to Segme JBS Property
 Urban Renewal, LLC; and
-As to the Gun Club Site, from Redeveloper to Segme Range Property Urban
+(d)  As to the Gun Club Site, from Redeveloper to Segme Range Property Urban
 Renewal, LLC; and
-As to a portion of the Jake Brown North Site, consisting of Lot 7.11 in Block
+(e)  As to a portion of the Jake Brown North Site, consisting of Lot 7.11 in Block
 10254, from Redeveloper to Segme JBN Building 8 Property Urban
 Renewal, LLC; and
 As to a portion of the Jake Brown North Site, consisting of Lot 9.11 in Block
 10254, from Redeveloper to Segme JBN Building 9 Property Urban
-As to the Jake Brown North-Retail Plaza Site, from Redeveloper to Segme JBN
+(g)  As to the Jake Brown North-Retail Plaza Site, from Redeveloper to Segme JBN
 Property Urban Renewal, LLC.
 The Redeveloper shall remain responsible under the Financial Agreement for any
 obligations, commitments, and covenants relating to the Project not otherwise expressly assigned and
@@ -687,6 +697,7 @@ Ayes: Council Persons Accettulli, DePalma, Desai, Merwin, Paskitti, Razzoli, Von
 Vice President Dr. Greenberg-Belli, Council President Sohor
 Absent from Dias: None
 TOWNSHIP OF OLD BRIDGE
+RESOLUTION 26-109
 RESOLUTION COMMITTING TO ADOPTING ALL IMPLEMENTING ORDINANCES AND
 RESOLUTIONS PROPPOSED WITHIN THE TOWNSHIP'S FOURTH ROUND HOUSING ELEMENT
 AND FAIR SHARE PLAN, AS AMENDED, REQUIRED FOLLOWING RESOLUTION OF ALL

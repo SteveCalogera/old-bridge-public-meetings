@@ -22,6 +22,7 @@ at 7:30 p.m.
 Roll call by Clerk Hutchinson showed the following answering present:
 Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, Council Vice President Dr.  Greenberg-Belli, and Council President Sohor
 Absent: Council Person Desai
+BUDGET ITEMS
 Mayor Walker expressed her gratitude to the Council for their dedication and tireless efforts in serving the
 community. The budget presentation serves as a reflection of our collective commitment to fiscal
 responsibility aiming to address the diverse needs and aspirations of our constituents. Mayor Walker
@@ -145,14 +146,16 @@ RESOLUTION OF THE TOWNSHIP COUNCIL OF THE TOWNSHIP OF OLD BRIDGE ADOPTING
 THE CALENDAR YEAR 2024 BUDGET
 Middlesex that the budget hereinbefore set forth is hereby adopted and shall constitute an appropriation  BE IT RESOLVED by the Council Members of the Township of Old Bridge, County of
 for the purposes stated of the sums therein set forth as appropriations, and authorizations of the amount
-$37,229,758.00  (Item 2 below) for municipal purposes
+(a)  $37,229,758.00  (Item 2 below) for municipal purposes
 (Item 3 below) for school purposes in Type I School Districts Only (N.J.S.A. 18a:9-
 2 to be raised by taxation
+(c)
 (Item 4 below) to be added to the certificate of teh amount to be raised by
 taxation for local purposes in Type II School Districts only (N.J.S.A. 18A:9-3) and
 certification to the County Board of Taxation of the following summary of general
 revenues and appropriations
-$3,604,963.00  (Item 5) Minimum Library Tax Levy (R.S. 40:54-8 et seq)
+(d)  $3,604,963.00  (Item 5) Minimum Library Tax Levy (R.S. 40:54-8 et seq)
+(e)
 (Sheet 43) Open Space, Recreation, Farmland, and Historic Preservation Trust
 SUMMARY OF REVENUES
 1. General Revenues  Surplus Anticipated
@@ -416,14 +419,15 @@ on file with the Township Clerk and is available for public inspection.
 The following additional matters are hereby determined, declared, recited and stated:  The Improvement described in Section 3 of this Bond Ordinance is not a current expense,
 improvements, and no part of the cost thereof has been or shall be specially assessed on property specially  and is a capital improvement or property that the Township may lawfully make or acquire as genera
 benefited thereby.
+(D)
 taking into consideration the respective amounts of all obligations authorized for such purpose, according  The period of usefulness of the Improvement, within the limitations of the Local Bond Law,
 14.03 years.  to the reasonable life thereof computed from the date of the Bonds authorized by this Bond Ordinance, is
-and filed in the office of the Township Clerk and a complete executed duplicate thereof has been filed in  The Supplemental Debt Statement required by the Local Bond Law has been duly prepared
-the office of the Director, Division of Local Government Services, Department of Community Affairs, State
+(c)  The Supplemental Debt Statement required by the Local Bond Law has been duly prepared
+the office of the Director, Division of Local Government Services, Department of Community Affairs, State  and filed in the office of the Township Clerk and a complete executed duplicate thereof has been filed in
 of New Jersey. Such statement shows that the gross debt of the Township, as defined in the Local Bond
 Law, is increased by the authorization of the Bonds and Notes provided in this Bond Ordinance by
 $6,345,100 and the obligations authorized herein will be within all debt limitations prescribed by the Local
-An aggregate amount not exceeding $85,000 for items of expense listed in and permitted
+(d)  An aggregate amount not exceeding $85,000 for items of expense listed in and permitted
 under Section 20 of the Local Bond Law is included in the estimated cost of the Improvements, as indicated
 Combined Council Meeting April 9, 2024
 Page 7 of 19
@@ -489,6 +493,7 @@ of $275,000. Such sum includes the sum of $13,800 as the down payment (the "Down
 by the Local Bond Law of the State of New Jersey, constituting Chapter 2 of Title 40A of the New Jersey
 Statutes, as amended and supplemented (the "Local Bond Law"). The Down Payment is now available by
 virtue of provision in one or more previously adopted budgets for down payments for capital improvement
+SECTION 2:
 In order to finance the additional cost of the Improvement not covered by application of the Down
 Payment, negotiable bonds of the Township are hereby authorized to be issued in the principal amount of
 $261,200 pursuant to the provisions of the Local Bond Law (the "Bonds"). In anticipation of the issuance
@@ -514,7 +519,7 @@ acquisitions, including but not limited to tables,
 chairs, monitors and trophy casing, shelving and
 equipment, including all work and materials
 necessary therefor and incidental thereto.
-$261,200
+$275,000  $261,200
 The estimated maximum amount of Bonds or Notes to be issued for the purpose of
 The estimated cost of the Improvement is $275,000 which amount represents the initial appropriation made
 All Bond Anticipation Notes issued hereunder shall mature at such times as may be determined by
@@ -529,9 +534,11 @@ price plus accrued interest from their dates to the date of delivery thereof. Th
 directed to report in writing to the Township Council of the Township at the meeting next succeeding the
 date when any sale or delivery of the Notes pursuant to this ordinance is made. Such report must include
 the amount, the description, the interest rate and the maturity schedule of the Notes sold, the price obtained
+SECTION 5:
 The capital budget of the Township is hereby amended to conform with the provisions of this
 Finance Board showing full detail of the amended capital budget and capital program as approved by the  Ordinance to the extent of any inconsistency herewith. The resolution in the form promulgated by the Local
 Director, Division of Local Government Services, Department of Community Affairs, State of New Jersey is
+SECTION 6:
 The Improvement described in Section 3 of this Bond Ordinance is not a current expense
 improvements, and no part of the cost thereof has been or shall be specially assessed on property specially  and is a capital improvement or property that the Township may lawfully make or acquire as general
 taking into consideration the respective amounts of all obligations authorized for such purpose, according  The period of usefulness of the Improvement, within the limitations of the Local Bond Law,
@@ -552,6 +559,7 @@ Improvement or to the payment or reduction of the authorization of the obligatio
 authorized therefor by this Bond Ordinance. Any such funds received may, and all such funds so received
 which are not required for direct payment of the cost of said Improvement shall, be held and applied by the
 Township as funds applicable only to the payment of obligations of the Township authorized by this Bond
+SECTION 8:
 The full faith and credit of the Township are hereby pledged to the punctual payment of the principal
 of and interest on the obligations authorized by this Bond Ordinance. The obligations shall be direct,
 Combined Council Meeting April 9, 2024
@@ -662,7 +670,7 @@ Mr. DePalma
 Mr. Desai
 Mr. Garcia
 Mr. Murphy
-Rovitti  Mr. Paskitti
+Rovitti  Mr. Paskitti  × xxxx
 Dr. Greenberg-Belli
 President Sohor
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Murphy,
@@ -670,6 +678,7 @@ with everyone present in favor, Resolution No. 24-117 entitled, Resolution of th
 Bridge, County of Middlesex, State of New Jersey, Approving the Regular Combined Council
 Meeting Minutes of November 13, 2023, December 5, 2023, December 19, 2023, and January 16,
 2024" was approved.
+Roll Call:
 Ayes: Council Persons Accettulli, DeCaro, DePalma, Garcia, Murphy, Paskitti, Council Vice
 President Dr. Greenberg-Belli, and Council President Sohor
 Abstentions: None
@@ -803,6 +812,7 @@ portion of this Ordinance.
 SECTION 3. Inconsistent Ordinances.
 All Ordinances or parts of Ordinances inconsistent with or in conflict with this Ordinance are hereby
 Combined Council Meeting April 9, 2024
+Page 13 of 19
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/1eb3cac4-a07f-4ac7-9e2f-ac18018d00b7/April_9__2024_Minutes.pdf?disposition=inline#page=14) (text recognition)
 
@@ -971,7 +981,8 @@ disabled as of the date of same, and
 WHEREAS, copy of said declaration had been filed with the Tax Assessor, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 that the Tax Collector is hereby authorized to cancel taxes as detailed below:
-Block Lot Qual
+Block Lot Qual  Billing to be  Refund
+Cancelled  Amount
 16003  21
 2023  $ 7,483.84
 Robert Diaz  $ / ,483.84
@@ -1134,5 +1145,6 @@ Combined Council Meeting April 9, 2024  Page 18 of 19
 
 May A Jots
 Mary Soher, Council Presider
+Township Clerk
 Adopted on August 13, 2024
 Combined Council Meeting April 9, 2024  Page 19 of 19

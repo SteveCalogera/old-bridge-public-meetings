@@ -7,13 +7,20 @@
 
 ## [Page 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/116a5ad6-99d3-4380-8484-b35a5495b43b/2024-05-02_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=1) (text recognition)
 
+OF  OLD
+Planning Department  TOWNSHIP  BRIDGE  Veena Sawant, AICP, PP
+Department of Community  Township Planner
+Development  (732) 721-5600 extension 2350
+One Old Bridge Plaza  Planning_Dept@oldbridge.com
+Old Bridge, NJ 08857  HERE SEY COLAE  www.oldbridge.com
+TOWNSHIP OF OLD BRIDGE
 ZONING BOARD OF ADJUSTMENT
 Regular Meeting Minutes for May 02, 2024, 7:30PM
 Municipal Courtroom
 One Old Bridge Plaza
 Old Bridge, NJ 08857
-SALUTE TO FLAG
-ROLL CALL
+L.  SALUTE TO FLAG
+II.  ROLL CALL
 Board Members Present:
 Rosanne Andrews  Doreen Chevalier  Louis Izzo
 Patricia Testaverde  James Sullivan  Michael Victoria, Alternate #1
@@ -24,8 +31,8 @@ Professionals Present:
 Brian Clancey, Esquire
 Veena Sawant, AICP, PP, Township Planner
 Maureen Porcelli, Board Vice Secretary
-IL.  MINUTES
-Minutes of March 07, 2024 Meeting .  .. MEMORIALIZED
+HI.  MINUTES
+Minutes of March 07, 2024 Meeting  MEMORIALIZED
 Motion to Memorialize:  Patricia Testaverde
 Second:  Doreen Chevalier
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Patricia Testaverde,
@@ -33,14 +40,21 @@ Michael Victoria, Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Leon Scogno, Benjamin Stoner
-Minutes of March 21, 2024 Meeting  • MEMORIALIZED
+Minutes of March 21, 2024 Meeting  .. MEMORIALIZED
 Motion to Memorialize:  Louis Izzo
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 1 of 4
 May 02, 2024
 
 ## [Page 2](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/116a5ad6-99d3-4380-8484-b35a5495b43b/2024-05-02_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=2) (text recognition)
 
-#04-2024Z Geraldo Rivera ("C' Variance) ...  MEMOKIALILED
+Second:  Rosanne Andrews
+Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Patricia Testaverde,
+Michael Victoria, Devinder Singh, James Sullivan
+Nays:  None
+Abstain:  None
+Absent:  Leon Scogno, Benjamin Stoner
+IV.  RESOLUTIONS
+#04-2024Z Geraldo Rivera ("C" Variance) ...  .............................. MEMORIALIZED
 Motion to Memorialize:  Patricia Testaverde
 Second:  Louis Izzo
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Patricia Testaverde,
@@ -48,7 +62,7 @@ Michael Victoria, Devinder Singh, James Sullivan
 Nays:  None
 Abstain:  None
 Absent:  Leon Scogno, Benjamin Stoner
-#05-2024Z Michael Harris ("C" Variance) ...  • MEMORIALIZED
+#05-2024Z Michael Harris ("C" Variance) ...  .. MEMORIALIZED
 Motion to Memorialize:  Rosanne Andrews
 Second:  Louis Izzo
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Patricia Testaverde,
@@ -57,16 +71,16 @@ Nays:  None
 Abstain:  None
 Absent:  Leon Scogno, Benjamin Stoner
 #09-2024Z NVR, Inc. d/b/a Ryan Homes
-(Amended Preliminary and Final Site Plan with "C" Variances) ....  ..MEMORIALIZED
+(Amended Preliminary and Final Site Plan with "C" Variances) ......  ..MEMORIALIZED
 Motion to Memorialize:  Rosanne Andrews
 Second:  Patricia Testaverde
 Ayes:  Rosanne Andrews, Doreen Chevalier, Louis Izzo, Patricia Testaverde,
 Michael Victoria, Devinder Singh, James Sullivan
 Nays:  None
-Abstain:
+Abstain:  None
 Absent:  Leon Scogno, Benjamin Stoner
-v.  APPLICATIONS
-#27-2023Z  Vision Old Bridge, LLC  "D" Variance (Bifurcated)
+V.  APPLICATIONS
+#27-20232  Vision Old Bridge, LLC  "D" Variance (Bifurcated)
 Zone: Town Center District -  Certified Complete: 04/20/2023
 Neighborhood Business District (TCD-1B)  Expiration Date: 06/30/2024
 Block: 12261 Lot: 64  CARRIED TO SEPTEMBER 05, 2024
@@ -78,6 +92,15 @@ May 02, 2024
 
 ## [Page 3](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/116a5ad6-99d3-4380-8484-b35a5495b43b/2024-05-02_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=3) (text recognition)
 
+The Applicant proposes to demolish the existing garden center and construct a single, multi-family building
+consisting of 68 apartments, including 11 affordable housing units.
+See Transcript
+#39-20232  JCP&L (First Energy)  Major Preliminary and Final Site Plan with a
+Zone: Economic Development Opportunity  "D" Variance
+(EDO-1)  Certified Complete: 12/19/2023
+Block: 26001 Lot: 1.11  Expiration Date: 06/30/2024
+1345 Englishtown Road, Old Bridge  *ADJOURNED
+Removal of Underground Storage Tank
 (Russell Anderson, Esquire)
 The Applicant proposes to remove an underground storage tank and install an aboveground storage tank.
 *The public hearing for this application has been adjourned to June 06, 2024, with notice.
@@ -113,11 +136,14 @@ Schuck, who resides on Higgins Road, shared her concern about the traffic regard
 coming to live in these units on 516. Cheryl Sibilia, who resides on Higgins Road, stated to the Board that
 she cannot imagine looking out her back door to a three-story building and that she can not imagine the
 amount of traffic this will bring.
-VII. ADJOURNMENT
+VIL.  ADJOURNMENT
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 3 of 4
 May 02, 2024
 
 ## [Page 4](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/116a5ad6-99d3-4380-8484-b35a5495b43b/2024-05-02_Zoning_Board_Meeting_Minutes.pdf?disposition=inline#page=4) (text recognition)
 
+Meeting adjourned with All-In-Favor vote.
+Leon G. Scogno
+Secretary to Zoning Board of Adjustment
 Old Bridge Township Zoning Board Regular Meeting Minutes  Page 4 of 4
 May 02, 2024

@@ -106,6 +106,7 @@ with, at least, the minimum requirements of the Local Finance Board of the State
 stated aforesaid and have subscribed to the affidavit, as provided by the Local Finance Board; and
 WHEREAS, failure to comply with the regulations of the Local Finance Board of the State of New
 Jersey may subject the members of the local governing body to the penalty provisions of N.J.S.A. 52:27BB
+52, to wit:
 N.J.S.A. 52:27BB-52: A local officer or member of a local governing body who,
 after a date fixed for compliance, fails or refuses to obey an order of the director
 (Director of Local Government Services), under the provisions of this Article, shall
@@ -374,6 +375,7 @@ under the same terms, conditions, and price of the original Contract; and
 WHEREAS, the Contractor acknowledged its desire to accept the extension of the Contract by
 countersigning the August 30, 2021 letter on September 1, 2021; and
 WHEREAS, the Township Council finds that the services are being performed in an effective and
+efficient manner.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, and State of New Jersey, as follows
 Champion Contracting with principal offices located at 61 Old Amboy Road, Old Bridge,
@@ -382,6 +384,7 @@ with the terms of the Amendment to Contract to be executed by the parties of sno
 removal in Zones 3B and 3C, for the Township of Old Bridge, in the hourly amount as
 follows:
 Zone 3B  $160.00/ hr
+Zone 3C  $160.00/ hr
 2. No Certification of Funds is required since this is an extension of the original contract.
 3. The Mayor and the Township Clerk are hereby authorized to sign Amendment to
 Contract necessary to effectuate the award of this contract. The Township Attorney shall
@@ -585,6 +588,7 @@ WHEREAS, Old Bridge Township Acting Chief of Police, Joseph Mandola agrees to co
 all requirements imposed by the Department of Law and Public Safety (L&PS) and the Office of Attorney
 General (OAG) concerning special requirements of all Federal, State, municipal laws and regulations and
 Department of Treasury, State Circulars generally applicable to the activities in which the grantee is
+engaged in the performance of this grant; and
 WHEREAS, Old Bridge Township Acting Chief of Police, Joseph Mandola has recommended that
 the grant award be accepted for police personnel;
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
@@ -654,6 +658,8 @@ BETWEEN ERM AND THE TOWNSHIP OF OLD BRIDGE
 REGARDING SOMMER PROPERTY SITE
 WHEREAS, the Township of Old Bridge engaged the services of ERM to handle the investigation
 and testing of the Sommer property since 2003; and
+WHEREAS, the Township is required under their settlement agreement with the Sommer family
+trust and a Memorandum of Agreement (MOA) with the New Jersey Department of Environmental
 Protection (NJDEP) to proceed with an environmental investigation; and
 WHEREAS, this Addendum is required to authorize ERM to proceed with completing a Revisions
 to Remedial Investigation Report, Soil Consolidation Evaluation, Concrete Consolidation/Reuse Evaluation,
@@ -789,6 +795,7 @@ Council Person DePalma noted that Item No. C-11 was separated to highlight some 
 available, especially for veterans.
 On a motion by Council Person DePalma, seconded by Council Person Dr. Greenberg-Belli, to
 approve Resolution 2021-322
+Roll Call
 Ayes: Council Persons Brown, DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Walker,
 Razzoli and Council President Sohor
 Nays: None
@@ -804,9 +811,11 @@ property taxation the property of any veteran who has been declared by the Unite
 Administration to be 100% disabled as of the date of same, and
 WHEREAS, copy of said declaration was filed with the Tax Assessor and Resolution 21-290 was
 passed on September 14, 2021 granting Domingo J. Mendez an exemption from the date of June 23,
+2021, and
 WHEREAS, on October 7, 2021, the Tax Assessor received a letter from the Department of
 Veteran Affairs stating that Mr. Mendez was declared permanent and totally disabled effective April 16,
 2009, and
+WHEREAS, the Tax Assessor wishes to revise the effective date of exemption to January 6,
 2020 which is the date Mr. Mendez purchased the property, and
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the
 Township of Old Bridge that the Tax Collector is hereby authorized to cancel and refund taxes as detailed
@@ -849,6 +858,8 @@ read as follows [added portions are underlined and bolded; deleted portions have
 A. Copies of police documents.
 [Amended 9-23-2002 by Ord. No. 45-02]
 (1) Police reports, including but not limited to accident reports, criminal case reports and DWI case
+reports, shall be $0.05 per letter-size page or smaller and $0.07 per legal-size page or larger. In
+person request for physical copies of reports shall be charged pursuant to the fees
 established in 47:1A-5(b)
 [Amended 5-10-2010 by Ord. No. 2010-15; 10-25-2010 by Ord. No. 2010-30]
 (2) 2For all police reports which are requested other than in person, an additional fee of $5 for the first
@@ -918,7 +929,7 @@ ASSOCIATION, INC. OF PRIVATE ROADWAYS LOCATED IN OLD BRIDGE COMMONS (AKA
 EIFERT ESTATES) TOWNSHIP OF OLD BRIDGE, COUNTY OF MIDDLESEX, STATE OF NEW
 BE IT ORDAINED by the Township Council of the Township of Old Bridge, County of Middlesex,
 State of New Jersey as follows:
-PURPOSE OF ORDINANCE
+SECTION 1:  PURPOSE OF ORDINANCE
 This Ordinance is adopted for the primary purpose of accepting the private roadways from for Commons at
 Old Bridge Condominium Association, Inc. as shown on the plans entitled "Final Map Section Three, Eifert
 Estates, Section Three, Old Bridge Township, Middlesex County, N.J." prepared by Engineering Surveying
@@ -1118,7 +1129,8 @@ Mr. Merwin  Disputed his voting record on development. Concerned about truck tra
 warehouses. Noted that as far as the water quality in the Township, a water
 advisory did go out to the residents but not sure why. Wished everyone a safe
 Halloween.
-Mr. Murphy
+Mr. Murphy  Not aware of contaminated water. Has been involved in the Municipal Utility
+Authority for several years. Old Bridge Township has one of the safest waters
 and for others to say otherwise is absurd.
 Mr. Razzoli  Happy Halloween!
 Ms. Walker  Wanted to advise residents that there is a Historical Society in Old Bridge
@@ -1166,8 +1178,14 @@ as follows:
 and where said matters shall be discussed and formal action may be taken with regard thereto
 2. That the minutes of this executive session shall be closed from public inspection and shall so
 remain until the reason for confidentiality ceases to exist, or upon formal action by the Township
+Council at an official meeting within six months or less.
 On a motion by Council Person Dr. Greenberg-Belli, seconded by Council Person Walker, to
+reconvene from Executive Session.
+Roll Call to Reconvene from Executive Session:
 Ayes: Council Persons DePalma, Dr. Greenberg-Belli, Merwin, Murphy, Paskitti, Razzoli, Walker
+and Council President Sohor
+Nays: None
+Abstentions: None
 
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/219605f7-5d4f-43ff-ab76-11fe63467a7b/Minutes_October__26__2021.pdf?disposition=inline#page=19) (text recognition)
 

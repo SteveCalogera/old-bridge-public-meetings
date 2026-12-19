@@ -134,6 +134,7 @@ the Township Council for the Township of Old Bridge for a term beginning January
 Township Clerk Kathyrn Hutchinson administered the Oath of Office to Council President Sohor.
 On a motion by Councilman Paskitti, with everyone present in favor, Councilwoman Dr. Anita
 Greenberg-Belli was appointed to the position of Council Vice President.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Council Vice President Dr. Greenberg-
 Belli, Paskitti, and Council President Sohor
 Nays: None
@@ -155,6 +156,7 @@ Vice President of the Township Council for the Township of Old Bridge for a term
 Township Clerk Kathyrn Hutchinson administered the Oath of Office to Council Vice President Dr.
 Greenberg-Belli.
 APPOINTMENTS-MAYOR WITH COUNCIL CONSENT
+Library Board
 On a motion by Councilman DePalma, seconded by Councilman Paskitti, with everyone present in
 favor, the appointment of Martha Tropeano as the Library Board Mayor's Designee was approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
@@ -191,6 +193,7 @@ advice and consent of the Council, appoint the Business Administrator and the di
 established by this chapter; and
 WHEREAS, §5-7 further provides that the Business Administrator and each director shall serve
 during the term of office of the Mayor appointing him and until the appointment and qualification of his
+successor; and
 WHEREAS, in accordance with said requirements, the Mayor Eleanor Walker has appointed the
 persons set forth in Schedule A attached hereto to serve as the Business Administrator and the Director of
 each department established by the Township Code, effective as of January 1, 2024 and to serve during
@@ -266,6 +269,8 @@ with everyone present in favor, the appointment of Tax Collector Dawn Swoboda as
 Compliance Officer was approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
+Abstentions: None
 Absent from Dias: None
 Minutes January 01,2034  Page 4 0120
 
@@ -308,9 +313,11 @@ County of Middlesex, State of New Jersey, that all bills, claims, and statements
 against the Township evidenced by the bill listing as approved by the Business Administrator after preaudit
 and control by the Director of Finance and after review by the finance committee, be and are hereby
 approved and filed as necessary.
-Accounts Payable
-$ 1,305,497.68
-Payroll Overtime
+Date  Type
+Amount
+12/31/2023  Accounts Payable  799,663.78
+12/22/2023  Payroll  $ 1,305,497.68
+12/22/2023  Payroll Overtime  109,512.22
 CONSENT AGENDA
 On a motion by Councilman Paskitti, seconded by Councilman DePalma, with everyone present in
 favor, the consent agenda was brought forward for consideration and for items for separation.
@@ -358,6 +365,7 @@ proposal on November 28, 2023, from the following:
 CGP&H, LLC
 1249 South River Road
 Suite 301
+Cranbury, New Jersey 08512
 WHEREAS, the Fair and Open Process Review Committee reviewed the proposals and finds that
 CGP&H, LLC is the most qualified to provide the required services to the Township of Old Bridge; and
 WHEREAS, the Committee recommends that the Township Council approve a contract with
@@ -431,6 +439,7 @@ This Resolution is conditioned upon the following:
 A. Formal execution of a contract approved by the Director of Law which is signed by the Mayor
 Issuance of a Certificate of Availability of Funds as aforesaid
 C. Compliance by the Vendor with signing the mandatory affirmative action language required by
+law.
 D. Compliance by the Vendor with filing of Affirmative Action Form AA302 or AA201, or otherwise
 complying with Affirmative Action employee information reporting
 No contract shall be considered awarded unless, and until, the above requirements are executed
@@ -449,6 +458,7 @@ Committee; and
 WHEREAS, the Township Council wishes to approve Contract #2024-04PS with Triad Associates
 for purposes of providing the aforesaid professional consulting services for the Township's CDBG program
 for 2024 in an amount not to exceed $35,000.00 and in compliance with the fee schedule submitted with
+the proposal.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
 County of Middlesex, State of New Jersey, as follows:
 1. A contract for professional consulting services is authorized to be entered into with Triad
@@ -657,7 +667,8 @@ Formal execution of a contract approved by the Director of Law which is
 signed by the Mayor and Township Clerk.
 B.  Compliance by the Vendor with signing the mandatory affirmative action
 language required by law.
-C.
+C.  Compliance by the Vendor with filing of Affirmative Action Form AA302 or
+AA201, or otherwise complying with Affirmative Action employee
 information reporting.
 Issuance of a Certificate of Availability of Funds as aforesaid.
 No contract shall be considered awarded unless, and until, the above requirements are executed
@@ -674,6 +685,8 @@ WHEREAS, proposals were received and opened on November 28, 2023; and
 WHEREAS, Brown & Brown Metro, LLC received the recommendation of the Fair and Open
 Process Review Committee pursuant to the Fair and Open Process in accordance with the Township
 Code Municipal for public contracts; and
+WHEREAS, the Mayor has negotiated a contract with Brown & Brown Metro, LLC for the
+purposes set forth herein and has recommended that the Township Council approve a contract with
 Brown & Brown Metro, LLC as health insurance consultant for the Township of Old Bridge for the year
 ending December 31, 2024.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge,
@@ -822,6 +835,7 @@ appropriation to fund the said contract.
 3.  The Mayor and Township Clerk are hereby authorized to sign the
 contract documents necessary to effectuate the award of this contract.
 The Township Attorney shall review any and all contractual documents
+prepared in furtherance of the award.
 4.  This is a contract for professional services and in accordance with New
 Jersey Public Contracts Law, the Township Clerk shall publish a
 statement of the reasons for awarding the contract, to wit: Psychological
@@ -919,7 +933,7 @@ funds in the appropriation(s) to fund the purchases anticipated in the current b
 4. The availability of a sufficient appropriation to fund the purchases authorized in this resolution is an
 express and mandatory condition of the award of this contract. To the extent this contract
 contemplates expenditures in future budget year, such amounts are not certified and any
-Minutes January 01,2024
+Minutes January 01,2024  Page 13 of 28
 
 ## [Page 14](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/cf7c9c66-692c-42ee-8bdf-e8aebd25c70a/January_1_2024_Minutes.pdf?disposition=inline#page=14) (text recognition)
 
@@ -1017,6 +1031,7 @@ December 31, 2024, in accordance with its proposal and fee schedule, a copy of w
 with the Township Clerk.
 & Jacobs with offices located at 955 Route 34 Suite 200, Matawan, NJ 07747 in an amount not to
 exceed $40,000.00 in accordance with its proposal on file at the Office of the Township Clerk.
+The scope of work to be performed by Cleary, Giacobbe, Alfieri & Jacobs, LLC shall be: Special
 Labor Counsel for the Township of Old Bridge.
 This contract is awarded for a term not to exceed the current budget year. A Certification of
 Availability of Funds #3043 has been received for this contract assuring that there are sufficient
@@ -1109,6 +1124,7 @@ undertake such work as Property Abandonment counsel; and
 WHEREAS, the firm of King, Moench & Collins LLP have received the recommendation of the
 Fair and Open Process Review Committee pursuant to the Fair and Open Process in accordance with
 Municipal Regulation 004-2006; and
+purposes set forth herein and has recommended that the Township Council consent to the appointment
 amount not to exceed $5,000.00.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
 as follows:
@@ -1279,7 +1295,7 @@ WHEREAS, the Township of Old Bridge requires the services of a veterinarian to p
 veterinarian services for the Township of Old Bridge for 2024; and
 WHEREAS, the Township of Old Bridge issued publicly advertised Requests for Proposals for
 purposes of selecting a veterinarian and awarding a contract for same for 2024; and
-Minutes January 01.2024
+Minutes January 01.2024  Five + 2 o/ 23
 
 ## [Page 19](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1690/Old_Bridge_Township/cf7c9c66-692c-42ee-8bdf-e8aebd25c70a/January_1_2024_Minutes.pdf?disposition=inline#page=19) (text recognition)
 
@@ -1481,7 +1497,7 @@ Public Awareness notices.
 NOW, THEREFORE, BE IT RESOLVED by the Mayor and Township Council of the Township of
 Old Bridge hereby designate the following as the newspapers to receive notices of the Township of Old
 Bridge pursuant to the Act aforesaid:
-Area of Publication  Circulation
+Newspaper  Area of Publication  Circulation
 Home News Tribune  Neptune, NJ
 Circulated in Old Bridge, NJ
 Star Ledger  Newark, NJ  Circulated in Old Bridge, NJ
@@ -1547,11 +1563,12 @@ Investments.
 by the Division of Local Government Services.
 • New Jersey State Cash Management Func
 • Repurchase agreements (repos) of tully collateralized securities which comply with N.J.S.A
+40A:5-15.1(a).
 The following government Unit Depository Protection Act approved banks are authorized depositories
 for the deposit of funds
-Amboy Bank  Bank of America, NA
+Amboy Bank  Bank of America, NA  TD Bank, NA
 Columbia Savings Bank  Investor Savings Bank  Peapack-Gladstone Bank
-Kearny Federal Savings  Provident Bank
+Kearny Federal Savings  Provident Bank  PNC Bank
 Magyar  Lakeland Bank (1st Constitution)  Capital One Bank
 Sun National Bank  JP Morgan Chase Bank  Wells Fargo Bank, NA
 NY Community Bank  Santander Bank  BCB Community Bank
@@ -1934,6 +1951,7 @@ Municipal Court Judge
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman Paskitti,
 with everyone present in favor, the reappointment of Judge James F. Weber as the Municipal
 Court Judge was approved.
+Roll Call:
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
 Nays: None
@@ -1949,6 +1967,7 @@ for a three-year term expiring December 31, 2023; and
 WHEREAS, Mayor Eleanor Walker, upon advice of Township Council, has recommended that
 James F. Weber, J.M.C. be re-appointed as Municipal Court Judge for the Township of Old Bridge
 Municipal Court for a three-year term commencing January 1, 2024, and expiring December 31, 2026;
+and
 WHEREAS, the Township Council desires to express its consent to the re-appointment of James
 F. Weber, J.M.C. as Municipal Court Judge in accordance with N.J.S.A. 2B: 12-4.
 NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Old Bridge
@@ -1989,10 +2008,12 @@ love and joy.
 President Sohor  Council President Sohor thanked everyone for their support. She pledged that this
 will be a year of working together, and getting things done. She expressed
 excitement for Mrs. Walker to be Mayor. She congratulated all appointees.
+ADJOURNMENT
 On a motion by Council Vice President Dr. Greenberg-Belli, seconded by Councilman DePalma,
 with everyone present in favor, adjournment at 1:43pm was approved.
 Ayes: Council Persons DeCaro, DePalma, Desai, Garcia, Paskitti, Council Vice President
 Dr. Greenberg-Belli, and Council President Sohor
+Nays: None
 Abstentions: None
 Absent from Dias: None
 Mary Sohor, Council President
