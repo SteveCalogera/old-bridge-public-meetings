@@ -186,7 +186,7 @@ def main():
         for d, vid, title, _ in chosen:
             print(f"  {d}  {title}")
         missed = [t for t in not_in_playlist if any(t == c[2] for c in chosen)]
-        if missed:
+        if missed and board.get("playlist"):
             print("Found on the township channel but missing from the board's playlist: " + "; ".join(missed))
         if live:
             print("Not ready yet on YouTube (still live or processing): " + "; ".join(live))
